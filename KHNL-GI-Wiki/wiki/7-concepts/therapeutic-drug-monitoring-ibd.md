@@ -4,6 +4,8 @@ category: concept
 tags: [ibd, crohns, ulcerative-colitis, anti-tnf, therapeutic-drug-monitoring, trough-levels, antidrug-antibodies, thiopurines, tpmt, 6-tgn]
 created: 2026-09-23
 updated: 2026-11-28
+quality_reviewed: 2026-11-28
+verified: 2026-11-28
 sources: [aga-2017-tdm-ibd, aga-2017-tdm-ibd-technical-review]
 ---
 
@@ -67,7 +69,7 @@ Qualifiers that travel with these numbers:
 - **Not a universal target.** These are not uniform troughs to be targeted in all patients regardless of clinical status — a small subset may respond only to **higher** concentrations. Target troughs may be higher in asymptomatic patients with ongoing endoscopic activity and in **perianal disease**.
 - Targets for **mucosal healing** may be higher than these, which were derived against clinical remission.
 - Supporting data are **less robust for adalimumab than infliximab**. Whether [[ulcerative-colitis|ulcerative colitis (UC)]] needs higher troughs than CD is unclear; at an infliximab trough **≥3 µg/mL, more patients with UC than CD were still not in remission** — but by **≥7 µg/mL** only a small proportion of either were, regardless of disease type ([[aga-2017-tdm-ibd-technical-review]]).
-- **The curve flattens above 7.** The proportion not in remission is no longer significantly different between **≥7** and **≥10 µg/mL** of infliximab, so pushing past 7 buys little for *clinical* remission ([[aga-2017-tdm-ibd-technical-review]]).
+- **The curve flattens.** The proportion not in remission is not significantly different between **≥7** and **≥10 µg/mL** of infliximab; targeting **≥7 µg/mL** may give only marginal benefit for *clinical* remission ([[aga-2017-tdm-ibd-technical-review]]).
 - Derived from **cross-sectional** studies of maintenance patients at various stages of response — not from studies designed around secondary loss of response.
 
 ---
@@ -129,7 +131,7 @@ The technical review's grid of strata at **secondary loss of response**, with th
 
 | TPMT status | Dosing used in the supporting trials |
 |---|---|
-| Normal enzyme activity / genotype | Full-dose thiopurine (azathioprine 2–2.5 mg/kg or 6-mercaptopurine 1–1.5 mg/kg; [[aga-2017-tdm-ibd-technical-review]]) |
+| Normal enzyme activity / genotype | Full-dose thiopurine (azathioprine 2–2.5 mg/kg/d or 6-mercaptopurine 1–1.5 mg/kg/d; [[aga-2017-tdm-ibd-technical-review]]) |
 | Intermediate enzymatic activity / heterozygous genotype | **50% dose reduction** |
 | Low or absent enzyme activity / homozygous genotype | Drug withheld, or **0–10% of the initiation dose** |
 

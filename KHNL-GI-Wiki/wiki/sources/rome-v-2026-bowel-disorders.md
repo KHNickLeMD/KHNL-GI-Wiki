@@ -247,7 +247,7 @@ Must include: bothersome bowel symptoms **not attributable to structural abnorma
 - **Non-PAMORA:** **lubiprostone 24 µg twice daily** is the only secretagogue FDA-approved for OIC; the first 2 phase 2 studies were negative, a third RCT excluding patients on methadone was positive (27.1% vs 18.9%). Prucalopride and linaclotide showed benefit in phase 2, but large phase 3 RCTs have not been performed.
 - **Methylnaltrexone** — subcutaneous **8 or 12 mg** or oral tablet **150 mg**. Subcutaneous dosing daily or every other day was superior to placebo for SBMs without rescue medication within 4 hours; oral methylnaltrexone superior at the recommended **450 mg daily**.
 - **Naloxegol 12.5 and 25 mg** — 25 mg met the primary endpoint in 2 phase 3 12-week RCTs in OIC with noncancer pain (n = 1352; 44.4% and 39.7% vs 29.3% placebo). An open-label crossover trial (n = 246) found **no difference between PEG and naloxegol** over 2 weeks, and patients did not prefer one over the other.
-- **Naldemedine 0.2 mg** — primary endpoint met in 47.6% and 52.5% vs ~34% placebo in two 12-week phase 3 RCTs in noncancer pain. Adverse events like other PAMORAs (diarrhea, abdominal pain).
+- **Naldemedine 0.2 mg** — primary endpoint met in the first trial (rate not printed) and in 52.5% in the second vs an average of 34% placebo, two 12-week phase 3 RCTs in noncancer pain. Adverse events like other PAMORAs (diarrhea, abdominal pain).
 
 ## Relevance to Wiki
 
