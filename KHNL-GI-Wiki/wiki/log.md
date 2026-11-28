@@ -6,6 +6,39 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-11-28] update | Anki card pass — dedup, 8 pages carded, card quality review
+
+**Dedup:** 14 candidate pairs judged; 2 merged ([[anorectal-abscess]] aa1001 → [[anal-fistula]] afa008; [[colonoscopy-surveillance]] c58010 → [[crohns-disease]] cd2538), 12 distinct; all marked in the ledger.
+
+**Pages carded (verified, stale or new):**
+
+- [[electrosurgery]] — 4 notes corrected, 6 added (current choice, pedunculated stalk waveform, fixed-setting factors, pedals, return pad, sphincterotomy pancreatitis)
+- [[jak-inhibitors]] — 6 Back Extras corrected (filgotinib not in US label, 51.2% extended induction, vaccine response, ASUC dosing, conception washout); no new notes (remaining facts owned by UC/CD/IBD-pregnancy files)
+- [[primary-sclerosing-cholangitis]] — 1 added (ABCB4 testing in young small-duct PSC)
+- [[opioid-induced-constipation]] — 3 notes softened/corrected to the condensed page; new facts already owned by pamoras/lubiprostone
+- [[ibd-in-pregnancy]] — 4 notes corrected (methotrexate front, FC cadence now AGA-sourced), rotavirus added to BCG note, 4 added (aspirin 150–162 mg, keep biologic dosing, IV iron trimester, LARC)
+- [[colon-ischemia]] — 4 notes corrected (Table 3 regrouped by evidence, thrombophilia list, CT specificity), 4 added (colonoscopy ≤48 h + CO2, surgery triad, glucocorticoids only in vasculitis, CRC colonoscopy weeks after recovery)
+- [[hepatitis-e]] — new card file, 12 notes
+- [[therapeutic-drug-monitoring-ibd]] — 7d0010 re-sourced ACG 2025 → AGA 2017 (ACG no longer a page source); 7d0001 gains the switch-class action; 1 added (below-target algorithm)
+
+**Skipped (standing non-cardable):** [[peginterferon-alfa-2a]], [[li-rads-treatment-response]].
+
+**Card quality review (cards_reviewed set):**
+
+- [[hepatitis-e]] 12 → 12, marker table added
+- [[progressive-familial-intrahepatic-cholestasis]] 10 → 11 (ABCB4 follow-up cadence), hints fixed, BSEP genotype table added
+- [[abdominal-migraine]] 4 → 4, Rome V overlap figure (CC BY-NC-ND, unaltered) added
+- [[tegaserod]] 4 → 4, hints fixed
+- [[meckels-diverticulum]], [[fatty-pancreas]], [[plecanatide]], [[tenapanor]], [[noncardiac-chest-pain]] — no change needed
+- [[recurrent-acute-pancreatitis]] 2 → 2, odds ratio misstated as "3.8 times" corrected
+- [[nitazoxanide]] 0 → 0 (drug choice owned by cryptosporidiosis/giardiasis)
+- [[variceal-upper-gi-bleeding]] 42 → 42, no change needed
+- [[endoscopic-hemostasis]] 33 → 33, 8 Back Extras corrected to the rewritten page
+
+**For triage:** [[crohns-disease]] card cd253d still withholds all live vaccines for 6 months after in utero anti-TNF (AGA 2024), while [[ibd-in-pregnancy]] follows the 2025 consensus (rotavirus allowed); [[antibiotic-prophylaxis-cirrhosis]] card 961ee8 gives a 2–3 day ceftriaxone course vs "up to 5 d" on [[variceal-upper-gi-bleeding]] — both need checking against their pages in a later card review.
+
+---
+
 ## [2026-11-28] lint | Quality review — release sweep, run 3 ($40)
 
 **Scope:** Quality review step only (no ingest, no new pages). Queue from `review-queue.py --pages 30`; one subagent per page; unverified source pages verified first; fresh-agent Verification on every finished page.
