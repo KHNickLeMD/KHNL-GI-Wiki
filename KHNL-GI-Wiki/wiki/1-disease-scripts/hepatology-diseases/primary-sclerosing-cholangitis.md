@@ -3,10 +3,10 @@ title: "Primary Sclerosing Cholangitis"
 category: disease-script
 tags: [psc, cholestasis, biliary, ibd, cholangiocarcinoma, liver-transplant, dominant-stricture, igg4, udca, mrcp, fish, liver-stiffness]
 created: 2026-05-19
-updated: 2026-11-21
+updated: 2026-11-28
 quality_reviewed: 2026-11-21
 verified: 2026-11-21
-sources: [aasld-2022-psc, acg-2015-psc, aga-2019-psc-cancer-surveillance, asge-2025-ibd-endoscopy-consensus, acg-2026-preventive-care-cirrhosis, ecco-2024-eim-ibd, esge-2026-biliary-strictures, easl-2025-autoimmune-hepatitis, sru-2022-gallbladder-polyps]
+sources: [aasld-2022-psc, acg-2015-psc, aga-2019-psc-cancer-surveillance, asge-2025-ibd-endoscopy-consensus, acg-2026-preventive-care-cirrhosis, ecco-2024-eim-ibd, esge-2026-biliary-strictures, easl-2025-autoimmune-hepatitis, sru-2022-gallbladder-polyps, easl-2024-genetic-cholestatic-liver-diseases]
 ---
 
 ## Contents
@@ -100,7 +100,7 @@ flowchart TD
 | Type | Features | Course / management |
 |---|---|---|
 | **Large-duct PSC** | Multifocal strictures on cholangiogram | Standard surveillance ([[#Cancer Surveillance]]) |
-| **Small-duct PSC** (≈5%, [[acg-2015-psc]]) | Normal cholangiogram + typical cholestatic and histologic PSC features | Longer time to cirrhosis, lower hepatobiliary malignancy risk; 23% progress to large-duct over 5–14 y → **MRI/MRCP every 3–5 y** (GS 7); no cholangiocarcinoma surveillance |
+| **Small-duct PSC** (≈5%, [[acg-2015-psc]]) | Normal cholangiogram + typical cholestatic and histologic PSC features | Longer time to cirrhosis, lower hepatobiliary malignancy risk; 23% progress to large-duct over 5–14 y → **MRI/MRCP every 3–5 y** (GS 7); no cholangiocarcinoma surveillance. Young patients: *ABCB4* testing can be considered ([[easl-2024-genetic-cholestatic-liver-diseases\|EASL 2024]]; [[progressive-familial-intrahepatic-cholestasis\|MDR3 deficiency]]) |
 | **PSC–AIH overlap** | PSC cholangiography + clinical, biochemical and histologic AIH features | Treat per AASLD AIH guidance (GS 14) — [[autoimmune-hepatitis]] |
 | **IgG4-SC** | IgG4-positive plasma cells in tissue + serum IgG4 elevation, often pancreatic involvement | Immunosuppression — [[igg4-related-cholangitis]] |
 
@@ -322,7 +322,7 @@ flowchart TD
 
 ## See Also
 
-[[ursodeoxycholic-acid]], [[abnormal-liver-chemistries]], [[primary-biliary-cholangitis]], [[autoimmune-hepatitis]], [[igg4-related-cholangitis]], [[biliary-stricture]], [[cholangiocarcinoma]], [[gallbladder-cancer]], [[gallbladder-polyps]], [[ulcerative-colitis]], [[crohns-disease]], [[inflammatory-bowel-disease]], [[extraintestinal-manifestations-ibd]], [[ercp]], [[brush-cytology]], [[fish]], [[mri-mrcp]], [[liver-biopsy]], [[liver-stiffness-measurement]], [[colonoscopy]], [[colorectal-cancer]], [[hcc-surveillance]], [[liver-transplantation]], [[cirrhosis]], [[portal-hypertension]], [[upper-endoscopy]], [[antibiotic-prophylaxis-endoscopy]], [[endoscopic-ultrasound]], [[tacrolimus]], [[anti-tnf-agents]]
+[[ursodeoxycholic-acid]], [[abnormal-liver-chemistries]], [[primary-biliary-cholangitis]], [[autoimmune-hepatitis]], [[igg4-related-cholangitis]], [[biliary-stricture]], [[cholangiocarcinoma]], [[gallbladder-cancer]], [[gallbladder-polyps]], [[ulcerative-colitis]], [[crohns-disease]], [[inflammatory-bowel-disease]], [[extraintestinal-manifestations-ibd]], [[ercp]], [[brush-cytology]], [[fish]], [[mri-mrcp]], [[liver-biopsy]], [[liver-stiffness-measurement]], [[colonoscopy]], [[colorectal-cancer]], [[hcc-surveillance]], [[liver-transplantation]], [[cirrhosis]], [[portal-hypertension]], [[upper-endoscopy]], [[antibiotic-prophylaxis-endoscopy]], [[endoscopic-ultrasound]], [[tacrolimus]], [[anti-tnf-agents]], [[progressive-familial-intrahepatic-cholestasis]]
 
 ---
 
@@ -337,3 +337,4 @@ flowchart TD
 7. [[esge-2026-biliary-strictures|Biliary Stricture Management: European Society of Gastrointestinal Endoscopy (ESGE) Guideline (2026)]]
 8. [[easl-2025-autoimmune-hepatitis|EASL Clinical Practice Guidelines on the management of autoimmune hepatitis (2025)]]
 9. [[sru-2022-gallbladder-polyps|Management of Incidentally Detected Gallbladder Polyps: Society of Radiologists in Ultrasound Consensus Conference Recommendations (2022)]]
+10. [[easl-2024-genetic-cholestatic-liver-diseases|EASL Clinical Practice Guidelines on Genetic Cholestatic Liver Diseases (2024)]]

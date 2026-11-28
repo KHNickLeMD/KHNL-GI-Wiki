@@ -7,7 +7,6 @@ updated: 2026-11-28
 sources: []
 raw: "GI Guidelines/EASL/EASL 2024 Genetic Cholestatic Liver Diseases.pdf"
 verified: 2026-11-28
-ingest: partial
 ---
 
 ## Bibliographic Info
@@ -270,7 +269,8 @@ flowchart TD
 - [[primary-sclerosing-cholangitis]] — *ABCB4* testing in (young) small-duct PSC (p. 304).
 - [[liver-stiffness-measurement]] — use in adults with Pi\*ZZ (R7); non-invasive fibrosis tests in *ABCB4* follow-up (R33).
 - [[abnormal-liver-chemistries]], [[drug-induced-liver-injury]], [[liver-disease-in-pregnancy]], [[mri-mrcp]], [[liver-biopsy]] — genetic testing in unexplained cholestasis (Figure 1), heterozygous transporter variants as DILI/ICP susceptibility, MRI/MRCP in *ABCB4* follow-up (R34).
-- No wiki page yet for PFIC (FIC1, BSEP, MDR3 deficiency), BRIC, LPAC syndrome, Alagille syndrome, bile acid synthesis defects, IBAT inhibitors (odevixibat, maralixibat) or cholestatic pruritus — this guideline is the main ingested source for all of them.
+- [[progressive-familial-intrahepatic-cholestasis]] — FIC1, BSEP and MDR3 deficiency incl. BRIC, LPAC and *ABCB4* carriers (R16–R37), genetic testing (Figure 1), pruritus ladder (Figure 2), bile acid synthesis defects as a differential (R38).
+- No wiki page yet for Alagille syndrome, bile acid synthesis defects, IBAT inhibitors (odevixibat, maralixibat) or cholestatic pruritus — this guideline is the main ingested source for all of them.
 
 ## Contradictions / Open Questions
 - **AATD — newer multi-society guidance:** [[aga-aasld-easl-2026-aatd-liver-disease]] (2026, US societies co-author) prefers VCTE for staging with LSM-based monitoring intervals and states biopsy is **not required** for diagnosis (consider at 8–15 kPa). EASL 2024 only says LSM "can be used" (weak, R7) and that biopsy "should be considered" when non-invasive evaluation is inconclusive (R10). Compatible in direction; the 2026 document is more specific and governs for adults.
@@ -286,7 +286,7 @@ flowchart TD
 - **Open questions named by the panel (Future perspectives, p. 320; also pp. 313, 317):** long-term effect of IBAT inhibitors on native liver survival, progression and HCC risk; why some FIC1/BSEP patients do not respond; IBAT efficacy across BSEP genotypes; prevalence of HCC/CCA and progressive disease in *ABCB4* heterozygotes (prospective registries needed).
 
 ## See Also
-[[alpha-1-antitrypsin-deficiency-liver-disease]], [[intrahepatic-cholestasis-of-pregnancy]], [[ursodeoxycholic-acid]], [[liver-transplantation]], [[hepatocellular-carcinoma]], [[cholangiocarcinoma]], [[primary-sclerosing-cholangitis]], [[primary-biliary-cholangitis]], [[liver-stiffness-measurement]], [[abnormal-liver-chemistries]], [[drug-induced-liver-injury]], [[liver-disease-in-pregnancy]], [[mri-mrcp]], [[liver-biopsy]]
+[[progressive-familial-intrahepatic-cholestasis]], [[alpha-1-antitrypsin-deficiency-liver-disease]], [[intrahepatic-cholestasis-of-pregnancy]], [[hcc-surveillance]], [[ursodeoxycholic-acid]], [[liver-transplantation]], [[hepatocellular-carcinoma]], [[cholangiocarcinoma]], [[primary-sclerosing-cholangitis]], [[primary-biliary-cholangitis]], [[liver-stiffness-measurement]], [[abnormal-liver-chemistries]], [[drug-induced-liver-injury]], [[liver-disease-in-pregnancy]], [[mri-mrcp]], [[liver-biopsy]]
 
 ---
 

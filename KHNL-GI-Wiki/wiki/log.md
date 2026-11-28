@@ -6,6 +6,23 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-11-28] lint | Lint pass — 06:00, ingest by budget ($25)
+
+**Start state:** `git pull` up to date; working tree clean (no untracked files under `raw/`, nothing to commit from the inbox). One source page carried `ingest: partial`: [[easl-2024-genetic-cholestatic-liver-diseases]] (steps 1–3 done last pass) → resumed first.
+
+**Daily source fetch:** nothing qualified — every *Scores* and *Guidelines* row on [[needed-sources]] is 🔒 or 🌐, and there are no label rows. Downloaded nothing.
+
+**`[[easl-2024-genetic-cholestatic-liver-diseases]]` — finished (steps 4–6; source page already verified last pass):**
+- *New page* [[progressive-familial-intrahepatic-cholestasis]] (ADDT, `1-disease-scripts/hepatology-diseases/`), built only from the verified source rows: GGT split, type table (FIC1/BSEP/MDR3 + rarer Table 5 types), BSEP genotype table, genetic-testing Figure 1 redrawn (role classes, 4-line caption), pruritus Figure 2 recreated as a children-vs-adults table, FIC1 (R16), BSEP (R18–R25, HCC-interval table), MDR3/*ABCB4* (R29–R36, Table 4 recreated, LPAC criteria + UDCA dose), transplant (R17, R26–R28, R37); bile acid synthesis defects (R38) as a differential line. 2 pitfall callouts.
+- *Gap-fill edits (EASL non-US; US governs where both speak):* [[alpha-1-antitrypsin-deficiency-liver-disease]] — EASL 50 mg/dL cut-off shown beside the governing 2026 57 mg/dL band; PiZZ/PiMZ donor-liver rules (R11–R12; 2026 silent); paediatric UDCA insufficient data (R5). [[intrahepatic-cholestasis-of-pregnancy]] — *ABCB4*-carrier post-partum follow-up (6–8 wk, 2–3 y, lifelong UDCA with class 4/5 variant); inline PFIC link. [[primary-sclerosing-cholangitis]] — *ABCB4* testing in young small-duct PSC. [[hcc-surveillance]] — genetic-cholestasis row pointing to the PFIC intervals (the page's "non-cirrhotic, non-HBV not surveyed" line otherwise misled for BSEP deficiency).
+- *Gate:* PFIC page ABSENT 0 · OTHER 0 · NOMATCH 1 (Table 3 synthesis line) · SIGN 10 (all checked on rendered pages by the verifier); other pages — no flags on the new EASL lines (PSC NOMATCH/FAR = ACG 2015 "23%" in the same row).
+- *Verify* (fresh agent, ~100 claims; all 38 R-numbers matched to the box order via the Appendix): 0 management, 2 minor on the PFIC page — FIC1 "pancreatitis and hearing loss persist after transplant" not in source → cut to diarrhoea/steatohepatitis; BSEP AFP + ultrasound stated for children only → qualified. Changed lines on the four other pages all supported. [[progressive-familial-intrahepatic-cholestasis]] `verified: 2026-11-28`; AATD (2026-11-26) and PSC (2026-11-21) keep their stamps (changed lines passed); ICP and hcc-surveillance had none.
+- `index.md`: PFIC row (Hepatopancreaticobiliary); source row (Sources → EASL); AATD 1 → 2 and ICP 3 → 4 sources. *Coverage Gaps* (sibling rule): `alagille-syndrome`, `bile-acid-synthesis-defects` queued with their EASL recommendations.
+- *Cards* (`node` blocked in the sandbox — the 05:00 pass builds; ids checked unique, caps hand-checked): new `progressive-familial-intrahepatic-cholestasis` file, 10 notes [f1c001]–[f1c00a] under `# Draft` (GGT split, testing method, first-line pruritus drug by age, BSEP HCC interval, diversion by genotype, FIC1 no routine diversion, *ABCB4* UDCA, LPAC criteria, BSEP alloimmunisation, MDR3-graft UDCA); AATD file + [a10012] donor livers, `page_updated` → 2026-11-28 (the 50 mg/dL contrast and the "insufficient data" UDCA stance fail the high-yield test). ICP card file left stale — ICP page has no `verified:`.
+- `ingest: partial` removed.
+
+---
+
 ## [2026-11-28] update | Card pass — dedup, re-card stale verified pages, card quality review ($10)
 
 **Dedup (`anki-dupes.mjs`, 5 pairs):**

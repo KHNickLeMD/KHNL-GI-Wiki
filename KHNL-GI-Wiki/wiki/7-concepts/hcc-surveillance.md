@@ -3,8 +3,8 @@ title: "HCC Surveillance"
 category: concept
 tags: [hcc, hepatocellular-carcinoma, surveillance, cirrhosis, hepatitis-b, biomarker, afp, galad]
 created: 2026-06-01
-updated: 2026-11-20
-sources: [easl-2025-autoimmune-hepatitis, aga-2026-hcc-surveillance, acg-2026-preventive-care-cirrhosis, aasld-2023-hcc, aasld-idsa-2025-chb-treatment, aga-2020-hcc-screening-nafld, acr-2024-li-rads-us-surveillance-core, papatheodoridis-2016-page-b, aga-2026-older-adult-cyst-hcc-surveillance]
+updated: 2026-11-28
+sources: [easl-2024-genetic-cholestatic-liver-diseases, easl-2025-autoimmune-hepatitis, aga-2026-hcc-surveillance, acg-2026-preventive-care-cirrhosis, aasld-2023-hcc, aasld-idsa-2025-chb-treatment, aga-2020-hcc-screening-nafld, acr-2024-li-rads-us-surveillance-core, papatheodoridis-2016-page-b, aga-2026-older-adult-cyst-hcc-surveillance]
 ---
 
 Framework for hepatocellular carcinoma (HCC) surveillance — who, how, how often, and emerging tools. **This page is the single home for the surveillance-indication table**; other pages link here rather than reproducing it. For tumor diagnosis/staging/treatment see [[hepatocellular-carcinoma]]; for imaging classification see [[li-rads]]; for the post-abnormal-test recall algorithm see [[hepatocellular-carcinoma]] → *Surveillance Recall Algorithm*.
@@ -45,6 +45,7 @@ Surveillance is targeted to those who **would be candidates for HCC treatment** 
 | | **HBV/hepatitis D virus (HDV) co-infection** — all adults, **independent of cirrhosis status** ([[hepatitis-d\|HDV]]; Rec 7, Conditional/Very Low) | — |
 | | **HBV/HIV co-infection** — men **≥18 y**, women **≥40 y** (Rec 8, Conditional/Very Low) | — |
 | After **hepatitis B surface antigen (HBsAg) loss** | Continue surveillance if: cirrhosis; family history of HCC; **man who lost HBsAg after age 40**; **woman who lost HBsAg after age 50** (Rec 6, Conditional/Very Low) | — |
+| **Genetic cholestasis** (European guidance; no US statement) | [[progressive-familial-intrahepatic-cholestasis\|Bile salt export pump (BSEP) deficiency]] — from diagnosis in childhood, interval by genotype; pathogenic *ABCB4* variants — interval by manifestation. Intervals: [[progressive-familial-intrahepatic-cholestasis#BSEP Deficiency]] ([[easl-2024-genetic-cholestatic-liver-diseases]]) | — |
 
 ### Insufficient Risk / Do Not Survey
 
@@ -239,3 +240,4 @@ flowchart TD
 7. [[easl-2025-autoimmune-hepatitis|EASL Clinical Practice Guidelines on the management of autoimmune hepatitis (2025)]]
 8. [[papatheodoridis-2016-page-b|PAGE-B Predicts the Risk of Developing Hepatocellular Carcinoma in Caucasians with Chronic Hepatitis B on 5-Year Antiviral Therapy (J Hepatol 2016)]]
 9. [[aga-2026-older-adult-cyst-hcc-surveillance|AGA Clinical Practice Update on Surveillance of Pancreatic Cystic Lesions and Hepatocellular Carcinoma in Older Adults: Expert Review (2026)]]
+10. [[easl-2024-genetic-cholestatic-liver-diseases|EASL Clinical Practice Guidelines on Genetic Cholestatic Liver Diseases (2024)]]

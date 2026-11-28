@@ -3,10 +3,10 @@ title: "Alpha-1 Antitrypsin Deficiency–Associated Liver Disease"
 category: disease-script
 tags: [alpha-1-antitrypsin, aatd, aatd-ld, serpina1, pizz, liver-fibrosis, noninvasive-testing, vcte, cirrhosis, genetic-liver-disease]
 created: 2026-11-09
-updated: 2026-11-26
+updated: 2026-11-28
 quality_reviewed: 2026-11-26
 verified: 2026-11-26
-sources: [aga-aasld-easl-2026-aatd-liver-disease]
+sources: [aga-aasld-easl-2026-aatd-liver-disease, easl-2024-genetic-cholestatic-liver-diseases]
 ---
 
 ## Contents
@@ -114,6 +114,7 @@ flowchart TD
 
 - **The diagnostic evaluation of chronic liver disease should include a serum AAT level** — inexpensive, and typically abnormal in severe deficiency genotypes (e.g., ZZ). Interpretation bands: Step 2 above
 - **Severe AATD-LD (PiZZ) is almost certain to be below 11 μM (57 mg/dL)**
+- [[easl-2024-genetic-cholestatic-liver-diseases|EASL 2024]] (older, European) uses **50 mg/dL (9.2 µmol/L)** as the cut-off that raises suspicion of severe AATD (weak); the 2026 bands above govern
 
 > [!pitfall] AAT is an acute-phase reactant — check it when CRP is normal
 > Serum levels can read normal under physiologic stress, and some patients with chronic liver disease carry a persistent slight C-reactive protein (CRP) elevation. **Measure the level in the absence of systemic inflammation**, and remember a **PiMZ patient may have a normal AAT level** — that one needs a genotype ([[aga-aasld-easl-2026-aatd-liver-disease]]).
@@ -176,6 +177,9 @@ Stage every PiZZ patient non-invasively — **blood-based and imaging-based**, w
 - **Early consideration for [[liver-transplantation|liver transplantation]] is warranted in decompensated AATD-LD**; transplantation is the **only curative option**
 - **Any patient with decompensation** — ascites, variceal bleeding, or hepatic encephalopathy — **should be evaluated promptly** to allow timely listing and optimize pretransplant care
 - **Early referral to a center with expertise in both transplant hepatology and AATD-LD is strongly recommended**; post-transplant complication risk may be higher than in other etiologies, and transplantation is challenging with concurrent pulmonary disease
+- **Donor livers** ([[easl-2024-genetic-cholestatic-liver-diseases|EASL 2024]]; the 2026 guidance does not address donors):
+  - **PiZZ livers should not be used as donor organs** (strong)
+  - **Living donation from PiMZ donors** only when other suitable organs are lacking **and** the donor has no signs of liver injury (weak); outcome data are mixed — use restrictively in **obese** and **paediatric** recipients
 
 ### Drug Therapy
 
@@ -196,15 +200,17 @@ Stage every PiZZ patient non-invasively — **blood-based and imaging-based**, w
 
 - Phase 2 studies of **fazirsiran** showed promise
 - Trial focus: PiZZ with **F2–F4** fibrosis for phase 3; patients with cirrhosis may be excluded depending on therapeutic class
+- **Children with AATD liver disease:** data are insufficient to advise for or against [[ursodeoxycholic-acid|ursodeoxycholic acid (UDCA)]]; if used, monitor liver tests ([[easl-2024-genetic-cholestatic-liver-diseases|EASL 2024]])
 
 ---
 
 ## See Also
 
-[[abnormal-liver-chemistries]], [[cirrhosis]], [[portal-hypertension]], [[hepatocellular-carcinoma]], [[liver-transplantation]], [[hepatic-encephalopathy]], [[noninvasive-liver-disease-assessment]], [[nafld-masld]], [[alcohol-associated-liver-disease]], [[chronic-hepatitis-b]], [[hepatitis-c]], [[obesity]]
+[[abnormal-liver-chemistries]], [[cirrhosis]], [[portal-hypertension]], [[hepatocellular-carcinoma]], [[liver-transplantation]], [[hepatic-encephalopathy]], [[noninvasive-liver-disease-assessment]], [[nafld-masld]], [[alcohol-associated-liver-disease]], [[chronic-hepatitis-b]], [[hepatitis-c]], [[obesity]], [[progressive-familial-intrahepatic-cholestasis]]
 
 ---
 
 ## Sources
 
 1. [[aga-aasld-easl-2026-aatd-liver-disease|Multi-Society Expert Panel Consensus Guidance Regarding Clinical Assessment and Clinical Trial Endpoints in Adults With Alpha-1 Antitrypsin Deficiency–Associated Liver Disease (2026)]]
+2. [[easl-2024-genetic-cholestatic-liver-diseases|EASL Clinical Practice Guidelines on Genetic Cholestatic Liver Diseases (2024)]]

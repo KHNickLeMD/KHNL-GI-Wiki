@@ -3,8 +3,8 @@ title: "Intrahepatic Cholestasis of Pregnancy"
 category: disease-script
 tags: [pregnancy, intrahepatic-cholestasis, icp, ihcp, bile-acids, pruritus, udca, liver, hpb, stillbirth]
 created: 2026-07-26
-updated: 2026-11-16
-sources: [aga-2024-pregnancy-gi-liver, aasld-2021-reproductive-liver, acg-2016-liver-disease-pregnancy]
+updated: 2026-11-28
+sources: [aga-2024-pregnancy-gi-liver, aasld-2021-reproductive-liver, acg-2016-liver-disease-pregnancy, easl-2024-genetic-cholestatic-liver-diseases]
 quality_reviewed: 2026-11-16
 ---
 
@@ -79,7 +79,7 @@ Total serum bile acids stratify **fetal**, not maternal, risk — intrauterine f
 | **HCV testing** | Recommended in **every** woman with ICP if not already done — HCV infection is a maternal risk factor for ICP ([[aasld-2021-reproductive-liver]]) |
 | **Prothrombin time (PT)** | Screens for the vitamin K deficiency that drives postpartum haemorrhage and fetal intracranial haemorrhage; monitor more often on cholestyramine ([[aasld-2021-reproductive-liver]]). Fat malabsorption in ICP can cause fat-soluble vitamin deficiency requiring supplementation ([[acg-2016-liver-disease-pregnancy]]) |
 | **Ultrasound** | Normal in ICP; to exclude [[choledocholithiasis\|cholelithiasis]] and [[biliary-stricture\|biliary obstruction]] — see [[#Establishing the Diagnosis]] for how strongly each guideline advises it |
-| **Genetic testing (*ABCB11*, *ABCB4*, *ATP8B1*)** | Consider in **severe ICP (total bile acids >100 μmol/L)**, **recurrent** ICP, or **early-onset** ICP — carriers may instead have benign recurrent or progressive familial intrahepatic cholestasis, and face risk of progressive liver disease, gallstones, and cholangitis ([[aasld-2021-reproductive-liver]]) |
+| **Genetic testing (*ABCB11*, *ABCB4*, *ATP8B1*)** | Consider in **severe ICP (total bile acids >100 μmol/L)**, **recurrent** ICP, or **early-onset** ICP — carriers may instead have benign recurrent or [[progressive-familial-intrahepatic-cholestasis\|progressive familial intrahepatic cholestasis]], and face risk of progressive liver disease, gallstones, and cholangitis ([[aasld-2021-reproductive-liver]]) |
 
 ## Therapeutics
 
@@ -131,12 +131,13 @@ Delivery is advised based on **total serum bile acid levels**, as printed by [[a
 - **Recheck liver tests and bile acids postpartum to confirm resolution.** ([[aasld-2021-reproductive-liver]])
 - Persistent symptoms, liver test abnormalities, or bile-acid elevation — including pruritus persisting **>6 weeks postpartum** — warrant evaluation for underlying chronic liver disease, including cholestasis-associated genetic variants. See [[abnormal-liver-chemistries]]. ([[aga-2024-pregnancy-gi-liver]]; [[aasld-2021-reproductive-liver]])
 - ICP may raise the later risk of **gallstones and biliary fibrosis/cirrhosis** — possibly because chronic liver disease was misdiagnosed as ICP, or because of an underlying transporter variant. ([[aasld-2021-reproductive-liver]])
+- **Known *ABCB4* variant** (European guidance; no US interval given): visit with labs **~6–8 weeks after delivery**; liver tests normalised → second visit after **2–3 years**; not normalised + **class 4/5 *ABCB4* variant** → lifelong UDCA can be considered (retrospective data). Full carrier follow-up: [[progressive-familial-intrahepatic-cholestasis#MDR3 Deficiency]]. ([[easl-2024-genetic-cholestatic-liver-diseases|EASL 2024]])
 
 ---
 
 ## See Also
 
-[[ursodeoxycholic-acid]], [[liver-disease-in-pregnancy]], [[acute-fatty-liver-of-pregnancy]], [[nausea-and-vomiting-of-pregnancy]], [[choledocholithiasis]], [[chronic-hepatitis-b]], [[hepatitis-c]], [[hepatitis-c-in-pregnancy]], [[primary-biliary-cholangitis]], [[drug-induced-liver-injury]], [[abnormal-liver-chemistries]], [[biliary-stricture]]
+[[ursodeoxycholic-acid]], [[liver-disease-in-pregnancy]], [[acute-fatty-liver-of-pregnancy]], [[nausea-and-vomiting-of-pregnancy]], [[choledocholithiasis]], [[chronic-hepatitis-b]], [[hepatitis-c]], [[hepatitis-c-in-pregnancy]], [[primary-biliary-cholangitis]], [[drug-induced-liver-injury]], [[abnormal-liver-chemistries]], [[biliary-stricture]], [[progressive-familial-intrahepatic-cholestasis]]
 
 ---
 
@@ -145,3 +146,4 @@ Delivery is advised based on **total serum bile acid levels**, as printed by [[a
 1. [[aga-2024-pregnancy-gi-liver|AGA Clinical Practice Update on Pregnancy-Related Gastrointestinal and Liver Disease: Expert Review]]
 2. [[aasld-2021-reproductive-liver|AASLD Practice Guidance: Reproductive Health and Liver Disease (2021)]]
 3. [[acg-2016-liver-disease-pregnancy|ACG Clinical Guideline: Liver Disease and Pregnancy (2016)]]
+4. [[easl-2024-genetic-cholestatic-liver-diseases|EASL Clinical Practice Guidelines on Genetic Cholestatic Liver Diseases (2024)]]
