@@ -3,7 +3,8 @@ title: "AGA Clinical Practice Update on the Epidemiology, Evaluation, and Manage
 category: source
 tags: [exocrine-pancreatic-insufficiency, epi, pert, fecal-elastase, chronic-pancreatitis, malabsorption, steatorrhea]
 created: 2026-07-18
-updated: 2026-11-02
+updated: 2026-11-28
+verified: 2026-11-28
 sources: []
 raw: "GI Guidelines/AGA/AGA 2023 CPU Exocrine Pancreatic Insufficiency.pdf"
 ---
@@ -30,8 +31,8 @@ The update frames EPI as a syndrome to be **suspected** in high-risk conditions 
 
 **Whom to suspect, and what EPI looks like (BPA 1–3)**
 
-1. EPI should be **suspected** in patients with high-risk clinical conditions: chronic pancreatitis (CP), relapsing acute pancreatitis (AP), pancreatic ductal adenocarcinoma, cystic fibrosis, and previous pancreatic surgery.
-2. EPI should be **considered** in patients with moderate-risk clinical conditions: duodenal diseases, including celiac and Crohn's disease; previous intestinal surgery; longstanding diabetes mellitus; and hypersecretory states (e.g., Zollinger–Ellison syndrome).
+1. EPI should be **suspected** in patients with high-risk clinical conditions, such as chronic pancreatitis (CP), relapsing acute pancreatitis (AP), pancreatic ductal adenocarcinoma, cystic fibrosis, and previous pancreatic surgery.
+2. EPI should be **considered** in patients with moderate-risk clinical conditions, such as duodenal diseases, including celiac and Crohn's disease; previous intestinal surgery; longstanding diabetes mellitus; and hypersecretory states (e.g., Zollinger–Ellison syndrome).
 3. Clinical features of EPI include steatorrhea with or without diarrhea, weight loss, bloating, excessive flatulence, fat-soluble vitamin deficiencies, and protein-calorie malnutrition.
 
 **How to diagnose (BPA 4–9)**
@@ -58,12 +59,12 @@ The BPA statement gives only the floor dose. The figure and the body text give t
 
 | Dosing parameter | Value | Where stated |
 |---|---|---|
-| Reasonable initial dose (range) | **40,000–50,000 USP units of lipase per meal**, one-half that amount with snacks | Body text, BPA 11 section |
+| Reasonable initial dose (range) | **40,000–50,000 USP units of lipase per meal**, one-half that amount with snacks | Body text, BPA 12 section |
 | Weight-based starting dose | **500 units lipase/kg/meal** and **250 units lipase/kg/snack** (≈40,000 and 20,000 units for an 80-kg patient) | **Figure 1A — "for adults"** |
 | Same weight-based figures | **500 / 250 units lipase/kg** per meal / snack | **Body text — "for children and adults with advanced CP, as in cystic fibrosis"** |
 | Titration | **Up** as needed to reduce steatorrhea or GI symptoms of maldigestion; up for larger or higher-fat meals, **down** for smaller or low-fat meals | Figure 1A + body text |
 | **Maximal dose** | **2,500 units lipase/kg/meal**, or **10,000 units lipase/kg/day** | **Figure 1A only** (not restated in the text) |
-| **Maximum dose for cystic fibrosis** | **<10,000 units lipase/kg body weight/day**, or **<4,000 units per gram of dietary fat per day** | **Body text, BPA 11 section** |
+| **Maximum dose for cystic fibrosis** | **<10,000 units lipase/kg body weight/day**, or **<4,000 units per gram of dietary fat per day** | **Body text, BPA 12 section** |
 | Dose seldom required above | **120,000 USP units of lipase per meal** | Body text |
 
 - The two **10,000 units/kg/day** figures are the **same daily ceiling** stated twice — once generally in Figure 1A, once for cystic fibrosis in the text (which adds the per-gram-of-fat limit). The text attaches **no** maximum to "advanced CP" specifically.
@@ -89,13 +90,13 @@ The BPA statement gives only the floor dose. The figure and the body text give t
 - **Quantitative fecal fat protocol:** known-fat diet for **5 days**, with stool collected over the **final 3 days**. Burdensome, difficult to implement, rarely performed outside research.
 - Qualitative stool fat measures, including **Sudan stain, are nonspecific for EPI**; useful when clinical features are inconclusive or when assessing an inadequate clinical response to PERT.
 - **Serum pancreatic enzyme levels** (e.g. trypsin) are unaffected by PERT but **unreliable if there is ongoing pancreatic inflammation**.
-- Direct pancreatic function tests (secretin stimulation with duodenal aspiration over 30–60 min) are the most accurate but invasive, and are used mainly to diagnose **early-stage CP** rather than EPI.
+- Direct pancreatic function tests (pancreatic stimulation with aspiration of pancreatic secretions over 30–60 min) are the most accurate but invasive, and are used mainly to diagnose **early-stage CP** rather than EPI.
 - Secretin-enhanced magnetic resonance cholangiopancreatography (MRCP) defines ductal anatomy well but **correlates poorly with EPI**.
 
 ### Monitoring detail beyond BPA 13–15
 
 - **Screen for vitamin and mineral deficiencies at diagnosis and annually:** vitamins **A, D, E, K, B12, folate, magnesium, selenium, zinc, and iron**.
-- In stable CP, also assess annually: **prealbumin and retinol-binding protein** (malnutrition markers), **thiamine**, and **hemoglobin A1c** (diabetes screening).
+- In stable CP, also assess annually: **prealbumin and retinol-binding protein** (malnutrition markers) and **thiamine**; regular diabetes screening with **hemoglobin A1c** (Figure 1B lists an annual endocrine check).
 - Anthropometrics: height, weight, **handgrip strength**, muscle mass (CT or other techniques), BMI. Other muscle assessments: **psoas muscle size at L3**, timed up-and-go test.
 - **DXA:** baseline, then repeat **every 1–2 years**. Osteopenia/osteoporosis → calcium and vitamin D intake, weight-bearing exercise, avoidance of alcohol and smoking.
 - **Vitamin D and K deficiency is associated with osteopathy and fracture in CP; treatment reduces fracture rates.**
@@ -130,7 +131,7 @@ The BPA statement gives only the floor dose. The figure and the body text give t
 - **Table 3 misprints two lipase strengths** — Creon "6,00" and Pancreaze "37,00", each one digit short of a plausible value. The update gives no product labels, so the correct strengths cannot be established from this source.
 - **FE-1 thresholds are not internally consistent.** BPA 4 gives <100 µg/g as good evidence and 100–200 µg/g as indeterminate, while the text calls **<200 µg/g abnormal** and cites <50 µg/g as most reliable for severe EPI. The indeterminate band requires clinical correlation.
 - **Diet advice differs from [[acg-2020-chronic-pancreatitis]]**, which advises small frequent meals *without fat restriction*; this update advises a **low-moderate fat diet**. Both agree on avoiding very-low-fat diets. AGA 2023 is the newer tier-1 statement.
-- No head-to-head data support switching PERT brands for inadequate response; no non-porcine product is available.
+- Products are equipotent at similar lipase doses — generally no reason to switch brands based on response; no non-porcine product is available.
 
 ---
 

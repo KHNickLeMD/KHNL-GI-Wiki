@@ -3,7 +3,7 @@ title: "Liver Disease in Pregnancy"
 category: diagnostic-schema
 tags: [pregnancy, liver-disease, ihcp, intrahepatic-cholestasis, aflp, acute-fatty-liver, hellp, hyperemesis-gravidarum, preeclampsia, eclampsia, hepatitis-b, hepatitis-c, hpb, liver]
 created: 2026-05-19
-updated: 2026-11-25
+updated: 2026-11-28
 sources: [aga-2024-pregnancy-gi-liver, acg-2016-liver-disease-pregnancy, aasld-2021-reproductive-liver, easl-2025-autoimmune-hepatitis, idsa-2024-ciai-imaging-cholecystitis-cholangitis, idsa-2024-ciai-risk-imaging-microbiology]
 ---
 
@@ -149,7 +149,7 @@ flowchart TD
 - **Ultrasound first** — no ionizing radiation, no known fetal risk; limited Doppler of the hepatic vessels allowed, minimize exposure time ([[aasld-2021-reproductive-liver]]; [[acg-2016-liver-disease-pregnancy]] Rec 2 — strong, low). 95% sensitive for gallstones (ACG)
 - **[[mri-mrcp|Magnetic resonance imaging (MRI)/MRCP]] without gadolinium is preferred over computed tomography (CT)**, in all trimesters; **gadolinium is contraindicated** (crosses the placenta, excreted into amniotic fluid) ([[aasld-2021-reproductive-liver]])
   - Older: ACG 2016 Rec 3 allowed MRI without gadolinium in the **second and third trimester** only (conditional, low)
-- **CT** — noncontrast abdominal CT generally safe; keep cumulative fetal dose as low as possible and **<50 mGy**; iodinated contrast only if essential ([[aasld-2021-reproductive-liver]]). ACG 2016 Rec 4: judicious use, minimized protocols (2–5 rads) (conditional, very low); anomaly risk not increased <5 rad
+- **CT** — noncontrast abdominal CT generally safe; keep cumulative fetal dose as low as possible and **<50 mGy**; iodinated contrast only if essential ([[aasld-2021-reproductive-liver]]). [[acg-2016-liver-disease-pregnancy|ACG 2016]] Rec 4: judicious use, minimized protocols (2–5 rads) (conditional, very low); anomaly risk not increased <5 rad
 
 | Modality | Fetal dose (mGy) | Maternal dose (mSv) |
 |---|---|---|
@@ -176,7 +176,7 @@ flowchart TD
 | Question | Test |
 |---|---|
 | Biliary cause? | Abdominal ultrasound; noncontrast MRCP if stone suspected but not seen |
-| ICP? | Total serum bile acids (>10 μmol/L); repeat if normal; HCV test if not done ([[aasld-2021-reproductive-liver]]) |
+| ICP? | Total serum bile acids (>10 μmol/L); repeat if normal ([[aasld-2021-reproductive-liver]]) |
 | Disease unique to pregnancy? | The gestational-age panel in the flowchart, read against the two tables above; abdominal imaging in suspected HELLP or AFLP ([[aasld-2021-reproductive-liver]]) |
 | Acute hepatitis? | HAV IgM, HBsAg + hepatitis B core IgM, HEV IgM, HSV polymerase chain reaction (PCR) ([[acg-2016-liver-disease-pregnancy]] Rec 20 — strong, very low) |
 | Chronic HBV? | HBV DNA + liver biochemistries ([[aga-2024-pregnancy-gi-liver]] Best Practice Advice [BPA] 12) |
@@ -188,11 +188,10 @@ flowchart TD
 
 - **Encephalopathy** → high suspicion for AFLP ([[aasld-2021-reproductive-liver]]) — [[#Acute Fatty Liver of Pregnancy (AFLP)]]
 - **Hemolysis + thrombocytopenia + raised liver enzymes** → HELLP — [[#HELLP Syndrome]]
-- **Abdominal or shoulder pain, or hypotension, in HELLP/preeclampsia** → image now for hepatic hemorrhage, infarction or rupture ([[aasld-2021-reproductive-liver]]); ACG 2016 adds AST/ALT >1,000 U/L as a trigger for cross-sectional imaging
+- **Abdominal or shoulder pain, or hypotension, in HELLP** → image now: hepatic hemorrhage, rupture or infarction in up to 45% ([[aasld-2021-reproductive-liver]]); ACG 2016 adds ALT or AST >1,000 U/L as a trigger for cross-sectional imaging
 - **Hepatic rupture or ALF** in HELLP or AFLP → transfer to a transplant center ([[aasld-2021-reproductive-liver]])
-- **Fever + anicteric severe hepatitis** (± upper respiratory symptoms; mucocutaneous lesions in <50%) → suspect HSV → empiric acyclovir ([[acg-2016-liver-disease-pregnancy]] Rec 21)
+- **Fever + anicteric severe hepatitis** → suspect HSV, start acyclovir — [[#Viral Hepatitis in Pregnancy]]
 - **Total bile acids ≥100 μmol/L in ICP** → highest risk of intrauterine fetal demise ([[aga-2024-pregnancy-gi-liver]])
-- **Cirrhosis or portal hypertension** → multidisciplinary care in a tertiary center ([[aga-2024-pregnancy-gi-liver]] BPA 3); variceal screening ([[#Chronic Liver Disease in Pregnancy]])
 
 ---
 
@@ -210,7 +209,7 @@ flowchart TD
 
 *Full disease script, incl. bile-acid-stratified delivery timing: [[intrahepatic-cholestasis-of-pregnancy]].*
 
-- **Diagnosis:** pruritus in the 2nd or 3rd trimester + total bile acids >10 μmol/L, no other cause of pruritus; AST/ALT rise frequent, not required ([[aasld-2021-reproductive-liver]]; [[aga-2024-pregnancy-gi-liver]] BPA 10). Test for HCV if not done
+- **Diagnosis:** pruritus + total bile acids >10 μmol/L ([[aga-2024-pregnancy-gi-liver]] BPA 10; AASLD criteria in [[#Diseases Unique to Pregnancy|the table above]]); test for HCV if not done ([[aasld-2021-reproductive-liver]])
 - **[[ursodeoxycholic-acid|Ursodeoxycholic acid (UDCA)]] 10–15 mg/kg/day** (total daily dose) ([[aga-2024-pregnancy-gi-liver]] BPA 10; [[acg-2016-liver-disease-pregnancy]] Rec 13 — strong, moderate)
 - **Delivery:** AGA 2024 relays Society for Maternal-Fetal Medicine timing — **total bile acids ≥100 μmol/L → 36 weeks** (or at diagnosis if later); lower bands on the disease page. Supersedes ACG 2016 Rec 12 (37 weeks for all)
 - Vitamin K if PT prolonged ([[aasld-2021-reproductive-liver]]); pruritus persisting **>6 weeks postpartum** → evaluate for chronic liver disease ([[aga-2024-pregnancy-gi-liver]])
@@ -220,19 +219,17 @@ flowchart TD
 - **Liver involvement makes it severe preeclampsia** ([[acg-2016-liver-disease-pregnancy]] Rec 14); epigastric/right upper quadrant pain from hepatomegaly stretching Glisson's capsule; risk of subcapsular hematoma and hepatic rupture
 - Liver-test abnormality tracks **maternal, not fetal**, risk; normal enzymes do not exclude disease (ACG 2016)
 - **Delivery** ([[aasld-2021-reproductive-liver]]):
-  - Without severe features → **37 weeks**; with severe features → **34 weeks**; eclampsia → as soon as possible after maternal stabilization, regardless of gestational age
-  - Guidance statement: deliver by 37 weeks, monitoring for eclampsia and HELLP
+  - Without severe features → **37 weeks** (guidance statement: by 37 weeks, monitoring for eclampsia and HELLP); with severe features → **34 weeks**; eclampsia → as soon as possible after maternal stabilization, regardless of gestational age
   - Older: ACG 2016 Rec 14 — severe preeclampsia **after 36 weeks** → prompt delivery (strong, very low); its text advises an expectant approach **until after 34 weeks**
 - **Prevention:** aspirin **81 mg/day from weeks 12–16 until delivery** for those with risk factors — prior preeclampsia, multiple gestation, diabetes, hypertension, chronic kidney disease, autoimmune disease ([[aga-2024-pregnancy-gi-liver]] BPA 11)
 
 ### HELLP Syndrome
 
 - Complicates up to 20% of severe preeclampsia/eclampsia ([[acg-2016-liver-disease-pregnancy]]); hypertension in 85% ([[aasld-2021-reproductive-liver]])
-- **Imaging if abdominal pain, shoulder pain or hypotension** — hepatic hemorrhage, rupture or infarction in up to 45% ([[aasld-2021-reproductive-liver]])
+- Imaging triggers and transplant-center transfer: [[#Red Flags / Alarm Features]]
 - **Delivery:** expeditious, after maternal stabilization ([[aasld-2021-reproductive-liver]]); [[acg-2016-liver-disease-pregnancy|ACG 2016]] Rec 15 — prompt delivery, especially after 34 weeks (strong, very low)
 - **Platelets:** transfuse to **40,000–50,000 cells/μL before delivery**, especially if cesarean likely ([[acg-2016-liver-disease-pregnancy]] Rec 16 — conditional, very low); >40,000 cells/μL before invasive procedures
 - Glucocorticoids <34 weeks speed fetal lung maturity; dexamethasone raises platelet count without changing maternal morbidity/mortality or perinatal death (Cochrane review cited by ACG 2016)
-- **Hepatic rupture or ALF → transfer to a transplant center** ([[aasld-2021-reproductive-liver]])
 - **Hepatic hematoma/rupture:** supportive care for most contained hematomas; surgery for enlarging hematoma or rupture with hemodynamic instability; percutaneous hepatic artery embolization in stable patients; [[liver-transplantation|liver transplantation]] for continued decompensation ([[acg-2016-liver-disease-pregnancy]]). AASLD 2021: coagulation support, antibiotics, transfusion; angiography with embolization or surgery if these fail
 
 ### Acute Fatty Liver of Pregnancy (AFLP)
@@ -240,9 +237,9 @@ flowchart TD
 *Full disease script, incl. the Swansea criteria table: [[acute-fatty-liver-of-pregnancy]].*
 
 - Third trimester (median 36 weeks at identification); risk factors twin pregnancy, low body mass index ([[acg-2016-liver-disease-pregnancy]]); primiparity, male fetus ([[aasld-2021-reproductive-liver]])
-- **Diagnosis is clinical**; Swansea criteria ≥6 of 14 without another cause; limited in separating AFLP from ALF of other cause ([[aga-2024-pregnancy-gi-liver]]); liver biopsy rarely required ([[aasld-2021-reproductive-liver]])
+- **Swansea criteria:** ≥6 of 14 without another cause ([[acg-2016-liver-disease-pregnancy]] Table 4; [[aasld-2021-reproductive-liver]]); limited in separating AFLP from ALF of other cause ([[aga-2024-pregnancy-gi-liver]]); liver biopsy rarely required ([[aasld-2021-reproductive-liver]])
 - **Expeditious delivery after maternal stabilization — expectant management is not appropriate** ([[acg-2016-liver-disease-pregnancy]] Rec 17 — strong, very low; [[aasld-2021-reproductive-liver]])
-- Image to exclude hepatic hemorrhage, infarct or rupture; **rupture or ALF → transplant center** ([[aasld-2021-reproductive-liver]])
+- Abdominal imaging to exclude hepatic hemorrhage, infarct or rupture ([[aasld-2021-reproductive-liver]]); transplant-center transfer: [[#Red Flags / Alarm Features]]. AGA 2024: transplant evaluation on progression to ALF, especially suspected AFLP not improving after delivery
 - **Long-chain 3-hydroxyacyl-CoA dehydrogenase (LCHAD):** molecular testing of every mother and child ([[acg-2016-liver-disease-pregnancy]] Rec 18 — conditional, moderate); monitor offspring for hypoketotic hypoglycemia and fatty liver (ACG Rec 19 — conditional, very low); screen newborns at birth, genetic counseling for affected families ([[aasld-2021-reproductive-liver]])
 
 ---
@@ -251,42 +248,64 @@ flowchart TD
 
 | Virus | Pregnancy-specific decisions | Detail |
 |---|---|---|
-| HAV | Test HAV IgM in acute hepatitis (Rec 20); CDC (relayed by ACG 2016): HAV immunoglobulin for the neonate if maternal infection is within 2 weeks of delivery | [[hepatitis-a]] |
+| HAV | Test HAV IgM in acute hepatitis (Rec 20); Centers for Disease Control and Prevention (CDC), relayed by ACG 2016: HAV immunoglobulin for the neonate if maternal infection is within 2 weeks of delivery | [[hepatitis-a]] |
 | HEV | Test HEV IgM in acute hepatitis (Rec 20) — anticipate progression to ALF and need for transplant evaluation; otherwise supportive | [[hepatitis-e]] |
 | HSV | Rare, mortality up to 74%; clues fever, upper respiratory symptoms, anicteric severe hepatitis; mucocutaneous lesions in <50%. HSV PCR, and **start acyclovir as soon as suspected** (Rec 21 — strong, very low); stop if PCR negative | — |
-| HBV | Hepatitis B immunoglobulin + vaccine series for every infant of an infected mother (Rec 22 — strong, low). **HBV DNA >200,000 IU/mL → tenofovir in the third trimester** (Rec 23 — strong, low; [[aga-2024-pregnancy-gi-liver]] BPA 12). No elective cesarean (Rec 24); breastfeeding allowed (Rec 25); monitor for postpartum flare (AGA 2024) | [[chronic-hepatitis-b]] |
-| HCV | **Screen every pregnancy** (Centers for Disease Control and Prevention [CDC], relayed by [[aga-2024-pregnancy-gi-liver]]) — replaces risk-based screening (ACG 2016 Rec 26). Minimize invasive fetal procedures (Rec 27); no elective cesarean (Rec 28); breastfeeding allowed (Rec 29). Treatment: ACG 2016 Rec 30 — none in pregnancy; AASLD 2021 — insufficient safety data to recommend direct-acting antivirals (DAAs) for reducing transmission; AGA 2024 relays IDSA/AASLD that DAAs may be considered case by case | [[hepatitis-c-in-pregnancy]] |
+| HBV | **HBV DNA >200,000 IU/mL → tenofovir disoproxil fumarate from the third trimester** ([[aga-2024-pregnancy-gi-liver]] BPA 12; [[acg-2016-liver-disease-pregnancy|ACG]] Rec 23 — strong, low); AASLD 2021: quantify HBV DNA in the 2nd trimester, start at weeks 28–32. Infant immunoprophylaxis, delivery mode, breastfeeding, postpartum flares on the owner page | [[chronic-hepatitis-b]] |
+| HCV | **Screen every pregnancy** (CDC, relayed by [[aga-2024-pregnancy-gi-liver]]; [[aasld-2021-reproductive-liver]]) — replaces risk-based screening (ACG 2016 Rec 26). Transmission prevention, breastfeeding and direct-acting antiviral stance on the owner page | [[hepatitis-c-in-pregnancy]] |
 
 *Viral hepatitis in pregnancy — decisions that change because the patient is pregnant*
-*Source: built from ACG 2016 Recs 20–30, AGA 2024 BPA 12 and text, and AASLD 2021 (Rec numbers are ACG 2016)*
+*Source: built from ACG 2016 Recs 20, 21, 23 and 26 and text, AGA 2024 BPA 12 and text, and AASLD 2021 (Rec numbers are ACG 2016)*
 *[[acg-2016-liver-disease-pregnancy|ACG 2016]] · [[aga-2024-pregnancy-gi-liver|AGA 2024]] · [[aasld-2021-reproductive-liver|AASLD 2021]]*
-*HAV/HBV/HCV/HEV = hepatitis A/B/C/E virus · HSV = herpes simplex virus · IgM = immunoglobulin M · CDC = Centers for Disease Control and Prevention · ALF = acute liver failure · PCR = polymerase chain reaction · BPA = Best Practice Advice · DAA = direct-acting antiviral · IDSA = Infectious Diseases Society of America*
+*HAV/HBV/HCV/HEV = hepatitis A/B/C/E virus · HSV = herpes simplex virus · IgM = immunoglobulin M · CDC = Centers for Disease Control and Prevention · ALF = acute liver failure · PCR = polymerase chain reaction · BPA = Best Practice Advice*
 
 ---
 
 ## Chronic Liver Disease in Pregnancy
 
-- **Immunosuppression for chronic liver disease or after transplant: continue at the lowest effective dose; no [[mycophenolate-mofetil|mycophenolate mofetil (MMF)]] in pregnancy** ([[aga-2024-pregnancy-gi-liver]] BPA 13); its text: stop MMF at least 6–12 weeks before conception planning begins. [[easl-2025-autoimmune-hepatitis|EASL 2025]] asks ≥3 months for AIH (non-US; the US advice stands)
+- **Immunosuppression for chronic liver disease or after transplant: continue at the lowest effective dose; no [[mycophenolate-mofetil|mycophenolate mofetil (MMF)]] in pregnancy** ([[aga-2024-pregnancy-gi-liver]] BPA 13); its text: stop MMF at least 6–12 weeks before conception planning begins. [[easl-2025-autoimmune-hepatitis|European Association for the Study of the Liver (EASL) 2025]] asks ≥3 months for AIH (non-US; the US advice stands)
 - Complex disease (advanced cirrhosis, transplant) → multidisciplinary birth planning, preferably in a tertiary center ([[aga-2024-pregnancy-gi-liver]] BPA 3)
+- **Cirrhosis — preconception counseling on decompensation risk**, especially after prior decompensation or with Model for End-Stage Liver Disease (MELD) ≥10 (preconception MELD ≥10: 83% sensitivity and specificity for decompensation in pregnancy) ([[aasld-2021-reproductive-liver]])
 
 | Condition | Pregnancy-specific decisions | Detail |
 |---|---|---|
-| AIH | **Continue corticosteroids and/or [[thiopurines\|azathioprine]]** (ACG Rec 31 — strong, very low). Flares up to 30% (AGA 2024); EASL 2025: 13% in pregnancy, 41% postpartum (median 11 weeks) → keep monitoring after delivery. Higher risk of gestational diabetes, hypertensive complications, prematurity, small for gestational age, low birth weight (EASL meta-analysis, odds ratios 2.20–3.04); no rise in neonatal death, stillbirth or malformations | [[autoimmune-hepatitis#AIH in Pregnancy]] |
-| PBC | **Continue UDCA** (ACG Rec 32 — strong, very low) | [[primary-biliary-cholangitis#Pregnancy]] |
-| WD | **Continue penicillamine, trientine or zinc, reducing the dose if possible** (ACG Rec 33 — strong, very low); stopping risks decompensation and placental/fetal copper deposition. ACG 2016 relays WD practice guidelines: cut penicillamine/trientine 25–50% to aid wound healing in case cesarean is needed | [[wilson-disease]] |
-| Cirrhosis / portal hypertension | **Variceal screening:** before pregnancy; else [[upper-endoscopy\|upper endoscopy]] early in the 2nd trimester if not done within 1 year before conception or with ongoing injury/decompensation (AASLD 2021; AGA 2024 BPA 6; ACG Rec 34 — strong, low). **Small varices** → consider nonselective beta-blocker (NSBB); **medium/large** → band ligation or NSBB, propranolol preferred (AASLD 2021; ACG Rec 35 — conditional, very low). **Acute bleed** → octreotide or somatostatin, proton pump inhibitor, cephalosporin, endoscopy; **avoid terlipressin**. Mode of delivery by obstetric indications only (AASLD 2021). Up to 30% bleed from varices, 50–78% with known varices; maternal mortality 20–50% per bleed (ACG 2016) | [[portal-hypertension]], [[variceal-upper-gi-bleeding]] |
+| AIH | **Continue corticosteroids and/or [[thiopurines\|azathioprine]]** (ACG Rec 31 — strong, very low); AASLD 2021: thiopurines, prednisone and budesonide safe or low risk in pregnancy and lactation; suggests delaying conception until stable for ≥1 year. Flares up to 30% (AGA 2024); highest risk postpartum, typically within 3 months, 13–55% (median 27%) → liver tests each trimester, then every 2–4 weeks for 6 months postpartum (AASLD 2021). Higher rates of preterm birth, small for gestational age and fetal loss (AASLD 2021) | [[autoimmune-hepatitis#AIH in Pregnancy]] |
+| PBC | **Continue UDCA** (ACG Rec 32 — strong, very low). AASLD 2021: total bile acids in the 1st trimester may help exclude ICP if pruritus appears later; no obeticholic acid or fibrates (no safety data); correct vitamin K deficiency, monitor PT | [[primary-biliary-cholangitis#Pregnancy]] |
+| WD | **Continue penicillamine, trientine or zinc, reducing the dose if possible** (ACG Rec 33 — strong, very low); stopping risks decompensation and placental/fetal copper deposition (ACG 2016). AASLD 2021: chelator dose reductions in the 2nd and 3rd trimesters, no dose change for zinc; monitor copper balance; back to prepregnancy doses after delivery | [[wilson-disease]] (dose amounts) |
+| Cirrhosis / portal hypertension | **Variceal screening and primary prophylaxis:** flowchart below (AASLD 2021; AGA 2024 BPA 6; ACG Rec 34 — strong, low; ACG Rec 35, large varices → beta-blockers and/or band ligation — conditional, very low). Propranolol is the preferred nonselective beta-blocker (NSBB). **Acute bleed** → octreotide or somatostatin, proton pump inhibitor, cephalosporin, endoscopy; **avoid terlipressin**. Mode of delivery by obstetric indications only (AASLD 2021) | [[portal-hypertension]], [[variceal-upper-gi-bleeding]] |
 | Liver transplant | **Continue all immunosuppression except mycophenolic acid** (ACG Rec 36 — strong, moderate); most experts wait ≥1 year (some 2) before pregnancy; acute rejection and graft loss higher if pregnancy within 6 months; everolimus/sirolimus may impair cesarean wound healing (ACG 2016) | [[liver-transplantation]] |
 
 *Pre-existing liver disease in pregnancy — decisions that change because the patient is pregnant*
-*Source: built from ACG 2016 Recs 31–36 and text, AGA 2024 BPA 3, 6, 13, AASLD 2021 guidance statements, and EASL 2025 (Rec numbers are ACG 2016)*
-*[[acg-2016-liver-disease-pregnancy|ACG 2016]] · [[aga-2024-pregnancy-gi-liver|AGA 2024]] · [[aasld-2021-reproductive-liver|AASLD 2021]] · [[easl-2025-autoimmune-hepatitis|EASL 2025 AIH]]*
-*AIH = autoimmune hepatitis · PBC = primary biliary cholangitis · UDCA = ursodeoxycholic acid · WD = Wilson disease · NSBB = nonselective beta-blocker · BPA = Best Practice Advice · EASL = European Association for the Study of the Liver*
+*Source: built from ACG 2016 Recs 31–36 and text, AGA 2024 BPA 6, and AASLD 2021 guidance statements and text (Rec numbers are ACG 2016)*
+*[[acg-2016-liver-disease-pregnancy|ACG 2016]] · [[aga-2024-pregnancy-gi-liver|AGA 2024]] · [[aasld-2021-reproductive-liver|AASLD 2021]]*
+*AIH = autoimmune hepatitis · PBC = primary biliary cholangitis · UDCA = ursodeoxycholic acid · ICP = intrahepatic cholestasis of pregnancy · PT = prothrombin time · WD = Wilson disease · NSBB = nonselective beta-blocker · BPA = Best Practice Advice*
+
+- **Variceal screening:** [[upper-endoscopy|esophagogastroduodenoscopy (EGD)]] before pregnancy, for all with cirrhosis; else early in the 2nd trimester. Screened before conception → EGD in pregnancy only for ongoing liver injury or new decompensation ([[aasld-2021-reproductive-liver]])
+
+```mermaid
+flowchart TD
+    A(["Cirrhosis in pregnancy"]) --> B["Variceal screening within<br/>1 year before conception?"]
+    B -- "Yes: no varices" --> N(["No treatment indicated"])
+    B -- "Yes: small varices ≤5 mm" --> S(["Consider NSBB"])
+    B -- "Yes: medium or large varices >5 mm" --> M(["NSBB or EVL until obliteration<br/>(EVL preferred if red wale signs<br/>or cherry red spots)"])
+    B -- "No" --> E["EGD in the 2nd trimester"]
+    E -- "Small varices" --> S
+    E -- "Medium or large varices" --> M
+    class A start
+    class B,E test
+    class S,M act
+    class N stop
+```
+*Variceal screening and primary prophylaxis in pregnancy with cirrhosis*
+*Source: redrawn from AASLD 2021 Figure 5*
+*[[aasld-2021-reproductive-liver|AASLD 2021 Reproductive Health and Liver Disease]]*
+*EGD = esophagogastroduodenoscopy · NSBB = nonselective beta-blocker · EVL = esophageal variceal ligation*
 
 ---
 
 ## See Also
 
-[[intrahepatic-cholestasis-of-pregnancy]], [[acute-fatty-liver-of-pregnancy]], [[nausea-and-vomiting-of-pregnancy]], [[abnormal-liver-chemistries]], [[acute-cholangitis]], [[acute-liver-failure]], [[hepatitis-a]], [[hepatitis-e]], [[chronic-hepatitis-b]], [[hepatitis-c-in-pregnancy]], [[autoimmune-hepatitis]], [[primary-biliary-cholangitis]], [[primary-sclerosing-cholangitis]], [[wilson-disease]], [[drug-induced-liver-injury]], [[nafld-masld]], [[cirrhosis]], [[portal-hypertension]], [[variceal-upper-gi-bleeding]], [[liver-transplantation]], [[liver-biopsy]], [[mri-mrcp]], [[ercp]], [[endoscopy-sedation]], [[choledocholithiasis]], [[acute-cholecystitis]], [[hepatocellular-adenoma]], [[hepatic-hemangioma]], [[focal-nodular-hyperplasia]], [[hepatic-encephalopathy]], [[acute-pancreatitis]], [[mycophenolate-mofetil]], [[thiopurines]], [[ursodeoxycholic-acid]]
+[[intrahepatic-cholestasis-of-pregnancy]], [[acute-fatty-liver-of-pregnancy]], [[nausea-and-vomiting-of-pregnancy]], [[abnormal-liver-chemistries]], [[acute-cholangitis]], [[acute-liver-failure]], [[hepatitis-a]], [[hepatitis-e]], [[chronic-hepatitis-b]], [[hepatitis-c-in-pregnancy]], [[autoimmune-hepatitis]], [[primary-biliary-cholangitis]], [[primary-sclerosing-cholangitis]], [[wilson-disease]], [[drug-induced-liver-injury]], [[nafld-masld]], [[cirrhosis]], [[portal-hypertension]], [[variceal-upper-gi-bleeding]], [[upper-endoscopy]], [[liver-transplantation]], [[liver-biopsy]], [[mri-mrcp]], [[ercp]], [[endoscopy-sedation]], [[choledocholithiasis]], [[acute-cholecystitis]], [[hepatocellular-adenoma]], [[hepatic-hemangioma]], [[focal-nodular-hyperplasia]], [[hepatic-encephalopathy]], [[acute-pancreatitis]], [[mycophenolate-mofetil]], [[thiopurines]], [[ursodeoxycholic-acid]]
 
 ---
 

@@ -52,7 +52,7 @@ sources: [acg-2020-ibs, aga-2019-lab-evaluation-functional-diarrhea-ibs-d, acg-2
 *Workup: see [[chronic-diarrhea]].*
 
 - [[irritable-bowel-syndrome|IBS-D]] — the dominant overlap; BAM is present in a subset of IBS-D patients and IBS-D is also the label most such patients already carry. [[acg-2020-ibs]]
-- [[exocrine-pancreatic-insufficiency|Exocrine pancreatic insufficiency (EPI)]] — bile acid diarrhea is named among the mimics that overlap EPI and **blunt the response to pancreatic enzyme replacement therapy (PERT)**, so it should be considered when PERT fails. [[aga-2023-epi]]
+- [[exocrine-pancreatic-insufficiency|Exocrine pancreatic insufficiency (EPI)]] — bile acid diarrhea is named among the disorders that overlap EPI, most often considered when a patient does not respond to **pancreatic enzyme replacement therapy (PERT)**. [[aga-2023-epi]]
 - Microscopic colitis — grouped with bile acid diarrhea among the common adult diarrhea causes to look for in a patient with high ostomy output. [[aga-2023-ostomies]]
 - [[small-intestinal-bacterial-overgrowth|small intestinal bacterial overgrowth (SIBO)]], [[celiac-disease|celiac disease]], [[giardiasis|Giardia]] and the rest of the watery-diarrhea differential — see the schema.
 

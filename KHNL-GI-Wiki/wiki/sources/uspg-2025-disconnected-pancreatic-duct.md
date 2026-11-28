@@ -3,7 +3,8 @@ title: "Management of the Disconnected Pancreatic Duct in Pancreatic Necrosis (U
 category: source
 tags: [pancreas, acute-pancreatitis, necrotizing-pancreatitis, disconnected-pancreatic-duct, dpds, walled-off-necrosis, lams, ercp, eus, consensus]
 created: 2026-08-27
-updated: 2026-08-27
+updated: 2026-11-28
+verified: 2026-11-28
 sources: []
 raw: "GI Guidelines/USPG/USPG 2025 Disconnected Panc Duct in Panc Necrosis.pdf"
 ---
@@ -20,7 +21,7 @@ raw: "GI Guidelines/USPG/USPG 2025 Disconnected Panc Duct in Panc Necrosis.pdf"
 
 ## Summary
 
-The U.S. Pancreatic Disease Study Group (USPG) — formed in 2022, multi-institutional, with overseas consultants — convened to resolve seven contested questions about the **disconnected pancreatic duct (DPD)** in the setting of endoscopic treatment for necrotizing pancreatitis. The group's stated problem is that prior reviews, consensus statements, and societal recommendations **lack consensus on definition, diagnosis, and endoscopic management**, which makes cohort studies non-comparable. The document's first and most consequential output is therefore a **standard set of definitions** — separating *ductal disruption/leak* from *DPD* from *DPD syndrome (DPDS)* — explicitly so that future comparative studies can be pooled.
+The U.S. Pancreatic Disease Study Group (USPG) — formed in 2022, multi-institutional, with overseas consultants — convened to resolve seven contested questions (the text says seven but carries eight unnumbered question headings; the Q1–Q8 numbering below is the wiki's) about the **disconnected pancreatic duct (DPD)** in the setting of endoscopic treatment for necrotizing pancreatitis. The group's stated problem is that prior reviews, consensus statements, and societal recommendations **lack consensus on definition, diagnosis, and endoscopic management**, which makes cohort studies non-comparable. The document's first and most consequential output is therefore a **standard set of definitions** — separating *ductal disruption/leak* from *DPD* from *DPD syndrome (DPDS)* — explicitly so that future comparative studies can be pooled.
 
 The clinical stakes are set by two facts. First, roughly 20% of the ~300,000 annual U.S. acute pancreatitis hospitalizations develop pancreatic or peripancreatic necrosis, and large cohorts identify **necrotizing pancreatitis and DPD as the two significant risk factors for poor clinical outcomes**. Second, DPD is not a rare footnote: reported prevalence in severe necrotizing pancreatitis ranges **28%–74%**, and rises with the extent of necrosis. Long-term, these patients develop recurrent fluid collections, recurrent pancreatitis, chronic pancreatitis, high rates of endocrine insufficiency, persistent pancreatic fistulas, and need for pancreatic surgery.
 
@@ -104,7 +105,8 @@ The group's proposed standard definitions (adoption stated as "essential for fut
 
 - **Whom to suspect:** any patient with a **large area (>30%) of pancreatic necrosis along the course of the MPD**, or pancreatic trauma.
 - **If MRCP clearly delineates DPD, the diagnosis is secure enough that appropriate interventions can be undertaken** (ERCP not required to confirm).
-- **Secretin does not exacerbate the disease** (initial safety concern not borne out); its incremental benefit over MRCP alone in the acute phase requires further study given cost, reduced availability, and safety considerations.
+- **MRCP before transmural stent removal** may be associated with fewer recurrent fluid collections if double-pigtail plastic stents are placed when DPD is identified.
+- **Data suggest secretin does not exacerbate the disease** (initial safety concern); its incremental benefit over MRCP alone in the acute phase requires further study given cost, reduced availability, and safety considerations.
 - Specificity has rarely been reported across comparison studies — sensitivity dominates the literature.
 
 ### Q6 — Should pancreatic duct stents be placed in patients with DPD?
@@ -162,14 +164,14 @@ The group's proposed standard definitions (adoption stated as "essential for fut
 - **[[acute-pancreatitis]]** — necrotizing pancreatitis complications: DPD prevalence by extent of necrosis, the >30%-necrosis-along-the-MPD suspicion trigger, and the endoscopic-vs-surgical outcome comparison.
 - **[[endoscopic-ultrasound]]** / **[[ercp]]** — EUS 100% sensitivity (single study); ERCP as gold standard but unsafe early without established drainage.
 - **[[pancreatic-cysts]] / pancreatic fluid collection management** — LAMS removal followed by double-pigtail stent placement.
-- **[[exocrine-pancreatic-insufficiency]]** — endocrine and exocrine consequences of the excluded segment.
+- **[[exocrine-pancreatic-insufficiency]]** — endocrine insufficiency (and, after tail resection, unspecified insufficiency) from the excluded segment.
 
 ---
 
 ## Contradictions / Open Questions
 
-- **No conflict identified with [[acg-2024-acute-pancreatitis]] or [[aga-2020-cpu-pancreatic-necrosis]]** — this document addresses a question those guidelines do not cover in operative detail (what to do about the disconnected duct specifically), rather than restating their necrosectomy timing or nutrition positions.
-- **Transpapillary PD stenting is the live disagreement in the field, and this source takes a side:** it cites data both for (Ni et al. — lower recurrence and shorter stay when transpapillary stenting is added to transmural drainage) and against (Amin et al. meta-analysis — "no advantage to transpapillary pancreatic duct stenting"), and resolves it by restricting the recommendation: routine PD stenting is **not** recommended in **DPD**, while leaving the disruption/leak case open. Wiki pages must preserve that distinction — a page that says "stent the duct in pancreatic necrosis" without saying *which* ductal lesion is wrong.
+- **Conflict with [[aga-2020-cpu-pancreatic-necrosis]] BPA 14:** AGA 2020 advises definitive distal pancreatectomy for the disconnected left pancreatic remnant in reasonable operative candidates and finds insufficient evidence for long-term transenteric endoscopic stenting; USPG 2025 supports double plastic stents after LAMS removal (Q7) and says the role of surgery has become more limited, with most later complications managed without surgery (Q8). No conflict identified with [[acg-2024-acute-pancreatitis]].
+- **Transpapillary PD stenting is the live disagreement in the field, and this source takes a side:** it cites data both for (Ni et al. — lower recurrence and shorter stay when transpapillary stenting is added to transmural drainage) and against (Amin et al. meta-analysis — "no advantage to transpapillary pancreatic duct stenting"), and resolves it by restricting the recommendation: routine PD stenting is **not** recommended in **DPD**, explicitly "in contrast to" disruption/leak — so the ductal lesion (DPD vs disruption/leak) determines whether stenting applies.
 - **Prevalence range 28%–74% is unresolved by design** — the authors attribute it to non-standard definitions and state that determining true incidence requires a sensitive technique applied at multiple time points. Do not assert a single prevalence figure.
 - **Specificity is largely unreported** across the diagnostic-modality literature; the 100% specificity figure comes from one systematic review of MRCP ± secretin. The 100% EUS sensitivity rests on a **single** prospective study of 31 patients and is explicitly conditional ("if confirmed").
 - **Optimal stent parameters unknown** — number beyond "at least 2," size, length, and whether/when to remove are all explicitly stated as unanswered. Any wiki page giving a specific stent size or removal interval would be going beyond this source.

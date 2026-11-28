@@ -3,7 +3,8 @@ title: "AGA 2021: Diagnosis and Management of Atrophic Gastritis"
 category: source
 tags: [atrophic-gastritis, gastric-premalignant-conditions, h-pylori, correa-cascade, gastric-cancer, autoimmune-gastritis, pernicious-anemia, neuroendocrine-tumors]
 created: 2026-05-15
-updated: 2026-10-04
+updated: 2026-11-28
+verified: 2026-11-28
 sources: []
 raw: "GI Guidelines/AGA/AGA 2021 Diagnosis and Management of Atrophic Gastritis.pdf"
 ---
@@ -149,7 +150,7 @@ All 12 BPA statements, numbered as in the document. No grades (the CPU states no
 - **Small type 1 NETs:** AGA 2021 — resect all <1 cm endoscopically; >1–2 cm consider EUS. AGA 2025 BPA 13 (newer) — *may consider* resecting <1 cm, *should* endoscopically resect 1–2 cm; >2 cm cross-sectional imaging + surgical referral. AGA 2025 governs.
 - **Gastric adenocarcinoma risk in AIG/PA:** AGA 2021 cites ~7-fold (meta-analysis) / 2–4-fold higher gastric cancer risk in PA. ACG 2025 notes that without H. pylori, adenocarcinoma risk in AIG appears similar to the general population (older studies did not control for H. pylori). ACG 2025 is newer.
 - **Endoscopy at PA diagnosis:** AGA 2021 BPA 9 — endoscopy if no recent one (no time frame); [[asge-2015-gastric-premalignant|ASGE 2015]] — within 6 months; ACG 2025 — consider at new PA diagnosis, especially women ≥50.
-- **AIG surveillance:** no interval in AGA 2021 or ACG 2025 (individualized); ESGE 2019 and the Italian society suggest 3–5 years.
+- **AIG surveillance:** no interval in AGA 2021 or ACG 2025 (individualized); ESGE 2019 suggests 3–5 years for AIG; the Italian society 3–5 years for AG in general, especially with PA.
 - Serum pepsinogens unavailable in the US; ACG 2025 recommends against noninvasive biomarkers for screening/surveillance in the US.
 
 ## See Also

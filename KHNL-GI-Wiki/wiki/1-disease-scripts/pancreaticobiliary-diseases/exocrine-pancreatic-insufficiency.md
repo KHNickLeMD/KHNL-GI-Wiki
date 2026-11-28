@@ -3,7 +3,9 @@ title: "Exocrine Pancreatic Insufficiency (EPI)"
 category: disease-script
 tags: [exocrine-pancreatic-insufficiency, epi, pert, fecal-elastase, malabsorption, steatorrhea, pancreas, hpb]
 created: 2026-07-18
-updated: 2026-11-27
+updated: 2026-11-28
+quality_reviewed: 2026-11-28
+verified: 2026-11-28
 sources: [aga-2023-epi, lenti-2025-ueg-malabsorption-part-1, lenti-2025-ueg-malabsorption-part-2]
 ---
 
@@ -28,8 +30,8 @@ Failure of the pancreas to deliver a threshold level of digestive enzymes to the
 
 **Whom to test** — exocrine pancreatic insufficiency (EPI) is a clinical suspicion confirmed by a pancreatic function test; imaging cannot diagnose it.
 
-- **Suspect (high-risk conditions, best practice advice [BPA] 1):** [[chronic-pancreatitis|chronic pancreatitis (CP)]], relapsing [[acute-pancreatitis|acute pancreatitis (AP)]], [[pancreatic-cancer|pancreatic ductal adenocarcinoma (PDAC)]], cystic fibrosis, previous pancreatic surgery.
-- **Consider (moderate-risk conditions, BPA 2):** duodenal diseases — [[celiac-disease|celiac]] and [[crohns-disease|Crohn's disease]]; previous intestinal surgery; longstanding diabetes mellitus; hypersecretory states (e.g., [[peptic-ulcer-disease|Zollinger–Ellison syndrome]]).
+- **Suspect (high-risk conditions, best practice advice [BPA] 1), such as:** [[chronic-pancreatitis|chronic pancreatitis (CP)]], relapsing [[acute-pancreatitis|acute pancreatitis (AP)]], [[pancreatic-cancer|pancreatic ductal adenocarcinoma (PDAC)]], cystic fibrosis, previous pancreatic surgery.
+- **Consider (moderate-risk conditions, BPA 2), such as:** duodenal diseases — [[celiac-disease|celiac]] and [[crohns-disease|Crohn's disease]]; previous intestinal surgery; longstanding diabetes mellitus; hypersecretory states (e.g., [[peptic-ulcer-disease|Zollinger–Ellison syndrome]]).
 - **Also screen (European consensus, Part 2 Statement 2.1.3):** patients with **gastrointestinal symptoms and** metabolic syndrome, human immunodeficiency virus (HIV) infection or alcohol abuse — in addition to diabetes and primary pancreatic disorders ([[lenti-2025-ueg-malabsorption-part-2]]).
 - **Clinical features (BPA 3):** steatorrhea ± diarrhea, weight loss, [[abdominal-bloating-and-distention|bloating]], excessive flatulence, fat-soluble vitamin (A, D, E, K) deficiencies, protein-calorie malnutrition. In [[chronic-pancreatitis|CP]], symptoms build gradually and may be mild until late stage.
 
@@ -56,22 +58,31 @@ Failure of the pancreas to deliver a threshold level of digestive enzymes to the
 
 | Tier | Conditions | Action |
 |---|---|---|
-| **Expected and definite** | severe [[chronic-pancreatitis\|CP]], cystic fibrosis, pancreatic head malignancy, total pancreatectomy | **No further testing — initiate PERT** |
-| **Possible** | mild-to-moderate CP, severe [[acute-pancreatitis\|AP]], pancreatic malignancy of body/tail, bariatric surgery | Test with FE-1 |
-| **Less likely / overlapping** | [[celiac-disease\|celiac disease]], [[inflammatory-bowel-disease\|inflammatory bowel disease (IBD)]], diabetes mellitus | Test, and weigh the alternative diagnosis |
+| **Expected and definite** | severe [[chronic-pancreatitis\|CP]], cystic fibrosis, pancreatic head malignancy, total pancreatectomy | **No further testing needed — initiate PERT** |
+| **Possible** | mild-to-moderate CP, severe [[acute-pancreatitis\|AP]], pancreatic malignancy of body/tail, bariatric gastrointestinal surgery | Proceed to pancreatic function testing (next step of the algorithm) |
+| **Less likely and overlapping** | [[celiac-disease\|celiac disease]], [[inflammatory-bowel-disease\|inflammatory bowel disease (IBD)]], diabetes mellitus | Proceed to pancreatic function testing (next step of the algorithm) |
 
 **Approach to suspected EPI — overall algorithm** ([[aga-2023-epi]]):
 
 ```mermaid
 flowchart TD
-    A["Suspected symptoms of EPI<br/>Late: steatorrhea, loose watery stools, undigested food<br/>Under-recognized: diarrhea, abdominal distention,<br/>abdominal pain, flatulence, unexplained weight loss"] --> B["History (medical + surgical), biomarkers,<br/>diet and lifestyle, nutrition assessment<br/>Weight and body mass index (BMI) · muscle mass and strength ·<br/>bone density · diabetes and thyroid disease · inflammatory indices"]
-    B --> C["Recognize malnutrition, maldigestion and<br/>malabsorption of nutrients"]
-    C --> D["Review the EPI differential diagnosis<br/>(tier table above)"]
-    D --> E["Indirect pancreatic function test<br/>FE-1 — most frequently used<br/>Direct testing — invasive, limited centers"]
-    E --> F["If positive, initiate PERT<br/>500 units lipase/kg/meal; 250 units/kg/snack<br/>Titrate up to control steatorrhea<br/>Max 2,500 units/kg/meal or 10,000 units/kg/day"]
-    F --> G["Dietary management, micronutrient and vitamin<br/>supplementation, follow-up assessments"]
-    G --> H["No improvement → re-evaluate the diagnosis and<br/>optimize PERT dose and administration"]
+    A(["Suspected symptoms of EPI<br/>Late: steatorrhea, loose watery stools, undigested food in stools<br/>Under-recognized: diarrhea, abdominal distention, abdominal pain,<br/>increased flatulence, unexplained weight loss"]) --> B["Medical and surgical history, biomarkers,<br/>diet and lifestyle, nutrition assessment<br/>(weight and body mass index (BMI), muscle mass and strength,<br/>bone density scan, diabetes and thyroid diseases, inflammatory indices)"]
+    B --> C["Recognize malnutrition, maldigestion<br/>and malabsorption of nutrients"]
+    C --> D["Review the EPI differential diagnosis<br/>(tiers in the table above)"]
+    D -- "Expected and definite" --> F
+    D -- "Possible or less likely and overlapping" --> E["Indirect pancreatic function test:<br/>FE-1, most frequently used<br/>Direct test: more invasive, limited centers"]
+    E -- "Positive" --> F(["Initiate PERT<br/>Adults: 500 units lipase/kg/meal, 250 units/kg/snack<br/>Titrate up for steatorrhea or gastrointestinal symptoms<br/>Max 2,500 units/kg/meal or 10,000 units/kg/day"])
+    F --> G(["Dietary management, micronutrient and<br/>vitamin supplementation, follow-up assessments"])
+    G -- "No improvement" --> H(["Re-evaluate and optimize PERT<br/>dosing and administration"])
+    class A start
+    class B,C,D,E test
+    class F,G act
+    class H stop
 ```
+*Approach to suspected EPI*
+*Source: redrawn from Figure 1A of the AGA 2023 Clinical Practice Update*
+*[[aga-2023-epi|AGA 2023 Clinical Practice Update on Exocrine Pancreatic Insufficiency]]*
+*EPI = exocrine pancreatic insufficiency · BMI = body mass index · FE-1 = fecal elastase-1 · PERT = pancreatic enzyme replacement therapy*
 
 ### Severity Assessment
 
@@ -93,23 +104,18 @@ flowchart TD
 
 | Type | Pathomechanism | Example conditions |
 |------|----------------|--------------------|
-| **Loss of pancreatic parenchyma** | ↓ enzyme synthesis/secretion, ↓ bicarbonate | [[chronic-pancreatitis\|CP]], [[pancreatic-cancer\|pancreatic cancer]], cystic fibrosis, pancreatic resection |
-| **Ductal obstruction** | ↓ enzyme delivery | ampullary tumors, ductal stenosis, pancreatic cancer |
-| **↓ endogenous stimulation** | reduced cholecystokinin (CCK)-mediated secretion; enteropathy | [[crohns-disease\|Crohn's]], [[celiac-disease\|celiac]], duodenal resection, [[gastroenteropancreatic-neuroendocrine-tumors\|somatostatinoma]] |
-| **Intraluminal inactivation / asynchrony** | enzymes destroyed or mistimed vs. meal | hypersecretory states ([[peptic-ulcer-disease\|gastrinoma]]), dumping syndrome, gastric/short-gut surgery |
+| **Loss of pancreatic parenchyma** | ↓ enzyme synthesis and secretion; ↓ bicarbonate delivery | [[chronic-pancreatitis\|CP]], [[pancreatic-cancer\|pancreatic cancer]], cystic fibrosis, pancreatic resection |
+| **Other — pancreatic duct obstruction** | ↓ enzyme delivery; ↓ bicarbonate delivery | ampullary tumors, ductal stenosis, pancreatic cancer |
+| **Other — ↓ endogenous stimulation** | ↓ cholecystokinin (CCK)-mediated secretion; ↓ enterokinase (pro-enzyme not converted to active enzyme) | duodenal resection, enteropathies ([[crohns-disease\|Crohn's]], [[celiac-disease\|celiac]]), [[gastroenteropancreatic-neuroendocrine-tumors\|somatostatinomas]] |
+| **Other — ↓ enzyme activity in the small bowel** | enzymes poorly mixed, mistimed vs. the meal, or inactivated | inadequate mixing with bile (dumping syndrome); postcibal asynchrony (short gut syndrome, gastric resection); intraluminal inactivation (hypersecretory states, [[peptic-ulcer-disease\|gastrinoma]]); surgical reconstructions |
 
 ## Differential Diagnosis
 
 *Workup: see [[chronic-diarrhea]] (fatty-diarrhea arm).*
 
-Conditions that mimic EPI or blunt the response to enzyme therapy (consider when PERT fails):
-- [[celiac-disease]]
-- [[small-intestinal-bacterial-overgrowth|small intestinal bacterial overgrowth (SIBO)]]
-- longstanding diabetes mellitus
-- [[crohns-disease]]
-- disaccharidase deficiencies
-- [[bile-acid-diarrhea]]
-- [[giardiasis]]
+Disorders whose symptoms overlap with EPI — often present in the same patient; most often considered when a patient with EPI does not respond to PERT:
+- **Common:** [[celiac-disease]], [[small-intestinal-bacterial-overgrowth|small intestinal bacterial overgrowth (SIBO)]], longstanding diabetes mellitus, IBD such as [[crohns-disease|Crohn's disease]]
+- **Less common:** disaccharidase deficiencies, [[bile-acid-diarrhea]], infections such as [[giardiasis]]
 
 ## Diagnostics
 
@@ -119,8 +125,8 @@ Conditions that mimic EPI or blunt the response to enzyme therapy (consider when
 | Fecal fat (quantitative) | Rarely needed | Must be done **on a high-fat diet** (BPA 6): known-fat diet **5 days**, stool collected over the **final 3 days**. **Steatorrhea = coefficient of fat absorption <93%** (>7% of ingested fat in stool). Burdensome; impractical for routine use. |
 | Qualitative stool fat (Sudan stain) | Adjunct only | **Nonspecific for EPI.** Use when clinical features are inconclusive or to assess an inadequate response to PERT. |
 | Serum pancreatic enzymes (e.g. trypsin) | Alternative indirect test | **Not affected by PERT**, but **unreliable during ongoing pancreatic inflammation**. |
-| Cross-sectional imaging (computed tomography [CT]/[[mri-mrcp\|magnetic resonance imaging (MRI)]]/[[endoscopic-ultrasound\|endoscopic ultrasound (EUS)]]) | **Cannot diagnose EPI** | Used to diagnose underlying benign/malignant pancreatic disease. |
-| Direct pancreatic function tests | Confirmatory (specialized) | Most accurate but invasive; mainly for early-stage CP. Not widely available in the US. |
+| Cross-sectional imaging (computed tomography [CT]/[[mri-mrcp\|magnetic resonance imaging (MRI)]]/[[endoscopic-ultrasound\|endoscopic ultrasound (EUS)]]) | **Cannot diagnose EPI** | Used to diagnose underlying benign/malignant pancreatic disease. End-stage calcific pancreatitis or significant atrophy correlates with EPI; more moderate changes do not. Secretin-enhanced magnetic resonance cholangiopancreatography (MRCP) defines ductal anatomy but correlates poorly with EPI. |
+| Direct pancreatic function tests | Confirmatory (specialized) | Most accurate but invasive; pancreas stimulated and secretions aspirated for 30–60 minutes (endoscopic methods, specialized centers). Used mainly for early-stage CP rather than EPI. Not widely available in the US. |
 | Breath tests | Promising | Not widely available in the US ([[aga-2023-epi]]). **¹³C-mixed triglyceride breath test** — the European consensus suggests it, when available, for fat malabsorption and allows it to detect EPI with suspected steatorrhea (4.2.5): **sensitivity 90%–100% for moderate to severe EPI, specificity 80%–90% in adults**; repeated before and after starting PERT it can **monitor treatment efficacy** ([[lenti-2025-ueg-malabsorption-part-1\|European consensus 2025]]). |
 | Cystic fibrosis testing | Young patients with EPI and suspected cystic fibrosis | **Cystic fibrosis transmembrane conductance regulator (CFTR) gene study and sweat chloride testing** (4.2.6); per cystic fibrosis guidelines, **sweat chloride test first**, other tests if equivocal. Cystic fibrosis is the most important differential in **children with EPI** ([[lenti-2025-ueg-malabsorption-part-1\|European consensus 2025]]). |
 | Fat-soluble vitamins (A, D, E, K) | Nutritional assessment | Establish deficiency and baseline. |
@@ -138,7 +144,7 @@ Conditions that mimic EPI or blunt the response to enzyme therapy (consider when
 
 **Administration and choice of product**
 - **Timing:** take **during** the meal (not before/after) to maximize mixing and digestion — PERT treats the meal, not the pancreas.
-- **Acid suppression:** the non–enteric-coated preparation (Viokace) requires co-treatment with an acid-reducing agent — **histamine-2 (H2) receptor antagonist or [[proton-pump-inhibitors|proton pump inhibitor (PPI)]]** — to prevent acid denaturing of lipase. **Not required with enteric-coated preparations**, though many of those patients are on one anyway for other reasons, including to improve PERT efficacy.
+- **Acid suppression:** the non–enteric-coated preparation (Viokace) requires co-treatment with an acid-reducing agent — **histamine-2 (H2) receptor antagonist or [[proton-pump-inhibitors|proton pump inhibitor (PPI)]]** — to prevent acid denaturing of lipase. **Not required with enteric-coated preparations**, though most of those patients are on one anyway for other reasons, including to improve PERT efficacy.
 - **Brand choice:** products are equipotent at similar lipase doses — **generally no reason to switch brands based on response**; switching is usually driven by the pharmaceutical benefit plan and out-of-pocket cost. **Do not use over-the-counter pancreatic enzyme products** — classified as dietary supplements only, with dosing and efficacy neither standardized nor regulated, so utility and safety are unknown.
 - **Duration:** generally **lifelong**; dosage adjustment and even reduction can be considered in patients who are doing well and have acceptable nutritional parameters.
 - **Adverse effects:** nausea, abdominal cramping, bloating, diarrhea, constipation. Rare — **fibrosing colonopathy**, allergic reaction to porcine proteins, hyperuricosuria. No nonporcine product is currently available.
@@ -161,15 +167,16 @@ Conditions that mimic EPI or blunt the response to enzyme therapy (consider when
 **Monitoring**
 - **Response markers (BPA 14):** ↓ steatorrhea and associated GI symptoms; gain of weight, muscle mass, and muscle function; improvement in fat-soluble vitamin levels. Also track stool frequency and visible steatorrhea.
 - **Baseline (BPA 15):** BMI, a quality-of-life measure, fat-soluble vitamin levels, and a **dual-energy x-ray absorptiometry (DXA) scan — repeat every 1–2 years** (metabolic bone disease is common in CP). The update's figure and its closing bone-health summary instead say **every 2 years**.
-- **Screen at diagnosis and annually:** vitamins **A, D, E, K, B12**, **folate, magnesium, selenium, zinc, iron**. In stable CP also measure **prealbumin and retinol-binding protein, thiamine**, and **hemoglobin A1c** (diabetes screening). Reassess pancreatic disease state and treatment effectiveness **at least annually**; baseline nutritional measures generally repeat annually.
+- **Screen at diagnosis, then annually based on clinical status:** vitamins **A, D, E, K, B12**, **folate, magnesium, selenium, zinc, iron**.
+- **Stable CP:** annual fat-soluble vitamins and malnutrition markers (**prealbumin, retinol-binding protein**), B12, folate, **thiamine**, selenium, zinc, magnesium; **regular** diabetes screening with **hemoglobin A1c**. Reassess pancreatic disease state and treatment effectiveness **at least annually**; baseline nutritional measures generally repeat annually.
 - **Anthropometrics / muscle:** height, weight, **handgrip strength**, muscle mass (computed tomography or other techniques), BMI; other muscle assessments may be considered — psoas muscle size at L3, or a timed up-and-go test. Patients with EPI of any etiology may be obese and still sarcopenic.
 - Osteopenia/osteoporosis on DXA → calcium and vitamin D intake, regular weight-bearing exercise, avoidance of alcohol and smoking. **Deficiencies of vitamins D and K are associated with osteopathy and fracture in CP, and treatment reduces bone fracture rates.**
-- **Referrals:** certified dietitian at diagnosis for nutritional assessment; endocrinologist if prediabetes or diabetes.
+- **Referrals:** certified dietitian (if available) at diagnosis for nutritional assessment; endocrinologist if prediabetes or diabetes.
 - Untreated EPI → fat malabsorption, malnutrition, sarcopenia, osteoporosis/fracture, reduced quality of life, higher surgical complication and mortality rates.
 - **Cost is a real barrier** — prescription PERT can be very expensive, especially at higher doses; without drug coverage it may be hard to obtain even with manufacturer patient-assistance programs.
 
 > [!pitfall] Re-check dose and administration before calling PERT a failure
-> No improvement on PERT → re-evaluate the diagnosis and optimize dosing and administration: confirm an adequate dose, taken correctly **during** meals, assess the need for an H2 receptor antagonist or PPI, and reconsider the overlapping diagnoses above ([[aga-2023-epi]]).
+> No improvement on PERT → re-evaluate and optimize dosing and administration: confirm an adequate dose, taken correctly **during** meals, assess the need for an H2 receptor antagonist or PPI, and reconsider the overlapping diagnoses above ([[aga-2023-epi]]).
 
 ---
 

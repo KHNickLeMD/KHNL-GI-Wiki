@@ -3,35 +3,33 @@ title: "Ascites"
 category: diagnostic-schema
 tags: [ascites, cirrhosis, saag, paracentesis, diuretics, tips]
 created: 2026-05-15
-updated: 2026-10-17
+updated: 2026-11-28
 sources: [aasld-2021-ascites-sbp-hrs, aga-2025-ascites-cirrhosis, aga-2024-vasoactive-albumin-cirrhosis, baveno-viii-2026-portal-hypertension, baveno-vii-2022-portal-hypertension]
 ---
 
 ## Contents
 - [[#Definition / Scope]]
+  - [[#Grade and Treatment Response]]
   - [[#Refractory Ascites — Diagnostic Criteria]]
 - [[#Differential Diagnosis]]
-  - [[#Cirrhotic (portal hypertensive) causes — SAAG ≥1.1 g/dL]]
-  - [[#Non-cirrhotic (non-portal hypertensive) causes — SAAG <1.1 g/dL]]
-  - [[#SAAG Interpretation]]
 - [[#Diagnostic Algorithm]]
   - [[#Step 1: Initial Evaluation (all patients with new ascites)]]
   - [[#Step 2: Diagnostic Paracentesis]]
-  - [[#Step 3: SAAG Calculation]]
-  - [[#Step 4: Further Workup Guided by SAAG]]
+  - [[#Step 3: SAAG-Guided Workup]]
 - [[#Key Tests]]
 - [[#Red Flags / Alarm Features]]
 - [[#Management]]
+  - [[#Overview]]
   - [[#Dietary Sodium Restriction]]
   - [[#Diuretics (Grade 2 Ascites)]]
   - [[#Large-Volume Paracentesis (LVP) — Grade 3 and Refractory Ascites]]
   - [[#TIPS (Refractory Ascites)]]
-  - [[#When TIPS Is Not an Option (Baveno VIII)]]
+  - [[#When TIPS Is Not an Option]]
   - [[#Liver Transplantation]]
   - [[#Nonselective Beta-Blockers (NSBBs)]]
-  - [[#Hepatic Hydrothorax (AGA 2025)]]
-  - [[#Inpatient Volume Overload / Refractory Anasarca (AGA 2025)]]
-- [[#Hyponatremia in Cirrhotic Ascites]]
+  - [[#Hepatic Hydrothorax]]
+  - [[#Inpatient Volume Overload / Refractory Anasarca]]
+  - [[#Hyponatremia]]
 - [[#See Also]]
 - [[#Sources]]
 
@@ -39,76 +37,82 @@ sources: [aasld-2021-ascites-sbp-hrs, aga-2025-ascites-cirrhosis, aga-2024-vasoa
 
 ## Definition / Scope
 
-Ascites is the pathological accumulation of fluid in the peritoneal cavity. It is the most common first decompensation event in cirrhosis, occurring in 5–10% of patients with compensated cirrhosis per year and reducing 5-year survival from 80% to ~30%.
+- Pathological fluid in the peritoneal cavity; in [[cirrhosis|cirrhosis]], **commonly the first decompensating event** — 5%–10% of patients with compensated cirrhosis develop it per year; 5-year survival falls from 80% to 30% ([[aasld-2021-ascites-sbp-hrs]]).
+- Once ascites develops, annual mortality rises from <5% to 20% ([[aga-2025-ascites-cirrhosis]]).
 
-Ascites can be graded by volume and classified by treatment response:
+### Grade and Treatment Response
 
-| Grade | Clinical Finding | Treatment Category |
-|-------|-----------------|-------------------|
-| Grade 1 | Mild — detected only on ultrasound | No treatment indicated |
-| Grade 2 | Moderate — symmetric abdominal distension | Sodium restriction + diuretics |
-| Grade 3 | Large/gross — marked abdominal distension | Large-volume paracentesis (LVP) first-line |
+American Association for the Study of Liver Diseases (AASLD) 2021 Table 5 ([[aasld-2021-ascites-sbp-hrs]]):
 
-**Treatment response categories** (American Association for the Study of Liver Diseases [AASLD] 2021 Table 5):
+| Grade (amount) | Finding | First-line treatment |
+|---|---|---|
+| 1 — mild | Only detected by ultrasound | None — no evidence treatment improves outcomes |
+| 2 — moderate | Moderate symmetric distension of abdomen | Moderate sodium restriction + diuretics |
+| 3 — large/gross | Marked distension of abdomen | Large-volume paracentesis (LVP), then sodium restriction + diuretics |
 
-- **Responsive ascites:** fully mobilized or limited to grade 1 with diuretics ± moderate dietary sodium restriction
-- **Recurrent ascites:** recurs on ≥3 occasions within a 12-month period despite dietary sodium restriction and adequate diuretic dosage — may be a forerunner of refractory ascites
-- **Refractory ascites (RA):** cannot be mobilized, or early recurrence (i.e. after LVP) cannot be satisfactorily prevented by medical therapy; ~5–10% of all patients with [[cirrhosis|cirrhosis]] and ascites; 6-month survival ~50%
+| Response category | Definition |
+|---|---|
+| Responsive | Fully mobilized, or limited to grade 1, with diuretics ± moderate dietary sodium restriction |
+| Recurrent | Recurs on **≥3 occasions within 12 months** despite sodium restriction and adequate diuretic dosage — may be a forerunner of refractory ascites |
+| Refractory (RA) | Cannot be mobilized, or early recurrence (i.e., after LVP) cannot be satisfactorily prevented by medical therapy — ~5%–10% of patients with cirrhosis and ascites; 6-month survival ~50% |
 
 ### Refractory Ascites — Diagnostic Criteria
 
-**RA is defined as ascites that cannot be mobilized, or whose early recurrence after LVP cannot be satisfactorily prevented, despite dietary sodium restriction *and* diuretic therapy.** It then splits into two mechanisms — **diuretic-resistant** (no response to maximal diuretics) and **diuretic-intractable** (diuretic side effects preclude effective doses). The rows below are AASLD 2021 **Table 7's operative definitions of the terms used in that sentence**, not a checklist of co-requirements.
+```mermaid
+flowchart TD
+    A(["Grade 3 ascites while on diuretics"]) --> B["Diuretic response and complications"]
+    A --> C["Urinary Na measurement"]
+    A --> D["Dietary history for Na restriction"]
+    B -- "No response to maximum diuretic doses,<br/>or diuretic complications" --> R["Refractory ascites"]
+    C -- "Minimum urinary Na excretion" --> R
+    D -- "Compliant with Na restriction" --> R
+    R --> L(["LVP with albumin;<br/>monitor for PPCD"])
+    L --> F["Liver dysfunction?<br/>(e.g., MELD >18)"]
+    F -- "Yes" --> T(["Refer for LT"])
+    F -- "No" --> S(["Consider TIPS"])
+    S -.- T
+    class A start
+    class B,C,D,R,F test
+    class L,T,S act
+```
+*Refractory ascites: all three criteria must be met, then treatment*
+*Source: redrawn from AASLD 2021 Figure 3 (maximum diuretic doses typically furosemide 160 mg + spironolactone 400 mg)*
+*[[aasld-2021-ascites-sbp-hrs|AASLD 2021 Ascites, SBP and HRS Guidance]]*
+*Na = sodium · LVP = large-volume paracentesis · PPCD = post-paracentesis circulatory dysfunction · MELD = Model for End-Stage Liver Disease · LT = liver transplantation · TIPS = transjugular intrahepatic portosystemic shunt*
 
-⚠ *Do not read the table as "all of the following must be met." "Early recurrence of ascites" is an **alternative entry route** into the definition, not an additional co-requirement, and the diuretic-resistant vs diuretic-intractable split is an **either/or**.*
+Operative definitions (AASLD 2021 Table 7):
 
-| Criterion | Operative definition (AASLD 2021 Table 7) |
+| Criterion | Definition |
 |---|---|
-| Fails sodium restriction | 88 mmol (2,000 mg) sodium/day ᵃ |
-| Fails maximum diuretic doses | Spironolactone 400 mg/day **or** amiloride 30 mg/day, **plus** furosemide 160 mg/day — **both for at least 1 week** |
-| Lack of treatment response | Mean weight loss <0.8 kg over 4 days, **and** urinary sodium less than sodium intake |
-| Early recurrence of ascites | Reappearance of grade 2 or grade 3 ascites **within 4 weeks** of initial mobilization |
+| Fails sodium restriction | 88 mmol or 2,000 mg/day ᵃ |
+| Fails maximum diuretic doses | Spironolactone 400 mg/day **or** amiloride 30 mg/day, **and** furosemide 160 mg/day — **both for at least 1 week** |
+| Lack of treatment response | Mean weight loss **<0.8 kg over 4 days** **and** urinary sodium less than sodium intake |
+| Early recurrence | Reappearance of grade 2 or 3 ascites **within 4 weeks** of initial mobilization |
 
-ᵃ **88 mmol vs 90 mmol — both figures are in the same guideline** and are just different roundings of 2 g sodium: Table 7 writes the refractory-ascites criterion as *"88 mmol or 2,000 mg/day"*, while the grade-2 treatment guidance statement writes *"moderate sodium restriction (2 g or 90 mmol/day)."* Not a contradiction; prescribe 2 g/day.
+ᵃ Same 2 g as the grade-2 statement's "2 g or 90 mmol/day" — a rounding difference, not a different target.
 
-- **Diuretic-resistant RA:** ascites cannot be mobilized / early recurrence cannot be prevented **because of lack of response** to sodium restriction + maximal diuretics.
-- **Diuretic-intractable RA:** same, but **because of diuretic-induced complications** that preclude effective doses —
-  - renal impairment: increase in serum creatinine by **>100% to a value >2.0 mg/dL**
-  - hyponatremia: decrease of **>10 mmol/L** or an absolute value **<125 mmol/L**
-  - hypo- or hyperkalemia: K **<3 mmol/L** or **>6 mmol/L**
+- **Diuretic-resistant:** cannot be mobilized, or early recurrence cannot be prevented, **because of lack of response** to sodium restriction + maximal diuretics.
+- **Diuretic-intractable:** same, **because diuretic-induced complications** preclude effective doses:
+  - renal impairment — creatinine increase **>100% to a value >2.0 mg/dL**
+  - hyponatremia — decrease **>10 mmol/L** or absolute value **<125 mmol/L**
+  - hypo- or hyperkalemia — potassium **<3 mmol/L or >6 mmol/L**
   - [[hepatic-encephalopathy|hepatic encephalopathy]]
-
-**Related "refractory" definitions (American Gastroenterological Association [AGA] 2025 Table 1):**
-
-| Term | Definition |
-|---|---|
-| Refractory hepatic hydrothorax | Hepatic hydrothorax (HH) unresponsive to salt restriction and diuretic therapy, requiring therapeutic thoracentesis |
-| Refractory hyponatremia | Ongoing hyponatremia despite maximal medical therapy |
-| Refractory anasarca | Lack of improvement in volume status despite maximal diuretics **and** persistent low urine sodium — the usable number for "low" is in [[#Key Tests]]: **24-h urine sodium <80 mmol/day** = insufficient natriuresis ([[aga-2025-ascites-cirrhosis]] gives no cutoff of its own) |
+- American Gastroenterological Association (AGA) 2025 Table 1 uses the same definition and subtypes ([[aga-2025-ascites-cirrhosis]]).
 
 ---
 
 ## Differential Diagnosis
 
-### Cirrhotic (portal hypertensive) causes — SAAG ≥1.1 g/dL
+- Cirrhosis is the most common cause in the Western world (>85% of ascites — [[aga-2025-ascites-cirrhosis]]); also consider malignancy, heart failure, tuberculosis and pancreatic disease ([[aasld-2021-ascites-sbp-hrs]]).
+- Sorted by serum-ascites albumin gradient (SAAG) — AASLD 2021 Table 4:
 
-- [[cirrhosis|Cirrhosis]] (most common cause in Western world)
-- Massive liver metastases with portal involvement
-- Right heart failure / constrictive pericarditis (serum-ascites albumin gradient [SAAG] ≥1.1, but ascitic protein typically high >2.5 g/dL)
+| SAAG | Meaning | Potential causes |
+|---|---|---|
+| **≥1.1 g/dL** | Reflects [[portal-hypertension\|portal hypertension]] (accuracy ~97%) | Cirrhosis; massive liver metastasis; liver involvement in right heart failure |
+| **<1.1 g/dL** | Excludes portal hypertension | Peritoneal carcinomatosis; tuberculous peritonitis; other conditions |
 
-### Non-cirrhotic (non-portal hypertensive) causes — SAAG <1.1 g/dL
-
-- Peritoneal carcinomatosis
-- Peritoneal tuberculosis
-- Pancreatitis (elevated ascitic amylase)
-- Other peritoneal disease
-
-### SAAG Interpretation
-
-| SAAG | Interpretation |
-|------|---------------|
-| ≥1.1 g/dL | [[portal-hypertension\|Portal hypertension]] (~97% accuracy); liver disease most likely |
-| <1.1 g/dL | Excludes portal hypertension; consider peritoneal or other cause |
-| ≥1.1 + ascitic protein >2.5 g/dL | Suggests cardiac source (high-protein transudate) |
+- **Ascitic total protein >2.5 g/dL with SAAG ≥1.1 supports a cardiac source** ([[aasld-2021-ascites-sbp-hrs]], [[aga-2025-ascites-cirrhosis]]).
+- Pancreatic origin suspected → ascitic amylase (AASLD Table 3).
 
 ---
 
@@ -116,30 +120,45 @@ Ascites can be graded by volume and classified by treatment response:
 
 ### Step 1: Initial Evaluation (all patients with new ascites)
 
-- History: alcohol, metabolic risk factors, viral hepatitis, heart disease, malignancy, travel, pancreatitis
-- Physical examination: shifting dullness, spider angiomata, caput medusae, jugular venous distension (JVD), lymphadenopathy
-- Labs: liver function tests (LFTs) (international normalized ratio [INR], bilirubin, albumin), basic metabolic panel (BMP) (creatinine, blood urea nitrogen [BUN]), complete blood count (CBC), serum and urine electrolytes, spot urine protein
-- Imaging: abdominal Doppler ultrasound (all patients)
+AASLD 2021 Table 2 ([[aasld-2021-ascites-sbp-hrs]]):
+
+- **History:** risk factors for chronic liver disease (alcohol, metabolic, viral hepatitis, family history), heart disease, hematologic disorder (thrombosis, excessive bleeding), thyroid or autoimmune disease, malignancy, pancreatitis, travel, tuberculosis risk factors
+- **Examination:** shifting dullness; abdominal masses or tenderness; umbilical/inguinal hernias; signs of [[hepatic-hydrothorax|hepatic hydrothorax (HH)]] (decreased breath sounds or dullness); stigmata of chronic liver disease (splenomegaly, spider angioma, palmar erythema, abdominal wall collaterals); signs of heart failure or constrictive pericarditis (jugular venous distension, pulmonary congestion, pericardial rub); lymphadenopathy; sarcopenia; thyroid signs
+- **Labs:** complete blood count; liver tests (international normalized ratio [INR], bilirubin, albumin); creatinine, blood urea nitrogen (BUN); serum and urine sodium and potassium; urinalysis with spot urine protein
+- **Imaging:** abdominal Doppler ultrasound
 
 ### Step 2: Diagnostic Paracentesis
 
-Perform in ALL patients with new-onset ascites accessible for sampling; also perform in:
+Who gets one:
 
-- Any cirrhotic patient admitted emergently (even without infection symptoms)
-- Any patient with ascites who develops signs/symptoms/labs suggesting infection
-- Any cirrhotic patient with ascites and [[aki-in-cirrhosis|acute kidney injury (AKI)]] (to exclude [[spontaneous-bacterial-peritonitis|spontaneous bacterial peritonitis (SBP)]] as precipitant)
+- **All new-onset ascites accessible for sampling** ([[aasld-2021-ascites-sbp-hrs]]); AGA Best Practice Advice (BPA) 2: new-onset ascites **or admission for symptoms related to ascites or encephalopathy → as soon as possible** — paracentesis **within 12–24 hours of admission** is associated with lower hospital mortality ([[aga-2025-ascites-cirrhosis]])
+- **Emergent admission** of a patient with cirrhotic ascites, even without signs of infection
+- Signs, symptoms or labs suggesting infection — with infection workup; workup negative + pleural effusion → diagnostic thoracentesis
+- **Tense ascites + [[aki-in-cirrhosis|acute kidney injury (AKI)]]** — to exclude [[spontaneous-bacterial-peritonitis|spontaneous bacterial peritonitis (SBP)]] as the cause ([[aasld-2021-ascites-sbp-hrs]])
 
-Send a **polymorphonuclear leukocyte (PMN; neutrophil) count, total protein, ascitic albumin with a simultaneous serum albumin** (without the paired serum sample there is no SAAG), **Gram stain and culture**. The full routine and selective panels, bedside culture-bottle inoculation and periprocedural management are on [[paracentesis]].
+Send **neutrophil (polymorphonuclear [PMN]) count, total protein, ascitic albumin with a simultaneous serum albumin, Gram stain and culture**. SAAG = serum albumin − ascitic albumin (simultaneous samples). Selective tests, bedside culture-bottle technique and periprocedural care: [[paracentesis]].
 
-### Step 3: SAAG Calculation
+### Step 3: SAAG-Guided Workup
 
-SAAG = serum albumin − ascitic fluid albumin (simultaneous samples)
+```mermaid
+flowchart TD
+    A(["Diagnostic paracentesis"]) -- "SAAG ≥1.1 g/dL" --> P["Ascitic protein"]
+    A -- "SAAG <1.1 g/dL" --> D(["Peritoneal disease:<br/>cytology, AFB/ADA, abdominal imaging"])
+    P -- "<2.5 g/dL" --> C(["Cirrhosis:<br/>abdominal imaging, elastography"])
+    P -- "≥2.5 g/dL" --> S(["Postsinusoidal:<br/>HV Doppler, echocardiography"])
+    C -.-> V(["Hepatic venogram, HVPG¹, TJLB"])
+    S --> V
+    D --> L(["Laparoscopy ± peritoneal biopsy"])
+    class A start
+    class P test
+    class C,S,D,V,L act
+```
+*Diagnostic approach to new-onset ascites (¹ HVPG may include right heart catheterization)*
+*Source: redrawn from AASLD 2021 Figure 2 (dashed arrow as in the original)*
+*[[aasld-2021-ascites-sbp-hrs|AASLD 2021 Ascites, SBP and HRS Guidance]]*
+*SAAG = serum-ascites albumin gradient · AFB = acid-fast bacterium · ADA = adenosine deaminase · HV = hepatic venous · HVPG = hepatic venous pressure gradient · TJLB = transjugular liver biopsy*
 
-### Step 4: Further Workup Guided by SAAG
-
-- SAAG ≥1.1 + ascitic protein <2.5 g/dL → cirrhosis; consider [[noninvasive-liver-disease-assessment|liver elastography]] / Doppler; hepatic venogram if needed
-- SAAG ≥1.1 + ascitic protein >2.5 g/dL → post-sinusoidal cause; echocardiogram / right heart catheterization
-- SAAG <1.1 → peritoneal disease; cytology, AFB/ADA, abdominal imaging, ± laparoscopy with peritoneal biopsy
+- Elastography: [[noninvasive-liver-disease-assessment]]. Amylase, cytology and mycobacterial culture are not routine — order by clinical context ([[aasld-2021-ascites-sbp-hrs]]).
 
 ---
 
@@ -147,12 +166,12 @@ SAAG = serum albumin − ascitic fluid albumin (simultaneous samples)
 
 | Test | Threshold / Interpretation |
 |------|---------------------------|
-| Ascitic fluid PMN count | ≥250 cells/mm³ = SBP (see [[spontaneous-bacterial-peritonitis]]) |
-| SAAG | ≥1.1 g/dL = portal hypertension |
-| Ascitic protein | >2.5 g/dL supports cardiac source; <1.5 g/dL = risk factor for SBP |
-| Ascitic culture | Bedside blood culture bottles; sensitivity >90% with ≥10 mL |
-| Spot urine Na/K ratio | >1 → adequate natriuresis (patient should be losing weight); ≤1 → insufficient diuresis |
-| 24-hour urine sodium | <80 mmol/day = insufficient natriuresis (if patient not losing weight, consider dietary noncompliance) |
+| Ascitic fluid PMN count | **>250/mm³ = SBP** (pleural fluid: spontaneous bacterial empyema [SBE]) → empirical intravenous (IV) antibiotics; management on [[spontaneous-bacterial-peritonitis]] |
+| SAAG | ≥1.1 vs <1.1 g/dL — see [[#Differential Diagnosis]] |
+| Ascitic total protein | >2.5 g/dL supports a cardiac source; **<1.5 g/dL** = low-protein ascites, one input to primary SBP prophylaxis (criteria on [[spontaneous-bacterial-peritonitis]]) |
+| Ascitic culture | Inoculate **≥10 mL** into aerobic and anaerobic blood culture bottles at the bedside, **before antibiotics** — sensitivity **>90%** |
+| 24-hour urine sodium (no renal dysfunction) | Excretion lower than intake (e.g., **80 mmol/day**) = diuretic dose insufficient; ascites persisting **despite adequate** urinary sodium = dietary indiscretion |
+| Spot urine sodium/potassium (Na/K) ratio | **>1** → patient should be losing weight; if not, suspect dietary noncompliance · **≤1** → insufficient natriuresis → consider increasing diuretics |
 
 ---
 
@@ -160,132 +179,149 @@ SAAG = serum albumin − ascitic fluid albumin (simultaneous samples)
 
 | Feature | Concern |
 |---------|---------|
-| Abdominal pain, fever, encephalopathy, or AKI in a patient with ascites | Suspect SBP → immediate diagnostic paracentesis |
-| Emergent hospital admission in cirrhotic patient with ascites | Paracentesis indicated regardless of infection symptoms |
-| Ascitic fluid PMN ≥250/mm³ | Diagnoses SBP/spontaneous bacterial empyema (SBE) → start intravenous (IV) antibiotics |
-| Rapidly worsening or refractory ascites | Assess for SBP, AKI, dietary noncompliance; expedite liver transplantation (LT) evaluation |
-| Bilateral or left-sided pleural effusion in the absence of ascites | Consider non-HH cause (cardiac, malignancy, infection) |
-| Umbilical hernia with cirrhosis and ascites | Risk of incarceration, rupture, peritonitis |
-| Serum Na ≤130 mEq/L | Increased risk of [[hepatic-encephalopathy\|hepatic encephalopathy]] (odds ratio [OR] 3.4), hepatorenal syndrome (HRS) (OR 3.5), [[spontaneous-bacterial-peritonitis\|SBP]] (OR 2.4); adverse prognosis |
-| Non-improving ascites despite max diuretics | Confirm refractory ascites; evaluate for transjugular intrahepatic portosystemic shunt (TIPS); refer for LT |
+| Abdominal pain, tenderness or ileus — but up to ⅓ of spontaneous infections are asymptomatic or show only encephalopathy and/or AKI | Suspect SBP → diagnostic paracentesis ([[aasld-2021-ascites-sbp-hrs]]) |
+| Umbilical hernia (~20% of cirrhosis) | Incarceration, pressure necrosis, rupture, evisceration, peritonitis; a **rapid fall in ascitic volume (e.g., LVP) can paradoxically cause incarceration**. Elective repair only after ascites is controlled and nutrition optimized, multidisciplinary; uncontrolled ascites → consider TIPS before elective repair or after emergent surgery ([[aasld-2021-ascites-sbp-hrs]]) |
+| Serum Na ≤130 mEq/L | Higher risk of hepatic encephalopathy (odds ratio [OR] 3.4), hepatorenal syndrome (HRS) (OR 3.5) and SBP (OR 2.4) ([[aasld-2021-ascites-sbp-hrs]]) |
+| Pleural effusion | Hepatic hydrothorax vs another cause — see [[hepatic-hydrothorax]] |
 
 ---
 
 ## Management
 
+### Overview
+
+```mermaid
+flowchart TD
+    A(["Cirrhosis and ascites"]) --> B(["Sodium restriction 2,000 mg/d;<br/>dietitian consult"])
+    B --> C(["Spironolactone 100 mg/d + furosemide 40 mg/d;<br/>monitor symptoms and labs"])
+    C --> D(["Titrate by response and adverse effects"])
+    D --> E["Refractory ascites?"]
+    E -- "No" --> F(["Maintain and monitor"])
+    E -- "Yes" --> G(["Paracentesis"])
+    G --> H["TIPS candidate?"]
+    H -- "Yes" --> I(["TIPS"])
+    I -- "No improvement" --> K(["Transplant"])
+    H -- "No" --> J["Transplant candidate?"]
+    J -- "Yes" --> K
+    J -- "No" --> L(["Palliative care;<br/>paracentesis OR alternative interventions<br/>(indwelling catheter, alfapump)"])
+    class A start
+    class E,H,J test
+    class B,C,D,F,G,I,K act
+    class L stop
+```
+*Management of ascites in cirrhosis (response = weight loss 0.5 kg/d without peripheral edema, 1 kg/d with edema; adverse effects = hepatic encephalopathy or other symptoms, electrolyte abnormalities, renal insufficiency; suggested ranges spironolactone 50–400 mg/d, furosemide 20–160 mg/d)*
+*Source: redrawn from AGA 2025 Figure 1*
+*[[aga-2025-ascites-cirrhosis|AGA 2025 Update: Ascites, Volume Overload and Hyponatremia in Cirrhosis]]*
+*TIPS = transjugular intrahepatic portosystemic shunt*
+
 ### Dietary Sodium Restriction
 
-- Moderate restriction: **2 g (90 mmol) sodium/day** for all grades 2 and 3
-- Patient education essential; formal dietician consultation recommended
-- Fluid restriction: **not** indicated in the absence of hyponatremia. **Mild** hyponatremia (Na 126–135) needs monitoring + water restriction only; formal restriction to **1,000 mL/day plus cessation of diuretics** begins at **moderate** hyponatremia (Na **120–125 mEq/L**) — see the hyponatremia table below ([[aasld-2021-ascites-sbp-hrs]])
-- Weight monitoring: target weight loss ≤0.5 kg/day without edema; ≤1 kg/day with peripheral edema
+- **Moderate restriction: 2 g or 90 mmol sodium/day** with diuretics = first line for grade 2 ([[aasld-2021-ascites-sbp-hrs]]); AGA: ideally **<2,000 mg/day**, with dietitian referral ([[aga-2025-ascites-cirrhosis]] BPA 1). Continue it in RA.
+- **Don't over-restrict** — often malnourished: **≥35 kcal/kg/day** (non-obese), protein **1.2–1.5 g/kg**, micronutrient repletion ([[aga-2025-ascites-cirrhosis]]); more: [[nutrition-in-liver-disease]].
+- **Fluid restriction not needed** unless moderate or severe hyponatremia (serum Na **≤125 mmol/L**) ([[aasld-2021-ascites-sbp-hrs]]) — see [[#Hyponatremia]].
+- **Daily weights:** peritoneum reabsorbs only ~500 mL/day → without peripheral edema keep loss **≤0.5 kg/day** (more risks plasma-volume contraction, renal failure, hyponatremia); **with edema up to 1 kg/day** ([[aasld-2021-ascites-sbp-hrs]]).
 
 ### Diuretics (Grade 2 Ascites)
 
 | Drug | Starting Dose | Maximum Dose | Notes |
 |------|--------------|-------------|-------|
-| Spironolactone | 100 mg/day | 400 mg/day | First-line for first episode; dose changes q72h (long half-life); painful gynecomastia → switch to eplerenone (50 mg per 100 mg spiro) or amiloride (10 mg per 100 mg spiro) |
-| Furosemide | 40 mg/day | 160 mg/day | Add for long-standing ascites; combine with spironolactone |
-| Torsemide / bumetanide | — | — | Alternative loop diuretics if suboptimal furosemide response |
+| Spironolactone | 100 mg/day | 400 mg/day | Increase stepwise, **≥72 h apart** (long half-life; full effect up to 3 days). **Once-daily morning dose** (evening dosing → nocturia) |
+| Furosemide | 40 mg/day | 160 mg/day | Titrate by response and tolerability; 160 mg/day = accepted threshold for medical refractoriness |
+| Torsemide or bumetanide | — | — | May improve natriuresis after a suboptimal furosemide response |
 
-- **Give the two together, not one then the other** — combined furosemide and spironolactone in a **40:100 ratio** enhances natriuresis and diuresis **while maintaining normokalemia**, and **outperforms mineralocorticoid-receptor-antagonist monotherapy or sequential use**. Give spironolactone as a **once-daily morning dose** — its long half-life makes divided dosing unnecessary, and evening dosing causes nocturia. **Asymptomatic ascites may be managed with low-dose diuretics or sodium restriction alone.** ([[aga-2025-ascites-cirrhosis]])
-- ⚠ **Refer for liver transplantation evaluation on the *first* ascites, not on refractoriness.** [[aga-2025-ascites-cirrhosis]] Best Practice Advice 4 prints two different populations in the same document — "all patients with **refractory** ascites and/or hepatic hydrothorax" in its statement list, but "all patients with ascites and/or hepatic hydrothorax" in the body, where the rationale is unambiguous: annual mortality rises from **<5% to 20%** once ascites develops, 1-year mortality with hepatic hydrothorax is **20%–50% regardless of MELD**, and **ascites independently predicts mortality beyond MELD**. **Consider every patient with cirrhosis and ascites for transplant evaluation, regardless of Model for End-Stage Liver Disease (MELD) score.**
+Doses: [[aasld-2021-ascites-sbp-hrs]] (AGA ranges: [[#Overview]] caption).
 
-**Monitoring:** Body weight, serum creatinine, sodium (especially in first weeks)
+- **Combine from the start (AGA 2025, newer — governs):** furosemide + spironolactone in a **40:100 ratio** enhances natriuresis and diuresis while maintaining normokalemia, outperforming mineralocorticoid-receptor-antagonist monotherapy or sequential use. Mild, asymptomatic ascites → low-dose diuretics or sodium restriction alone ([[aga-2025-ascites-cirrhosis]]).
+  - *Contradiction:* AASLD 2021 cites trials in which a **first episode** responded adequately to an aldosterone antagonist alone, with combination better for long-standing ascites; its statement is "spironolactone **with or without** furosemide" ([[aasld-2021-ascites-sbp-hrs]]).
+- **Painful gynecomastia** → switch to amiloride or eplerenone (spironolactone 100 mg ≈ eplerenone ~50 mg ≈ amiloride ~10 mg) ([[aasld-2021-ascites-sbp-hrs]] Table 6); AGA: alternatives are less effective.
+- **Monitor** body weight, creatinine and sodium, especially in the first weeks; adverse effects in 20%–40% (AKI, hypo-/hyperkalemia, hyponatremia, hepatic encephalopathy, cramps). Once mobilized, **taper to the lowest dose** that keeps ascites minimal or absent ([[aasld-2021-ascites-sbp-hrs]]).
+- **Severe muscle cramps:** albumin 20–40 g/week, or [[baclofen]] 10 mg/day increased by 10 mg/day weekly to 30 mg/day ([[aasld-2021-ascites-sbp-hrs]]).
 
-**Medications to avoid in cirrhosis with ascites:**
+**Avoid in cirrhosis with ascites** ([[aasld-2021-ascites-sbp-hrs]]):
 
-- Nonsteroidal anti-inflammatory drugs (NSAIDs) (precipitate hyponatremia, AKI, diuretic refractoriness)
-- Angiotensin-converting enzyme (ACE) inhibitors, angiotensin receptor blockers (ARBs), alpha-1 blockers, dipyridamole
-- Aminoglycosides (nephrotoxic)
+- Nonsteroidal anti-inflammatory drugs (NSAIDs) — precipitate hyponatremia, diuretic refractoriness, AKI
+- Angiotensin-converting enzyme inhibitors, angiotensin II receptor antagonists, α1-adrenergic blockers, dipyridamole
+- Aminoglycosides, whenever possible
+- IV contrast is **not** contraindicated — caution with impaired renal function
 
 ### Large-Volume Paracentesis (LVP) — Grade 3 and Refractory Ascites
 
-- **LVP (drainage >5 L) is first-line for grade 3 ascites and for refractory ascites.** After it, start or resume sodium restriction and diuretics.
-- **[[albumin|Albumin]] 6–8 g per liter removed is mandatory above 5 L**, and is strongly considered below 5 L with systolic blood pressure <90 mm Hg, Na <130 mmol/L, or [[aki-in-cirrhosis|AKI]].
-- Volume limits, post-paracentesis circulatory dysfunction, the no-prophylactic-transfusion rule and the rest of the procedure are on [[paracentesis]].
+- **LVP (arbitrarily >5 L) is first-line for grade 3 ascites and for RA**; afterwards start sodium restriction and diuretics ([[aasld-2021-ascites-sbp-hrs]]).
+- **>5 L removed → IV [[albumin|albumin]] 6–8 g per liter removed** (20%–25% albumin) ([[aasld-2021-ascites-sbp-hrs]]; [[aga-2025-ascites-cirrhosis]] BPA 6). Smaller volumes: strongly consider albumin with systolic blood pressure <90 mm Hg, Na <130 mmol/L or AKI ([[aasld-2021-ascites-sbp-hrs]]).
+- Post-paracentesis circulatory dysfunction risk rises with >8 L in one session; coagulopathy is not a contraindication. Full procedure: [[paracentesis]].
 
-**When albumin and vasoconstrictors are NOT indicated (AGA 2024 Clinical Practice Update [CPU]):**
+**Albumin and vasoconstrictors — where they do *not* belong** (AGA 2024 Clinical Practice Update, [[aga-2024-vasoactive-albumin-cirrhosis]]):
 
-- **Albumin should NOT be used** (hospitalized or not) in cirrhosis with **uncomplicated ascites** (best practice advice [BPA] 6) — a fixed/routine albumin dose has no established benefit here.
-- **Vasoconstrictors have NO role** in uncomplicated ascites, after large-volume paracentesis, or in SBP (BPA 7) — vasoconstrictor therapy in cirrhotic AKI is reserved for [[aki-in-cirrhosis|HRS-AKI]] once criteria are met.
-- In hospitalized patients with cirrhosis and ascites presenting with AKI, **albumin is the volume expander of choice** (BPA 8). [[aga-2024-vasoactive-albumin-cirrhosis]]
+- **No albumin** in cirrhosis with **uncomplicated ascites**, hospitalized or not (BPA 6).
+- **No vasoconstrictors** for uncomplicated ascites, after LVP, or in SBP (BPA 7); vasoactive drugs are for [[aki-in-cirrhosis|HRS-AKI]], not other AKI (BPA 9).
+- Hospitalized with cirrhosis, ascites and AKI → **albumin is the volume expander of choice** (BPA 8).
 
 ### TIPS (Refractory Ascites)
 
-- Superior to repeated LVP for ascites control and may confer survival benefit in selected patients
-- **Preferred candidate:** Model for End-Stage Liver Disease (MELD) <18, younger age, preserved cardiopulmonary function, without sarcopenia — see [[tips]] for full candidacy, hemodynamic targets, and futility criteria
-- Stent: 8–10 mm covered (polytetrafluoroethylene) stent preferred to reduce post-TIPS [[hepatic-encephalopathy|hepatic encephalopathy]]
-- Ascites clearance is not immediate; takes 4–6 months for neurohormonal suppression and diuresis
-- ~80% will clear ascites with TIPS
-- Caution with diuretics post-TIPS (may delay effective arterial volume refilling)
-- If ascites recurs after TIPS: venogram to assess stenosis; Doppler surveillance in patients with prior TIPS revision or prothrombotic state
+- **[[tips|TIPS]] beats repeated LVP for ascites control**; survival advantage reported, especially in younger patients with low MELD, a smaller-diameter covered stent, and complete response ([[aasld-2021-ascites-sbp-hrs]]). More effective than paracentesis with lower mortality; refer **well-selected** patients (AGA BPA 7, [[aga-2025-ascites-cirrhosis]]).
+- **Selection:** MELD **≥18 = poor candidate**; advanced age, cardiopulmonary insufficiency and sarcopenia predispose to post-TIPS complications and [[hepatic-encephalopathy|hepatic encephalopathy]] (AASLD). Small-diameter coated stent **<10 mm** preferred. Absolute contraindications, echocardiographic cut-offs, age/MELD cautions and stent sizing: [[tips]].
+- **Clearance is slow** — neurohormonal suppression and diuresis take **4–6 months**; ~80% eventually clear. Keep sodium restriction; caution with diuretics after TIPS (may delay effective arterial volume refilling). **No clearance at 12 months despite a widely patent TIPS → refer for LT** ([[aasld-2021-ascites-sbp-hrs]]).
+- **Ascites recurs after clearance** → TIPS venogram (Doppler may miss stenosis), revise if stenotic; then periodic Doppler surveillance ([[aasld-2021-ascites-sbp-hrs]]).
 
-**[[baveno-viii-2026-portal-hypertension|Baveno VIII]] Panel 6 — new, and mostly about *how* to shunt rather than whether:**
+> [!pitfall] TIPS for recurrent (not yet refractory) ascites is unsettled
+> AASLD 2021: early TIPS looked better than repeat LVP in one study (1-year transplant-free survival 93% vs 53%) but needs a randomized trial before it can be recommended. AGA 2025: optimal timing undefined; some panels suggest TIPS after 3 LVPs in 12 months. Baveno VIII 6.3 (non-US) recommends considering TIPS in recurrent *or* refractory ascites; the US position governs here.
 
-- **Recurrent or refractory ascites → consider TIPS** (6.3), and **discuss TIPS and [[liver-transplantation|LT]] together** rather than sequentially (6.4)
-- **Dilate to the smallest diameter that achieves an adequate response** — explicitly to reduce **post-TIPS overshunting ([[hepatic-encephalopathy|hepatic encephalopathy]], cardiac failure)** while preserving efficacy (6.5). **If ascites does not improve, dilate stepwise** (6.6) rather than starting large
-- **Stage the kidneys before you shunt:** assess renal function systematically and **stage chronic kidney disease (CKD) by estimated glomerular filtration rate (eGFR)** for risk stratification in every TIPS evaluation for recurrent/refractory ascites (6.9)
-- **Selected older adults (≥70 years)** may be considered case-by-case on benefit/risk (6.8)
-- **[[hepatocellular-carcinoma|Hepatocellular carcinoma (HCC)]] is not an absolute contraindication** to TIPS for recurrent/refractory ascites or hepatic hydrothorax **unless the tumour lies along the TIPS trajectory** — better decompensation control may open access to oncological treatment (4.15)
-- **Sarcopenia and frailty alone should neither indicate nor contraindicate TIPS** (4.19) — weigh them with the rest of the work-up rather than as a veto
+### When TIPS Is Not an Option
 
-### When TIPS Is Not an Option (Baveno VIII)
-
-Two alternatives that [[baveno-vii-2022-portal-hypertension|Baveno VII]] could not recommend:
-
-- **Long-term albumin may be considered** in recurrent/refractory ascites in patients who are **not TIPS candidates** — it can improve ascites control and reduce ascites-related complications ([[baveno-viii-2026-portal-hypertension]] 6.10, level of evidence [LoE] 3, weak). ⚠ **Baveno VII 4.4 said a formal recommendation "cannot be given until further data become available."** Baveno VIII gives a weak one, scoped to the non-TIPS-candidate. Which patients benefit, the optimal baseline albumin at which to start, and when to call it futile all remain research questions (RA4.12)
-- **Home-based drainage devices — a tunnelled peritoneal catheter or a low-flow ascites pump — may be considered as an alternative to repeated large-volume paracentesis** in patients with refractory ascites who have a **contraindication to, or inadequate response from, TIPS** and are **not LT candidates** (6.11, LoE 3, weak, new)
+- **Transplant candidate → LT; not a candidate → palliative care with repeated paracentesis or an alternative device** (AGA Figure 1, [[aga-2025-ascites-cirrhosis]]):
+  - **Indwelling peritoneal catheter** — limited evidence; complication rates may be high (AGA). AASLD: safety and efficacy not established; average bacterial infection rate 13%.
+  - **Alfapump** (implantable pump moving ascites into the bladder) — improved quality of life in randomized trials, carries infection risk; recently approved in the US, experience lacking (AGA 2025; AASLD 2021 had it unavailable in North America).
+  - Peritoneovenous shunt — select patients only; limited by shunt patency, disseminated intravascular coagulation and heart failure (AGA).
+  - [[baveno-viii-2026-portal-hypertension|Baveno VIII]] 6.11 (level of evidence [LoE] 3, weak) likewise allows home-based drainage devices (tunnelled peritoneal catheter or low-flow pump) when TIPS is contraindicated or failed and LT is not an option.
+- **Long-term albumin — no US recommendation:** AASLD: insufficient data to recommend long-term albumin infusions in RA outside LVP ([[aasld-2021-ascites-sbp-hrs]]). *Contradiction:* Baveno VIII 6.10 (non-US, LoE 3, weak) says it **may be considered** in recurrent/refractory ascites when the patient is not a TIPS candidate; [[baveno-vii-2022-portal-hypertension|Baveno VII]] 4.4 had made no formal recommendation.
 
 ### Liver Transplantation
 
-- Referral for [[liver-transplantation|evaluation]] indicated with grade 2 or 3 ascites
-- Strongly consider in refractory ascites; **Baveno VIII 6.1: all patients with further decompensation should be evaluated for LT**, and 6.2: **aetiological cure/control improves survival and should be pursued** even at that stage
-- Patients with RA may be disadvantaged by MELD-based allocation; MELD-Na addresses hyponatremia component
+- **Consider [[liver-transplantation|LT]] evaluation for every patient with ascites, regardless of MELD.** AASLD: referral should be considered with grade 2 or 3 ascites, and LT in RA ([[aasld-2021-ascites-sbp-hrs]]). AGA BPA 4 prints "**refractory** ascites and/or HH" in its statement list but "ascites and/or HH" in the body, whose rationale supports the broader reading: ascites independently predicts mortality beyond MELD ([[aga-2025-ascites-cirrhosis]]).
+- RA with preserved liver function may be disadvantaged by MELD-based allocation — ascites carries extra mortality ≈ **4.5 MELD points**, especially at MELD <21; hyponatremia is addressed by the MELD-sodium score ([[aasld-2021-ascites-sbp-hrs]]).
 
 ### Nonselective Beta-Blockers (NSBBs)
 
-- [[nonselective-beta-blockers|Nonselective beta-blockers (NSBBs)]] — caution (not absolute contraindication) in RA with: systolic BP <90 mmHg, Na <130 mEq/L, or creatinine >1.5 mg/dL
-- May be reintroduced if hemodynamic parameters improve
+- [[nonselective-beta-blockers|Nonselective beta-blockers (NSBBs)]] are **not necessarily contraindicated in RA**, but use caution with systolic blood pressure **<90 mm Hg**, serum Na **<130 mmol/L**, or creatinine **>1.5 mg/dL**; may be reintroduced if circulatory dysfunction improves ([[aasld-2021-ascites-sbp-hrs]]).
 
-### Hepatic Hydrothorax (AGA 2025)
+### Hepatic Hydrothorax
 
-- Transudative pleural effusion (usually right-sided) from ascitic fluid migrating across diaphragmatic defects; managed like ascites (sodium restriction + low-dose diuretics).
-- **Dyspnea and/or hypoxemia → therapeutic thoracentesis** — for symptom relief and re-expansion of the underlying lung.
-- **Refractory hepatic hydrothorax:** serial therapeutic thoracentesis with frequency guided by recurrence; consider [[liver-transplantation|LT]] evaluation regardless of MELD, and **TIPS** in well-selected candidates — [[baveno-viii-2026-portal-hypertension|Baveno VIII]] 6.7 states this as a recommendation (LoE 3, strong): *hepatic hydrothorax refractory to standard medical treatment → TIPS should be considered.* Baveno VIII 3.3 also counts **hepatic hydrothorax caused by portal hypertension as a first decompensating event**, alongside clinically evident ascites.
-- Chest tubes are generally avoided (high morbidity/protein-and-fluid loss).
+- Managed like ascites (sodium restriction + diuretics; therapeutic thoracentesis for dyspnea/hypoxemia; TIPS or LT when refractory) — full page: [[hepatic-hydrothorax]].
 
-### Inpatient Volume Overload / Refractory Anasarca (AGA 2025)
+### Inpatient Volume Overload / Refractory Anasarca
 
-- **IV loop diuretics** (furosemide or bumetanide) by bolus (2–3×/day) or continuous infusion; escalate cautiously every 2–3 days with monitoring of volume status, kidney function, daily weights, and symptoms.
-- **Refractory anasarca — co-manage with nephrology:**
+- **IV loop diuretics** (furosemide or bumetanide), bolus 2–3 times/day or continuous; escalate cautiously every 2–3 days, monitoring volume status, kidney function, daily weights and symptoms (AGA BPA 12).
+- **Refractory anasarca** = no improvement in volume status despite maximal diuretics **and** persistent low urine sodium (AGA Table 1) → **co-manage with nephrology** (BPA 13):
   - Contraction alkalosis → add **acetazolamide**
-  - Second agent with alternate mechanism → **thiazide-type (e.g. metolazone)**
+  - Second agent with another mechanism → thiazide, e.g. **metolazone**
   - Persistent failure → **ultrafiltration**
 
----
+### Hyponatremia
 
-## Hyponatremia in Cirrhotic Ascites
+- **Definition:** AGA 2025 — serum Na **<130 mEq/L** ([[aga-2025-ascites-cirrhosis]]); AASLD 2021 — **≤135 mEq/L**, graded mild 126–135, moderate 120–125, severe <120 ([[aasld-2021-ascites-sbp-hrs]]).
+- **Workup** (AGA BPA 8): diet and medication history (diuretics, bowel regimen), electrolytes and kidney function, gastrointestinal bleeding assessment, infection workup **including diagnostic paracentesis**, secondary causes (thyroid, adrenal). Serum osmolality not low (>280 mOsm/L) → consider pseudohyponatremia.
+- **Volume status** (AGA Figure 2): hypervolemic ~90%, hypovolemic ~10%, euvolemic rare. Hypovolemic → stop diuretics/laxatives, resuscitate with 5% IV albumin or crystalloid (preferably lactated Ringer's); euvolemic → treat the specific cause ([[aasld-2021-ascites-sbp-hrs]]).
 
-| Severity | Serum Na (mEq/L) | Management |
-|----------|-----------------|-----------|
-| Mild | 126–135 | Monitor; water restriction |
-| Moderate | 120–125 | Fluid restriction 1,000 mL/day + diuretic cessation |
-| Severe | <120 | Strict fluid restriction + albumin infusion; consider vaptans or hypertonic saline short-term |
+**Hypervolemic hyponatremia:**
 
-- Vaptans: short-term only (≤30 days); FDA black box for hepatotoxicity
-- Hypertonic saline: reserved for symptomatic/severe or imminent LT; risk of osmotic demyelination syndrome (ODS)
-- Correction rate goal: 4–6 mEq/L per 24 hours; max 8 mEq/L per 24 hours (ODS prevention)
+| Situation | AGA 2025 (Figure 2; BPA 9–11) — newer, governs | AASLD 2021 |
+|---|---|---|
+| Asymptomatic, Na **>120 mEq/L** | Hold diuretics, beta-blockers and laxatives; **1.5 L fluid restriction if Na <125**; albumin; midodrine if systolic blood pressure <90 mm Hg or mean arterial pressure (MAP) <70 mm Hg; nonresponsive → short-course tolvaptan. Outpatient (BPA 9): fluid **1–1.5 L/day**; resume diuretics once Na stabilizes >125 | Mild (126–135): monitoring + water restriction only · Moderate (120–125): water **1,000 mL/day + stop diuretics** |
+| Na **<120 mEq/L** or symptoms (hepatic encephalopathy, seizures) | **Strongly consider hospitalization**; hold diuretics, beta-blocker, laxatives; fluid below urine output; albumin; **3% hypertonic saline if severe symptoms**; hemodialysis or continuous renal replacement therapy; IV vasoconstriction to keep **MAP >75 mm Hg** | Severe (<120): more severe water restriction + albumin infusion |
+| Refractory (ongoing despite maximal therapy) | Multidisciplinary, including the LT team: IV vasoconstrictor, hypertonic saline, vaptans, or renal replacement therapy → LT or palliative care | — |
 
-**Workup of hyponatremia in cirrhosis (AGA 2025):** dietary + medication history (diuretics, bowel regimen), electrolytes/kidney function, gastrointestinal (GI)-bleeding assessment, infectious workup including diagnostic paracentesis, and secondary causes (thyroid, adrenal).
+*Contradiction:* fluid limit — AASLD 1,000 mL/day at Na 120–125 vs AGA 1–1.5 L/day (1.5 L at Na <125); AGA is newer and governs. Hyponatremia recurs in >50% ([[aga-2025-ascites-cirrhosis]]).
 
-**Escalation for recurrent/refractory hyponatremia (AGA 2025):** multidisciplinary (include LT team) — options include oral or IV **vasoconstrictor therapy** (e.g. midodrine), hypertonic saline, vaptans, or **renal replacement therapy**. Outpatient asymptomatic hypervolemic hyponatremia: sodium + water restriction (1–1.5 L/day), modify diuretics/laxatives, monitor electrolytes.
+- **Correction rate** (chronic hyponatremia): **4–6 mEq/L per 24 h, not exceeding 8 mEq/L per 24 h** — osmotic demyelination syndrome (ODS) risk ([[aasld-2021-ascites-sbp-hrs]]).
+- **Vaptans:** raise Na only transiently; use with caution, **≤30 days** (US Food and Drug Administration black-box warning for hepatocellular injury) — AASLD; now mainly short-term for severe hyponatremia awaiting LT — AGA.
+- **Hypertonic saline:** short-term only, for symptomatic or severe hyponatremia or imminent LT; Na <120 mEq/L at LT raises ODS risk — multidisciplinary care ([[aasld-2021-ascites-sbp-hrs]]).
+- Hypotension (systolic blood pressure <90 mm Hg): NSBBs may need to be held, with endoscopic management of high-risk varices if they cannot be resumed ([[aga-2025-ascites-cirrhosis]]).
 
 ---
 
 ## See Also
 
-[[paracentesis]], [[cirrhosis]], [[tips]], [[spontaneous-bacterial-peritonitis]], [[aki-in-cirrhosis]], [[portal-hypertension]], [[hepatic-encephalopathy]], [[liver-transplantation]], [[alcohol-associated-liver-disease]], [[nutrition-in-liver-disease]], [[noninvasive-liver-disease-assessment]], [[albumin]], [[hepatocellular-carcinoma]], [[variceal-upper-gi-bleeding]], [[nonselective-beta-blockers]]
+[[paracentesis]], [[cirrhosis]], [[tips]], [[spontaneous-bacterial-peritonitis]], [[aki-in-cirrhosis]], [[portal-hypertension]], [[hepatic-encephalopathy]], [[liver-transplantation]], [[alcohol-associated-liver-disease]], [[nutrition-in-liver-disease]], [[noninvasive-liver-disease-assessment]], [[albumin]], [[hepatic-hydrothorax]], [[variceal-upper-gi-bleeding]], [[nonselective-beta-blockers]]
 
 ---
 
