@@ -6,6 +6,20 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-11-28] lint | Quality review — release sweep, run 3 ($40)
+
+**Scope:** Quality review step only (no ingest, no new pages). Queue from `review-queue.py --pages 30`; one subagent per page; unverified source pages verified first; fresh-agent Verification on every finished page.
+
+**Skipped:** [[gallbladder-cancer]], [[somatostatin-analogs]], [[igg4-related-cholangitis]], [[gastroenteropancreatic-neuroendocrine-tumors]] (NCCN source pages — EULA bars LLM use; awaiting Nick). [[ercp]] (12 unverified sources), [[anti-tnf-agents]] (7), [[alcohol-associated-liver-disease]] (5) deferred in favour of pages whose sources are all verified.
+
+**Pages finished:**
+
+- [[progressive-familial-intrahepatic-cholestasis]] — review (already verified today). One fix: BSEP-HCC pitfall title "infancy" → "early childhood" (EASL p. 315 "early in life"; 7/10 under 2 y). Everything else checked against EASL 2024 (thresholds, HCC percentages, UDCA dose, flowchart style/caption) — no change. Gate: 0 ABSENT/OTHER; 1 NOMATCH (Table 3 synthesis line, checked at ingest). Independent check of the changed lines: supported. `quality_reviewed` set; `verified` stands.
+- [[fatty-pancreas]] — review (already verified today). Fixes: EUS Table 2 severe row restored to the source wording ("…suggesting extensive fat infiltration and shadowing"); 4-line captions added to the Table 1 and Table 2 recreations; MRI abbreviation in the imaging caption; "brackets" → parentheses. **Visual:** consensus Figure 7 (ultrasound + MRI-PDFF, mild 7% / moderate 20% / severe 35%) captured at 300 dpi, whole figure, under Severity Assessment (CC BY, licence line p. 1; `figure-licenses.py` clean). Gate: 0 ABSENT/OTHER/NOMATCH. Independent check of the changed lines: 0 management, 1 minor (severe-row wording) → fixed. `quality_reviewed` set; `verified` stands. Further CC BY candidates on the same source: Figures 4–6 (ultrasound, CT, MRI-PDFF ROI placement).
+- [[hepatitis-e]] — review + verify. ~3,000 → ~2,300 body words (study narrative, assay/vaccine detail and within-page duplicates cut; every recommendation, grade, dose, interval kept). Fixes: genotype 7/8 row — one gt 7 human case (camel meat/milk); gt 8 camels only; "chronic… transplant recipient" not in source; serology + NAT recommendation (A1) not limited to immunocompetent; stool HEV RNA "predicts relapse" → associated with increased risk; mycophenolate line reduced to what EASL states. Treatment flowchart role classes corrected (actions `act`, clearance `stop`); both flowcharts redrawn from EASL Figures 1–2 with captions. Not CC (Elsevier, all rights reserved) → no figure capture. Gate: 0 OTHER; 5 ABSENT (word-form weeks/months) + 1 NOMATCH all confirmed by the verifier on p. 7/11. Independent check (~150 claims): 0 management, 1 minor (RNA, not IgM, appears shortly before symptoms) → fixed. `quality_reviewed` + `verified` set.
+
+---
+
 ## [2026-11-28] lint | Lint pass — 06:00, ingest by budget ($25)
 
 **Start state:** `git pull` up to date; working tree clean (no untracked files under `raw/`, nothing to commit from the inbox). One source page carried `ingest: partial`: [[easl-2024-genetic-cholestatic-liver-diseases]] (steps 1–3 done last pass) → resumed first.

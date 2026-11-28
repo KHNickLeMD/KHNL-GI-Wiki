@@ -5,6 +5,7 @@ tags: [pfic, fic1-deficiency, bsep-deficiency, mdr3-deficiency, atp8b1, abcb11, 
 created: 2026-11-28
 updated: 2026-11-28
 verified: 2026-11-28
+quality_reviewed: 2026-11-28
 sources: [easl-2024-genetic-cholestatic-liver-diseases]
 ---
 
@@ -152,7 +153,7 @@ EASL stepwise approach for genetic cholestasis, by age (Figure 2; many steps exp
 
 - Modalities in children: **alpha-fetoprotein + ultrasound**; start **from diagnosis**; continue **even after a good response** to surgical EHC interruption
 
-> [!pitfall] BSEP-deficiency HCC strikes in infancy
+> [!pitfall] BSEP-deficiency HCC strikes in early childhood
 > HCC incidence in children <16 years is **4–34%** by genotype (~**15% before age 5** with biallelic PPTMs; 7 of 10 cases diagnosed before age 2) — screen from the day of diagnosis ([[easl-2024-genetic-cholestatic-liver-diseases]], p. 315).
 
 ### MDR3 Deficiency

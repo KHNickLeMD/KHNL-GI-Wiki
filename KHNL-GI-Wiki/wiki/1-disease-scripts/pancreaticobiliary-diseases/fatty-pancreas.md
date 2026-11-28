@@ -5,10 +5,11 @@ tags: [fatty-pancreas, pancreatic-steatosis, intrapancreatic-fat-deposition, mri
 created: 2026-11-28
 updated: 2026-11-28
 verified: 2026-11-28
+quality_reviewed: 2026-11-28
 sources: [intl-consensus-2026-fatty-pancreas]
 ---
 
-Fat accumulation in the pancreas from various causes, pathophysiology unknown, diagnosed by imaging and endoscopic ultrasound (EUS). Source: the first international consensus ([[intl-consensus-2026-fatty-pancreas|International Consensus 2026]]); statement numbers in brackets are its own, with Oxford level of evidence (LoE 1 highest – 5 lowest).
+Fat accumulation in the pancreas from various causes, pathophysiology unknown, diagnosed by imaging and endoscopic ultrasound (EUS). Source: the first international consensus ([[intl-consensus-2026-fatty-pancreas|International Consensus 2026]]); statement numbers in parentheses are its own, with Oxford level of evidence (LoE 1 highest – 5 lowest).
 
 ## Contents
 - [[#Assessment]]
@@ -57,6 +58,12 @@ Fat accumulation in the pancreas from various causes, pathophysiology unknown, d
 - These MRI grades and the EUS classification below are **preliminary, hypothesis-generating proposals, not definitive clinical criteria**
 - MRI-PDFF lacks universal cut-offs for clinical significance; proposed thresholds still need validation in diverse populations (consensus Table 3)
 
+![[fatty-pancreas-2026-us-mri-pdff-grades-09.png|700x279]]
+*Three grades of fatty pancreas on transabdominal ultrasound (top) with matching MRI-PDFF (bottom): mild, 7% pancreatic fat (a); moderate, 20% (b); severe, 35% (c)*
+*Source: figure 7 of International Consensus 2026 on Fatty Pancreas, open access (CC BY)*
+*[[intl-consensus-2026-fatty-pancreas|International Consensus 2026 on Fatty Pancreas]]*
+*MRI-PDFF = magnetic resonance imaging proton density fat fraction*
+
 ### Classification / Typing
 
 **By etiology (consensus Table 1):**
@@ -67,6 +74,11 @@ Fat accumulation in the pancreas from various causes, pathophysiology unknown, d
 
 \*Fat most likely from acinar atrophy after pancreatic duct obstruction.
 
+*Classification of fatty pancreas by etiology*
+*Source: recreated from International Consensus 2026 Table 1 (a proposal)*
+*[[intl-consensus-2026-fatty-pancreas|International Consensus 2026 on Fatty Pancreas]]*
+*MASLD = metabolic dysfunction-associated steatotic liver disease*
+
 **By EUS extent and severity (consensus Table 2, preliminary, for research):**
 
 | Domain | Category | EUS definition |
@@ -75,7 +87,12 @@ Fat accumulation in the pancreas from various causes, pathophysiology unknown, d
 | | Segmental — body and tail | Body and tail; head spared |
 | | Diffuse | Entire pancreas |
 | Severity | Mild/moderate | Hyperechoic, mild posterior acoustic attenuation; partial obscuration of landmarks (left kidney or spleen for body/tail; mesenteric vessels or distal duodenal wall for head); main pancreatic duct (MPD) mildly or moderately obscured |
-| | Severe | Markedly hyperechoic, complete loss of adjacent structure definition; MPD severely obscured |
+| | Severe | Markedly hyperechoic, complete loss of adjacent structure definition; MPD severely obscured, suggesting extensive fat infiltration and shadowing |
+
+*Proposed EUS classification of fatty pancreas extent and severity*
+*Source: recreated from International Consensus 2026 Table 2 (preliminary proposal)*
+*[[intl-consensus-2026-fatty-pancreas|International Consensus 2026 on Fatty Pancreas]]*
+*EUS = endoscopic ultrasound · MPD = main pancreatic duct*
 
 ---
 
@@ -103,7 +120,7 @@ Fat accumulation in the pancreas from various causes, pathophysiology unknown, d
 *Imaging criteria for fatty pancreas*
 *Source: built from International Consensus 2026 Statements 6.1–7.2 and their comments*
 *[[intl-consensus-2026-fatty-pancreas|International Consensus 2026 on Fatty Pancreas]]*
-*CT = computed tomography · MRI-PDFF = magnetic resonance imaging proton density fat fraction · EUS = endoscopic ultrasound*
+*CT = computed tomography · MRI = magnetic resonance imaging · MRI-PDFF = magnetic resonance imaging proton density fat fraction · EUS = endoscopic ultrasound*
 
 - **MRI for uncertain findings** or suspected **focal fatty pancreas in an uncharacteristic area** on ultrasound or CT (6.4, LoE 5)
 - **EUS-guided tissue acquisition cannot be recommended** for fatty pancreas (7.1)

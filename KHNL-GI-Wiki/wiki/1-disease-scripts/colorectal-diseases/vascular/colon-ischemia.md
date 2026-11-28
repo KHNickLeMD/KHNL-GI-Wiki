@@ -3,7 +3,7 @@ title: "Colon Ischemia"
 category: disease-script
 tags: [colon-ischemia, ischemic-colitis, mesenteric-ischemia, hematochezia, colonoscopy, surgery, vascular]
 created: 2026-05-21
-updated: 2026-11-08
+updated: 2026-11-28
 sources: [acg-2015-colon-ischemia, sis-2024-intra-abdominal-infection]
 ---
 
@@ -16,6 +16,7 @@ sources: [acg-2015-colon-ischemia, sis-2024-intra-abdominal-infection]
 - [[#Diagnostics]]
 - [[#Therapeutics]]
   - [[#Initial Management]]
+  - [[#Surgery]]
   - [[#Medication Review and Risk Reduction]]
   - [[#Follow-Up]]
   - [[#Special Situations]]
@@ -26,7 +27,10 @@ sources: [acg-2015-colon-ischemia, sis-2024-intra-abdominal-infection]
 
 ### Establishing the Diagnosis
 
-Colon ischemia (CI) results when blood flow to the colon falls below the level needed to sustain colonocyte metabolic function. Unlike [[acute-mesenteric-ischemia|acute mesenteric ischemia]] (AMI) — which involves the small bowel and drives urgent angiographic evaluation — CI is usually **segmental**. Watershed segments lie between two vascular supplies: the **splenic flexure (Griffith's point)** and the **sigmoid colon (Sudeck's point)**; the rectum is uncommonly involved because of its dual splanchnic + systemic supply. CI causes **9–24% of all hospitalizations for [[acute-lower-gi-bleeding|acute lower gastrointestinal (GI) bleeding]]**, ranking first to third behind [[colorectal-cancer|colorectal malignancy]] in large epidemiologic surveys. [[acg-2015-colon-ischemia]]
+- **Definition:** colon ischemia (CI) = colonic blood flow too low to sustain colonocyte metabolism; usually **segmental** [[acg-2015-colon-ischemia]]
+- **Watershed segments:** splenic flexure (Griffith's point), sigmoid (Sudeck's point); rectum uncommonly involved (dual splanchnic + systemic supply)
+- Unlike [[acute-mesenteric-ischemia|acute mesenteric ischemia]] (AMI), vascular imaging is **not** indicated in most patients — colonic flow has usually returned to normal by presentation
+- **9–24% of hospitalizations for [[acute-lower-gi-bleeding|acute lower gastrointestinal (GI) bleeding]]** — first to third behind [[colorectal-cancer|colorectal malignancy]] in large surveys
 
 **Classic presentation** *(Strong, very low)* [[acg-2015-colon-ischemia]]:
 
@@ -36,7 +40,11 @@ Colon ischemia (CI) results when blood flow to the colon falls below the level n
 - **Hematochezia points to non–isolated right colon ischemia (non-IRCI)** *(Strong, very low)* — patients with **IRCI more often have pain than bleeding** (only 25–46% of IRCI have rectal bleeding)
 - Occurs at all ages but **rises with age, especially after 49 y**; **women are 57–76%** of large series, with female predominance greatest after age 69
 
-**Epidemiology / course:** annual incidence 15.6–17.7/100,000. Symptoms generally resolve in 2–3 days and the colon heals in 1–2 weeks; severe injury may take up to 6 months to heal (patient usually asymptomatic meanwhile). Cumulative recurrence ≈3% at 1 y, 5% at 2–3 y, 6% at 4 y, 10% at 5–6 y. Mortality across large series **4–12%**. [[acg-2015-colon-ischemia]]
+**Course** [[acg-2015-colon-ischemia]]:
+
+- Symptoms resolve in 2–3 days; colon heals in 1–2 weeks (severe injury: up to 6 months, usually asymptomatic meanwhile)
+- Cumulative recurrence (one study) 3% at 1 y, 5% at 2–3 y, 6% at 4 y, 10% at 5–6 y
+- Mortality in large series **4–12%**
 
 **Who to suspect — risk factors (best-practice summary statements; Grading of Recommendations Assessment, Development and Evaluation [GRADE] not applicable)** [[acg-2015-colon-ischemia]]:
 
@@ -50,13 +58,14 @@ Colon ischemia (CI) results when blood flow to the colon falls below the level n
 
 **Key diagnostic steps:**
 
-1. **Computed tomography (CT) abdomen/pelvis with intravenous (IV) and oral contrast** — first imaging modality of choice, to assess **distribution and phase** of colitis *(Strong, moderate)*. Findings that suggest CI: segmental bowel wall thickening, edema, **thumbprinting**, pericolonic fat stranding ± ascites *(Strong, moderate)* — but **nonspecific** (only 36.4% of emergency department (ED) patients with CT colitis had ischemia). Also excludes [[diverticulitis]] and other mimics.
-2. **[[colonoscopy|Colonoscopy]] within 48 h of presentation** — confirms the diagnosis *(Strong, low)*. **Insufflate minimally** *(Conditional, very low)*. Characteristic: segmental hemorrhagic, edematous mucosa with abrupt transition; ulceration; cyanotic/necrotic mucosa when severe. **Biopsy the mucosa except in gangrene** *(Strong, very low)*.
-3. **Multiphasic CT angiography (CTA)** — perform in **suspected IRCI** or **any patient in whom AMI cannot be excluded** *(Strong, moderate)*. If CI may herald AMI (IRCI, severe pain without bleeding, atrial fibrillation) and multiphasic CT is negative for occlusive disease, **consider traditional splanchnic angiography** *(Conditional, low)*.
+1. **Computed tomography (CT) abdomen/pelvis with intravenous (IV) and oral contrast** — first imaging modality of choice, to assess **distribution and phase** of colitis *(Strong, moderate)*. Suggestive findings: bowel wall thickening, edema, **thumbprinting** *(Strong, moderate)* — **nonspecific** (36.4% of patients with CT colitis in one study had ischemia). Also excludes [[diverticulitis]] and other conditions.
+2. **[[colonoscopy|Colonoscopy]] within 48 h of presentation** — confirms the diagnosis *(Strong, low)*. **Insufflate minimally** *(Conditional, very low)*; carbon dioxide (CO₂) is the best insufflating agent — use whenever available. **Biopsy the mucosa except in gangrene** *(Strong, very low)*.
+3. **Multiphasic CT angiography (CTA)** — **suspected IRCI** or **any patient in whom AMI cannot be excluded** *(Strong, moderate)*. CI may herald AMI (IRCI, severe pain without bleeding, atrial fibrillation) and multiphasic CT negative for occlusive disease → **consider traditional splanchnic angiography** *(Conditional, low)*.
 4. **Colonic pneumatosis and portomesenteric venous gas on CT or magnetic resonance imaging (MRI) predict transmural infarction** *(Strong, moderate)*.
-5. **Labs**: complete blood count (CBC), metabolic panel, lactate, lactate dehydrogenase (LDH), creatine kinase (CK). Laboratory testing should be used **to help predict severity**, not to make the diagnosis; **decreased hemoglobin, low serum albumin, and metabolic acidosis predict severity**.
+5. **Labs (Table 5)** — albumin, amylase, complete blood count (CBC), comprehensive electrolyte panel, creatine kinase (CK), lactate, lactate dehydrogenase (LDH); stool *C. difficile* toxin, culture, ova and parasites. Used **to help predict severity**, not to diagnose; **decreased hemoglobin, low serum albumin, and metabolic acidosis predict severity** (summary statements).
 
-> [[colonoscopy|Colonoscopy]] must **not** be performed with signs of acute peritonitis or evidence of irreversible ischemic damage (gangrene, pneumatosis) *(Strong, very low)* — proceed to surgical evaluation. In **severe CI**, use CT to map distribution and perform only a **limited colonoscopy halted at the distalmost extent of disease** *(Strong, low)*.
+> [!pitfall] No colonoscopy with peritonitis or gangrene
+> Colonoscopy should **not** be performed with signs of acute peritonitis or irreversible ischemic damage (gangrene, pneumatosis) *(Strong, very low)*. In **severe CI**, CT maps the distribution; colonoscopy is **limited, halted at the distal-most extent of disease** *(Strong, low)* ([[acg-2015-colon-ischemia]]).
 
 ### Severity Assessment
 
@@ -66,12 +75,14 @@ Severity classification and management (Table 6, American College of Gastroenter
 |---|---|---|
 | **Mild** | Typical CI symptoms with segmental colitis **not** isolated to the right colon and **none** of the moderate-disease factors below | Observation; supportive care |
 | **Moderate** | CI plus **up to 3** of: male sex; hypotension (systolic blood pressure [SBP] <90 mm Hg); tachycardia (heart rate >100 bpm); abdominal pain without rectal bleeding; blood urea nitrogen (BUN) >20 mg/dL; hemoglobin (Hgb) <12 g/dL; LDH >350 U/L; serum sodium <136 mEq/L; white blood cell count (WBC) >15 ×10⁹/L; colonic mucosal ulceration on colonoscopy | Correct cardiovascular abnormalities (e.g., volume replacement); broad-spectrum antibiotics; surgical consultation |
-| **Severe** | CI plus **>3** of the moderate factors, **or any** of: peritoneal signs; pneumatosis or portal venous gas on imaging; gangrene on colonoscopy; pancolonic distribution or IRCI | Emergent surgical consultation (treatment likely surgical); intensive care unit (ICU) transfer; correct cardiovascular abnormalities; broad-spectrum antibiotics |
+| **Severe** | CI plus **>3** of the moderate factors, **or any** of: peritoneal signs; pneumatosis or portal venous gas on imaging; gangrene on colonoscopy; pancolonic distribution or IRCI on imaging or colonoscopy | Emergent surgical consultation (treatment likely surgical); intensive care unit (ICU) transfer; correct cardiovascular abnormalities (e.g., volume replacement); broad-spectrum antibiotics. Figure 1 adds: consider CTA, magnetic resonance angiography (MRA) or mesenteric angiography; surgical intervention if possible |
+
+- Table 6 is a non-validated scheme built from risk factors for poor outcome; **surgical consultation is recommended once moderate or severe criteria are met** [[acg-2015-colon-ischemia]]
 
 **High-risk patterns:**
 
-- **IRCI** — superior mesenteric artery (SMA) compromise or shock states; **30-day mortality 20.3–22.5% vs 9.0–11.9%** for non-IRCI; **surgical intervention 54.9% vs 10.9%**; unfavorable outcome (death and/or colectomy) **33.6–40.9%**. Severe chronic kidney disease is ~3× as common in IRCI. Perform CTA for SMA evaluation.
-- **Pancolonic ischemia** (7.3% of cases) — **similarly poor prognosis to IRCI**: mortality **21.7%**; sepsis was the etiology in 70%. IRCI + pancolonic together accounted for **61% of episodes requiring surgery** (hazard ratio [HR] 14.6 for surgery or death).
+- **IRCI** — more atrial fibrillation, coronary artery disease and chronic kidney disease (severe chronic kidney disease ~3× as common); may herald superior mesenteric artery (SMA) occlusion. **30-day mortality 20.3–22.5% vs 9.0–11.9%** for non-IRCI; **surgery 54.9% vs 10.9%**; unfavorable outcome (death and/or colectomy) **33.6–40.9%**
+- **Pancolonic ischemia** (7.3% of cases) — prognosis similar to IRCI: mortality **21.7%**; sepsis the etiology in 70%. IRCI + pancolonic = **61% of episodes requiring surgery** (hazard ratio [HR] 14.6 for surgery or death)
 
 **Perioperative mortality — ICMR (Ischemic Colitis Mortality Risk) score.** When considering mortality risk for a patient going to surgery for acute CI, the ICMR factors should be used (best-practice summary statement; GRADE not applicable). **One point each** (Table 11): [[acg-2015-colon-ischemia]]
 
@@ -106,13 +117,12 @@ Severity classification and management (Table 6, American College of Gastroenter
 
 | Type | Characteristics |
 |---|---|
-| **Reversible ischemic colopathy** | Subepithelial hemorrhage/edema that resorbs; **>50% of cases are reversible** |
-| **Transient segmental ischemic colitis** | Mucosal disease that heals; may leave a stricture |
-| **Chronic segmental ischemic colitis** | **>3 months** of typical symptoms with biopsy confirmation; recurrent fever/leukocytosis/septicemia signal a persisting portal of bacterial entry; resection of the unhealed segment is curative |
-| **Ischemic stricture** | Muscularis propria replaced by fibrous tissue in **3.3–9.4%** of cases (**14.3%** with moderate CI); **most are asymptomatic** — symptomatic strictures are rare |
-| **Gangrenous colitis** | Transmural infarction — increasing tenderness, guarding, rebound, fever, ileus; **9.9%** of cases; surgical emergency |
-| **Universal fulminant colitis** | Toxic colitis with peritonitis and rapid progression; **2.5%** of cases |
-| **IRCI** | Right colon isolated; SMA/hemodynamic etiology; high mortality (above) |
+| **Reversible: colopathy / transient colitis** | Colopathy = subepithelial hemorrhage or edema; colitis = overlying mucosa ulcerates as edema and blood resorb (usually within 3 days); ulcers may persist months while asymptomatic. **More than half of CI is reversible** |
+| **Ischemic stricture** | Muscularis propria replaced by fibrous tissue in **3.3–9.4%** (**14.3%** with moderate CI); **most asymptomatic** — symptomatic strictures rare |
+| **Gangrenous colitis** | Transmural infarction — increasing tenderness, guarding, rebound, rising temperature, paralytic ileus; **9.9%** of cases |
+| **Universal fulminant colitis** | Sudden toxic colitis, peritonitis, rapid progression; **2.5%** of cases |
+| **Chronic segmental ischemic colitis** | Proposed definition: **>3 months** of typical symptoms + biopsy confirmation; existence as a unique entity unproven. Recurrent fever, leukocytosis or septicemia → a segment still acting as a portal for bacteria |
+| **IRCI** | Right colon isolated; worst prognosis (above) |
 
 - Rare: **anal passage of a colonic "cast"** (25–120 cm, typically 2–4 weeks after the insult, always left-sided) — full-thickness casts require **urgent surgery**.
 
@@ -122,37 +132,43 @@ Severity classification and management (Table 6, American College of Gastroenter
 
 *Workup: see [[acute-lower-gi-bleeding]].*
 
-- **[[acute-mesenteric-ischemia|AMI]]** — involves small bowel; abrupt severe pain; CT angiography required urgently; does not cause hematochezia early
-- **Infectious colitis** — [[campylobacter-infection|Campylobacter]], [[shiga-toxin-producing-e-coli|Shiga toxin–producing *Escherichia coli* (STEC)]] O157:H7, [[clostridioides-difficile|Clostridioides difficile]]; stool cultures, *C. difficile* infection (CDI) testing; younger patients, exposure history
-- **[[crohns-disease]]** — may have right colon predominance like IRCI; chronic course; may have terminal ileal involvement; biopsy shows transmural inflammation + granulomas
-- **[[ulcerative-colitis]]** — continuous disease from rectum; not segmental; usually no abrupt onset
-- **[[radiation-proctopathy|Radiation proctocolitis]]** — history of pelvic radiation; telangiectasias on endoscopy
-- **[[microscopic-colitis|Microscopic colitis]]** — watery, nonbloody diarrhea; normal colonoscopy; requires biopsy
-- **[[colorectal-cancer|Colon adenocarcinoma]]** — can obstruct mesenteric vessel and cause downstream CI; CT may show mass
+Abdominal pain + bloody diarrhea has a broad differential; clinical diagnosis of CI is inaccurate (9% correctly identified at presentation in one emergency department study) [[acg-2015-colon-ischemia]]:
+
+- **[[acute-mesenteric-ischemia|AMI]]** — small-intestinal; IRCI may be its heralding sign → multiphasic CTA (above)
+- **Infectious colitis** — stool culture, ova and parasites, *[[clostridioides-difficile|Clostridioides difficile]]* toxin; test **all patients with bloody diarrhea** for [[shiga-toxin-producing-e-coli|*Escherichia coli* O157:H7]]; pseudomembranes on colonoscopy favor *C. difficile*
+- **[[crohns-disease|Crohn's disease]]** — aphthous ulcers on colonoscopy suggest it; acute severe CI can mimic inflammatory bowel disease (chronic ulcers, crypt abscesses, pseudopolyps)
+- **[[ulcerative-colitis|Ulcerative colitis]]**
+- **[[colorectal-cancer|Colon adenocarcinoma]]** — CI usually lies **proximal** to the tumor; on CT, ischemic segments are thinner (1.0 vs 2.0 cm) and longer (10.1 vs 5.9 cm) than tumor segments (one small study)
+- **Diverticulitis** — shares fat stranding with wall thickening on CT; CT helps exclude it
 
 ---
 
 ## Diagnostics
 
-*The core sequence (CT → colonoscopy within 48 h → CTA when AMI is in play) and its grades are under [[#Establishing the Diagnosis]]; this section covers what those tests add and what is **not** indicated.*
+*Core sequence and grades: [[#Establishing the Diagnosis]].* [[acg-2015-colon-ischemia]]
 
-**Imaging — supporting points** [[acg-2015-colon-ischemia]]:
+**Imaging:**
 
-- CT is worth obtaining specifically in **moderate or severe CI** (Table 6 strata) even if not done on admission — these patients are at highest risk of poor outcome and the distribution changes management
-- CTA is **not routine**; reserve for suspected IRCI, clinical concern for [[acute-mesenteric-ischemia|AMI]], or surgical vascular mapping
-- **Barium enema (BE) is obsolete for diagnosis** — replaced by CT and colonoscopy; its residual use is following an ischemic stricture (CT colonography or other imaging can serve the same purpose)
+- No CT on admission → obtain it once **moderate or severe CI** (Table 6) is recognized — highest risk of poor outcome
+- CTA/vascular imaging **not routine**; dedicated multiphasic CT for IRCI or when AMI cannot be distinguished (severe pain with little or no bleeding). In IRCI, CTA initially or before discharge
+- Pneumoperitoneum, portal venous gas and pneumatosis are ominous but do not always mean nonviable bowel; in CI, any one is still an indication for prompt operation
+- **Barium enema (BE)** — largely replaced by CT and colonoscopy; now mainly to follow ischemic strictures (CT colonography or other imaging can serve)
 
-**Endoscopy — supporting points:**
+**Colonoscopy and pathology:**
 
-- Colonoscopy defines distribution and depth and allows mucosal biopsy, which is what BE/CT cannot do
-- **Do not routinely repeat colonoscopy to document mucosal healing** once the patient is asymptomatic after the index episode — **there are no data supporting a benefit** [[acg-2015-colon-ischemia]]. Re-evaluate only for persisting symptoms, suspected stricture, or recurrence
+- Correlation between endoscopic appearance and clinical severity is not absolute — even boggy, purple mucosa may resolve; judge surgery on the whole clinical picture
+- Histology rarely diagnostic: pathognomonic infarction or ghost cells are infrequent
+- **No routine repeat colonoscopy** to prove healing once asymptomatic — no data support a benefit
 
-**Laboratory:**
+**Strength of diagnosis — modified Brandt and Boley criteria (Table 8):**
 
-- Labs are used **to predict severity, not to make the diagnosis** — no single test is diagnostic [[acg-2015-colon-ischemia]]
-- **Decreased hemoglobin, low serum albumin, and metabolic acidosis** predict severity; lactate, LDH, and CK are obtained as part of the same assessment
-- Stool studies to exclude infectious colitis ([[clostridioides-difficile|CDI]] testing, enteric pathogens) before finalizing the diagnosis
-- **Thrombophilia evaluation** — consider in **young patients with CI** and in **all patients with recurrent CI** *(best-practice summary statement)*. Reported associations include **antiphospholipid syndrome** (notably the "catastrophic" variant) and **factor V Leiden**; the guideline does not specify a required panel
+| | Clinical | Colonoscopy | Pathology | Culture |
+|---|---|---|---|---|
+| **Definite** | Consistent with CI | Consistent with CI | Consistent with CI | Negative |
+| **Probable** | Consistent with CI | Consistent with CI | Not performed or negative within 72 h | Negative after 12 h of antimicrobial therapy |
+| **Possible** | Consistent with CI | Not performed, negative, or nonspecific within 72 h | Not performed or negative within 72 h | Not performed |
+
+**Thrombophilia** (who to test: risk factors above): routine coagulation testing in most patients not justified. Reported associations include protein C, protein S and antithrombin III deficiency, factor V Leiden, and the "catastrophic" antiphospholipid syndrome; no panel is specified
 
 ---
 
@@ -160,18 +176,63 @@ Severity classification and management (Table 6, American College of Gastroenter
 
 ### Initial Management
 
-**Most cases of CI resolve spontaneously and require no specific therapy** *(Strong, low)* [[acg-2015-colon-ischemia]].
+**Most cases of CI resolve spontaneously and require no specific therapy** *(Strong, low)* [[acg-2015-colon-ischemia]]. Treatment follows severity (Table 6):
 
-**Mild CI:**
+```mermaid
+flowchart TD
+    A(["Clinical assessment, vital signs, serology<br/>(WBC, Hgb, BUN, LDH, electrolytes)"])
+    A -- "Mild: typical symptoms, none of the Table 6 risk factors" --> M1["CT abdomen and pelvis"]
+    M1 -- "Normal or abnormal" --> M2["Consider colonoscopy and biopsy"]
+    M2 --> O(["Observation and supportive care"])
+    M2 -- "Consistent with CI, no ulceration" --> O
+    M2 -- "Consistent with CI, ulceration" --> S
+    A -- "Moderate: up to 3 Table 6 risk factors" --> D1["CT abdomen and pelvis"]
+    D1 -- "Non-IRCI" --> D2["Consider colonoscopy and biopsy"]
+    D2 --> S(["Supportive care, correct cardiovascular abnormalities,<br/>volume replacement, broad-spectrum antimicrobials"])
+    D1 -- "IRCI on CT (or colonoscopy)" --> D3["Consider CTA or MRA"]
+    D1 --> V["Vascular occlusion"]
+    D3 --> V
+    V --> MA["Mesenteric angiography"]
+    V --> SE(["Surgical evaluation"])
+    MA --> SE
+    MA -- "Occlusion relieved" --> S
+    MA -- "Occlusion not relieved" --> SE
+    class A start
+    class M1,M2,D1,D2,D3,V,MA test
+    class O,S,SE act
+```
+*Management of suspected CI — mild and moderate branches (severe branch: Table 6 above)*
+*Source: redrawn from ACG 2015 Figure 1*
+*[[acg-2015-colon-ischemia|ACG 2015 Colon Ischemia Guideline]]*
+*WBC = white blood cell count · Hgb = hemoglobin · BUN = blood urea nitrogen · LDH = lactate dehydrogenase · CT = computed tomography · CI = colon ischemia · IRCI = isolated right colon ischemia · CTA = CT angiography · MRA = magnetic resonance angiography*
 
-- Supportive care — bowel rest, IV fluids, correction of cardiovascular abnormalities
-- **Antimicrobials are not recommended at this stratum** — the graded recommendation restricts them to moderate/severe disease
-- Symptoms generally resolve in 2–3 days; monitor for deterioration and for restratification into moderate/severe
+**Supportive care:** fasting/bowel rest, IV fluids, correction of precipitating conditions; parenteral nutrition if a protracted course is anticipated.
 
-**Moderate CI:**
+**Antimicrobials** [[acg-2015-colon-ischemia]]:
 
-- Supportive care as above plus **antimicrobial therapy** *(Strong, very low)* — the guideline says **"broad-spectrum"** and specifies no agent, combination, or duration; no randomized human trial stratified by severity exists. [[acg-2015-colon-ischemia]] states a properly designed randomized controlled trial (RCT) of antibiotics stratified by severity is unlikely ever to be performed, and directs the reader to an intra-abdominal-infection guideline for the regimen
-- Surgical consultation (Table 6)
+- **Consider for moderate or severe disease** *(Strong, very low)* — based on animal models, retrospective series and expert opinion; an RCT stratified by severity is unlikely ever to be done
+- **Regimen:** broad, covering anaerobes — an **anti-anaerobic agent plus a fluoroquinolone, an aminoglycoside, or a third-generation cephalosporin**
+- **Duration:** at least **72 h**, then reassess → not improved: infectious disease consultation; symptomatically improved: consider a **7-day course**
+- After resection (source control of intra-abdominal infection), [[sis-2024-intra-abdominal-infection|SIS 2024]]: **no more than four days (96 h)** after adequate source control *(1-A)*; dose within one hour before incision if two or more half-lives of the prior dose have passed *(1-B)*
+
+**Glucocorticoids:** not recommended, except for CI complicating a vasculitis (steroids then treat the vasculitis). No published experience supports steroids, sulfasalazine, aminosalicylates or fatty acid enemas for CI.
+
+### Surgery
+
+**Rec 2** — consider surgery for CI with **hypotension, tachycardia, and abdominal pain without rectal bleeding**; for **IRCI and pancolonic CI**; and with **gangrene** *(Strong, moderate)* [[acg-2015-colon-ischemia]].
+
+**Indications for surgery (Table 9):**
+
+| Timing | Indications |
+|---|---|
+| **Acute** | Peritoneal signs · massive bleeding · universal fulminant colitis ± toxic megacolon · portal venous gas and/or pneumatosis intestinalis on imaging · deteriorating clinical condition |
+| **Subacute** | Acute segmental CI failing to respond within 2–3 weeks (continued symptoms or protein-losing colopathy) · apparent healing but recurrent bouts of sepsis |
+| **Chronic** | Symptomatic colon stricture · symptomatic segmental ischemic colitis |
+
+- Necrotic bowel without surgery → mortality approaches 100%
+- **Procedure** depends on the affected segment: total/subtotal colectomy, right hemicolectomy, or segmental colectomy, with primary anastomosis or [[ostomy-management|diverting stoma]]
+- Recurrent sepsis after symptomatic recovery = short unhealed segment acting as a bacterial portal; **its resection is curative**
+- Perioperative risk: ICMR score under [[#Severity Assessment]]
 
 **Regimen — from [[sis-2024-intra-abdominal-infection|SIS 2024]]**, whose risk strata map onto CI severity (moderate CI ≈ lower risk; severe CI with sepsis/septic shock or Acute Physiology and Chronic Health Evaluation [APACHE]-II ≥10 ≈ higher risk):
 
