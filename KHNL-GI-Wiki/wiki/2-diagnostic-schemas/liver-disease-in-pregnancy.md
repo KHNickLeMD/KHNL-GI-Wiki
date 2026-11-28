@@ -4,6 +4,8 @@ category: diagnostic-schema
 tags: [pregnancy, liver-disease, ihcp, intrahepatic-cholestasis, aflp, acute-fatty-liver, hellp, hyperemesis-gravidarum, preeclampsia, eclampsia, hepatitis-b, hepatitis-c, hpb, liver]
 created: 2026-05-19
 updated: 2026-11-28
+quality_reviewed: 2026-11-28
+verified: 2026-11-28
 sources: [aga-2024-pregnancy-gi-liver, acg-2016-liver-disease-pregnancy, aasld-2021-reproductive-liver, easl-2025-autoimmune-hepatitis, idsa-2024-ciai-imaging-cholecystitis-cholangitis, idsa-2024-ciai-risk-imaging-microbiology]
 ---
 
@@ -37,7 +39,7 @@ sources: [aga-2024-pregnancy-gi-liver, acg-2016-liver-disease-pregnancy, aasld-2
 - Three groups ([[aasld-2021-reproductive-liver|American Association for the Study of Liver Diseases (AASLD) 2021]]):
   - **Unique to pregnancy** — hyperemesis gravidarum (HG), intrahepatic cholestasis of pregnancy (ICP), preeclampsia/eclampsia, hemolysis, elevated liver enzymes, low platelets (HELLP) syndrome, acute fatty liver of pregnancy (AFLP)
   - **Exacerbated by pregnancy** — gallstones, vascular diseases, [[cirrhosis]]
-  - **Coincidental** — viral hepatitis, [[drug-induced-liver-injury|drug-induced liver injury (DILI)]], [[autoimmune-hepatitis|autoimmune hepatitis (AIH)]], others
+  - **Coincidental** to pregnancy (AASLD gives no examples)
 
 ### Normal Liver Tests in Pregnancy
 
@@ -110,9 +112,9 @@ sources: [aga-2024-pregnancy-gi-liver, acg-2016-liver-disease-pregnancy, aasld-2
 
 - Biliary: cholelithiasis (3.5% of pregnancies), [[acute-cholecystitis|cholecystitis]], [[choledocholithiasis]], [[acute-cholangitis|cholangitis]], [[acute-pancreatitis|biliary pancreatitis]] ([[acg-2016-liver-disease-pregnancy]])
 - Viral: [[hepatitis-a|hepatitis A virus (HAV)]], [[chronic-hepatitis-b|hepatitis B virus (HBV)]], [[hepatitis-c-in-pregnancy|hepatitis C virus (HCV)]], [[hepatitis-e|hepatitis E virus (HEV)]], herpes simplex virus (HSV) — see [[#Viral Hepatitis in Pregnancy]]
-- Autoimmune/cholestatic: [[autoimmune-hepatitis|AIH]], [[primary-biliary-cholangitis|primary biliary cholangitis (PBC)]], [[primary-sclerosing-cholangitis|primary sclerosing cholangitis (PSC)]]
+- Autoimmune/cholestatic: [[autoimmune-hepatitis|autoimmune hepatitis (AIH)]], [[primary-biliary-cholangitis|primary biliary cholangitis (PBC)]], [[primary-sclerosing-cholangitis|primary sclerosing cholangitis (PSC)]]
 - Metabolic/genetic: [[wilson-disease|Wilson disease (WD)]], [[nafld-masld|nonalcoholic fatty liver disease]]; also [[celiac-disease]], vascular disease ([[budd-chiari-syndrome]]) — AASLD Figure 3
-- DILI; [[cirrhosis]] and [[portal-hypertension]]; liver masses ([[hepatic-hemangioma]], [[focal-nodular-hyperplasia]], [[hepatocellular-adenoma]])
+- [[drug-induced-liver-injury|Drug-induced liver injury (DILI)]]; [[cirrhosis]] and [[portal-hypertension]]; liver masses ([[hepatic-hemangioma]], [[focal-nodular-hyperplasia]], [[hepatocellular-adenoma]])
 
 ---
 

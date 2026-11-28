@@ -4,6 +4,8 @@ category: diagnostic-schema
 tags: [ascites, cirrhosis, saag, paracentesis, diuretics, tips]
 created: 2026-05-15
 updated: 2026-11-28
+quality_reviewed: 2026-11-28
+verified: 2026-11-28
 sources: [aasld-2021-ascites-sbp-hrs, aga-2025-ascites-cirrhosis, aga-2024-vasoactive-albumin-cirrhosis, baveno-viii-2026-portal-hypertension, baveno-vii-2022-portal-hypertension]
 ---
 
@@ -42,7 +44,7 @@ sources: [aasld-2021-ascites-sbp-hrs, aga-2025-ascites-cirrhosis, aga-2024-vasoa
 
 ### Grade and Treatment Response
 
-American Association for the Study of Liver Diseases (AASLD) 2021 Table 5 ([[aasld-2021-ascites-sbp-hrs]]):
+American Association for the Study of Liver Diseases (AASLD) 2021 grades (Table 5) and first-line treatment (text) ([[aasld-2021-ascites-sbp-hrs]]):
 
 | Grade (amount) | Finding | First-line treatment |
 |---|---|---|
@@ -97,7 +99,7 @@ Operative definitions (AASLD 2021 Table 7):
   - hyponatremia — decrease **>10 mmol/L** or absolute value **<125 mmol/L**
   - hypo- or hyperkalemia — potassium **<3 mmol/L or >6 mmol/L**
   - [[hepatic-encephalopathy|hepatic encephalopathy]]
-- American Gastroenterological Association (AGA) 2025 Table 1 uses the same definition and subtypes ([[aga-2025-ascites-cirrhosis]]).
+- American Gastroenterological Association (AGA) 2025 uses the same definition (Table 1) and subtypes (text) ([[aga-2025-ascites-cirrhosis]]).
 
 ---
 
@@ -229,7 +231,7 @@ flowchart TD
 | Furosemide | 40 mg/day | 160 mg/day | Titrate by response and tolerability; 160 mg/day = accepted threshold for medical refractoriness |
 | Torsemide or bumetanide | — | — | May improve natriuresis after a suboptimal furosemide response |
 
-Doses: [[aasld-2021-ascites-sbp-hrs]] (AGA ranges: [[#Overview]] caption).
+Doses: [[aasld-2021-ascites-sbp-hrs]]; morning dosing: [[aga-2025-ascites-cirrhosis]] (AGA ranges: [[#Overview]] caption).
 
 - **Combine from the start (AGA 2025, newer — governs):** furosemide + spironolactone in a **40:100 ratio** enhances natriuresis and diuresis while maintaining normokalemia, outperforming mineralocorticoid-receptor-antagonist monotherapy or sequential use. Mild, asymptomatic ascites → low-dose diuretics or sodium restriction alone ([[aga-2025-ascites-cirrhosis]]).
   - *Contradiction:* AASLD 2021 cites trials in which a **first episode** responded adequately to an aldosterone antagonist alone, with combination better for long-standing ascites; its statement is "spironolactone **with or without** furosemide" ([[aasld-2021-ascites-sbp-hrs]]).

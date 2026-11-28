@@ -3,7 +3,9 @@ title: "Atrophic Gastritis"
 category: disease-script
 tags: [atrophic-gastritis, gastric-premalignant-conditions, h-pylori, autoimmune-gastritis, pernicious-anemia, correa-cascade, gastric-cancer, neuroendocrine-tumor]
 created: 2026-05-15
-updated: 2026-11-27
+updated: 2026-11-28
+quality_reviewed: 2026-11-28
+verified: 2026-11-28
 sources: [aga-2021-atrophic-gastritis, acg-2025-gastric-premalignant, lenti-2025-ueg-malabsorption-part-2]
 ---
 
@@ -50,7 +52,7 @@ Intestinal metaplasia on gastric histopathology almost invariably implies underl
 **Who to suspect:**
 
 - Unexplained iron deficiency or vitamin B-12 deficiency
-- Non-White racial/ethnic minority or early-generation immigrant from a high gastric cancer incidence country
+- Racial/ethnic minority group or early-generation immigrant from a high gastric cancer incidence country
 - Established H. pylori infection (past or current)
 - Known autoimmune disease, especially autoimmune thyroid disease (up to 1/3 have AIG)
 - Intestinal metaplasia (IM) reported on gastric biopsies without explicit AG diagnosis
@@ -60,25 +62,27 @@ Intestinal metaplasia on gastric histopathology almost invariably implies underl
 
 ### Severity Assessment
 
-AG severity and extent determine gastric cancer risk. Two validated staging systems — **Operative Link for Gastritis Assessment (OLGA) / Operative Link for [[gastric-intestinal-metaplasia|Gastric Intestinal Metaplasia]] Assessment (OLGIM)** (histopathologic) and **Kimura-Takemoto** (endoscopic). Both are covered here.
+AG severity and extent determine gastric cancer risk. Staging: **Operative Link for Gastritis Assessment (OLGA) / Operative Link for [[gastric-intestinal-metaplasia|Gastric Intestinal Metaplasia]] Assessment (OLGIM)** (histopathologic) and **Kimura-Takemoto** (endoscopic).
 
 **OLGA / OLGIM:**
 
 - Stage = the **combination** of histopathologic severity (score **0–3**) in **each** anatomic compartment — antrum/incisura and corpus — scored for **atrophy** (OLGA) or for **IM** (OLGIM). Requires biopsies jarred separately from the two compartments (see [[#Biopsy Protocol — Updated Sydney Protocol]]) [[aga-2021-atrophic-gastritis]] [[acg-2025-gastric-premalignant]]
 - Stages run **0** (normal pathology) → **IV** (moderate/severe atrophy ± IM of **both** antrum and corpus) [[acg-2025-gastric-premalignant]]
-- **What "severity" means per compartment — the proportion of glands involved in the individual biopsies from that compartment** ([[acg-2025-gastric-premalignant]]): **IM in up to one-third of glands = mild; up to two-thirds = moderate; greater than two-thirds = severe.** Mild *atrophy* is hard to appreciate histologically, whereas extensive gland loss is readily apparent. Severity raises progression risk **independently of anatomic extent**, so moderate-to-severe AG/gastric intestinal metaplasia (GIM) is high-risk **even when limited to the antrum**
+- **Severity = proportion of glands involved in individual biopsies from each compartment** ([[acg-2025-gastric-premalignant]]): IM in **up to one-third = mild; up to two-thirds = moderate; greater than two-thirds = severe**. Mild atrophy is hard to see histologically. Severity raises risk **independently of extent** → moderate-to-severe AG/gastric intestinal metaplasia (GIM) is high-risk **even if antrum-limited**
 - **Focality** (a separate descriptor): **unifocal** = AG/GIM in **1** biopsy specimen; **multifocal** = **≥2**. Unifocal carries lower risk; both readings depend on adequate Sydney-protocol sampling
 
 | Stage | Risk band | Implication |
 |---|---|---|
-| 0–I | Low | No routine surveillance on stage alone |
+| 0–I | Low (vs III–IV) | No stage-based interval; mild AG → no surveillance ([[acg-2025-gastric-premalignant\|American College of Gastroenterology (ACG) 2025]] Rec 11) |
 | II | **Intermediate** | Individualized; surveillance q3y may be considered if multiple additional high-risk factors |
 | III–IV | **High** | Surveillance q3y (consider q2y with additional demographic/clinical risk factors, e.g. family history) |
 
 - **OLGIM vs OLGA:** OLGIM has **lower interobserver variability**, but **downstages** some high-risk individuals who have atrophy with limited IM
-- **Do not apply OLGA/OLGIM to autoimmune gastritis in the absence of H. pylori** — in H. pylori-negative AIG, atrophy and IM occur only in the corpus [[acg-2025-gastric-premalignant]]
 - Magnitude of the gradient (Singapore GCEP cohort, largest published gastric premalignant conditions (GPMC) cohort): early gastric neoplasia **543.8 per 10,000 person-years** with OLGIM III/IV vs **21.5** with OLGIM I
-- Adoption: widespread in Europe and some Asian/Latin American centers; only a limited number of US centers stage routinely
+- Only a limited number of US centers stage routinely
+
+> [!pitfall] No OLGA/OLGIM in H. pylori-negative AIG
+> In H. pylori-negative AIG, atrophy and IM occur only in the corpus — the staging does not apply ([[acg-2025-gastric-premalignant]] Box 1).
 
 **OLGA stage-assignment grid** — atrophy score (0 none, 1 mild, 2 moderate, 3 severe) in antrum (incl. incisura) × corpus ([[aga-2021-atrophic-gastritis|American Gastroenterological Association (AGA) 2021]] Supplementary Figure 1A):
 
@@ -105,7 +109,7 @@ AG severity and extent determine gastric cancer risk. Two validated staging syst
 - Open (O) types carry higher gastric cancer risk than limited (C-1–C-2) atrophy; **O2–O3 = severe/extensive atrophy → significantly higher risk**
 - Correlates well with OLGA for risk stratification, so it is a usable endoscopic surrogate where histologic staging is not reported
 
-*See Supplementary Figure 2 in [[aga-2021-atrophic-gastritis|AGA 2021 Atrophic Gastritis Guideline]] for example images: C-2 and O-2 atrophic borders on endoscopy, and stomach diagrams of the Kimura-Takemoto zones with the five updated Sydney biopsy sites.*
+*See Supplementary Figure 2 in [[aga-2021-atrophic-gastritis|AGA 2021 Atrophic Gastritis Guideline]] for C-2 and O-2 endoscopic images and the Kimura-Takemoto zone diagram.*
 
 ### Classification / Typing
 
@@ -113,7 +117,7 @@ AG severity and extent determine gastric cancer risk. Two validated staging syst
 |---|---|---|
 | Atrophy distribution | Antrum-dominant, expands proximally | Corpus/fundus dominant, antral sparing |
 | Earliest site | Incisura and antrocorpus transition → lesser curvature/antrum → corpus/fundus | Corpus (oxyntic glands destroyed by lymphocytes) |
-| Tests | Test for H. pylori (current or prior infection in most AG) | Parietal cell antibodies (PCA; sensitive, not specific), intrinsic factor antibodies (IFA; specific, <30% sensitive) |
+| Tests | Test for H. pylori (current or prior infection in most AG) | Parietal cell antibodies (PCA), intrinsic factor antibodies (IFA) — see [[#Serologic Workup]] |
 | Acid secretion | Lost as atrophy extends to corpus/fundus | Reduced → hypergastrinemia, enterochromaffin-like (ECL) cell hyperplasia |
 | Main cancer risk | [[gastric-adenocarcinoma\|Gastric adenocarcinoma]] | Type I neuroendocrine tumors (NETs); adenocarcinoma risk without H. pylori debated (see Therapeutics) |
 | Associated conditions | H. pylori infection | Autoimmune thyroid disease, type 1 diabetes mellitus (T1DM), Addison's |
@@ -145,19 +149,14 @@ AG severity and extent determine gastric cancer risk. Two validated staging syst
 
 - Light blue crest (LBC) sign: fine blue-white lines on epithelial surface crests (sensitivity/specificity ~90%)
 - White opaque substance (WOS/WOF): lipid droplet accumulation (specificity 100%, sensitivity ~50%)
-- LBC and WOS are best seen with magnifying narrow-band imaging (NBI); magnifying endoscopy is uncommon in the US, but the near-focus function of newer high-definition white-light endoscopes (HD-WLE) improves assessment
-- On HD-WLE, IM looks mildly nodular with a ridged or tubulovillous pattern
+- LBC and WOS best seen with magnifying narrow-band imaging (NBI); near focus on newer high-definition white-light endoscopes (HD-WLE) helps
+- On HD-WLE, IM looks mildly nodular, ridged or tubulovillous
 - HD-WLE with NBI (no magnification): sensitivity 87%, specificity 97% for IM; 92%/99% for dysplasia
 - Absent corpus rugal folds: sensitivity 67%, specificity 85% for moderate–severe corpus AG
 
 *See Figure 2 in [[aga-2021-atrophic-gastritis|AGA 2021 Atrophic Gastritis Guideline]] for example images: chronic AG on HD-WLE and NBI, IM with the light blue crest and white opaque field signs, and gastric NETs.*
 
-**Technique:**
-
-- High-quality systematic exam: adequate insufflation and cleansing, enough time; HD-WLE or image-enhanced endoscopy (e.g., NBI)
-- Mucosal cleansing: simethicone and 1% N-acetylcysteine may be considered (water alone may be insufficient)
-- Systematic photographic documentation: cardia, fundus, lesser and greater curvature of corpus and antrum, incisura angularis, pylorus
-- Targeted biopsies from any suspicious areas
+**Technique:** high-quality exam (insufflation, cleansing — simethicone and 1% N-acetylcysteine may be considered — adequate time, HD-WLE ± NBI), photodocumentation of cardia, fundus, corpus and antrum curvatures, incisura, pylorus; targeted biopsies of suspicious areas. Full quality standard: [[gastric-premalignant-conditions]].
 
 ### Biopsy Protocol — Updated Sydney Protocol
 
@@ -175,11 +174,7 @@ Minimum acceptable: 2 jars (antrum/incisura; body). Additional targeted biopsies
 
 ### Serologic Workup
 
-**All AG patients:**
-
-- H. pylori testing
-- Evaluate for anemia
-- Iron and vitamin B-12 status — irrespective of anemia, especially if corpus-predominant
+All AG: H. pylori, anemia, iron and B-12 — see [[#Therapeutics]].
 
 **Suspected AIG:**
 
@@ -187,7 +182,6 @@ Minimum acceptable: 2 jars (antrum/incisura; body). Additional targeted biopsies
 - PCA: most sensitive; false positives in H. pylori infection and other autoimmune diseases
 - IFA: low sensitivity (<30% in many studies) but high specificity; more often positive later in the disease
 - Autoantibodies alone have inadequate positive and negative predictive value for AIG — histology carries the diagnosis ([[acg-2025-gastric-premalignant]])
-- Autoimmune thyroid disease screening in all AIG; other autoimmune disease by presentation (see Therapeutics)
 
 **Serum pepsinogens (PG I, PG I:II ratio):** PG I <70 µg/L and PG I:II <3.0 = high sensitivity/specificity for severe corpus atrophy — not available for routine clinical use in the United States.
 
@@ -208,7 +202,7 @@ Minimum acceptable: 2 jars (antrum/incisura; body). Additional targeted biopsies
 | | Check PCA and IFA in patients with endoscopic/histologic findings consistent with AIG² |
 
 *Clinical management of atrophic gastritis*
-*Source: table from the AGA 2021 atrophic gastritis management algorithm*
+*Source: redrawn from AGA 2021 Figure 3 (algorithm for clinical management of AG)*
 *[[aga-2021-atrophic-gastritis|AGA 2021 Atrophic Gastritis Guideline]]*
 *AG = atrophic gastritis · AIG = autoimmune gastritis · PA = pernicious anemia · NET = neuroendocrine tumor · PCA = parietal cell antibodies · IFA = intrinsic factor antibodies*
 
@@ -217,7 +211,7 @@ Minimum acceptable: 2 jars (antrum/incisura; body). Additional targeted biopsies
 
 ### 1. H. Pylori Eradication (All AG Patients)
 
-Test all AG patients for H. pylori regardless of etiology (AGA 2021 BPA 6; for AIG also [[acg-2025-gastric-premalignant|American College of Gastroenterology (ACG) 2025]] Rec 18: nonserological test, strong). If positive, treat and confirm eradication with a **nonserological** test. Regimens and test choice: [[helicobacter-pylori-infection]].
+Test all AG patients for H. pylori regardless of etiology (AGA 2021 Best Practice Advice (BPA) 6; for AIG also ACG 2025 Rec 18: nonserological test, strong). If positive, treat and confirm eradication with a **nonserological** test. Regimens and test choice: [[helicobacter-pylori-infection]].
 
 - Eradication may restore normal mucosa in some; most have passed the "point of no return" where damage is irreversible
 - Eradication still reduces gastric cancer risk even with established atrophy
@@ -230,48 +224,47 @@ Evaluate for iron and vitamin B-12 deficiency in all AG patients, irrespective o
 - **Iron:** deficiency in up to 50% of corpus-predominant AG; often appears well before B-12 deficiency
 - **Vitamin B-12:** reduced intrinsic factor and acid; PA is the late-stage AIG form
 - AGA 2021 does not specify repletion route or dose
-- **European malabsorption consensus (Part 2, Statements 3.1.5 and 2.2.8 with their text; non-US, ungraded):** monitor B12 in **all** patients with intrinsic factor deficiency (e.g., autoimmune atrophic gastritis). Doses it prints ([[lenti-2025-ueg-malabsorption-part-2]]):
+- **European malabsorption consensus (non-US; Statement 3.1.5 and text):** monitor B12 in **all** patients with intrinsic factor deficiency (e.g., autoimmune atrophic gastritis); no AIG-specific dose. Doses it prints ([[lenti-2025-ueg-malabsorption-part-2]]):
   - Total gastrectomy, extensive ileal resection or persistent malabsorptive disease → **intramuscular 1000–2000 mcg every 1–3 months**
   - Food-bound cobalamin malabsorption → **lifelong oral 350 µg daily**, or the same intramuscular regimen
-  - Elderly: parenteral B12 only for severe anemia or neurological alterations; oral crystalline B12 may suffice in less severe cases
-  - It gives no dose specific to autoimmune atrophic gastritis
 
 ### 3. Endoscopic Surveillance
 
-Surveillance is by **high-quality [[upper-endoscopy|esophagogastroduodenoscopy (EGD)]]** with Sydney-protocol biopsies (see above), not a limited exam. No randomized trials; rationale is observational (severe AG, OLGA/OLGIM III/IV → more cancer). Decide by individual risk and shared decision-making.
+By **high-quality [[upper-endoscopy|esophagogastroduodenoscopy (EGD)]]** with Sydney-protocol biopsies. No randomized trials; rationale observational (severe AG, OLGA/OLGIM III/IV → more cancer). Individual risk + shared decision-making.
 
 | Scenario | Interval |
 |---|---|
-| Advanced AG — defined by anatomic extent + histologic grade (AGA 2021); severe AG in antrum or corpus (ACG 2025); moderate–severe AG and/or multifocal or incomplete GIM ([[aga-2025-gastric-cancer-screening\|AGA 2025]]) | **Every 3 years** (AGA 2021: "should be considered"; AGA 2025: more often may be considered with multiple other risk factors) |
-| Mild AG or low-risk GIM | No surveillance (ACG 2025, conditional) |
-| AIG | No defined interval — individualized assessment + shared decision-making (AGA 2021 BPA 8; ACG 2025 Rec 19). European Society of Gastrointestinal Endoscopy (ESGE) 2019: may benefit from every 3–5 years (low; weak) |
-| Newly diagnosed PA without a recent endoscopy | Endoscopy with topographic biopsies — confirm corpus-predominant AG, rule out prevalent neoplasia incl. NETs (AGA 2021 BPA 9). [[asge-2015-gastric-premalignant\|ASGE 2015]]: within 6 months of PA diagnosis; ACG 2025: consider, especially women ≥50 |
+| Advanced AG — defined by anatomic extent + histologic grade (AGA 2021 BPA 7); severe AG in biopsies of the antrum or corpus (ACG 2025 Rec 10) | **Every 3 years** (AGA 2021: "should be considered"; ACG 2025: suggest, conditional) |
+| Mild AG or low-risk GIM | No surveillance (ACG 2025 Rec 11, conditional) |
+| AIG | Formal recommendation not possible; individualized surveillance may be considered (ACG 2025 Rec 19, conditional) — interval set by the same GPMC risk factors (family history of gastric cancer, anatomic extent, severity), with HD-WLE + image-enhanced endoscopy. AGA 2021 BPA 8: optimal interval unclear; individualized + shared decision-making. Non-US (cited in AGA 2021): European Society of Gastrointestinal Endoscopy (ESGE) 2019 every 3–5 years (low; weak); Italian Society of Gastroenterology 2019 every 3–5 years for AG, in particular with PA (evidence B; grade 2) |
+| Newly diagnosed PA without a recent endoscopy | Endoscopy with topographic biopsies — confirm corpus-predominant AG, rule out prevalent neoplasia incl. NETs (AGA 2021 BPA 9). American Society for Gastrointestinal Endoscopy (ASGE), cited in AGA 2021: within 6 months of PA diagnosis. ACG 2025: consider at new PA diagnosis (gastric cancer risk highest in the first year), particularly women 50 years or older |
 | PA with new upper gastrointestinal (GI) symptoms | Endoscopy |
 
 **Factors that move the interval shorter or longer** (AGA 2021): quality of the baseline endoscopy, family history of gastric cancer, immigration from a high-incidence region, persistent H. pylori, smoking, dietary factors; also comorbidities and patient values.
 
 ### 4. Type I Gastric NETs
 
-Arise from parietal cell loss → hypochlorhydria → hypergastrinemia → enterochromaffin-like (ECL) cell hyperplasia → NET. Account for ~80%–90% of all gastric NETs; found in corpus/fundus.
+Arise from parietal cell loss → hypochlorhydria → hypergastrinemia → ECL cell hyperplasia → NET. AG-associated NETs ≈80%–90% of all gastric NETs, overwhelmingly type 1; found in corpus/fundus.
 
 - **Screen all AIG patients for type 1 NETs with upper endoscopy** (BPA 10)
 - Usually small (<10 mm), well differentiated, indolent; polypoid, slightly yellow or red on HD-WLE
 - Prognosis by size, depth of invasion, mitotic activity; metastasis **<10% if ≤2 cm, approaching 20% if >2 cm**
 
-| NET size | AGA 2021 | AGA 2025 (newer — governs) |
-|---|---|---|
-| <1 cm | Resect endoscopically; surveillance endoscopy every 1–2 years by NET burden | Indolent; endoscopists **may consider** resection |
-| 1–2 cm | Consider [[endoscopic-ultrasound\|endoscopic ultrasound (EUS)]] for depth of invasion and local metastasis | **Should be resected endoscopically** |
-| >2 cm, invasion past the submucosa, or lymph node metastasis | Surgical resection | >2 cm: cross-sectional imaging + surgical referral |
-| Surveillance | Every 1–2 years (interval not well defined) | Required; intervals not well defined |
+| NET | AGA 2021 (BPA 10 and text) |
+|---|---|
+| <1 cm | Resect endoscopically; consider surveillance endoscopy every 1–2 years by NET burden (optimal interval not well defined) |
+| >1–2 cm | Consider [[endoscopic-ultrasound\|endoscopic ultrasound (EUS)]] for depth of invasion and local metastasis |
+| >2 cm, invasion past the submucosa, or lymph node metastasis | Surgical resection |
+
+- Newer size-based management: [[gastroenteropancreatic-neuroendocrine-tumors]]
 
 ### 5. Autoimmune Comorbidity Screening (AIG)
 
-- Screen all AIG patients for autoimmune thyroid disease (BPA 12) — up to one-third of autoimmune thyroid disease patients have AIG; the CPU names no specific test
+- Screen all AIG patients for autoimmune thyroid disease (BPA 12) — up to one-third of autoimmune thyroid disease patients have AIG; AGA 2021 names no specific test
 - Low threshold to evaluate T1DM and Addison's disease when the clinical picture fits
 - ACG 2025 also lists nutritional deficiencies and dermatologic manifestations as nonneoplastic AIG complications
 
-**Adenocarcinoma risk in AIG is contested:** AGA 2021 cites ~7-fold (meta-analysis) and 2–4-fold (most studies) higher gastric cancer risk with PA; ACG 2025 (newer) finds that without H. pylori the risk appears similar to the general population, older studies not having controlled for H. pylori. Surveillance in AIG is therefore justified mainly by NET risk and possible cancer risk.
+**AIG is preneoplastic by definition** (corpus atrophy ± GIM; ACG 2025). **Its adenocarcinoma risk is contested:** AGA 2021 cites ~7-fold (meta-analysis) and 2–4-fold (most studies) higher gastric cancer risk with PA; ACG 2025 (newer) finds that without H. pylori the risk appears similar to the general population, older studies not having controlled for H. pylori. Surveillance in AIG is therefore justified mainly by NET risk and possible cancer risk.
 
 ---
 
