@@ -4,6 +4,8 @@ category: med
 tags: [tofacitinib, upadacitinib, filgotinib, jak-inhibitor, janus-kinase, small-molecule, oral, advanced-therapy, ibd, ulcerative-colitis, crohns, boxed-warning]
 created: 2026-09-07
 updated: 2026-11-28
+quality_reviewed: 2026-11-28
+verified: 2026-11-28
 sources: [acg-2025-uc, acg-2025-crohns, aga-2024-uc-pharm, aga-2025-crohns-pharm, acg-2025-ibd-preventive-care, aga-2024-ibd-malignancy, aga-2026-inpatient-ibd, global-consensus-2025-pregnancy-ibd]
 ---
 
@@ -123,7 +125,7 @@ Full AGA efficacy-tier tables live on [[ulcerative-colitis]] ([[aga-2024-uc-phar
 - **UC:** upadacitinib higher-efficacy in both positions; **tofacitinib moves up a tier after anti-TNF exposure**; naïve use falls outside the US label.
 - **CD: the tier inverts on prior exposure** — upadacitinib **lower** efficacy when naïve, **higher** after anti-TNF.
 - **First advanced therapy works best**; response and remission lower after failure of one or more advanced therapies ([[acg-2025-uc]] KC 42).
-- UC observational data, mostly TNF-exposed: upadacitinib gave higher clinical response, arthralgia improvement and endoscopic remission than ustekinumab, and fewer intravenous (IV) corticosteroid courses and colectomies over 12 mo than tofacitinib ([[acg-2025-uc]]).
+- UC observational data: upadacitinib gave higher clinical response, arthralgia improvement and endoscopic remission than ustekinumab (predominantly TNF-exposed population), and fewer intravenous (IV) corticosteroid courses and colectomies over 12 mo than tofacitinib ([[acg-2025-uc]]).
 
 > [!pearl] Colonic CD responds, ileal CD may not
 > Upadacitinib was **highly effective in isolated colonic disease, with no significant efficacy signal in ileal CD**; meta-analyses suggest the same split for JAK inhibitors ([[aga-2025-crohns-pharm]]). One factor offered for the low naïve-CD tier.
