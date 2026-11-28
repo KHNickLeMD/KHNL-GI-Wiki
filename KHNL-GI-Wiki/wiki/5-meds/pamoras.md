@@ -3,8 +3,8 @@ title: "PAMORAs (Peripherally Acting Mu-Opioid Receptor Antagonists)"
 category: med
 tags: [pamora, opioids, oic, constipation, naldemedine, naloxegol, methylnaltrexone, alvimopan, postoperative-ileus, drug-class]
 created: 2026-09-26
-updated: 2026-11-15
-sources: [aga-2019-opioid-induced-constipation, aga-2017-opioids-in-gastroenterology, rome-v-2026-bowel-disorders]
+updated: 2026-11-28
+sources: [aga-2019-opioid-induced-constipation, aga-2017-opioids-in-gastroenterology, rome-v-2026-bowel-disorders, ueg-epc-2026-acute-pancreatitis-pain]
 quality_reviewed: 2026-11-15
 ---
 
@@ -84,12 +84,13 @@ quality_reviewed: 2026-11-15
 - **Indication: laxative-refractory OIC.** PAMORAs are **not** first-line — laxatives are, and the AGA panel favored **scheduled** laxatives from **at least 2 classes** before escalating [[aga-2019-opioid-induced-constipation]].
 - The graded AGA statements (**2a–2c**), the laxative-refractory definition with its Bowel Function Index trigger, and the pooled efficacy and safety data for each agent are on [[opioid-induced-constipation]].
 - **Response target:** an improvement in SBM frequency **by ≥3 per week** was associated with consistent improvement in patient-reported outcomes [[aga-2017-opioids-in-gastroenterology]].
+- **[[acute-pancreatitis|Acute pancreatitis (AP)]]:** the European pain algorithm pairs every inpatient opioid step with **laxatives or PAMORAs**; in a recent randomized controlled trial, peripheral opioid antagonism did not improve AP severity ([[ueg-epc-2026-acute-pancreatitis-pain|UEG/EPC 2026]]).
 
 ---
 
 ## See Also
 
-[[opioid-induced-constipation]], [[chronic-constipation]], [[chronic-idiopathic-constipation]], [[lubiprostone]], [[prucalopride]], [[loperamide]], [[eluxadoline]], [[narcotic-bowel-syndrome]], [[ibd-pain-management]]
+[[opioid-induced-constipation]], [[chronic-constipation]], [[chronic-idiopathic-constipation]], [[lubiprostone]], [[prucalopride]], [[loperamide]], [[eluxadoline]], [[narcotic-bowel-syndrome]], [[ibd-pain-management]], [[acute-pancreatitis]]
 
 ---
 
@@ -98,3 +99,4 @@ quality_reviewed: 2026-11-15
 1. [[aga-2019-opioid-induced-constipation|American Gastroenterological Association Institute Guideline on the Medical Management of Opioid-Induced Constipation]]
 2. [[aga-2017-opioids-in-gastroenterology|Opioids in Gastroenterology: Treating Adverse Effects and Creating Therapeutic Benefits]]
 3. [[rome-v-2026-bowel-disorders|Bowel Disorders (Rome V, 2026)]]
+4. [[ueg-epc-2026-acute-pancreatitis-pain|European Interdisciplinary Guidelines on Pain Management in Acute Pancreatitis: UEG, EPC, EDS, ESDO, EAGEN, ESPGHAN, ESGAR, and ESPCG Evidence-Based Recommendations (2026)]]

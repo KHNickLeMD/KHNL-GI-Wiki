@@ -3,8 +3,8 @@ title: "Acute Pancreatitis"
 category: disease-script
 tags: [pancreatitis, acute-pancreatitis, hpb, gallstone-pancreatitis, necrotizing-pancreatitis, ercp, bisap, fluid-resuscitation, nutrition]
 created: 2026-05-07
-updated: 2026-11-25
-sources: [acg-2024-acute-pancreatitis, asge-2016-pancreatic-fluid-collections, asge-2015-benign-pancreatic-disease, demadaria-2022-waterfall, aga-2024-pregnancy-gi-liver, aga-2022-recurrent-pancreatitis-endoscopy, asge-2023-post-ercp-pancreatitis, aga-2020-cpu-pancreatic-necrosis, aga-2018-initial-management-acute-pancreatitis, bsg-2017-common-bile-duct-stones, idsa-2016-candidiasis, banks-2013-revised-atlanta-classification, wu-2008-bisap-score, sages-2026-walled-off-pancreatic-necrosis, aspen-sccm-2016-critical-care-nutrition]
+updated: 2026-11-28
+sources: [ueg-epc-2026-acute-pancreatitis-pain, acg-2024-acute-pancreatitis, asge-2016-pancreatic-fluid-collections, asge-2015-benign-pancreatic-disease, demadaria-2022-waterfall, aga-2024-pregnancy-gi-liver, aga-2022-recurrent-pancreatitis-endoscopy, asge-2023-post-ercp-pancreatitis, aga-2020-cpu-pancreatic-necrosis, aga-2018-initial-management-acute-pancreatitis, bsg-2017-common-bile-duct-stones, idsa-2016-candidiasis, banks-2013-revised-atlanta-classification, wu-2008-bisap-score, sages-2026-walled-off-pancreatic-necrosis, aspen-sccm-2016-critical-care-nutrition]
 ---
 
 # Acute Pancreatitis
@@ -220,7 +220,60 @@ flowchart TD
 
 ### 2. Pain Management
 
-⚠ **Analgesia is not covered.** [[acg-2024-acute-pancreatitis]] makes no recommendation on analgesic choice, dose, or route, and neither do the other sources backing this page.
+[[acg-2024-acute-pancreatitis|ACG 2024]] and [[aga-2018-initial-management-acute-pancreatitis|AGA 2018]] make no analgesic recommendation. The guidance below is European — [[ueg-epc-2026-acute-pancreatitis-pain|United European Gastroenterology/European Pancreatic Club (UEG/EPC) 2026]]: 39 of its 41 statements are weak, over half are ungraded good practice statements and the graded evidence is mostly low or very low certainty, and **it gives no drug doses or intervals**. Numbers in brackets are its statement numbers; GPS = ungraded good practice statement.
+
+**Assess**
+- Unidimensional scale — **numerical rating scale (NRS) preferred** over the visual analogue scale (GPS 3.3)
+- **Reassess every 5–60 min by intensity** (GPS 3.2); from general acute-pain data, every 5–15 min if severe (NRS >6), every 30–60 min if moderate (NRS <7)
+
+**Treat**
+
+```mermaid
+flowchart TD
+    A(["Pain with a diagnosis of acute pancreatitis"]) --> B(["NSAIDs and/or paracetamol IV or PO"])
+    B --> C["NRS of pain"]
+    C -- "Pain ≤3 on NRS" --> D(["Weak opioids IV or PO<br/>+ laxatives or PAMORAs"])
+    C -- "Pain >3 on NRS" --> E(["Strong opioids IV or PO<br/>+ laxatives or PAMORAs"])
+    D -- "Pain >3 on NRS" --> E
+    D -- "Pain between 1 and 3 on NRS" --> F(["Consider: supplementary neuromodulation ·<br/>adjuvant experimental analgesics ·<br/>complementary treatments including acupuncture"])
+    E -- "Pain between 1 and 3 on NRS" --> F
+    E -- "Pain >3 on NRS" --> G(["Epidural analgesia"])
+    class A start
+    class C test
+    class B,D,E,F,G act
+```
+*Treatment algorithm for acute pancreatitis pain (panel: low-quality evidence)*
+*Source: redrawn from Figure 2 of the UEG/EPC 2026 pain guideline*
+*[[ueg-epc-2026-acute-pancreatitis-pain|UEG/EPC 2026 Pain Management in Acute Pancreatitis]]*
+*NSAIDs = nonsteroidal anti-inflammatory drugs · IV = intravenous · PO = by mouth · NRS = numerical rating scale (0–10) · PAMORAs = peripherally acting μ-opioid receptor antagonists*
+
+- Figure notes: **cyclooxygenase-2 (COX-2)-selective NSAIDs** may give better relief and reduce severity; **epidural can replace strong opioids where available**; neuromodulation = acupuncture and transcutaneous electrical nerve stimulation. Laxative/opioid-antagonist options: [[pamoras]]
+- **Mild–moderate pain:** World Health Organization (WHO) analgesic ladder may suffice. **Severe pain:** opioids may be warranted **from presentation**; a step-down approach may fit better (4.1, weak, very low)
+- **Strong opioids — especially buprenorphine and pentazocine — suggested** over non-opioids: better pain control, less rescue analgesia (4.2, weak, low)
+- NSAIDs do not increase adverse events or worsen severity (underpowered studies); **COX-2 inhibitors (parecoxib with celecoxib or imrecoxib) may reduce progression to severe AP** (4.4, weak, low). Parecoxib lacks approval in many countries; weigh NSAID renal and GI-bleeding risk in patients prone to organ failure
+- **Patient-controlled analgesia (PCA): use with caution** (4.5, weak, very low) — IV hydromorphone PCA vs intramuscular pethidine RCT: more fluid collections and adverse events, halted early
+- **Against unconventional analgesics** (e.g., anticonvulsants, anxiolytics) in routine practice (4.6–4.7, weak, very low)
+- **Local complications** contributing to pain: identify and treat; pain relief from drainage, necrosectomy or ERCP is unproven (GPS 4.8)
+- During refeeding, non-opioids may be preferable (opioid GI effects) (GPS 7.1)
+
+> [!pitfall] Opioid-safety worries should not delay analgesia
+> In severe AP pain, safety concerns should not delay timely opioids — evidence suggests opioids may not increase adverse outcomes; associations with worse AP are likely confounded by severity (4.3, weak, low; [[ueg-epc-2026-acute-pancreatitis-pain]]).
+
+**Epidural analgesia — the statements conflict**
+- With standard care, superior relief, particularly in severe AP — "we recommend" where local expertise exists (GPS 5.1, weak)
+- Benefit on complications and hospital outcomes uncertain → **suggest against until better research** (5.2, weak, low)
+- **Safe**, low risk of serious complications (transient hypotension most common) → **may be considered where expertise exists**, with strict aseptic technique and close monitoring (5.3, **strong**, moderate)
+- Anticoagulants and antiplatelets need periprocedural management (median interruption 17 h and 2.5 days in one series)
+- Thoracic epidural: an option in severe AP when opiates are needed for an extended period; in an intensive care unit (ICU) RCT it cut opioid need but lengthened invasive ventilation (7.2 comment)
+
+**Pregnancy and children**
+- **Pregnancy: NSAIDs contraindicated in the third trimester**; epidural may relieve pain better than opioid infusions, with similar maternal and foetal outcomes (8.4, weak, very low)
+- **Children:** opioid vs non-opioid does not appear to change stay or ICU admission (8.1, weak, very low); oral feeding does not increase pain and may be considered (8.2, weak, low); multidisciplinary pain management may be considered (GPS 8.3)
+
+**At discharge**
+- Persistent or recurrent pain in ~20% of discharged patients; no evidence that scheduled visits or scheduled imaging help (GPS 9.1, 9.2, 9.4). Recurrent or escalating pain, or suspected complications → imaging may be indicated (GPS 9.2, 9.4)
+- **Opioids may be considered at discharge in both alcohol- and biliary-etiology AP** (GPS 9.6); recurrent AP may carry a higher risk of needing them (9.7, weak, very low)
+- **When opioids are needed, set a clear follow-up plan** to limit prolonged use; continued use >90 days after discharge is reported, and higher in-hospital and discharge pain scores are risk factors
 
 ### 3. Nutrition
 
@@ -342,7 +395,7 @@ flowchart TD
 
 ## See Also
 
-[[alcohol-associated-liver-disease]], [[chronic-pancreatitis]], [[recurrent-acute-pancreatitis]], [[pancreas-divisum]], [[hereditary-pancreatitis]], [[pancreatic-cysts]], [[disconnected-pancreatic-duct-syndrome]], [[exocrine-pancreatic-insufficiency]], [[ercp]], [[endoscopic-ultrasound]], [[mri-mrcp]], [[peptic-ulcer-disease]], [[acute-mesenteric-ischemia]], [[choledocholithiasis]], [[acute-cholecystitis]], [[acute-cholangitis]], [[sphincter-of-oddi-dysfunction]], [[ampullary-adenoma]], [[nutrition-in-hospitalized-patients]], [[enteral-access]], [[portal-hypertension]], [[thiopurines]], [[obesity]], [[liver-disease-in-pregnancy]], [[jaundice]]
+[[alcohol-associated-liver-disease]], [[chronic-pancreatitis]], [[recurrent-acute-pancreatitis]], [[pancreas-divisum]], [[hereditary-pancreatitis]], [[pancreatic-cysts]], [[disconnected-pancreatic-duct-syndrome]], [[exocrine-pancreatic-insufficiency]], [[ercp]], [[endoscopic-ultrasound]], [[mri-mrcp]], [[peptic-ulcer-disease]], [[acute-mesenteric-ischemia]], [[choledocholithiasis]], [[acute-cholecystitis]], [[acute-cholangitis]], [[sphincter-of-oddi-dysfunction]], [[ampullary-adenoma]], [[nutrition-in-hospitalized-patients]], [[enteral-access]], [[portal-hypertension]], [[thiopurines]], [[obesity]], [[liver-disease-in-pregnancy]], [[jaundice]], [[pamoras]]
 
 ---
 
@@ -363,3 +416,4 @@ flowchart TD
 13. [[wu-2008-bisap-score|The Early Prediction of Mortality in Acute Pancreatitis: a Large Population-Based Study (BISAP)]]
 14. [[sages-2026-walled-off-pancreatic-necrosis|SAGES Clinical Practice Guidelines for the Management of Symptomatic Walled-Off Pancreatic Necrosis (2026)]]
 15. [[aspen-sccm-2016-critical-care-nutrition|Guidelines for the Provision and Assessment of Nutrition Support Therapy in the Adult Critically Ill Patient: SCCM and ASPEN (2016)]]
+16. [[ueg-epc-2026-acute-pancreatitis-pain|European Interdisciplinary Guidelines on Pain Management in Acute Pancreatitis: UEG, EPC, EDS, ESDO, EAGEN, ESPGHAN, ESGAR, and ESPCG Evidence-Based Recommendations (2026)]]
