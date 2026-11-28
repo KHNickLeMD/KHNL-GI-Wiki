@@ -6,6 +6,39 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-11-28] update | Card pass — dedup, re-card of 7 re-verified pages, card quality review
+
+**Dedup:** 5 candidate pairs judged, all marked in the ledger. 1 merged: ulcerative-colitis [c50025] (anti-TNF trough/antibody actions) → therapeutic-drug-monitoring-ibd [79ffcb], keeper now `{also:ulcerative-colitis}`. 4 distinct: electrosurgery f2ddf7/15ed82, PFIC f1c004/f1c005, TDM 7d0001/79ffcb, UDCA d2c004/d2c009.
+
+**Re-carded (stale card files on pages verified 2026-11-28; every note correlated with the verified page; `page_updated` set):**
+
+- [[ascites]] — 16 notes corrected. Fixes: 9 broken `{at:}` anchors; bbc886 re-sourced from Baveno VIII to AGA 2025 (US governs: LT candidate vs palliative paracentesis/device); a10109 fluid restriction only at Na ≤125; a10112 Back Extra dropped AASLD "spironolactone alone first", which AGA 2025 now overrides; a10119 24-h urine Na "lower than intake (e.g. 80)", not "<80"; a10125 "keep under 8 L" → PPCD risk rises above 8 L. Unsourced Back Extra reasons removed (a10102, a10111, a10115, a10125). 3 new notes: NSBB caution in refractory ascites (a1012a), Na <120/symptomatic hypervolemic hyponatremia (a1012b), umbilical hernia repair timing (a1012c). a10116 merged into paracentesis [fa0002]. Already owned elsewhere, so not carded here: TIPS MELD selection (tips), albumin dose and indications (albumin), paracentesis timing (paracentesis), cramps (baclofen).
+- [[defecation-disorders]] — dd000c defecography indications rebuilt to the page (wrong 4th bullet "prolapse not seen on exam" removed; equivocal/discordant tests, BT failure, structural suspicion); dd000f re-sourced to Rome V; unsourced Back Extra lines cut (dd0003, dd0008, dd0013, dd0021, dd0023, dd0026); AGA 2026 row added to dd0001 table. No new notes: home BT and PFPT, BET method, and transit timing are owned by biofeedback-therapy / anorectal-manometry.
+- [[liver-disease-in-pregnancy]] — rewritten to AASLD 2021, now governing: preeclampsia delivery (37 wk / 34 wk with severe features / eclampsia ASAP), not ACG 2016's "after 36 wk"; MRI/MRCP any trimester, not 2nd–3rd only; onset windows from AASLD Table 7; HELLP imaging triggers (pain or hypotension, ACG adds ALT/AST >1,000); HG course. Acute-hepatitis panel trimmed to ACG Rec 20. Unsourced Back Extra (ACOG HSV prophylaxis, physiology reasons) removed. da2008 merged into da2003. New da200d (MELD ≥10 preconception counseling). Variceal screening, MMF, Wilson, AIH, PBC and transplant pregnancy facts are owned by their own pages.
+- [[atrophic-gastritis]] — a9c20c "advanced" definition corrected to ACG Rec 10 / AGA BPA 7; OLGA/OLGIM risk-band table added to a9c202 Back Extra; new a9c20d (Kimura-Takemoto, table in Back Extra).
+- [[disconnected-pancreatic-duct-syndrome]] — Back Extra fixes only (ea5004, ea5008, ea5009 adds the AGA 2020 conflict).
+- [[exocrine-pancreatic-insufficiency]] — 2 new notes: "expected and definite" tier → PERT without testing (ef1010); checks before calling PERT a failure (ef1011). DXA 1–2 y vs figure's 2 y noted on ef1009.
+- [[extraintestinal-manifestations-ibd]] — unsourced prevalence/trial Back Extras removed (eab002, eab005, eab007, eab008); eab004 front fixed. 4 new notes: VTE treatment duration (eab00b), paradoxical anti-TNF skin reactions (eab00d), adrenal-axis testing after steroids (eab00f), Sweet/hidradenitis first-line (eab010). None of these is carded on anti-tnf-agents or corticosteroids-ibd, and neither page states the facts.
+
+**Card quality review (`cards_reviewed: 2026-11-28`), notes before → after:**
+
+- extraintestinal-manifestations-ibd 14 → 13 (eab006 etanercept merged into eab005; ECCO Table 7 and Table 3 added as Back Extra tables)
+- atrophic-gastritis 12 → 12 · liver-disease-in-pregnancy 12 → 12 · exocrine-pancreatic-insufficiency 16 → 16 · defecation-disorders 16 → 16
+- disconnected-pancreatic-duct-syndrome 9 → 8 (ea5007 merged into ea5006; ea5004 now tests the act-on-MRCP decision, sens/spec moved to Back Extra)
+- ascites 31 → 29 (a10106 → a10105, a10112 → a10111)
+- chronic-hepatitis-b 26 → 26 — b01008 Back Extra: ALT flares 27% are at 2 y, not 5 y (only copy; source page correct)
+- wilson-disease 26 → 26 — Back Extra claims not on the page removed: b70002 oral-chelator stabilization, b70003 ALF serum copper >200, b70005 NPV 92%/<5 mg/dL/immunoassay lines. No other copies in deck or wiki.
+- irritable-bowel-syndrome 21 → 21 — no change needed
+- pouchitis 23 → 22 (ba1016 merged into ba1003)
+- hemorrhoids 21 → 20 (cf1007 Cochrane comparison merged into cf1014)
+- loperamide 16 → 15 (IDSA adult/under-18 notes 1c4011 + 1c4012 merged)
+
+**Skipped (standing):** li-rads-treatment-response and peginterferon-alfa-2a. Both are verified with stale or no cards but are not cardable (non-guideline / label-sourced).
+
+**Open:** intrahepatic-cholestasis-of-pregnancy page updated today with no `verified:` → its cards are stale but not eligible. The IBS calprotectin bands (7b5030) are Rome V numbers whose flowchart is owned by chronic-diarrhea, which cards a different cutoff (AGA 2019, 50 µg/g) — worth reconciling when chronic-diarrhea is reviewed. Build: 0 problems on touched files.
+
+---
+
 ## [2026-11-28] lint | Quality review — release sweep, run 4 ($40)
 
 **Scope:** Quality review step only (no ingest, no new pages). Queue from `review-queue.py --pages 40`; one subagent per page; unverified source pages verified first; fresh-agent Verification on every finished page.
