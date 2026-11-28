@@ -3,7 +3,7 @@ title: "JAK Inhibitors"
 category: med
 tags: [tofacitinib, upadacitinib, filgotinib, jak-inhibitor, janus-kinase, small-molecule, oral, advanced-therapy, ibd, ulcerative-colitis, crohns, boxed-warning]
 created: 2026-09-07
-updated: 2026-11-15
+updated: 2026-11-28
 sources: [acg-2025-uc, acg-2025-crohns, aga-2024-uc-pharm, aga-2025-crohns-pharm, acg-2025-ibd-preventive-care, aga-2024-ibd-malignancy, aga-2026-inpatient-ibd, global-consensus-2025-pregnancy-ibd]
 ---
 
@@ -50,10 +50,10 @@ Oral small-molecule inhibitors of the **Janus kinase (JAK)–signal transducer a
 
 | Agent | Induction | Maintenance |
 |---|---|---|
-| **Tofacitinib** | **10 mg PO twice daily (BID) × 8 wk** (extend 8 more wk → **16 wk total** if no wk-8 response; in the US label) | **5 mg PO BID** or **10 mg PO BID** |
+| **Tofacitinib** | **10 mg PO twice daily (BID) × 8 wk** | **5 mg PO BID** or **10 mg PO BID** |
 | **Upadacitinib** | **45 mg PO once daily × 8 wk** | **15 mg** or **30 mg PO once daily** |
 
-- **Extended induction:** wk-8 non-response is **not** automatic failure — extend either agent **8 more weeks** before switching:
+- **Extended induction (16 wk total):** wk-8 non-response is **not** automatic failure — extend either agent **8 more weeks** before switching:
   - Tofacitinib 10 mg BID: **51.2%** of wk-8 non-responders responded (in the US label); 45.8% of these delayed responders in corticosteroid-free remission at 1 y ([[acg-2025-uc]]).
   - Upadacitinib 45 mg/d: **48%** responded; more than half of these kept clinical response at 1 y ([[aga-2024-uc-pharm]]).
 
@@ -65,7 +65,7 @@ Oral small-molecule inhibitors of the **Janus kinase (JAK)–signal transducer a
 | **Upadacitinib** | **45 mg PO once daily × 12 wk** | **15 mg** or **30 mg PO once daily** — **30 mg preferred**, particularly in more progressive, debilitating or treatment-refractory (e.g. anti-TNF–experienced) disease |
 
 > [!pitfall] Don't carry the UC clock into a CD patient
-> Upadacitinib 45 mg daily runs **8 weeks in UC** but **12 weeks in CD** — same drug, same dose, different endpoint. Twelve weeks is what the CD trials assessed ([[acg-2025-crohns]]).
+> Upadacitinib 45 mg daily runs **8 weeks in UC** but **12 weeks in CD** — the CD trials' induction period ([[acg-2025-uc]], [[acg-2025-crohns]]).
 
 ### Maintenance dose selection and de-escalation
 
@@ -86,7 +86,7 @@ Oral small-molecule inhibitors of the **Janus kinase (JAK)–signal transducer a
 | [[ulcerative-colitis\|UC]] — induction | **Tofacitinib** (Rec 30) · **Upadacitinib** (Rec 31) | Recommend | **Strong / Moderate** · **Strong / High** | [[acg-2025-uc]] |
 | UC — maintenance after induction with the same agent | Tofacitinib **or** upadacitinib | Continue | **Strong / Moderate** | [[acg-2025-uc]] Rec 43 |
 | UC, failed 5-aminosalicylate (5-ASA), inducing with a biologic or JAK inhibitor | Adding 5-ASA for efficacy | Suggest **against** | Conditional / **Very low** | [[acg-2025-uc]] Rec 32 |
-| [[crohns-disease\|CD]] **with prior anti-TNF exposure** — induction **+** maintenance | **Upadacitinib** | Recommend | **Strong / Moderate** | [[acg-2025-crohns]] Rec 23 |
+| [[crohns-disease\|CD]] **with prior [[anti-tnf-agents\|anti-TNF]] exposure** — induction **+** maintenance | **Upadacitinib** | Recommend | **Strong / Moderate** | [[acg-2025-crohns]] Rec 23 |
 | [[perianal-fistulizing-crohns-disease\|Perianal fistulizing CD]] — induction | **Upadacitinib** | Suggest | Conditional / **Very low** | [[acg-2025-crohns]] Rec 29 |
 | UC — advanced therapy vs no treatment | Tofacitinib, upadacitinib | Recommend | **Strong / Moderate-to-high** | [[aga-2024-uc-pharm]] Rec 1 |
 | UC — same comparison | **Filgotinib** | Suggest | Conditional / **Moderate** | [[aga-2024-uc-pharm]] Rec 2 |
@@ -110,7 +110,7 @@ Oral small-molecule inhibitors of the **Janus kinase (JAK)–signal transducer a
 | 3 | **History of cardiovascular disease** (e.g. heart attack, stroke) |
 | 4 | **History of cancer** |
 
-- Outside the US label, where first-line use is allowed, the American Gastroenterological Association (AGA) rates **upadacitinib HIGH-efficacy**, **tofacitinib and filgotinib MODERATE-efficacy** in UC; **high major adverse cardiovascular event (MACE) risk → use cautiously** ([[aga-2024-uc-pharm]]).
+- Where first-line use is allowed: **high major adverse cardiovascular event (MACE) risk → use cautiously** (American Gastroenterological Association [AGA], [[aga-2024-uc-pharm]]).
 
 **Right pick when:** concomitant **inflammatory arthritis**, not necessarily arthralgias (anti-TNF **or** JAK inhibitor; [[acg-2025-uc]] key concept [KC] 47) · **oral route preferred**. **Pick something else when:** **higher infection risk** → [[vedolizumab]] or an [[il-23-and-il-12-23-inhibitors|anti–interleukin-23 (IL-23)]] strategy ([[acg-2025-uc]] KC 46–47; full comorbidity table on [[ulcerative-colitis]]).
 
@@ -188,11 +188,9 @@ One trial in **RA, not IBD**: RA active despite methotrexate, **age 50 years or 
 | Before starting | Confirm **active inflammation objectively** — C-reactive protein (CRP) or fecal calprotectin, or endoscopy / cross-sectional imaging / [[intestinal-ultrasound\|intestinal ultrasound]] — functional symptoms overlap in up to **one-third** of CD patients | [[aga-2025-crohns-pharm]] |
 | Before starting | Vaccinations up to date (schedule: [[ibd-preventive-care]]) | [[aga-2025-crohns-pharm]] |
 | **Herpes zoster vaccine** | **2-dose inactivated recombinant** — all adults with IBD **aged 50+** (Rec 4), **and all adults 19+ on or starting immune-modifying therapy** (Rec 5); both Conditional | [[acg-2025-ibd-preventive-care]] |
-| **Annually, on therapy** | **NMSC screening** — **particularly over age 50** (Rec 10, Conditional). Monitor for **shingles and VTE**, especially on the higher maintenance dose | [[acg-2025-ibd-preventive-care]], [[aga-2024-uc-pharm]] |
+| **Annually, on therapy** | **NMSC screening** — **particularly over age 50** (Rec 10, Conditional) | [[acg-2025-ibd-preventive-care]] |
 | Response assessment | Assess at a **defined time point (6–12 wk)** to confirm efficacy and safety, then ongoing monitoring; periodic clinical response + CRP or fecal calprotectin, structural reassessment generally appropriate | [[acg-2025-uc]], [[aga-2025-crohns-pharm]] |
 | On therapy | Periodic laboratory monitoring for toxicity **per drug label** | [[aga-2025-crohns-pharm]] |
-
-- Complete blood count and liver tests are named for **immunomodulators**, lipids for **JAK inhibitors** ([[aga-2025-crohns-pharm]]). No lipid threshold or repeat interval is given.
 
 ---
 
@@ -204,7 +202,6 @@ One trial in **RA, not IBD**: RA active despite methotrexate, **age 50 years or 
   - Human data thin ([[global-consensus-2025-pregnancy-ibd]]): 2 serious congenital malformations in 55 live births exposed to tofacitinib, 1 in 21 with filgotinib, 0 in 30 with upadacitinib; the teratogenicity concern comes from animal studies.
   - **Do not breastfeed on a JAK inhibitor** (Consensus statement 31). Tofacitinib relative infant dose at worst 3.4%; label: no breastfeeding for **18 h** (immediate release) or **36 h** (sustained release) after intake. Upadacitinib and filgotinib milk excretion unknown.
   - Women with **no near-term conception plans should not be denied** these drugs. Infants exposed in utero may receive **live vaccines after 1 month of age** (Consensus statement 34). Full reproductive management: [[ibd-in-pregnancy]].
-- Also avoid or use cautiously, per the sections above: **high MACE risk** (EMA criteria, CV risk-factor list), **higher infection risk**, **ileal-predominant CD**, **higher doses with corticosteroids or right after infliximab in ASUC**.
 - No data on cancer risk when **combining** a small molecule with a biologic ([[aga-2024-ibd-malignancy]]).
 
 ---
@@ -212,7 +209,6 @@ One trial in **RA, not IBD**: RA active despite methotrexate, **age 50 years or 
 ## Guideline Differences and Contradictions
 
 - **ACG's UC recommendation vs the FDA label.** [[acg-2025-uc]] Recs 30/31 impose **no prior-anti-TNF precondition** while the same guideline records the label restriction — a regulatory, not evidentiary, gate. No such gap in CD (Rec 23 is scoped to anti-TNF-exposed patients).
-- **ACG vs AGA on upadacitinib in the naïve CD patient.** [[acg-2025-crohns]] Rec 23 covers *anti-TNF–exposed patients only*; [[aga-2025-crohns-pharm]] ranks it **lower** efficacy when naïve. Compatible.
 - **ORAL Surveillance entry criteria described two ways.** [[acg-2025-crohns]]: **age ≥50 plus ≥1 additional CV risk factor**; [[acg-2025-uc]]: patients "who had pre-existing cardiovascular disease." The CD version matches the risk-factor list in [[aga-2024-uc-pharm]] and is used here.
 - **ASUC: ACG says "insufficient data to routinely recommend," AGA lists JAK inhibitors among rescue options** but says the optimal dose is not yet known.
 
