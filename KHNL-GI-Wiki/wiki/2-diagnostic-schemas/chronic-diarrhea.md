@@ -204,7 +204,7 @@ What the flowchart cannot carry:
 > [!pearl] Biopsy both sides of a normal-looking colon
 > Microscopic colitis is patchy; left-sided-only sampling misses it, so take random biopsies from the right **and** left colon even when the mucosa looks normal ([[asge-2010-diarrhea]]).
 
-- **Colonoscopy + random biopsies of BOTH right and left colon** — required even when mucosa is normal.
+- **Colonoscopy + random biopsies of the right and left colon** — suggested by ASGE 2010 for chronic unexplained diarrhea.
   - **Flexible sigmoidoscopy is the reasonable first test in three situations** — pregnancy, significant comorbidity, or predominantly left-sided symptoms (tenesmus, urgency) — but may miss right-sided organic disease ([[asge-2010-diarrhea]]).
   - **Escalate to full colonoscopy for any of:** inconclusive findings, persistent symptoms, large-volume blood loss, or suspected inflammatory bowel disease or colorectal cancer ([[asge-2010-diarrhea]]).
 - **Intubate the terminal ileum (TI)** during colonoscopy. On routine biopsy of a normal-appearing TI, ASGE 2010 makes **no recommendation either way** — the data are insufficient to decide, and the yield is likely low (0%–4.2%).

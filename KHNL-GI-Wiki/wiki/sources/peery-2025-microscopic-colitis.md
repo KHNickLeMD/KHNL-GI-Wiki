@@ -3,8 +3,9 @@ title: "Update on the Epidemiology and Management of Microscopic Colitis"
 category: source
 tags: [microscopic-colitis, collagenous-colitis, lymphocytic-colitis, chronic-diarrhea, budesonide, colon]
 created: 2026-10-03
-updated: 2026-10-03
+updated: 2026-11-29
 sources: []
+verified: 2026-11-29
 raw: "GI Other Studies/CGH 2025 Review on Microscopic Colitis.pdf"
 ---
 
@@ -37,11 +38,11 @@ raw: "GI Other Studies/CGH 2025 Review on Microscopic Colitis.pdf"
 
 A 2025 narrative review of microscopic colitis (MC) covering epidemiology, risk factors, pathophysiology, diagnosis, and treatment. Its most useful contribution to this wiki is **diagnostic**: it supplies the histologic thresholds that separate collagenous from lymphocytic colitis, the definition of incomplete MC, and the biopsy protocol — none of which [[aga-2016-microscopic-colitis]] provides, because that guideline covers medical management only and explicitly does not address diagnosis.
 
-On risk factors the review **challenges the long-standing teaching that medications cause MC**. Aspirin, nonsteroidal anti-inflammatory drugs (NSAIDs), proton pump inhibitors, and selective serotonin reuptake inhibitors have all been associated with increased risk, but the authors judge the evidence low-certainty because of heterogeneity and because the earlier studies used colonoscopy or chronic-diarrhea controls. Two recent studies that compared against patients with chronic diarrhea found most previously implicated medications **not** associated with MC (NSAIDs the exception in one). The practical consequence is a narrower stopping rule: stop a drug only when there is a clear temporal relationship between exposure and diarrhea onset; long-standing medications with no temporal association should not be discontinued.
+On risk factors the review **challenges the long-standing teaching that medications cause MC**. Aspirin, nonsteroidal anti-inflammatory drugs (NSAIDs), proton pump inhibitors, and selective serotonin reuptake inhibitors have all been associated with increased risk, but the authors judge the evidence low-certainty because of heterogeneity across studies and the lack of associations when colonoscopy or chronic-diarrhea controls were used. Two recent studies that compared against patients with chronic diarrhea found most previously implicated medications **not** associated with MC (NSAIDs the exception in one). The practical consequence is a narrower stopping rule: stop a drug only when there is a clear temporal relationship between exposure and diarrhea onset; long-standing medications with no temporal association should not be discontinued.
 
 On treatment the review is largely concordant with the 2016 guideline on budesonide — 9 mg daily for 8 weeks to induce, low-dose maintenance for relapsers — but it adds the magnitude of relapse (50%–80% after discontinuation), the low end of maintenance dosing (as low as 3 mg/day or every other day), and a role for loperamide and bile acid sequestrants as adjuvant therapy to reduce budesonide dependence. It **diverges from the guideline on three agents**: it recommends against mesalamine, against systemic corticosteroids, and against bismuth subsalicylate *for maintenance* (bismuth remains an option for induction and for mild symptoms).
 
-Finally, it defines a structured approach to budesonide failure that the 2016 guideline does not cover — three indications for advanced therapy, a mandatory re-evaluation step before escalating, pooled remission rates for vedolizumab, infliximab, and adalimumab, and referral to an inflammatory bowel disease (IBD) centre for severe disease.
+Finally, it defines a structured approach to budesonide failure that the 2016 guideline does not cover — three indications for advanced therapy, an individualized decision (with repeat colonoscopy and biopsy if the diagnosis was made years ago) before escalating, pooled remission rates for vedolizumab, infliximab, and adalimumab, and referral to an inflammatory bowel disease (IBD) centre for severe disease.
 
 ## Key Findings / Claims
 
@@ -218,6 +219,7 @@ flowchart TD
 
 ## Contradictions / Open Questions
 
+- **Lymphocytic colitis threshold.** Text and Figure 1 legend say **>20** intraepithelial lymphocytes per 100 surface epithelial cells; the label inside Figure 1 panel A says **≥20**. The wiki uses the text's >20.
 - **Mesalamine.** This review states mesalamine **is not recommended** in MC (inferior to budesonide, no better than placebo in trials in both subtypes). [[aga-2016-microscopic-colitis]] makes a **conditional recommendation for mesalamine 3 g daily when budesonide is not feasible** (moderate quality). The guideline is the higher-priority source and remains what [[microscopic-colitis]] asserts; the disagreement is surfaced on that page.
 - **Systemic corticosteroids.** This review states prednisone/prednisolone are **no longer recommended** to treat MC. The 2016 guideline makes a **conditional recommendation (very low quality)** for prednisolone when budesonide is not feasible. Same resolution as above.
 - **Bismuth subsalicylate.** Both sources support bismuth for **induction**; this review adds that **maintenance** with bismuth **is not recommended because of potential toxicity** — a restriction the 2016 guideline does not state. This is net-new, non-conflicting information and is carried on the page.

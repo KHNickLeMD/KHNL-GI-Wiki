@@ -3,7 +3,9 @@ title: "Disorders of Gut–Brain Interaction (DGBI)"
 category: concept
 tags: [DGBI, functional-gi, IBS, rome-criteria, biopsychosocial, brain-gut-axis, motility, visceral-hypersensitivity]
 created: 2026-05-15
-updated: 2026-11-14
+updated: 2026-11-29
+quality_reviewed: 2026-11-29
+verified: 2026-11-29
 sources: [rome-v-2026-dgbi, rome-v-2026-centrally-mediated-gi-pain, aga-2021-chronic-gi-pain-dgbi, aga-2018-psychogastroenterology]
 ---
 
@@ -34,19 +36,18 @@ sources: [rome-v-2026-dgbi, rome-v-2026-centrally-mediated-gi-pain, aga-2021-chr
 
 ## Definition
 
-**Disorders of gut–brain interaction (DGBI)** are a group of disorders characterized by gastrointestinal (GI) symptoms related to any combination of:
+**Disorders of gut–brain interaction (DGBI)** — gastrointestinal (GI) symptoms related to any combination of five mechanisms ([[rome-v-2026-dgbi]], Table 1):
 
-| Mechanism | Examples |
+| Mechanism | What it means |
 |---|---|
-| Motility disturbance | Dysmotility, altered transit |
-| Visceral hypersensitivity | Visceral hyperalgesia, allodynia |
-| Altered mucosal and immune function | Mast cell activation, barrier dysfunction |
-| Altered gut microbiota | Dysbiosis, reduced microbial diversity |
-| Altered central nervous system (CNS) processing | Impaired descending pain modulation |
+| Motility disturbance | Disturbed contractility/tone, compliance or transit → vomiting, diarrhea, constipation, incontinence; exaggerated motor response to psychological or physiological stressors; correlates only partly with symptoms (does not explain chronic pain or nausea) |
+| Visceral hypersensitivity | Lower pain threshold to balloon distension (visceral hyperalgesia) or heightened sensitivity to normal gut function (allodynia); amplified by sensitization |
+| Altered mucosal and immune function | Increased permeability → low-grade mast cell activation, inflammatory cytokines → visceral hypersensitivity; barrier dysfunction = potential treatment target |
+| Altered gut microbiota | Altered bacterial composition and reduced fecal microbial diversity in [[irritable-bowel-syndrome\|irritable bowel syndrome (IBS)]]; duodenal microbiota and *Helicobacter pylori* implicated in dyspeptic symptoms |
+| Altered central nervous system (CNS) processing | Impaired descending down-regulation of visceral signals → lowered pain threshold ([[#Brain–Gut Axis]]) |
 
-Rome IV (2016) introduced DGBI to replace "functional gastrointestinal disorder" (FGID), with both terms acceptable. **Rome V (2026)** recommends that FGID no longer be used. The word "functional" is also removed from individual diagnoses where possible (e.g., "functional constipation" → "[[chronic-constipation|chronic constipation]]").
-
-**Source:** [[rome-v-2026-dgbi]]
+- **Food and diet:** low fermentable oligo-, di-, monosaccharides and polyols (FODMAP) or gluten restriction may help some patients; no single diet fits all; food is a well-established trigger in postprandial distress syndrome (PDS).
+- **Terminology:** Rome IV (2016) introduced DGBI to replace functional gastrointestinal disorder (FGID), both acceptable; **Rome V (2026): FGID no longer used**, and "functional" removed from diagnoses where possible (functional constipation → [[chronic-constipation|chronic constipation]]).
 
 ---
 
@@ -59,15 +60,15 @@ Rome V (2026) classifies **34 adult** and **22 pediatric** DGBI across anatomic 
 | Category | Disorders |
 |---|---|
 | **A. Esophageal** | [[functional-chest-pain\|Functional chest pain]] (A1), [[functional-heartburn\|Functional heartburn]] (A2), [[reflux-hypersensitivity\|Reflux hypersensitivity]] (A3), [[globus\|Globus]] (A4), [[functional-dysphagia\|Functional dysphagia]] (A5) |
-| **B. Gastroduodenal** | Functional [[dyspepsia]] — postprandial distress syndrome (PDS; B1a), epigastric pain syndrome (EPS; B1b); [[nausea-and-vomiting\|Nausea/vomiting]]: chronic nausea vomiting syndrome (CNVS; B2a), [[cyclic-vomiting-syndrome\|cyclic vomiting syndrome (CVS)]] (B2b), [[cannabinoid-hyperemesis-syndrome\|cannabinoid hyperemesis syndrome (CHS)]] (B2c); Belching: supragastric (B3a), gastric (B3b), **inability to belch** (B3c, *new*); [[rumination-syndrome\|Rumination]] (B4) |
-| **C. Bowel** | [[irritable-bowel-syndrome\|irritable bowel syndrome (IBS)]] with subtypes (C1a–d); [[chronic-idiopathic-constipation\|Chronic constipation]] (C2); Functional diarrhea (C3); [[abdominal-bloating-and-distention\|Functional abdominal bloating]] (C4); Unclassified bowel disorders (C5); [[opioid-induced-constipation\|Opioid-induced constipation]] (C6) |
+| **B. Gastroduodenal** | Functional [[dyspepsia]] — PDS (B1a), epigastric pain syndrome (EPS; B1b); [[nausea-and-vomiting\|Nausea/vomiting]]: chronic nausea vomiting syndrome (CNVS; B2a), [[cyclic-vomiting-syndrome\|cyclic vomiting syndrome (CVS)]] (B2b), [[cannabinoid-hyperemesis-syndrome\|cannabinoid hyperemesis syndrome (CHS)]] (B2c); Belching: supragastric (B3a), gastric (B3b), **inability to belch** (B3c, *new*); [[rumination-syndrome\|Rumination]] (B4) |
+| **C. Bowel** | IBS with subtypes (C1a–d); [[chronic-idiopathic-constipation\|Chronic constipation]] (C2); Functional diarrhea (C3); [[abdominal-bloating-and-distention\|Functional abdominal bloating]] (C4); Unclassified bowel disorders (C5); [[opioid-induced-constipation\|Opioid-induced constipation]] (C6) |
 | **D. Centrally mediated GI pain** | [[centrally-mediated-abdominal-pain-syndrome\|Centrally mediated abdominal pain syndrome]] (CAPS; D1); [[abdominal-migraine\|**Abdominal migraine**]] (D2, *new adult diagnosis*); [[narcotic-bowel-syndrome\|Narcotic bowel syndrome]] / opioid-induced GI hyperalgesia (D3) |
 | **E. Gallbladder and [[sphincter-of-oddi-dysfunction\|sphincter of Oddi dysfunction (SOD)]]** | Biliary-type abdominal pain (E1); Dysfunctional gallbladder disorder (E2); Biliary SOD (E3); Pancreatic SOD (E4) |
 | **F. Anorectal** | [[fecal-incontinence\|Fecal incontinence]] (F1); [[proctalgia-syndromes\|Anorectal pain disorders]] (F2a levator ani syndrome, F2b unexplained anorectal pain, F2c proctalgia fugax); [[defecation-disorders\|Dyssynergic defecation]] (F3); **Anorectal sensory dysfunction** (F4, *new*): rectal hyposensitivity (F4a), rectal hypersensitivity (F4b) |
 
 ### Pediatric DGBI (Categories G–H)
 
-Reorganized in Rome V from age-based (neonate/toddler vs. child/adolescent) to anatomically based:
+Organized by anatomy, new in Rome V:
 
 - **G. Pediatric upper DGBI:** Esophageal (G1), functional pediatric feeding disorders (G2), gastroduodenal (G3)
 - **H. Pediatric lower and biliary DGBI:** Abdominal pain disorders (H1), defecation and anorectal disorders (H2), discomfort disorders (H3)
@@ -79,11 +80,12 @@ Reorganized in Rome V from age-based (neonate/toddler vs. child/adolescent) to a
 
 ### Standard Rome V Research Criteria
 
-Used for clinical trials and research (a well-defined, sufficiently symptomatic cohort); require the specified symptom frequency and 6-month duration. The individual criteria items are in the Rome V chapters, not the overview article.
+- For clinical research and drug trials — a clearly defined, sufficiently symptomatic cohort; require the disorder's symptom-frequency threshold and 6-month duration.
+- Disorder-specific criteria: on each disorder's page.
 
 ### Rome Clinical Criteria (New in Rome V)
 
-**Rome V recommends the Rome Clinical Criteria over the research criteria in clinical practice.** When organic disease is sufficiently ruled out, the qualitative features are met, and patient and provider judge symptoms bothersome, the frequency and duration criteria can be eliminated or reduced.
+**Rome V recommends the Rome Clinical Criteria over the research criteria in clinical practice.** Organic disease sufficiently ruled out + qualitative features met + patient and provider judge symptoms bothersome → frequency and duration criteria can be eliminated or reduced ([[rome-v-2026-dgbi]], Table 3).
 
 | Criterion | Rome Clinical Criteria Rule |
 |---|---|
@@ -92,98 +94,77 @@ Used for clinical trials and research (a well-defined, sufficiently symptomatic 
 | Frequency | Lower than research threshold is permitted |
 | Duration | 6 months not required; **8 weeks suggested** to exclude other diagnoses. Exceptions: clinician satisfied that evaluation excludes other disorders, or infrequent-episode disorders (CVS, proctalgia fugax) |
 
-**Clinical implication:** about one-fourth of a >50,000-person global sample had GI symptoms without meeting Rome criteria — with poorer quality of life (QoL) and more anxiety, depression, health care use, and life/work impairment than people without GI symptoms. They must still be evaluated when clinically needed and treated according to symptom burden; the Rome Clinical Criteria can be used to diagnose and justify treatment in subdiagnostic or overlapping presentations.
+- Use them to diagnose and justify treatment in **subdiagnostic DGBI** (about one-fourth of the general population — GI symptoms without meeting Rome criteria) or **co-occurring DGBI** ([[#Epidemiology]]); these patients still need evaluation when clinically needed and treatment matched to symptom burden.
 
 ---
 
 ## Biopsychosocial Model
 
-The central conceptual framework for DGBI. Factors operate bidirectionally:
+The framework for DGBI care: early-life factors shape both psychosocial milieu and gut physiology, which interact through the brain–gut axis; every link runs both ways ([[rome-v-2026-dgbi]]).
 
 ```mermaid
 flowchart TD
-    A["Early life factors<br/>genetics, culture, trauma,<br/>infection, parental behaviors"] --> B["Psychosocial factors<br/>stress, personality,<br/>coping, social support"]
-    A --> C["Gut physiology<br/>motility, visceral hypersensitivity,<br/>immune / microbiome / diet"]
-    B <--> D["Brain-gut axis<br/>CNS and enteric nervous system (ENS)"]
+    A(["Early life<br/>genetics, culture, environment<br/>(trauma, infection, parental behaviors)"]) --> B["Psychosocial factors<br/>life stress, personality trait, psychologic state,<br/>coping/cognition, social support"]
+    A --> C["Physiology<br/>motility, sensation, immune dysfunction/inflammation,<br/>altered microflora, food/diet"]
+    B <-->|"Brain–gut axis"| C
+    B <--> D(["DGBI presentation<br/>symptoms, severity, comorbidity, behaviors"])
     C <--> D
-    B <--> C
-    D --> E["DGBI clinical presentation<br/>symptoms, severity,<br/>comorbidity, behaviors"]
-    E <--> F["Outcome<br/>healthcare use, daily function,<br/>QoL, costs"]
+    D <--> E(["Outcome<br/>health care use, daily function,<br/>quality of life, health care costs"])
+    class A start
+    class B,C test
+    class D act
+    class E stop
 ```
+*Biopsychosocial conceptual model of DGBI*
+*Source: redrawn from figure 1 of Rome V 2026 (adapted there from Drossman 2006)*
+*[[rome-v-2026-dgbi|Rome V 2026: Disorders of Gut–Brain Interaction and the Rome V Process]]*
+*DGBI = disorders of gut–brain interaction*
 
-**Key psychosocial principles:**
+**Four psychosocial observations:**
 
-1. Psychological stress exacerbates GI symptoms and may contribute to DGBI development (e.g., [[postinfectious-ibs|post-infection IBS]])
-2. Psychological distress is strongly associated with DGBI — global study (N>54,000): psychological distress and somatic symptom severity in 37.5%, with 4.45× higher odds of ≥1 DGBI
-   - Psychosocial disturbance is **not required for diagnosis**
-3. DGBI itself creates psychosocial consequences (chronic illness as stressor)
-4. Maladaptive cognitions (catastrophizing, hypervigilance) perpetuate and amplify symptoms → visceral anxiety → lower pain threshold → need for brain–gut behavioral treatments
+1. Psychological stress exacerbates GI symptoms and may contribute to DGBI development (e.g. [[postinfectious-ibs|post-infection IBS]] or dyspepsia).
+2. Psychological distress strongly associated — global study (>54,000): psychological distress and somatic symptom severity in **37.5%**, with **4.45× higher odds** of ≥1 DGBI. Psychosocial disturbance is **not required for diagnosis**.
+3. DGBI itself has psychosocial consequences (chronic illness as stressor) — once accepted, patients are more willing to consider brain–gut treatments.
+4. Maladaptive cognitions (catastrophizing, hypervigilance) perpetuate and amplify symptoms → visceral anxiety, lower sensation thresholds → the case for brain–gut behavioral treatments.
 
 ---
 
 ## Brain–Gut Axis
 
-The neuroanatomic substrate connecting CNS (brain, spinal cord) and ENS (myenteric plexus) through:
-
-- Autonomic nervous system (sympathetic, parasympathetic)
-- Neuroendocrine and neurohumoral systems
-- Microbiome–gut–brain axis (emerging concept)
-
-**Pain regulation:** Brain nuclei (anterior cingulate cortex, amygdala, parabrachial nucleus, locus coeruleus) modify incoming visceral pain via descending modulation (gate control mechanism). In DGBI, down-regulation is impaired → lowered pain threshold.
-
-**Key neurotransmitters:** Serotonin and noradrenaline — targets for neuromodulator treatment (tricyclic antidepressants [TCAs], serotonin-norepinephrine reuptake inhibitors [SNRIs]).
-
-**Physiological mechanisms in DGBI:**
-
-- **Visceral hypersensitivity:** Lower pain threshold to balloon distension (visceral hyperalgesia) or increased sensitivity to normal GI function (allodynia)
-- **Abnormal motility:** Exaggerated motor response to psychological/physiological stressors
-- **Immune dysregulation/barrier dysfunction:** Mast cell activation, increased inflammatory cytokines → altered receptor sensitivity → visceral hypersensitivity; mucosal barrier dysfunction is a potential treatment target
-- **Microbiome:** Reduced microbial diversity, altered bacterial flora composition implicated in IBS pathogenesis; duodenal microbiota involved in dyspeptic symptoms
-- **Food/diet:** Low fermentable oligo-, di-, monosaccharides and polyols (FODMAP) or gluten restriction may benefit some patients; no single diet suits all; food is a well-established trigger in postprandial distress syndrome; role of diet increasingly recognized (patients have long attributed food as a major trigger)
+- **Pathway:** bidirectional link between CNS and digestive system — brain, spinal cord, autonomic nervous system (sympathetic, parasympathetic, enteric nervous system [ENS]), neuroendocrine and neurohumoral systems; also interacts with gut microbiota and barrier permeability (brain–gut–microbiota axis).
+- **Pain regulation:** brain nuclei (e.g. anterior cingulate cortex, amygdala, parabrachial nucleus, locus coeruleus) up- or down-regulate incoming visceral signals by descending modulation (gate control). **Down-regulation is often impaired in DGBI** → lowered pain threshold.
+- **Serotonin and noradrenaline:** key transmitters of this system and main targets of neuromodulators — tricyclic antidepressants (TCAs), serotonin-norepinephrine reuptake inhibitors (SNRIs).
+- Pain control can improve with focused attention, hypnosis, psychological treatment and certain neuromodulators.
 
 ---
 
 ## Treatment Framework
 
-Severity-guided biopsychosocial approach ([[rome-v-2026-dgbi]]; written for IBS, may apply to other DGBI). Assign mild / moderate / severe from the Rome V Table 4 clinical profile on the IBS page (Functional Bowel Disorder Severity Scale [FBDSI] and IBS Symptom Severity Scale [IBS-SSS] bands, pain, psychosocial distress, health care use, activity restriction, work disability).
+Treatment intensity matched to symptom severity ([[rome-v-2026-dgbi]]; written for IBS, may apply to other DGBI). Assign the stratum from the Rome V Table 4 clinical profile on [[irritable-bowel-syndrome#Severity Assessment|the IBS page]] (Functional Bowel Disorder Severity Scale [FBDSI] and IBS Symptom Severity Scale [IBS-SSS] bands, pain, psychosocial distress, health care use, activity restriction, work disability).
 
-**Mild (~40%):**
-
-- Education (IBS is a genuine disorder; GI system overly responsive to food, hormonal changes, medication, stress)
-- Reassurance matched to the patient's concerns — not perfunctory, not before necessary tests are done
-- Identify and reduce or eliminate offending foods and medications; dietitian referral may be considered
-
-**Moderate (~30–35%):**
-
-- Symptom diary (1–3 weeks) to identify dietary/lifestyle/stress triggers
-- Pharmacotherapy for distressing or impairing episodes, chosen by predominant symptom (antispasmodics, [[loperamide]] during exacerbations; secretagogues, neuromodulators continuously)
-- **Brain–gut behavioral treatments recommended for motivated patients with moderate-to-severe symptoms**: cognitive behavioral therapy (CBT), hypnosis, mindfulness, others
-
-**Severe (~20–25%):**
-
-- Ongoing relationship with brief repeated visits: act on objective findings, not patient demands; realistic goals (improved QoL, not cure); shift responsibility to the patient by offering options; focus on adjustment to chronic illness
-- **Central neuromodulators recommended** for chronic pain with impaired daily functioning, coexisting major or atypical depression, symptom anxiety, or panic attacks — and may help without depression when pain dominates: TCAs, SNRIs; selective serotonin reuptake inhibitors (SSRIs) ancillary (help anxiety/depression, less effective for pain); poor response may reflect underdosing or failure to titrate
-- Multidisciplinary DGBI treatment center referral
-
-**Brain–gut behavioral treatments (moderate-to-severe, motivated patients):**
-
-- Cognitive behavioral therapy
-- Gut-directed hypnotherapy
-- Mindfulness-based interventions
-- Target: reduce visceral anxiety, improve pain tolerance, restore sense of control
+| Severity (share of patients) | Treatment |
+|---|---|
+| **Mild (~40%)** | **Education** — IBS is a genuine disorder; GI tract overly responsive to food, hormonal changes, medication, stress · **Reassurance** matched to the patient's concerns — never perfunctory, never before necessary tests are done · **Identify and reduce or eliminate offending foods and medications**; dietitian referral may be considered |
+| **Moderate (~30–35%)** | **Symptom diary for 1–3 weeks** (time, severity, associated factors) to find dietary, lifestyle or stress triggers · **Pharmacotherapy** for distressing or impairing episodes, chosen by predominant symptom: during exacerbations (antispasmodic, [[loperamide]]) or continuously for frequent/chronic symptoms (secretagogue, neuromodulator) · **Brain–gut behavioral treatments recommended for motivated patients with moderate-to-severe symptoms** — cognitive behavioral therapy (CBT), hypnosis, mindfulness, combinations |
+| **Severe (~20–25%)** | **Ongoing relationship, brief repeated visits:** act on objective findings, not patient demands; realistic goals (better quality of life, not cure); shift responsibility to the patient by offering options; focus on adjustment to chronic illness · **Central neuromodulators recommended** for chronic pain with impaired daily functioning, coexisting major or atypical depression, symptom anxiety or panic attacks — may help without depression when pain dominates (TCAs, SNRIs; selective serotonin reuptake inhibitors [SSRIs] ancillary — help anxiety/depression, less effective for pain); poor response may reflect too low a dose or failure to adjust it · **Multidisciplinary DGBI treatment center referral** |
 
 ---
 
 ## Managing Persistent Pain
 
-Applies to pain that **persists after first-line therapy directed at visceral stimuli** (food, bowel movements; [[proton-pump-inhibitors|proton pump inhibitors (PPIs)]] for esophageal/gastroduodenal DGBI such as [[functional-heartburn]] or [[functional-dyspepsia|functional dyspepsia]] (FD)). Dietary treatment, antidiarrheals, and laxatives are used frequently in IBS but have **limited evidence for abdominal pain**. Four components run in parallel: the patient–provider relationship, explaining pain, nonpharmacologic therapy, and pharmacologic therapy — with opioids avoided throughout. Not addressed: complementary/alternative therapies including marijuana, and abdominal wall or pelvic pain syndromes. [[aga-2021-chronic-gi-pain-dgbi]]
+All from [[aga-2021-chronic-gi-pain-dgbi]] unless marked.
+
+- **Scope:** pain that **persists after first-line therapy aimed at visceral stimuli** — food, bowel movements, [[proton-pump-inhibitors|proton pump inhibitors (PPIs)]] for esophageal/gastroduodenal DGBI ([[functional-heartburn|functional heartburn]], [[functional-dyspepsia|functional dyspepsia (FD)]]).
+- Diet, antidiarrheals and laxatives: used frequently in IBS, **limited evidence for abdominal pain**.
+- Four components (Figure 1): collaborative, empathic patient–provider relationship (impact on quality of life [QoL], education on how pain arises, shared goals) · nonpharmacologic therapies · pharmacologic therapies · **avoid opioids**.
+- Not covered: complementary/alternative therapies (incl. marijuana); abdominal wall or pelvic pain syndromes.
 
 **The relationship is the platform** — collaborative, empathic, culturally sensitive:
 
-- Take the history with a **nondirective interview using open-ended questions**; closed-ended questions later, for clarification.
-- Ask explicitly how symptoms affect QoL and daily functioning (*"how do your symptoms interfere with your ability to do what you want in your daily life?"*) — also identifies who needs behavioral health.
-- Ask about **symptom-specific anxiety**, and about the patient's own explanation (*"what do you think is causing your symptoms?"*, *"what are you most concerned about?"*). Many patients are relieved to hear that **a diagnosis of IBS or FD does not shorten life expectancy**.
-- Agree a **shared set of goals and expectations**; revisit and modify as the relationship develops.
+- History by **nondirective interview with open-ended questions**; closed-ended questions later, for clarification.
+- Ask how symptoms affect QoL and daily functioning (*"how do your symptoms interfere with your ability to do what you want in your daily life?"*) — also flags who needs behavioral health.
+- Ask about **symptom-specific anxiety** and the patient's own explanation (*"what do you think is causing your symptoms?"*). Many are relieved to hear **IBS or FD does not shorten life expectancy**.
+- Agree **shared goals and expectations**; revisit as the relationship develops.
 
 ### Visceral vs Centrally Mediated Pain
 
@@ -200,21 +181,26 @@ The differentiation that selects the drug class.
 
 Four messages the patient must hear: (1) chronic DGBI pain is **real**; (2) pain is **perceived from sensory signals processed and modulated in the brain**; (3) **peripheral factors can drive increased pain**; (4) pain is **modifiable**.
 
-- Chronic GI pain is perpetuated by nerve impulses that may be **unrelated to** (CAPS) or **out of proportion to** actual sensory input (postprandial fullness) — unlike acute pain, which is an informative alarm.
-- Beyond the **sensory-discriminative** component (location, intensity), higher-order processing is **cognitive-evaluative** (prior experience/expectation) and **affective-motivational** (unpleasantness, fear, desire to act).
-- Usable framing: the brain scans for threat from the gut after infection, injury, or inflammation (e.g. [[postinfectious-ibs|post-infection IBS]] or FD) and engages unhelpful higher-order processes instead of down-regulating — the **Fear-Avoidance model**, which also instils hope that changing one's approach can improve function.
-- Distinguish what **initiated** the problem (infection, surgery, stressful life event) from what **perpetuates** it. Psychological inflexibility (overfocusing on a cause or cure) blocks acceptance and response to treatment.
-- Perpetuating behaviours: **pain hypervigilance** (checking whether pain follows a meal or bowel movement, avoiding valued activities), **pain solicitation** by family routinely asking about pain, and psychological comorbidity (depression, anxiety, post-traumatic stress disorder, somatization).
-- **Pain catastrophizing** — overestimating the seriousness of pain plus helplessness — is associated with **higher health care utilization and opioid misuse**.
-- **Do not feed it:** avoid telling a patient they *"shouldn't be in so much pain"*, and stop ordering tests to find the "cause".
+- Chronic GI pain is perpetuated by nerve impulses **unrelated to** (CAPS) or **out of proportion to** actual sensory input (postprandial fullness) — unlike acute pain, an informative alarm.
+- Higher-order processing beyond the **sensory-discriminative** component (location, intensity): **cognitive-evaluative** (prior experience/expectation) and **affective-motivational** (unpleasantness, fear, desire to act).
+- Framing (**Fear-Avoidance model**): after infection, injury or inflammation (e.g. [[postinfectious-ibs|post-infection IBS]] or FD) the brain keeps scanning the gut for threat and engages unhelpful higher-order processes instead of down-regulating — also instils hope that a change in approach can improve function.
+- What **initiated** the problem (infection, surgery, stressful life event) ≠ what **perpetuates** it; psychological inflexibility (overfocusing on a cause or cure) blocks acceptance and treatment response.
+- Perpetuating factors: **pain hypervigilance** (checking whether pain follows a meal or bowel movement; avoiding valued activities), **pain solicitation** by family, psychological comorbidity (depression, anxiety, post-traumatic stress disorder, somatization).
+- **Pain catastrophizing** (overestimating seriousness + helplessness) → **higher health care utilization and opioid misuse**.
+
+> [!pitfall] Don't feed catastrophizing
+> Avoid telling a patient they *"shouldn't be in so much pain"*, and stop ordering tests to find the "cause" ([[aga-2021-chronic-gi-pain-dgbi]]).
 
 ### Brain–Gut Psychotherapies
 
-Brief, evidence-based, highly customizable, well-tolerated with minimal side effects; usable across painful DGBI including IBS, FD, and CAPS. **Raise them at the outset of care** — uptake is better when they do not feel like a last-ditch effort or a punishment for not improving. Identify a few mental health providers to collaborate with; defer the **choice** of modality to them.
+- Brief, evidence-based, highly customizable, minimal side effects; usable across painful DGBI incl. IBS, FD, CAPS.
+- Identify a few mental health providers to collaborate with; **defer the choice of modality to them**.
+- **Two pathways:** (1) abdominal pain, visceral hypersensitivity, GI motility; and/or (2) coping, resilience, self-regulation skills ([[aga-2018-psychogastroenterology]]).
+- Structure, delivery, referral loop and cost: [[brain-gut-behavioral-therapy]].
+- **Candidacy — American Gastroenterological Association (AGA):** [[aga-2018-psychogastroenterology]] finds these therapies **less effective with comorbid psychopathology** and advises treating very pronounced emotional symptoms **first**; the 2021 update advises raising brain–gut psychotherapies at the outset of care (it does not address comorbid psychopathology).
 
-- **Two pathways they act on:** (1) abdominal pain, visceral hypersensitivity and GI motility; and/or (2) improved coping, resilience and self-regulation skills ([[aga-2018-psychogastroenterology]]).
-- Structure and core features of each therapy, who delivers them, the referral and communication loop, candidacy, and cost: [[brain-gut-behavioral-therapy]].
-- **Candidacy is the one point on which the two updates differ.** [[aga-2018-psychogastroenterology]] holds these therapies are **less effective with comorbid psychopathology**, and that very pronounced emotional symptoms should be treated **before** GI-focused psychological treatment; the guidance above raises them at the outset regardless. Sequencing detail on [[brain-gut-behavioral-therapy]].
+> [!pearl] Raise brain–gut psychotherapy at the outset
+> Patients adopt it more readily when it doesn't feel like a last-ditch effort or a punishment for not improving ([[aga-2021-chronic-gi-pain-dgbi]]).
 
 | Therapy | Target / delivery | Evidence |
 |---|---|---|
@@ -240,11 +226,12 @@ Antispasmodics, peppermint oil, secretagogues, 5-hydroxytryptamine (5-HT) recept
 
 ### Gut–Brain Neuromodulators
 
-Low-dose antidepressants used for their **pain-modifying properties**, independent of mood effect — the enteric nervous system shares embryologic origin, neurotransmitters, and receptors with brain and spinal cord.
+Low-dose antidepressants used for their **pain-modifying properties**, beyond any mood effect — the ENS shares embryologic origin, neurotransmitters and receptors with brain and spinal cord.
 
-- **SSRIs act solely on 5-HT receptors → least analgesic effect.** TCAs, SNRIs, and mirtazapine have norepinephric effects and **greater effects on pain**.
-- **Start low, titrate to symptom response and tolerability**, and warn the patient about side effects up front.
-- **Low-dose naltrexone may have analgesic effects without GI side effects**; opioids are avoided.
+- **SSRIs act solely on 5-HT receptors → least analgesic effect**; the 2014 AGA guideline suggested against them in IBS, and the 2021 American College of Gastroenterology (ACG) IBS guideline **did not make a strong recommendation** for them.
+- TCAs, SNRIs and mirtazapine have norepinephric effects → **greater effects on pain**.
+- **Start low, titrate to symptom response and tolerability**; warn about side effects up front.
+- **Low-dose naltrexone may have analgesic effects without GI side effects**.
 
 | Drug class | Starting dose | Titration | Common side effects |
 |---|---|---|---|
@@ -253,15 +240,19 @@ Low-dose antidepressants used for their **pain-modifying properties**, independe
 | Mirtazapine | 15 mg once daily | To response and tolerability, **max 45 mg once daily** | Sleep disorders, constipation or diarrhea, anxiety, increased appetite and weight gain, nausea, headache, fatigue |
 
 - **Secondary amines** (desipramine, nortriptyline) may have **fewer anticholinergic side effects** than **tertiary amines** (amitriptyline, imipramine).
-- Evidence by disorder: TCAs ranked **first for pain in IBS** and **second in FD** — ahead of PPIs, even though all 3 FD trials of TCAs recruited PPI-refractory patients; **SSRIs were no more efficacious than placebo** for FD. SNRIs are less well studied (venlafaxine negative in 1 FD trial; IBS evidence limited to duloxetine case series), though duloxetine has high-quality evidence in fibromyalgia and low back pain. Mirtazapine in 1 small FD trial acted more on **early satiety than epigastric pain**, and improved abdominal pain in a trial in IBS with diarrhea. Low-dose naltrexone improved **pain-free days** in an open-label IBS trial.
-- Evidence grid across painful DGBI (TCAs, SSRIs, SNRIs, mirtazapine, CBT, hypnotherapy, mindfulness-based stress reduction in FD, IBS, noncardiac chest pain, functional heartburn, functional biliary pain, functional anorectal pain): [[aga-2021-chronic-gi-pain-dgbi]], Appendix Table 1.
-- The 2021 American College of Gastroenterology (ACG) guideline on IBS **did not make a strong recommendation** for SSRI use.
+- **CAPS differs:** the newer Rome V 2026 chapter doses TCAs at **10–25 mg building up to 75 or 100 mg** depending on the agent — CAPS dosing on [[centrally-mediated-abdominal-pain-syndrome|the CAPS page]] ([[rome-v-2026-centrally-mediated-gi-pain]]).
+- **TCAs:** ranked **first for pain in IBS** and **second in FD** (network meta-analyses) — ahead of PPIs in FD, although all 3 FD trials of TCAs recruited PPI-refractory patients. **SSRIs no better than placebo in FD.**
+- **SNRIs:** less studied — venlafaxine negative in 1 FD trial; IBS evidence = duloxetine case series (high-quality evidence in fibromyalgia, low back pain).
+- **Mirtazapine:** 1 small FD trial — more effect on **early satiety than epigastric pain**; improved abdominal pain in a trial in IBS with diarrhea. **Low-dose naltrexone:** more **pain-free days** in an open-label IBS trial.
+- Evidence grid by drug/therapy across painful DGBI: [[aga-2021-chronic-gi-pain-dgbi]], Appendix Table 1.
 
 ### Opioids
 
-- **Do not prescribe opioids for chronic GI pain caused by a DGBI** — ineffective and potentially harmful. **Tramadol counts as an opioid.**
-- Referred already on opioids → prescribe responsibly in a **multidisciplinary setting with monitoring for efficacy, side effects, and abuse potential**, until they can be discontinued.
-- Suspect **narcotic bowel syndrome** in any patient whose pain escalates with the opioid dose (~6% of long-term users in this population).
+> [!pitfall] No opioids for DGBI pain
+> Opioids should not be prescribed for chronic GI pain caused by a DGBI — ineffective and potentially harmful. **Tramadol counts as an opioid** ([[aga-2021-chronic-gi-pain-dgbi]]).
+
+- Referred already on opioids → prescribe responsibly in a **multidisciplinary setting with monitoring for efficacy, side effects and abuse potential**, until they can be discontinued.
+- Long-term users: high index of suspicion for narcotic bowel syndrome (~6% of this population) — chronic or frequently recurring **paradoxical increases in abdominal pain despite continued or escalating opioid doses**.
 - Patients with overlapping [[inflammatory-bowel-disease|inflammatory bowel disease (IBD)]] and DGBI are more likely to use opioids than those without a DGBI — pain management in that group is on [[ibd-pain-management]].
 - Non-responders to these measures may require a **pain management specialist**.
 
@@ -272,27 +263,27 @@ Low-dose antidepressants used for their **pain-modifying properties**, independe
 | Domain | Rome IV | Rome V |
 |---|---|---|
 | Terminology | FGID acceptable | FGID retired; DGBI only |
-| New adult diagnoses | None in these categories | Inability to belch (B3c), Abdominal migraine (D2), Anorectal sensory dysfunction (F4a/b) |
-| IBS criteria | ≥1 day/week abdominal pain; 6-month duration; no discomfort | ≥3 days/month; "not continuous" criterion added; discomfort re-added |
-| Clinical criteria | Not formalized | Rome Clinical Criteria introduced (8-wk duration, bothersomeness, lower frequency allowed) |
-| Pediatric classification | Age-based (neonate/toddler vs. child/adolescent) | Anatomically based (upper vs. lower DGBI) |
-| Dyssynergic defecation | 2 abnormal tests required | Difficult-evacuation symptoms + 1 of 3 abnormal tests (balloon expulsion, manometry, imaging); electromyography (EMG) dropped |
+| New adult diagnoses | — | Inability to belch (B3c), Abdominal migraine (D2), Anorectal sensory dysfunction (F4a/b) |
+| IBS criteria | Abdominal pain ≥1 day/week in the previous 3 months; discomfort removed | Pain **or discomfort** ≥3 days/month in the last 3 months; must **not be continuous** (separates IBS from CAPS) — full criteria on [[irritable-bowel-syndrome#Establishing the Diagnosis\|the IBS page]] |
+| Clinical criteria | Not formalized | Rome Clinical Criteria introduced ([[#Rome Clinical Criteria (New in Rome V)]]) |
+| Pediatric classification | Age-based: neonate/toddler (birth to 4 y) vs child/adolescent (5 y through adolescence) | Anatomically based (upper vs lower DGBI) |
+| Dyssynergic defecation | 2 abnormal tests required; within the functional defecation disorders category | Listed separately (functional defecation disorders category removed); difficult-evacuation symptoms + 1 of 3 abnormal tests (balloon expulsion, manometry, imaging); electromyography (EMG) dropped |
 | Fecal incontinence | "Recurrent" uncontrolled passage | ≥2 episodes of uncontrolled passage of fecal material |
 | Bowel names | Functional constipation; functional abdominal bloating and distention; unspecified bowel disorders | Chronic constipation; functional abdominal bloating; unclassified bowel disorders |
 | Esophageal | — | Rome and Lyon consensuses synchronized for gastroesophageal reflux disease (GERD) and esophageal DGBI; mean nocturnal baseline impedance; Chicago v4.0 esophagogastric junction outflow obstruction criteria |
 | Gallbladder disorder | Cholescintigraphy to identify low ejection fraction | Typical biliary pain suffices — cholescintigraphy no longer recommended; watchful waiting rather than surgery when symptoms are transient |
-| SOD criteria | Sphincter manometry included | Manometry dropped (poor sensitivity/reproducibility) |
+| SOD criteria | Sphincter manometry among supportive criteria | Manometry dropped (lack of sensitivity and reproducibility) |
 | CAPS | Single category; "continuous or nearly continuous" pain | Two subcategories: **A** (not associated with physiological events) and **B** (modified by physiological events but pain remains continuous); "nearly" deleted — criteria and categories on [[centrally-mediated-abdominal-pain-syndrome]] |
 
 ---
 
 ## Epidemiology
 
-- **41.4%** of >50,000 worldwide respondents met Rome criteria for ≥1 DGBI
-- **33.4%** had no GI symptoms
-- **~25%** had subdiagnostic GI symptoms — poorer QoL and more anxiety, depression, and health care use than those without GI symptoms
-- **35%** of 5931 adults (3 countries) met Rome criteria for 1 DGBI; >1/3 of those had ≥1 co-occurring DGBI in a different region — more overlaps, worse QoL and more treatments/surgeries
-- Psychological distress and somatic symptom severity in **37.5%** of a >54,000 global sample; 4.45× higher odds of ≥1 DGBI
+From [[rome-v-2026-dgbi]]:
+
+- Worldwide population study (>50,000): **41.4%** met Rome criteria for ≥1 DGBI; **33.4%** had no GI symptoms.
+- The remaining **one-fourth** = subdiagnostic GI symptoms — poorer health-related QoL and more anxiety, depression, health care use, and life and work impairment than those without GI symptoms.
+- 5931 adults in 3 countries: **35%** met Rome criteria for 1 DGBI; **>1/3** of those had ≥1 co-occurring DGBI in a different anatomic region — more co-occurrences, poorer mental and physical QoL, more medical treatments and abdominal surgeries.
 
 ---
 

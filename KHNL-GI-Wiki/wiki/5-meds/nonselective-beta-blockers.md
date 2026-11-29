@@ -3,32 +3,33 @@ title: "Nonselective Beta-Blockers (NSBBs)"
 category: med
 tags: [nsbb, carvedilol, propranolol, nadolol, portal-hypertension, csph, cirrhosis, varices, variceal-bleeding, decompensation, cacld]
 created: 2026-09-21
-updated: 2026-11-08
+updated: 2026-11-29
+quality_reviewed: 2026-11-29
+verified: 2026-11-29
 sources: [acg-2026-preventive-care-cirrhosis, asge-2026-esophageal-gastric-varices, aasld-2023-portal-hypertension, baveno-viii-2026-portal-hypertension, baveno-vii-2022-portal-hypertension]
 ---
 
-Nonselective beta-blockers (NSBBs) are the drug class that lowers portal pressure in [[cirrhosis]]. Two groups, and the distinction drives every recommendation below:
+Nonselective beta-blockers (NSBBs) lower portal pressure in [[cirrhosis]]. Two groups:
 
-- **Conventional NSBB (cNSBB)** — **propranolol**, **nadolol**. β-1 + β-2 blockade only.
-- **Carvedilol** — NSBB **plus** anti-α-1-adrenergic activity. The preferred agent ([[aasld-2023-portal-hypertension]] Guidance Statement (GS) 1; [[baveno-viii-2026-portal-hypertension]] 3.15, 4.4, 4.8).
+- **Conventional NSBB (cNSBB)** — **propranolol**, **nadolol**.
+- **Carvedilol** — NSBB **plus** anti-α-1-adrenergic activity. **Preferred NSBB for portal hypertension** ([[aasld-2023-portal-hypertension]] Guidance Statement (GS) 1).
 
-The modern indication is **not "you have varices"** — it is **clinically significant portal hypertension (CSPH)**, and the goal is **preventing decompensation**, not only preventing a bleed.
+Modern indication: **clinically significant portal hypertension (CSPH)**, not only varices; goal = **preventing decompensation**, not only bleeding ([[aasld-2023-portal-hypertension]] GS 11, 12).
 
 ## Contents
 - [[#Mechanism]]
 - [[#Who Gets Them]]
   - [[#Step 1 — Establish CSPH]]
-  - [[#Step 2 — Indication by disease stage]]
+  - [[#Step 2 — Compensated cirrhosis with CSPH]]
+  - [[#Step 3 — Other indications]]
   - [[#High-risk varices — the definition behind the varix-based indications]]
 - [[#Dosing and Titration]]
   - [[#Titration targets and their qualifiers]]
-  - [[#Carvedilol — the up-titration in words]]
 - [[#Carvedilol vs Conventional NSBB]]
 - [[#Contraindications]]
 - [[#Stop, Hold, and Restart Rules]]
 - [[#When to Stop Permanently]]
-- [[#Evidence — PREDESCI]]
-- [[#What Changed Between Guideline Versions]]
+- [[#Where the Guidelines Differ]]
 - [[#See Also]]
 - [[#Sources]]
 
@@ -38,11 +39,11 @@ The modern indication is **not "you have varices"** — it is **clinically signi
 
 | Agent | Mechanism ([[aasld-2023-portal-hypertension]] Table 3) |
 |---|---|
-| Propranolol | ↓ cardiac output (β-1 blockade → ↓ heart rate and contractility) **plus** splanchnic arterial vasoconstriction (β-2 blockade → unopposed α-adrenergic vasoconstriction) |
-| Nadolol | As above |
-| Carvedilol | The above **plus** ↓ intrahepatic vascular resistance via anti-α-1-adrenergic activity and nitric oxide release |
+| Propranolol, nadolol | ↓ cardiac output (β-1 blockade → ↓ heart rate and contractility) **plus** splanchnic arterial vasoconstriction (β-2 blockade → unopposed α-adrenergic vasoconstriction) |
+| Carvedilol | The above **plus** ↓ intrahepatic vascular resistance (anti-α-1-adrenergic activity; text adds nitric oxide release) |
 
-The extra α-1 blockade is why carvedilol produces a **markedly greater [[hepatic-venous-pressure-gradient\|hepatic venous pressure gradient (HVPG)]] reduction** — and also why it drops arterial pressure more, which is the whole of its tolerability problem.
+- Carvedilol → significantly greater [[hepatic-venous-pressure-gradient\|hepatic venous pressure gradient (HVPG)]] reduction than propranolol/nadolol, at low doses ([[aasld-2023-portal-hypertension]]).
+- Also a higher potential to cause systemic hypotension ([[aasld-2023-portal-hypertension]]).
 
 ---
 
@@ -50,134 +51,130 @@ The extra α-1 blockade is why carvedilol produces a **markedly greater [[hepati
 
 ### Step 1 — Establish CSPH
 
-**CSPH = [[hepatic-venous-pressure-gradient\|HVPG]] ≥10 mm Hg** ([[aasld-2023-portal-hypertension]] GS 4; [[baveno-vii-2022-portal-hypertension]] 1.10). Both guidelines treat non-invasive testing — not the catheter — as the working route.
-
-**Any one of these establishes CSPH without HVPG:**
+**CSPH = HVPG ≥10 mm Hg** ([[aasld-2023-portal-hypertension]] GS 4; [[acg-2026-preventive-care-cirrhosis]]). Any one of these is sufficient without HVPG:
 
 | Route | Criterion | Source |
 |---|---|---|
-| Clinical/endoscopic | Clinical decompensation, **gastro-oesophageal varices at endoscopy**, or portosystemic collaterals / hepatofugal flow on imaging | [[aasld-2023-portal-hypertension]] GS 6 |
-| Predictive model | **ANTICIPATE** (or **ANTICIPATE-NASH** if [[nafld-masld\|metabolic dysfunction-associated steatotic liver disease (MASLD)]] + body mass index (BMI) ≥30 kg/m²) or **NICER** estimated CSPH probability **≥75%** | [[baveno-viii-2026-portal-hypertension]] 1.16a |
-| [[liver-stiffness-measurement\|Liver stiffness]] | **Liver stiffness measurement (LSM) ≥25 kPa** — in virus- and/or alcohol-related compensated advanced chronic liver disease (cACLD) and **non-obese (BMI <30 kg/m²)** MASLD-related cACLD | [[baveno-viii-2026-portal-hypertension]] 1.16b |
-| Spleen stiffness | **Spleen stiffness measurement (SSM; 100 Hz probe) >55 kPa** — aetiology-agnostic | [[baveno-viii-2026-portal-hypertension]] 1.16c |
+| Clinical / endoscopic / imaging | Clinical decompensation, **gastroesophageal varices at endoscopy**, or portosystemic collaterals / hepatofugal flow on imaging | [[aasld-2023-portal-hypertension]] GS 6 |
+| [[liver-stiffness-measurement\|Liver stiffness measurement (LSM)]] by vibration-controlled transient elastography (TE) + platelets | **LSM ≥25 kPa** irrespective of platelets · **LSM 20–24.9 kPa + platelets <150 K/mm³** · **LSM 15–19.9 kPa + platelets <110 K/mm³** | [[aasld-2023-portal-hypertension]] GS 7 |
+| Gastric or ectopic varices | Indicate CSPH | [[aasld-2023-portal-hypertension]] GS 40 |
+| [[portal-hypertensive-gastropathy\|Portal hypertensive gastropathy (PHG)]] | Greater than mild PHG → presume CSPH | [[aasld-2023-portal-hypertension]] GS 48 |
 
-**Rule-out (no NSBB for decompensation prevention):** **LSM ≤15 kPa *and* platelets ≥150 ×10⁹/L** — negative predictive value >90% ([[baveno-viii-2026-portal-hypertension]] 1.15). Both criteria are required; either alone does not rule out CSPH.
+- **Rule-out:** **LSM ≤15 kPa *and* platelets ≥150 ×10⁹/L** rule out CSPH (negative predictive value >90%) ([[baveno-viii-2026-portal-hypertension]] 1.15).
+- Baveno VIII also accepts **spleen stiffness measurement (SSM; 100 Hz probe) >55 kPa** to establish CSPH (1.16c).
+- **No CSPH → no NSBB** to prevent decompensation ([[aasld-2023-portal-hypertension]] GS 9). Repeat LSM by TE + platelets **annually** to identify who should start NSBB or need screening endoscopy ([[aasld-2023-portal-hypertension]]).
 
-**In between (indeterminate), re-evaluate at 12 months** rather than treating ([[baveno-viii-2026-portal-hypertension]] 1.17). Noninvasive tests (NITs) for CSPH should be repeated every 12 months, and **the most recent value guides the decision** (1.9, 1.10).
+### Step 2 — Compensated cirrhosis with CSPH
 
-> **The two guidelines disagree on the intermediate LSM + platelet bands.** [[aasld-2023-portal-hypertension]] GS 7 diagnoses CSPH at **LSM 20–24.9 kPa with platelets <150 K/mm³** or **LSM 15–19.9 kPa with platelets <110 K/mm³** (the Baveno VII ANTICIPATE ≥60% bands). [[baveno-viii-2026-portal-hypertension]] 1.16 no longer accepts those combinations as diagnostic — it requires an ANTICIPATE/NICER probability **≥75%**, LSM ≥25 kPa, or SSM >55 kPa. Baveno VIII is the newer document and governs: a patient at LSM 22 kPa with platelets 130 K/mm³ is **not** automatically CSPH-positive; run ANTICIPATE or SSM.
-
-**No CSPH → no NSBB.** NSBBs are not indicated to prevent decompensation or death in compensated cirrhosis/cACLD without CSPH ([[aasld-2023-portal-hypertension]] GS 9; [[baveno-viii-2026-portal-hypertension]] 3.16).
-
-### Step 2 — Indication by disease stage
-
-| Setting | Recommendation | Source |
-|---|---|---|
-| Compensated cirrhosis / cACLD **with CSPH** | NSBB, **preferably carvedilol 12.5 mg/day**, to prevent decompensation and improve survival. [[acg-2026-preventive-care-cirrhosis\|ACG 2026]] Rec 6 (*conditional, low*) names the endpoint more narrowly — **carvedilol to reduce the incidence of first-episode [[ascites]]**, the decompensating event the supporting trials actually moved (ascites 51% lower, hazard ratio 0.49) | [[aasld-2023-portal-hypertension]] GS 12; [[baveno-viii-2026-portal-hypertension]] 3.15; [[acg-2026-preventive-care-cirrhosis]] Rec 6 |
-| On NSBB for decompensation prevention | **No screening endoscopy needed** — the result would not change management | [[aasld-2023-portal-hypertension]] GS 14; [[baveno-viii-2026-portal-hypertension]] 3.18 |
-| Compensated, **any size varices** found because NSBB was not started | Varices of any size should prompt initiation of NSBB | [[aasld-2023-portal-hypertension]] GS 15 |
-| **Gastric varices** (gastroesophageal varices type 2 [GOV2]/isolated gastric varices type 1 [IGV1]) in compensated disease | Gastric varices *mean* CSPH → NSBB, particularly carvedilol, to prevent decompensation | [[baveno-viii-2026-portal-hypertension]] 3.21a; [[aasld-2023-portal-hypertension]] GS 40 |
-| **[[ascites]] + varices** (decompensated) | **Carvedilol/cNSBB, carvedilol preferred** — to prevent first bleeding and to lower ascites-related complications. **Variceal size, red signs and Child-Turcotte-Pugh (CTP) class no longer stratify this decision.** | [[baveno-viii-2026-portal-hypertension]] 4.4 |
-| Decompensated, never bled, **not** on NSBB | Annual screening endoscopy; if high-risk varices found → NSBB preferred over [[endoscopic-band-ligation\|band ligation]] (benefits beyond bleeding prevention) | [[aasld-2023-portal-hypertension]] GS 22, 23 |
-| **Secondary prophylaxis** after oesophageal variceal bleed | **NSBB + endoscopic variceal ligation (EVL)** ([[aasld-2023-portal-hypertension]] GS 38); when the bleed was the first decompensating event, carvedilol preferred over cNSBB, regardless of what was used for primary prophylaxis ([[baveno-viii-2026-portal-hypertension]] 4.8) | [[aasld-2023-portal-hypertension]] GS 38; [[baveno-viii-2026-portal-hypertension]] 4.8 |
-| After [[variceal-upper-gi-bleeding\|acute variceal haemorrhage]], no transjugular intrahepatic portosystemic shunt (TIPS) | Start NSBB **at discontinuation of vasoactive therapy**. A short vasoactive course (even 24 h) after successful endoscopic haemostasis is acceptable **provided NSBB is then initiated** | [[aasld-2023-portal-hypertension]] GS 33; [[baveno-viii-2026-portal-hypertension]] 5.8 |
-| [[portal-hypertensive-gastropathy\|Portal hypertensive gastropathy]] | **NSBB first-line** to prevent rebleeding; [[tips\|TIPS]] is the most effective rescue if transfusion-dependent | [[baveno-viii-2026-portal-hypertension]] 5.44; [[aasld-2023-portal-hypertension]] GS 50, 51 |
-| [[hepatocellular-carcinoma\|hepatocellular carcinoma (HCC)]] with CSPH | NSBB for primary prophylaxis and decompensation prevention, absent contraindications | [[aasld-2023-portal-hypertension]] GS 53 |
-| Occlusive bland or malignant [[portal-vein-thrombosis\|portal vein thrombosis (PVT)]] with varices | NSBB preferred over band ligation | [[aasld-2023-portal-hypertension]] GS 54 |
-| **Pregnancy** | Prophylaxis follows non-pregnant principles, **including the use of propranolol** | [[baveno-viii-2026-portal-hypertension]] 8.18 |
-| Vascular liver disease (e.g. [[budd-chiari-syndrome\|Budd-Chiari syndrome (BCS)]], [[porto-sinusoidal-vascular-disorder\|porto-sinusoidal vascular disorder (PSVD)/noncirrhotic portal fibrosis (NCPF)]]) | Evidence is insufficient to prefer carvedilol over cNSBB here | [[baveno-viii-2026-portal-hypertension]] 8.9 |
+- **AASLD GS 12:** NSBBs (**preferably carvedilol 12.5 mg/day**) should be considered in compensated advanced chronic liver disease (cACLD) with CSPH to prevent decompensation ([[aasld-2023-portal-hypertension]]).
+- **ASGE 2026 (conditional, low quality):** suggests **carvedilol, with surveillance endoscopies at least every 12 months** ([[asge-2026-esophageal-gastric-varices]]).
+- **ACG 2026 Rec 6 (conditional, low):** suggests carvedilol to reduce the incidence of **first-episode [[ascites]]** ([[acg-2026-preventive-care-cirrhosis]]).
 
 ```mermaid
 flowchart TD
-    A["Compensated cirrhosis / cACLD"] --> B{"LSM ≤15 kPa<br/>AND platelets ≥150 ×10⁹/L?"}
-    B -->|"Yes"| C["CSPH ruled out<br/>No NSBB — repeat NITs in 12 months"]
-    B -->|"No"| D{"ANTICIPATE / NICER ≥75%<br/>OR LSM ≥25 kPa<br/>OR SSM (100 Hz) >55 kPa<br/>OR varices / collaterals / decompensation?"}
-    D -->|"No — indeterminate"| C
-    D -->|"Yes → CSPH"| E{"Contraindication or<br/>intolerance to NSBB?"}
-    E -->|"No"| F["Carvedilol 6.25 mg daily<br/>→ 12.5 mg/day after 2–3 days<br/>No screening endoscopy needed"]
-    E -->|"Yes"| G["Esophagogastroduodenoscopy (EGD)<br/>to screen for varices<br/>(unless LSM &lt;20 kPa AND platelets ≥150,<br/>or SSM &lt;40 kPa)"]
-    G --> H["High-risk varices → EVL"]
+    A(["Compensated cirrhosis / cACLD"]) --> B["CSPH present?<br/>(criteria in Step 1)"]
+    B -- "No — NSBB not recommended (AASLD GS 9)" --> C(["No NSBB<br/>Repeat LSM + platelets annually (AASLD text)"])
+    B -- "Yes — NSBB, preferably carvedilol (AASLD GS 12; ASGE)" --> D["Can receive and tolerate NSBB?"]
+    D -- "Yes — ASGE recommendation" --> E(["Carvedilol<br/>+ endoscopy at least every 12 months, band ligation as needed"])
+    D -- "No — ASGE patient selection" --> F(["Endoscopy at least every 12 months<br/>band ligation as needed"])
+    class A start
+    class B,D test
+    class E,F act
+    class C stop
 ```
+*NSBB decision in compensated cirrhosis*
+*Source: built from AASLD 2023 Guidance Statements 9 and 12 (plus its annual-LSM text) and the ASGE 2026 cACLD + CSPH recommendation and its patient-selection text (neither guideline has a flowchart for this pathway)*
+*[[aasld-2023-portal-hypertension|AASLD 2023 Portal Hypertension Guidance]] · [[asge-2026-esophageal-gastric-varices|ASGE 2026 Varices Guideline]]*
+*cACLD = compensated advanced chronic liver disease · CSPH = clinically significant portal hypertension · NSBB = nonselective beta-blocker · LSM = liver stiffness measurement · GS = Guidance Statement*
+
+> [!pearl] Carvedilol does not replace surveillance endoscopy
+> In the two newer trials behind carvedilol's decompensation and mortality benefit, patients also had endoscopy every 6–12 months with band ligation as needed; 16%–20% on carvedilol developed high-risk varices needing banding ([[asge-2026-esophageal-gastric-varices]]).
+
+- Trial caveats ([[aasld-2023-portal-hypertension]]): CSPH in the key trial was HVPG-confirmed, not selected noninvasively; most had untreated [[hepatitis-c|hepatitis C]] before all-oral [[direct-acting-antivirals|direct-acting antivirals]]; ongoing alcohol use not assessed.
+
+### Step 3 — Other indications
+
+| Setting | Recommendation | Source |
+|---|---|---|
+| **High-risk esophageal varices**, primary prophylaxis | **Carvedilol or [[endoscopic-band-ligation\|endoscopic variceal ligation (EVL)]]** (strong, moderate); either acceptable first line, choice by tolerance, comorbidities, endoscopy access | [[acg-2026-preventive-care-cirrhosis]] Rec 4 |
+| Decompensated, never bled, **not** on NSBB | Annual screening endoscopy; high-risk varices → NSBB or band ligation, **NSBB (incl. carvedilol) preferred** — benefits beyond bleeding prevention | [[aasld-2023-portal-hypertension]] GS 22, 23 |
+| **Gastric or ectopic varices** | Consider NSBB to prevent rebleeding and decompensation; investigate for [[portal-vein-thrombosis\|portal vein thrombosis (PVT)]] | [[aasld-2023-portal-hypertension]] GS 40 |
+| After endoscopic cyanoacrylate injection (ECI) for gastric varices | **Add NSBB** to prevent rebleeding, absent contraindications | [[aasld-2023-portal-hypertension]] GS 46 |
+| After [[variceal-upper-gi-bleeding\|acute variceal haemorrhage]], no [[tips\|transjugular intrahepatic portosystemic shunt (TIPS)]] | **Start NSBB at discontinuation of vasoactive therapy** (GS 33) — once oral intake tolerated; stop vasoactive therapy with NSBB start, **not later than day 5** | [[aasld-2023-portal-hypertension]] |
+| **Secondary prophylaxis**, no preemptive TIPS | **NSBB + band ligation** (GS 38). Propranolol, nadolol or carvedilol may be used | [[aasld-2023-portal-hypertension]] |
+| Bleed despite primary prophylaxis with propranolol/nadolol | Check adherence and dose; consider adding isosorbide mononitrate, **switching to carvedilol**, or adding simvastatin | [[aasld-2023-portal-hypertension]] |
+| PHG | Greater than mild → consider NSBB to prevent decompensation (GS 48). **NSBB to prevent rebleeding** from PHG and portal hypertension-related polyps (GS 50); transfusion-dependent despite NSBB → consider TIPS (GS 51) | [[aasld-2023-portal-hypertension]] |
+| [[hepatocellular-carcinoma\|Hepatocellular carcinoma (HCC)]] with CSPH (incl. varices) | NSBB for primary prophylaxis and decompensation prevention, absent contraindications | [[aasld-2023-portal-hypertension]] GS 53 |
+| Occlusive bland or malignant PVT with varices | NSBB or band ligation; **NSBB preferred** | [[aasld-2023-portal-hypertension]] GS 54 |
+| **Pregnancy** | Medium/large varices → NSBB or band ligation; **band ligation preferred with cherry red spots or red wale signs**. Weak evidence: carvedilol causes less fetal growth retardation than propranolol (cardiac use) | [[aasld-2023-portal-hypertension]] |
+| Vascular liver disease ([[budd-chiari-syndrome\|Budd-Chiari syndrome]], [[porto-sinusoidal-vascular-disorder\|porto-sinusoidal vascular disorder]]) | Evidence insufficient to prefer carvedilol over cNSBB | [[baveno-viii-2026-portal-hypertension]] 8.9 |
 
 ### High-risk varices — the definition behind the varix-based indications
 
-**High-risk varices = moderate/large varices, OR varices of any size with red wale marks, OR varices of any size in a CTP class C patient** ([[aasld-2023-portal-hypertension]]).
+| Source | High-risk esophageal varices |
+|---|---|
+| [[aasld-2023-portal-hypertension\|AASLD 2023]] | Moderate/large, **or** any size with red wale marks, **or** any size in Child-Turcotte-Pugh (CTP) class C |
+| [[asge-2026-esophageal-gastric-varices\|ASGE 2026]] | Moderate/large, **or** any size with high-risk stigmata (red wale signs, cherry-red spots) |
+| [[acg-2026-preventive-care-cirrhosis\|ACG 2026]] | Large and/or red wale markings |
 
-- If the high-risk varices are **small**, NSBB is the only technically feasible option.
-- If **large**, both NSBB and EVL are possible — NSBB is preferred.
-- High-risk **cardiofundal (GOV2/IGV1)** varices are defined in [[aasld-2023-portal-hypertension]] GS 41 as **≥10 mm, red wale signs, or CTP class B/C**; those patients get endoscopic cyanoacrylate injection only if NSBB is contraindicated or not tolerated.
+- Decompensated cirrhosis: **small** high-risk varices → NSBB is the only technically feasible option ([[aasld-2023-portal-hypertension]]).
+- High-risk **cardiofundal** (gastroesophageal varices type 2 [GOV2] / isolated gastric varices type 1 [IGV1]) = **≥10 mm, red wale signs, or CTP B/C**; NSBB contraindicated or not tolerated → ECI may be considered for primary prophylaxis ([[aasld-2023-portal-hypertension]] GS 41).
 
 ---
 
 ## Dosing and Titration
 
-All doses below are from [[aasld-2023-portal-hypertension]] (Table 3 and GS 2). **Neither [[baveno-viii-2026-portal-hypertension]] nor [[baveno-vii-2022-portal-hypertension]] states any NSBB dose, titration step, or heart-rate target** — Baveno names the drug and the indication only.
+[[aasld-2023-portal-hypertension]] Table 3 (blank nadolol cells read as shared with propranolol; [[asge-2026-esophageal-gastric-varices|ASGE 2026]] also titrates "other beta-blockers" to resting heart rate 55–60).
 
 | Drug | Starting dose | Titration | Maximal dose | Goal |
 |---|---|---|---|---|
-| **Propranolol** | **20–40 mg twice daily** | Increase the dose **every 2–3 days** until treatment goal | Without [[ascites\|ascites]]: **320 mg/day**<br/>With ascites: **160 mg/day** | **Heart rate 55–60 bpm** if tolerated; **systolic blood pressure (SBP) maintained ≥90 mm Hg** |
-| **Nadolol** | **20–40 mg at bedtime** | Increase the dose **every 2–3 days** until treatment goal | Without ascites: **160 mg/day**<br/>With ascites: **80 mg/day** | **Heart rate 55–60 bpm** if tolerated; **SBP maintained ≥90 mm Hg** |
-| **Carvedilol** | **6.25 mg once daily** | Increase to **6.25 mg twice daily after 3 days** | **12.5 mg/day**; higher doses may be considered for **non-hepatic** indications | **No heart-rate goal**; **SBP maintained ≥90 mm Hg** |
+| **Propranolol** | **20–40 mg twice daily** | ↑ **every 2–3 days** to goal | No ascites **320 mg/day**; ascites **160 mg/day** | **Heart rate 55–60 bpm** if tolerated; **systolic blood pressure (SBP) ≥90 mm Hg** |
+| **Nadolol** | **20–40 mg at bedtime** | As propranolol | No ascites **160 mg/day**; ascites **80 mg/day** | As propranolol |
+| **Carvedilol** | **6.25 mg once daily** | ↑ to **6.25 mg twice daily after 3 days** | **12.5 mg/day** (higher for **nonhepatic** indications) | **No heart-rate goal**; **SBP ≥90 mm Hg** |
 
-**Common adverse effects (all three):** fatigue, bradycardia, dyspnoea, orthostasis, hypotension, constipation.
+- Common adverse effects: fatigue, bradycardia, dyspnea, orthostasis, hypotension, constipation.
+- **Maintenance:** indefinitely or until [[tips|TIPS]] or [[liver-transplantation|liver transplant]] (Table 3).
 
 ### Titration targets and their qualifiers
 
-- **Heart rate 55–60 bpm applies to propranolol and nadolol only, and only "if tolerated."** Carvedilol has **no heart rate target** — do not titrate carvedilol to pulse.
-- **SBP ≥90 mm Hg is the floor for all three agents.** It is a floor to *maintain*, not a target to reach.
-- **The maximum dose halves in the presence of ascites** for both conventional agents (propranolol 320 → 160 mg/day; nadolol 160 → 80 mg/day). Carvedilol's cap does not change with ascites.
-- **Maintenance is indefinite** — or until [[tips\|TIPS]] or [[liver-transplantation\|liver transplant]].
-- ⚠ **[[asge-2026-esophageal-gastric-varices|ASGE 2026]] adds a mean arterial pressure (MAP) floor the AASLD table omits: titrate upward as blood pressure (BP) allows, keeping SBP >90 mm Hg *and* MAP >65 mm Hg.** It also gives a **lower alternative starting dose — 3.125 mg twice daily, or 6.25 mg daily** — and states the cap as **12.5 mg per day for this indication**, raisable only if a **nonhepatic** reason justifies it. The contrast it draws is the useful part: other beta-blockers are titrated to a resting heart rate of **55–60 beats/min**; carvedilol is titrated to **blood pressure**.
-- ⚠ **Whether endoscopy continues on therapy is genuinely disputed, and it is a decision.** [[aasld-2023-portal-hypertension]] finds no indication for routine [[upper-endoscopy|upper endoscopy]] while on NSBB therapy. **[[asge-2026-esophageal-gastric-varices|ASGE 2026]] pairs carvedilol with surveillance endoscopy at least every 12 months** in cACLD with CSPH — and the pairing is not decorative: in the two newer randomized controlled trials (RCTs) that produced carvedilol's decompensation and mortality benefit, **patients also underwent surveillance endoscopy at 6- to 12-month intervals with [[endoscopic-band-ligation|band ligation]] if high-risk varices appeared, and 16%–20% of patients on carvedilol developed high-risk varices and required banding.** The benefit was demonstrated *with* surveillance, not instead of it. ASGE is the newer tier-1 source and states a number, so the page carries **endoscopy at least every 12 months**; do not quote the carvedilol recommendation without it.
+**Carvedilol:**
+- AASLD text: start **6.25 mg/day**; if tolerated → **12.5 mg/day after 2–3 days** (single dose or 6.25 mg twice daily). **Lower starting doses may be more appropriate in CTP B and C** (amount not stated).
+- ASGE: start **3.125 mg twice daily or 6.25 mg daily**; titrate up as blood pressure allows, keeping **SBP >90 mm Hg and mean arterial pressure (MAP) >65**; daily or twice daily.
+- Not tolerated, or SBP <90 mm Hg in compensated cirrhosis → **down-titrate to 6.25 mg daily** ([[aasld-2023-portal-hypertension]]). ACG: 6.25 mg can be used if 12.5 mg not tolerated; relative effectiveness unknown.
+- **12.5 mg/day for portal hypertension** — AASLD GS 2 maintenance 6.25–12.5 mg/day; ASGE maximum 12.5 mg/day for this indication; ACG optimal dose 12.5 mg daily (or divided). Higher only for a nonhepatic reason (arterial hypertension, cardiac disease) — AASLD: up to **25 mg/day** for blood-pressure control.
 
-### Carvedilol — the up-titration in words
+> [!pitfall] Don't titrate carvedilol to pulse
+> Carvedilol has no heart-rate goal ([[aasld-2023-portal-hypertension]] Table 3); its effect is independent of heart rate, so pulse targets are not appropriate. **Withhold it for symptomatic bradycardia** ([[acg-2026-preventive-care-cirrhosis]]).
 
-[[aasld-2023-portal-hypertension]] body text: start **6.25 mg/day**; if tolerated, increase to **12.5 mg/day after 2–3 days**, given as a single dose or as 6.25 mg twice daily. **Down-titrate back to 6.25 mg daily** (single or divided) if not tolerated or if systolic BP falls below 90 mm Hg in compensated cirrhosis. **Lower starting doses may be more appropriate in CTP class B and C** — the guideline does not say how much lower.
-
-About **one third** of patients with compensated cirrhosis also have arterial hypertension; in those patients carvedilol may be up-titrated **to 25 mg/day** for blood-pressure control.
-
-*Two internal inconsistencies in the source, both benign in practice: Table 3 says increase after **3 days** while the body text says **2–3 days**; and GS 2 caps maintenance at 12.5 mg/day while the body text permits up to 25 mg/day when a non-hepatic indication is being treated.*
+**Propranolol / nadolol:**
+- **Heart rate 55–60 bpm, only if tolerated.** **SBP ≥90 mm Hg** = floor to maintain, not a target.
+- **Maximum dose halves with ascites** (propranolol 320 → 160; nadolol 160 → 80 mg/day). Carvedilol's cap does not change.
 
 ---
 
 ## Carvedilol vs Conventional NSBB
 
-**Prefer carvedilol** — across compensated disease ([[baveno-viii-2026-portal-hypertension]] 3.15), ascites + varices (4.4), and secondary prophylaxis (4.8), and as the blanket preference in [[aasld-2023-portal-hypertension]] GS 1.
+**Prefer carvedilol** ([[aasld-2023-portal-hypertension]] GS 1) — greater portal pressure reduction in head-to-head comparisons, trend to better tolerance, simpler administration, possible ascites prevention, potential survival advantage.
 
-Why:
-
-- **Greater HVPG reduction** in head-to-head comparisons with conventional NSBBs — the α-1 effect lowers intrahepatic resistance, which propranolol and nadolol cannot do.
-- **Simpler administration** and a trend toward **better tolerance**.
-- **Possibility of preventing ascites**, and a **potential survival advantage**.
-- In high-risk varices **with** ascites, carvedilol was associated with improved survival — **hazard ratio (HR) 0.41 (95% confidence interval [CI] 0.19–0.96)** prospectively and **HR 0.61 (95% CI 0.46–0.81)** retrospectively ([[aasld-2023-portal-hypertension]]).
-
-**When to use propranolol or nadolol instead:**
-
-- **Arterial pressure is low even on low-dose carvedilol** — switch to propranolol or nadolol, which have lesser effects on arterial pressure ([[aasld-2023-portal-hypertension]]).
-- **Pregnancy** — propranolol is the agent named by [[baveno-viii-2026-portal-hypertension]] 8.18. Weak evidence (from cardiac-indication use) suggests carvedilol causes less fetal growth retardation than propranolol.
-- **Vascular liver disease** — no evidence favours carvedilol ([[baveno-viii-2026-portal-hypertension]] 8.9).
+**Use propranolol or nadolol instead when arterial pressure is low even on low-dose carvedilol** — cNSBBs usually have lesser effects on arterial pressure ([[aasld-2023-portal-hypertension]]). In vascular liver disease, evidence is insufficient to prefer carvedilol over other cNSBB ([[baveno-viii-2026-portal-hypertension]] 8.9).
 
 ---
 
 ## Contraindications
 
-[[aasld-2023-portal-hypertension]] Box 3. (Guidance statement 13 mis-cites this list as "Box 2"; Box 2 is the HVPG methodology box.)
+[[aasld-2023-portal-hypertension]] Box 3 (GS 13, for cACLD with CSPH: do not give NSBBs with asthma, advanced heart block or bradyarrhythmias; caution with relative contraindications):
 
 | Absolute | Relative |
 |---|---|
 | Asthma | Psoriasis |
-| **2nd- and 3rd-degree atrioventricular block** (in absence of an implanted pacemaker) | Peripheral arterial disease |
+| **2nd- and 3rd-degree atrioventricular block** (without implanted pacemaker) | Peripheral arterial disease |
 | Sick sinus syndrome | Chronic obstructive pulmonary disease (COPD) |
 | **Extreme bradycardia (<50 bpm)** | Pulmonary artery hypertension (controversial) |
-| | Insulin-dependent diabetes mellitus (interferes with symptoms of hypoglycaemia) |
+| | Insulin-dependent diabetes mellitus (masks hypoglycaemia symptoms) |
 | | Raynaud syndrome |
 
-**[[asge-2026-esophageal-gastric-varices|ASGE 2026]] gives a shorter list with different numbers, undivided into absolute and relative** — carvedilol and other NSBBs are contraindicated in **hypotension (SBP <90 mm Hg)**, **severe asthma**, **severe COPD**, **acute kidney injury**, and **bradycardia (resting heart rate <55 beats/min)**.
-
-- ⚠ **The bradycardia cut-point differs: ASGE says <55 bpm, AASLD says <50 bpm.** ASGE is the newer tier-1 source, but the higher threshold is also the more conservative one; it is the number a patient already on a conventional NSBB is being titrated *toward* (55–60 bpm), so apply it as the floor for starting rather than as a reason to stop an established, tolerated regimen.
-- ASGE adds **hypotension and acute kidney injury** as contraindications, which the AASLD box does not list, and demotes plain COPD to **severe** COPD. It also notes patients may simply be **unable to tolerate dizziness and fatigue**.
-
-If NSBB is contraindicated or not tolerated, the patient re-enters the **endoscopy pathway**: EGD to screen for varices unless **LSM <20 kPa *and* platelets ≥150 ×10⁹/L**, or **SSM <40 kPa** ([[baveno-viii-2026-portal-hypertension]] 1.19); if no varices at index EGD, repeat at **2 years** (active aetiology) or **3 years** (aetiology removed/suppressed) (1.20). High-risk varices → EVL ([[baveno-viii-2026-portal-hypertension]] 3.19).
+- **[[asge-2026-esophageal-gastric-varices|ASGE 2026]]** (undivided list): **hypotension (SBP <90 mm Hg)**, **severe asthma**, **severe COPD**, **[[aki-in-cirrhosis|acute kidney injury (AKI)]]**, **bradycardia (resting heart rate <55 bpm)**. Patients may also not tolerate dizziness and fatigue.
+- **Cannot receive or tolerate NSBB** → endoscopy at least every 12 months, band ligation as needed (ASGE; flowchart above). High-risk varices → **EVL** ([[aasld-2023-portal-hypertension]] GS 19).
 
 ---
 
@@ -185,65 +182,49 @@ If NSBB is contraindicated or not tolerated, the patient re-enters the **endosco
 
 | Trigger | Action | Source |
 |---|---|---|
-| **Persistently low blood pressure** — systolic <90 mm Hg **or** mean arterial pressure <65 mm Hg | **Dose-reduce or discontinue** | [[baveno-viii-2026-portal-hypertension]] 4.6 |
-| **Hepatorenal syndrome–[[aki-in-cirrhosis\|acute kidney injury (AKI)]] (HRS-AKI)** | **Dose-reduce or discontinue** | [[baveno-viii-2026-portal-hypertension]] 4.6 |
-| Persistent systolic <90 mm Hg **or severe adverse effects** | Dose-reduce or discontinue; **discontinuation should prompt endoscopy** for high-risk varices needing band ligation | [[aasld-2023-portal-hypertension]] GS 24 |
-| Carvedilol not tolerated / SBP <90 mm Hg in compensated cirrhosis | **Down-titrate carvedilol to 6.25 mg daily** before abandoning it | [[aasld-2023-portal-hypertension]] |
-| **HRS-AKI resolved and/or blood pressure recovered** | **Re-initiate and/or re-titrate** carvedilol/cNSBB | [[baveno-viii-2026-portal-hypertension]] 4.7 |
-| Remains intolerant after re-challenge | EVL to prevent variceal haemorrhage | [[baveno-vii-2022-portal-hypertension]] 7.7 |
+| **Persistent SBP <90 mm Hg** or **severe adverse effects** | **Dose-reduce or discontinue**; discontinuation → **endoscopy** for high-risk varices needing band ligation | [[aasld-2023-portal-hypertension]] GS 24 |
+| Persistent **MAP <65 mm Hg** | Dose-reduce or discontinue | [[baveno-viii-2026-portal-hypertension]] 4.6 |
+| **Hepatorenal syndrome–AKI (HRS-AKI)** | Dose-reduce or discontinue | [[baveno-viii-2026-portal-hypertension]] 4.6 |
+| Symptomatic bradycardia on carvedilol | Withhold | [[acg-2026-preventive-care-cirrhosis]] |
+| **HRS-AKI resolved and/or blood pressure recovered** | **Re-initiate and/or re-titrate** | [[baveno-viii-2026-portal-hypertension]] 4.7 |
 
-**Refractory ascites is not itself a contraindication in either current source.** The historical mortality signal came from a study using unusually high doses (160 mg long-acting propranolol/day); subsequent studies find NSBBs safe and potentially beneficial in ascites, though a systolic BP <90 mm Hg may attenuate the survival advantage, possibly by reducing renal perfusion pressure and raising HRS-AKI risk ([[aasld-2023-portal-hypertension]]). The operative rule is the blood-pressure floor and HRS-AKI, not the ascites label.
-
-**[[spontaneous-bacterial-peritonitis|Spontaneous bacterial peritonitis]] is not named as a stop trigger** by [[aasld-2023-portal-hypertension]] or [[baveno-viii-2026-portal-hypertension]]; the named triggers are persistent hypotension and HRS-AKI. Note that "SBP" in the dosing and stop rules above means **systolic blood pressure**.
+- **Ascites, even refractory, is not itself a stop trigger** ([[aasld-2023-portal-hypertension]]): the early mortality signal used unusually high doses (160 mg long-acting propranolol/day); later studies show NSBBs safe and potentially beneficial. **SBP <90 mm Hg may attenuate the survival benefit** (possibly via ↓ renal perfusion → HRS-AKI).
 
 ---
 
 ## When to Stop Permanently
 
-Only after **recompensation with confirmed resolution of CSPH** ([[baveno-viii-2026-portal-hypertension]] 7.18).
-
-Confirmation requires **any one** of:
+[[aasld-2023-portal-hypertension]] lists thresholds for stopping NSBB after recompensation as a research need (Box 4). Baveno VIII: stop only in **recompensated** patients with **confirmed CSPH resolution** ([[baveno-viii-2026-portal-hypertension]] 7.18), by any one of:
 
 | Method | Threshold | Source |
 |---|---|---|
-| HVPG, **measured off carvedilol/cNSBB** | **<10 mm Hg** | [[baveno-viii-2026-portal-hypertension]] 7.16 |
-| Liver stiffness alone | **LSM <10 kPa** | [[baveno-viii-2026-portal-hypertension]] 7.19 |
-| Liver + spleen stiffness | **LSM <15 kPa *and* SSM <25 kPa** | [[baveno-viii-2026-portal-hypertension]] 7.19 |
+| HVPG **measured off carvedilol/cNSBB** | **<10 mm Hg** | [[baveno-viii-2026-portal-hypertension]] 7.16 |
+| LSM alone | **<10 kPa** | [[baveno-viii-2026-portal-hypertension]] 7.19 |
+| LSM + SSM | **LSM <15 kPa *and* SSM <25 kPa** | [[baveno-viii-2026-portal-hypertension]] 7.19 |
 
-Recompensation itself additionally requires removal/suppression/cure of the aetiology, sustained resolution of decompensating events for **>6 consecutive months**, and improvement of liver function to **CTP A5/A6** ([[baveno-viii-2026-portal-hypertension]] 7.4).
-
-A separate, older exit route in [[baveno-vii-2022-portal-hypertension]] 3.9: a patient on NSBB with **no evident CSPH (LSM <25 kPa)** after the primary aetiological factor is removed/suppressed should be considered for **repeat endoscopy at 1–2 years** — if there are no varices, NSBB can be discontinued.
+- Recompensation = **all** of: aetiology removed/controlled/suppressed; ascites resolved off diuretics and no hepatic encephalopathy off treatment; no recurrent variceal bleeding (if bleeding was the decompensating event); sustained **>6 consecutive months**; liver tests improved to **CTP A5/A6** ([[baveno-viii-2026-portal-hypertension]] 7.4).
 
 ---
 
-## Evidence — PREDESCI
+## Where the Guidelines Differ
 
-The trial behind "treat CSPH, not varices" ([[aasld-2023-portal-hypertension]]):
-
-- **201 patients**, compensated cirrhosis, **HVPG-confirmed CSPH**, **without high-risk varices**; beta-blocker (propranolol or carvedilol, assigned by acute haemodynamic response to propranolol) vs placebo.
-- Titrated to tolerance, **pulse ≥55 bpm and SBP ≥90 mm Hg**, planned upper limits **160 mg propranolol / 25 mg carvedilol**. **Mean achieved doses: 95 mg/day propranolol, 19 mg/day carvedilol.**
-- At 2 years: decompensation **HR 0.51 (95% CI 0.26–0.97)**, predominantly by preventing ascites.
-- Caveats the guideline attaches: all participants had HVPG-confirmed CSPH (none selected non-invasively); most had untreated [[hepatitis-c|hepatitis C]] predating all-oral [[direct-acting-antivirals|direct-acting antivirals (DAAs)]]; ongoing alcohol use was not assessed.
-
-**HVPG response** — a decrease of **≥10% from baseline, or to ≤12 mm Hg** after chronic treatment — is the haemodynamic definition of a responder, though neither current guideline requires measuring it to prescribe.
-
----
-
-## What Changed Between Guideline Versions
-
-| Rule | Baveno VII (2022) | Baveno VIII (2026) |
+| Decision | Page follows | Differing position |
 |---|---|---|
-| Ascites + varices, which prophylaxis | Stratified by variceal size (<5 mm vs ≥5 mm), red signs, and CTP class C (7.5, 7.6) | **Any varices + ascites → carvedilol/cNSBB, carvedilol preferred.** Size stratification dropped (4.4) |
-| Secondary prophylaxis after oesophageal variceal bleed | Traditional NSBB **or** carvedilol + EVL — **no preference** (7.8) | NSBB + EVL, **carvedilol preferred over cNSBB** (4.8) |
-| Stopping NSBB after recompensation | Do not stop unless CSPH resolves — **no method given** (7.24) | Stop only on **confirmed** CSPH resolution, with named thresholds (7.16, 7.18, 7.19) |
-| Ruling in CSPH non-invasively | LSM ≥25 kPa; ANTICIPATE **≥60%** bands (LSM 20–25 + PLT <150, or LSM 15–20 + PLT <110); SSM >50 kPa in viral cACLD | **ANTICIPATE/ANTICIPATE-NASH or NICER ≥75%**; LSM ≥25 kPa; **SSM (100 Hz) >55 kPa** (1.16) |
-| Endoscopy when NSBB-ineligible | Endoscopy if LSM ≥20 kPa **or** PLT ≤150; SSM **≤**40 kPa as escape | Endoscopy **unless** LSM <20 kPa **and** PLT ≥150, **or** SSM **<**40 kPa (1.19) |
+| Endoscopy while on carvedilol for CSPH | **At least every 12 months** ([[asge-2026-esophageal-gastric-varices\|ASGE 2026]], newer) | AASLD GS 14: NSBB obviates further screening endoscopy |
+| Surveillance when NSBB contraindicated / not tolerated | **At least every 12 months** (ASGE 2026) | AASLD GS 17, 18: no varices every 2 years (3 if aetiology controlled); varices every 1 year (2 if controlled) |
+| Bradycardia contraindication | **<55 bpm** (ASGE 2026) | AASLD Box 3: extreme bradycardia <50 bpm |
+| High-risk varices, primary prophylaxis | Carvedilol **or** EVL ([[acg-2026-preventive-care-cirrhosis\|ACG 2026]] Rec 4) | AASLD GS 23 (decompensated): NSBB preferred |
+| cACLD + CSPH | Carvedilol + endoscopy every 6–12 months (ASGE 2026 Table 9) | ASGE 2014: EVL or NSBB |
+| Noninvasive CSPH rule-in | AASLD GS 7 LSM + platelet bands (US) | Baveno VIII 1.16: ANTICIPATE/NICER probability ≥75%, LSM ≥25 kPa (viral/alcohol-related, or non-obese [[nafld-masld\|metabolic dysfunction-associated steatotic liver disease]]), or SSM >55 kPa — the LSM 15–24.9 kPa + platelet bands are not among them |
+| Ascites + varices | Varix-based US rules above | Baveno VIII 4.4: **any** varices + ascites → carvedilol/cNSBB, carvedilol preferred |
+| Pregnancy | AASLD (Step 3) | Baveno VIII 8.18 (vascular liver disease panel): prophylaxis follows non-pregnant principles, including propranolol |
+| Stopping after aetiology removal | Confirmed CSPH resolution (Baveno VIII 7.18) | Baveno VII 3.9: no evident CSPH (LSM <25 kPa) → repeat endoscopy after 1–2 years; no varices → may stop |
 
 ---
 
 ## See Also
 
-[[portal-hypertension]], [[cirrhosis]], [[variceal-upper-gi-bleeding]], [[ascites]], [[hepatic-venous-pressure-gradient]], [[liver-stiffness-measurement]], [[tips]], [[aki-in-cirrhosis]], [[spontaneous-bacterial-peritonitis]], [[hepatocellular-carcinoma]], [[portal-vein-thrombosis]], [[porto-sinusoidal-vascular-disorder]], [[budd-chiari-syndrome]], [[liver-transplantation]]
+[[portal-hypertension]], [[cirrhosis]], [[variceal-upper-gi-bleeding]], [[endoscopic-band-ligation]], [[portal-hypertensive-gastropathy]], [[ascites]], [[hepatic-venous-pressure-gradient]], [[liver-stiffness-measurement]], [[tips]], [[aki-in-cirrhosis]], [[spontaneous-bacterial-peritonitis]], [[hepatocellular-carcinoma]], [[portal-vein-thrombosis]], [[porto-sinusoidal-vascular-disorder]], [[budd-chiari-syndrome]], [[liver-transplantation]]
 
 ---
 

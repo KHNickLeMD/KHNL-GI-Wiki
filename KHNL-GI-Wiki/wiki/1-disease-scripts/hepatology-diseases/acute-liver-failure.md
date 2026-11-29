@@ -7,101 +7,130 @@ updated: 2026-11-18
 sources: [acg-2023-alf, aga-2017-acute-liver-failure, acg-2016-liver-disease-pregnancy, aasld-ast-2025-liver-transplant-candidate-evaluation, aasld-2011-alf, de-martin-2021-surfasa-acute-severe-aih, easl-2018-hepatitis-e, easl-2025-autoimmune-hepatitis]
 ---
 
+## Contents
+- [[#Assessment]]
+  - [[#Establishing the Diagnosis]]
+  - [[#Severity Assessment]]
+  - [[#Classification / Typing (O'Grady)]]
+- [[#Differential Diagnosis]]
+- [[#Diagnostics]]
+  - [[#Initial Labs (All Patients)]]
+  - [[#Imaging]]
+  - [[#Additional Workup for Transplant Candidates]]
+  - [[#Liver Biopsy]]
+  - [[#Etiology-Specific Clues]]
+- [[#Therapeutics]]
+  - [[#General Supportive Care]]
+  - [[#Etiology-Specific Treatments]]
+  - [[#Liver Transplantation]]
+  - [[#High-Volume Plasma Exchange and Liver Support Devices]]
+
 ## Assessment
 
 ### Establishing the Diagnosis
 
-**Definition (US/European):** Acute liver failure (ALF) requires ALL of the following:
+**Definition (US and Europe)** — acute liver failure (ALF) needs **all** of ([[acg-2023-alf]]):
 
-1. **Illness duration < 26 weeks**
-2. **No preexisting liver disease or [[cirrhosis|cirrhosis]]** (exceptions: [[autoimmune-hepatitis|autoimmune hepatitis (AIH)]], [[budd-chiari-syndrome|Budd-Chiari syndrome]], [[wilson-disease|Wilson disease]] may present acutely with underlying advanced fibrosis)
-3. **Any degree of [[hepatic-encephalopathy|hepatic encephalopathy (HE)]]**
-4. **Coagulopathy: international normalized ratio (INR) ≥ 1.5**
+1. Illness duration **<26 weeks**
+2. No preexisting liver disease or [[cirrhosis]] — exceptions that can present acutely on advanced fibrosis: [[autoimmune-hepatitis|autoimmune hepatitis (AIH)]], [[budd-chiari-syndrome|Budd-Chiari syndrome (BCS)]], [[wilson-disease|Wilson disease]]
+3. Any degree of [[hepatic-encephalopathy|hepatic encephalopathy (HE)]]
+4. Coagulopathy: international normalized ratio (INR) **≥1.5**
 
-> ALF is NOT the same as acutely decompensated cirrhosis or [[acute-on-chronic-liver-failure|acute-on-chronic liver failure (ACLF)]]. Distinguishing these is critical — management differs fundamentally (see Differential Diagnosis).
+**Referral and transfer:**
 
-**Key early actions:**
+- Hepatology/gastroenterology consult as soon as ALF is identified; communicate early with the transplant center ([[acg-2023-alf]], key concept)
+- **Refer every ALF patient to a liver transplant center for urgent evaluation** (Rec 3, Strong, Level 2); transplant centers should respond promptly to transfer requests (Rec 4, Strong, Level 5) ([[aasld-ast-2025-liver-transplant-candidate-evaluation]])
+- Encephalopathy in acute liver injury → transfer to a transplant center; acetaminophen (N-acetyl-p-aminophenol, APAP)–induced ALF progresses especially fast ([[acg-2023-alf]])
+- About one-third undergo [[liver-transplantation|liver transplantation (LT)]] and one-third recover ([[aasld-ast-2025-liver-transplant-candidate-evaluation]]); [[acg-2023-alf]] puts LT at about half
 
-- Refer immediately to hepatology/gastroenterology
-- **Refer ALL ALF patients to a liver transplant center for urgent evaluation** — referral should happen in the first few hours of presentation, prior to meeting formal ALF criteria, as disease progression may prevent safe transfer ([[aasld-ast-2025-liver-transplant-candidate-evaluation]], Recs 3–4, Strong, Level 2 and Level 5)
-- Transplant centers must be able to respond promptly to transfer requests (Strong, Level 5)
-- Only one-third of ALF patients ultimately require liver transplantation (LT); one-third recover; but timely assessment is critical
-- Grade 2 HE → transfer to intensive care unit (ICU)
-- Any encephalopathy → active [[liver-transplantation|LT]] evaluation
+> [!pearl] Refer before ALF criteria are met
+> Referral should happen in the first few hours after presentation, before formal ALF criteria are met — complications of the disease can make transfer unsafe ([[aasld-ast-2025-liver-transplant-candidate-evaluation]]).
+
+```mermaid
+flowchart TD
+    A(["Emergency department presentation"]) --> B["First 2–4 h: initial stabilization and investigations<br/>Contact transplant center<br/>Consider intensive care unit (ICU) transfer if HE"]
+    B --> C["ICU transfer and transfer to transplant center"]
+    C --> D["First 4–12 h: psychiatry, social work and hepatobiliary surgery consults to determine transplant eligibility<br/>Metabolic panel, INR, phosphate every 6 h<br/>Glucose and neuro checks every hour<br/>Cerebral edema precautions"]
+    D -- "Transplant eligible" --> E(["Listing"])
+    D -- "Transplant ineligible or improvement" --> F(["Supportive management"])
+    class A start
+    class B,C,D test
+    class E act
+    class F stop
+```
+*Timeline from presentation to listing in acute liver failure*
+*Source: redrawn from ACG 2023 Figure 1*
+*[[acg-2023-alf|ACG 2023 Acute Liver Failure Guideline]]*
+*ICU = intensive care unit · HE = hepatic encephalopathy · INR = international normalized ratio*
 
 ### Severity Assessment
 
-**[[hepatic-encephalopathy|Hepatic Encephalopathy]] Grading (West-Haven Criteria):**
+**[[hepatic-encephalopathy|HE]] grade drives the next step** (West Haven criteria; [[acg-2023-alf]] Table 7):
 
-| Grade | Clinical Features | Management |
+| Grade | Features | Management in ALF |
 |---|---|---|
-| 1 | Trivial inattention, shortened attention span, impaired arithmetic, altered sleep | Contact transplant center; baseline head computed tomography (CT) |
-| 2 | Lethargy, apathy, disorientation to time, asterixis, personality change | ICU transfer; neuro checks q1h |
-| 3 | Somnolence, gross disorientation, bizarre behavior, responsive to stimuli | Intubation; CT head; propofol if sedation needed (avoid opioids/benzos) |
-| 4 | Coma | CT head; consider intracranial pressure (ICP) monitor if LT candidate; treat cerebral edema |
+| 1 | Trivial lack of awareness, shortened attention span, impaired addition/subtraction, altered sleep rhythm | Contact transplant center and start transfer; baseline computed tomography (CT) head |
+| 2 | Lethargy/apathy, disorientation for time, personality change, inappropriate behavior, dyspraxia, asterixis | ICU transfer; neuro checks q1h |
+| 3 | Somnolence to semistupor, responsive to stimuli, confusion, gross disorientation, bizarre behavior | Intubate if appropriate; repeat CT head; sedation — avoid opioids and benzodiazepines, consider propofol (short half-life) |
+| 4 | Coma | Repeat CT head; consider intracranial pressure (ICP) monitor if transplant candidate; start treatment for cerebral edema |
 
-**Prognostic scoring — when to list for [[liver-transplantation|liver transplantation]]:**
+**Prognostic models — who will not recover without LT** ([[acg-2023-alf]] Table 11):
 
-**King's College Criteria (KCC)** — rules *in* the need for transplant, but a negative KCC does not rule it out: [[acg-2023-alf]]
-
-| Subtype | Criteria | Sens | Spec |
+| Model | Criteria | Sensitivity | Specificity |
 |---|---|---|---|
-| **Acetaminophen (APAP)–induced** | Arterial pH <7.3 after resuscitation **OR** lactate >3 mmol/L **OR** all three of: HE >grade 3 + creatinine >3.4 mg/dL + INR >6.5 | 65% | **93%** |
-| **Non-APAP** | INR >6.5 **OR** any **3 of 5**: etiology (indeterminate or [[drug-induced-liver-injury\|drug-induced liver injury (DILI)]]) · age >40 · jaundice-to-encephalopathy interval >7 days · total bilirubin >17.4 mg/dL · INR >3.5 | 68% | **82%** |
+| **King's College Criteria (KCC), APAP** | Arterial pH <7.3 after resuscitation **or** lactate >3 mmol/L **or** all of: HE >grade 3 + creatinine >3.4 mg/dL + INR >6.5 | 65% | 93% |
+| **KCC, non-APAP** | INR >6.5 **or** 3 of 5: etiology indeterminate or [[drug-induced-liver-injury\|drug-induced liver injury (DILI)]] · age >40 · [[jaundice]]-to-encephalopathy time >7 days · total bilirubin >17.4 mg/dL · INR >3.5 | 68% | 82% |
+| **Model for End-Stage Liver Disease (MELD)** (INR, bilirubin, creatinine; formula on [[cirrhosis]]) | >33 APAP-induced; >32 non-APAP | 74% | 67% |
+| **Clichy** (France) | HE + factor V <20% if age <30, or factor V <30% if age >30 | 56% APAP / 50% non-APAP | — |
+| **Escudie** (mushrooms) | Ingestion-to-diarrhea interval <8 h **or** prothrombin index <10% of normal (≈INR >6) ≥4 days after ingestion | — | — |
 
-**Model for End-Stage Liver Disease (MELD) Score** (components/formula: see [[cirrhosis]]) — [[acg-2023-alf]] gives two different cut-offs and both matter:
+- **KCC:** good specificity, limited sensitivity — a negative KCC does not rule out death without LT; adding lactate raised sensitivity to 91%. KCC is more accurate in APAP-ALF, MELD in non-APAP ALF.
+- **Clichy:** Table 11 labels 56%/50% sensitivity, the text calls them low specificity; either way it performs poorly and is not widely used in the US.
+- **Escudie:** start LT evaluation before HE develops — do not wait for encephalopathy.
+- **Swansea criteria** ([[acute-fatty-liver-of-pregnancy|acute fatty liver of pregnancy (AFLP)]]): ≥6 of 14 findings with no other cause — list on [[liver-disease-in-pregnancy]].
 
-| Cut-off | Where it comes from | Performance |
-|---|---|---|
-| **MELD >25** | [[acg-2023-alf]] Rec 10 (conditional, low quality) — "patients meeting KCC **or** presenting with MELD >25 are at high risk of poor outcomes" | — |
-| **MELD >33 (APAP-induced)** / **MELD >32 (non-APAP)** | [[acg-2023-alf]] Table 11, study-derived thresholds | sensitivity (Sn) 74%, specificity (Sp) 67% |
-| **MELD 30.5 (fixed cut-off)** | [[aga-2017-acute-liver-failure]] Rec 5 (conditional, very low) — higher scores predict the need for LT | see below |
+**MELD cut-offs — three sources, not interchangeable:**
 
-> ⚠ The three MELD cut-offs come from three different analyses and are **not interchangeable**. [[acg-2023-alf]] notes that MELD thresholds across the published studies were **not standardized, ranging 25–37**.
-
-- **Meta-analysis** ([[acg-2023-alf]]; 23 studies, 2,153 patients): pooled KCC Sn 59% vs MELD 74%; KCC Sp 79% vs MELD 67%. KCC is more accurate for APAP-associated ALF, MELD for non-APAP.
-- **Pooled accuracy** ([[aga-2017-acute-liver-failure]]) — the basis for American Gastroenterological Association (AGA) preferring MELD outright:
-
-| Model | Studies / patients | Sensitivity | Specificity | Diagnostic odds ratio (OR) |
-|---|---|---|---|---|
-| **KCC** | 8 / 962 (47% died) | 61% (47–76%) | **86%** (64–95%) | 9.58 (95% confidence interval (CI) 4.74–19.36) |
-| **MELD** | 6 / 526 (58% died) | **77%** (70–92%) | 72% (56–85%) | 8.79 (95% CI 5.19–14.89) |
-
-- The two guidelines do not agree on a single instrument: **[[acg-2023-alf]] accepts either KCC or MELD**; **[[aga-2017-acute-liver-failure]] suggests MELD *rather than* KCC**, reasoning that MELD "offers the opportunity to optimize specificity without losing significant sensitivity."
-
-**Other criteria:**
-
-- **Clichy criteria** (France): HE **plus** factor V <20% if age <30, or factor V <30% if age >30 — 56% (APAP) / 50% (non-APAP); not widely used in the US
-  - ⚠ *[[acg-2023-alf]] labels these two percentages **sensitivity** in Table 11 but **specificity** in the body text ("shown to have low specificity, 56%… and 50%…"). The source contradicts itself; either way the criteria perform poorly.*
-- **Escudie criteria** (mushroom poisoning only): diarrhea within 8 hr of ingestion OR prothrombin index <10% (~INR >6) at ≥4 days post-ingestion — use before HE develops
-- **Swansea criteria** ([[acute-fatty-liver-of-pregnancy|acute fatty liver of pregnancy]]): **≥6 of 14** clinical/lab findings, in the absence of another cause — the 14 findings and their thresholds live on [[liver-disease-in-pregnancy]]
+- **MELD >25** or KCC met → high risk of poor outcome; use **either** KCC or MELD ([[acg-2023-alf]] Rec 10, conditional, low)
+- **MELD 30.5** (fixed cut-off) → higher scores predict need for LT; American Gastroenterological Association (AGA) suggests MELD **rather than** KCC ([[aga-2017-acute-liver-failure]] Rec 5, conditional, very low)
+- Thresholds across published studies were not standardized (25–37) ([[acg-2023-alf]])
+- Pooled sensitivity/specificity, KCC vs MELD: 59%/79% vs 74%/67% (American College of Gastroenterology (ACG) meta-analysis, 23 studies, 2,153 patients); 61%/86% vs 77%/72% (AGA, 8 and 6 studies) — hence AGA's view that MELD optimizes specificity without losing significant sensitivity
 
 ### Classification / Typing (O'Grady)
 
-| Type | Time to HE from [[jaundice\|Jaundice]] | Typical Etiologies | Cerebral Edema Risk | Transplant-Free Prognosis |
+| Type | Time frame (onset of HE) | Typical etiologies | Cerebral edema risk | Risk of death |
 |---|---|---|---|---|
-| Hyperacute | < 7 days | APAP, [[hepatitis-a\|hepatitis A virus (HAV)]], hepatitis E virus (HEV), ischemic | High | Best |
+| Hyperacute | <7 days | APAP, [[hepatitis-a\|hepatitis A virus (HAV)]], [[hepatitis-e\|hepatitis E virus (HEV)]], ischemic injury | High | Low |
 | Acute | 7–21 days | [[chronic-hepatitis-b\|hepatitis B virus (HBV)]] | Intermediate | Intermediate |
-| Subacute | > 21 days, < 26 weeks | Non-APAP DILI | Low | Worst |
+| Subacute | >21 days and <26 weeks | Non-APAP DILI | Low | High |
 
-> Hyperacute ALF has the highest risk of cerebral edema but the best spontaneous recovery. Subacute ALF has the lowest cerebral edema risk but highest mortality without transplant — do not mistake it for chronic liver failure.
+- Acute and subacute overlap, which limits their clinical usefulness ([[acg-2023-alf]] Table 4).
+
+> [!pitfall] Subacute ALF is not chronic liver failure
+> Lowest cerebral-edema risk but poorest outcome without LT — do not mistake it for chronic liver failure ([[acg-2023-alf]]).
 
 ---
 
 ## Differential Diagnosis
 
-*Workup: see [[abnormal-liver-chemistries]] for the aetiologic evaluation of the acute hepatitis pattern that precedes ALF.*
+*Workup: see [[abnormal-liver-chemistries]].*
 
-ALF must be distinguished from conditions with overlapping presentations:
+ALF is most often confused with acutely decompensated cirrhosis (far more common in a hospitalized patient with liver failure) and [[acute-on-chronic-liver-failure|acute-on-chronic liver failure (ACLF)]]; management differs fundamentally ([[acg-2023-alf]] Table 6):
 
-| Condition | Key Distinguishing Features |
-|---|---|
-| **[[acute-on-chronic-liver-failure\|ACLF]]** | Known or occult cirrhosis; precipitant (infection, alcohol, gastrointestinal (GI) bleed); HE responds to lactulose/rifaximin; [[aki-in-cirrhosis\|hepatorenal syndrome–acute kidney injury (HRS-AKI)]] rather than acute tubular necrosis (ATN); acute respiratory distress syndrome (ARDS) common |
-| **Decompensated cirrhosis** | Signs of [[portal-hypertension\|portal hypertension]] (varices, splenomegaly, [[ascites]]); shrunken nodular liver on imaging; fibrosis on biopsy |
-| **Alcoholic hepatitis** | Heavy alcohol use; aspartate aminotransferase (AST) to alanine aminotransferase (ALT) ratio often >2:1; usually no encephalopathy at presentation (see [[alcohol-associated-liver-disease]]) |
-| **Hemolysis, elevated liver enzymes, and low platelets (HELLP) syndrome / acute fatty liver of pregnancy (AFLP)** | Third trimester or postpartum; thrombocytopenia, hemolysis; may overlap with true ALF — see [[liver-disease-in-pregnancy\|liver disease in pregnancy]] for Swansea Criteria and management |
-| **Malignant infiltration** | Mixed hepatocellular-cholestatic pattern; elevated alkaline phosphatase (ALP)/gamma-glutamyl transferase (GGT); hepatomegaly; requires biopsy for diagnosis |
-| **Sepsis-related liver dysfunction** | Hypotension/shock preceding liver injury; concurrent multiorgan failure |
+| Feature | ALF | ACLF |
+|---|---|---|
+| Age | Younger | Older |
+| Chronic liver disease | Absent | Present; signs of [[portal-hypertension\|portal hypertension]] |
+| Precipitants (by frequency) | DILI, viral hepatitis, AIH | Infection, alcohol, gastrointestinal (GI) bleeding |
+| Clinical signs | Liver injury, INR >1.5, HE | Coagulopathy, raised bilirubin, shock, multiorgan dysfunction |
+| Liver biopsy | Necrosis and collapse | Fibrosis |
+| Central nervous system (CNS) | Raised ICP; early continuous renal replacement therapy (CRRT) for HE | HE responds to lactulose/[[rifaximin]] |
+| Renal failure | Hypoperfusion, acute tubular necrosis (ATN) | [[aki-in-cirrhosis\|Hepatorenal syndrome–acute kidney injury (HRS-AKI)]] |
+| Respiratory | Acute respiratory distress syndrome (ARDS) rare | ARDS common |
+| LT | KCC, MELD; Status 1A listing | MELD; no priority in MELD system |
+
+- **Decompensated cirrhosis:** [[ascites]], variceal hemorrhage, HE in a patient with cirrhosis
+- **Imaging:** shrunken liver, regenerative nodules and irregular surface suggest chronic disease — but the ALF liver can also look shrunken from massive collapse ([[acg-2023-alf]])
 
 ---
 
@@ -109,88 +138,57 @@ ALF must be distinguished from conditions with overlapping presentations:
 
 ### Initial Labs (All Patients)
 
-**General:**
+[[acg-2023-alf]] Table 8:
 
-- Complete blood count (CBC), comprehensive metabolic panel (CMP), Mg, phosphate, lactate dehydrogenase (LDH), creatine kinase (CK)
-- INR, prothrombin time (PT), fibrinogen
-- Arterial blood gas (ABG), arterial lactate
-- Blood culture, urine culture
-- ABO type and screen
-- Serum beta–human chorionic gonadotropin (beta-hCG) (all females)
+| Group | Tests |
+|---|---|
+| General | Complete blood count (CBC), comprehensive metabolic panel (CMP), Mg, phosphate, lactate dehydrogenase (LDH), creatine kinase (CK) · INR, prothrombin time (PT), fibrinogen · arterial blood gas (ABG), arterial lactate · blood and urine cultures · ABO type and screen · serum beta–human chorionic gonadotropin (beta-hCG) in all females |
+| Viral | HAV immunoglobulin M (IgM), hepatitis B surface antigen (HBsAg), hepatitis B core IgM (HBcIgM), HBV polymerase chain reaction (PCR), [[hepatitis-c\|hepatitis C virus (HCV)]] PCR, HEV PCR (if endemic) · Epstein-Barr virus (EBV), cytomegalovirus (CMV), herpes simplex virus (HSV), varicella-zoster virus (VZV) PCR |
+| Toxicology | Serum acetaminophen, serum salicylate (ASA), urine drug screen · urine ethyl glucuronide (ETG) or serum phosphatidyl ethanol (PETH), with psychosocial assessment, if alcohol-associated disease is suspected |
+| Autoimmune | Antinuclear antibody (ANA), F-actin · immunoglobulin G (IgG), IgM, IgA |
+| Metabolic | Ceruloplasmin, ferritin |
 
-**Viral hepatitis panel:**
+**AGA 2017 positions on specific tests** ([[aga-2017-acute-liver-failure]]; the newer ACG 2023 panel above governs where they differ):
 
-- HAV IgM, hepatitis B surface antigen (HBsAg), hepatitis B core IgM antibody (HBcIgM), HBV polymerase chain reaction (PCR), [[hepatitis-c|hepatitis C virus (HCV)]] PCR
-- [[hepatitis-e|HEV]] PCR (if endemic — [[acg-2023-alf]]); [[easl-2018-hepatitis-e|European Association for the Study of the Liver (EASL) 2018]] tests **all patients with hepatitis for HEV, irrespective of travel history** (A1) — **also test any pregnant woman with ALF** ([[aga-2017-acute-liver-failure]] Rec 4, conditional/very low). HEV is particularly common in pregnancy and mortality from HEV-associated ALF in pregnant women is **56% (range 33%–71%)** across five Indian studies. AGA 2017 states there is no treatment for HEV; the newer [[easl-2018-hepatitis-e|EASL 2018]] guideline says **ribavirin may be considered in severe acute hepatitis E or acute-on-chronic liver failure** (C2), with very few case reports behind it.
-- Epstein-Barr virus (EBV) PCR, cytomegalovirus (CMV) PCR, herpes simplex virus (HSV) PCR, varicella-zoster virus (VZV) PCR
-  - **HSV:** test and treat ([[aga-2017-acute-liver-failure]] Rec 2). Rare — 1% of 513 adults with ALF had positive HSV serologies — and **HSV DNA outperforms IgM** (in biopsy-confirmed HSV ALF, 2 of 4 had positive IgM but **4 of 4** had positive DNA).
-  - **VZV:** [[aga-2017-acute-liver-failure]] Rec 3 suggests **against** routinely testing every *immunocompetent* patient (only 10 case reports of VZV-attributed ALF exist, 2 in non-immunocompromised hosts). [[acg-2023-alf]] is newer and includes VZV PCR in the initial panel — that is what this page follows; reserve the AGA position for resource-constrained settings.
-
-**Toxicology:**
-
-- Serum acetaminophen level
-- Serum salicylate (ASA)
-- Urine drug screen
-- Urine ethyl glucuronide (ETG) or serum phosphatidyl ethanol (PETH) if alcohol-associated disease suspected
-
-**Autoimmune:**
-
-- Antinuclear antibody (ANA), F-actin (anti-smooth muscle antibody)
-- IgG, IgM, IgA
-
-**Metabolic:**
-
-- Ceruloplasmin ([[wilson-disease|Wilson disease]] screening)
-  - [[aga-2017-acute-liver-failure]] Rec 1 suggests **against** routinely testing *all* ALF patients for Wilson disease: prevalence in ALF is very low, so any test has high negative but **low positive predictive value**, and ceruloplasmin, serum/hepatic copper and 24-h urine copper all carry high false-positive and false-negative rates. **Serum copper >200 µg/dL:** Sn 75%, Sp 96%. Test when clinical suspicion is high — identifying Wilson disease will not change ALF management or outcome, but it changes **post-transplant management and family screening**. [[acg-2023-alf]] is newer and keeps ceruloplasmin in the universal panel, which is what this page follows.
-- Ferritin ([[hereditary-hemochromatosis|hemochromatosis]], Still's disease)
+- **Wilson disease** — Rec 1: **against** routine testing of all patients (conditional, very low) — low prevalence → **low positive predictive value**; ceruloplasmin, copper and 24-h urine copper all have high false-positive and false-negative rates (low ceruloplasmin is common in ALF of other causes — [[acg-2023-alf]]). Serum copper >200 µg/dL: sensitivity 75%, specificity 96% (one study). Test when suspicion is high: it changes post-transplant management and family screening, not ALF care.
+- **VZV** — Rec 3: **against** routine testing of **immunocompetent** patients (conditional, very low) — no evaluable data (10 case reports, 2 non-immunocompromised).
+- **HSV** — Rec 2: test and treat (conditional, very low). 1% of 513 adults seropositive; in confirmed HSV ALF, IgM positive in 2 of 4, **HSV DNA in 4 of 4**.
+- **HEV in pregnancy** — Rec 4: test pregnant women with ALF (conditional, very low); HEV-ALF mortality in pregnancy 56% (range 33%–71%, five Indian studies; AGA), "as high as 25%" ([[acg-2023-alf]]). [[easl-2018-hepatitis-e|European Association for the Study of the Liver (EASL) 2018]] tests everyone with hepatitis regardless of travel (A1); US positions govern.
+- **Autoantibodies** — Rec 7: test for AIH (conditional, very low); positive in 93% of AIH patients meeting prior criteria.
 
 ### Imaging
 
-- Electrocardiogram (ECG)
-- Chest X-ray
-- Abdominal ultrasound with Doppler (assess liver size, surface, nodularity, hepatic veins, portal flow; exclude Budd-Chiari syndrome (BCS))
-- CT head (with any encephalopathy)
-- Contrasted abdominal CT if renal function allows (to evaluate for malignancy, BCS, vascular causes)
+- All patients: electrocardiogram (ECG), chest X-ray, abdominal ultrasound with Doppler, CT head if encephalopathy; consider contrast imaging ([[acg-2023-alf]] Table 8)
 
 ### Additional Workup for Transplant Candidates
 
-- Human immunodeficiency virus (HIV), QuantiFERON Gold, cryptococcal antigen, treponemal antibody
-- Second ABO type and screen
-- Transthoracic echocardiogram (TTE)
-- Repeat CT head with any change in mental status
-- Consider ICP monitoring in high-grade HE + transplant candidate (expert centers only — not routine)
+- Labs: human immunodeficiency virus (HIV), QuantiFERON Gold, cryptococcal antigen, treponemal antibody, second ABO type and screen
+- Imaging: contrast imaging if renal function allows; transthoracic echocardiogram (TTE); repeat CT head with any change in mental status; consider ICP monitor
+- Consults: psychiatry, social work, hepatobiliary surgery ([[acg-2023-alf]] Table 8)
 
 ### Liver Biopsy
 
-Not routine. Transjugular [[liver-biopsy|liver biopsy]] (TJLB) preferred over percutaneous route given coagulopathy.
-
-**Indications:**
-
-- Exclude infiltrative disease or malignancy
-- Diagnose AIH (may respond to corticosteroids and spare the patient LT)
-- Assess degree of hepatocellular necrosis when etiology is uncertain
-
-**Yield and risk** ([[aga-2017-acute-liver-failure]] Rec 6, suggests *against* routine use, conditional/very low):
-
-- Biopsy **changed the diagnosis in 18%** across two studies — but neither reported whether the change altered treatment or outcome.
-- **>50% hepatocyte necrosis → 3-fold higher mortality** (four studies). Quality data are not available for using biopsy results to decide on transplantation.
-- Against this sits a risk of **bleeding and death that is not insignificant** in a coagulopathic patient.
-
-> Hepatocellular necrosis on biopsy predicts higher mortality and may guide LT timing in non-APAP ALF.
+- **Not routine** ([[acg-2023-alf]]; [[aga-2017-acute-liver-failure]] Rec 6 suggests against, conditional, very low). AGA: diagnosis changed in 18% (effect on treatment not reported); bleeding and death risk not insignificant with coagulopathy
+- **Uses:** exclude infiltrative disease or malignancy; identify a contraindication to LT; diagnose AIH, which may respond to immunosuppression and spare LT
+- **Route:** [[liver-biopsy|transjugular liver biopsy (TJLB)]] suggested over other methods (key concept)
+- **Prognosis:** hepatocellular necrosis predicts death — TJLB may help decide whether and when to transplant in non-APAP ALF; >50% necrosis → 3-fold mortality (AGA), but no quality data on using biopsy to decide on LT
 
 ### Etiology-Specific Clues
 
-| Etiology | Distinctive Lab/Clinical Features |
+[[acg-2023-alf]] Table 5 and text:
+
+| Etiology | Distinctive features |
 |---|---|
-| APAP toxicity | AST/ALT >3,000 U/L, relatively low bilirubin; hyperacute; hypoglycemia, lactic acidosis, renal failure within 72–96 hr |
-| Non-APAP DILI | Bilirubin often >15 mg/dL; AST/ALT usually <1,000 U/L; hepatocellular pattern; antimicrobials and complementary and alternative medications (CAM) most common agents |
-| HBV | HBsAg ± HBcIgM; may be seronegative — check HBV PCR; markedly elevated transaminases |
-| Wilson disease | Coombs-negative hemolytic anemia, low/normal ALP (<40 IU/L), modest transaminase elevation, elevated serum copper, low ceruloplasmin, renal failure; young patient |
-| AIH | ANA, anti-smooth muscle Ab, elevated IgG; centrilobular hemorrhagic necrosis + plasma cell infiltrate on biopsy |
-| Mushroom poisoning | History of wild mushroom ingestion; gastroenteritis 6–12 hr after ingestion; evolving hepatotoxicity 24–36 hr; multiorgan failure 4–7 days |
-| BCS | Abdominal pain + [[ascites]]; hepatic vein occlusion on Doppler ultrasound; AST > ALT in the thousands; hypercoagulable workup |
-| HELLP/AFLP | Third trimester/postpartum; thrombocytopenia, hemolysis (HELLP); Swansea criteria (AFLP); median AST/ALT >10x upper limit of normal (ULN) |
-| Ischemic hepatitis | AST often >10,000 IU/L; preceded by hypotension/shock; bilirubin/INR may worsen despite transaminase improvement |
+| APAP | Hyperacute; often >10 g (single overdose or over several days); transaminases often >3,000 U/L, relatively low bilirubin; hypoglycemia, lactic acidosis, renal failure within 72–96 h; level may be undetectable |
+| Idiosyncratic DILI | Acute-to-subacute; bilirubin generally >15 mg/dL; aminotransferases generally <1,000 IU/L; antimicrobials, then complementary and alternative medications, most common |
+| HBV | HBsAg and HBV DNA may be undetectable at presentation; up to 75% need LT or die |
+| Wilson disease | Young; Coombs-negative hemolytic anemia; rapid renal failure; modest transaminase rise; alkaline phosphatase (ALP) normal or very low (often <40 IU/L) |
+| AIH | Subacute; ANA, anti–smooth muscle actin, raised IgG; biopsy: centrilobular hemorrhagic or confluent necrosis, plasma cells; up to 60% of indeterminate ALF probably AIH |
+| Mushroom (Amanita) | Gastroenteritis 6–12 h after ingestion → quiescent 24–36 h → liver and multiorgan failure at 4–7 days |
+| BCS | Abdominal pain + [[ascites]]; transaminases in the 1000s, aspartate aminotransferase (AST) > alanine aminotransferase (ALT); check for a hypercoagulable disorder |
+| Hemolysis, elevated liver enzymes and low platelets (HELLP) / AFLP | Third trimester or immediately postpartum; median AST/ALT >10× upper limit of normal (ULN); half of ALF in pregnancy has other causes, mostly APAP |
+| Ischemic | Heart failure, sepsis, trauma, major surgery; AST >10,000 IU/L; bilirubin and INR may worsen as transaminases improve |
+| Malignant infiltration | Lymphoma/leukemia, breast, colon; hepatomegaly; mixed pattern, raised ALP and gamma-glutamyl transferase (GGT), transaminases ~40× ULN; liver or marrow biopsy; 85% die within 3 weeks |
 
 ---
 
@@ -198,192 +196,161 @@ Not routine. Transjugular [[liver-biopsy|liver biopsy]] (TJLB) preferred over pe
 
 ### General Supportive Care
 
-**Airway and central nervous system (CNS):**
+All from [[acg-2023-alf]] unless stated.
 
-- Grade 2 HE: ICU admission, neuro checks q1h
-- Grade 3–4 HE: endotracheal intubation (consider propofol; avoid opioids and benzodiazepines)
-- Lactulose: may be used in grade 1–2 HE (discontinue in grade 3–4 and before surgery due to bowel gas distension)
-- No conclusive evidence for or against lactulose or [[rifaximin]] in ALF; centers' rifaximin use is extrapolated from chronic liver disease data. Grade 3–4 HE → intubate and discontinue lactulose
-- Increased ICP — first line: hyperosmolar therapy (mannitol, hypertonic saline), hyperventilation, continuous renal replacement therapy (CRRT)
-  - **3% saline**: bolus **250–500 mL**, or continuous infusion titrated to keep serum Na **<160 mmol/L**
-  - Common practice targets serum Na **145–150 mmol/L**, but [[acg-2023-alf]] states it **found no supporting literature** for that target
-  - Avoid hyponatremia; when correcting, do not exceed **6–8 mmol/L in 24 h**
-  - Therapeutic hypothermia for refractory intracranial hypertension: heterogeneous studies, **no overall survival benefit**
-  - **Do not treat ICP empirically** ([[aga-2017-acute-liver-failure]] Rec 8, conditional/very low). Five randomized controlled trials (RCTs) (**410 patients**) each assessed one therapy — moderate hypothermia, hypertonic saline, L-ornithine L-aspartate, intravenous (IV) mannitol, hyperventilation — with **no overall effect on mortality and no statistically significant benefit from any individual therapy**. Treat measured intracranial hypertension; do not start these agents on presumption.
-- ICP monitoring: not routine; may be considered at expert centers in grade 4 HE + transplant candidates
-  - Monitoring itself carries morbidity, and [[aga-2017-acute-liver-failure]] notes the circularity — if the therapy is ineffective, monitoring to guide it is hard to justify
+**CNS and ICP:**
 
-**CRRT for hyperammonemia:**
-
-- Initiate early for grade 2+ encephalopathy, even without acute kidney injury (AKI) (conditional, very low quality)
-- Use CRRT over intermittent hemodialysis (less cardiovascular instability and cerebral edema; CRRT effectively lowers ammonia)
+- Grade ≥2 HE → ICU; grade 3–4 → intubate for airway protection
+- Lactulose (oral) only while alert enough to protect the airway (grade 1–2); stop in grade 3–4 and ahead of LT (bowel distension). No conclusive evidence for or against lactulose or [[rifaximin]] in ALF
+- **Early CRRT for hyperammonemia** in grade ≥2 HE, even without conventional renal replacement therapy (RRT) indications (Rec 1, conditional, very low)
+- Raised ICP — first line: hyperosmolar therapy (mannitol, hypertonic saline), hyperventilation, CRRT
+  - 3% saline: 250–500 mL bolus, or infusion keeping serum Na <160 mmol/L
+  - A Na target of 145–150 mmol/L is common practice — ACG found no supporting literature
+  - Avoid hyponatremia; correct no faster than 6–8 mmol/L in 24 h
+- ICP monitor and hypothermia: no conclusive evidence for routine use; monitoring may be considered at expert centers in highly selected patients; hypothermia did not improve overall survival
+- ⚠ [[aga-2017-acute-liver-failure]] Rec 8 suggests **against empiric** ICP-lowering treatment (conditional, very low): 5 randomized controlled trials (RCTs; 410 patients) of hypothermia, hypertonic saline, L-ornithine L-aspartate, intravenous (IV) mannitol or hyperventilation — no mortality benefit. The newer ACG guideline cites reviews favoring general use of ICP-lowering strategies and lists cerebral-edema treatment for grade 4 HE.
 
 **Coagulopathy:**
 
-- Do NOT routinely correct coagulopathy (conditional, very low quality) — INR does not reflect true bleeding risk
-- [[cirrhosis-hemostasis|Viscoelastic testing]] (rotational thromboelastometry/thromboelastography) may provide a more accurate assessment of bleeding risk than INR; more studies are needed before recommending it uniformly
-- Correct with fresh frozen plasma (FFP), platelets, or Factor VII only before high-risk invasive procedures (e.g., ICP monitor placement)
+- **No routine correction** without active bleeding or an impending high-risk procedure (Rec 2, conditional, very low) — INR does not reflect bleeding risk
+- [[cirrhosis-hemostasis|Viscoelastic tests]] may assess coagulopathy more accurately; more data needed before uniform use
+- Before high-risk procedures (e.g., ICP monitor): fresh frozen plasma (FFP), platelets and factor VII have been used
 
 **Infection:**
 
-- No routine prophylactic antibiotics (conditional, low quality — does not reduce bloodstream infections or 21-day mortality)
-- Regular surveillance cultures (blood, urine, sputum)
-- Procalcitonin is unreliable as infection marker in ALF
-- Consider empiric antibiotics and antifungals with clinical deterioration
+- **No prophylactic antimicrobials** (Rec 3, conditional, low) — no fall in bloodstream infection or 21-day mortality
+- Signs often absent (fever and leukocytosis absent in up to 30%) → assess early; regular surveillance cultures (blood, urine, sputum; optimal frequency unknown)
+- Procalcitonin: insufficient evidence as an infection marker
+- Clinical deterioration → consider empiric antibiotics and antifungals
 
-**Hemodynamics:**
+**Hemodynamics and kidneys:**
 
-- IV fluid resuscitation for hypotension
-- First-line vasopressor: **norepinephrine** (strong, moderate quality); target mean arterial pressure (MAP) for cerebral perfusion pressure 60–80 mmHg
-- Second-line: **vasopressin** if norepinephrine insufficient (conditional, low quality)
+- IV fluids for hypotension → **norepinephrine** first-line if refractory (Rec 4, strong, moderate) → add **vasopressin** if unresponsive (Rec 5, conditional, low); mean arterial pressure (MAP) to keep cerebral perfusion pressure 60–80 mmHg
+- RRT early for acute kidney injury (AKI), electrolyte/metabolic derangement or volume overload; CRRT over intermittent hemodialysis
 
 **Nutrition and metabolic:**
 
-- Hypoglycemia: constant dextrose 10% infusion to keep glucose 150–180 mg/dL; monitor mental status q1–2h
-- Avoid hypotonic fluids (risk of hyponatremia/cerebral edema)
-- [[nutrition-in-liver-disease|Enteral nutrition]] if unable to eat within 5–7 days; protein 1.0–1.5 g/kg/day
-- If severe hyperammonemia (**>150 µmol/L**): consider delaying/reducing protein for first 24–48h, then restart at 1.0 g/kg/day with ammonia monitoring
-- Monitor Mg and phosphorus q8–12h; replete as needed
+- Hypoglycemia: continuous dextrose 10% to keep glucose 150–180 mg/dL; mental-status checks every 1–2 h
+- Avoid hypotonic fluids (hyponatremia, cerebral edema); Mg and phosphorus every 8–12 h
+- [[nutrition-in-liver-disease|Enteral nutrition]] if oral intake is not expected within 5–7 days; protein 1.0–1.5 g/kg/day
+- Ammonia >150 µmol/L: consider delaying protein for 24–48 h, then restart at 1.0 g/kg/day with ammonia monitoring
 
 ### Etiology-Specific Treatments
 
-**APAP toxicity:**
+**APAP:**
 
-- Activated charcoal 1–2 g/kg (single dose) if ingestion within 4 hours
-- **IV N-acetylcysteine (NAC)** is the antidote (strong recommendation, low quality evidence):
-  - Standard IV protocol: 150 mg/kg over 1 hr (loading) → 50 mg/kg over 4 hr → 100 mg/kg over 16 hr (total 300 mg/kg over 21 hr)
-  - Extended protocol (Fontana) for established ALF: 50 mg/kg over 4 hr → 125 mg/kg over 19 hr → 100 mg/kg/24 hr x 2 days (or until INR <1.5)
-  - Duration individualized: continue beyond standard protocol if INR >1.5 or ongoing encephalopathy
-  - Begin immediately regardless of serum level if toxicity suspected; use Rumack-Matthew nomogram to guide single-dose ingestion
+- Activated charcoal 1–2 g/kg, single dose, if ingestion within 4 h ([[acg-2023-alf]], key concept)
+- **Early N-acetylcysteine (NAC)** in suspected APAP toxicity (Rec 6, strong, low) — start as soon as toxicity is suspected, without waiting for results ([[acg-2023-alf]]); [[aga-2017-acute-liver-failure]] Rec 10 also recommends NAC (strong, very low)
+- Rumack-Matthew nomogram guides single time-point ingestions; less useful for repeated or sustained-release ingestion
 
-**Non-APAP drug-induced liver injury:**
+| NAC regimen | Schedule | Total |
+|---|---|---|
+| Standard IV | 150 mg/kg over 1 h → 50 mg/kg over 4 h → 100 mg/kg over 16 h | 300 mg/kg |
+| Extended IV (Fontana 2008, for ALF) | 50 mg/kg over 4 h → 125 mg/kg over 19 h → 100 mg/kg over 24 h × 2 days or until INR <1.5 | — |
+| Oral (72 h) | 140 mg/kg load → 70 mg/kg every 4 h × 17 doses | 1,330 mg/kg |
+| Amanita poisoning (IV) | 150 mg/kg over 15 min → 50 mg/kg over 4 h → 100 mg/kg over 16 h; APAP-style dosing also acceptable | — |
 
-- Discontinue offending agent immediately
-- **IV NAC** (strong recommendation, moderate quality, [[acg-2023-alf]]): improves transplant-free survival in coma grade I–II (52% vs 30%)
-  - ⚠ [[aga-2017-acute-liver-failure]] Rec 11 made **no recommendation** for NAC in non-acetaminophen ALF and confined it to clinical trials — 2 RCTs (228 patients) found **no effect on overall mortality**. The newer [[acg-2023-alf]] position governs this page, and the two converge on the same subgroup: AGA's own post hoc analysis (114 patients) found the mortality benefit **specifically in stage 1–2 hepatic encephalopathy**, which is the grade the American College of Gastroenterology (ACG) endorses.
-- Corticosteroids if hypersensitivity features (e.g., eosinophilia, rash) or autoimmune pattern (minocycline, nitrofurantoin)
-- Reference LiverTox.nih.gov for drug-specific hepatotoxicity data
+- Duration individualized (key concept): continuing past the protocol may be based on persistent INR >1.5 and encephalopathy. Usual endpoint INR <1.5; alternatives: ALT <50% of peak (or 3 consecutive values <1,000 IU/L), INR <2, undetectable APAP ([[acg-2023-alf]] Table 10 and text)
 
-**HBV reactivation:**
+**Non-APAP ALF and idiosyncratic DILI:**
 
-- Start antiviral therapy immediately: **entecavir** or **tenofovir** (strong recommendation, low quality)
-- Antiviral therapy less clearly beneficial in primary de novo HBV-ALF (immune-mediated injury predominates and viral load (VL) often low)
-- No effective therapy for [[hepatitis-d|hepatitis D virus (HDV)]] superinfection (interferon contraindicated in ALF)
+- **IV NAC in non-APAP ALF** (Rec 7, strong, moderate) — transplant-free survival 52% vs 30% in early coma grade (I–II) ([[acg-2023-alf]])
+  - [[aga-2017-acute-liver-failure]] Rec 11 made **no recommendation** (NAC only within trials): 2 RCTs (228 patients), no overall mortality effect; post hoc benefit confined to stage 1–2 HE. ACG 2023 governs.
+- DILI: stop the drug immediately; corticosteroids may help with hypersensitivity or autoimmune features (typical culprits minocycline, nitrofurantoin); LiverTox.nih.gov for drug data
 
-**HSV/VZV hepatitis:**
+**Viral:**
 
-- IV acyclovir empirically if grade 2 HE + features suggestive of herpes infection — do not wait for confirmatory testing
-- Monitor for acyclovir resistance (up to 10% in immunocompromised); IV foscarnet as alternative
+- **HBV reactivation:** start **entecavir- or tenofovir-based** therapy (Rec 8, strong, low); benefit less clear in primary infection (low viral load, immune-mediated injury)
+- [[hepatitis-d|Hepatitis D virus (HDV)]] superinfection: no effective therapy beyond HBV antivirals; interferon contraindicated in ALF
+- **HSV or VZV:** **empiric IV acyclovir** with grade 2 HE and suggestive features until PCR is obtained (key concept) — do not wait for confirmatory serology. Resistance up to 10% in the immunocompromised → IV foscarnet
+- **CMV:** IV ganciclovir · **EBV:** acyclovir or ganciclovir
+- **HEV:** supportive; no proven benefit of peginterferon or ribavirin in ALF — LT is the only treatment ([[acg-2023-alf]]); AGA 2017 likewise states there is no treatment. [[easl-2018-hepatitis-e|EASL 2018]]: ribavirin may be considered in severe acute hepatitis E or ACLF (C2).
 
-**CMV hepatitis:**
+**Mushroom poisoning (Amanita):** ([[acg-2023-alf]])
 
-- IV ganciclovir
-
-**Mushroom poisoning (Amanita species):**
-
-- Contact poison control immediately
-- Gastric lavage within 1 hour if feasible; activated charcoal 50 g q4h (or 25 g q2h)
-- IV hydration to maintain urine output 100–200 mL/hr for 4–5 days
-- **IV silibinin dihemisuccinate** — first line, start as soon as possible (Rec 9): **20–50 mg/kg/day for 48–96 hr**, *or* **5 mg/kg IV over 1 hour then 20 mg/kg/day for 6 days or until transaminases normalize**; α-amanitin membrane-transport inhibitor + free-radical scavenger. Not FDA-approved in the US (compassionate use)
-- **IV penicillin G** — second line, only if silibinin unavailable; results **inferior** to silibinin. Continuous infusion **1,000,000 IU/kg on day 1**, then **1,500,000 IU/kg on days 2 and 3**
-- **IV NAC** as adjunct: **150 mg/kg over 15 min → 50 mg/kg over 4 hr → 100 mg/kg over 16 hr** (the mushroom-specific schedule; APAP-style dosing is also acceptable)
-- Hemodialysis, hemoperfusion, plasmapheresis: not effective
-- Use Escudie criteria for early LT evaluation (before HE develops)
+- Call poison control; gastric lavage within 1 h if no contraindication (recent surgery, GI hemorrhage, altered mental status); activated charcoal 50 g every 4 h or 25 g every 2 h (12.5 g hourly for tolerability)
+- IV fluids to urine output 100–200 mL/h for up to 4–5 days
+- **IV silibinin dihemisuccinate as soon as possible** (Rec 9, conditional, very low): within the first 24 h, 20–50 mg/kg/day for 48–96 h, or 5 mg/kg over 1 h then 20 mg/kg/day for 6 days or until transaminases normalize. Not US Food and Drug Administration (FDA)–approved
+- **IV penicillin G** if silibinin unavailable (results inferior): continuous infusion 1,000,000 IU/kg on day 1, 1,500,000 IU/kg on days 2 and 3
+- IV NAC (table above); hemodialysis, hemoperfusion and plasmapheresis of little benefit
 
 **Wilson disease:**
 
-- Copper chelators (D-penicillamine, trientine) are ineffective in acute decompensated Wilson disease
-- Temporizing measures: plasmapheresis, albumin dialysis, continuous hemofiltration (copper depletion)
-- **Initiate LT evaluation immediately** — medical therapy rarely successful (key concept)
-- Post-LT outcomes excellent: 1-year survival ~88–90%
+> [!pearl] Wilson ALF: start LT evaluation at diagnosis
+> Medical therapy rarely stabilizes it — chelators (D-penicillamine, trientine) are ineffective in acute decompensation, and plasmapheresis, albumin dialysis, plasma exchange or continuous hemofiltration only temporize ([[acg-2023-alf]]).
 
-**[[autoimmune-hepatitis|AIH]]:**
+- Post-LT patient survival, United Network for Organ Sharing (UNOS) 1987–2008: adults 88.3% at 1 year, 86% at 5 years ([[acg-2023-alf]])
 
-- Acute severe AIH (AS-AIH): **IV corticosteroids** (Key Concept); for AS-AIH without ALF the text gives prednisone or prednisolone alone, **0.5–1 mg/kg or 60 mg total daily** in adults
-- SURFASA score (INR + bilirubin **within 3 days of initiating corticosteroids**) predicts non-response — 88% specificity, 84% sensitivity for LT or death → refer non-responders for LT [[acg-2023-alf]]
+**[[autoimmune-hepatitis|AIH]]:** ([[acg-2023-alf]])
 
-**SURFASA — computing and applying it** [[de-martin-2021-surfasa-acute-severe-aih]]
+- Acute severe AIH (AS-AIH) = jaundice, no cirrhosis, INR ≥1.5, symptom onset <26 weeks; progresses to ALF in 3%–6%
+- **IV corticosteroids** (key concept); for AS-AIH without ALF, prednisone or prednisolone 0.5–1 mg/kg or 60 mg total daily in adults. Must not delay LT evaluation — up to 48% of treated patients need LT
+- AS-AIH progressed to ALF → **early LT evaluation**; budesonide and tacrolimus not supported; surveil for infection on steroids
+- SURFASA score within 3 days of starting steroids identifies non-responders who should be referred for LT
+
+**SURFASA score** ([[de-martin-2021-surfasa-acute-severe-aih]]):
 
 > **SURFASA = −6.80 + 1.92 × (D0-INR) + 1.94 × (∆%3-INR) + 1.64 × (∆%3-bilirubin)**
 
-- **D0** = the day corticosteroids are **started**, not the day of admission. **∆%3 = (D3 − D0) / D0** — the *fractional* change across the first three treatment days by the paper's own definition, so **an improvement enters the formula as a negative number**.
-- The score is **dynamic by design**: a single baseline value, MELD included, performed worse (SURFASA AUROC 0.91 vs D0-INR 0.87, D0-MELD 0.87, D0-bilirubin 0.66).
+- **D0** = the day corticosteroids are **started**, not admission; **∆%3 = (D3 − D0) / D0**. The multivariate model enters the two ∆%3 predictors as **thresholds — ∆%3-bilirubin ≥ −8% and ∆%3-INR ≥ 0.1%** — and the paper does not state whether the formula takes them as yes/no terms or as the continuous value.
 
-| SURFASA | What it means | Action |
-|---|---|---|
-| **< −0.9** | **>75%** chance of responding to corticosteroids; LT-free survival **92%** | Continue corticosteroids |
-| **−0.9 to 1.75** | **Not discriminant** — the score does not decide this patient | Clinical judgement; do not rely on the score |
-| **≥ −0.9** | Non-response predicted; LT-free survival **23%** (*p* <0.001) | **Refer for LT** |
-| **> 1.75** | **85%–100%** probability of death or LT | Urgent LT |
+| SURFASA | Meaning |
+|---|---|
+| **< −0.9** | Probability of corticosteroid response >75%; LT-free survival 92% |
+| **≥ −0.9** | Non-response predicted; LT-free survival 23% |
+| **−0.9 to 1.75** | Not discriminant — the score does not decide this patient |
+| **> 1.75** | 85%–100% probability of death or LT |
 
-- At the **−0.9** cut-off: sensitivity **84%**, specificity **88%**, PPV **75%**, NPV **93%**; AUROC **0.93** (95% CI 0.88–0.98) in the 83-patient derivation set, **0.95** on internal validation in 42 patients.
-- **Transaminases do not measure response here** — response was not correlated with transaminase improvement, unlike in chronic AIH. Both cirrhosis (METAVIR F4) and absence of chronic hepatitis (F0–F1) correlated with non-response.
-- Corticosteroid dose (**1 mg/kg/d vs 0.5 mg/kg/d**) made **no difference** to transplant or death in this cohort.
-- ⚠ **Guideline version:** [[easl-2025-autoimmune-hepatitis|EASL 2025]] cites SURFASA with the **>1.75** band only (85–100% risk of death or LT) and no −0.9 cut-off, and prints the constant as **6.80** rather than the paper's **−6.80**.
-- ⚠ Retrospective, 23 European centres, bilirubin in µmol/L, validated only internally; the paper's own Results section gives the upper band as >1.5 and its Discussion as >1.75, and prints the 23% LT-free-survival class as "≥0.9" beside the "<−0.9" class. ACG 2023 describes the derivation cohort as acute severe AIH **without** ALF; the paper reports that **19 of its 128 patients (15%) presented with ALF and hepatic encephalopathy**, though only 37% of that subgroup received corticosteroids.
-- AIH that has progressed to frank ALF: **early LT evaluation** (up to 48% ultimately require LT even with corticosteroids)
-- Vigilant infection surveillance with steroid use
+- At −0.9: sensitivity 84%, specificity 88%, positive predictive value 75%, negative predictive value 93%; area under the receiver operating characteristic curve 0.93 (83-patient derivation), 0.95 (42-patient internal validation). Gain over D0-INR or D0-MELD alone was numerical, not significant
+- Transaminases do not track response here (unlike chronic AIH); 1 vs 0.5 mg/kg/day steroid made no difference to transplant or death
+- ⚠ Retrospective, 23 French centres, internal validation only; upper band >1.5 in the Results, >1.75 in the Discussion. ACG 2023 calls the cohort AS-AIH without ALF, yet 19 of 128 (15%) presented with ALF and HE. [[easl-2025-autoimmune-hepatitis|EASL 2025]] cites only the >1.75 band.
 
-**Pregnancy-related ALF (HELLP/AFLP):**
+**Pregnancy-related ALF (HELLP/AFLP):** ([[acg-2023-alf]])
 
-- **Prompt fetal delivery** is the cornerstone of management
-- Multidisciplinary care (hepatology, obstetrics, critical care)
-- LT evaluation if no improvement after delivery
-- Hepatic bleeding/hematoma/rupture (especially HELLP) may require urgent surgery
+- Obstetric emergency: **prompt delivery** + multidisciplinary supportive care
+- No improvement after delivery → prompt LT evaluation (suggested); abnormalities can persist for weeks after delivery
+- Hepatic bleeding, hematoma or rupture (especially HELLP) may need urgent surgery. Details: [[liver-disease-in-pregnancy]]
 
-**[[budd-chiari-syndrome|Budd-Chiari syndrome]]:**
+**[[budd-chiari-syndrome|BCS]]:** ([[acg-2023-alf]])
 
-- **IV heparin** immediately (in absence of contraindications)
-- Anticoagulation alone → if fails: **[[tips|transjugular intrahepatic portosystemic shunt (TIPS)]]** (preferred over surgical shunting)
-- Angioplasty/stenting for membranous web obstruction
-- LT if unresponsive to all interventions; status 1A listing; post-LT survival comparable to non-BCS ALF
+- **IV heparin** first, absent contraindications
+- Fails anticoagulation → **[[tips|transjugular intrahepatic portosystemic shunt (TIPS)]]** or direct intrahepatic portocaval shunt, preferred over surgical shunts; polytetrafluoroethylene stent preferred (fewer occlusions)
+- Angioplasty is particularly effective for membranous-web obstruction
+- No response to medical and interventional therapy → LT; post-LT survival similar whether listed Status 1A or not (82% vs 86% at 1 year)
 
-**Ischemic hepatitis:**
+**Ischemic hepatitis:** restore hemodynamics (vasopressors as needed); NAC helped in two case reports, and 8 of 9 spontaneous survivors in a 55-patient ALF Study Group report had received it — not yet supported in larger numbers; LT usually not indicated ([[acg-2023-alf]]).
 
-- Restore hemodynamic stability (vasopressors, treat underlying cause)
-- NAC: two case reports suggest benefit — not yet supported in larger numbers
-- LT generally not indicated
+**Malignant infiltration:** malignancy-directed treatment; LT generally not performed ([[acg-2023-alf]]).
 
-**Indeterminate/cryptogenic ALF:**
+**Indeterminate ALF:**
 
-- IV NAC for low-grade encephalopathy (grade I–II) — indeterminate cases may be acetaminophen-related
-- Consider liver biopsy (may reveal unrecognized AIH)
-- Early LT evaluation — spontaneous survival is poor
+- On expert re-review, nearly half of "indeterminate" cases had a cause, mostly APAP or AIH ([[acg-2023-alf]])
+- Liver biopsy may be warranted; steroids did not improve survival in indeterminate cases
+- Consider NAC with low-grade (stage 1–2) HE — indeterminate cases may be APAP-related ([[aga-2017-acute-liver-failure]]); otherwise LT, as spontaneous survival is poor
 
 ### Liver Transplantation
 
-**Listing priority:** United Network for Organ Sharing (UNOS) Status 1A (highest priority) — [[acg-2023-alf]] recommends Status 1A listing for ALF meeting criteria (Strong, moderate).
+All from [[acg-2023-alf]].
 
-- *The **operative UNOS Status 1A criteria** — the ICU/ventilator/renal replacement therapy (RRT)/INR components and the ≤7-day life-expectancy and ≤8-week HE-onset windows — are not stated in [[acg-2023-alf]] or [[aasld-ast-2025-liver-transplant-candidate-evaluation]], which name Status 1A without printing its criteria; they are in Organ Procurement and Transplantation Network (OPTN)/UNOS Policy 9.*
-
-**Criteria for listing:** Meet KCC or MELD >25, or other evidence of poor spontaneous prognosis; individualized multidisciplinary transplant team decision
-
-**Absolute contraindication:** Brain death
-
-**Relative contraindications:** Multiorgan dysfunction, sepsis, ARDS, [[acute-pancreatitis|pancreatitis]], malignancy (all require multidisciplinary review)
-
-**Graft options when deceased donor LT (DDLT) unavailable:**
-
-- Living donor LT (LDLT): comparable 1-, 3-, 5-year survival to DDLT; acceptable at experienced centers
-- ABO-incompatible (ABO-I) grafts: consider in rapidly declining patients listed as status 1A; inferior graft survival risk but acceptable when no alternative
-
-**Post-transplant outcomes:** 1-year survival ~79–84%; 5-year survival ~75%; most deaths occur within first months post-LT
-
-**Alcohol use disorder in ALF:** No specific recurrence data; collateral psychosocial assessment essential within constraints of urgency
-
-> LT is lifesaving — patients at high risk of death have excellent post-LT prognosis. Timely transfer to a transplant center is the single most important early management decision.
+- ALF is listed as **UNOS Status 1A** (Table 6); neither ACG 2023 nor [[aasld-ast-2025-liver-transplant-candidate-evaluation|American Association for the Study of Liver Diseases/American Society of Transplantation (AASLD/AST) 2025]] prints the Status 1A criteria
+- Candidacy: multidisciplinary transplant-team decision (hepatology, surgery, psychiatry/social work), medical and psychosocial; no data on alcohol-use-disorder recurrence after LT for ALF — gather collateral history
+- **Absolute contraindication:** brain death. **Relative:** multiorgan dysfunction, sepsis, ARDS, [[acute-pancreatitis|pancreatitis]], cancer
+- No timely deceased-donor graft (18.2% of Status 1A patients died or became too sick): **living donor LT** may be considered at experienced centers (survival similar to deceased-donor LT); **ABO-incompatible grafts** suggested in a rapidly declining patient (older series: inferior survival, more antibody-mediated rejection)
+- Outcomes: 1-year survival 79% (Europe), 84% (US); about 75% at 5 years; most deaths in the first months
+- Two-stage LT and auxiliary grafts: experimental, not routine
 
 ### High-Volume Plasma Exchange and Liver Support Devices
 
-- High-volume plasma exchange (HVPE) (8–12 L FFP): may improve transplant-free survival; insufficient evidence for routine use recommendation
-- Artificial/bioartificial liver support (molecular adsorbent recirculating system (MARS), SPAD, Prometheus): not FDA-approved for ALF; insufficient evidence for routine use; may be considered as bridge to transplant or recovery at investigational centers
-- [[aga-2017-acute-liver-failure]] Rec 9 states these systems should be used **only within a clinical trial** — but issues **no graded recommendation** either way. Seven RCTs (415 patients) showed no survival improvement, though the 4 trials from the preceding 20 years (332 patients) showed a marginally significant benefit, and a post hoc analysis found **albumin + bioartificial support combined** reduced mortality (**relative risk (RR) 0.80, 95% CI 0.65–0.98**). Costly, resource-intensive, with significant potential toxicities
+- **Insufficient evidence for or against routine use** of high-volume plasma exchange (HVPE) or artificial/bioartificial liver support ([[acg-2023-alf]], key concept)
+- HVPE (8–12 L or 15% of ideal body weight, with FFP): associated with better transplant-free survival; applicability across etiologies uncertain
+- Devices (Molecular Adsorbent Recirculating System, Single-Pass Albumin Dialysis, Prometheus; bioartificial): none FDA-approved — investigational or compassionate use; the only RCT (102 patients) improved 6-month survival only in APAP-ALF
+- [[aga-2017-acute-liver-failure]] Rec 9: **no recommendation** — trials only; 7 RCTs (415 patients) showed no survival gain; costly, resource-intensive, potentially toxic
 
 ---
 
 ## See Also
 
-[[acute-on-chronic-liver-failure]], [[hepatic-encephalopathy]], [[liver-transplantation]], [[wilson-disease]], [[autoimmune-hepatitis]], [[budd-chiari-syndrome]], [[drug-induced-liver-injury]], [[liver-disease-in-pregnancy]], [[acute-fatty-liver-of-pregnancy]], [[acute-pancreatitis]], [[cirrhosis]], [[abnormal-liver-chemistries]], [[ascites]], [[jaundice]], [[portal-hypertension]], [[aki-in-cirrhosis]], [[hepatitis-c]], [[chronic-hepatitis-b]], [[hepatitis-d]], [[hereditary-hemochromatosis]], [[liver-biopsy]], [[cirrhosis-hemostasis]], [[nutrition-in-liver-disease]], [[rifaximin]], [[tips]]
+[[acute-on-chronic-liver-failure]], [[hepatic-encephalopathy]], [[liver-transplantation]], [[wilson-disease]], [[autoimmune-hepatitis]], [[budd-chiari-syndrome]], [[drug-induced-liver-injury]], [[liver-disease-in-pregnancy]], [[acute-fatty-liver-of-pregnancy]], [[acute-pancreatitis]], [[cirrhosis]], [[abnormal-liver-chemistries]], [[ascites]], [[jaundice]], [[portal-hypertension]], [[aki-in-cirrhosis]], [[hepatitis-a]], [[chronic-hepatitis-b]], [[hepatitis-c]], [[hepatitis-d]], [[hepatitis-e]], [[liver-biopsy]], [[cirrhosis-hemostasis]], [[nutrition-in-liver-disease]], [[rifaximin]], [[tips]]
 
 ---
 

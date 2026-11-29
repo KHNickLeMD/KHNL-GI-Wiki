@@ -3,8 +3,9 @@ title: "AGA Institute Guideline on the Medical Management of Microscopic Colitis
 category: source
 tags: [microscopic-colitis, collagenous-colitis, lymphocytic-colitis, chronic-diarrhea, budesonide, mesalamine, guideline, grade]
 created: 2026-09-23
-updated: 2026-09-23
+updated: 2026-11-29
 sources: []
+verified: 2026-11-29
 raw: "GI Guidelines/AGA/AGA 2016 Management of Microscopic Colitis.pdf"
 ---
 
@@ -24,7 +25,7 @@ Scope is deliberately narrow: the guideline addresses **medical treatment only**
 
 The therapeutic frame is symptomatic: microscopic colitis is not associated with increased mortality, and there is no evidence that persistent histologic inflammation portends long-term unfavorable outcomes such as colorectal cancer or need for surgery. The goal of medical therapy is therefore to **relieve symptoms and improve quality of life (QoL) while minimizing drug-related adverse effects**. Consistent with this, it is **generally not necessary to perform colonoscopy to assess histologic response**.
 
-Budesonide is first line for induction (and, in relapsers, for maintenance). Mesalamine, bismuth salicylate and prednisolone/prednisone are conditional alternatives **only when budesonide is not feasible**. The guideline recommends **against** cholestyramine-plus-mesalamine combination therapy, *Boswellia serrata*, and probiotics. Because of the absence of clinical trial data, it **did not address medical treatment of corticosteroid-refractory microscopic colitis**; it notes only that very limited case-series evidence suggests azathioprine, 6-mercaptopurine and anti–tumor necrosis factor (TNF) agents may benefit such patients.
+Budesonide is first line for induction (and, in relapsers, for maintenance). Mesalamine, bismuth salicylate and prednisolone/prednisone are conditional alternatives **only when budesonide is not feasible**. The guideline recommends **against** cholestyramine-plus-mesalamine combination therapy, *Boswellia serrata*, and probiotics. Because of the absence of clinical trial data, it **did not address medical treatment of corticosteroid-refractory microscopic colitis**; it notes only that very limited case-series evidence suggests immunosuppressants such as azathioprine and anti–tumor necrosis factor (TNF) agents may benefit such patients.
 
 ## Key Findings / Claims
 
@@ -81,7 +82,7 @@ The document numbers its recommendations 1–9 and grades each one with a streng
 - **Not associated with increased mortality**; no evidence that persistence of histologic inflammation portends colorectal cancer or need for surgery.
 - **Ongoing symptoms despite medical therapy** → consider **coexisting causes of chronic diarrhea such as celiac disease**; residual bowel symptoms may reflect coexisting or postinflammatory **functional bowel disorders**. For patients with residual symptoms after budesonide, **normal colonic biopsy specimens may be suggestive of coexisting irritable bowel syndrome or celiac disease**.
 - **Refractory patients** → evaluate potential **medication triggers: nonsteroidal anti-inflammatory drugs, proton pump inhibitors, and selective serotonin reuptake inhibitors**.
-- **Corticosteroid-refractory disease was not addressed** (no clinical trial data). Very limited case-series evidence suggests **azathioprine, 6-mercaptopurine, and anti–tumor necrosis factor agents** may benefit these patients; the AGA encourages prospective trials.
+- **Corticosteroid-refractory disease was not addressed** (no clinical trial data). Very limited case-series evidence suggests **immunosuppressants such as azathioprine and anti–tumor necrosis factor agents** may benefit these patients; the AGA encourages prospective trials.
 - The guideline also calls for trials of **lower-cost alternatives such as antidiarrheal agents (e.g. loperamide) and cholestyramine monotherapy** with cost-effectiveness analyses; the role of combination therapies has yet to be fully explored.
 
 ## Relevance to Wiki
@@ -97,5 +98,5 @@ The document numbers its recommendations 1–9 and grades each one with a streng
 - **No conflict with existing wiki content.** The page previously carried no therapy content at all, so this guideline fills a gap rather than overwriting a claim.
 - **Prevalence framing differs in wording, not in substance:** [[asge-2010-diarrhea]] states microscopic colitis accounts for ~10% of chronic-diarrhea referrals; this guideline states it occurs in 7.5% of patients undergoing evaluation for chronic diarrhea. Different denominators, both retained.
 - **Histologic criteria remain out of scope** — this guideline does not define collagen band thickness or intraepithelial lymphocyte counts, and explicitly does not address diagnosis.
-- **Corticosteroid-refractory disease is unresolved** — no trial data; azathioprine/6-MP and anti-TNF are mentioned only as very limited case-series signals, not as recommendations.
+- **Corticosteroid-refractory disease is unresolved** — no trial data; azathioprine and anti-TNF are mentioned only as very limited case-series signals, not as recommendations.
 - **Cholestyramine monotherapy** — the panel declines to comment because no trials have evaluated it.

@@ -3,8 +3,9 @@ title: "Early Liver Transplantation for Corticosteroid Non-Responders with Acute
 category: source
 tags: [autoimmune-hepatitis, acute-liver-failure, liver-transplantation, corticosteroids, surfasa, prognostic-score, hepatology, score-derivation]
 created: 2026-10-21
-updated: 2026-10-21
+updated: 2026-11-29
 sources: []
+verified: 2026-11-29
 raw: "GI Other Studies/De Martin 2021 SURFASA Score Acute Severe Autoimmune Hepatitis.pdf"
 ---
 
@@ -21,11 +22,11 @@ raw: "GI Other Studies/De Martin 2021 SURFASA Score Acute Severe Autoimmune Hepa
 
 The derivation paper for the **SURFASA score** (**SUR**vival and prognostic **FA**ctors in acute **S**evere **A**utoimmune hepatitis), the score [[acg-2023-alf|ACG 2023]] names but does not print. It answers one question: in acute severe autoimmune hepatitis (AS-AIH), **how early can you tell that corticosteroids are failing and the patient needs a transplant?** The authors' answer is **three days**.
 
-A retrospective study across **23 French centres** of the FILFOIE rare-liver-disease network, covering January 2009 to April 2016. **128 patients** met the AS-AIH definition: no previous history of autoimmune hepatitis (AIH), a **"definite" or "probable" simplified International Autoimmune Hepatitis Group (IAIHG) score**, an **international normalised ratio (INR) ≥1.5 and/or total bilirubin >200 µmol/L** (≈11.7 mg/dL) at admission or at corticosteroid initiation, and **compatible liver histology** — biopsy (percutaneous or transjugular) or explant was mandatory, and patients without one were excluded. The authors state plainly that both severity cut-points were **arbitrary**: INR ≥1.5 was borrowed from the US Acute Liver Failure Study Group, and bilirubin >200 µmol/L was chosen to capture an acute severe icteric presentation.
+A retrospective study across **23 French centres** of the FILFOIE rare-liver-disease network, covering January 2009 to April 2016. **128 patients** met the AS-AIH definition: no previous history of autoimmune hepatitis (AIH), a **"definite" or "probable" simplified International Autoimmune Hepatitis Group (IAIHG) score**, an **international normalised ratio (INR) ≥1.5 and/or total bilirubin >200 µmol/L** at admission or at corticosteroid initiation, and **compatible liver histology** — biopsy (percutaneous or transjugular) or explant was mandatory, and patients without one were excluded. The authors state plainly that both severity cut-points were **arbitrary**: INR ≥1.5 was borrowed from the US Acute Liver Failure Study Group, and bilirubin >200 µmol/L was chosen to capture an acute severe icteric presentation.
 
 The score is **dynamic, not a snapshot** — that is its whole point. Three variables were independently associated with non-response on multivariate analysis: the **INR at the moment corticosteroids are started (D0-INR)**, and the **relative change in INR and in bilirubin over the first three days of treatment**. Single baseline values, including the Model for End-Stage Liver Disease (MELD) score, performed worse. Combined into a logistic function, SURFASA predicted non-response with an **AUROC of 0.93**, and at a cut-off of **−0.9** separated a group with **92% transplant-free survival** from one with **23%**.
 
-⚠ **Evidence quality and generalisability.** This is **retrospective**, the corticosteroid dose was left to the treating clinician, histology was not reviewed blind, and drug-induced liver injury mimicking AIH could not be formally excluded. The validation cohort of 42 patients was drawn **at random from the same study population**, so it is an internal validation, not an external one. Bilirubin is reported throughout in **µmol/L**, and the score is built on a **European cohort managed under European Association for the Study of the Liver (EASL) practice**.
+⚠ **Evidence quality and generalisability.** This is **retrospective**, the corticosteroid dose was left to the treating clinician, histology was not reviewed blind, and drug-induced liver injury mimicking AIH could not be formally excluded. The validation cohort of 42 patients was drawn **at random from the same study population**, so it is an internal validation, not an external one. Bilirubin is reported throughout in **µmol/L**, and the score is built on a **French cohort**; corticosteroid dose and route were at the investigator's discretion.
 
 ## Key Findings / Claims
 
@@ -34,7 +35,7 @@ The score is **dynamic, not a snapshot** — that is its whole point. Three vari
 > **SURFASA = −6.80 + 1.92 × (D0-INR) + 1.94 × (∆%3-INR) + 1.64 × (∆%3-bilirubin)**
 
 - **D0** = the day corticosteroids are started (not the day of admission).
-- **∆%3** is defined by the paper as **(D3 − D0) / D0** — the *fractional* change over the first three days of treatment, by its own definition, not a percentage-point value. **A reduction is a negative number.**
+- **∆%3** is defined by the paper as **(D3 − D0) / D0** (change over the first three days of treatment). In the multivariate model (Table 2) the two ∆%3 predictors are entered as **thresholds: ∆%3-bilirubin ≥ −8%** and **∆%3-INR ≥ 0.1%**; the paper does not state whether the formula takes them as yes/no threshold terms or as the continuous value.
 - Derived in the **83 patients with complete data**; **93%** were correctly classified, **AUROC 0.93** (95% CI 0.88–0.98; *p* <0.001).
 
 **Interpretation bands:**
@@ -55,12 +56,12 @@ The score is **dynamic, not a snapshot** — that is its whole point. Three vari
 | Variable | Odds ratio | 95% CI | *p* |
 |---|---|---|---|
 | **D0-INR** | **6.85** | 2.23–21.06 | <0.001 |
-| **∆%3-INR** | **6.97** | 1.59–30.46 | <0.01 |
-| **∆%3-bilirubin** | **5.14** | 1.09–24.28 | <0.04 |
+| **∆%3-INR ≥ 0.1%** | **6.97** | 1.59–30.46 | <0.01 |
+| **∆%3-bilirubin ≥ −8%** | **5.14** | 1.09–24.28 | <0.04 |
 
 - A **day-7** model was also predictive — D0-INR (OR 7.60; 1.83–31.61; *p* = 0.005) and ∆%7-INR (OR **43.80**; 5.65–339.78; *p* <0.001) — but was **not retained in the score**, because of missing values and the small population with day-7 data.
 
-### SURFASA beats every single-variable alternative
+### SURFASA vs single-variable alternatives
 
 Compared head-to-head in the 60 patients with all values available:
 
@@ -74,7 +75,7 @@ Compared head-to-head in the 60 patients with all values available:
 | ∆%3-INR | 0.67 | 74.3 |
 | D0-bilirubin | 0.66 | 77.3 |
 
-- The authors are careful here: the sample size **precludes a reliable conclusion** on the non-significant differences between scores. SURFASA clearly outperforms **D0-bilirubin and ∆%3-bilirubin**; against **D0-INR and D0-MELD** the improvement is **numerical and not statistically significant**.
+- The authors are careful here: the sample size **precludes a reliable conclusion** on the non-significant differences between scores. SURFASA performs **slightly better** than **D0-bilirubin and ∆%3-bilirubin**; against **D0-INR, D0-MELD and the corresponding ∆3-scores** the improvement is **numerical and not statistically significant**. Day-3 values not tabulated above came close: **D3-MELD AUROC 0.90** (*p* = 0.62 vs SURFASA) and **D3-INR 0.89** (*p* = 0.29).
 
 ### Cohort and outcomes
 
@@ -82,7 +83,7 @@ Compared head-to-head in the 60 patients with all values available:
 - **Autoantibodies are often absent** — antinuclear antibodies (ANA) at titre ≥1:80 in only **61%**, anti-smooth-muscle antibodies (ASMA) in **50%**. Simplified IAIHG: **45% definite, 55% probable**. This is why histology was made mandatory.
 - **Hepatic encephalopathy (HE) in 19 (15%)** — 15 (12%) grade I/II, 4 (3%) grade III/IV. Clinical ascites in 17%.
 - **Presentation phenotype (Rahim groups):** group 1 icteric only **14 (11%)**; group 2 jaundice **plus** impaired coagulation **95 (74%)**; group 3 acute liver failure with HE **19 (15%)**.
-- **Corticosteroids in 115/128 (90%)**, started a median of **6** [2–10] days after admission; **1 mg/kg/d in 78 (73%)**, 0.5 mg/kg/d in 37 (27%); prednisone 58%, prednisolone the rest. **Dose made no difference** to transplant or death.
+- **Corticosteroids in 115/128 (90%)**, started a median of **6** [2–10] days after admission; **1 mg/kg/d in 78 (73%)** per the Results text (Table 1 prints 79 [62%]), 0.5 mg/kg/d in 37 (27%); prednisone 58%, prednisolone the rest. **Dose made no difference** to transplant or death.
 - **13 (10%) were never treated** — these were the sickest; **12 (92%) were transplanted** within a median of **8** [3–19] days and the one who was not died.
 - **Overall: 42 (33%) transplanted, 13 (10%) dead by day 90.** Overall survival **88%**, transplant-free survival **59%**. Among treated patients, **response (transplant-free survival at 90 days) was 66%**.
 
