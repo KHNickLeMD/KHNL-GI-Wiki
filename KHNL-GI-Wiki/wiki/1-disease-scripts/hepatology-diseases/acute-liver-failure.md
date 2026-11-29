@@ -3,7 +3,9 @@ title: "Acute Liver Failure"
 category: disease-script
 tags: [acute-liver-failure, alf, liver, hepatology, transplant, liver-transplant-referral]
 created: 2026-05-15
-updated: 2026-11-18
+updated: 2026-11-29
+quality_reviewed: 2026-11-29
+verified: 2026-11-29
 sources: [acg-2023-alf, aga-2017-acute-liver-failure, acg-2016-liver-disease-pregnancy, aasld-ast-2025-liver-transplant-candidate-evaluation, aasld-2011-alf, de-martin-2021-surfasa-acute-severe-aih, easl-2018-hepatitis-e, easl-2025-autoimmune-hepatitis]
 ---
 
@@ -292,7 +294,7 @@ All from [[acg-2023-alf]] unless stated.
 
 > **SURFASA = −6.80 + 1.92 × (D0-INR) + 1.94 × (∆%3-INR) + 1.64 × (∆%3-bilirubin)**
 
-- **D0** = the day corticosteroids are **started**, not admission; **∆%3 = (D3 − D0) / D0**. The multivariate model enters the two ∆%3 predictors as **thresholds — ∆%3-bilirubin ≥ −8% and ∆%3-INR ≥ 0.1%** — and the paper does not state whether the formula takes them as yes/no terms or as the continuous value.
+- **D0** = the day corticosteroids are **started**, not admission; **∆%3 = (D3 − D0) / D0**. The multivariate model enters the two ∆%3 predictors as **thresholds — ∆%3-bilirubin ≥ −8% and ∆%3-INR ≥ 0.1%** — and the paper does not state outright whether the formula takes them as yes/no terms or as the continuous value (its Methods assign point scores to "the presence of each co-variable").
 
 | SURFASA | Meaning |
 |---|---|
@@ -326,7 +328,7 @@ All from [[acg-2023-alf]] unless stated.
 
 - On expert re-review, nearly half of "indeterminate" cases had a cause, mostly APAP or AIH ([[acg-2023-alf]])
 - Liver biopsy may be warranted; steroids did not improve survival in indeterminate cases
-- Consider NAC with low-grade (stage 1–2) HE — indeterminate cases may be APAP-related ([[aga-2017-acute-liver-failure]]); otherwise LT, as spontaneous survival is poor
+- Consider NAC with low-grade (stage 1–2) HE — indeterminate cases may be APAP-related ([[aga-2017-acute-liver-failure]]); otherwise LT, as spontaneous survival is poor ([[acg-2023-alf]])
 
 ### Liver Transplantation
 

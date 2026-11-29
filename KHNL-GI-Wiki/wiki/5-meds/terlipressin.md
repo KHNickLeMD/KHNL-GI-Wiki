@@ -3,7 +3,9 @@ title: "Terlipressin"
 category: med
 tags: [terlipressin, vasoconstrictor, hepatorenal-syndrome, hrs-aki, aki, cirrhosis, albumin, variceal-bleeding, portal-hypertension, aclf]
 created: 2026-09-22
-updated: 2026-11-04
+updated: 2026-11-29
+quality_reviewed: 2026-11-29
+verified: 2026-11-29
 sources: [aasld-2021-ascites-sbp-hrs, aasld-2024-aclf, aga-2022-aki-cirrhosis, aga-2024-vasoactive-albumin-cirrhosis, aasld-2023-portal-hypertension, baveno-vii-2022-portal-hypertension, baveno-viii-2026-portal-hypertension, aasld-2011-alf]
 ---
 
@@ -56,7 +58,7 @@ Terlipressin is for **HRS-AKI only** — not for other AKI phenotypes in cirrhos
 | **Continuous IV infusion** | **2 mg/day** | Increase **every 24–48 h** until creatinine falls / HRS reversal | **12 mg/day** | AGA 2022 BPA 7; [[aasld-2021-ascites-sbp-hrs\|AASLD 2021]] |
 
 - **Infusion vs bolus:** continuous infusion gives the same efficacy at a **lower total daily dose with fewer side effects** ([[aasld-2024-aclf]]; [[aga-2024-vasoactive-albumin-cirrhosis]]) and reduces the risk of ischemic side effects ([[aasld-2021-ascites-sbp-hrs]]). AASLD 2021 accepts either route.
-- [[aasld-2024-aclf]] GS 25 prints the infusion dose as "2 g/24 h"; every other ingested source gives **2 mg/day**.
+- [[aasld-2024-aclf]] GS 25 prints the infusion dose as "2 g/24 h"; the other US sources give **2 mg/day** (Baveno VIII 6.19, non-US: 2–3 mg/24 h).
 - Duration up to **14 days**. A few patients with very high pretreatment creatinine need **longer than 14 days** to reach baseline, and some need prolonged infusion to prevent early recurrence after stopping ([[aasld-2021-ascites-sbp-hrs]]).
 
 ### Albumin Co-Administration
@@ -114,7 +116,7 @@ Dose escalation rules are in the [[#Dosing]] table.
 | Neither can be given | **Midodrine + [[somatostatin-analogs\|octreotide]]** — AGA 2022 BPA 8: midodrine 7.5 mg orally (PO) three times daily (TID) titrated to 12.5 mg TID + octreotide 100 µg subcutaneously TID titrated to 200 µg; AASLD 2021: midodrine 5–15 mg PO q8h + octreotide 100–200 µg q8h or 50 µg/h IV. **Much lower efficacy**; inferior to continuous-infusion terlipressin but usable in a nonmonitored setting ([[aasld-2024-aclf]]) |
 
 - Norepinephrine appears **equally effective** to terlipressin ([[aasld-2021-ascites-sbp-hrs]]); the trials showing norepinephrine non-inferior were small and at high risk of bias ([[aasld-2024-aclf]]).
-- **In ACLF, terlipressin is superior:** in Asian Pacific Association for the Study of the Liver (APASL) ACLF Research Consortium (AARC)-defined ACLF it improved HRS1 reversal and 28-day survival ([[aasld-2024-aclf]]); AGA 2022 defines ACLF here as bilirubin >5 mg/dL and international normalized ratio (INR) >1.5 with hepatic encephalopathy or ascites onset within 4 weeks. Largest RCT (120 patients): greater HRS-AKI reversal and better survival with continuous-infusion terlipressin ([[aga-2024-vasoactive-albumin-cirrhosis]]).
+- **In ACLF, terlipressin is superior:** in Asian Pacific Association for the Study of the Liver (APASL) ACLF Research Consortium (AARC)-defined ACLF it improved HRS1 reversal and 28-day survival ([[aasld-2024-aclf]]); AGA 2022 defines ACLF here as bilirubin >5 mg/dL and international normalized ratio (INR) >1.5 with hepatic encephalopathy or ascites onset within 4 weeks.
 - [[tips|Transjugular intrahepatic portosystemic shunt (TIPS)]] is **not** recommended for HRS-AKI ([[aasld-2021-ascites-sbp-hrs]]; [[aga-2022-aki-cirrhosis]] BPA 13).
 
 ## Acute Variceal and Portal Hypertensive Bleeding
@@ -194,7 +196,7 @@ In [[acute-liver-failure]], vasopressin or terlipressin **can be added to norepi
 | Albumin dose alongside terlipressin | **20–40 g/day** after 1 g/kg on day 1 ([[aga-2022-aki-cirrhosis\|AGA 2022]] BPA 6; [[aasld-2024-aclf\|AASLD 2024]] GS 24), titrated to volume status | AASLD 2021: 1 g/kg day 1, then **40–50 g/day** |
 | AKI stage | **Stage 2 or greater**; no recommendation for Stage 1 (AASLD 2024 GS 24–25) | AGA 2022 Figure 1: vasoconstrictors indicated for stage 1b (SCr **>1.5 mg/dL**, <2× baseline), 2 or 3 persisting despite 2 days of risk-factor management, if HRS criteria are met |
 | ACLF-3 | Outside the indication (AASLD 2024 GS 25) | AGA 2024 BPA 12: use with caution |
-| Route | Bolus or continuous infusion; infusion = same efficacy, fewer side effects (AASLD 2021, AASLD 2024, AGA 2024) | [[baveno-viii-2026-portal-hypertension\|Baveno VIII]] 6.19 (non-US): infusion is the preferred route |
+| Route | Bolus or continuous infusion; infusion = fewer side effects (AASLD 2021, AASLD 2024, AGA 2024) | [[baveno-viii-2026-portal-hypertension\|Baveno VIII]] 6.19 (non-US): infusion is the preferred route |
 | Variceal course | 2–5 days; 2 days only in selected Child-Pugh A/B without active bleeding (AGA 2024) | Baveno VIII 5.8 (non-US): a shorter course, even 24 h, after successful endoscopic hemostasis provided NSBB is started |
 | Variceal dosing interval | Every 4–6 h ([[aasld-2023-portal-hypertension\|AASLD 2023]] Table 5) | AGA 2024 Table 1: every 4 h |
 
