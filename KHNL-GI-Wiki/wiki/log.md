@@ -24,6 +24,24 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 - *Cards* (`node` blocked here — the 05:00 pass builds; ids checked unique deck-wide, `{at:}` ids checked against the page, caps hand-checked): new `7-concepts/infections-in-ibd` file, 5 notes [91ec01]–[91ec05] under `# Draft` — agents that may start with LTBI treatment, CMV colitis specimen (tissue IHC/PCR), disseminated CMV management, thiopurines in EBV-negative, PJP prophylaxis by degree of immunosuppression. Tags copied from the IBD preventive-care file. LTBI "delay before anti-TNF" left to the anti-TNF owner note [af0011].
 - `ingest: partial` removed.
 
+**Pick 2 (started with ~$14 left):** `EASL 2024 Follow-up After HCV Cure (Reiberger).pdf` (~16,000 words, "All rights reserved"). Smallest remaining non-US file with a gap: no US source on file covers post-SVR extrahepatic follow-up.
+
+**`[[easl-2024-follow-up-after-hcv-cure]]` — new source (Reiberger T, Lens S, Cabibbo G, et al. *J Hepatol* 2024;81:326–344; doi:10.1016/j.jhep.2024.04.007).**
+- *Extract* (fresh agent; whole file, PDF pp. 2–11 and 14 rendered): all **37** boxed items — 27 Recommendations + 10 Statements, **wiki numbering** R1–R27 / S1–S10 (the paper numbers and grades nothing; Methods: not a formal guideline). Figure 1 (discharge algorithm) and Figure 3 (cryoglobulinemic vasculitis follow-up) redrawn as Mermaid with captions; Figure 2 (CSPH bands) and Tables 1–2 recreated. 9 internal inconsistencies surfaced (Figure 3 12–24 wk vs R19 1 y; R8 EGD at ≥20 kPa vs R13 no EGD >25 kPa; FIB-4 3.25 boundary; alcohol "or/and/and/or"; R4 "after SVR" vs Figure 1 "before DAA"; R5 annual vs text 6–12 mo; garbled p. 331 figures).
+- *Gate:* ABSENT 0 · OTHER 0 · NOMATCH 2 (wiki framing lines) · SIGN 50 (rendered pages).
+- *Verify* (fresh agent, ~200 claims; 37/37 boxed items matched one for one; every figure branch rendered): 0 management, 2 minor — Summary dropped "elderly" from the R18 no-surveillance group; Figure 1 note misdescribed where the horizontal arrow sits → both fixed. `verified: 2026-11-29`.
+- *Propagated to [[hepatitis-c]]* (`### SVR and Posttreatment Care`): "European guidance differs" lines — discharge by pre-treatment VCTE <8 kPa / FIB-4 <1.45 (R3) and the grey-zone rule (R4) beside the governing AGA 9.5 kPa line; reinfection testing ≥ every 6 months (R26) vs AASLD-IDSA annually — plus an extrahepatic-follow-up table (R19–R25: cryoglobulinemic vasculitis, falling eGFR, NHL, cardiovascular risk). Gate: no flags on the new lines. *Changed-line check* (fresh agent, 14 claims, R-number mapping confirmed): all supported → page keeps `verified: 2026-11-22`.
+- *Not propagated (newer or US sources govern):* post-SVR variceal screening / NSBB stopping and recompensation (R5–R15, S3–S4) — owned by [[baveno-viii-2026-portal-hypertension]] and ACG 2026 on [[nonselective-beta-blockers]] / [[lactulose]]; HCC surveillance (R17–R18) — [[aga-2019-daa-hcc]] on [[hepatitis-c]] / [[hcc-surveillance]]; delisting (R16) — low yield.
+- `index.md`: source row (Sources → EASL); [[hepatitis-c]] 6 → 7 sources.
+- *Cards:* `hepatitis-c` file + [b51018] (treat HCV in all NHL; DAAs during or after immune-chemotherapy), `page_updated` → 2026-11-29. The "European differs" lines fail the one-owner / US-governs test; CV follow-up intervals judged low yield.
+- `ingest: partial` removed.
+
+**Stopped ingesting with ~$9 left** — the next file (all remaining are 16,000–33,000-word non-US documents) could not finish extract → verify → propagate → verify within the remaining budget.
+
+**Not run this pass:** *Quality review* and card quality review; *Validate the stalest pages*, *Expand stubs*, *Fill coverage gaps*, *Slim long pages*: **paused (ingest backlog)**. Deck not rebuilt (`node` blocked) — the 05:00 pass builds and will surface any cap problems on the two touched card files.
+
+**Backlog status:** backlog mode stays **ON** — 11 non-US guideline/consensus files remain (BSG 2018/2026, ECCO 2025 ×2, ESGE 2020 SEMS, EASL 2025 eCCA, Fiesole 2026, IAP 2025, Maastricht VI, Taipei II, UEG-ESNM 2025); NCCN ×3 skipped (EULA); IANS 2024 has no text layer; 7 co-published USMSTF twins are not backlog; gated lectures untouched (need Nick's names). No source page carries `ingest: partial`.
+
 ---
 
 ## [2026-11-28] update | Card pass — dedup, re-card of 7 re-verified pages, card quality review

@@ -3,8 +3,8 @@ title: "Hepatitis C"
 category: disease-script
 tags: [hepatitis-c, HCV, direct-acting-antivirals, DAA, cirrhosis, HCC, SVR, glecaprevir, pibrentasvir, sofosbuvir, velpatasvir, fibrosis, liver, antiviral, screening]
 created: 2026-05-28
-updated: 2026-11-22
-sources: [aasld-idsa-2023-hcv, aasld-idsa-2011-hcv-genotype1, aga-2025-hbv-reactivation, aga-2019-daa-hcc, aga-2017-elastography-liver-fibrosis, aasld-easl-2026-aclf-global-consensus]
+updated: 2026-11-29
+sources: [aasld-idsa-2023-hcv, easl-2024-follow-up-after-hcv-cure, aasld-idsa-2011-hcv-genotype1, aga-2025-hbv-reactivation, aga-2019-daa-hcc, aga-2017-elastography-liver-fibrosis, aasld-easl-2026-aclf-global-consensus]
 quality_reviewed: 2026-11-22
 verified: 2026-11-22
 ---
@@ -268,6 +268,23 @@ Adults, by prior exposure (Table 2); all GT 1–6 unless stated.
 > [!pitfall] Low post-SVR stiffness does not stop HCC surveillance
 > Surveillance follows fibrosis stage at the time of DAA treatment (F3 or cirrhosis); 9.5 kPa is a clinic-discharge threshold for noncirrhotic patients only ([[aga-2019-daa-hcc]], [[aga-2017-elastography-liver-fibrosis]]).
 
+**European guidance differs** (EASL 2024 position paper, ungraded; US guidance above governs) ([[easl-2024-follow-up-after-hcv-cure]]):
+- Discharge to the general practitioner uses **pre-treatment** VCTE liver stiffness **<8 kPa or FIB-4 <1.45** (R3); liver stiffness ≥8 and <10 kPa and/or FIB-4 ≥1.45 and <3.25 with MASLD and/or harmful alcohol → specialised care with yearly non-invasive tests (R4).
+- Reinfection risk (ongoing risk behaviour and/or elevated ALT) → HCV RNA or HCV antigen **at least every 6 months** (R26), vs annually in [[aasld-idsa-2023-hcv]].
+
+**Extrahepatic disease after SVR** (EASL 2024; no US source on file addresses these) ([[easl-2024-follow-up-after-hcv-cure]]):
+
+| Situation | Follow-up |
+|---|---|
+| Cryoglobulinemic vasculitis (CV) | Evaluate complete clinical and immunological response **1 year after SVR**; confirmed → may be discharged from CV follow-up; watch for relapse after triggers (cancer, infections, vaccinations) (R19) |
+| CV — clinical response, laboratory markers persist | Assess for triggers, especially with cirrhosis or high rheumatoid factor (RF); **yearly** serum cryoglobulins, RF and complement (R20) |
+| CV — no clinical or immunological response | Long-term multidisciplinary follow-up is mandatory (R21) |
+| Falling estimated glomerular filtration rate (eGFR) after SVR | Cryoglobulins, urinalysis, albumin/creatinine ratio; abnormal → evaluate chronic kidney disease risk factors; nephrology involvement advised (R22) |
+| Non-Hodgkin lymphoma (NHL) | Treat HCV in all patients with NHL; DAAs may be given during or after immune-chemotherapy (R23). B-cell NHL → follow-up with the haematologist, plus usual HCC and portal hypertension screening if compensated advanced chronic liver disease (R24) |
+| Everyone after SVR | Cardiovascular risk-factor assessment and counselling, ideally by the general practitioner (R25) |
+
+*R numbers are the wiki's (EASL 2024 numbers nothing).*
+
 ---
 
 ## See Also
@@ -284,3 +301,4 @@ Adults, by prior exposure (Table 2); all GT 1–6 unless stated.
 4. [[aga-2019-daa-hcc|AGA Clinical Practice Update on Interaction Between Oral Direct-Acting Antivirals for Chronic Hepatitis C Infection and Hepatocellular Carcinoma: Expert Review (2019)]]
 5. [[aga-2017-elastography-liver-fibrosis|American Gastroenterological Association Institute Guideline on the Role of Elastography in the Evaluation of Liver Fibrosis (2017)]]
 6. [[aasld-easl-2026-aclf-global-consensus|AASLD/EASL/APASL/ALEH/SOLDA 2026 Global Multisociety Consensus on ACLF Definitions]]
+7. [[easl-2024-follow-up-after-hcv-cure|EASL Position Paper on Clinical Follow-up After HCV Cure (2024)]]
