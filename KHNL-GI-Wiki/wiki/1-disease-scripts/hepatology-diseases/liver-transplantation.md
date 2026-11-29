@@ -3,7 +3,7 @@ title: "Liver Transplantation — Candidacy and Post-Transplant Management"
 category: disease-script
 tags: [liver-transplant, liver-transplantation, immunosuppression, tacrolimus, calcineurin-inhibitor, ckd, metabolic-syndrome, rejection, tcmr, pcr, amr, biliary-stricture, vascular-complications, machine-perfusion, dcd, ldlt, ead, hbv, hcv, pbc, psc, autoimmune-hepatitis, hcc, masld, ald, de-novo-malignancy, post-transplant, bone-health, vaccination, cmv, cancer-surveillance, glp-1, bariatric-surgery, aasld]
 created: 2026-05-19
-updated: 2026-11-18
+updated: 2026-11-29
 sources: [aasld-2012-liver-transplant-long-term, aasld-ast-2025-liver-transplant-graft-complications, aasld-ast-2025-liver-transplant-candidate-evaluation, aasld-ast-2025-liver-transplant-non-graft-complications, asge-2023-post-transplant-biliary-strictures, aasld-easl-2026-aclf-global-consensus, esge-2026-biliary-strictures, easl-2025-autoimmune-hepatitis]
 ---
 
@@ -65,7 +65,7 @@ Asks three things: prognosis without LT, capacity for a successful LT, and the p
 | Domain | Requirement |
 |---|---|
 | Cardiac | Electrocardiogram + transthoracic echocardiography (TTE) for all. **Coronary computed tomography (CT) angiography** preferred if any [[nafld-masld\|metabolic dysfunction-associated steatotic liver disease (MASLD)]] risk factor, chronic kidney disease (CKD), left ventricular hypertrophy, family history of premature coronary disease, tobacco, or calcium score >0 |
-| Pulmonary | Chest imaging for all; pulmonary function tests only with lung-disease risk factors. Bubble echo for hepatopulmonary syndrome; right ventricular systolic pressure **>45 mmHg** on TTE → right heart catheterization. Thresholds, MELD exceptions: [[hepatopulmonary-syndrome-portopulmonary-hypertension]] |
+| Pulmonary | Chest imaging for all; pulmonary function tests only with lung-disease risk factors. Bubble echo for hepatopulmonary syndrome; right ventricular systolic pressure **≥45 mmHg** on TTE → right heart catheterization. Thresholds, MELD exceptions: [[hepatopulmonary-syndrome-portopulmonary-hypertension]] |
 | Infection | **All:** cytomegalovirus (CMV) and Epstein-Barr virus (EBV) IgG; hepatitis B surface antigen (HBsAg), core antibody (anti-HBc), surface antibody (anti-HBs); anti-hepatitis C virus (HCV); human immunodeficiency virus; tuberculosis; syphilis; *Toxoplasma*; varicella-zoster virus (VZV); hepatitis E (conditional); rectal + nasal swabs for multidrug-resistant organisms. **Exposure-based:** *Coccidioides*, *Histoplasma*, *Strongyloides*, *Trypanosoma cruzi* |
 | Vaccines | All age-appropriate before LT; live vaccines (measles-mumps-rubella [MMR], varicella) **≥4 weeks** pre-LT |
 | Cancer | Per existing guidelines — HCC: ultrasound (US) + AFP q6 mo; colorectal **≥45 y**: [[colonoscopy]] within 10 y or stool DNA–fecal immunochemical test q1–3 y (colonoscopy only if above-average risk); breast, cervical, lung, prostate per general-population schedules |

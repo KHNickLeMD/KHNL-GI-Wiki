@@ -6,6 +6,39 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-11-29] update | Card pass — dedup, 8 stale verified pages re-carded, card quality review
+
+**Dedup:** 7 candidate pairs judged — 2 merged (gastric-polyps [9c1016] → gastric-premalignant-conditions [9d1006]; colonoscopy [b4c1b4] → endoscopic-management-of-perforation [ef701a], keeper absorbed the "elsewhere in the colon" cloze), 5 distinct. Ledger updated.
+
+**Pages carded (all verified, page_updated → 2026-11-29):**
+
+- `cdiff-antibiotics` — 2 Back Extra lines trimmed to page content; +2 notes (suppressive vancomycin during ongoing antibiotics/chemotherapy; rifaximin chaser not recommended)
+- `clostridioides-difficile` — 12 notes corrected (Back Extra figures that now live only on cdiff-antibiotics removed; severity table gains pseudomembranes; cd1054 rewritten — AGA 2026 Fig 2C gives a 2–4-day FMT interval vs ACG's 3–5, so the card now tests the endpoint); +1 note (defer microbiota therapy in transient severe immunocompromise)
+- `gastric-premalignant-conditions` — 9d1001 answer rewritten (nonvisible IND/LGD second look 6–12 months, HGD 3 months); ≥10-year surveillance added to Back Extra; +1 note (ESD features: >10 mm, HGD, depressed)
+- `alcohol-associated-hepatitis` — Lille non-response wording ">0.45" (was "≥0.45"); methylprednisolone IV alternative and MDF >90 / MELD >30 caution added; +1 note (SALT score interpretation)
+- `hepatopulmonary-syndrome-portopulmonary-hypertension` — c10007 RVSP cutoff ">45" → "≥45" (AASLD/AST 2025 Rec 22); +3 notes (POPH as TIPS contraindication, POPH MELD-exception hemodynamics, post-LT oxygen stop at saturation >88%)
+- `pancreatic-cancer-screening` — 2 Back Extra fixes; no new notes (remaining facts owned by syndrome pages)
+- `small-bowel-obstruction` — no change needed; nothing else passes the high-yield test
+- `bmmrd-syndrome` — bd1009 reframed (MSI panels fail mainly outside GI tumours); +2 notes (IHC loss in normal tissue; C4CMMRD ≥3 points with mandatory malignancy)
+- Skipped by standing rule: `peginterferon-alfa-2a`, `li-rads-treatment-response`
+
+**Fix every copy:** [[liver-transplantation]] candidate-evaluation table said RVSP ">45 mmHg"; the verified source row (AASLD/AST 2025 Rec 22) and the verified HPS/POPH page say "≥45" → corrected, `updated:` bumped (page has no `verified:`).
+
+**Card quality review (cards_reviewed → 2026-11-29), notes before → after:**
+
+- Re-carded files above (8): HPS/POPH c10004 merged into c10026 (31 → 30 active); Back Extra tables added — BMMRD surveillance + C4CMMRD malignancy block, vancomycin taper, C. diff pregnancy/lactation, SBO failure criteria; bd100a "why" cloze moved to Back Extra
+- `immune-checkpoint-inhibitor-colitis` — 19 → 20 (+ exclude infection first, BPA 1); MD Anderson grading table added to ac1019
+- `immune-checkpoint-inhibitor-hepatitis` — 17 → 17; bd2013 credited a grade-4 methylprednisolone 2 mg/kg/day row to AASLD 2022, which has no grade-4 row — re-sourced to ASCO 2021 Table 2 with the page's table; bd2007 and bd2012 re-sourced to ASCO likewise
+- `anorectal-manometry` — 14 → 14; Back Extra qualifier not on page removed, a7100c anchor set, dyssynergia table captioned
+- `reflux-testing` — 14 → 14; af1004 Back Extra clause not on page removed (and a line duplicating af1006)
+- `colorectal-cancer` — 13 → 13; unsupported metachronous-risk figures removed from c7b101 Back Extra. ⚠ 5 notes (cc1001, cc101b, cc101c, cc101d, cc1020) cite `nccn-2026-colon-cancer` — NCCN EULA question still awaits Nick's decision; left untouched
+- `cannabinoid-hyperemesis-syndrome` — 13 → 13; no change needed
+- `hereditary-diffuse-gastric-cancer` — 13 → 13; cd1008 Back Extra replaced with the page's IGCLC test specification (large deletions <5%); cd1006 re-sourced to IGCLC 2020 (gastrectomy irrespective of endoscopy, 95% have foci) — its ACG 2015 biopsy percentages are not on the page
+
+**Build:** clean apart from the standing `cards stale` backlog (5035 notes). `git pull --rebase` could not be run this session (permission prompt).
+
+---
+
 ## [2026-11-29] lint | Quality review — release sweep, run 2 (budget $40)
 
 **Result:** 8 pages reviewed + verified (pancreatic-cancer-screening, gastric-premalignant-conditions, small-bowel-obstruction, alcohol-associated-hepatitis, bmmrd-syndrome, hepatopulmonary-syndrome-portopulmonary-hypertension, cdiff-antibiotics, clostridioides-difficile); 8 source pages verified. Queue after: 301/380 reviewed, 158/380 verified; source pages 314/496 verified. No figures captured (all redraws), so the licence gate has nothing new to check. Card files edited in place (page_updated not bumped): bmmrd-syndrome, hepatopulmonary-syndrome-portopulmonary-hypertension, cdiff-antibiotics, clostridioides-difficile.
