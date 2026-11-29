@@ -23,6 +23,17 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 - *Cards* (`colonic-stenting` file, `# Draft`, `{at:european-guidance-where-us-sources-are-silent}`, ids unique deck-wide): [c5e010] ~2-week interval, [c5e011] no antibiotic prophylaxis, [c5e012] occlusion/migration by setting; `page_updated` → 2026-11-29. Footer will read "ESGE 2020 Colonic Sems" — `sems: 'SEMS'` needs adding to `ACRONYMS` in `build-anki.mjs` (outside this session's writable tree).
 - `ingest: partial` removed.
 
+**Pick 2:** `BSG 2018 Investigation of Chronic Diarrhoea in Adults 3rd ed (Arasaradnam).pdf` (~20,800 words; CC BY-NC 4.0, with a publisher text-and-data-mining stamp on the downloaded copy). US sources print no bile acid assay cut-offs.
+
+**`[[bsg-2018-chronic-diarrhoea]]` — new source (Arasaradnam RP, et al. *Gut* 2018;67:1380–1399; doi:10.1136/gutjnl-2017-315909).**
+- *Extract* (fresh agent; whole file, every box and sign page rendered): **53** statements — S1–S22 summary box + B1–B31 body boxes (document numbers none; numbering the wiki's, S↔B cross-referenced), 5 audit goals; evidence level 1–5 + strong/weak as printed. Figure 1 (investigation algorithm) redrawn as three Mermaid flowcharts split at the figure's own seams. 8 conflicts with US pages and 7 internal inconsistencies surfaced.
+- *Gate:* ABSENT 2 · NOMATCH 6 (page-offset note, ACG grade in a contrast line, comparison prose) · SIGN 24 (all read rendered by extractor; verifier re-read pp. 2, 7, 9, 10, 12, 13, 15).
+- *Verify* (fresh agent, ~260 claims; 53/53 statements; all three flowcharts branch by branch): 0 management, 3 minor — 44% cholestyramine figure misdescribed in Contradictions; B7 missing from the "absent from summary" list; "each stage box cites NICE" (4 of 6 do) → all fixed; one maintainer parenthetical removed. `verified: 2026-11-29`.
+- *Propagated:* [[bile-acid-diarrhea]] — the "no numeric cut-off is printed" line replaced by a BSG table (SeHCAT 7-day retention bands, C4 >47.1 ng/mL fasting, fecal bile acids >2300 µmol/48 h, caveats), sequestrant response by retention band, BSG's "sequestrant if retention <15% or C4 raised" (level 2, strong), non-response → look for SIBO / EPI / microscopic colitis. [[chronic-diarrhea]] — suspected factitious diarrhea laxative screen (urine anthraquinones/bisacodyl/phenolphthalein, stool Mg/phosphate, repeat; alkalinisation assays abandoned; Figure 1's in-patient observation). Both labelled non-US. **Not propagated (US governs):** BSG against SIBO breath tests (B19), against empirical sequestrant trials (B16/S10), at-least-left-colon microscopic-colitis biopsies (B18), elastase 100–200 "mild-moderate", colonoscopy age <40, capsule first-line, single 50 µg/g calprotectin cut-off, IgA-deficiency serology. Gate: no flags on new lines. *Changed-line check* (fresh agent, 15 claims): 13 supported; "consider in-patient observation" reported not-in-source — **false alarm**, Figure 1 prints it (raster figure; confirmed on the rendered page here), now credited to Figure 1; FGF-19 "interpret against lab range" not from BSG → reworded.
+- `index.md`: source row (Sources → BSG, after BSG 2017); [[bile-acid-diarrhea]] and [[chronic-diarrhea]] 7 → 8 sources.
+- *Cards:* none — neither topic page carries `verified:` (CARDS: new cards only from verified pages); both pages are in the quality-review queue.
+- `ingest: partial` removed.
+
 ---
 
 ## [2026-11-29] update | Card pass — dedup, 8 stale verified pages re-carded, card quality review

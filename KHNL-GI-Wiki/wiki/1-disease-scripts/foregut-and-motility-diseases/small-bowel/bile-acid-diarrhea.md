@@ -3,9 +3,9 @@ title: "Bile Acid Diarrhea"
 category: disease-script
 tags: [small-bowel, chronic-diarrhea, bile-acid-malabsorption, secretory-diarrhea, ibs-d, sehcat, bile-acid-sequestrant]
 created: 2026-06-04
-updated: 2026-11-17
+updated: 2026-11-29
 quality_reviewed: 2026-11-17
-sources: [acg-2020-ibs, aga-2019-lab-evaluation-functional-diarrhea-ibs-d, acg-2021-anorectal-disorders, aga-2023-epi, aga-2023-ostomies, aga-2018-functional-gi-symptoms-ibd, rome-v-2026-bowel-disorders]
+sources: [acg-2020-ibs, aga-2019-lab-evaluation-functional-diarrhea-ibs-d, acg-2021-anorectal-disorders, aga-2023-epi, aga-2023-ostomies, aga-2018-functional-gi-symptoms-ibd, rome-v-2026-bowel-disorders, bsg-2018-chronic-diarrhoea]
 ---
 
 ## Contents
@@ -89,7 +89,16 @@ flowchart TD
 
 *Rows from [[acg-2020-ibs]], [[aga-2019-lab-evaluation-functional-diarrhea-ibs-d]] and [[aga-2018-functional-gi-symptoms-ibd]].*
 
-- **No numeric cut-off is printed for any of these assays** — not SeHCAT % retention, serum C4, FGF-19 or 48-hour fecal bile acid excretion. Interpret each against the performing laboratory's reference range.
+- **US sources print no numeric cut-off** for any of these assays. The cut-offs below are from the non-US British Society of Gastroenterology (BSG) 2018 guideline ([[bsg-2018-chronic-diarrhoea]]); no source gives an FGF-19 cut-off.
+
+| Test (BSG 2018) | Cut-off | Caveats |
+|---|---|---|
+| **SeHCAT 7-day retention** | **10%–15%** mild · **5%–10%** moderate · **0%–5%** severe bile acid loss | Background radiation from concurrent nuclear-medicine studies can affect the 7-day value |
+| **Serum C4** | **>47.1 ng/mL** | **Fasting sample** (diurnal and postprandial variation); **false positives in liver disease**; negative predictive value 95%, positive predictive value 74% vs SeHCAT |
+| **Fecal bile acids** | **>2300 µmol/48 hours** | Needs a 48-hour collection; dietary fat varies |
+
+- **Retention predicts sequestrant response** — cholestyramine response **96%** at retention <5%, **80%** at <10%, **70%** at <15% (pooled, 15 studies). BSG: **try a sequestrant if SeHCAT retention is <15% or fasting C4 is raised** above the laboratory's values (level 2, strong).
+- **No response to a sequestrant** → look for another cause — bacterial overgrowth, [[exocrine-pancreatic-insufficiency|pancreatic insufficiency]], [[microscopic-colitis]] — even with an abnormal SeHCAT (BSG).
 
 ## Therapeutics
 
@@ -125,3 +134,4 @@ flowchart TD
 5. [[aga-2023-ostomies|AGA 2023 Clinical Practice Update on Management of Ostomies]]
 6. [[aga-2018-functional-gi-symptoms-ibd|AGA Clinical Practice Update: Functional Gastrointestinal Symptoms in Patients with Inflammatory Bowel Disease (2018)]]
 7. [[rome-v-2026-bowel-disorders|Bowel Disorders (Rome V, 2026)]]
+8. [[bsg-2018-chronic-diarrhoea|BSG 2018: Guidelines for the Investigation of Chronic Diarrhoea in Adults (3rd Edition)]]

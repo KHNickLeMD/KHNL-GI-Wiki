@@ -3,8 +3,8 @@ title: "Chronic Diarrhea"
 category: diagnostic-schema
 tags: [diarrhea, chronic, malabsorption, secretory, osmotic, inflammatory, steatorrhea, ibs]
 created: 2026-06-04
-updated: 2026-11-27
-sources: [asge-2010-diarrhea, acg-2016-acute-diarrhea, aga-2020-sibo, aga-2019-lab-evaluation-functional-diarrhea-ibs-d, aga-2023-alpha-gal-syndrome, rome-v-2026-bowel-disorders, lenti-2025-ueg-malabsorption-part-1]
+updated: 2026-11-29
+sources: [asge-2010-diarrhea, acg-2016-acute-diarrhea, aga-2020-sibo, aga-2019-lab-evaluation-functional-diarrhea-ibs-d, aga-2023-alpha-gal-syndrome, rome-v-2026-bowel-disorders, lenti-2025-ueg-malabsorption-part-1, bsg-2018-chronic-diarrhoea]
 quality_reviewed: 2026-11-16
 ---
 
@@ -141,6 +141,7 @@ What the flowchart cannot carry:
    - **Fatty** (raised fecal fat) → confirm celiac disease, **fecal elastase** for [[exocrine-pancreatic-insufficiency|exocrine pancreatic insufficiency (EPI)]], small-bowel imaging/biopsy, consider SIBO breath testing.
    - **Watery, secretory** → bile acid sequestrant trial ([[bile-acid-diarrhea]]), microscopic colitis biopsies, endocrine workup (chromogranin A, gastrin, vasoactive intestinal peptide (VIP), urinary 5-hydroxyindoleacetic acid (5-HIAA)) if features suggest.
    - **Watery, osmotic** → dietary elimination (lactose, fructose, sorbitol), screen for surreptitious laxatives (stool magnesium/phosphate).
+     - **Suspected factitious diarrhea** (non-US British Society of Gastroenterology [BSG] 2018; level 5, weak): laxative screen — **urine** anthraquinones, bisacodyl, phenolphthalein; **stool** magnesium and phosphate; **repeat** it (laxatives may be taken intermittently); Figure 1 adds: consider in-patient observation. Stool alkalinisation assays are insufficiently sensitive and should be abandoned ([[bsg-2018-chronic-diarrhoea]]).
 4. **Make a positive diagnosis** when [[irritable-bowel-syndrome|IBS with predominant diarrhea]] or [[functional-diarrhea|functional diarrhea]] criteria are met with a normal alarm screen, calprotectin and celiac serology. IBS is **not a diagnosis of exclusion**, and negative tests do not reliably reassure ([[rome-v-2026-bowel-disorders]]).
 
 ---
@@ -246,3 +247,4 @@ Also outside the laboratory pathway:
 5. [[aga-2023-alpha-gal-syndrome|AGA Clinical Practice Update on Alpha-Gal Syndrome for the GI Clinician: Commentary]]
 6. [[rome-v-2026-bowel-disorders|Bowel Disorders (Rome V, 2026)]]
 7. [[lenti-2025-ueg-malabsorption-part-1|European Consensus on Malabsorption (UEG and partner societies) Part 1: Definitions, Clinical Phenotypes, and Diagnostic Testing (2025)]]
+8. [[bsg-2018-chronic-diarrhoea|BSG 2018: Guidelines for the Investigation of Chronic Diarrhoea in Adults (3rd Edition)]]
