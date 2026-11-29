@@ -5,6 +5,8 @@ tags: [bowel-prep, colonoscopy, split-dose, peg, simethicone, preparation-qualit
 created: 2026-10-15
 updated: 2026-11-29
 sources: [usmstf-2025-bowel-prep, acg-2014-bowel-cleansing, asge-2015-bowel-preparation, aga-2021-colonoscopy-quality, gerard-2013-chicago-bowel-preparation-scale, halphen-2013-harefield-cleansing-scale]
+quality_reviewed: 2026-11-29
+verified: 2026-11-29
 ---
 
 # Bowel Preparation
@@ -178,7 +180,7 @@ sources: [usmstf-2025-bowel-prep, acg-2014-bowel-cleansing, asge-2015-bowel-prep
 | Other scale | Structure | Status |
 |---|---|---|
 | Ottawa | 3 segments 0–4 + whole-colon fluid 0–2; total 0 (perfect) – 14 | **Not recommended** — scores before washing and suctioning ([[acg-2014-bowel-cleansing]]) |
-| Aronchick | Global rating 1 (excellent) – 5 (inadequate) | **Not recommended** — no reliability data, and it downgrades for retained fluid ([[acg-2014-bowel-cleansing]]) |
+| Aronchick | Global rating 1 (excellent) – 5 (inadequate) ([[asge-2015-bowel-preparation]]) | **Not recommended** — no reliability data, and it downgrades for retained fluid ([[acg-2014-bowel-cleansing]]) |
 | Chicago | 3 segments scored 0, 5, 10, 11 or 12; total 0–36; fluid scored separately | Validation study only; its "adequate" (≥95% of mucosa seen) ≠ the guideline rule ([[gerard-2013-chicago-bowel-preparation-scale]]) |
 | Harefield | 5 segments 0–4; grade A (all 3–4), B (any 2), C (any 1), D (any 0); A/B = successful | Validation study only; no BBPS conversion ([[halphen-2013-harefield-cleansing-scale]]) |
 
@@ -192,7 +194,7 @@ sources: [usmstf-2025-bowel-prep, acg-2014-bowel-cleansing, asge-2015-bowel-prep
 - Average-risk screening, inadequate overall but **descending colon, sigmoid and rectum well seen** → reasonable to revisit options. If the patient counts it as a flexible sigmoidoscopy and declines a repeat colonoscopy → rescreen by sigmoidoscopy or colonoscopy in **5 y**, or a USMSTF-endorsed nonendoscopic test ([[colorectal-cancer-screening]]).
 
 > [!pitfall] The 2014 and 2025 cut-points differ
-> [[acg-2014-bowel-cleansing|USMSTF 2014]] used a **total BBPS ≥5** (developers' *a priori* <5 = inadequate) — so 3/2/0 = 5 passed in 2014 but is **inadequate** by the 2025 segment rule. **Use the segment rule.**
+> [[acg-2014-bowel-cleansing|USMSTF 2014]] defined adequacy by whether a standard interval could be recommended; it cited a total BBPS ≥5 only as validation data (developers' *a priori* <5 = inadequate). A total of 5 can still hide a failed segment — **use the 2025 segment rule.**
 
 ---
 
@@ -246,10 +248,10 @@ flowchart TD
 ### Risk Factors
 
 - **Previous inadequate preparation — the most important predictor** ([[asge-2015-bowel-preparation]]).
-- Odds ratios (ORs), USMSTF 2025 Table 4:
-  - **Strongest:** [[cirrhosis]] 3.4 · Parkinson disease 3.2 · dementia 3.0 · tricyclic antidepressants 2.0
-  - **Moderate:** diabetes 1.8 · opioids 1.7 · [[gastroparesis]] 1.6 · previous colorectal surgery 1.6 · lower education 1.5 · body mass index >30 kg/m² 1.5 · inpatient 1.5 · hypertension 1.3 · tobacco 1.3 · [[chronic-idiopathic-constipation|constipation]] 1.3 · Medicaid vs private insurance 1.3
-  - **Weak:** Medicare vs private insurance 1.2 · male sex 1.2 · age >65 1.1
+- Representative odds ratios (ORs), USMSTF 2025 Table 4 (highest first):
+  - [[cirrhosis]] 3.4 · Parkinson disease 3.2 · dementia 3.0 · tricyclic antidepressants 2.0
+  - diabetes 1.8 · opioids 1.7 · [[gastroparesis]] 1.6 · previous colorectal surgery 1.6 · lower education 1.5 · body mass index >30 kg/m² 1.5 · inpatient 1.5 · hypertension 1.3 · tobacco 1.3 · [[chronic-idiopathic-constipation|constipation]] 1.3 · Medicaid vs private insurance 1.3
+  - Medicare vs private insurance 1.2 · male sex 1.2 · age >65 1.1 · body mass index (each unit) 1.1
 - Also ([[acg-2014-bowel-cleansing]]): **≥8 prescription medications (OR 6.52)** · American Society of Anesthesiologists (ASA) physical status III–V · spinal cord injury (neurogenic bowel).
 - **Additive:** risk rises linearly with the number of factors, plateauing at **98% once 7 are present**.
 
@@ -277,7 +279,7 @@ flowchart TD
 |---|---|
 | After [[bariatric-surgery]] | Low-volume prep, or **extended-time delivery** of high-volume (weak, very low); sugar-free drinks and liquid foods to avoid dumping |
 | Pregnancy | Colonoscopy rarely indicated — defer to the **second trimester**; **tap water enemas** for sigmoidoscopy (strong, very low). NaP: avoid (American Gastroenterological Association) or use with caution (American Society for Gastrointestinal Endoscopy) |
-| Children and adolescents | No specific regimen; **no NaP under 12 y** (strong, very low). Infants with normal/frequent stools: clear liquids 24 h + normal saline enema **10 mL/kg**; or **PEG-3350 1.5 g/kg/d × 4 days**, clear liquids day 4. Maintain hydration |
+| Children and adolescents | No specific regimen; **no NaP under 12 y or with risk factors for its complications** (strong, very low). Infants with normal/frequent stools: clear liquids 24 h + normal saline enema **10 mL/kg**. Another option used in children: **PEG-3350 1.5 g/kg/d × 4 days**, clear liquids day 4. Maintain hydration |
 | Elderly | No specific regimen; **avoid NaP** (strong, low) |
 | Spinal cord injury | No specific regimen; consider additional purgatives (weak, very low) |
 | Inpatients | Clear liquid diet before the purgative is the only diet change shown to improve quality ([[asge-2015-bowel-preparation]]) |

@@ -6,6 +6,7 @@ created: 2026-05-07
 updated: 2026-11-29
 sources: []
 raw: "GI Guidelines/ACG/ACG 2024 Alcohol Associated Liver Disease.pdf"
+verified: 2026-11-29
 ---
 
 ## Bibliographic Info
@@ -21,7 +22,7 @@ raw: "GI Guidelines/ACG/ACG 2024 Alcohol Associated Liver Disease.pdf"
 
 - American College of Gastroenterology (ACG) guideline on alcohol-associated liver disease (ALD): risk factors, alcohol use disorder (AUD) screening and treatment, fibrosis assessment, management of ALD, alcohol-associated hepatitis (AH), liver transplantation (LT), public policy.
 - **21 numbered Recommendations** (Table 1; Grading of Recommendations, Assessment, Development, and Evaluations [GRADE] — strength strong/conditional; evidence high/moderate/low/very low) and **34 numbered Key Concepts/Statements** (Table 2; author expert opinion and literature review, ungraded).
-- Severe AH = model for end-stage liver disease (MELD) score **>20** (based on the original MELD, not MELD-sodium); 1-month mortality 20%–50% in severe forms (Abstract).
+- Severe AH = model for end-stage liver disease (MELD) score **>20** (Abstract); the supporting studies used the original MELD, not MELD-sodium (AH section). 1-month mortality 20%–50% in severe forms (Abstract).
 - Corticosteroids are the only therapy with proven efficacy in severe AH, survival benefit at 1 month in 50%–60% of patients (Abstract); intravenous (IV) N-acetylcysteine (NAC) as adjuvant; against pentoxifylline and against universal prophylactic antibiotics.
 - AUD treatment within integrated multidisciplinary care (hepatology + addiction medicine) is central at every stage; early LT for highly selected nonresponders per regional/institutional protocols.
 
@@ -102,6 +103,8 @@ Ungraded (Table 2 and in-text boxes); numbering as printed. Condensed; where the
 | 30 | Stanford Integrated Psychosocial Assessment Tool (SIPAT), High Risk for Alcohol Relapse (HRAR) score, Michigan Alcoholism Prognostic Score (MAPS), Hopkins Psychosocial Score (HPSS) and Sustained Alcohol Use Posttransplant (SALT) score may be used, in addition to the addiction team's evaluation, to assess LT candidacy |
 | 31 | LT recipients should be monitored for alcohol use with self-report tools or alcohol biomarkers, for early detection and interventions supporting return to abstinence |
 | 32 | Multidisciplinary integrated care model recommended for LT recipients to reduce recurrent alcohol use and improve long-term outcomes |
+
+Key Concepts 31 and 32 follow the in-text box numbering; Table 2 numbers them the other way round.
 | 33 | Early and/or heavy alcohol use after LT is a risk for graft loss and long-term mortality and requires aggressive intervention to achieve abstinence |
 | | **Policy and prevention** |
 | 34 | Public policy interventions can reduce the burden of AUD and alcohol-associated liver complications and should be more widely used |
@@ -163,7 +166,7 @@ flowchart TD
 - **MELD window:** worldwide cohort — 28-day survival benefit with MELD 21–39, limited benefit at 40–50, none above 50 (text); Key Concept 26 gives maximum benefit at MELD 25–39.
 - **Response:** Lille at day 4 as accurate as day 7. Lille >0.45 = nonresponder → stop steroids; ≤0.45 = responder → continue for 28 days (Figure 3).
 - "Fast fallers" (bilirubin <0.8 × admission value at day 7): superior 90-day survival; corticosteroids showed no benefit in them.
-- Infection: prednisolone associated with more infections after treatment; infection during steroids → 2.46-fold higher 90-day mortality (one cohort). Prophylactic amoxicillin/clavulanate as adjuvant to prednisolone reduced infection but did not improve survival (basis of Rec 15).
+- Infection: prednisolone associated with more infections after treatment; infection during steroids → 2.46-fold higher 90-day mortality (one cohort). Prophylactic amoxicillin/clavulanate as adjuvant to prednisolone reduced infection but did not improve survival. In STOPAH, prophylactic antibiotics improved survival in those with adequate treatment of baseline infection and with baseline bacterial DNA >18.5 pg/mL. Rec 15 is against **universal** prophylaxis.
 
 ### Other AH Therapies (Recs 18–20)
 
