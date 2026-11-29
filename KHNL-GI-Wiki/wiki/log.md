@@ -6,6 +6,25 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-11-29] lint | Lint pass — 06:00, ingest by budget ($25)
+
+**Start state:** `git pull` up to date; working tree clean (no untracked files under `raw/`, nothing to commit from the inbox). No source page carries `ingest: partial`.
+
+**Daily source fetch:** nothing qualified — downloaded nothing. Every remaining `needed-sources.md` row is 🔒 or 🌐 (Eckardt 1992, WHO 5th ed., CDC Yellow Book / parasites, NIH-CDC-IDSA OI guidelines), an NCCN file already in `raw/` (EULA — skipped), or a figure-capture row; no label rows.
+
+**Pick 1:** `ESGE 2020 SEMS for Obstructing Colonic and Extracolonic Cancer (van Hooft).pdf` (~16,800 words; smallest remaining backlog file; "© Georg Thieme Verlag KG", no CC licence, no figures).
+
+**`[[esge-2020-colonic-sems]]` — new source (van Hooft JE, et al. *Endoscopy* 2020;52:389–407; doi:10.1055/a-1140-3017).**
+- *Extract* (fresh agent; whole file, recommendation boxes and Tables 1–2 rendered): all **26** boxed recommendations (document numbers only the 7 Main Recommendations; #1–26 is the wiki's, MR mapped), GRADE wording as printed, 1 ungraded statement (transanal decompression tube), 3 no-recommendation items; Tables 1–2 recreated.
+- *Gate:* ABSENT 4 · NOMATCH 4 (all on lines describing US sources / the page-offset note) · SIGN 11 — pp. 5 and 13 read rendered here, the rest by extractor and verifier. Two maintainer-note phrasings removed from Contradictions.
+- *Verify* (fresh agent, ~190 claims; 26/26 boxes, 7/7 MR mappings, Tables 1–2 cell by cell): 0 management, 2 minor — Summary had the antiangiogenic statement as a flat "no" (it is weak "does not suggest") and dropped "before" and "potentially curable" from the remaining-colon rule → both fixed. `verified: 2026-11-29`.
+- *Propagated to [[colonic-stenting]]* — new section *European Guidance Where US Sources Are Silent* (table: who to stent / no prophylactic stent, ~2-week stent-to-resection interval, decompressing-stoma bridge, timing of the synchronous-lesion exam, long-segment stenosis, no antibiotic prophylaxis, chemotherapy/antiangiogenic after stenting, occlusion/migration by setting, emergency resection for stent perforation) + "contrary ESGE stances, not adopted": #22 no stenting during antiangiogenic therapy (US: shared decision-making) and #4 avoid stenting diverticular disease (ASGE 2026 calls SEMS feasible in acute diverticulitis-related stricture). Not propagated: ESGE's BTS/palliation grades (strong, high) and 1.5–2 cm overhang — ASGE 2026 governs. Gate: no flags on new lines (1 ABSENT + 1 NOMATCH on pre-existing verified AGA lines). *Changed-line check* (fresh agent, 14 claims, ESGE + ASGE raw): 0 errors, 2 minor framing — ASGE does cover synchronous-lesion exam (only ESGE's timing is new) and urges caution with bevacizumab → both rows reworded. Changed lines verified → `verified:` re-stamped 2026-11-29. Body now ~2,800 words — **slim candidate**.
+- `index.md`: source row (Sources → ESGE); [[colonic-stenting]] row updated, 2 → 4 sources (count was stale).
+- *Cards* (`colonic-stenting` file, `# Draft`, `{at:european-guidance-where-us-sources-are-silent}`, ids unique deck-wide): [c5e010] ~2-week interval, [c5e011] no antibiotic prophylaxis, [c5e012] occlusion/migration by setting; `page_updated` → 2026-11-29. Footer will read "ESGE 2020 Colonic Sems" — `sems: 'SEMS'` needs adding to `ACRONYMS` in `build-anki.mjs` (outside this session's writable tree).
+- `ingest: partial` removed.
+
+---
+
 ## [2026-11-29] update | Card pass — dedup, 8 stale verified pages re-carded, card quality review
 
 **Dedup:** 7 candidate pairs judged — 2 merged (gastric-polyps [9c1016] → gastric-premalignant-conditions [9d1006]; colonoscopy [b4c1b4] → endoscopic-management-of-perforation [ef701a], keeper absorbed the "elsewhere in the colon" cloze), 5 distinct. Ledger updated.

@@ -3,10 +3,10 @@ title: "Colonic Stenting (SEMS for Malignant Colonic Obstruction)"
 category: advanced-procedure
 tags: [colonic-stent, sems, malignant-colonic-obstruction, bridge-to-surgery, palliation, colorectal-cancer, extracolonic-malignancy]
 created: 2026-09-07
-updated: 2026-11-25
+updated: 2026-11-29
 quality_reviewed: 2026-11-25
-verified: 2026-11-25
-sources: [asge-2026-colonic-strictures, aga-2021-malignant-alimentary-tract-obstruction, kanaka-2022-colonic-stent-bts-right-sided]
+verified: 2026-11-29
+sources: [asge-2026-colonic-strictures, aga-2021-malignant-alimentary-tract-obstruction, kanaka-2022-colonic-stent-bts-right-sided, esge-2020-colonic-sems]
 ---
 
 # Colonic Stenting (SEMS for Malignant Colonic Obstruction)
@@ -27,6 +27,7 @@ Endoscopic placement of a self-expanding metal stent (SEMS) across a **malignant
 - [[#Stent Selection]]
 - [[#Technique]]
 - [[#Adverse Events]]
+- [[#European Guidance Where US Sources Are Silent]]
 - [[#Evidence Quality]]
 
 ## ASGE 2026 Recommendations
@@ -185,6 +186,26 @@ Colonic SEMS for malignant obstruction ([[asge-2026-colonic-strictures]]):
 - Associated with **early** perforation: **sigmoid location, age >70**. With **delayed** perforation: **flexure location, absence of peritoneal carcinomatosis** ([[aga-2021-malignant-alimentary-tract-obstruction]]).
 - **Migration** is more frequent with covered stents. AGA BPA 14 also called complications incl. migration more frequent in ECM; ASGE 2026's newer meta-analysis found **no difference** in perforation or migration between ECM and intracolonic malignancy.
 
+## European Guidance Where US Sources Are Silent
+
+European Society of Gastrointestinal Endoscopy (ESGE) 2020 ([[esge-2020-colonic-sems]]; numbering the wiki's, Main Recommendation [MR] where printed). Non-US — applies only where ASGE 2026 and AGA 2021 say nothing; scope is **left-sided colon cancer** unless stated.
+
+| Topic | ESGE 2020 | Grade |
+|---|---|---|
+| **Who to stent** (#1 / MR 1) | Only with clinical symptoms **and** radiological signs of obstruction, no signs of perforation; **no prophylactic stenting** | Strong, low |
+| **Stent-to-surgery interval** (#16 / MR 5) | **~2 weeks** until resection, BTS in curable left-sided cancer — most stent complications occur within 7 days | Weak, low |
+| **Alternative bridge** (#17 / MR 7) | **Decompressing stoma** if not a stent candidate or no stenting expertise | Weak, low |
+| **Timing of the synchronous-lesion exam** (#3) | Potentially curable cancer → examine the rest of the colon (see *Synchronous lesions* above) **before, or ≤6 months after**, relieving the obstruction | Strong, low |
+| **Long-segment stenosis** (#15) | Reluctance to stent in the curative setting — a long stricture may be benign; perforation **18.4% benign vs 7.5% malignant** strictures | Weak, low |
+| **Antibiotic prophylaxis** (#7) | Not recommended for colonic stenting | Strong, low |
+| **Chemotherapy** (#20, #21) | Safe after palliative stenting (strong, low); antiangiogenic therapy (e.g. bevacizumab) can be considered **after** stenting (weak, low) — ASGE 2026 still urges caution with bevacizumab when a stent is considered | — |
+| **Occlusion or migration** (#24, #25) | Palliative → **stent-in-stent** for occlusion, **stent replacement** for migration (strong, low); bridging to surgery → **early surgery** rather than re-stenting (weak, low) | — |
+| **Stent-related perforation** (#26) | Consider **emergency resection** — clinically symptomatic perforation carries 50% mortality | Strong, low |
+
+- **Contrary ESGE stances, not adopted (US governs):**
+  - Does not suggest stenting **while** a patient is receiving antiangiogenic therapy (#22, weak, low) — US: shared decision-making (above).
+  - Avoid colonic stenting for diverticular disease (#4, strong, low) — ASGE 2026 treats SEMS as feasible in an acute diverticulitis-related stricture ([[colonic-stricture]]).
+
 ## Evidence Quality
 
 - [[aga-2021-malignant-alimentary-tract-obstruction]] is a tier-1 AGA Clinical Practice Update with **no formal rating** of evidence or strength — every statement is BPA.
@@ -204,3 +225,4 @@ Colonic SEMS for malignant obstruction ([[asge-2026-colonic-strictures]]):
 1. [[aga-2021-malignant-alimentary-tract-obstruction|AGA 2021 Clinical Practice Update: Optimal Management of the Malignant Alimentary Tract Obstruction]]
 2. [[kanaka-2022-colonic-stent-bts-right-sided|Kanaka et al. 2022: Colonic stent as a bridge to surgery versus emergency resection for right-sided malignant large bowel obstruction — a meta-analysis]]
 3. [[asge-2026-colonic-strictures|American Society for Gastrointestinal Endoscopy Guideline on Endoscopic Management of Benign and Malignant Colonic Strictures]]
+4. [[esge-2020-colonic-sems|Self-expandable metal stents for obstructing colonic and extracolonic cancer: ESGE Guideline – Update 2020]]
