@@ -6,6 +6,23 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-11-29] update | Card pass — dedup, new cards, card quality review (budget $10)
+
+**Dedup:** `anki-dupes.mjs` listed 7 candidate pairs (ascites ×2, exocrine pancreatic insufficiency, PSC vs liver-disease-in-pregnancy imaging, chronic pancreatitis vs bloating SIBO symptom, HELLP vs preeclampsia, perianal Crohn's antibiotic vs infliximab) — all judged **distinct** (different population, stratum or decision) and marked in the ledger.
+
+**New / re-carded pages (verified only):**
+- [[infections-in-ibd]] — resumed unfinished file (no `page_updated`): 5 → 18 notes (LTBI screening/timing/test/rescreen, viral serologies, endemic-area tests, Strongyloides, CMV, HIV, HCV, zoster, bacterial withholding, travel, steroid threshold); EBV anchor fixed; invented `GI::Organs::SmallBowel` tag replaced with existing `GI::Organs::Colon::Crohns`; LTBI-by-class Back Extra table.
+- [[alcohol-associated-liver-disease]] (stale) — 12 → 13 notes; anchors fixed; PEth window cloze dropped (sources disagree), relapse-score NPV/PPV note rewritten (numbers no longer on page), acamprosate renal cutoff, post-LT PEth schedule; new transplant-referral note; ACG Table 4 biomarker table.
+- [[seronegative-villous-atrophy]] (stale) — 12 → 11: AGA 2021 bread gluten challenge retired (superseded by ACG 2022; home is celiac-disease); budesonide and red-flag notes realigned.
+- [[bowel-preparation]] (stale) — 24 → 22: magnesium/CKD cloze folded into [b4c1c8]; GLP-1 "no prep change" retired (not on page); Back Extras stripped of numbers not on the page.
+- Nothing else eligible (peginterferon-alfa-2a, li-rads-treatment-response: standing skips).
+
+**Card quality review (notes before → after):** infections-in-ibd 18 → 18; [[acute-diarrhea]] 21 → 19 (TD prophylaxis merged; hand-hygiene cut; adult probiotic cloze removed — ACG 2016 stance contradicted by newer IDSA 2017; TD regimen table added); [[aki-in-cirrhosis]] 19 → 19 (3 over-length bullets fixed); [[chronic-idiopathic-constipation]] 17 → 18 (DD-context fronts; ESGE cecostomy note); [[chronic-constipation]] 13 → 13; [[hepatic-hydrothorax]] 17 → 18 (MELD-exception note); [[interventional-eus-vascular]] 17 → 17 (protocol table re-copied from page); [[gastric-polyps]] 16 → 17 (BPA 13 incomplete-resection note); [[endoscopic-management-of-perforation]] 16 → 17 (cecum TTSC-only note); [[hepatitis-d]] 16 → 16 (no change needed); [[liver-stiffness-measurement]] 16 → 16; [[nutrition-in-hospitalized-patients]] 20 → 20 (3 dead anchors, long bullet); [[small-intestinal-bacterial-overgrowth]] 14 → 14; [[endoscope-reprocessing]] 13 → 13 (Spaulding cells re-copied); [[rectal-prolapse]] 14 → 14 (no change needed); [[upper-endoscopy]] 13 → 13 (one Back Extra claim not on the page replaced).
+
+**Hygiene:** dead `{at:}` anchors fixed on [[abnormal-liver-chemistries]] (5) and [[probiotics]] (2); over-length bullet on [[alpha-1-antitrypsin-deficiency-liver-disease]]. Build: 5024 notes; only remaining problems are 56 "cards stale" lines (known backlog).
+
+---
+
 ## [2026-11-29] lint | Quality review — release sweep (budget $40)
 
 **Result:** 4 pages reviewed + verified (infections-in-ibd, seronegative-villous-atrophy, bowel-preparation, alcohol-associated-liver-disease); 12 source pages verified (one rebuilt). Queue after: 293/380 reviewed, 150/380 verified; source pages 306/496 verified.
