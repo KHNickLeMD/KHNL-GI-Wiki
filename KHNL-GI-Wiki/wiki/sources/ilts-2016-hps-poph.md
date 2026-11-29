@@ -3,9 +3,10 @@ title: "International Liver Transplant Society Practice Guidelines: Diagnosis an
 category: source
 tags: [hepatopulmonary-syndrome, portopulmonary-hypertension, liver-transplant, portal-hypertension, pulmonary, cirrhosis, ilts]
 created: 2026-11-04
-updated: 2026-11-04
+updated: 2026-11-29
 sources: []
 raw: "GI Guidelines/Other/ILTS 2016 Hepatopulmonary Syndrome and Portopulmonary Hypertension (Krowka).pdf"
+verified: 2026-11-29
 ---
 
 ## Bibliographic Info
@@ -39,7 +40,7 @@ The document uses its own two-axis scheme, reproduced here with the document's o
 | Quality | **Level B** | Data derived from a single randomized trial or nonrandomized studies |
 | Quality | **Level C** | Only consensus opinion of experts, case studies, or standard-of-care |
 
-The recommendations are numbered by the document itself, 1–63. **Its numbering is defective in one place:** under Part IV *Intraoperative Issues* (HPS) the two statements are printed as **34** and **37**, skipping 35 and leaving two separate recommendations numbered 37 (the other opens the Posttransplant/ICU block, which runs 36–40). The numbers below are the document's, unaltered.
+The recommendations are numbered by the document itself, 1–63. **Its numbering is defective in one place:** under Part IV *Intraoperative Issues* (HPS) the two statements are printed as **34** and **37**, skipping 35 and leaving two separate recommendations numbered 37 (the other is the second item of the Posttransplant/ICU block, which runs 36–40). The numbers below are the document's, unaltered.
 
 ## Key Findings / Claims
 
@@ -106,7 +107,7 @@ AaO₂ is defined in the table's footnote as PAlveolarO₂ − PArterialO₂ = [
 13. Aside from supplemental oxygen (rest, exercise and sleep), **no medical therapy is definitively established or FDA approved for HPS**. **(2B)**
 14. Portal decompression with transjugular intrahepatic portosystemic shunt (TIPS) is of **uncertain** benefit in HPS in adults. **(2C)**
 15. Rarely, coil embolization may improve oxygenation in selected HPS patients. **(2C)**
-16. Correction of congenital portosystemic shunts in children appears beneficial. **(2C)**
+16. Correction of congenital portosystemic shunts in children appears beneficial. **(2B)**
 17. Sequential pulse oximetry is advised for oxygenation monitoring. **(1C)**
 
 ### Part III — Portopulmonary hypertension
@@ -191,7 +192,7 @@ AaO₂ is defined in the table's footnote as PAlveolarO₂ − PArterialO₂ = [
 
 ### Part V — Suggestions for future clinical research (not graded)
 
-Three ungraded research priorities: update the MELD exception criteria for both disorders (HPS indexed by duration and degree of hypoxemia; POPH by calculated MELD, PVR and RV function); formalize HPS/POPH phenotyping and multicentre data collection, including a registry, biologic samples, and study of a lower PVR cutoff for the POPH definition; and initiate prospective multicentre drug studies (angiogenesis inhibitors in HPS; endothelin receptor antagonists, growth factor inhibitors, estrogen blockers and prostacyclin receptor agents in POPH).
+Three ungraded research priorities: update the MELD exception criteria for both disorders (HPS indexed by duration and degree of hypoxemia; POPH by calculated MELD, PVR and RV function); formalize HPS/POPH phenotyping and multicentre data collection, including a registry, biologic samples, and study of a lower PVR cutoff for the POPH definition, and prognostic risk scores for HPS and POPH (hepatic dysfunction severity, coexistent lung conditions, oxygenation, hemodynamics); and initiate prospective multicentre drug studies (angiogenesis inhibitors in HPS; endothelin receptor antagonists, growth factor inhibitors, estrogen blockers and prostacyclin receptor agents in POPH).
 
 ## Supporting commentary (condensed)
 
@@ -207,8 +208,8 @@ Three ungraded research priorities: update the MELD exception criteria for both 
 - **POPH drug classes** named by the document: **prostacyclin analogues** (intravenous epoprostenol, intravenous/subcutaneous treprostinil, inhaled iloprost), **phosphodiesterase type 5 inhibitors** (sildenafil — esophageal variceal hemorrhage has been reported with its use), and **endothelin receptor antagonists** (bosentan; the selective agent ambrisentan; macitentan under trial). The FDA label recommends **avoiding any endothelin receptor antagonist in moderate to severe liver dysfunction or elevated transaminases**.
 - **Why calcium channel blockers are avoided** — potential to increase fluid retention, reduce RV function, and increase portal pressures.
 - **Why beta-blockers are minimized** — in patients with more advanced POPH (mean PAP ≥35–40 mm Hg), withdrawal of beta-blocker therapy may increase CO (via release of chronotropic response) and exercise capacity; the risk–benefit must be weighed against variceal bleeding risk, with band ligation as the alternative.
-- **TIPS in POPH** — typical postprocedure changes are increased RV filling pressures and increased CO, usually well tolerated at significant elevations in PVR and RV volume or pressure overload. Congestive heart failure and severe pulmonary hypertension (mPAP ≥45 mm Hg) are absolute contraindications to TIPS; moderate POPH (35 ≤ mPAP < 45 mm Hg) is a relative contraindication.
-- **UNOS HPS exception policy** — since December 2010, standard MELD (22 points) / PELD (28 points) exception for HPS if PaO₂ is **<60 mm Hg** and no other clinically significant pulmonary condition exists, increased every 3 months if the repeat PaO₂ remains below 60 mm Hg breathing room air in the sitting position. UNOS analysis of HPS exception patients documented a waitlist mortality of **8%**, significantly worse if pre-LT PaO₂ was **<44 mm Hg**.
+- **TIPS in POPH** — typical postprocedure changes are increased RV filling pressures and increased CO, which **may be poorly tolerated** with significant elevations in PVR and RV volume or pressure overload. Congestive heart failure and severe pulmonary hypertension (mPAP ≥45 mm Hg) are absolute contraindications to TIPS; moderate POPH (35 ≤ mPAP < 45 mm Hg) is a relative contraindication.
+- **UNOS HPS exception policy** — since December 2010, standard MELD (22 points) / PELD (28 points) exception for HPS if PaO₂ is **<60 mm Hg** and no other clinically significant pulmonary condition exists, increased every 3 months if the repeat PaO₂ remains below 60 mm Hg breathing room air in the sitting position. UNOS analysis of HPS exception patients documented a waitlist mortality of **8%** and significantly worse **post-LT survival** if pre-LT PaO₂ was **<44 mm Hg**.
 - **UNOS POPH exception policy** — since December 2010, standard MELD (22) / PELD (28) exception for POPH patients with **mPAP >25 mm Hg and PVR >240 dynes/s per cm⁻⁵** who attain, with PA-targeted therapy, **improved mPAP <35 mm Hg and PVR <400 dynes/s per cm⁻⁵** from at least moderate baseline severity (mPAP >35 mm Hg). Waitlist mortality in POPH exceptions granted 2006–2014 (n = 190) was **7.0%**.
 - **Transpulmonary gradient** — baseline (pretreatment) mPAP − PAWP should be determined to classify the effect of an increased PAWP from volume overload; **transpulmonary gradient <12 mm Hg** suggests pulmonary venous hypertension rather than true POPH and does not warrant MELD/PELD exception.
 - **Post-LT POPH outcomes** — single-institution experience reports **29% to 64%** of moderate-to-severe POPH patients dismissed post-LT were able to discontinue PA-targeted therapy. Weaning is monitored by serial TDE, usually every 4 to 6 months.

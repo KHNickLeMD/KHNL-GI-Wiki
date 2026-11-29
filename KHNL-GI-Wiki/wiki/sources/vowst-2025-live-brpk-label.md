@@ -3,9 +3,10 @@ title: "VOWST (Fecal Microbiota Spores, Live — brpk) Capsules — FDA Prescrib
 category: source
 tags: [fmt, live-biotherapeutic, cdiff, recurrent-cdi, dosing, administration, drug-label, fda]
 created: 2026-10-31
-updated: 2026-10-31
+updated: 2026-11-29
 sources: []
 raw: "Drug Labels/Vowst Label.pdf"
+verified: 2026-11-29
 ---
 
 ## Bibliographic Info
@@ -23,7 +24,7 @@ The FDA prescribing information for **fecal microbiota spores, live-brpk (VOS)**
 
 The **indication is narrow and the limitation is explicit** — prevention of *recurrence* in individuals **18 years and older following antibacterial treatment for recurrent CDI** — and the label states in its own Limitation of Use that VOS **is not indicated for treatment of CDI**. The regimen the wiki already carried second-hand from [[aga-2026-cdiff-ibd]] is confirmed verbatim: **4 capsules once daily for 3 consecutive days**, each dose **on an empty stomach before the first meal of the day**.
 
-What the label adds is the **preparation sequence**, which no ingested guideline prints in full and which is the part that actually goes wrong at the bedside: finish the antibacterial course **2 to 4 days before** starting VOS; drink **296 mL (10 oz) of magnesium citrate on the day before and at least 8 hours prior to the first dose**; and **eat and drink nothing but small amounts of water for at least 8 hours** before that first dose. The trials substituted **250 mL polyethylene glycol (PEG) electrolyte solution (GoLYTELY, not approved for this use)** in participants with impaired kidney function — the label reports this as a study practice, not as an approved alternative.
+What the label adds is the **preparation sequence**, which no ingested guideline prints in full and which is the part that actually goes wrong at the bedside: finish the antibacterial course **2 to 4 days before** starting VOS; drink **296 mL (10 oz) of magnesium citrate on the day before and at least 8 hours prior to the first dose**; and **eat and drink nothing but small amounts of water for at least 8 hours** before that first dose. The trials substituted **250 mL polyethylene glycol (PEG) electrolyte solution (GoLYTELY, not approved for this use)** in participants with impaired kidney function (Study 1 also allowed it based on medical judgment) — the label reports this as a study practice, not as an approved alternative.
 
 Two differences from the rectal product are practical rather than academic. VOS has **no contraindications at all** (the label's own word is "None"), where the rectal product has one; and VOS is stored at **2 °C to 25 °C** — ordinary refrigerator or room temperature, **just not the freezer** — against the rectal product's −60 °C to −90 °C ultracold chain. Its one drug interaction is the obvious one: the capsules contain live bacterial spores, so **antibacterials must not be given concurrently**.
 
@@ -84,7 +85,7 @@ The efficacy section is the label's rendering of the trial the wiki already hold
 - **Pregnancy:** **no data** on use in pregnant individuals; **no animal developmental toxicity studies** conducted. Background US population risk of major birth defects 2–4% and miscarriage 15–20%.
 - **Lactation:** not known whether excreted in human milk; no data on the breastfed infant or on milk production.
 - **Pediatric:** safety and effectiveness **not established under 18 years**.
-- **Geriatric:** 52.4% of recipients were ≥65 y (n=183) and 28.1% ≥75 y (n=98); data are **not sufficient to determine whether they respond differently**. No separate dose.
+- **Geriatric:** 52.4% of recipients were ≥65 y (n=183) and 28.1% ≥75 y (n=98); data are **not sufficient to determine whether they respond differently**.
 
 **Composition and mechanism**
 
@@ -98,7 +99,7 @@ The efficacy section is the label's rendering of the trial the wiki already hold
 
 - **Entry required ≥3 total CDI episodes within 12 months.** The entry episode was defined as **diarrhea (≥3 unformed stools per day for at least 2 consecutive days) plus a positive *C. difficile* stool toxin assay**.
 - Participants had to have **symptom resolution — <3 unformed stools in 24 hours for ≥2 consecutive days** — following **10 to 21 days of standard-of-care vancomycin or fidaxomicin**. Stratified by antibacterial received and by age (<65 vs ≥65 y).
-- Prep as above (296 mL magnesium citrate, or 250 mL PEG if renally impaired); **fast ≥8 h before the first dose and continue fasting 1 h after it**; **Days 2 and 3 taken in the morning before breakfast**.
+- Prep as above (296 mL magnesium citrate, or, in Study 1, 250 mL PEG based on medical judgment or for impaired kidney function with inability to take magnesium citrate); **fast ≥8 h before the first dose and continue fasting 1 h after it**; **Days 2 and 3 taken in the morning before breakfast**.
 - Intent-to-treat population **182 randomized — 89 VOS, 93 placebo**. Mean age **65.5 y** (18–100), 93.4% white, 59.9% female, **73.1% had received vancomycin**.
 - **Primary endpoint:** CDI recurrence through 8 weeks after completing treatment — **≥3 unformed stools per day for 2 consecutive days** with continued diarrhea until antibacterial treatment was started, **plus** a positive toxin assay, **plus** investigator assessment that the clinical condition warranted antibacterial treatment.
 
@@ -129,4 +130,4 @@ The efficacy section is the label's rendering of the trial the wiki already hold
 - **Per-capsule versus per-dose CFU.** The label gives **1×10⁶ to 3×10⁷ CFU per capsule**, and a dose is 4 capsules. [[fmt]] carries "dose ≈3 × 10⁷ spore CFU" from [[feuerstadt-2022-ser109-cdiff]]. The two are stated on different denominators and the label does not print a per-dose total, so neither figure is restated as the other; the page now cites the label's per-capsule range and attributes the paper's figure to the paper.
 - **The magnesium citrate prep has a renal caveat the guidelines do not carry.** The label prescribes 296 mL magnesium citrate but notes the trials substituted **250 mL PEG electrolyte solution in impaired kidney function**, explicitly **not approved for this use**. No ingested guideline addresses what to do when magnesium citrate is unsafe, so the page reports the study practice as a study practice.
 - **Durability is reported, not claimed.** Recurrence separation narrows across follow-up (relative risk 0.32 → 0.40 → 0.46 at 8, 12 and 24 weeks) and the label offers no interpretation. This is a different pattern from [[rebyota-2022-live-jslm-label]], whose 8-week advantage lost significance by 6 months; the two products were never compared head to head and neither result licenses a claim about the other.
-- **Mechanism of action is unestablished by the label's own statement**, and no nonclinical toxicology was conducted. Any mechanistic account on a wiki page must come from elsewhere and be attributed there.
+- **Mechanism of action is unestablished by the label's own statement**, and it has not been evaluated for carcinogenicity, genotoxicity, mutagenicity or fertility impairment, nor in developmental toxicity studies. Any mechanistic account on a wiki page must come from elsewhere and be attributed there.

@@ -3,9 +3,10 @@ title: "AGA Clinical Practice Update: Medical Management of Severe Alcoholic Hep
 category: source
 tags: [ald, alcoholic-hepatitis, alcohol-associated-hepatitis, corticosteroids, methylprednisolone, prednisolone, pentoxifylline, mdf, meld, abic, gahs, lille-score, sirs, multiorgan-failure, aki, nutrition, liver-transplant, hpb]
 created: 2026-09-12
-updated: 2026-09-12
+updated: 2026-11-29
 sources: []
 raw: "GI Guidelines/AGA/AGA 2017 CPU Severe Acute Alcoholic Hepatitis.pdf"
+verified: 2026-11-29
 ---
 
 ## Bibliographic Info
@@ -25,7 +26,7 @@ This American Gastroenterological Association (AGA) Clinical Practice Update (CP
 
 The framing is that AH is an *inflammatory* decompensation of [[alcohol-associated-liver-disease|alcohol-associated liver disease (ALD)]] presenting with rapid-onset [[jaundice]], malaise, anorexia, tender hepatomegaly and features of systemic inflammatory response syndrome (SIRS). SIRS on admission predicts multi-organ failure (MOF), and MOF — usually driven by infection developing *after* the AH diagnosis — is what kills these patients. [[aki-in-cirrhosis|Acute kidney injury (AKI)]] is the early manifestation of MOF, which is why the update devotes separate advice to culturing everyone with jaundice, avoiding iodinated contrast, and using diuretics and other nephrotoxins sparingly.
 
-On therapy the update is deliberately modest. Glucocorticoids (methylprednisolone 32 mg daily, equivalent to prednisolone 40 mg) are offered for Maddrey Discriminant Function (MDF) >32 or Model for End-Stage Liver Disease (MELD) >20 without contraindication, with the explicit caveats that survival benefit does not extend beyond 28 days and that the benefit within 28 days is *modest*. Pentoxifylline (PTX) 400 mg three times daily is positioned only as an option when glucocorticoids are contraindicated, with "conflicting" efficacy data — a stance that has since been superseded (see *Contradictions*). Severe AH with MELD >26 plus good insight and social support should be referred for liver transplant evaluation. Nutrition is treated as a primary therapy, not an adjunct.
+On therapy the update is deliberately modest. Glucocorticoids (methylprednisolone 32 mg daily, equivalent to prednisolone 40 mg) are offered for Maddrey Discriminant Function (MDF) >32 or Model for End-Stage Liver Disease (MELD) >20 without contraindication, with the explicit caveats that survival benefit does not extend beyond 28 days and that the benefit within 28 days is *modest*. Pentoxifylline (PTX) 400 mg three times daily is positioned only as an option when glucocorticoids are contraindicated, with "conflicting" efficacy data — a stance that has since been superseded (see *Contradictions*). Severe AH with MELD >26 plus good insight and social support should be referred for liver transplant evaluation. Nutrition gets its own BPA (BPA 5); one cited study found enteral nutrition comparable with glucocorticoids for 28-day mortality.
 
 The concluding section is unusually candid that current anti-inflammatory therapy is "clearly suboptimal" — 1-year mortality was 56% in STOPAH, and 4-year mortality in the Veterans Affairs (VA) Cooperative Study for AH superimposed on cirrhosis was 65%, worse than many cancers.
 
@@ -122,7 +123,7 @@ The concluding section is unusually candid that current anti-inflammatory therap
 
 **Infection, AKI, and MOF**
 
-- Infection can be **both a precipitating event and a consequence** of a poor outcome in AH. Glucocorticoids may improve short-term survival but the increased risk of infection leads to **no change in survival at 90 days and 1 year**.
+- Infection can be **both a precipitating event and a factor leading to** a poor outcome in AH. Glucocorticoids may improve short-term survival but the increased risk of infection leads to **no change in survival at 90 days and 1 year**.
 - Infections often precede development of AKI and MOF, which carries a high mortality rate.
 - **A high index of suspicion is required** to identify bacterial and fungal infections in AH: **fever may not always be present, and an elevated white blood cell count is an unreliable indicator of infection.**
 - AKI develops from infection, hemodynamic change (particularly intravascular volume depletion), and nephrotoxic drugs. **Iodinated contrast dye** is a risk factor for AKI in patients with diabetes mellitus, heart failure and other conditions, and is likely to cause similar problems in patients with cirrhosis.
@@ -154,7 +155,7 @@ The concluding section is unusually candid that current anti-inflammatory therap
 
 ## Relevance to Wiki
 
-- **[[alcohol-associated-hepatitis]]** — primary target. The AGA 2017 CPU supplies the AH-specific content that the tier-1 ALD guidelines cover more thinly: SIRS-on-admission → MOF → death as the organizing pathophysiology; the mandatory blood/urine/ascites culture regardless of fever; fever and white blood cell (WBC) count as unreliable infection markers; iodinated contrast and diuretics as AKI risks; the 1–1.5 g/kg protein and 30–40 kcal/kg nutritional prescription; explicit management advice for **mild-to-moderate** AH (MELD <20 and MDF <32 → abstinence counseling, high-protein diet with B vitamins and folic acid); and the MELD >26 transplant-referral threshold.
+- **[[alcohol-associated-hepatitis]]** — primary target. The AGA 2017 CPU supplies the AH-specific content that the tier-1 ALD guidelines cover more thinly: SIRS-on-admission → MOF → death as the organizing pathophysiology; blood/urine/ascites cultures (if ascites present) regardless of fever; fever and white blood cell (WBC) count as unreliable infection markers; iodinated contrast and diuretics as AKI risks; the 1–1.5 g/kg protein and 30–40 kcal/kg nutritional prescription; explicit management advice for **mild-to-moderate** AH (MELD <20 and MDF <32 → abstinence counseling, high-protein diet with B vitamins and folic acid); and the MELD >26 transplant-referral threshold.
 - **[[alcohol-associated-liver-disease]]** — corroborating detail only; the severity-score comparison, alcohol use disorder (AUD) pharmacotherapy, and fibrosis staging on that page come from newer tier-1 sources and are not changed by this update.
 - **[[nutrition-in-liver-disease]]** — the <21.5 kcal/kg/day mortality signal and the "normal-to-high protein does not precipitate encephalopathy" point.
 - **[[aki-in-cirrhosis]]** — AKI as the early manifestation of MOF in AH; contrast and diuretic avoidance.
@@ -166,7 +167,7 @@ The concluding section is unusually candid that current anti-inflammatory therap
 
 - **Pentoxifylline — superseded.** BPA 10 offers PTX 400 mg three times daily to patients with a contraindication to glucocorticoids, calling the efficacy data "conflicting." [[aasld-2020-ald]] guidance (*"Pentoxifylline is no longer recommended in the treatment of AH"*) and [[acg-2024-ald]] Rec 18 (*recommend against*, strong/moderate) both abandon it. The newer, higher-priority guidelines govern: **do not use pentoxifylline**.
 - **Steroid agent and dose expressed differently.** BPA 9 specifies **methylprednisolone 32 mg daily**; American Association for the Study of Liver Diseases (AASLD) 2020 and American College of Gastroenterology (ACG) 2024 specify **prednisolone 40 mg/day orally**. The update itself states the two are equivalent (STOPAH used prednisolone 40 mg, described as "equivalent of 32 mg methylprednisolone"), so this is a units difference, not a disagreement. The guideline formulation (prednisolone 40 mg) is the one to prescribe.
-- **Duration of glucocorticoids.** This update calls 28 days "a subject of controversy" and notes no survival benefit beyond 28 days. AASLD 2020 and ACG 2024 both specify a **28-day** course with day-7 Lille reassessment. The newer guidelines resolve the controversy; the day-7 stopping rule is the operative one.
+- **Duration of glucocorticoids.** This update calls the appropriate duration "a subject of controversy" and notes no survival benefit beyond 28 days. AASLD 2020 and ACG 2024 both specify a **28-day** course with day-7 Lille reassessment. The newer guidelines resolve the controversy; the day-7 stopping rule is the operative one.
 - **MELD >20 for steroids.** BPA 9 gives *either* MDF >32 *or* MELD >20 as the treatment threshold, as does AASLD 2020. [[acg-2024-ald]] makes **MELD >20** the primary criterion and demotes MDF after the STOPAH post-hoc analysis found MDF inferior (ROC 0.67 vs 0.704–0.726 for MELD/GAHS/ABIC).
 - **AH diagnostic criteria are stated two ways inside this one document.** The narrative cites the NIAAA consensus statement — jaundice within **60 days**, **>50 g/day** for ≥6 months — while Table 2 states jaundice within **8 weeks** of the last drinking period and **>40 g/day** for >6 months. AASLD 2020's consensus criteria (jaundice within prior 8 weeks; >40 g/day female or >60 g/day male for ≥6 months with <60 days abstinence) are the newer and operative version.
 - **Lille cut-point not printed.** The update instructs stopping glucocorticoids in patients who "fail to improve on the basis of Lille criteria" without stating the number. The **Lille >0.45 = non-response** threshold comes from [[aasld-2020-ald]] and [[acg-2024-ald]].

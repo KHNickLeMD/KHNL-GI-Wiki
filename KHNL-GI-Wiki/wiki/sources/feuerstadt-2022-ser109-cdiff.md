@@ -3,9 +3,10 @@ title: "SER-109, an Oral Microbiome Therapy for Recurrent Clostridioides diffici
 category: source
 tags: [cdiff, clostridioides-difficile, microbiome, ser-109, firmicutes-spores, live-biotherapeutic, rct]
 created: 2026-07-01
-updated: 2026-10-30
+updated: 2026-11-29
 sources: [feuerstadt-2022-ser109-cdiff]
 raw: "GI RCTs/Oral Microbiome Therapy for C Diff RCT.pdf"
+verified: 2026-11-29
 ---
 
 ## Bibliographic Info
@@ -31,7 +32,7 @@ Rationale: antibiotics kill toxin-producing vegetative bacteria but not spores a
 - **Regimen:** SER-109 ≈ **3 × 10⁷ spore colony-forming units** — 4 oral capsules once daily for **3 consecutive days**, given after the antibiotic course is complete.
 - **Bowel preparation:** 10 ounces of magnesium citrate the night before dosing, to limit inactivation of the dose species by residual vancomycin/fidaxomicin (both can persist 5–7 days after discontinuation).
 - Randomization 1:1, stratified by age (<65 vs ≥65 y) and antibiotic received for the qualifying episode.
-- **Recurrence** = onset of ≥3 unformed stools/day over 2 consecutive days, a positive stool toxin assay, and investigator assessment that treatment was warranted.
+- **Recurrence** = onset of ≥3 unformed stools/day over 2 consecutive days, a positive stool toxin assay, investigator assessment that treatment was warranted, and persistence of diarrhea until antibiotic treatment was initiated.
 
 ### Efficacy and safety
 
@@ -50,7 +51,7 @@ Rationale: antibiotics kill toxin-producing vegetative bacteria but not spores a
 ## Contradictions / Open Questions
 
 - Complements [[aga-2024-fmt]] — no conflict. The guideline, not this trial, is what the wiki follows for *when* to use a fecal microbiota–based therapy; this trial supplies the regimen and the effect size.
-- Patients had to have symptom resolution on antibiotics before dosing, so efficacy as **primary** (non-recurrent) CDI therapy is not addressed; neither is use in immunocompromised patients, who [[aga-2024-fmt]] handles separately.
+- Patients had to have symptom resolution on antibiotics before dosing, so efficacy as **primary** (non-recurrent) CDI therapy is not addressed. The paper does not discuss immunocompromised patients; [[aga-2024-fmt]] handles them separately.
 - The trial excluded anyone on prolonged vancomycin, which the authors note was deliberate — to avoid artificially inflating apparent efficacy.
 - Low representation of Black and Hispanic patients; no stool specimen before the antibiotic course, so the effect on the pre-antibiotic microbiome is unknown.
 - The 8-week endpoint matters: a shorter follow-up window would have missed 15% of recurrences.

@@ -3,9 +3,10 @@ title: "Bologna Guidelines for Diagnosis and Management of Adhesive Small Bowel 
 category: source
 tags: [small-bowel-obstruction, adhesions, wses, emergency-surgery, adhesiolysis, laparoscopy, water-soluble-contrast]
 created: 2026-11-15
-updated: 2026-11-16
+updated: 2026-11-29
 sources: []
 raw: "GI Guidelines/Other/WSES 2017 Bologna Guidelines Adhesive Small Bowel Obstruction (Ten Broek).pdf"
+verified: 2026-11-29
 ---
 
 ## Bibliographic Info
@@ -22,7 +23,7 @@ raw: "GI Guidelines/Other/WSES 2017 Bologna Guidelines Adhesive Small Bowel Obst
 
 Society guideline from the World Society of Emergency Surgery (WSES) ASBO working group, updating the Bologna guidelines on adhesive small bowel obstruction (ASBO). Scope is **acute** bowel obstruction only; management of chronic adhesion-related abdominal pain is explicitly out of scope. Two sections are new in this update: **prevention of ASBO** and **special patient groups** (young, elderly, pregnant).
 
-Core position: adhesions are the single most common cause of small bowel obstruction (60% of cases), and most episodes resolve without an operation. A **trial of non-operative management is the default** unless peritonitis, strangulation or bowel ischemia is present. Diagnostic work-up centres on **CT with oral water-soluble contrast**, with a **follow-up plain abdominal X-ray at 24 h** — contrast reaching the colon indicates resolution; failure of contrast to reach the colon is highly indicative that non-operative management will fail. Plain X-rays alone are not recommended.
+Core position: adhesions are the single most common cause of small bowel obstruction (60% of cases), and most episodes resolve without an operation. A **trial of non-operative management is the default** unless peritonitis, strangulation or bowel ischemia is present. Diagnostic work-up centres on **CT with oral water-soluble contrast**, with a **follow-up plain abdominal X-ray at 24 h** — contrast reaching the colon indicates resolution; failure of contrast to reach the colon is highly indicative that non-operative management will fail. Plain X-rays have only limited value and are not recommended.
 
 The guideline also quantifies prevention: minimally invasive technique and adhesion barriers reduce adhesion formation, with hyaluronate carboxymethylcellulose the only barrier carrying a **strong recommendation** (Level IA) for reducing reoperations for ASBO. Icodextrin 4% is the barrier with trial evidence specifically for **secondary** prevention (applied at surgery for ASBO).
 
@@ -105,9 +106,11 @@ Recommendations were graded strong when evidence (level A or B) showed benefits 
 - Long tubes: an older trial found no difference in failure rates vs naso-gastric tubes; a newer randomized trial of 186 patients comparing a trilumen long tube with a naso-gastric tube found failure in 10.4% vs 53.3% — interpret with care, as the naso-gastric failure rate is far higher than other literature, and trilumen tubes need endoscopic placement.
 - Duration: evidence for optimal duration is absent; most authors and the panel consider **72 h safe and appropriate**. Delays in surgery increase morbidity and mortality in retrospective series. Continuing beyond 72 h with persistent high tube output but no other deterioration remains debated.
 - Algorithm (Fig. 2) criteria for **failure of non-operative treatment**: persistent obstruction >72 hours; drainage volume >500 ml on the 3rd day; peritonitis or ischemia — exacerbation of pain, CRP >75 mg/l, white blood cell count 10,000/mm³, free intraperitoneal fluid >500 ml.
+- Recurrence is slightly lower after operative treatment, but this is **not a reason to opt for a primary surgical approach** — morbidity of emergency surgical exploration is high.
 - Common medical complications: dehydration with kidney injury, electrolyte disturbance, malnutrition, aspiration.
 - Operative: open exploration is the historical standard. Laparoscopic adhesiolysis in a meta-analysis of 14 non-randomized studies reduced morbidity, in-hospital mortality and surgical infections, but with strong selection bias toward less severe cases. Bowel injury reported in **6.3–26.9%** of laparoscopic adhesiolysis for ASBO; in a population-based study bowel resection was more frequent laparoscopically (**53.5% vs 43.4%** open). Laparoscopy in an abdomen with very distended loops and multiple complex adhesions may increase enterotomy and delayed-perforation risk, and is more difficult after radiotherapy.
 - Predictors of successful laparoscopic treatment (Farinella): **≤2 laparotomies in history**, appendectomy as the prior operation, no previous median laparotomy incision, and a single adhesive band. Fig. 2 adds **sufficient experience** of the surgeon to the selection criteria.
+- Conclusions: laparoscopy might be beneficial for simple cases, but with a **considerable risk of conversion** to open laparotomy; care needed to avoid bowel injury.
 - In a surgeon questionnaire, 60% had performed laparoscopic adhesiolysis for ASBO, but half of those in <15% of cases.
 
 **Prevention**
@@ -135,10 +138,10 @@ Recommendations were graded strong when evidence (level A or B) showed benefits 
 
 - Creates [[small-bowel-obstruction]] — the first page on this entity: assessment, strangulation criteria, the water-soluble contrast protocol, the 72-h non-operative window, laparoscopy selection criteria, adhesion prevention.
 - Supplies the differential of non-adhesive small bowel obstruction (incarcerated hernia, obstructive benign and malignant lesions, bezoar, inflammatory bowel disease, volvulus), connecting to [[crohns-disease]], [[colorectal-cancer]] and [[acute-mesenteric-ischemia]].
-- Distinguishes small bowel obstruction from [[acute-colonic-pseudo-obstruction]] and from [[gastric-outlet-obstruction]] as separate obstruction syndromes.
 
 ## Contradictions / Open Questions
 
+- **Minimum labs — internal inconsistency.** The body text lists CRP among the minimum labs; the Table 5 Level IID statement lists "at least blood count, lactate, electrolytes, and BUN/Creat" (no CRP).
 - **No contradiction with existing wiki content identified.** No other ingested source covers adhesive small bowel obstruction, so none of this competes with a higher-priority or newer claim.
 - **The guideline gives no contrast agent, dose or volume** for the water-soluble contrast study — only the timing of the follow-up film and what counts as a positive.
 - **Follow-up film timing differs within the document:** the recommendation table and body text say the follow-up abdominal X-ray is made **after 24 h**, while the algorithm (Fig. 2) asks whether contrast is in the colon **after 24–36 hours**.

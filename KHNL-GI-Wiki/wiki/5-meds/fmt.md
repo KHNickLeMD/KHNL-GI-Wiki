@@ -143,7 +143,7 @@ The stratum decides Rec 2, so the criteria are the decision. **Severely immunoco
 - **When:** generally **within 2–5 days** of initiating CDI treatment, with multidisciplinary care (critical care, surgery, gastroenterology, infectious diseases).
 - **First dose via colonoscopy or flexible sigmoidoscopy** — confirms the diagnosis and lets you grade severity. Insufficient evidence for enema or capsule. **Nasoenteric tube is discouraged** (fecal aspiration risk).
 - If a **bowel purge is not feasible or safe**, perform FMT **without** [[bowel-preparation|bowel preparation]].
-- Most patients need **2–3 administrations** of liquid product via lower endoscopy to clear the acute infection; repeat interval and the pseudomembrane-driven sequential protocol are on [[clostridioides-difficile]].
+- Most patients need **2–3 administrations** of liquid product via lower endoscopy to clear the acute infection (the CPU's Figure 2C says **2–4**); repeat interval and the pseudomembrane-driven sequential protocol are on [[clostridioides-difficile]].
 - **Stop other nonessential antibiotics** where possible. Oral vancomycin may be **held on the day of FMT** but is otherwise continued, and anti-CDI antibiotics are usually resumed or continued around dosing.
 - **Follow-up:** stool output, white blood cell count (WBC), and C-reactive protein (CRP).
 - **At discharge:** after colitis resolves, continue **suppressive vancomycin** and perform a **final fecal microbiota–based therapy as an outpatient** to prevent recurrence — that dose may be given by colonoscopy, capsule, or enema.

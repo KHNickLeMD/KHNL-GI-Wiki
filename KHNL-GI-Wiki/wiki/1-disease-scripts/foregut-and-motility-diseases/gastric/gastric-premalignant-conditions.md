@@ -3,13 +3,17 @@ title: "Gastric Premalignant Conditions"
 category: disease-script
 tags: [gpmc, gim, atrophic-gastritis, dysplasia, gastric-cancer, correa-cascade, h-pylori, esd, surveillance, autoimmune-gastritis]
 created: 2026-05-07
-updated: 2026-11-12
+updated: 2026-11-29
 sources: [acg-2025-gastric-premalignant, aga-2026-gastric-polyps]
+quality_reviewed: 2026-11-29
+verified: 2026-11-29
 ---
 
-Histopathologic stages along the Correa cascade that precede [[gastric-adenocarcinoma|gastric adenocarcinoma]]: [[atrophic-gastritis|atrophic gastritis (AG)]] → [[gastric-intestinal-metaplasia|gastric intestinal metaplasia (GIM)]] → dysplasia (low-grade dysplasia [LGD]/high-grade dysplasia [HGD]). [[helicobacter-pylori-infection|H. pylori]] is the dominant risk factor — **attributable risk 75%–89% for *noncardia* gastric adenocarcinoma** (the qualifier matters; the figure is not for cardia gastric cancer [GC]). US 5-year GC survival is **36%**, because only ~15% are diagnosed at the curable early stage; resection of early GC is typically curative (**>95% 5-year overall survival**).
+Gastric premalignant conditions (GPMC) are the histopathologic stages along the Correa cascade that precede [[gastric-adenocarcinoma|gastric adenocarcinoma]]: [[atrophic-gastritis|atrophic gastritis (AG)]] → [[gastric-intestinal-metaplasia|gastric intestinal metaplasia (GIM)]] → dysplasia (low-grade dysplasia [LGD]/high-grade dysplasia [HGD]) ([[acg-2025-gastric-premalignant|American College of Gastroenterology (ACG) 2025]]).
 
-**GC disparity:** Incidence is 2–13× higher in non-White US populations (East Asian, Hispanic, Black, American Indian and Alaska Native [AIAN]) vs non-Hispanic White. Korean Americans have noncardia gastric adenocarcinoma (NCGA) rates comparable to [[colorectal-cancer|colorectal cancer (CRC)]] in the general population (70/100,000 py).
+- [[helicobacter-pylori-infection|H. pylori]] = dominant risk factor — **attributable risk 75%–89% for *noncardia* gastric adenocarcinoma**
+- US 5-year gastric cancer (GC) survival **36%** — only ~15% diagnosed at the curable early stage; resection of early GC is typically curative (**>95% 5-year overall survival**)
+- Disparity: GC incidence 2–13× higher in non-White US populations (East Asian, Hispanic, Black, American Indian and Alaska Native [AIAN]) vs non-Hispanic White; Korean Americans have noncardia gastric adenocarcinoma (NCGA) rates (70.0/100,000 person-years) similar to or higher than [[colorectal-cancer|colorectal cancer (CRC)]] in the general US population
 
 ---
 
@@ -31,7 +35,6 @@ Histopathologic stages along the Correa cascade that precede [[gastric-adenocarc
   - [[#What NOT to Use]]
   - [[#Autoimmune Gastritis (Special Case)]]
   - [[#Gastric Epithelial Polyps]]
-  - [[#Monitoring]]
 - [[#See Also]]
 - [[#Sources]]
 
@@ -41,52 +44,50 @@ Histopathologic stages along the Correa cascade that precede [[gastric-adenocarc
 
 ### Establishing the Diagnosis
 
-- Gastric premalignant condition (GPMC) is a **histopathologic** diagnosis — made on gastric biopsies, not on symptoms, serum tests, or endoscopic appearance alone. There is no clinical presentation specific to AG, GIM, or dysplasia; most are found incidentally at an [[upper-endoscopy|esophagogastroduodenoscopy (EGD)]] done for another indication.
-- **Noninvasive biomarkers (serum pepsinogens, anti-H. pylori immunoglobulin G [IgG]) are recommended *against*** for GPMC screening or surveillance in the US (Very low) — so a normal serum panel does not exclude GPMC and cannot substitute for biopsy.
-- The diagnosis therefore depends entirely on exam quality and sampling: high-quality endoscopy plus the updated Sydney protocol, both under [[#Diagnostics]].
-- The three histopathologic stages each have their own page — [[atrophic-gastritis|AG]], [[gastric-intestinal-metaplasia|GIM]], and dysplasia (indefinite dysplasia [IND]/LGD/HGD, managed under [[#Dysplasia Management]]).
+- GPMC is a **histopathologic** diagnosis — generally asymptomatic; needs high-quality endoscopy with appropriate biopsies. GIM is often found incidentally at an [[upper-endoscopy|esophagogastroduodenoscopy (EGD)]] done for another indication
+- Endoscopy alone cannot reliably separate dysplasia (indefinite for dysplasia [IND], LGD, HGD) from early carcinoma → histologic confirmation needed
+- **Against noninvasive biomarkers** for GPMC/GC screening or surveillance in the US (Recommendation [Rec] 3; Conditional/Very low) — a serum panel cannot substitute for biopsy
+- Diagnosis rests on exam quality and sampling → high-quality endoscopy + updated Sydney protocol ([[#Diagnostics]]); dysplasia → [[#Dysplasia Management]]
 
 ### Severity Assessment — Risk Factors for GPMC/GC
 
-**Patient-level risk factors:**
+**Patient-level risk factors** ([[acg-2025-gastric-premalignant]]):
 
 - H. pylori infection (current or prior)
-- Family history of GC in first-degree relative (2–10× increased risk)
+- Family history of GC in a first-degree relative (2–10× GC risk)
 - Race/ethnicity: East Asian, Latino/a, Black, AIAN
-- Foreign-born, first-generation immigrant from high-GC country (East Asia, Eastern Europe, Central/Andean South America)
+- Foreign-born, first-generation immigrant from a high-GC region (East Asia, Eastern Europe incl. western Russia, Central/Andean South America)
 - Inherited cancer syndromes — e.g. [[hereditary-diffuse-gastric-cancer|hereditary diffuse gastric cancer (HDGC; CDH1)]], [[lynch-syndrome]], [[familial-adenomatous-polyposis|familial adenomatous polyposis (FAP)]], [[peutz-jeghers-syndrome|Peutz–Jeghers]]
-- Tobacco use
-- Male sex
+- Male sex, smoking, dietary factors
 
-**Lesion-level risk factors (after endoscopy)** — with the magnitudes the American College of Gastroenterology (ACG) cites, because these are what set the surveillance interval:
+**Lesion-level risk factors (after biopsy)** — these set the surveillance interval:
 
-- GIM subtype: **incomplete** > complete — **odds ratio (OR) 4.06 (95% confidence interval [CI] 2.79–5.91)** for GC vs no GIM
-- GIM extent: **corpus-extension** (antrum + incisura + corpus) > limited (antrum/incisura only) — **OR 7.39** vs no GIM; antrum-limited GIM was not significant (OR 2.1, 95% CI 0.7–6.6)
-- **GIM/AG severity — the proportion of atrophy or GIM within individual biopsies from each compartment (antrum, incisura, corpus), and it has an operative cutoff.** GIM in **up to one-third** of glands = **mild**; **up to two-thirds** = **moderate**; **greater than two-thirds** = **severe**. (Mild *atrophy* is hard to appreciate histologically; extensive gland loss is readily apparent.) Increased severity raises progression risk **independently of anatomic extent** — so **moderate-to-severe AG/GIM is high-risk and warrants consideration of surveillance even when it is anatomically limited to the antrum**, which is the case a "limited GIM = low risk" reading misses
-- **Focality:** **unifocal** = AG/GIM in **1** biopsy specimen; **multifocal** = AG/GIM in **≥2** biopsy specimens. Unifocal carries lower risk. Both determinations depend on having taken enough biopsies (Sydney protocol)
-- Dysplasia grade: HGD > LGD > IND
+| Factor | Higher risk | Magnitude (ACG 2025 narrative) |
+|---|---|---|
+| GIM subtype | **Incomplete** (or mixed) > complete | Incomplete vs complete: pooled relative risk (RR) **5.16** (95% confidence interval [CI] 3.28–8.12) for GC, **3.72** (1.42–9.72) for dysplasia; complete-only GIM vs no GIM: pooled odds ratio (OR) 1.55 (0.91–2.65), not significantly higher |
+| Anatomic extent | **Corpus extension** (corpus + antrum/incisura) > limited (antrum/incisura only) | vs no GIM: antrum-limited **OR 4.06** (2.79–5.91); corpus-extended **OR 7.39** (4.94–11.06). One Colombian cohort: corpus-extended vs antrum-limited OR 2.1 (0.7–6.6), not significant |
+| Severity (proportion of AG/GIM within each biopsy, per compartment) | Moderate–severe > mild, **independent of extent** | GIM in **up to one-third** of glands = mild; **up to two-thirds** = moderate; **greater than two-thirds** = severe (Figure 5 box: severe = ≥2/3 of gland involvement) |
+| Focality | Multifocal > unifocal | **Unifocal** = AG/GIM in **1** biopsy specimen; **multifocal** = **≥2** specimens |
+| Dysplasia grade | HGD higher risk; IND and LGD lower progression, may regress | — |
+
+> [!pitfall] Antrum-limited is not automatically low-risk
+> Moderate-to-severe AG/GIM, even if anatomically limited to the antrum, is still high-risk — consider surveillance ([[acg-2025-gastric-premalignant]], p. 14). Severity and focality both depend on enough biopsies (Sydney protocol).
 
 ### Classification / Typing — Correa Cascade
 
-```
-Normal mucosa
-  ↓  H. pylori (dominant driver)
-Chronic active gastritis
-  ↓
-Atrophic gastritis (AG)
-  ↓
-Multifocal AG (MAG)
-  ↓
-Gastric intestinal metaplasia (GIM)
-  ↓  complete → incomplete (higher risk)
-Low-grade dysplasia (LGD)
-  ↓
-High-grade dysplasia (HGD)
-  ↓
-Gastric adenocarcinoma
-```
+Normal mucosa → chronic gastritis → AG → multifocal AG → GIM → LGD/HGD → adenocarcinoma ([[acg-2025-gastric-premalignant]]). Endoscopic correlates of each stage:
 
-**Early gastric cancer (EGC):** adenocarcinoma not beyond submucosa (regardless of lymph node status); resection typically curative (>95% 5-year overall survival).
+| Stage | Appearance on high-definition white light endoscopy (HDWLE) / narrow-band imaging (NBI) |
+|---|---|
+| Normal | Round pit patterns in the corpus, elongated pit patterns in the antrum |
+| Atrophic gastritis | Pallor, loss of folds, prominence of submucosal venules, atrophic border |
+| Intestinal metaplasia | Tubulovillous mucosal pattern, elevation with whitish patches, light blue crest |
+| Dysplasia / early adenocarcinoma | Irregular vessel patterns with loss of architecture |
+
+*Endoscopic appearance of each stage of the Correa cascade*
+*Source: redrawn from Figure 2 of ACG 2025 (see the figure in the source for example images)*
+*[[acg-2025-gastric-premalignant|ACG 2025 Gastric Premalignant Conditions Guideline]]*
+*HDWLE = high-definition white light endoscopy · NBI = narrow-band imaging*
 
 ---
 
@@ -96,12 +97,10 @@ Gastric adenocarcinoma
 
 | Condition | Distinguishing features |
 |---|---|
-| [[atrophic-gastritis\|Autoimmune gastritis (AIG)]] | Corpus-predominant atrophy; anti-parietal cell antibodies; B12 deficiency; achlorhydria; elevated gastrin; [[gastroenteropancreatic-neuroendocrine-tumors\|type 1 gastric carcinoid/neuroendocrine tumor]] risk |
-| H. pylori-associated gastritis | Active H. pylori infection; antrum-predominant; resolved with eradication |
-| Reactive (chemical) gastropathy | Nonsteroidal anti-inflammatory drug (NSAID) use, bile reflux; foveolar hyperplasia, no atrophy or GIM |
-| Ménétrier's disease | Giant gastric folds; protein-losing gastropathy; TGF-α excess |
-| [[gastric-malt-lymphoma\|Gastric mucosa-associated lymphoid tissue (MALT) lymphoma]] | H. pylori-driven; monoclonal B-cell proliferation; treat H. pylori first |
-| Early [[gastric-adenocarcinoma\|gastric cancer]] | Flat or slightly raised lesion; requires endoscopic submucosal dissection (ESD)/resection |
+| [[atrophic-gastritis\|Autoimmune gastritis (AIG)]] | **Antral-sparing** (corpus-restricted) atrophy without H. pylori; autoantibodies to parietal cells and intrinsic factor support it (inadequate predictive value alone); hypo-/achlorhydria → gastrin stimulation; pernicious anemia (vitamin B12 deficiency, megaloblastic anemia) is a late complication; risk of [[gastroenteropancreatic-neuroendocrine-tumors\|type 1 gastric neuroendocrine tumor (NET)]] |
+| H. pylori–associated AG | Incisura often the first zone with AG/GIM; border between atrophic and normal mucosa; may stabilize or regress after eradication |
+| Early [[gastric-adenocarcinoma\|gastric cancer]] (EGC) | Adenocarcinoma not past the submucosa (T1a/T1b), irrespective of lymph nodes; endoscopically resembles dysplasia → histology decides |
+| [[gastric-polyps\|Gastric epithelial polyps (GEP)]] | Hyperplastic polyps (particularly large ones) and adenomas are themselves GPMC; fundic gland polyps (FGP) carry no increased GC risk → [[#Gastric Epithelial Polyps]] |
 
 ---
 
@@ -109,49 +108,59 @@ Gastric adenocarcinoma
 
 ### Endoscopic Evaluation (Required)
 
-**High-quality endoscopy — 5 mandatory components:**
+**High-quality gastric exam — 5 components** (Rec 4, Strong/Low; Table 3):
 
-1. HDWLE (high-definition white light endoscopy)
-2. Adequate gastric insufflation (CO₂ preferred) — flatten folds, expose mucosa
-3. Mucosal cleansing — clear debris, mucus, bubbles
-4. Standard photodocumentation of landmarks and abnormalities
-5. Adequate gastric inspection time — the 2–3 min [[upper-endoscopy|upper endoscopy]] is substandard for GPMC evaluation
+1. HDWLE
+2. Adequate insufflation (CO₂ preferably, or air) — flatten folds, expose mucosa
+3. Mucosal cleansing — debris, mucus, bubbles
+4. Standard photodocumentation of landmarks and abnormalities (with visual station mapping)
+5. Adequate gastric inspection time — the 2–3 min [[upper-endoscopy|upper endoscopy]] falls short of the standard of care
 
-**Image-enhanced endoscopy (IEE):** Suggest narrow-band imaging (NBI), blue laser imaging, or equivalent for patients with suspected GPMC, high-risk features, or undergoing surveillance. Near-focus and optical zoom helpful but not mandatory.
+**Image-enhanced endoscopy (IEE):** HDWLE + IEE (NBI, blue laser imaging, etc.) when evaluating GPMC (Rec 5, Conditional/Low) — i.e. increased GC risk, suspected GPMC/GC, or surveillance. Near focus/optical zoom helpful, not mandatory.
 
 ### Biopsy Protocol
 
-**Updated Sydney protocol (recommended):**
+**Updated Sydney protocol** (Rec 6, Conditional/Low) — for anyone at increased risk for, or with suspected, GPMC or GC:
 
-- Container 1: antrum + incisura (≥2 biopsies each)
-- Container 2: corpus (≥2 biopsies each)
-- Additional containers: targeted biopsies of any mucosal abnormalities
+- 5 sites: greater and lesser curvature of antrum and corpus + incisura angularis; typically 1–2 biopsies per site
+- **≥2 separate containers:** antrum/incisura · corpus
+- Targeted biopsies of any other abnormality → additional separate containers
 
-**Pathology report must include:**
+**Pathology report — minimum** (Recs 7–8, Conditional/Low and Very low; Table 3):
 
 - Location (antrum, incisura, corpus)
-- AG severity (per compartment)
-- GIM severity and extent (antrum/incisura only vs corpus-extension)
-- GIM subtype: complete (type I) vs incomplete (types II/III) vs mixed
+- AG and GIM severity (biopsy-specific) and extent (limited = antrum/incisura; extensive = also corpus)
+- GIM subtype: complete, incomplete, mixed
 - Dysplasia grade: IND, LGD, HGD
+- Separately (narrative, p. 12): any biopsy concerning for dysplasia reviewed by an expert GI pathologist
 - H. pylori organisms present/absent
-
-**Against:**
-
-- Noninvasive biomarkers (serum pepsinogens, anti-H. pylori IgG) for GPMC screening or surveillance in US (Very low evidence)
-- Routine repeat EGD within 12 months for nondysplastic GPMC unless quality or protocol concern
 
 ### H. pylori Testing
 
-- Test ALL patients with GPMC (see [[helicobacter-pylori-infection]] for methods)
-- Preferred: urea breath test (UBT) or stool antigen (nonserological)
-- Confirm eradication 4–8 weeks after treatment completion
+- Nonserologic test in every patient, treat if positive, confirm eradication — irrespective of histology (Figures 5–6)
+- Confirm eradication before the surveillance exam: ideally **≥1–2 months** before (nondysplastic, Figure 5); **at least several weeks** before (dysplastic, Figure 6) — active infection alters endoscopic and histologic appearance
+- Regimens: [[helicobacter-pylori-infection]]
 
 ---
 
 ## Therapeutics
 
 ### Surveillance Strategy
+
+**Who gets surveillance — nondysplastic GPMC** ([[acg-2025-gastric-premalignant]]):
+
+| Group | Criteria | Action |
+|---|---|---|
+| **High-risk GIM** (Rec 9) | GIM + ≥1 of: (i) **incomplete** subtype, or **corpus extension** (corpus + antrum/incisura); (ii) any GIM + first-degree family history of GC, foreign-born from a high-incidence nation, or high-risk race/ethnicity (East Asian, Latino/a, Black, AIAN) | **Every 3 years** (Conditional/Very low) |
+| **Severe GIM or AG** (Rec 10) | Severe GIM or AG in biopsies of antrum or corpus | **Every 3 years** (Conditional/Very low) |
+| Multiple risk factors (Table 3) | e.g. extensive GIM + family history of GC | Consider **1–2 years** |
+| Refractory H. pylori (p. 15) | Persists after several lines of appropriate therapy | **3 years** (expert opinion); shorter with additional GC risk factors |
+| **Low-risk** (Rec 11) | Complete-type GIM without incomplete GIM; complete GIM of focal extent confined to the antrum; none of the Rec 9 criteria; AG mild in severity | **Against** surveillance (Conditional/Very low) |
+
+- Moderate-to-severe AG/GIM limited to the antrum → high-risk, consider surveillance (narrative, p. 14) — not "low-risk"
+- **Against routine repeat EGD within 12 months** for risk stratification of nondysplastic GPMC, unless concern about exam quality or Sydney-protocol adherence (Table 3)
+- Every surveillance exam: HDWLE + IEE + systematic protocol biopsies + targeted biopsies
+- ⚠ **Demography as a stand-alone criterion — guidelines disagree.** [[aga-2026-gastric-polyps|American Gastroenterological Association (AGA) 2026]]: ethnic origin and family history are associated with GC risk, but surveillance frequency should not be altered on these factors (best practice advice [BPA] 14 discussion). Full comparison and the wiki's resolution: [[gastric-intestinal-metaplasia#2. Surveillance Endoscopy|gastric intestinal metaplasia]].
 
 ```mermaid
 flowchart TD
@@ -168,47 +177,27 @@ flowchart TD
     class C,E,N1 stop
 ```
 *Surveillance of nondysplastic gastric premalignant conditions after risk stratification*
-*Source: redrawn from the ACG 2025 nondysplastic GPMC management algorithm*
+*Source: redrawn from the ACG 2025 nondysplastic GPMC management algorithm (Figure 5)*
 *[[acg-2025-gastric-premalignant|ACG 2025 Gastric Premalignant Conditions Guideline]]*
 
-\* Some studies in non-US populations show about 30% of patients classified as low-risk on the initial exam are upstaged to high-risk histology on repeat short-interval examination (1–2 years) with Sydney protocol biopsies; there are no US data. Repeat surveillance in 3 years can be considered for low-risk GIM if there is concern about the quality of the initial exam, or by patient preference and shared decision-making. Test for H. pylori, treat, and confirm eradication before surveillance, ideally at least 1–2 months before the exam ([[acg-2025-gastric-premalignant]]).
+\* Non-US studies: ~30% of patients called low-risk on the initial exam are upstaged to high-risk histology on repeat short-interval exam (~1–2 years) with Sydney biopsies; no US data. Repeat in 3 years can be considered for low-risk GIM if the initial exam's quality is in doubt, or by patient preference and shared decision-making (Figure 5).
 
-**High-risk GIM → surveillance q3y (Conditional/Very low):**
-
-- Incomplete GIM histological subtype (vs complete)
-- Corpus-extension (antrum/incisura + corpus involvement)
-- OR any GIM with: family history of GC (first-degree) | foreign-born from high-GC country | high-risk race/ethnicity (East Asian, Latino/a, Black, AIAN)
-  - ⚠ **This third criterion is contradicted by the newer [[aga-2026-gastric-polyps|American Gastroenterological Association (AGA) 2026]]**, which says surveillance frequency should not be altered for ethnicity or family history *alone*. Both agree once demography is paired with a mucosal finding. **Full contradiction and its resolution: [[gastric-intestinal-metaplasia#2. Surveillance Endoscopy — Guideline Disagreement|gastric intestinal metaplasia]].**
-
-**Moderate/severe GIM or AG → surveillance q3y (Conditional/Very low)** — severity is graded by the proportion-of-glands cutoffs under [[#Severity Assessment — Risk Factors for GPMC/GC]] (>2/3 = severe), and it qualifies **even if the disease is limited to the antrum**
-
-**Multiple risk factors** (e.g., extensive GIM + family history of GC): consider q1–2y interval
-
-**Low-risk GIM or mild AG → against surveillance (Conditional/Very low):**
-
-- Complete GIM only (no incomplete component)
-- Anatomically limited to antrum
-- None of the high-risk criteria above
-- **Mild in severity** — AG mild, and GIM in **≤1/3 of glands**. Antrum-limited disease that is *moderate or severe* does **not** belong in this group
-
-**Where Operative Link on Gastritis Assessment (OLGA)/Operative Link on Gastric Intestinal Metaplasia Assessment (OLGIM) staging is routinely used** (staging criteria and risk bands live on [[atrophic-gastritis#Severity Assessment|atrophic gastritis]]):
+**Operative Link on Gastritis Assessment (OLGA)/Operative Link on Gastric Intestinal Metaplasia Assessment (OLGIM)** — only where routinely used (Box 1; staging criteria on [[atrophic-gastritis#Severity Assessment|atrophic gastritis]]):
 
 | Stage | Surveillance |
 |---|---|
-| **III–IV** (without dysplasia) | Every **3 years**; consider a **2-year** interval with any additional demographic/clinical risk factor (e.g. family history) |
-| **II** (intermediate risk) | 3-year surveillance **may be considered** if multiple additional high-risk factors are present |
-| **0–I** | Not indicated on stage alone |
-
-**Refractory H. pylori** — infection persisting after several lines of appropriate therapy marks a particularly high-risk patient: offer surveillance endoscopy at a **3-year** interval (expert opinion; shorter if additional GC risk factors).
+| **III–IV** (without dysplasia) | Every **3 years**; consider **2 years** with any additional demographic/clinical risk factor (e.g. family history) |
+| **II** (intermediate risk) | 3-year surveillance **may be considered** if multiple additional high-risk factors |
 
 ### GC Screening (For Reference)
 
-- **Against** routine [[upper-endoscopy|upper endoscopy]] [[gastric-cancer-screening|GC/GPMC screening]] in general US population (Conditional/Very low)
-- **Insufficient evidence** for opportunistic screening in high-risk groups — no formal recommendation
-- **Key concept (individualized):** Consider screening in:
-  - Family history of GC: start EGD at age 45–60 or 10y before youngest affected family member
-  - First-generation immigrants from East Asia, Eastern Europe, Andean South America
-  - Screen and eradicate H. pylori in all high-risk individuals
+- **Against** routine upper-endoscopy GC/GPMC screening in the general US population (Rec 1, Conditional/Very low)
+- **No recommendation** on opportunistic screening of those high-risk by immigration, race/ethnicity or environmental factors (Rec 2, insufficient evidence)
+- Consider individualized screening (Table 3):
+  - First-degree family history of GC → start EGD at age 45–60, or 10 years before the youngest affected relative's diagnosis
+  - Highest-risk first-generation immigrants (East Asia, Eastern Europe, Central/Andean South America) → shared decision-making
+  - Both: screen for H. pylori, eradicate if positive
+- AGA screening framework: [[gastric-cancer-screening]]
 
 ### Dysplasia Management
 
@@ -226,7 +215,7 @@ flowchart TD
     class E,F act
 ```
 *Management of low-grade dysplasia in gastric premalignant conditions*
-*Source: redrawn from the ACG 2025 dysplastic GPMC management algorithm (LGD arm)*
+*Source: redrawn from the ACG 2025 dysplastic GPMC management algorithm (Figure 6, LGD arm)*
 *[[acg-2025-gastric-premalignant|ACG 2025 Gastric Premalignant Conditions Guideline]]*
 *GI = gastrointestinal · GPMC = gastric premalignant conditions · HD-WLE = high-definition white light endoscopy · IEE = image-enhanced endoscopy · R0 = complete resection with negative margins · AG = atrophic gastritis · GIM = gastric intestinal metaplasia*
 
@@ -244,53 +233,58 @@ flowchart TD
     class E,F act
 ```
 *Management of high-grade dysplasia in gastric premalignant conditions*
-*Source: redrawn from the ACG 2025 dysplastic GPMC management algorithm (HGD arm)*
+*Source: redrawn from the ACG 2025 dysplastic GPMC management algorithm (Figure 6, HGD arm)*
 *[[acg-2025-gastric-premalignant|ACG 2025 Gastric Premalignant Conditions Guideline]]*
 *GI = gastrointestinal · GPMC = gastric premalignant conditions · HD-WLE = high-definition white light endoscopy · IEE = image-enhanced endoscopy · ESD = endoscopic submucosal dissection · R0 = complete resection with negative margins · AG = atrophic gastritis · GIM = gastric intestinal metaplasia*
 
-| Scenario | Action |
-|---|---|
-| Dysplasia (IND/LGD/HGD) + visible margins | Endoscopic resection (Conditional) |
-| IND/LGD without visible margins | Repeat EGD with HDWLE + IEE by experienced endoscopist; repeat in 12 months if advanced neoplasia confidently ruled out |
-| HGD without visible margins | Repeat EGD within 3 months with expert endoscopist (high probability of prevalent GC or near-term progression) |
-| [[endoscopic-submucosal-dissection\|ESD]] appropriate candidate | **Refer to high-volume center** with expertise in gastric neoplasia (Strong/Low) |
-| Post-complete endoscopic resection | Periodic surveillance (HDWLE + IEE + Sydney protocol biopsies + targeted biopsies); individualize interval |
+**Recommendations and details the algorithm does not show** ([[acg-2025-gastric-premalignant]]):
+
+| Situation | Action | Locator |
+|---|---|---|
+| Dysplasia (IND/LGD/HGD) with visible margins | Endoscopic resection in clinically appropriate patients | Rec 12 (Conditional/Low) |
+| Visible lesion >10 mm, with HGD, or depressed | Resect with [[endoscopic-submucosal-dissection\|endoscopic submucosal dissection (ESD)]]; too extensive/unfavorable for complete resection → surgical consultation, reserved for biopsy-confirmed HGD or multifocal LGD with multiple additional risk factors | p. 18 |
+| Candidate for endoscopic resection, especially ESD | **Refer to a high-volume center** with gastric-neoplasia expertise | Rec 14 (Strong/Low) |
+| Dysplasia without visible margins | Repeat exam with HDWLE + IEE by an experienced endoscopist (high-volume [[endoscopic-mucosal-resection\|endoscopic mucosal resection (EMR)]]/ESD center) | Rec 13 (Conditional/Low) |
+| Nonvisible IND/LGD — timing of second look | Within 6–12 months, ideally after reducing inflammation (H. pylori eradication, nonsteroidal anti-inflammatory drug [NSAID] cessation); active H. pylori → ≥1 month after confirmed eradication. Table 3 instead gives 12 months if advanced neoplasia was confidently ruled out | p. 19; Table 3 |
+| Nonvisible HGD — timing of second look | Within 3 months, with an expert endoscopist | Table 3 |
+| Nonvisible dysplasia confirmed on second look | HGD: every 3–6 months · IND/LGD: every 6–12 months; shorter with prior GC, multifocal GPMC, first-degree family history of GC, or persistent H. pylori. No dysplasia on consecutive high-quality exams over 2 years → nondysplastic intervals | p. 19 |
+| IND | Confirm by a second GI-expert pathologist → repeat HDWLE + IEE with systematic + targeted biopsies in 6–12 months → manage as visible vs nonvisible LGD | Figure 6 caption |
+| After confirmed complete resection | Surveillance (suggested) by an experienced endoscopist with HDWLE + IEE, systematic + targeted biopsies (recommended); continue **≥10 years** | Rec 15 (Strong/Low); p. 18 |
+
+> [!pitfall] Don't wait for eradication confirmation in HGD
+> Active H. pylori → eradicate immediately and confirm, but awaiting confirmation should not delay endoscopic management, especially for HGD (synchronous cancer, short-interval progression) ([[acg-2025-gastric-premalignant]], p. 18).
 
 ### H. pylori Eradication
 
-- **[[test-and-treat|Test and eradicate]] all GPMC patients** and patients with resected early GC (Strong/Moderate)
-- Reduces risk of progression to GC and metachronous GC
-- See [[helicobacter-pylori-infection]] for eradication regimens
+- **Test and eradicate H. pylori in all GPMC (AG, GIM, dysplasia) and resected early GC** — reduces progression to GC and metachronous early GC, respectively (Rec 16, Strong/Moderate); see [[test-and-treat]]
 
 ### What NOT to Use
 
-- Aspirin, NSAIDs, cyclooxygenase-2 (COX-2) inhibitors, antioxidants: **against** for GC chemoprevention (Conditional/Very low)
+- Aspirin, NSAIDs, cyclooxygenase-2 (COX-2) inhibitors, antioxidants: **against** for GC chemoprevention in GPMC (Rec 17, Conditional/Very low)
 
 ### Autoimmune Gastritis (Special Case)
 
-- H. pylori: test with nonserological method; eradicate if positive; confirm eradication (Strong/Low)
-- Surveillance: no formal recommendation; individualized surveillance may be considered given risk of type I carcinoids and possible GC (Conditional/Low)
-- Same GPMC risk stratification parameters apply — **except OLGA/OLGIM, which should not be applied to H. pylori-negative AIG** (atrophy and GIM occur only in the corpus)
+- H. pylori: nonserological test, eradicate if positive, confirm eradication (Rec 18, Strong/Low)
+- Surveillance: no formal recommendation; individualized surveillance may be considered — type 1 NET risk and possible GC risk (Rec 19, Conditional/Low)
+  - Interval set by the same GPMC risk parameters (family history of GC, extent, severity); HDWLE + IEE
+  - **Except OLGA/OLGIM** — not applied to H. pylori-negative AIG (atrophy and GIM occur only in the corpus)
+- New diagnosis of pernicious anemia → consider endoscopy (GC risk highest in the first year), particularly women 50 years or older (p. 21)
 
 ### Gastric Epithelial Polyps
 
-| Polyp type | Management |
+| Polyp type | Management (ACG 2025) |
 |---|---|
-| Gastric adenoma (any size) | Endoscopic resection; surgical referral if endoscopic resection not feasible (Conditional/Low) |
-| Hyperplastic polyp >10mm | Insufficient evidence; individualized (consider resection/biopsy + 12-month surveillance) |
-| Fundic gland polyp | No systematic biopsies of surrounding mucosa needed |
-| All [[gastric-polyps\|gastric epithelial polyps (GEP)]] except fundic gland polyps | Sydney protocol biopsies of surrounding flat mucosa — high GPMC/H. pylori/AIG prevalence (Conditional/Very low) |
+| Gastric adenoma (any size) | Endoscopic resection; surgical referral if not amenable (Rec 20, Conditional/Low) |
+| Hyperplastic polyp >10 mm | No recommendation on universal resection (Rec 21); individualized — consider resection or biopsies + 12-month surveillance (Table 3) |
+| All GEP except FGP | Sydney protocol biopsies of surrounding flat mucosa — high prevalence of GPMC, H. pylori, AIG (Rec 22, Conditional/Very low) |
 
-### Monitoring
-
-- Every surveillance exam: HDWLE + IEE + systematic Sydney protocol biopsies + targeted biopsies of abnormalities
-- Coordinate with pathology to ensure full reporting (subtype, extent, severity, dysplasia grade)
+- Polyp-specific surveillance intervals (AGA 2026): [[gastric-polyps]]
 
 ---
 
 ## See Also
 
-[[helicobacter-pylori-infection]], [[test-and-treat]], [[atrophic-gastritis]], [[gastric-intestinal-metaplasia]], [[gastric-polyps]], [[gastric-adenocarcinoma]], [[gastric-malt-lymphoma]], [[hereditary-diffuse-gastric-cancer]], [[lynch-syndrome]], [[familial-adenomatous-polyposis]], [[peutz-jeghers-syndrome]], [[gastric-cancer-screening]], [[gastroenteropancreatic-neuroendocrine-tumors]], [[endoscopic-submucosal-dissection]], [[colorectal-cancer]], [[dyspepsia]], [[upper-endoscopy]]
+[[helicobacter-pylori-infection]], [[test-and-treat]], [[atrophic-gastritis]], [[gastric-intestinal-metaplasia]], [[gastric-polyps]], [[gastric-adenocarcinoma]], [[gastric-malt-lymphoma]], [[hereditary-diffuse-gastric-cancer]], [[lynch-syndrome]], [[familial-adenomatous-polyposis]], [[peutz-jeghers-syndrome]], [[gastric-cancer-screening]], [[gastroenteropancreatic-neuroendocrine-tumors]], [[endoscopic-submucosal-dissection]], [[endoscopic-mucosal-resection]], [[colorectal-cancer]], [[dyspepsia]], [[upper-endoscopy]]
 
 ---
 
