@@ -3,9 +3,10 @@ title: "USMSTF 2021: Updates on Age to Start and Stop CRC Screening"
 category: source
 tags: [crc-screening, colorectal-cancer, colonoscopy, fit, early-onset-crc, screening-age]
 created: 2026-05-07
-updated: 2026-10-04
+updated: 2026-11-29
 sources: []
 raw: "GI Guidelines/ACG/USMSTF 2021 Update Age to Start and Stop Colorectal Cancer Screening.pdf"
+verified: 2026-11-29
 ---
 
 ## Bibliographic Info
@@ -99,7 +100,7 @@ raw: "GI Guidelines/ACG/USMSTF 2021 Update Age to Start and Stop Colorectal Canc
 
 ### Stopping screening
 
-- 2021 simulation (FIT only): benefit beyond 74 for some. Unscreened women without comorbidity benefited from annual FIT to **90**, unscreened men to **88**; with **severe comorbidity** (≥1 of AIDS, chronic obstructive pulmonary disease, cirrhosis, chronic hepatitis, chronic renal failure, dementia, congestive heart failure, or combined moderate conditions) no benefit **beyond 66**.
+- 2021 simulation (FIT only): benefit beyond 74 for some. Unscreened women without comorbidity benefited from annual FIT to **90**, unscreened men to **88**; with **severe comorbidity** (≥1 of AIDS, chronic obstructive pulmonary disease, cirrhosis, chronic hepatitis, chronic renal failure, dementia, congestive heart failure, or ≥1 moderate condition combined with any mild or moderate condition) no benefit **beyond 66**.
 - Those never screened gain most after 75. Risk of advanced polyps and CRC rises with age, but so do comorbidity and adverse events (bleeding, perforation, cardiopulmonary events); emergency visits and admissions after colonoscopy are higher over 75.
 - Over 85: mortality risk and adverse events outweigh polypectomy's life-expectancy benefit.
 
@@ -126,7 +127,7 @@ raw: "GI Guidelines/ACG/USMSTF 2021 Update Age to Start and Stop Colorectal Canc
 - **Stopping at 75:** USMSTF suggests *considering stopping* at 75 (or life expectancy <10 years) when up to date and negative; ACG 2021 suggests *individualizing* beyond 75. Compatible in practice; different default framing.
 - **Over 85:** USMSTF states screening is not recommended after 85, but as summary text, not a graded statement.
 - **Adenoma detection rate in "high-quality colonoscopy":** ≥25% overall here vs ≥30% in [[aga-2021-colonoscopy-quality|AGA 2021]] and ≥30% men / ≥20% women in [[usmstf-2020-followup-colonoscopy|USMSTF 2020]]; see [[colonoscopy-quality-indicators]].
-- **Unanswered (Table 5):** precision vs age-based starting; tiered vs menu approach; hybrid noninvasive-then-colonoscopy strategies; equity of access; whether surveillance intervals should differ in younger people.
+- **Unanswered (Table 5):** precision vs age-based starting; tiered vs menu approach; hybrid noninvasive-then-colonoscopy strategies; equity of access. Also unclear (*Consideration for Future Work*): whether screening and surveillance intervals should be the same in younger people.
 
 ## See Also
 

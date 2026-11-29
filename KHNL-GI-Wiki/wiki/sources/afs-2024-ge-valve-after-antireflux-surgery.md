@@ -3,9 +3,10 @@ title: "AFS 2024 White Paper: Endoscopic Assessment of the Gastroesophageal Valv
 category: source
 tags: [gerd, antireflux-surgery, fundoplication, ctif, magnetic-sphincter-augmentation, endoscopy, gej, afs]
 created: 2026-09-05
-updated: 2026-10-31
+updated: 2026-11-29
 sources: []
 raw: "GI Guidelines/AFS/AFS 2024 Endoscopic Assessment of the GE Valve After Anti-Reflux Surgery.pdf"
+verified: 2026-11-29
 ---
 
 ## Bibliographic Info
@@ -31,8 +32,8 @@ The resulting schema reduces the description to **four attributes** measured in 
 
 Assessed **in retroflexion**, after adequate gastric insufflation. This is the nomenclature the paper exists to establish:
 
-1. **Depth of the anterior and posterior grooves** — graded **shallow / moderate / deep**. These are the discriminating features between operations (see the table below).
-2. **Apposition of the valve collar to the endoscope** — gauged **relative to the diameter of the endoscope**, along the whole length of the valve. It may be tightest at the lip *or anywhere along the length*; **it is the narrowest part of the collar that is functionally most important**, and this may be at the proximal end. **If there is resistance to passage of the endoscope, note it.**
+1. **Depth of the anterior and posterior grooves** — Figure 9 (the prescribed nomenclature) grades them **absent / shallow (groove visible) / deep (final depth hidden)**; the Future Directions text uses shallow / moderate / deep. These are the discriminating features between operations (see the table below).
+2. **Apposition of the valve collar to the endoscope** — gauged **relative to the diameter of the endoscope**, along the whole length of the valve. It may be tightest at the lip *or anywhere along the length*. In the Nissen section the paper notes that the narrowest part of the collar is functionally most important and may be at the proximal end. Figure 9 terms: **tight/snug to passage of scope · loose with respiration · persistent gap along length of valve**. **If there is resistance to passage of the endoscope, note it.**
 3. **Length of the valve** — measured **from the apex of the angle of His to the diaphragm**. (Intragastric fundoplication length is gauged endoscopically as the distance from the **lip to the base** of the valve.)
 4. **Position of the squamocolumnar junction (SCJ) relative to the lip of the valve** — reflects whether intra-abdominal esophageal length was effectively restored. Assess from the retroflexed view (SCJ relative to the valve lip seen from below) or antegrade (relative to the caudal end of the esophagus/fundoplication).
 
@@ -42,7 +43,7 @@ Plus, for every operation: **hiatal disruption** — after any procedure that in
 
 - Endoscopic radial nomenclature: **anterior = 12 o'clock, posterior = 6 o'clock, greater curve = 3 o'clock, lesser curve = 9 o'clock**, correlating with the anatomic transverse plane.
 - The apex of the **angle of His sits at approximately 3–4 o'clock** in the transverse plane, so **all fundoplications begin there**, with the fundus enveloping the esophagus ~90° anteriorly and ~90° posteriorly.
-- **The Collaborative adopted the apex of the angle of His — not anatomic anterior/posterior — as the radial point of endoscopic reference for fundoplication.** This is a deliberate break from the laparoscopic convention and is why an operation described as "posterior" laparoscopically does not map onto "posterior" endoscopically.
+- **The Collaborative adopted the apex of the angle of His — not anatomic anterior/posterior — as the radial point of endoscopic reference for fundoplication.** The paper contrasts this with the anatomic anterior/posterior description often used in laparoscopic fundoplication.
 
 ### Technique — how to avoid under-grading
 
@@ -58,11 +59,11 @@ Plus, for every operation: **hiatal disruption** — after any procedure that in
 | **Nissen** (360° anterior/posterior) | Complete circumferential encirclement; sutured at ~10 o'clock with 3 sutures; **2 cm long** fundoplication | **Deep** | **Deep** | Generally snug around the scope both anteriorly and posteriorly; collar diameter may vary along its length. **You should not be able to see through the fundoplication into the esophagus** — that indicates an overly loose valve (a gap at the lip alone is acceptable). Lesser-curve portion of the wrap is not visible endoscopically |
 | **Toupet** (posterior partial) | **270°** posterior wrap, secured at **10 and 2 o'clock**; greater posterior than anterior wrap relative to the angle of His | **Shallow** | **Deep** | "Partial" because of the exposed esophagus between 10 and 2 o'clock |
 | **Dor** (anterior partial) | Anterior plication to ~**9–10 o'clock**; ~**120°–180°** wrap | **Deep** | **Shallow** | No posterior component, so the **lip may be loose around the scope posteriorly**, with visible esophageal mucosa where there is no fundoplication |
-| **Watson** (anterior partial) | Anterior plication to ~**7 o'clock**; ~**230°** wrap | **Deep** | **Shallow** | As for Dor |
+| **Watson** (anterior partial) | Anterior plication to ~**7 o'clock**; ~**230°** wrap | **Deep** | **Shallow** | Posterior lip may be loose (anterior fundoplications) |
 | **MSA** | **No fundoplication created**; device placed around the distal esophagus after crural repair | **Shallow** | **Shallow** | Closely resembles the **native flap valve**. The implant is hard to see but may appear as a **"bulked-up" lip** of the valve. **Assessment is essentially the same as in the non-operated patient** — revert to the AFS hiatus grade and denote flap valve (FV) status **FV+ or FV−** |
 | **cTIF** (laparoscopic hiatal hernia repair + transoral fundoplication) | Initiated at the angle of His (3–4 o'clock); Esophyx rotated ~**135° posteriorly and 135° anteriorly**; ~**270°** immediately post-op, **omega-shaped**; reverse-C in transverse view | **Moderate to deep** | **Deep** | Valve lip closely approximates the scope shaft (**partly due to edema**). Valve length clearly visualised; **fasteners** visible, and transmural fasteners also visible antegrade along the **distal 2–3 cm** of esophageal mucosa |
 
-- Note that anterior fundoplications (Dor/Watson) and the posterior fundoplication (Toupet) produce **mirror-image** groove patterns — this is the single most useful discriminator at endoscopy.
+- Note that anterior fundoplications (Dor/Watson) and the posterior fundoplication (Toupet) produce **mirror-image** groove patterns.
 - 12 o'clock is the anterior midline of the esophagus for the Dor/Watson descriptions.
 
 ### Principles of anti-reflux surgery (what the endoscopist is checking was achieved)
@@ -105,11 +106,11 @@ Net effect: reduce the occurrence of reflux **and** restrict the diameter of EGJ
 
 ## Contradictions / Open Questions
 
-- **This paper does NOT define the AFS hiatus grades I–IV.** It repeatedly *builds on* them, citing a separate **"AFS hiatus grade white paper"** (reference 13), and uses grades in its figure legends — but the grade criteria themselves are not printed here; see the AFS hiatus-grade white paper for the definitions.
+- **This paper does NOT define the AFS hiatus grades I–IV.** It repeatedly *builds on* them, citing a separate **"AFS hiatus grade white paper"** (reference 13), and uses grades in its figure legends — Figure 9 lists what the grade is based on (length from SCJ to diaphragm · diameter of the hiatus with distention, in scope diameters · flap valve + or −) but prints no cut-offs per grade; see the AFS hiatus-grade white paper for the definitions.
 - **No outcome data.** The Collaborative explicitly states it has established nomenclature, not validated it: it "recognized the need to further understand the degree to which the endoscopic characteristics of the EGJ after anti-reflux surgery correlate with the effective control of pathologic reflux." No accuracy, reproducibility, or predictive-value figures are reported. The proposal is that the endoscopic-orientation scheme "be evaluated."
 - **Descriptions are of the "classic" and typical *immediate* post-operative appearance.** The paper says so directly. Appearance may differ with time (the cTIF lip approximation is attributed in part to **edema**), and variations warranting additional description are acknowledged.
 - **Hill and Collis esophageal-lengthening procedures were explicitly not examined** — the schema does not cover them.
-- **Groove depth is a three-level subjective scale** (shallow / moderate / deep) with no stated anchors, measurement, or interobserver data. The paper's own critique of the Jobe 2004 schema — unblinded evaluators, selected ideal cases — has not been answered for this schema either.
+- **Groove depth is a three-level subjective scale** (text: shallow / moderate / deep; Figure 9: absent / shallow — groove visible / deep — final depth hidden) with no measurement or interobserver data. The paper's own critique of the Jobe 2004 schema — unblinded evaluators, selected ideal cases — has not been answered for this schema either.
 - **Definition of pathologic reflux used here:** abnormal esophageal acid exposure on pH-metry **or** Los Angeles (LA) grade B, C, or D esophagitis on endoscopy. (The LA grade criteria are not defined in this paper — see [[reflux-testing]].)
 - **Figures 1–9** are the visual core of this paper — the assessment algorithm (Figure 9), the orientation diagram (Figure 3), and the endoscopic photographs and geometry of each valve type (Figures 4–8), plus the two clinical sequences (Figures 1–2). All nine are embedded on [[antireflux-surgery]], where the per-procedure table sits beside them.
 

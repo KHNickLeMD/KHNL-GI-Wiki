@@ -3,9 +3,10 @@ title: "AGA Clinical Practice Update on Bariatric Surgery in Cirrhosis: Expert R
 category: source
 tags: [bariatric-surgery, cirrhosis, obesity, sleeve-gastrectomy, csph, portal-hypertension, liver-transplant, alcohol-use-disorder, endoscopic-bariatric-therapy, nafld, sarcopenia, aga, cpu]
 created: 2026-09-19
-updated: 2026-09-19
+updated: 2026-11-29
 sources: []
 raw: "GI Guidelines/AGA/AGA 2020 CPU Bariatric Surgery in Cirrhosis.pdf"
+verified: 2026-11-29
 ---
 
 ## Bibliographic Info
@@ -24,7 +25,7 @@ raw: "GI Guidelines/AGA/AGA 2020 CPU Bariatric Surgery in Cirrhosis.pdf"
 
 ## Summary
 
-Obesity now affects a large share of patients with cirrhosis (reported prevalence ~30%, similar to the general population), and it is an independent driver of decompensation, [[portal-vein-thrombosis|portal vein thrombosis]], [[portal-hypertension|portal hypertension]], [[hepatocellular-carcinoma|hepatocellular carcinoma (HCC)]], [[acute-on-chronic-liver-failure|acute-on-chronic liver failure]], and worse [[liver-transplantation|liver transplant (LT)]] outcomes. Weight loss is therefore a therapeutic goal, not a cosmetic one — but the method and pace must be individualized, because the same patient may carry sarcopenia, edema/ascites, and clinically significant portal hypertension (CSPH) that body mass index (BMI) does not capture.
+Obesity now affects a large share of patients with cirrhosis (reported prevalence ~30%, similar to the general population), and it is a risk factor for decompensation, [[portal-vein-thrombosis|portal vein thrombosis]], [[portal-hypertension|portal hypertension]], [[hepatocellular-carcinoma|hepatocellular carcinoma (HCC)]], [[acute-on-chronic-liver-failure|acute-on-chronic liver failure]], and worse [[liver-transplantation|liver transplant (LT)]] outcomes. Weight loss is therefore a therapeutic goal, not a cosmetic one — but the method and pace must be individualized, because the same patient may carry sarcopenia, edema/ascites, and clinically significant portal hypertension (CSPH) that body mass index (BMI) does not capture.
 
 Lifestyle-based weight loss works when it is achieved — ≥10% total body weight loss is associated with fibrosis regression and with declines in hepatic venous pressure gradient (HVPG) — but durability in routine practice is poor, and muscle wasting must be anticipated while restricting calories. When lifestyle fails, bariatric surgery is the most effective and durable modality, and the update supports offering it to **selected patients with compensated cirrhosis at high-volume centers by experienced surgeons**, after extrahepatic comorbidities are addressed. The operative mortality signal is stage-dependent: in the Nationwide Inpatient Sample, mortality was 0.3% without cirrhosis, 0.9% in compensated cirrhosis, and 16.3% in decompensated cirrhosis.
 
@@ -70,7 +71,7 @@ Endoscopic bariatric therapies (intragastric balloon, percutaneous gastric aspir
 - **Sarcopenia occurs in 40%–70% of cirrhotic patients**; sarcopenic obesity is associated with higher mortality, poor outcomes after LT, recurrent HCC, and perioperative complications. Computed tomography (CT) measurement of the **psoas muscle at the level of the third lumbar vertebra** is the most common assessment method; muscle and adipose tissue can be quantified from routine HCC surveillance exams.
 
 **Lifestyle/medical weight loss**
-- Meta-analysis of 8 RCTs (mostly nonalcoholic fatty liver disease [NAFLD] populations): **≥3% weight loss → improvement in hepatic steatosis in 52%; ≥5% → improved ballooning inflammation; ≥7% → nonalcoholic steatohepatitis (NASH) resolution; ≥10% → decreased fibrosis.**
+- Meta-analysis of 8 RCTs (mostly nonalcoholic fatty liver disease [NAFLD] populations): **≥3% weight loss → improvement in hepatic steatosis; ≥5% → improved ballooning inflammation; ≥7% → nonalcoholic steatohepatitis (NASH) resolution; ≥10% → decreased fibrosis.**
 - SportDiet study — 16-week intensive diet and exercise intervention in cirrhosis: safe, achieved durable (6-month) weight loss of **5% in 52%** and **10% in 16%**, with reduction in portal hypertension.
 - Prospective cohort of cirrhotic patients (mean BMI 40 kg/m²): lifestyle intervention achieved and maintained **mean BMI 33 kg/m² before LT**; 3 years after LT, **22%** maintained BMI <35 kg/m².
 - Per European Association for the Study of the Liver (EASL) guidelines, for cirrhotic patients with **BMI >30 kg/m² (corrected for water retention)**: nutritional and lifestyle changes to achieve **progressive weight loss of >5%–10%**, using a **modest tailored hypocaloric diet (restriction of 500–800 kcal/day)** with **protein intake ≥1.5 g/kg per ideal weight/day**; avoid periods of starvation; frequent meals and a nighttime snack are recommended.
@@ -78,7 +79,7 @@ Endoscopic bariatric therapies (intragastric balloon, percutaneous gastric aspir
 
 **Bariatric surgery outcomes in cirrhosis**
 - NASH serial-biopsy study (mean interval 4.6 years): fibrosis regression in **63.2% of patients achieving ≥10% weight loss vs 9.1%** (*P* = .001) and in **47.4% of those undergoing bariatric surgery vs 4.5%** (*P* = .003).
-- Weight loss decreases HVPG, with greater declines among those with ≥10% weight loss (HVPG 3.7% ± 19.9% vs −8.2% ± 16.6%; *P* = .024); HVPG declined in 39%.
+- Weight loss decreases HVPG, with greater declines among those with ≥10% weight loss (HVPG 3.7% ± 19.9% vs −8.2% ± 16.6%; *P* = .024).
 - HCC risk rises with obesity severity — **39% increase in HCC risk per 5-unit increase in BMI** in NAFLD in one meta-analysis.
 - Propensity-matched cohort (baseline BMI 47 kg/m² surgical vs 46 kg/m² non-surgical, median follow-up 7.1 years): fewer incident HCC after bariatric surgery (**0.05% vs 0.34%**, *P* = .03).
 - US Nationwide Inpatient Sample 2004–2014, morbid obesity discharges (n = 2,881,414), propensity-matched: prior bariatric surgery (n = 267,082) associated with lower HCC prevalence (**odds ratio [OR] 0.11; 95% confidence interval [CI] 0.03–0.48; *P* < .001**) and lower in-hospital mortality (**0.1% vs 0.5%; OR 0.22; 95% CI 0.20–0.26; *P* < .001**).
@@ -107,7 +108,7 @@ Endoscopic bariatric therapies (intragastric balloon, percutaneous gastric aspir
 - Paired-biopsy series of **20 non-cirrhotic patients** with intragastric balloon: improved NASH activity scores in the majority; fibrosis improved in only **3**, unchanged in **12**, worsened in **5**.
 
 **Programmatic criteria**
-- MBSAQIP (Metabolic and Bariatric Surgery Accreditation and Quality Improvement Program) standards require: a bariatric surgeon meeting specific training and annual case-volume requirements (**50 cases annually for comprehensive bariatric centers**), specialized anesthesia protocols, and a multidisciplinary team including registered dieticians, licensed behavioral health providers, and physical therapists; centers of excellence must also have access to consultative services from cardiology, nephrology, and pulmonology.
+- MBSAQIP (Metabolic and Bariatric Surgery Accreditation and Quality Improvement Program) standards require: a bariatric surgeon meeting specific training and annual center-volume requirements (**50 cases annually for comprehensive bariatric centers**), specialized anesthesia protocols, and a multidisciplinary team including registered dieticians, licensed behavioral health providers, and physical therapists; centers of excellence must also have access to consultative services from cardiology, nephrology, and pulmonology.
 - Beyond those standards, cirrhosis programs need surgical and anesthesia teams experienced in operating on patients with portal hypertension and cirrhosis, plus a medical team experienced in postoperative cirrhosis care.
 - **LT candidacy must be determined in advance of bariatric surgery**, so that patients ineligible for transplant understand this before deterioration; if the bariatric procedure is performed at a non-transplant center, consultation with a hepatologist with transplant expertise is advised at a minimum, and **incidentally discovered cirrhosis at the time of bariatric surgery should prompt transfer to a center with appropriate resources for cirrhosis care** if intraoperative or postoperative liver-related complications occur.
 

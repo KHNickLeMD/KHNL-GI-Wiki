@@ -3,9 +3,10 @@ title: "USMSTF 2015: Colonoscopy Surveillance after Colorectal Cancer Resection"
 category: source
 tags: [crc, colonoscopy, surveillance, colorectal-cancer, post-resection, metachronous, rectal-cancer, eus, ctc, fit, lynch-syndrome, serrated-polyposis-syndrome]
 created: 2026-05-19
-updated: 2026-10-04
+updated: 2026-11-29
 sources: []
 raw: "GI Guidelines/ACG/USMSTF 2015 Colonoscopy Surveillance after Colorectal Cancer Resection.pdf"
+verified: 2026-11-29
 ---
 
 ## Bibliographic Info
@@ -13,7 +14,7 @@ raw: "GI Guidelines/ACG/USMSTF 2015 Colonoscopy Surveillance after Colorectal Ca
 - **Article:** [Kahi CJ, Boland CR, Dominitz JA, Giardiello FM, Johnson DA, Kaltenbach T, Lieberman D, Levin TR, Robertson DJ, Rex DK. Colonoscopy Surveillance after Colorectal Cancer Resection: Recommendations of the US Multi-Society Task Force on Colorectal Cancer. Am J Gastroenterol 2016;111:337–346.](https://doi.org/10.1038/ajg.2016.22)
 - **Authors:** Charles J. Kahi, C. Richard Boland, Jason A. Dominitz, Francis M. Giardiello, David A. Johnson, Tonya Kaltenbach, David Lieberman, Theodore R. Levin, Douglas J. Robertson, Douglas K. Rex
 - **Year:** 2016 (published online 12 February 2016; literature searched to September–October 2015)
-- **Journal/Publisher:** Am J Gastroenterol 2016;111:337–346. Published jointly in Gastroenterology (2016;150:758–768) and Gastrointestinal Endoscopy (2016;83:489–, [doi:10.1016/j.gie.2016.01.020](https://doi.org/10.1016/j.gie.2016.01.020))
+- **Journal/Publisher:** Am J Gastroenterol 2016;111:337–346. Published jointly in Gastroenterology and Gastrointestinal Endoscopy
 - **DOI:** [10.1038/ajg.2016.22](https://doi.org/10.1038/ajg.2016.22)
 - **Type:** guideline (US Multi-Society Task Force on Colorectal Cancer [USMSTF] consensus statement — American College of Gastroenterology [ACG], American Gastroenterological Association [AGA], American Society for Gastrointestinal Endoscopy [ASGE])
 
@@ -55,7 +56,7 @@ raw: "GI Guidelines/ACG/USMSTF 2015 Colonoscopy Surveillance after Colorectal Ca
 | 2nd | 3 years later (= year 4) | 1-year exam shows no neoplasia |
 | 3rd | 5 years later (= year 9) | Year-4 exam shows no neoplasia |
 | Thereafter | Intervals **not to exceed 5 years** | Until life expectancy (age, comorbidity) outweighs benefit |
-| Any exam with polyps | Shorten next interval per post-polypectomy guidance | — |
+| Any exam with polyps | Next interval can be shortened per post-polypectomy guidance | — |
 
 ## Key Findings / Claims
 

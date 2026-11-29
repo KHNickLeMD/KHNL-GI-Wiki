@@ -3,9 +3,10 @@ title: "AGA Clinical Practice Update on Functional Heartburn: Expert Review (202
 category: source
 tags: [functional-heartburn, gerd, nerd, reflux-hypersensitivity, dgbi, acid-exposure-time, ambulatory-reflux-monitoring, high-resolution-manometry, neuromodulators, ppi]
 created: 2026-09-10
-updated: 2026-09-10
+updated: 2026-11-29
 sources: []
 raw: "GI Guidelines/AGA/AGA 2020 CPU Functional Heartburn.pdf"
+verified: 2026-11-29
 ---
 
 ## Bibliographic Info
@@ -88,22 +89,25 @@ Treatment is a different ladder entirely. PPIs have **no** therapeutic value unl
 
 ```mermaid
 flowchart TD
-    A["Heartburn persisting despite maximal<br/>(double-dose) PPI for 3 months"] --> B["Upper endoscopy WITH esophageal biopsies<br/>first step - rule out eosinophilic esophagitis (EoE), erosive esophagitis,<br/>Barrett's, stricture/web, neoplasia"]
-    B -->|"Mucosal disorder found"| C["Not functional heartburn -<br/>treat the lesion"]
-    B -->|"Normal"| D{"Proven GERD?<br/>prior esophagitis, Barrett's,<br/>peptic stricture, or prior positive pH study"}
-    D -->|"No (unproven GERD)"| E["Ambulatory reflux monitoring<br/>OFF acid suppression<br/>(pH alone or pH-impedance)"]
-    D -->|"Yes (proven GERD)"| F["pH-impedance monitoring<br/>ON double-dose PPI therapy"]
-    E --> G["HRM - rule out MAJOR motor disorder<br/>(also localises lower esophageal sphincter [LES] for catheter placement)"]
-    F --> G
-    G --> H{"Acid exposure time"}
-    H -->|"AET < 4% (physiologic)"| I{"Reflux-symptom association<br/>SI and SAP"}
-    H -->|"AET 4-6% (borderline)"| J["Check adjunctive reflux evidence:<br/>biopsies, mean nocturnal baseline impedance (MNBI),<br/>post-reflux swallow-induced peristaltic wave (PSPW) index,<br/>reflux episode count, esophagogastric junction (EGJ) + body motility"]
-    H -->|"AET > 6%"| K["Abnormal acid burden - NERD /<br/>true refractory GERD, not functional heartburn"]
-    I -->|"Both NEGATIVE"| L["FUNCTIONAL HEARTBURN<br/>(overlapping GERD if GERD was proven)"]
-    I -->|"Both POSITIVE"| M["Reflux hypersensitivity"]
-    J -->|"No adjunctive reflux evidence"| L
-    J -->|"Adjunctive reflux evidence present"| K
+    A(["Heartburn: lack of response to PPI therapy"]) --> B["Upper endoscopy with biopsies<br/>to rule out eosinophilic esophagitis"]
+    B -- "Abnormal" --> C(["Treat accordingly"])
+    B -- "Normal" --> D["Ambulatory pH or pH-impedance monitoring<br/>off PPI in unproven GERD · on PPI in proven GERD"]
+    D -- "Abnormal: pathologic AET (>6%)" --> E(["GERD"])
+    D -- "Abnormal: physiologic AET (<4%), positive RSA" --> F(["Reflux hypersensitivity"])
+    D -- "Borderline AET (4%–6%)" --> G["Adjunctive GERD evidence"]
+    G -- "Positive" --> E
+    G -- "Negative" --> H(["Functional heartburn"])
+    D -- "Physiologic AET (<4%), negative RSA" --> I["Esophageal HRM<br/>with or without stationary impedance"]
+    I -- "No major motor disorder" --> H
+    class A start
+    class B,D,G,I test
+    class E,F,H act
+    class C stop
 ```
+*Evaluation of heartburn persisting despite PPI therapy*
+*Source: redrawn from Figure 1 of AGA 2020 CPU Functional Heartburn*
+*[[aga-2020-functional-heartburn|AGA 2020 CPU: Functional Heartburn]]*
+*PPI = proton pump inhibitor · GERD = gastroesophageal reflux disease · AET = acid exposure time · RSA = reflux-symptom association · HRM = high-resolution manometry*
 
 *Figure 1 legend, verbatim on the borderline band:* "When acid exposure time is borderline (4%–6%), absence of adjunctive reflux evidence (ie, normal esophageal biopsies, normal baseline impedance >2292 ohms, normal PSPW index >0.61, negative reflux-symptom association, <40 reflux episodes, normal esophagogastric junction, and esophageal body motor profile on high-resolution manometry) indicates the possibility of functional heartburn." ([[aga-2020-functional-heartburn]])
 

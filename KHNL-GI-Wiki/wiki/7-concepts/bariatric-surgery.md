@@ -3,13 +3,13 @@ title: "Bariatric Surgery"
 category: concept
 tags: [obesity, bariatric, weight-management, sleeve-gastrectomy, gastric-bypass, masld, gerd, iron-deficiency-anemia, cirrhosis, csph, portal-hypertension]
 created: 2026-06-04
-updated: 2026-11-27
+updated: 2026-11-29
 sources: [sages-2013-hiatal-hernia, aga-2021-intragastric-balloons, aasld-2023-nafld, asge-2024-gerd, acg-2021-gerd, aga-2024-ida-management, aga-2022-obesity-pharm, aga-2020-bariatric-surgery-cirrhosis, aga-2018-surgical-risk-perioperative-cirrhosis, aga-2021-early-complications-bariatric-surgery, aga-2017-endoscopic-bariatric-therapies, baveno-viii-2026-portal-hypertension, asmbs-ifso-2022-bariatric-indications, lenti-2025-ueg-malabsorption-part-2]
 ---
 
 Surgical weight-loss procedures — laparoscopic **sleeve gastrectomy (SG)**, **Roux-en-Y gastric bypass (RYGB)**, adjustable gastric banding, duodenal switch — for [[obesity]]. Only ~**1.1% of eligible patients** receive primary bariatric surgery, and **<5%** of patients seeking weight loss are aware of endoscopic alternatives ([[aga-2021-intragastric-balloons]]).
 
-This page covers the **gastrointestinal (GI)/endoscopic consequences** of these operations, which is where gastroenterology owns the care. Perioperative surgical technique is outside the scope of the guidelines cited here.
+This page covers who qualifies and the **gastrointestinal (GI)/endoscopic consequences** of these operations, where gastroenterology owns the care.
 
 ## Contents
 - [[#Who Is a Candidate (ASMBS–IFSO 2022)]]
@@ -42,28 +42,27 @@ This page covers the **gastrointestinal (GI)/endoscopic consequences** of these 
 
 ## Who Is a Candidate (ASMBS–IFSO 2022)
 
-[[asmbs-ifso-2022-bariatric-indications|ASMBS–IFSO 2022]] **replaces the 1991 National Institutes of Health (NIH) criteria** (body mass index [BMI] ≥40 kg/m², or ≥35 kg/m² with co-morbidities) that payers and referrers still widely apply. **Ungraded** — the statement numbers nothing and grades nothing.
+The 2022 joint statement of the [[asmbs-ifso-2022-bariatric-indications|American Society for Metabolic and Bariatric Surgery (ASMBS) and International Federation for the Surgery of Obesity and Metabolic Disorders (IFSO)]] updates the **1991 National Institutes of Health (NIH) criteria** (body mass index [BMI] ≥40 kg/m², or ≥35 kg/m² with co-morbidities), long used as the universal threshold for metabolic and bariatric surgery (MBS). **Ungraded** — the statement numbers nothing and grades nothing.
 
 | Group | Threshold | Position |
 |---|---|---|
 | General population | **BMI ≥35 kg/m²** | **Recommended**, regardless of presence, absence or severity of co-morbidities |
 | Type 2 diabetes (T2D) | **BMI ≥30 kg/m²** | **Recommended** |
 | Metabolic disease, no T2D | **BMI 30–34.9 kg/m²** | **Consider** — after nonsurgical methods fail to achieve substantial or durable weight loss or co-morbidity improvement (medical weight loss is more durable below BMI 35 than above it) |
-| Asian populations | Clinical obesity at **BMI ≥25**; **offer MBS at BMI ≥27.5 kg/m²** | BMI understates cardiometabolic risk; access **must not be denied on traditional BMI zones alone** |
+| Asian populations | Clinical obesity at **BMI ≥25**; **offer MBS at BMI ≥27.5 kg/m²** | BMI understates cardiometabolic risk; access **should not be denied solely on traditional BMI risk zones** |
 | Children / adolescents | **BMI >120% of the 95th percentile + a major co-morbidity**, or **>140% of the 95th percentile** | Consider, **after multidisciplinary evaluation in a specialty center**. No Tanner stage or bone age is required — surgery does not impair puberty or linear growth |
-| Older adults | **No upper age limit** | Assess **frailty**, co-morbidities and end-organ function; frailty (not age) independently predicts complications |
+| Older adults | **No upper age limit** | Consider after careful assessment of **co-morbidities and frailty**; frailty, not age alone, is independently associated with postoperative complications |
 
-- **High surgical risk is not an automatic exclusion** — carefully selected higher-risk patients may benefit. **BMI >60 kg/m²:** MBS is the **preferred** route to clinically significant weight loss, though no consensus exists on which operation.
-- **Bridge indications:** joint arthroplasty, **large chronic abdominal wall hernia** (weight loss first, as a staged procedure before definitive repair), and **organ transplantation** — >50% of patients with end-stage renal disease and severe obesity are listed for kidney transplant within 5 years of MBS; MBS is safe and effective as a bridge to [[liver-transplantation|liver transplantation]] in selected otherwise-ineligible patients.
-- **Evaluation:** multidisciplinary team (medical, surgical, psychiatric, nutritional), with the **surgeon making the final call on surgical readiness**.
+- **High surgical risk is not an automatic exclusion** — carefully selected higher-risk patients may benefit. **BMI >60 kg/m²:** MBS should be considered a **preferred** route to clinically significant weight loss; no consensus on which operation.
+- **Bridge indications:** joint arthroplasty, **large chronic abdominal wall hernia** (weight loss first, as a staged procedure before definitive repair), and **organ transplantation** — >50% of patients with end-stage renal disease and morbid obesity can be listed for kidney transplant within 5 years of MBS; MBS is safe and effective as a bridge to [[liver-transplantation|liver transplantation]] in selected otherwise-ineligible patients.
+- **Evaluation:** multidisciplinary team (medical, surgical, psychiatric, nutritional); the **surgeon makes the final call on surgical readiness**.
 
 > [!pitfall] Insurance-mandated preoperative weight loss is not a medical criterion
 > No data support it; ASMBS–IFSO calls the practice **discriminatory, arbitrary and scientifically unfounded**, driving attrition and delaying treatment ([[asmbs-ifso-2022-bariatric-indications]]).
 
-- **Perioperative mortality 0.03%–0.2%**; sleeve gastrectomy and Roux-en-Y gastric bypass are ~**90%** of operations performed worldwide.
-- **Severe obesity is chronic** — long-term management continues after the primary operation and may include **revisional surgery or adjuvant therapy**.
-
-⚠ These are **surgical-society** criteria. Where the liver is the limiting organ, the hepatology sources below govern — see [[#Bariatric Surgery in Cirrhosis]].
+- **Perioperative mortality 0.03%–0.2%**; SG and RYGB are ~**90%** of operations performed worldwide.
+- **Severe obesity is chronic** — long-term management after the primary operation may include **revisional surgery or adjuvant therapy**.
+- Liver disease adds its own gates — see [[#Bariatric Surgery in Cirrhosis]].
 
 ---
 
@@ -71,8 +70,8 @@ This page covers the **gastrointestinal (GI)/endoscopic consequences** of these 
 
 - Definitive option for eligible patients; sits alongside dietary intervention, pharmacotherapy ([[glp-1-receptor-agonists|glucagon-like peptide-1 (GLP-1) receptor agonists]] such as [[semaglutide]]), and [[endoscopic-bariatric-therapies|endoscopic bariatric therapy]] — see [[obesity]] for the full menu.
 - **Magnitude:** bariatric/metabolic surgery induces **20%–40% total body weight loss (TBWL)** and reduces obesity-related morbidity and mortality, offset by increased morbidity and rare mortality ([[aga-2017-endoscopic-bariatric-therapies]]).
-- **Bridge indication, the other direction:** an endoscopic bariatric therapy can be used in severe obesity **as a bridge to surgery**, and as a bridge to unrelated interventions blocked by weight limits (orthopedic surgery, organ transplantation).
-- **Sequencing with [[intragastric-balloon|intragastric balloons (IGB)]]** ([[aga-2021-intragastric-balloons]], Rec 7, *conditional, low certainty*): after IGB removal, subsequent weight-loss or maintenance interventions may include dietary interventions, pharmacotherapy, repeat IGB, **or bariatric surgery** — chosen by shared decision-making based on patient context and comorbidities. Bariatric surgery after IGB, and IGB as a bridge before surgery, are each supported by limited data.
+- **Bridge to surgery:** an endoscopic bariatric therapy can be used in severe obesity **as a bridge to traditional bariatric surgery** (American Gastroenterological Association [AGA] 2017, Best Practice Advice 2 — [[aga-2017-endoscopic-bariatric-therapies]]).
+- **After [[intragastric-balloon|intragastric balloon (IGB)]] removal** ([[aga-2021-intragastric-balloons]], Rec 7, *conditional, low certainty*): AGA suggests a weight-loss or maintenance intervention — dietary, pharmacotherapy, repeat IGB, **or bariatric surgery** — chosen by shared decision-making on patient context and comorbidities.
 
 ---
 
@@ -82,7 +81,7 @@ Per [[aasld-2023-nafld|American Association for the Study of Liver Diseases (AAS
 
 > Bariatric surgery should be considered as a therapeutic option in patients who meet criteria for metabolic weight-loss surgery, as it effectively resolves NAFLD [nonalcoholic fatty liver disease] or NASH [nonalcoholic steatohepatitis] in the majority of patients without cirrhosis and reduces mortality from CVD [cardiovascular disease] and malignancy.
 
-- *"Criteria for metabolic weight-loss surgery"* = the American Society for Metabolic and Bariatric Surgery (ASMBS) / International Federation for the Surgery of Obesity and Metabolic Disorders (IFSO) thresholds in [[#Who Is a Candidate (ASMBS–IFSO 2022)]]. The **pharmacotherapy** thresholds on [[obesity]] (BMI ≥30, or ≥27 with a weight-related comorbidity, [[aga-2022-obesity-pharm]]) are **not** the surgical criteria and must not be read as such.
+- **Which criteria:** AASLD 2023 gives the accepted criteria as **BMI ≥40 kg/m² irrespective of metabolic disease, or ≥35 kg/m² with comorbidities** — the 1991 NIH thresholds. ASMBS–IFSO 2022 lowers these (≥35 regardless of comorbidity; ≥30 with T2D; see [[#Who Is a Candidate (ASMBS–IFSO 2022)]]). The pharmacotherapy population on [[obesity]] ([[aga-2022-obesity-pharm]]) is not the surgical criteria.
 - **Efficacy:** resolves NASH **without worsening fibrosis in ~80% at 1 year**, sustained at 5 years.
 - Sits within the lifestyle/weight-loss backbone of [[nafld-masld|metabolic dysfunction–associated steatotic liver disease (MASLD)]] management (3–5% weight loss improves steatosis; >10% is generally required to improve steatohepatitis and fibrosis — [[aasld-2023-nafld]]).
 - Once [[cirrhosis]] is present the stage of liver disease governs the decision — see below.
@@ -93,28 +92,22 @@ Per [[aasld-2023-nafld|American Association for the Study of Liver Diseases (AAS
 
 Anchored to [[aga-2020-bariatric-surgery-cirrhosis]] (10 ungraded Best Practice Advice statements). Perioperative risk scoring for any operation in cirrhosis lives on [[cirrhosis]].
 
-**Why operate at all:** obesity in cirrhosis independently drives hepatic decompensation, [[portal-vein-thrombosis|portal vein thrombosis]], [[hepatocellular-carcinoma|hepatocellular carcinoma (HCC)]], and [[acute-on-chronic-liver-failure|acute-on-chronic liver failure]], so weight loss is a therapeutic goal (best practice advice [BPA] 1). Bariatric surgery **should be considered in selected patients with compensated cirrhosis** to reduce HCC risk and improve survival (BPA 4).
+**Why operate at all:** obesity in cirrhosis is a major risk factor for hepatic decompensation, [[portal-vein-thrombosis|portal vein thrombosis]], [[hepatocellular-carcinoma|hepatocellular carcinoma (HCC)]], and [[acute-on-chronic-liver-failure|acute-on-chronic liver disease]], so weight loss is an important therapeutic goal (best practice advice [BPA] 1). Lifestyle weight management (ideally ≥10% total body weight loss) may decrease portal hypertension and histologic progression, but implementation and durability limit its use (BPA 3). Bariatric surgery **should be considered in selected patients with compensated cirrhosis** to reduce HCC risk and improve survival (BPA 4).
 
 ### Candidacy — the stage is the decision
 
 | Stage | Position |
 |---|---|
 | **Compensated, no clinically significant portal hypertension (CSPH)** | Candidate — **only** by an experienced surgeon at a **high-volume bariatric center**, and **only after extrahepatic comorbidities are evaluated and managed** (BPA 5) |
-| **Compensated with CSPH** | Not a candidate on the standard pathway → assess [[liver-transplantation\|liver transplantation (LT)]] candidacy. [[aga-2018-surgical-risk-perioperative-cirrhosis\|American Gastroenterological Association (AGA) 2018]] states plainly that **clinically significant portal hypertension is a contraindication** to the operation |
-| **Decompensated** | **The only acceptable option is bariatric surgery concurrent with or after [[liver-transplantation\|liver transplantation]]** (BPA 10) |
-| **NASH cirrhosis** ([[aasld-2023-nafld\|AASLD 2023]]) | Compensated NASH cirrhosis: not a primary therapy, seems safe in carefully selected patients · decompensated cirrhosis or CSPH: only at high-volume centers (with LT or research protocol) · decompensated = **absolute contraindication** unless combined with LT at experienced centers |
+| **Compensated with CSPH** | Off the standard pathway → assess [[liver-transplantation\|liver transplantation (LT)]] candidacy (algorithm below). [[aga-2018-surgical-risk-perioperative-cirrhosis\|AGA 2018]] (BPA 15): **clinically significant portal hypertension is a contraindication** to the operation |
+| **Decompensated** | **The only acceptable option at present is bariatric surgery concurrent with or after LT** (BPA 10) |
+| **NASH cirrhosis** ([[aasld-2023-nafld\|AASLD 2023]]) | Compensated: not a primary therapy, but seems safe in carefully selected patients — benefit–risk by a multidisciplinary team including a hepatologist · decompensated or CSPH: increased postoperative mortality → only at high-volume centers under special circumstances (with LT or in a research protocol) · decompensated = **absolute contraindication** unless performed with LT at experienced centers |
 
-**[[baveno-viii-2026-portal-hypertension|Baveno VIII]] Panel 2 — metabolic dysfunction-associated steatotic liver disease (MASLD)-related compensated advanced chronic liver disease (cACLD) gates on CSPH:**
+- **Lower BMI threshold in MASLD-related compensated advanced chronic liver disease (cACLD) without CSPH** — surgery carries only a modest increase in complication risk and may improve histology and liver-related events, so MASLD-related cACLD may count as an obesity-associated morbidity justifying surgery at a lower BMI threshold ([[baveno-viii-2026-portal-hypertension|Baveno VIII]] Statement 2.14, level of evidence 3; European consensus).
 
-| Stage | Baveno VIII position | Statement |
-|---|---|---|
-| MASLD-related cACLD **without** CSPH | Only a **modest increase in surgical-complication risk**; may improve liver histology and liver-related events. MASLD-related cACLD **may itself be treated as an obesity-associated morbidity justifying surgery at a lower BMI threshold** | 2.14 |
-| Features suggestive of CSPH | **Surgical complications are increased** — multidisciplinary team at an expert centre | 2.15 |
-| Decompensated cirrhosis | **Generally contraindicated**, except in highly specialised settings such as **in conjunction with [[liver-transplantation\|liver transplantation]]**; multidisciplinary team at an expert centre | 2.16 |
+**Mortality by stage** (US Nationwide Inpatient Sample):
 
-**Stage-dependent operative mortality** (US Nationwide Inpatient Sample) — this is the number that makes stage the decision:
-
-| Stage | In-hospital mortality after bariatric surgery |
+| Stage | Mortality after bariatric surgery |
 |---|---|
 | No cirrhosis | **0.3%** |
 | Compensated cirrhosis | **0.9%** |
@@ -125,33 +118,60 @@ Anchored to [[aga-2020-bariatric-surgery-cirrhosis]] (10 ungraded Best Practice 
 
 ### Preoperative CSPH assessment (BPA 6)
 
-- **Cross-sectional imaging *and* upper endoscopy** are both required to look for features of CSPH. Noninvasive testing is **not validated for this purpose** in bariatric candidates — specifically, the Baveno elastography-plus-platelet rule for skipping variceal screening has **not** been validated here.
-- **[[hepatic-venous-pressure-gradient|Hepatic venous pressure gradient (HVPG)]] <10 mm Hg** is the accepted threshold for safe segmental liver resection in cirrhosis and is adopted here in the absence of bariatric-specific data; **HVPG ≥10 mm Hg** takes the patient off the standard pathway.
-- CSPH raises postoperative mortality, complications, liver failure, and poorer survival in the liver-resection literature. Small series report feasible bariatric surgery in patients with CSPH with low event rates, but it should be restricted to selected centers with the experience and resources to manage complications.
+- **Cross-sectional imaging *and* upper endoscopy** to look for features of CSPH, pending data validating noninvasive testing for this purpose.
+- **[[hepatic-venous-pressure-gradient|Hepatic venous pressure gradient (HVPG)]] <10 mm Hg** = accepted threshold for safe segmental liver resection in cirrhosis; adopting similar criteria before bariatric surgery is prudent absent bariatric-specific data. **HVPG ≥10 mm Hg** → LT-candidacy branch of the algorithm.
+- Small series report bariatric surgery with CSPH at low complication rates, but restrict it to selected centers with experience and resources to manage complications.
+
+> [!pitfall] The elastography-plus-platelet rule is not validated here
+> The Baveno VI rule for avoiding screening endoscopy (elastography + platelet count to exclude CSPH) has not been validated in bariatric candidates — use imaging and endoscopy ([[aga-2020-bariatric-surgery-cirrhosis]]).
 
 ### Alcohol use — screen before, mitigate after (BPA 7)
 
-- Bariatric surgery changes both drinking habits and alcohol metabolism, so candidates need **intensive preoperative assessment** and **long-term postoperative risk mitigation**.
-- Alcohol use disorder (AUD) (dependence symptoms or **Alcohol Use Disorders Identification Test [AUDIT] score ≥8**) rose after **RYGB from ~7% preoperatively to 16% at year 7**, while remaining 6%–8% after adjustable gastric banding. Meta-analysis: no increase at 2 years, but at **3 years pooled odds ratio (OR) 1.83 (95% confidence interval [CI] 1.53–2.18)**, particularly with RYGB.
-- After both RYGB and sleeve gastrectomy, **time to peak blood alcohol concentration (BAC) is shorter and peak BAC roughly doubles** per drink equivalent — so in preoperative advanced fibrosis the threshold for clinically significant liver injury is likely very low.
-- Risk factors for postoperative AUD: regular or problematic preoperative alcohol use, male sex, younger age, tobacco or recreational drug use, lower interpersonal support, prior RYGB. Patient recall of this education is poor → **repeat it**.
+- Candidates need **intensive preoperative assessment for alcohol use disorder (AUD)** and **long-term postoperative risk mitigation**.
+- AUD (dependence symptoms or **Alcohol Use Disorders Identification Test [AUDIT] score ≥8**) rose after **RYGB from ~7% preoperatively to 16% at year 7**, stable at 6%–8% after adjustable gastric banding. Meta-analysis: no increase at 2 years; at **3 years pooled odds ratio (OR) 1.825 (95% confidence interval [CI] 1.53–2.178)**, particularly with RYGB.
+- After RYGB and SG, **time to peak blood alcohol concentration (BAC) is shorter and peak BAC roughly doubles** — in preoperative advanced fibrosis the threshold for clinically significant liver injury is likely quite low.
+- Postoperative AUD risk factors: regular or problematic preoperative alcohol use, male sex, younger age, tobacco or recreational drug use, lower interpersonal support, RYGB. Patient retention of this education is suboptimal → **reiterate it**.
 
 ### Procedure choice and timing (BPA 10)
 
-- **Laparoscopic sleeve gastrectomy is the likely optimal procedure**: preserves endoscopic access to the stomach and biliary tree, causes **no malabsorption** (which would threaten absorption of immunosuppression after transplant), and produces **gradual** weight loss.
+- **Laparoscopic SG is most likely the optimal procedure**: preserves endoscopic access to the stomach and biliary tree, causes **no malabsorption**, and produces more **gradual** weight loss.
 - Adjustable gastric banding is now much less used (reduced long-term efficacy; band erosion and displacement).
-- **Decompensated disease → SG concurrent with or after LT.** Combined LT + SG gives one procedure and one recovery, with durable weight loss and favorable metabolic outcomes at 3 years; SG *after* transplant is reported with acceptable outcomes but **longer operative times and more complications**. The risk of combined versus sequential operations is unknown.
-- **Prior bariatric surgery worsens the waitlist:** in cirrhotic patients evaluated for LT, prior bariatric surgery was associated with **delisting or death on the list in 33% vs 10%** of matched controls, with more sarcopenia after RYGB.
+- **Timing follows the stage of liver disease. Decompensated → SG concurrent with or after LT.** Combined LT + SG: one procedure and one recovery; durable weight loss and favorable metabolic profiles at 3 years. SG *after* transplant: acceptable outcomes but **longer operating times and more complications**. Risk of combined vs sequential operations is unknown; patient preference counts.
+- **Prior bariatric surgery and the waitlist:** in patients with cirrhosis evaluated for LT, prior bariatric surgery → **delisting or death on the list 33% vs 10%** in matched controls; RYGB patients more often delisted and more sarcopenic.
 
 ### Program requirements (BPA 9)
 
-- Metabolic and Bariatric Surgery Accreditation and Quality Improvement Program (MBSAQIP) standards — a bariatric surgeon meeting training and volume requirements (**50 cases annually** for comprehensive centers), specialized anesthesia protocols, and a multidisciplinary team (dietitians, behavioral health, physical therapy), with cardiology/nephrology/pulmonology consultation available.
-- **On top of that:** a surgical and anesthesia team experienced in operating on patients with portal hypertension and cirrhosis, plus a medical team experienced in postoperative cirrhosis care.
+- Metabolic and Bariatric Surgery Accreditation and Quality Improvement Program (MBSAQIP) standards — surgeon meeting training and volume requirements (**50 cases annually** for comprehensive centers), specialized anesthesia protocols, multidisciplinary team (dietitians, behavioral health, physical therapy), cardiology/nephrology/pulmonology consultation.
+- **Plus:** surgical and anesthesia teams experienced in operating on patients with portal hypertension and cirrhosis, and a medical team experienced in postoperative cirrhosis care.
 
 ### Endoscopic bariatric therapies in cirrhosis (BPA 8)
 
 - Intragastric balloon, percutaneous gastric aspiration, and endoscopic sleeve gastrectomy may carry lower risk than surgery, but direct comparative and long-term efficacy data are lacking.
 - **CSPH — specifically gastric and/or esophageal varices — contraindicates all endoscopic bariatric devices.** Device detail on [[intragastric-balloon]] and [[endoscopic-bariatric-therapies]].
+
+### Algorithm — class II/III obesity in cirrhosis
+
+```mermaid
+flowchart TD
+    A(["Cirrhosis with class II/III obesity"]) --> B["Goal weight loss ≥10%:<br/>specialized nutrition and activity protocol<br/>(gradual loss, maintain muscle mass)"]
+    B -- "Weight loss achieved" --> C(["Continue program for maintenance"])
+    B -- "Goal not achieved,<br/>compensated cirrhosis" --> D["HVPG ≥10 mm Hg, or upper endoscopy +<br/>cross-sectional imaging with<br/>features of portal hypertension?"]
+    B -- "Goal not achieved,<br/>decompensated cirrhosis" --> E["LT candidate?"]
+    D -- "Yes" --> E
+    D -- "No" --> F["Assess for sarcopenia"]
+    F -- "Present" --> G(["Continue specialized nutrition<br/>and activity protocol"])
+    F -- "Absent" --> H(["Assess and manage comorbidities<br/>and risk for alcohol use"])
+    H --> I(["Laparoscopic SG in a bariatric program<br/>with appropriate resources +<br/>reiterative interventions to avoid alcohol use"])
+    E -- "Yes" --> J(["Consider bariatric surgery concurrent<br/>with or following LT"])
+    E -- "No" --> G
+    class A start
+    class B,D,E,F test
+    class C,G,H,I,J act
+```
+*Management of class II (BMI 35–39.9 kg/m²) and class III (BMI ≥40 kg/m²) [[obesity]] in cirrhosis*
+*Source: redrawn from the AGA 2020 bariatric surgery in cirrhosis algorithm (Figure 1)*
+*[[aga-2020-bariatric-surgery-cirrhosis|AGA 2020 Clinical Practice Update: Bariatric Surgery in Cirrhosis]]*
+*HVPG = hepatic venous pressure gradient · LT = liver transplantation · SG = sleeve gastrectomy · BMI = body mass index*
 
 ---
 
@@ -164,15 +184,14 @@ Anchored to [[aga-2020-bariatric-surgery-cirrhosis]] (10 ungraded Best Practice 
 - ~**205,000** primary bariatric operations in the United States in 2018; ~**95% (198,000)** were SG (**155,000**) or RYGB (**43,000**).
 - **90-day mortality 0.1%–0.3%**; **90-day overall complication rate 7%–10%, of which 4% are major**.
 - **Age >65 y: 90-day mortality 1.3%, overall complication rate 20.1%.**
-- Flexible endoscopy is the principal method of diagnosing and treating many of these complications. Evaluation and treatment algorithms are **not standardized** and high-quality prospective data are scarce.
-- **Multidisciplinary co-management is advised (BPA 1)** — interventional radiology and bariatric/metabolic surgery co-managing, with **daily communication**. The radiologist advises on optimal imaging (upper gastrointestinal series vs oral/intravenous contrast computed tomography) and on prospects for a percutaneous drain; the surgeon advises on the anticipated morbidity of revision.
+- Flexible endoscopy is the principal method of diagnosing and treating many of these complications; algorithms are **not standardized**.
+- **Multidisciplinary co-management (BPA 1)** — interventional radiology and bariatric/metabolic surgery co-managing, with **daily communication**. Radiologist: optimal imaging (upper gastrointestinal series vs oral/intravenous contrast computed tomography), prospects for a percutaneous drain. Surgeon: anticipated morbidity of a surgical option (e.g., laparoscopic Roux-en-Y fistulojejunostomy for a post-SG leak).
 
 ### Immediate postoperative endoscopy (BPA 5)
 
 - Endoscopy may be considered in the immediate, early, and late postoperative periods **depending on hemodynamic stability**.
 - Use **carbon dioxide insufflation**; minimize pressure along fresh staple lines when advancing into the small bowel.
-- Critically ill patient, or an endoscopist without experience in the scenario → perform **in the operating room with a surgeon present**, preferably the operating surgeon.
-- Owing to the small-caliber lumens after SG and RYGB and to body habitus, keep a **low threshold for general anesthesia with airway protection**.
+- Critically ill patient, or an endoscopist without extensive experience in the scenario → perform **in the operating room with a surgeon present**, preferably the operating surgeon.
 
 ### Comorbid screening (BPA 4)
 
@@ -184,11 +203,14 @@ Anchored to [[aga-2020-bariatric-surgery-cirrhosis]] (10 ungraded Best Practice 
 ### Upper gastrointestinal hemorrhage
 
 - Most commonly at staple lines, or from an **acute marginal ulcer after RYGB**; also suspect **extraluminal bleeding** in the early postoperative period.
-- Massive bleeding → **overtube** for clot removal.
-- **Prefer through-the-scope (TTS) clips over thermal ablative methods** — thermal energy risks a consequent leak. This is the decision rule.
-- TTS clips fail → hemostatic powder (TC-325), over-the-scope clips, Padlock clip, or endoscopic suturing.
+- Small-caliber lumens after SG and RYGB plus body habitus → **low threshold for general anesthesia with airway protection**.
+- Massive bleeding → consider an **overtube** for easy clot removal.
+- Clips fail → hemostatic powder (TC-325), over-the-scope clips, Padlock clip, or endoscopic suturing.
 - Mechanical hemostasis also allows **prompt restart of venous thromboembolism prophylaxis**.
 - General approach to the bleed itself: [[upper-gi-bleeding]], [[endoscopic-hemostasis]].
+
+> [!pitfall] Clips, not heat, on a fresh staple line
+> Use mechanical methods such as **through-the-scope (TTS) clips** in preference to thermal ablative methods, to minimize the risk of a consequent leak at the site ([[aga-2021-early-complications-bariatric-surgery]]).
 
 ### Acute luminal obstruction
 
@@ -197,19 +219,19 @@ Postoperative edema or hematoma at the anastomosis — consider a **self-expanda
 | Site | Preferred stent | Note |
 |---|---|---|
 | After SG at the **incisura angularis**, or a prior laparoscopic adjustable gastric band site | Covered esophageal SEMS **secured** with endoscopic suturing or an over-the-scope stent-fixation clip | Securing is **mandatory** — the distal end may lie beyond the pylorus or gastrojejunal (GJ) anastomosis |
-| **GJ anastomosis after RYGB** | **Lumen-apposing metal stent**, if anatomy permits | — |
+| **GJ anastomosis after RYGB** | **[[lumen-apposing-metal-stents\|Lumen-apposing metal stent]]**, if anatomy permits | — |
 
 - **Large-caliber stents (15–20 mm) are safe and will not cause dehiscence of fresh staple lines.**
 - Where obstruction is malignant rather than postoperative, see [[gastric-outlet-obstruction]].
 
 ### Functional stenosis — pneumatic dilation technique (BPA 6)
 
-Downstream stenosis is what propagates a leak, so it must be treated alongside it, not after it. Technique:
+Downstream stenosis (frequently at the incisura angularis or the proximal stomach when SG is performed after a prior laparoscopic adjustable gastric band) precipitates and propagates staple-line leaks — therapy should target not only the leak but any concomitant downstream stenosis. Aggressive large-balloon pneumatic dilation lowers intraluminal gastric pressure:
 
 - Balloons **8–10 cm long, 30–40 mm diameter** — but **dilation should rarely exceed 35 mm**.
 - Endoscope **side-by-side with the balloon**, not through-the-scope (TTS balloons are for a GJ anastomotic stricture), so endoscopic *and* fluoroscopic views are maintained throughout.
 - **Fluoroscopy recommended though not mandatory** — confirm the distal balloon has not inadvertently crossed the pylorus.
-- Endoscope flush on the proximal aspect of the balloon: an **isolated ischemic ring should be seen at the stenosis**. **Confluent mucosal blanching means the sleeve lumen may be too small for that balloon** — stop.
+- Endoscope flush on the proximal aspect of the balloon: an **isolated ischemic ring should be seen at the stenosis**. **Confluent mucosal blanching → the sleeve lumen itself may be too small for this approach.**
 - **Inflate to 20 psi for 1–3 minutes**, then reinspect for a tear.
 - Tear involving the **muscularis propria or beyond** → attempt endoscopic suturing to close the defect. Perforation uncertain → inject contrast to flood the stomach and assess for extravasation.
 - **Dilations may be performed as early as 2 weeks after surgery.**
@@ -221,31 +243,11 @@ Downstream stenosis is what propagates a leak, so it must be treated alongside i
 - Expertise in interventional endoscopy: concomitant fluoroscopy, **stent deployment and retrieval**, managing stenosis, managing percutaneous drains, **pneumatic balloon dilation, incisional therapies, and endoscopic suturing**.
 - Experience with the endoscopic appearance of SG and RYGB anatomy — recognizing the staple line, what constitutes a stenosis or stricture, and the **diameter and length of stent required**.
 
-### Algorithm — class II/III obesity in cirrhosis
-
-```mermaid
-flowchart TD
-    A["Cirrhosis + class II obesity (BMI 35–39.9 kg/m²)<br/>or class III (BMI ≥40 kg/m²)"] --> B["Goal: ≥10% total body weight loss<br/>specialized nutrition + activity protocol<br/>(gradual loss, maintain muscle mass)"]
-    B -->|"Goal achieved"| C["Continue program for maintenance"]
-    B -->|"Goal not achieved"| D{"Compensated or decompensated?"}
-    D -->|"Compensated"| E{"HVPG ≥10 mm Hg, or esophagogastroduodenoscopy<br/>(EGD) + cross-sectional<br/>imaging with features of portal hypertension?"}
-    E -->|"Yes"| F["Assess liver transplant candidacy"]
-    E -->|"No"| G{"Sarcopenia?"}
-    G -->|"Present"| K["Continue specialized nutrition<br/>management and activity protocol"]
-    G -->|"Absent"| H["Assess and manage comorbidities<br/>and risk for alcohol use"]
-    H --> I["Laparoscopic sleeve gastrectomy in a bariatric<br/>program with appropriate resources<br/>+ reiterative interventions to avoid alcohol use"]
-    D -->|"Decompensated"| F
-    F -->|"LT candidate"| J["Bariatric surgery concurrent with<br/>or following liver transplantation"]
-    F -->|"Not an LT candidate"| K
-```
-
-*Figure — management pathway for class II/III [[obesity]] in cirrhosis. ([[aga-2020-bariatric-surgery-cirrhosis]])*
-
 ---
 
 ## Post-Sleeve Gastrectomy — Reflux and Barrett's Surveillance
 
-Sleeve gastrectomy is **refluxogenic**, and the resulting [[barretts-esophagus|Barrett's esophagus]] rate crosses the threshold at which the American Society for Gastrointestinal Endoscopy (ASGE) screens ([[asge-2024-gerd]], *conditional, very low quality*):
+De novo reflux is common after SG, and the pooled [[barretts-esophagus|Barrett's esophagus]] rate crosses the American Society for Gastrointestinal Endoscopy (ASGE) screening threshold ([[asge-2024-gerd]], *conditional, very low quality*):
 
 | Finding after SG | Rate |
 |---|---|
@@ -257,14 +259,17 @@ Sleeve gastrectomy is **refluxogenic**, and the resulting [[barretts-esophagus|B
 
 - **Symptomatic** → perform [[upper-endoscopy|upper endoscopy]].
 - **Asymptomatic** → consider screening endoscopy at **3 years**, then **every 5 years**.
+- Barrett's esophagus found → follow-up per existing Barrett's surveillance guidelines.
 
 ---
 
 ## Bariatric Surgery for GERD in Obesity
 
-- **[[acg-2021-gerd|American College of Gastroenterology (ACG) 2021]]:** Roux-en-Y gastric bypass is recommended for obese patients with GERD (*conditional, low quality*) — i.e. in obesity, RYGB is the antireflux operation, distinct from the fundoplication pathway on [[antireflux-surgery]].
-- Contrast with SG above, which **causes** rather than treats reflux.
-- **Repair every [[hiatal-hernia|hiatal hernia]] found during a bariatric operation** — gastric bypass, sleeve gastrectomy or adjustable band placement alike (⊕⊕⊕, weak — [[sages-2013-hiatal-hernia]]). Detection is by **"dimpling" anterior to the esophagus** or a large hernia sac. In an adjustable-band series, repairing every sliding hernia found (posterior crural approximation; an anterior approximating stitch where only dimpling was seen) **significantly reduced reoperation for band prolapse and pouch dilatation**. Evidence for combining repair with gastric bypass or sleeve gastrectomy is small case series only.
+- **[[acg-2021-gerd|American College of Gastroenterology (ACG) 2021]]** (Surgical and endoscopic options, Rec 3; *conditional, low*): **suggests considering RYGB as an option to treat GERD in obese patients** who are candidates for the procedure and willing to accept its risks and lifestyle requirements. Fundoplication and other options: [[antireflux-surgery]].
+- Contrast SG, after which de novo GERD is common (above).
+- **Repair every detected [[hiatal-hernia|hiatal hernia]] during RYGB, SG or adjustable gastric band placement** (Society of American Gastrointestinal and Endoscopic Surgeons [SAGES] 2013 Guideline 6, ⊕⊕⊕, weak — [[sages-2013-hiatal-hernia]]).
+  - Detection: **"dimpling" anterior to the esophagus**, or a large hernia sac with contents.
+  - Adjustable-band series: repairing every hernia found (posterior crural approximation; anterior stitch when only dimpling) **significantly reduced reoperation for band prolapse and pouch dilatation**. With RYGB or SG, small case series only.
 
 ---
 
@@ -274,14 +279,14 @@ Per [[aga-2024-ida-management|AGA 2024]] (Best Practice Advice 7, *unrated*):
 
 > Intravenous iron therapy should be used in individuals who have undergone bariatric procedures, particularly those that are likely to disrupt normal duodenal iron absorption, and have iron-deficiency anemia with no identifiable source of chronic gastrointestinal blood loss.
 
-- Rationale: **duodenal bypass** (especially RYGB) defeats oral iron absorption — so [[iron-deficiency-anemia|iron-deficiency anemia (IDA)]] here is a malabsorptive, not necessarily a bleeding, problem.
-- Still perform **upper endoscopy to exclude an anastomotic (marginal) ulcer** before attributing IDA to malabsorption alone.
+- Rationale: procedures that **bypass the duodenum** (especially RYGB) impair oral iron absorption, so [[iron-deficiency-anemia|iron-deficiency anemia (IDA)]] here may be malabsorptive rather than from bleeding.
+- Still perform **upper endoscopy to exclude an anastomotic ulcer**.
 
 ---
 
 ## Pregnancy After Bariatric Surgery
 
-European malabsorption consensus, Part 2 Statement 2.2.9 (ungraded; no US guideline on file covers this) ([[lenti-2025-ueg-malabsorption-part-2]]):
+European malabsorption consensus, Part 2 Statement 2.2.9 (ungraded, non-US) ([[lenti-2025-ueg-malabsorption-part-2]]):
 - **Plan pregnancy at least 1 year after bariatric surgery.**
 - **Screen for nutritional deficiencies before, during and after pregnancy** — before conception or at the first antenatal visit: blood cell count, ferritin, iron, vitamin B12, folate, thiamine, vitamin A, calcium, vitamin D.
 - **Repeat at least once per trimester**, and post-partum if breastfeeding.
@@ -290,7 +295,7 @@ European malabsorption consensus, Part 2 Statement 2.2.9 (ungraded; no US guidel
 
 ## See Also
 
-[[obesity]], [[intragastric-balloon]], [[endoscopic-bariatric-therapies]], [[bariatric-surgery-leak]], [[semaglutide]], [[glp-1-receptor-agonists]], [[nafld-masld]], [[cirrhosis]], [[portal-hypertension]], [[hepatic-venous-pressure-gradient]], [[portal-vein-thrombosis]], [[acute-on-chronic-liver-failure]], [[hepatocellular-carcinoma]], [[gerd]], [[barretts-esophagus]], [[hiatal-hernia]], [[antireflux-surgery]], [[upper-endoscopy]], [[upper-gi-bleeding]], [[endoscopic-hemostasis]], [[gastric-outlet-obstruction]], [[proton-pump-inhibitors]], [[iron-deficiency-anemia]], [[liver-transplantation]]
+[[obesity]], [[intragastric-balloon]], [[endoscopic-bariatric-therapies]], [[bariatric-surgery-leak]], [[semaglutide]], [[glp-1-receptor-agonists]], [[nafld-masld]], [[cirrhosis]], [[portal-hypertension]], [[hepatic-venous-pressure-gradient]], [[portal-vein-thrombosis]], [[acute-on-chronic-liver-failure]], [[hepatocellular-carcinoma]], [[gerd]], [[barretts-esophagus]], [[hiatal-hernia]], [[antireflux-surgery]], [[upper-endoscopy]], [[upper-gi-bleeding]], [[endoscopic-hemostasis]], [[gastric-outlet-obstruction]], [[lumen-apposing-metal-stents]], [[proton-pump-inhibitors]], [[iron-deficiency-anemia]], [[liver-transplantation]]
 
 ---
 

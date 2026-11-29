@@ -187,7 +187,7 @@ All conditional recommendations — outcomes are broadly equivalent, so these ar
 
 | # | Attribute | How it is graded / measured |
 |---|---|---|
-| 1 | **Depth of the anterior and posterior grooves** | **shallow / moderate / deep** — the discriminating feature between operations (table below) |
+| 1 | **Depth of the anterior and posterior grooves** | **absent / shallow (groove visible) / deep (final depth hidden)** per Figure 9 (text also uses shallow / moderate / deep) — the discriminating feature between operations (table below) |
 | 2 | **Apposition of the valve collar to the endoscope** | Gauged **relative to the endoscope diameter**, along the **whole length** of the valve. The tightest point may be at the lip **or anywhere along the collar** — **it is the narrowest part that matters functionally**, and it may be proximal. **Record any resistance to passage of the scope** |
 | 3 | **Length of the valve** | **Apex of the angle of His → diaphragm.** (Intragastric fundoplication length = **lip to base** of the valve endoscopically) |
 | 4 | **Position of the squamocolumnar junction (SCJ) relative to the lip of the valve** | Reflects whether **intra-abdominal esophageal length** was restored. Read from retroflexion (SCJ vs valve lip from below) or antegrade (vs the caudal end of the esophagus/wrap) |
@@ -222,7 +222,7 @@ Plus, after **any** procedure that included hiatal hernia repair: **the hiatal a
 - **Without these maneuvers the valve is routinely under-graded**, which is a major source of interobserver variability.
 - Position toward the greater curvature with **~2 cm of endoscope visible**; image the whole valve, or take **separate anterior and posterior groove images**.
 
-**Expected appearance by operation** — anterior (Dor/Watson) and posterior (Toupet) wraps give **mirror-image groove patterns**, the single most useful discriminator at endoscopy:
+**Expected appearance by operation** — anterior (Dor/Watson) and posterior (Toupet) wraps give **mirror-image groove patterns**:
 
 | Procedure | Wrap geometry | Anterior groove | Posterior groove | Endoscopic notes |
 |---|---|---|---|---|

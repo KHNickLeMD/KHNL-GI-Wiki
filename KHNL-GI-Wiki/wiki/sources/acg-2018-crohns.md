@@ -3,9 +3,10 @@ title: "ACG Clinical Guideline: Management of Crohn's Disease in Adults (2018)"
 category: source
 tags: [crohns-disease, ibd, anti-tnf, immunomodulator, biologics, fistula, natalizumab, vedolizumab, ustekinumab, postoperative-cd, montreal-classification]
 created: 2026-06-09
-updated: 2026-10-21
+updated: 2026-11-29
 sources: []
 raw: "GI Guidelines/ACG/ACG 2018 Management of Crohn’s Disease in Adults.pdf"
+verified: 2026-11-29
 ---
 
 > ⚠ **Historical / superseded source.** Captured for landmark and historical reference. Superseded by [[acg-2025-crohns|ACG Clinical Guideline: Management of Crohn's Disease in Adults (2025)]] and [[aga-2025-crohns-pharm|AGA Pharmacologic Management of Moderate–Severe Crohn's Disease (2025)]]. Where the two editions differ, the newer guideline governs.

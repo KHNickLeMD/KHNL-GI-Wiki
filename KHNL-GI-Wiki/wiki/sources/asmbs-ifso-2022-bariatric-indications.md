@@ -3,9 +3,10 @@ title: "2022 American Society for Metabolic and Bariatric Surgery (ASMBS) and In
 category: source
 tags: [obesity, bariatric-surgery, metabolic-surgery, bmi, asmbs, ifso, indications]
 created: 2026-10-27
-updated: 2026-10-27
+updated: 2026-11-29
 sources: []
 raw: "GI Guidelines/Other/ASMBS-IFSO 2022 Indications for Metabolic and Bariatric Surgery (Eisenberg).pdf"
+verified: 2026-11-29
 ---
 
 ## Bibliographic Info
@@ -20,7 +21,7 @@ raw: "GI Guidelines/Other/ASMBS-IFSO 2022 Indications for Metabolic and Bariatri
 
 A joint ASMBS–IFSO statement that **replaces the 1991 National Institutes of Health (NIH) Consensus Statement** as the eligibility standard for metabolic and bariatric surgery (MBS). The 1991 threshold — **body mass index (BMI) ≥40 kg/m², or ≥35 kg/m² with co-morbidities** — had been applied universally by providers, hospitals and insurers for three decades. The 2022 statement lowers and simplifies it.
 
-The document is **narrative, not GRADE-rated**: it numbers nothing and assigns no strength or evidence grade to any statement. Its operative content is a **"Major updates to 1991 NIH guidelines" box** (5 bullets) at the front and an **11-bullet Conclusion** at the back; the body sections argue each one. Both lists are reproduced below with the document's own wording and thresholds.
+The document is **narrative, not GRADE-rated**: it numbers nothing and assigns no strength or evidence grade to any statement. Its operative content is a **"Major updates to 1991 NIH guidelines" box** (5 bullets) at the front and a **12-bullet Conclusion** at the back (the first bullet is background on the 1991 NIH statement; the other 11 are reproduced); the body sections argue each one. Both lists are reproduced below with the document's own wording and thresholds.
 
 Beyond the BMI thresholds it does three things that change referral practice: it **removes the upper age limit**, it treats several formerly-excluding conditions (very high BMI, compensated cirrhosis, heart failure, end-stage organ disease awaiting transplant) as **reasons to operate rather than reasons to decline**, and it states that **insurance-mandated preoperative weight loss has no supporting data** and should not gate the operation.
 
@@ -35,7 +36,7 @@ Beyond the BMI thresholds it does three things that change referral practice: it
 4. Long-term results of MBS consistently demonstrate safety and efficacy.
 5. Appropriately selected **children and adolescents** should be considered for MBS.
 
-### Conclusion statements (11, ungraded and unnumbered in the original; numbering here is the wiki's)
+### Conclusion statements (11 operative of 12, ungraded and unnumbered in the original; numbering here is the wiki's)
 1. Long-term data consistently show the **safety, efficacy and durability** of MBS for clinically severe obesity and its co-morbidities, with **decreased mortality** compared with nonoperative treatment.
 2. **MBS is recommended for BMI ≥35 kg/m²**, regardless of presence, absence or severity of co-morbidities.
 3. **MBS is recommended in patients with type 2 diabetes (T2D) and BMI ≥30 kg/m².**
@@ -49,11 +50,11 @@ Beyond the BMI thresholds it does three things that change referral practice: it
 11. Severe obesity is a **chronic disease requiring long-term management after primary MBS**, which may include **revisional surgery or other adjuvant therapy**.
 
 ### Supporting detail from the body sections
-- **Why the BMI 30–34.9 band moved.** Medical weight loss is considered more durable below BMI 35 than at or above it, so a trial of nonsurgical therapy is recommended first in this band — but it is **not** required above BMI 35, where nonsurgical options are described as ineffective for substantial sustained loss.
+- **Why the BMI 30–34.9 band moved.** Medical weight loss is considered more durable below BMI 35 than at or above it, so a trial of nonsurgical therapy is recommended first in this band; at BMI ≥35 nonsurgical options are described as ineffective for substantial sustained loss and MBS is strongly recommended regardless of co-morbidities.
 - **Asian populations:** BMI does not capture visceral adiposity; cardiometabolic risk occurs at a lower BMI, so the obesity risk zones shift to **25–27.5 kg/m²**.
 - **Older adults:** complications are slightly higher in septuagenarians, but **co-morbidity burden and choice of operation predict 30-day adverse outcomes better than age**; **frailty**, not age, is independently associated with complications.
 - **Children/adolescents:** MBS **does not impair pubertal development or linear growth**, so **no specific Tanner stage or bone age is required**. Syndromic obesity, developmental delay, autism spectrum disorder and a history of trauma are **increasingly not** treated as contraindications.
-- **BMI >60 kg/m²:** no consensus on the best operation; MBS is **safe and effective** here and is the **preferred method** of achieving clinically significant weight loss at extreme BMI. (Mortality risk rises with BMI and older studies implicated BMI >50 kg/m²; newer series found no significant difference above vs below 60, and MBS has been performed safely above 70.)
+- **BMI >60 kg/m²:** no consensus on the best operation; MBS is **safe and effective** here and **should be considered as a preferred method** of achieving clinically significant weight loss at extreme BMI. (Mortality risk rises with BMI and older studies implicated BMI >50 kg/m²; others found no significant difference above vs below 60, and MBS has been performed safely above 70.)
 - **Cirrhosis:** obesity carries a **3-fold increase in risk of decompensation** in known cirrhosis; MBS is associated with an **88% risk reduction in progression of nonalcoholic steatohepatitis (NASH) to cirrhosis**. **Compensated cirrhosis** raises perioperative mortality but it **remains <1%**, and the benefit is significant. **Data in clinically significant portal hypertension are sparse** — patient and procedure selection are what determine outcome.
 - **Bridge to other treatment:** joint arthroplasty (some orthopedic societies discourage hip/knee replacement above BMI 40); **large chronic abdominal wall hernia** — MBS first as a staged procedure before definitive repair; **organ transplantation** — >50% of patients with end-stage renal disease and severe obesity are listed for kidney transplant within 5 years of MBS, and MBS is safe and effective as a bridge to liver transplantation in selected otherwise-ineligible patients.
 - **Heart failure:** MBS before transplant or left ventricular assist device (LVAD) placement is performed with low morbidity/mortality; prior MBS was associated with a **3-fold higher probability of later heart transplantation** in an LVAD cohort.

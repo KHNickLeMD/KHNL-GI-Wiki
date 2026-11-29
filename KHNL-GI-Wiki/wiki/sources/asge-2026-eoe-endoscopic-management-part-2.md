@@ -3,9 +3,10 @@ title: "ASGE Consensus Recommendations on the Endoscopic Management of Eosinophi
 category: source
 tags: [eoe, esophageal, endoscopy, pediatric, monitoring, dilation, consensus, asge]
 created: 2026-11-11
-updated: 2026-11-11
+updated: 2026-11-29
 sources: []
 raw: "GI Guidelines/ASGE/ASGE 2026 EoE Endoscopic Management Consensus Part 2 (Dellon).pdf"
+verified: 2026-11-29
 ---
 
 ## Bibliographic Info
@@ -96,7 +97,7 @@ Grading: this document assigns **no evidence grades and no strength-of-recommend
 - Standard **"turn and suction"** technique; **single bites** should be considered to improve specimen quality.
 - At least 6 specimens from ≥2 levels maximizes sensitivity; **target active inflammatory findings** (especially furrows and exudates) to increase yield — but exudates can be washed or pushed off by scope advancement or dilator passage.
 - Target residual findings post-treatment; if findings are only mid-esophageal, either take an extra set there or include the mid-esophagus with the proximal sampling.
-- Whether to split specimens into separate pathology jars is a matter of clinical context — few data. With **systemic** therapy (diet, biologics, PPI) specimens may be combined; with **topical** therapy, effect can differ by esophageal level, so separating them may make sense. If not separated and endoscopic activity differs by level, document that in the endoscopy report.
+- Whether to split specimens into separate pathology jars is a matter of clinical context — few data. With **systemic** therapy (diet, biologics, PPI) specimens could be combined (although some data suggest a differential effect by location with PPIs); with **topical** therapy, effect can differ by esophageal level, so separating them may make sense. If not separated and endoscopic activity differs by level, document that in the endoscopy report.
 
 **Pediatric detail**
 - Infants and toddlers cannot self-report; parents describe difficulty advancing solids, delayed oral feeding skills, low intake volume, prolonged mealtimes.
@@ -105,14 +106,14 @@ Grading: this document assigns **no evidence grades and no strength-of-recommend
 - EREFS total **0–9**, scored on the overall worst finding: edema present (1) or absent (0); rings mild (1), moderate (2), severe (3), absent (0); exudates mild (1), severe (2), absent (0); furrows mild (1), severe (2), absent (0); stricture present (1) or absent (0), with the esophageal diameter estimated in millimeters. Individual feature grades should be reported at each endoscopy; a visual atlas in the endoscopy suite can help.
 - uTNE takes **<10 minutes** and saves patients ~2 hours in hospital versus endoscopy with anesthesia; main adverse events are vomiting/spitting up and epistaxis. Virtual-reality goggles improve satisfaction.
 - Esophageal string test: capsule on a string dwells in the esophagus ~1 hour absorbing eosinophil-derived proteins (major basic protein, eosinophil-derived neurotoxin, Charcot-Leyden crystal protein/galectin-10, eotaxin-3, eosinophil peroxidase); **eotaxin-3 + major basic protein together predict histologic activity**. 98% of children and 96% of adults would use it again; 74% of children prefer it to endoscopy with anesthesia.
-- Pediatric dilation safety: systematic review of 845 patients (87 children) — >95% symptom improvement; largest single-center series of 68 pediatric EoE dilations — **no perforations or significant hemorrhage, 14.7% postprocedure pain**, with no difference in adverse events by disease activity. Dilation may therefore be done at the initial endoscopy for a detected stricture, or deferred until after inflammation is controlled if symptoms persist.
+- Pediatric dilation safety: systematic review of 845 patients (87 children) — >95% symptom improvement; largest single-center series of 68 pediatric EoE dilations — **no perforations or significant hemorrhage, 14.7% postprocedure pain**, with no difference in adverse events by disease activity. In symptomatic pediatric patients, dilation can be considered at the initial endoscopy, or deferred until after inflammation is controlled if symptoms persist.
 - Feeding difficulties occur in up to **17%** of children with EoE; learned maladaptive behaviors in **94%** of those with EoE plus a feeding disorder. Advancing feeding therapy too aggressively during active disease may be counterproductive — address active inflammation or narrowing first. If feeding therapy plateaus, reassess treatment adherence and disease activity.
 - Transition: 78% of teens and 76% of parents had no knowledge of health-care transition; one cohort showed **16% loss to follow-up**, averaging 299 days between the last pediatric and first adult visit and 790 days between procedures, with more symptoms and medication non-adherence after transfer.
 - The 2016 FDA black-box warning on anesthesia in children under 3 years is part of the rationale for less-invasive monitoring.
 
 **Disease-activity assessment**
 - Eosinophil-depleting agents (lirentelimab, benralizumab) achieved high histologic response with **no** improvement in symptoms or endoscopic endpoints — the argument against peak count as a sole metric. Agents targeting mast cells or fibrosis may not change eosinophil density yet still improve disease activity.
-- Validated multi-feature measures: the EoE histologic scoring system (8 features, only 1 of which is eosinophil density), EREFS, and the Index of Severity for EoE (I-SEE; symptoms, complications, endoscopic and histologic inflammation and fibrosis; available as a downloadable app).
+- Validated multi-feature measures: the EoE histologic scoring system (8 features, only 1 of which is eosinophil density) and EREFS. Newly described (utility listed as a research need): the Index of Severity for EoE (I-SEE; symptoms, complications, endoscopic and histologic inflammation and fibrosis; available as a downloadable app).
 - Distinguish **inflammatory** (exudates, furrows, edema) from **fibrotic** (rings, strictures) endoscopic features — short-term treatment should resolve the former, not the latter.
 - Discordance between symptoms and biology runs both ways: adaptive eating behaviors and prior dilation mask activity; conversely symptoms persist with unrecognized or undilated narrowing, esophageal hypersensitivity/hypervigilance, superimposed dysmotility, or candidiasis complicating treatment. Overlap with avoidant/restrictive food intake disorder can look the same.
 - **IMPACT** coping modifications: **I**mbibe fluids, **M**odify foods, **P**rolong mealtime, **A**void hard textures, **C**hew excessively, **T**urn away from tablets and pills.
@@ -132,7 +133,7 @@ Grading: this document assigns **no evidence grades and no strength-of-recommend
 ## Contradictions / Open Questions
 
 - **Dupilumab response interval.** [[acg-2025-eoe|ACG 2025]] checks response at 12–24 weeks; this document says assessment "typically takes place at 24 weeks," with earlier monitoring in more severe disease or frequent dilation. Compatible, but ASGE 2026 is the newer tier-1 source and its *up to 24 weeks* wording governs the page.
-- **Stricture-detection sensitivity figures differ by cutoff and comparator** across sources: 14.7% (any perceived narrowing), 25% (≤15 mm), and 33% (≤13 mm vs esophagram). All three are reported; none contradicts another — the cutoff is the qualifier and must travel with the number.
+- **Stricture-detection sensitivity figures differ by cutoff and comparator** across sources: 14.7% (any perceived narrowing, [[asge-2022-eoe-endoscopic-approach-consensus]]), 25% (≤15 mm) and 33% (≤13 mm vs esophagram). All three are reported; none contradicts another — the cutoff is the qualifier and must travel with the number.
 - **I-SEE remains unvalidated** — same open question as [[i-see-2022-eoe-severity-index]]; this document uses it as one of the comprehensive measures without resolving the validation gap.
 - This document deliberately does **not** restate Part 1 of the ASGE consensus (endoscopic diagnosis, endoscopic grading, esophageal dilation), so its statements must be read alongside that document rather than as a stand-alone endoscopic approach to EoE.
 - No evidence grading at all: percent agreement is the only quantifier the document provides, so no GRADE-style strength can be cited from it.

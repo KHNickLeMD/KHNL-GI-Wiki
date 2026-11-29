@@ -3,9 +3,10 @@ title: "ACG Clinical Guideline: Ulcerative Colitis in Adults (2019)"
 category: source
 tags: [ulcerative-colitis, ibd, 5-asa, anti-tnf, asuc, surveillance, grade]
 created: 2026-06-09
-updated: 2026-10-08
+updated: 2026-11-29
 sources: []
 raw: "GI Guidelines/ACG/ACG 2019 Ulcerative Colitis in Adults.pdf"
+verified: 2026-11-29
 ---
 
 > ⚠ **Historical / superseded edition.** Superseded by [[acg-2025-uc|ACG Clinical Guideline: Ulcerative Colitis in Adults (2025)]]; moderate-to-severe drug positioning is further updated by [[aga-2024-uc-pharm|AGA Clinical Practice Guideline on the Pharmacological Management of Moderate-to-Severe Ulcerative Colitis (2024)]]. Records the positions the 2019 edition took — see [[#Contradictions / Open Questions]] for what changed.
@@ -229,7 +230,7 @@ The 2025 edition reproduces all five tables, so the full criteria live on the en
 - **Oxford index** at day 3 of IVCS: **>8 bowel movements**, *or* **3–8 bowel movements with CRP >45 mg/L** → colectomy in **85%**. Partial response **40%**, complete response **5%**.
 - Children: **PUCAI >45 at day 3** or **>70 at day 5** predicted IVCS failure. Other failure predictors: hypoalbuminemia, colonic dilation, **ESR >75 mm/hr**, **temperature >38 °C**.
 - **UCEIS ≥5** → 50% rescue therapy, 33% colectomy (vs 27% and 9% at UCEIS ≤4). **UCEIS ≥7** outperformed Mayo endoscopic subscore 3 for predicting colectomy.
-- Plain film: thickened wall, loss of haustration, mucosal islands; **transverse colon diameter >5.5 cm** predicts worse outcome. CT only for suspected extraluminal complication/perforation or unclear CD vs UC.
+- Plain film: thickened wall, loss of haustration, mucosal islands; **transverse colon diameter >5.5 cm** predicts worse outcome. CT only for suspected extraluminal complication/perforation, or in newly diagnosed patients when CD vs UC is unclear on sigmoidoscopy.
 - Toxic megacolon occurs in **<5%** of ASUC. Absolute indications for surgery in ASUC: toxic megacolon, perforation, uncontrolled severe hematochezia, multiorgan dysfunction. Preferred operation: **subtotal or total colectomy with end ileostomy**.
 - VTE prophylaxis = **low-molecular-weight heparin**, apparently safe despite active bleeding.
 - IVCS response usually by **3–5 days**; further response after **7 days** unlikely, so prolonging IVCS beyond that without rescue cannot be recommended. No benefit above **60 mg methylprednisolone**; single, divided, or continuous dosing equivalent.
@@ -237,7 +238,7 @@ The 2025 edition reproduces all five tables, so the full criteria live on the en
 **Dosing the source gives**
 
 - **Cyclosporine** ASUC target **2 mg/kg** (comparable response and colectomy rate to 4 mg/kg, fewer adverse events); drug levels **200–400** — ACG 2019 gives the range without units. Infliximab **may be preferred** instead in patients who previously failed immunomodulator therapy and in those with **albumin <23 g/L**; low serum cholesterol or magnesium raises the risk of neurologic adverse events from cyclosporine.
-- **Infliximab** rescue **5 mg/kg** at weeks **0, 2, 6**.
+- **Infliximab** rescue: the guideline gives no regimen — the placebo-controlled RCT used a single **5 mg/kg** infusion; the CYSIF trial arm used **5 mg/kg** at weeks **0, 2, 6**.
 - Combination induction: infliximab **5 mg/kg** (0, 2, 6 wk) + **azathioprine 2.5 mg/kg orally** — superior to either alone at 16 wk in anti-TNF- and immunomodulator-naive patients with normal thiopurine methyltransferase activity.
 - **Vedolizumab** maintenance **300 mg intravenously every 8 weeks**; **tofacitinib** maintenance **5 or 10 mg b.i.d.**; **methotrexate** parenteral **25 mg/wk** (not superior to placebo for maintenance).
 - **[[tacrolimus|Tacrolimus]]** optimal target trough **10–15 ng/mL** in steroid-refractory UC; long-term outcome and colectomy data are limited. ACG 2019 discusses tacrolimus in the text but makes no recommendation or key concept statement on it.
@@ -280,7 +281,7 @@ Positions stated as *unable to recommend* — neither for nor against:
 ## Contradictions / Open Questions
 - **Superseded by [[acg-2025-uc]]** for drug positioning. Agents licensed for UC after 2019 are absent: ustekinumab, ozanimod, etrasimod, upadacitinib, mirikizumab, risankizumab, guselkumab. The 2025 edition also prefers vedolizumab over adalimumab and adds IUS as a monitoring tool — neither position exists here.
 - **Only tofacitinib** is named among Janus kinase inhibitors; later class safety restrictions are not addressed.
-- Both editions define proctitis identically in their key concepts (within 18 cm of the anal verge, distal to the rectosigmoid junction); the ≤15 cm figure in the 2025 body text has no counterpart here.
+- Both editions define proctitis identically in their key concepts (within 18 cm of the anal verge, distal to the rectosigmoid junction).
 - **Recommendation 30 reads "we recommend against … (conditional recommendation, low quality of evidence)"** — the document pairs *recommend* with *Conditional*. Reproduced as printed; the same pairing appears in recommendation 33.
 - **Recommendations 18 and 31 are the same statement** (against systemic corticosteroids for maintenance), printed once in each maintenance section. Both are in the document.
 - [[aga-2024-uc-pharm]] and [[aga-2023-biomarkers-uc]] post-date this edition and carry the current positions on sequencing and biomarker-based monitoring.
