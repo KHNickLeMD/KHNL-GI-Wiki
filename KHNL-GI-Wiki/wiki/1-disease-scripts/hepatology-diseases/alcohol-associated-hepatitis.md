@@ -170,7 +170,7 @@ flowchart TD
 
 ### Severe AH (MELD >20)
 
-**Prednisolone 40 mg/day orally (PO) × 28 days** — first-line ([[acg-2024-ald]] Rec 17; [[aasld-2020-ald]] Guidance Statement [GS] 14, which frames eligibility as MDF ≥32):
+**Prednisolone 40 mg/day orally (PO) × 28 days** — first-line ([[acg-2024-ald]] Rec 17; [[aasld-2020-ald]] guidance, which frames eligibility as MDF ≥32):
 
 - **Evidence:** individual-patient-data meta-analysis (11 randomized controlled trials [RCTs], n = 2,111) — 28-day mortality hazard ratio 0.64 (95% confidence interval [CI] 0.48–0.86). STOPAH (n = 1,103) — odds ratio 0.609 for 28-day survival (P = 0.015), **no benefit at 90 days or 1 year**.
 - Even the highest MDF quartile (≥68) responded similarly — a very high score does not preclude treatment, but demands a careful search for occult infection and multiorgan failure.
@@ -189,14 +189,14 @@ flowchart TD
 - **Two organ failures** → response probability ~40%; decide case by case (Statement 19, B1).
 - Steroids raise **invasive fungal infection** risk, especially in ACLF → stop promptly in non-responders (typically after 4–7 d), no taper needed.
 
-**IV N-acetylcysteine (NAC) — add it to prednisolone** ([[acg-2024-ald]] **Rec 20**, *strong, moderate*; [[aasld-2020-ald]] GS-15 calls it a possible benefit — the newer ACG grading governs):
+**IV N-acetylcysteine (NAC) — add it to prednisolone** ([[acg-2024-ald]] **Rec 20**, *strong, moderate*; [[aasld-2020-ald]] guidance calls it a possible benefit — the newer ACG grading governs):
 
 - No dose is printed in ACG 2024; the network meta-analysis benefit it cites was for prednisolone plus **5 days of NAC infusion** ([[acg-2024-ald]]).
 - Evidence: Nguyen-Khac RCT — 1-month mortality **8% vs 24%** with prednisolone + placebo (P = 0.006), no benefit at 3 or 6 months; network meta-analysis (22 RCTs, n = 2,621) relative risk 0.28.
 
 **What not to give:**
 
-- **Pentoxifylline — abandoned.** [[aasld-2020-ald]] GS-19 no longer recommends it; [[acg-2024-ald]] **Rec 18** recommends **against** it (*strong, moderate*). STOPAH showed no benefit at any time point. ⚠ A reversal of the 2010 AASLD guideline, which recommended it.
+- **Pentoxifylline — abandoned.** [[aasld-2020-ald]] guidance no longer recommends it; [[acg-2024-ald]] **Rec 18** recommends **against** it (*strong, moderate*). STOPAH showed no benefit at any time point. ⚠ A reversal of the 2010 AASLD guideline, which recommended it.
 - **No universal antibiotic prophylaxis** ([[acg-2024-ald]] **Rec 15**, *strong, moderate*). Prednisolone + antibiotic × 30 days lowered cumulative infections (42 vs 59 events; hazard ratio 0.616, P = 0.015) but **not 60-day mortality** (24 vs 31 deaths). Treat documented infection only.
 - **Granulocyte colony stimulating factor and microbiome-based therapies — insufficient data** to determine a role ([[acg-2024-ald]] **Rec 19**, *conditional, moderate*).
 
@@ -210,12 +210,12 @@ flowchart TD
 ### Supportive Care
 
 - **Nutrition — near-universally malnourished.** Goal **35 kcal/kg/day with 1.2–1.5 g/kg/day protein**; intake **<21 kcal/kg/day mandates nutrition support**, preferably oral then enteral ([[acg-2024-ald]] Rec 16, *strong, moderate*). **Thiamine before any glucose-containing fluid.** Targets, the escalation order and the micronutrients are on [[nutrition-in-liver-disease]].
-- **Abstinence is the single determinant of long-term survival** ([[aasld-2020-ald]] GS-18); AUD pharmacotherapy and behavioural treatment are on [[alcohol-associated-liver-disease]]. Alcohol withdrawal can coexist with [[hepatic-encephalopathy]] — distinguish them before escalating sedation.
+- **Abstinence is the single determinant of long-term survival** ([[aasld-2020-ald]] guidance); AUD pharmacotherapy and behavioural treatment are on [[alcohol-associated-liver-disease]]. Alcohol withdrawal can coexist with [[hepatic-encephalopathy]] — distinguish them before escalating sedation.
 - Manage [[ascites]]/SBP, AKI, hepatic encephalopathy and [[variceal-upper-gi-bleeding|variceal bleeding]] as in decompensated [[cirrhosis]].
 
 ### Early Liver Transplantation
 
-**ELT is for the steroid non-responder, and selection is the whole intervention.** [[aasld-2020-ald]] GS-22 supports it in carefully selected severe AH non-responders with favourable psychosocial profiles; a fixed abstinence interval is **not** a listing criterion — the 2026 consensus calls a minimum abstinence period inappropriate before waitlisting, given the very high short-term mortality ([[aasld-easl-2026-aclf-global-consensus]] Statement 21, B1); early LT is the only intervention with substantial survival benefit for severe AH unresponsive to medical therapy and for advanced ACLF (see [[alcohol-associated-liver-disease]] for the ALD-wide transplant rules).
+**ELT is for the steroid non-responder, and selection is the whole intervention.** [[aasld-2020-ald]] guidance supports it in carefully selected severe AH non-responders with favourable psychosocial profiles; a fixed abstinence interval is **not** a listing criterion — the 2026 consensus calls a minimum abstinence period inappropriate before waitlisting, given the very high short-term mortality ([[aasld-easl-2026-aclf-global-consensus]] Statement 21, B1); early LT is the only intervention with substantial survival benefit for severe AH unresponsive to medical therapy and for advanced ACLF (see [[alcohol-associated-liver-disease]] for the ALD-wide transplant rules).
 
 **Candidate criteria** (center-dependent, not universal):
 
