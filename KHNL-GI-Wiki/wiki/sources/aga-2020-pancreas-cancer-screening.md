@@ -3,9 +3,10 @@ title: "AGA Clinical Practice Update on Pancreas Cancer Screening in High-Risk I
 category: source
 tags: [pancreatic-cancer, screening, surveillance, genetics, eus, mri, peutz-jeghers, cdkn2a, brca, hereditary-pancreatitis]
 created: 2026-09-03
-updated: 2026-09-03
+updated: 2026-11-29
 sources: []
 raw: "GI Guidelines/AGA/AGA 2020 CPU Pancreas Cancer Screening High-Risk.pdf"
+verified: 2026-11-29
 ---
 
 ## Bibliographic Info
@@ -18,7 +19,7 @@ raw: "GI Guidelines/AGA/AGA 2020 CPU Pancreas Cancer Screening High-Risk.pdf"
 
 ## Summary
 
-A 13-statement AGA Clinical Practice Update (CPU) defining **who** to screen for pancreas cancer, **when to start**, **with what**, and **how often**. Explicitly *not* a formal systematic review — it is expert opinion built on reports of pancreas cancer screening studies in high-risk individuals, and it deliberately scopes itself to **primary screening rather than management of abnormal results**. That scope boundary matters: it is why the CPU supplies start ages and intervals in detail but says almost nothing about operative thresholds.
+A 13-statement AGA Clinical Practice Update (CPU) defining **who** to screen for pancreas cancer, **when to start**, **with what**, and **how often**. Explicitly *not* a formal systematic review — it is expert opinion built on reports of pancreas cancer screening studies in high-risk individuals, and it deliberately scopes itself to **primary screening rather than management of abnormal results**. That scope boundary matters: it is why the CPU supplies start ages and intervals in detail but gives no operative size threshold, only the resection target most studies used (PanIN3, high-grade-dysplasia cysts, T1N0M0 tumors).
 
 The framing is that pancreas cancer is too rare to screen broadly — age-adjusted incidence 12.9/100,000 p-y against a death rate of 11.0/100,000 p-y, general-population lifetime risk ~1.3% — so the entire program depends on isolating populations whose lifetime risk exceeds the conventional **>5%** high-risk threshold. 85–90% of cases are sporadic; only 5–10% are familial and 3–5% due to inherited genetic syndromes. **Best Practice Advice (BPA) 5 is a hard negative: do not screen average-risk individuals.**
 
@@ -96,7 +97,7 @@ Start ages are **50, or 10 years younger than the earliest familial onset**, dro
 - Meta-analysis, 1,551 familial high-risk individuals across 16 studies: pancreas cancer, pancreatic intraepithelial neoplasia grade 3 (PanIN3), or intraductal papillary mucinous neoplasm (IPMN) with high-grade dysplasia detected in **1.82%** (30 subjects). **6%** (93 patients) underwent surgery; surgical pathology showed **low-grade lesions in 68.1%** of resections.
 - US Preventive Services Task Force (USPSTF) 2019 systematic review, 13 studies / 1,317 high-familial-risk patients (computed tomography [CT], MRI, or EUS; known-genetic-syndrome-only populations excluded): 18 pancreas cancers = **15.6 cases per 1,000 persons**. 57 underwent surgery — 14 pancreas cancer, 38 precursor lesions, 5 neuroendocrine tumors/liver hyperplasia/serous cystadenoma.
 - CDKN2A MRI cohort (n=79): 9 invasive cancers over median 4 years; **number needed to screen (NNS) 11** to detect and treat 1 pancreas cancer.
-- Cohort of 354 high-risk individuals: median survival **5.3 y** (interquartile range [IQR] 1.2–11.1) in 20 diagnosed during surveillance vs **1.4 y** (IQR 0.4–3.5) in 4 who did not undergo recommended surveillance.
+- Cohort of 354 high-risk individuals: median survival **5.3 y** (interquartile range [IQR] 1.2–11.1) in 20 diagnosed with pancreas malignancy or high-grade precursor neoplasm during surveillance vs **1.4 y** (IQR 0.4–3.5) in 4 who did not undergo recommended surveillance.
 - Screen-detected cancers: 1-year survival **90%**, 5-year **60%**; **90%** resectable when detected during surveillance.
 
 ### Modality
@@ -105,10 +106,18 @@ Start ages are **50, or 10 years younger than the earliest familial onset**, dro
 - EUS-guided fine-needle aspiration (EUS-FNA) allows precise lesion sampling.
 - Diagnostic yield ranges are extremely wide: EUS-based **0 (97.5% CI 0.0–16.9) to 68.2 (95% CI 14.3–186.6)** per 1,000 (9 studies, 885 patients); MRI-based **0 (97.5% CI 0.0–16.9) to 75 (95% CI 15.7–203.9)** per 1,000 (8 studies, 842 patients).
 - ⚠ **Inability to reliably detect and distinguish PanINs is a stated limitation** of current imaging.
-- Endoscopic retrograde cholangiopancreatography (ERCP) has been **supplanted** as a screening modality because of pancreatitis risk.
+- Endoscopic retrograde cholangiopancreatography (ERCP) has been **supplanted** as a screening modality because of pancreatitis risk, and computed tomography (CT) because of radiation exposure.
+
+### Surveillance intervals and resection target (narrative, "How Frequently…" section)
+- Many high-risk screening studies used intervals of **6–12 months**, with **follow-up of abnormal findings** (e.g. main pancreatic duct stricture or a **<1 cm solid lesion**) **within 3–6 months**.
+- **≥3 pancreas cysts or main-duct dilation at baseline** = risk factor for progression (cohort of 354 high-risk individuals, up to 16 y).
+- Average-risk cyst surveillance intervals depend on high-risk features and size, typically **6–24 months**; IPMN progression ~**0.25%/y** in average-risk individuals. **High-risk individuals with cysts without high-risk features: intervals the same as or more intensive than average-risk.**
+- 9 of 10 surveillance-detected adenocarcinomas were resectable (85% 3-y survival) vs 1 of 4 symptomatic (25%).
+- **Target threshold for surgical resection in most studies:** PanIN3, cystic lesions with high-grade dysplasia, or localized small solid tumors (T1N0M0).
+- **Hereditary pancreatitis:** surveillance and management are challenging and **should be performed at expert centers**. Family history of pancreas cancer matters for identified mutations **other than** Peutz–Jeghers syndrome or hereditary pancreatitis with longstanding chronic calcific pancreatitis.
 
 ### Harms
-- Perioperative mortality after pancreatectomy for neoplastic disease **3.7–4.6%** historically, more recent estimates closer to **2%**; surgery for screen-detected lesions in 48 high-risk individuals had **no mortality** and morbidity comparable to other indications.
+- Perioperative mortality after pancreatectomy for neoplastic disease **3.7–4.6%** outside of screening studies, more recent estimates closer to **2%**; surgery for screen-detected lesions in 48 high-risk individuals had **no mortality** and morbidity comparable to other indications.
 - Total pancreatectomy morbidity/mortality must be weighed against **20%** risk of metachronous pancreas cancer in the remnant pancreas.
 - Risk of resections of uncertain benefit — benign/low-risk lesions and already-metastatic disease; current imaging **lacks specificity to distinguish low- from high-grade precursor lesions**.
 - Procedural harms: intravenous contrast, EUS-guided pancreas biopsy, anesthesia, and workup of incidental non-pancreatic findings.
@@ -123,7 +132,8 @@ Start ages are **50, or 10 years younger than the earliest familial onset**, dro
 
 - **Start-age concordance, with one addition.** BPA 6's ages (50 / 40 for CDKN2A and PRSS1 / 35 for Peutz–Jeghers) agree with [[asge-2022-pancreatic-cancer-screening|ASGE 2022]]. This CPU adds the **"or 10 years younger than the initial age of familial onset"** clause, which ASGE's fixed-age table does not carry, and it cites ACG as the origin of that rule. Where a kindred's earliest onset is <60, this clause starts screening earlier than the fixed table would.
 - **Family-history requirement — a real divergence from ASGE 2022.** This CPU requires **≥1 first-degree relative with pancreas cancer** for BRCA1, BRCA2, PALB2, ATM, and Lynch. [[asge-2022-pancreatic-cancer-screening|ASGE 2022]] screens **all BRCA1/BRCA2 and PALB2 carriers regardless of family history**. ASGE 2022 is the newer guideline and its position is what [[pancreatic-cancer-screening]] asserts; this divergence is surfaced on that page.
-- **BRCA1 risk estimate differs between sources.** Here RR 2.26 (95% CI 1.26–4.06); ASGE 2022 gives RR 1.9 / SIR 3.7. Same direction, different magnitude — both below the >5% lifetime-risk threshold the CPU itself names.
+- **BRCA1 risk estimate differs between sources.** Here RR 2.26 (95% CI 1.26–4.06); ASGE 2022 gives RR 1.9 / SIR 3.7. Same direction, different magnitude.
+- **ACG 2015 accepted a first- *or second-degree* relative** for BRCA, PALB2, ATM and Lynch carriers (as reported by this CPU); this CPU requires a first-degree relative.
 - **Management of abnormal findings is explicitly out of scope** ("The focus is on primary screening rather than management of abnormal screening test results"). No operative size threshold appears here — the branch-duct IPMN (BD-IPMN) ≥2 cm figure on [[pancreatic-cancer-screening]] comes from [[acg-2015-hereditary-gi-cancer|ACG 2015]], not this CPU.
 - **No formal evidence grading.** Expert review, not a systematic review; BPA statements carry no Grading of Recommendations Assessment, Development and Evaluation (GRADE) strength or certainty ratings.
 - **Screening yield ranges are uninterpretably wide** (EUS 0–68.2 per 1,000; MRI 0–75 per 1,000) and the CPU does not reconcile them. It also states that data on the impact of screening programs on pancreas cancer morbidity and mortality are still required — i.e. no mortality-benefit claim is made.
