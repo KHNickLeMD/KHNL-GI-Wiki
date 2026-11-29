@@ -6,6 +6,26 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-11-29] lint | Lint pass — ingest by budget ($25)
+
+**Start state:** `git pull` up to date; working tree clean (no untracked files under `raw/`, nothing to commit from the inbox). No source page carries `ingest: partial`. The two Aloysius 2026 DDW `.png` files in `raw/GI Other Studies/` are already ingested ([[aloysius-2026-ercp-timing-septic-shock-cholangitis]]).
+
+**Daily source fetch:** not run (not the 06:00 pass).
+
+**Pick 1:** `ECCO 2026 Infections in IBD (Yanai).pdf` (~33,000 words; "All rights reserved", no CC licence → no screenshots). Non-US, chosen because no wiki page covered tuberculosis/latent TB timing, CMV diagnosis, EBV, *Pneumocystis* prophylaxis or endemic infections in IBD; the US sources on file cover only vaccination ([[ibd-preventive-care]]), C. difficile ([[aga-2026-cdiff-ibd]]) and HBV reactivation ([[chronic-hepatitis-b]]).
+
+**`[[ecco-2026-infections-ibd]]` — new source (Yanai H, et al. *J Crohns Colitis* 2026;20(7):jjag071; doi:10.1093/ecco-jcc/jjag071).**
+- *Extract* (fresh agent; whole file, pp. 1–21 rendered for every statement box, Figure 1 and Tables 1–4): all **50** statements (document's own numbers 1–50), Oxford EL1–EL5 per sentence, agreement 84–100%, no strength grades. Figure 1 (degree of immunosuppression by drug class) and Tables 1–4 (LTBI regimens, CDI treatment, PJP prophylaxis, vaccine schedules) recreated. 18 internal inconsistencies surfaced (e.g. S22 "requires" IV metronidazole vs Table 2; three definitions of "high-dose steroids"; Figure 1 JAK band vs text; TB rescreening statement vs text; anti-HBs > vs ≥).
+- *Gate:* ABSENT 0 · OTHER 0 · NOMATCH 1 (method note) · SIGN 37 (all on pages the extractor and verifier read rendered).
+- *Verify* (fresh agent, ~380 claims; Figure 1 and every table cell on rendered pages): 0 management, 4 minor — leishmaniasis screening and *Legionella* testing are "should be considered", not directives; anti-HBs <10 IU/L revaccination "considered" in text (Table 4 firmer); RZV accelerated second dose "may be given earlier" → all fixed; locator p. 3 → p. 2 for the 49-RCT OR. `verified: 2026-11-29`.
+- *Propagated:* new concept page [[infections-in-ibd]] (`7-concepts/`) — scope line (European, used where US is silent), topic-owner table linking vaccination / CDI / HBV / ASUC-CMV / COVID / older-adult content out to US-sourced pages with the ECCO differences named, Figure 1 table with caption, baseline screening, TB (who, test, LTBI timing incl. ≥3–4 week anti-TNF/JAK delay and the agents that may start concomitantly, rescreening, Table 1 regimens), viral (acute infection table, HCV/HEV, HIV, CMV diagnosis, EBV), bacterial, endemic parasitic/fungal table, PJP (Statement 31 + Table 3), travel, healthcare workers, older patients; 1 pearl, 1 pitfall. Gate 0 ABSENT/OTHER/NOMATCH. *Verify* (fresh agent, ~125 claims; Figure 1, Tables 1 and 3 rendered): 0 management, 6 minor — HCV RNA retesting, HEV de-escalation and S11 CMV testing are hedged ("may be considered" / "could benefit"); low-burden-setting qualifier on the paediatric two-test rule; S33 parasite screening scope; JAK-monotherapy PJP sentence misattributed to ESCMID → all fixed. **Fix every copy:** the HCV-retesting, HEV and ESCMID wordings were also on the source page → fixed there. `verified: 2026-11-29`.
+- *Link-only edits:* [[infections-in-ibd]] added to See Also on [[ibd-preventive-care]], [[anti-tnf-agents]], [[jak-inhibitors]], [[inflammatory-bowel-disease]] (+ one row in IBD's topic-owner table). Verified stamps unchanged (no clinical claims changed).
+- `index.md`: [[infections-in-ibd]] row (Concepts); source row (Sources → Other).
+- *Cards* (`node` blocked here — the 05:00 pass builds; ids checked unique deck-wide, `{at:}` ids checked against the page, caps hand-checked): new `7-concepts/infections-in-ibd` file, 5 notes [91ec01]–[91ec05] under `# Draft` — agents that may start with LTBI treatment, CMV colitis specimen (tissue IHC/PCR), disseminated CMV management, thiopurines in EBV-negative, PJP prophylaxis by degree of immunosuppression. Tags copied from the IBD preventive-care file. LTBI "delay before anti-TNF" left to the anti-TNF owner note [af0011].
+- `ingest: partial` removed.
+
+---
+
 ## [2026-11-28] update | Card pass — dedup, re-card of 7 re-verified pages, card quality review
 
 **Dedup:** 5 candidate pairs judged, all marked in the ledger. 1 merged: ulcerative-colitis [c50025] (anti-TNF trough/antibody actions) → therapeutic-drug-monitoring-ibd [79ffcb], keeper now `{also:ulcerative-colitis}`. 4 distinct: electrosurgery f2ddf7/15ed82, PFIC f1c004/f1c005, TDM 7d0001/79ffcb, UDCA d2c004/d2c009.

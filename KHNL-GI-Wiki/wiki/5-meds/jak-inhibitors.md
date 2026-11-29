@@ -218,7 +218,7 @@ One trial in **RA, not IBD**: RA active despite methotrexate, **age 50 years or 
 
 ## See Also
 
-[[ulcerative-colitis]], [[crohns-disease]], [[inflammatory-bowel-disease]], [[anti-tnf-agents]], [[vedolizumab]], [[il-23-and-il-12-23-inhibitors]], [[thiopurines]], [[calcineurin-inhibitors]], [[ibd-preventive-care]], [[ibd-in-pregnancy]], [[ibd-in-malignancy]], [[ibd-endoscopic-scoring]], [[toxic-megacolon]], [[pouchitis]], [[perianal-fistulizing-crohns-disease]], [[uc-vs-crohns-comparison]], [[therapeutic-drug-monitoring-ibd]]
+[[ulcerative-colitis]], [[crohns-disease]], [[inflammatory-bowel-disease]], [[anti-tnf-agents]], [[vedolizumab]], [[il-23-and-il-12-23-inhibitors]], [[thiopurines]], [[calcineurin-inhibitors]], [[ibd-preventive-care]], [[ibd-in-pregnancy]], [[ibd-in-malignancy]], [[ibd-endoscopic-scoring]], [[toxic-megacolon]], [[pouchitis]], [[perianal-fistulizing-crohns-disease]], [[uc-vs-crohns-comparison]], [[therapeutic-drug-monitoring-ibd]], [[infections-in-ibd]]
 
 ---
 

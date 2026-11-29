@@ -42,6 +42,7 @@ Inflammatory bowel disease (IBD) comprises two major chronic immune-mediated dis
 | Diet and nutritional therapy | [[nutrition-in-ibd]] |
 | Pain management | [[ibd-pain-management]] |
 | Age- and frailty-specific safety overlay (age ≥60) | [[ibd-in-older-adults]] |
+| Infections on immunosuppression (tuberculosis, cytomegalovirus, Epstein–Barr virus, *Pneumocystis*, travel) | [[infections-in-ibd]] |
 | Transmural monitoring | [[intestinal-ultrasound]] |
 | Pouch disorders | [[pouchitis]] |
 | Virtual follow-up, visit-type selection, remote monitoring | [[telemedicine-in-gastroenterology]] |
@@ -219,7 +220,7 @@ Therapy is borrowed from IBS — the Update notes "a paucity of randomized contr
 
 ## See Also
 
-[[crohns-disease]], [[ulcerative-colitis]], [[thiopurines]], [[ibd-preventive-care]], [[ibd-endoscopic-scoring]], [[ibd-pain-management]], [[ibd-in-malignancy]], [[nutrition-in-ibd]], [[intestinal-ultrasound]], [[clostridioides-difficile]], [[disorders-of-gut-brain-interaction]], [[drug-induced-liver-injury]], [[nutrition-in-hospitalized-patients]], [[colorectal-cancer]], [[pouchitis]], [[uc-vs-crohns-comparison]], [[probiotics]], [[anticoagulation-gi-bleeding]], [[anal-cancer-screening]], [[colonoscopy]], [[calcineurin-inhibitors]], [[jak-inhibitors]], [[ibd-in-older-adults]], [[irritable-bowel-syndrome]], [[low-fodmap-diet]], [[bile-acid-diarrhea]], [[small-intestinal-bacterial-overgrowth]], [[exocrine-pancreatic-insufficiency]], [[defecation-disorders]], [[chronic-constipation]], [[celiac-disease]], [[fmt]], [[loperamide]], [[brain-gut-behavioral-therapy]], [[bowel-preparation]], [[nsaid-enteropathy]], [[segmental-colitis-associated-with-diverticulosis]], [[treat-to-target-ibd]], [[capsule-endoscopy]], [[extraintestinal-manifestations-ibd]]
+[[crohns-disease]], [[ulcerative-colitis]], [[thiopurines]], [[ibd-preventive-care]], [[ibd-endoscopic-scoring]], [[ibd-pain-management]], [[ibd-in-malignancy]], [[nutrition-in-ibd]], [[intestinal-ultrasound]], [[clostridioides-difficile]], [[disorders-of-gut-brain-interaction]], [[drug-induced-liver-injury]], [[nutrition-in-hospitalized-patients]], [[colorectal-cancer]], [[pouchitis]], [[uc-vs-crohns-comparison]], [[probiotics]], [[anticoagulation-gi-bleeding]], [[anal-cancer-screening]], [[colonoscopy]], [[calcineurin-inhibitors]], [[jak-inhibitors]], [[ibd-in-older-adults]], [[irritable-bowel-syndrome]], [[low-fodmap-diet]], [[bile-acid-diarrhea]], [[small-intestinal-bacterial-overgrowth]], [[exocrine-pancreatic-insufficiency]], [[defecation-disorders]], [[chronic-constipation]], [[celiac-disease]], [[fmt]], [[loperamide]], [[brain-gut-behavioral-therapy]], [[bowel-preparation]], [[nsaid-enteropathy]], [[segmental-colitis-associated-with-diverticulosis]], [[treat-to-target-ibd]], [[capsule-endoscopy]], [[extraintestinal-manifestations-ibd]], [[infections-in-ibd]]
 
 ---
 

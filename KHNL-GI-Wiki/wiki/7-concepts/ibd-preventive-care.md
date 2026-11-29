@@ -229,7 +229,7 @@ flowchart TD
 
 ## See Also
 
-[[inflammatory-bowel-disease]], [[crohns-disease]], [[ulcerative-colitis]], [[thiopurines]], [[anti-tnf-agents]], [[methotrexate]], [[vedolizumab]], [[il-23-and-il-12-23-inhibitors]], [[jak-inhibitors]], [[corticosteroids-ibd]], [[ibd-in-malignancy]], [[ibd-in-pregnancy]], [[ibd-pain-management]], [[nutrition-in-ibd]], [[anal-cancer-screening]], [[colonoscopy]], [[colonoscopy-surveillance]], [[colorectal-cancer]], [[chronic-hepatitis-b]], [[rotavirus]]
+[[inflammatory-bowel-disease]], [[crohns-disease]], [[ulcerative-colitis]], [[thiopurines]], [[anti-tnf-agents]], [[methotrexate]], [[vedolizumab]], [[il-23-and-il-12-23-inhibitors]], [[jak-inhibitors]], [[corticosteroids-ibd]], [[ibd-in-malignancy]], [[ibd-in-pregnancy]], [[ibd-pain-management]], [[nutrition-in-ibd]], [[anal-cancer-screening]], [[colonoscopy]], [[colonoscopy-surveillance]], [[colorectal-cancer]], [[chronic-hepatitis-b]], [[rotavirus]], [[infections-in-ibd]]
 
 ---
 
