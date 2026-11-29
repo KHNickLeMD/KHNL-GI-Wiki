@@ -3,9 +3,10 @@ title: "AASLD AST 2025: Practice Guideline on Adult Liver Transplantation — Ca
 category: source
 tags: [liver-transplant, liver-transplantation, candidate-evaluation, meld, hcc, cholangiocarcinoma, alf, aclf, cardiac, pulmonary, hepatopulmonary-syndrome, portopulmonary-hypertension, nutrition, frailty, psychosocial, aasld, ast, 2025]
 created: 2026-05-25
-updated: 2026-08-14
+updated: 2026-11-29
 sources: []
 raw: "GI Guidelines/AASLD/AASLD AST 2025 Liver Transplant Candidate Evaluation.pdf"
+verified: 2026-11-29
 ---
 
 ## Bibliographic Info
@@ -23,7 +24,7 @@ This is the third American Association for the Study of Liver Diseases (AASLD) g
 
 The guideline is organized into four sections: (1) referral for liver transplant; (2) the transplant evaluation (covering multidisciplinary workup, cardiac, pulmonary, infection, cancer, nutrition, bone health, physical function, dental, and psychosocial domains); (3) contraindications to liver transplant; and (4) special situations including living donor liver transplant (LDLT), nonhepatic malignancies with liver involvement, and multiple-organ transplantation.
 
-Key updates from 2013 guidance include: lower Model for End-Stage Liver Disease (MELD) threshold for referral (MELD ≥12 with [[portal-hypertension|portal hypertensive]] complications rather than ≥15); explicit rejection of fixed abstinence intervals for [[alcohol-associated-liver-disease|alcohol-associated liver disease]] (ALD); expanded acceptance of patients on medication-assisted therapy (MAT) for opioid use disorder; risk-factor-directed cardiac evaluation including coronary computed tomography (CT) angiography (CCTA) as a primary tool; individualized psychosocial evaluation that de-emphasizes exclusion; and detailed guidance on LDLT considerations including graft-to-recipient weight ratio (GRWR) and upper MELD thresholds.
+Key updates from 2013 guidance include: Model for End-Stage Liver Disease (MELD)-independent referral when [[portal-hypertension|portal hypertensive]] complications are uncontrolled (MELD 15 still the threshold without them; waitlist survival benefit may be achieved from MELD ≥12); explicit rejection of fixed abstinence intervals for [[alcohol-associated-liver-disease|alcohol-associated liver disease]] (ALD); expanded acceptance of patients on medication-assisted therapy (MAT) for opioid use disorder; risk-factor-directed cardiac evaluation including coronary computed tomography (CT) angiography (CCTA) as a primary tool; individualized psychosocial evaluation that de-emphasizes exclusion; and detailed guidance on LDLT considerations including graft-to-recipient weight ratio (GRWR) and upper MELD thresholds.
 
 The guideline emphasizes equity and access, noting that patients with ALD, African American race, and lower socioeconomic status are less likely to be referred or listed. It reframes contraindications as absolute (very few) versus case-by-case, urging transplant centers to maximize opportunities for evaluation rather than gatekeeping referral.
 
@@ -31,24 +32,24 @@ The guideline emphasizes equity and access, noting that patients with ALD, Afric
 
 **Referral (Section 1)**
 
-- Patients with chronic liver disease should be referred at first decompensation event; MELD ≥12 is a reasonable threshold in absence of portal hypertensive complications; MELD score alone should not be a barrier to referral
-- [[acute-on-chronic-liver-failure|acute-on-chronic liver failure (ACLF)]] patients should be referred promptly regardless of MELD
+- Patients with chronic liver disease should be referred at first decompensation event; refer at any MELD with uncontrolled portal hypertensive complications; MELD 15 still appears a reasonable threshold in their absence (survival benefit may be achieved at MELD ≥12); MELD score alone should not be a barrier to referral
+- [[acute-on-chronic-liver-failure|acute-on-chronic liver failure (ACLF)]] patients should be considered for referral to a liver transplant center
 - All [[acute-liver-failure|acute liver failure (ALF)]] patients require urgent referral; transplant centers must be able to accept urgent transfers
 - [[hepatocellular-carcinoma|hepatocellular carcinoma (HCC)]]: all patients without extrahepatic metastases should be evaluated; alpha-fetoprotein (AFP) must be <1000 ng/mL (or <500 ng/mL if it ever exceeded 1000)
-- Perihilar [[cholangiocarcinoma|cholangiocarcinoma (CCA)]] <3 cm in radial diameter: eligible with neoadjuvant protocol and preoperative staging
-- Intrahepatic CCA or mixed HCC-CCA <3 cm without extrahepatic disease: may be considered (Weak, Level 4)
+- Unresectable perihilar [[cholangiocarcinoma|cholangiocarcinoma (CCA)]] <3 cm in radial diameter: eligible with neoadjuvant protocol and preoperative staging
+- Biopsy-proven unresectable intrahepatic CCA or mixed HCC-CCA <3 cm without extrahepatic disease: may be considered (Weak, Level 4)
 
 **Evaluation (Section 2)**
 
 - All evaluations should be multidisciplinary
-- Cardiac: electrocardiogram (ECG) + comprehensive transthoracic echocardiography (TTE) for all; risk-factor-based coronary artery disease (CAD) assessment; CCTA preferred noninvasive test; multidisciplinary management of significant asymptomatic CAD
-- Pulmonary: chest imaging for all; pulmonary function tests (PFTs) not routine unless lung disease risk factors; bubble echocardiography is most sensitive for [[hepatopulmonary-syndrome-portopulmonary-hypertension|hepatopulmonary syndrome (HPS)]] screening; right heart catheterization required when **right ventricular systolic pressure (RVSP) >45 mm Hg** or right ventricular (RV) abnormalities on TTE (screening threshold is stated as estimated **pulmonary artery systolic pressure (PASP) >45 mm Hg**)
+- Cardiac: electrocardiogram (ECG) + comprehensive transthoracic echocardiography (TTE) for all; risk-factor-based coronary artery disease (CAD) assessment; test choice (stress echo, CCTA, catheterization) depends on available resources — no panel consensus on a single best approach; multidisciplinary management of significant asymptomatic CAD
+- Pulmonary: chest imaging for all; pulmonary function tests (PFTs) not routine unless lung disease risk factors; bubble echocardiography is most sensitive for [[hepatopulmonary-syndrome-portopulmonary-hypertension|hepatopulmonary syndrome (HPS)]] screening; right heart catheterization required when **right ventricular systolic pressure (RVSP) ≥45 mm Hg** or right ventricular (RV) abnormalities on TTE (screening threshold is stated as estimated **pulmonary artery systolic pressure (PASP) >45 mm Hg**)
 - Portopulmonary hypertension (POPH): **mean pulmonary artery pressure (mPAP) 45 mm Hg with pulmonary vascular resistance (PVR) >3 Wood units (WU)** on optimized therapy = contraindication to transplantation (Strong, Level 1)
 - **POPH standard MELD exception criteria** — requires a response to medical treatment, defined as **mPAP <35 mm Hg and PVR <5 WU**, *or* **mPAP 35–45 mm Hg and PVR <3 WU**. At least 50% of patients have resolution of POPH after LT; the greatest survival benefit is in medical-therapy responders with more advanced liver disease (MELD >15).
 - Infection: comprehensive screening per Table 1; age-appropriate vaccinations
 - Cancer: HCC q6mo surveillance; individualized breast, cervical, colorectal, lung, prostate screening
 - Nutrition: registered dietitian assessment for all; interventions in moderate-to-high malnutrition risk
-- Bone health: vitamin D and bone density for all; calcium + vitamin D + weight-bearing exercise for low bone mineral density (BMD); bisphosphonates case-by-case for high fracture risk
+- Bone health: vitamin D and bone density for all (bone density if medically stable to perform the test); calcium + vitamin D + weight-bearing exercise for low bone mineral density (BMD); bisphosphonates case-by-case for high fracture risk
 - Physical function: standardized tools (Liver Frailty Index [LFI] or Karnofsky Performance Status [KPS]) recommended in ambulatory patients
 - Dental evaluation for all (stable patients)
 - Psychosocial: evaluate adherence, mental health stability, social support; ALD patients should be referred early and not excluded by fixed abstinence intervals; MAT for opioid use disorder should not preclude listing; cessation of tobacco/marijuana expected
@@ -90,7 +91,7 @@ The guideline emphasizes equity and access, noting that patients with ALD, Afric
 | 19. Echocardiography with agitated saline contrast is the most sensitive screening test to detect intrapulmonary vascular dilatations and HPS and is recommended for screening when available for use in the pre-LT setting. | Weak | Level 1 |
 | 20. In centers not using echocardiography with agitated saline contrast for routine screening, the presence of pulmonary symptoms or oxygenation abnormalities should include this test to detect potential HPS. | Strong | Level 3 |
 | 21. In patients with positive contrast echocardiography confirming the presence of intrapulmonary vascular dilatations, pulse oximetry, and arterial blood gases can be considered to determine severity and urgency for transplantation. | Strong | Level 3 |
-| 22. The presence of an elevated right ventricular systolic pressure (>45 mm Hg) or abnormalities in right ventricular structure or function on transthoracic echocardiogram requires a right heart catheterization to evaluate for portopulmonary hypertension, with subsequent subspecialty consultation if the diagnosis is confirmed. | Strong | Level 1 |
+| 22. The presence of an elevated right ventricular systolic pressure (≥45 mm Hg) or abnormalities in right ventricular structure or function on transthoracic echocardiogram requires a right heart catheterization to evaluate for portopulmonary hypertension, with subsequent subspecialty consultation if the diagnosis is confirmed. | Strong | Level 1 |
 | 23. In those with portopulmonary hypertension and a sustained response to medical therapy, LT can be considered, particularly in those with more advanced liver disease. | Weak | Level 2 |
 | 24. In the patient undergoing treatment for portopulmonary hypertension on optimized therapies as determined by a pulmonary hypertension specialist, a mean pulmonary artery pressure of 45 mm Hg with a pulmonary vascular resistance >3 Wood units (WU) should be considered a contraindication to transplantation. | Strong | Level 1 |
 | 25. All candidates should receive screening for infections that may pose a peritransplant or post-transplant risk. This screening may differ based on age and geography and should be directed by guidance from both the liver transplant and infectious disease communities. | Strong | Level 3 |
@@ -137,13 +138,13 @@ The guideline emphasizes equity and access, noting that patients with ALD, Afric
 - Updates [[alcohol-associated-liver-disease]] — ALD-specific transplant evaluation (early referral, no fixed abstinence requirement, MAT acceptance)
 - Updates [[portal-vein-thrombosis]] — Yerdel grade IV PVT as relative contraindication to isolated LT
 - Touches [[hepatopulmonary-syndrome-portopulmonary-hypertension]]
-- Touches [[primary-sclerosing-cholangitis]], [[primary-biliary-cholangitis]], [[autoimmune-hepatitis]] — transplant indications confirmed
+- Touches [[primary-sclerosing-cholangitis]], [[primary-biliary-cholangitis]], [[autoimmune-hepatitis]] — cholestatic/autoimmune disease appears only in the bone-health evidence and tables, not as a discussed indication
 
 ## Contradictions / Open Questions
 
-- **Alcohol abstinence interval**: The 2012 AASLD long-term management guideline predates the shift in ALD transplant policy. The 2013 guidance (referenced in this document) recommended 6-month abstinence as a criterion; this 2025 guideline explicitly states that length of abstinence should NOT be a listing criterion. Wiki entity pages updated accordingly.
-- **MELD threshold for referral**: This guideline sets MELD ≥12 as a reasonable threshold; earlier guidance set ≥15. The 2025 guidance is now reflected in entity pages.
-- **Coronary artery evaluation**: The 2012 post-transplant guideline did not detail pre-transplant cardiac workup; this 2025 guideline provides specific risk-stratified algorithms and endorses CCTA as preferred noninvasive coronary testing.
+- **Alcohol abstinence interval**: The 2012 AASLD long-term management guideline predates the shift in ALD transplant policy. Up to recently a 6-month minimum abstinence period was commonly required before LT; this 2025 guideline explicitly states that length of abstinence should NOT be a listing criterion. Wiki entity pages updated accordingly.
+- **MELD threshold for referral**: MELD 15 still appears reasonable without portal hypertensive complications; with uncontrolled complications refer at any MELD; MELD ≥12 is where waitlist survival benefit may be achieved (Statement 1).
+- **Coronary artery evaluation**: The 2012 post-transplant guideline did not detail pre-transplant cardiac workup; this 2025 guideline provides a risk-stratified "potential" pathway (Figure 3, using CCTA and stress echo) but no consensus on a single best approach.
 - **Open questions (Table 7)**: community health-based evaluation processes; quality-of-life metrics in candidate selection; immunotherapy impact on HCC downstaging; optimal BMI criteria in era of advanced bariatric management; bisphosphonate effects on bone health outside primary biliary cholangitis.
 
 ---

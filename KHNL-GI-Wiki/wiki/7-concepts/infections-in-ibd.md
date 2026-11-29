@@ -6,11 +6,12 @@ created: 2026-11-29
 updated: 2026-11-29
 sources: [ecco-2026-infections-ibd]
 verified: 2026-11-29
+quality_reviewed: 2026-11-29
 ---
 
 # Infections in Inflammatory Bowel Disease
 
-*European Crohn's and Colitis Organisation (ECCO) 2026 guidance on infections in [[inflammatory-bowel-disease|inflammatory bowel disease (IBD)]], used where US guidelines on these topics are silent. Vaccination, *C. difficile* and hepatitis B reactivation follow the linked US-guideline pages ([[ecco-2026-infections-ibd]]). Evidence Level (EL) = Oxford Centre for Evidence-Based Medicine 2011, EL1 (best) to EL5.*
+*European Crohn's and Colitis Organisation (ECCO) 2026 guidance on infections in [[inflammatory-bowel-disease|inflammatory bowel disease (IBD)]], used where US guidelines are silent; topics US guidelines cover link out (table below). Evidence Level (EL) = Oxford Centre for Evidence-Based Medicine 2011, EL1 (best) to EL5 ([[ecco-2026-infections-ibd]]).*
 
 ## Contents
 - [[#Where Each Topic Lives]]
@@ -43,22 +44,21 @@ verified: 2026-11-29
 
 ## Where Each Topic Lives
 
-The US page governs each topic below; the right column shows where ECCO 2026 differs ([[ecco-2026-infections-ibd]]).
-
-| Topic | US-guideline page | ECCO 2026 differs |
+| Topic | US-guideline page | Where ECCO 2026 differs |
 |---|---|---|
-| Vaccines | [[ibd-preventive-care\|IBD preventive care]] | Live vaccine: wait **≥1 month after stopping immunosuppression** (Statement 41, EL4). Respiratory syncytial virus (RSV) vaccine: suggested on immunosuppression at **≥60 years** (Statement 50, EL4) |
+| Vaccines | [[ibd-preventive-care\|IBD preventive care]] | Live vaccine: wait **≥1 month after stopping immunosuppression** (Statement 41, EL4) |
 | Cervical and anal cancer / human papillomavirus (HPV) screening | [[ibd-preventive-care#Cervical Cancer\|cervical cancer]], [[anal-cancer-screening]] | — |
-| [[clostridioides-difficile\|*Clostridioides difficile* infection (CDI)]] in IBD | [[cdiff-antibiotics#IBD\|CDI antibiotics in IBD]] | Oral vancomycin and fidaxomicin rated equally effective first line; fidaxomicin lower recurrence (Statement 22, EL2) |
+| [[clostridioides-difficile\|*Clostridioides difficile* infection (CDI)]] in IBD | [[cdiff-antibiotics#IBD\|CDI antibiotics in IBD]] | Mild-to-moderate CDI: oral vancomycin and fidaxomicin rated equally effective first line; fidaxomicin lower recurrence (Statement 22, EL2) |
 | Hepatitis B virus (HBV) screening and reactivation | [[chronic-hepatitis-b#HBV Reactivation on Immunosuppression\|HBV reactivation]] | High-barrier nucleos(t)ide analog for **all** hepatitis B surface antigen (HBsAg)-positive patients before any immunosuppression, **including corticosteroids** (Statement 6, EL4); anti-hepatitis B core (anti-HBc)-positive with undetectable HBV DNA → HBV DNA **every 3–6 months** (Statement 7 text) |
-| Cytomegalovirus (CMV) treatment in acute severe ulcerative colitis (UC) | [[ulcerative-colitis#Acute Severe UC (ASUC) — Hospitalized Patient\|acute severe UC]] | Diagnostic detail below ([[#Cytomegalovirus]]) |
+| Cytomegalovirus (CMV) in acute severe ulcerative colitis (UC) | [[ulcerative-colitis#Acute Severe UC (ASUC) — Hospitalized Patient\|acute severe UC]] | Diagnostic detail below ([[#Cytomegalovirus]]) |
 | Coronavirus disease 2019 (COVID-19) and IBD drugs | [[inflammatory-bowel-disease#IBD Therapy During an Acute Systemic Viral Illness\|IBD therapy during viral illness]] | Biologics (anti-tumor necrosis factor [TNF], anti-interleukin [IL]-12/23, anti-integrin) generally **continued**; severe → taper systemic corticosteroids, stop thiopurines |
 | Age- and frailty-specific drug choice | [[ibd-in-older-adults]] | — |
+| Tuberculosis (TB) screening before anti-TNF | [[anti-tnf-agents#Tuberculosis\|anti-TNF pre-treatment TB screening]] | Rules for other drug classes, treatment timing, rescreening and regimens below ([[#Tuberculosis]]) |
 
 ## Degree of Immunosuppression
 
-- Immunosuppressive treatment **does not raise opportunistic infection risk *per se***; incidence varies by treatment (Statement 1, EL2). Grade risk by **mechanism, dose, duration and route** (EL5) ([[ecco-2026-infections-ibd]]).
-- **Amplifiers:** systemic corticosteroids (particularly **≥20 mg/day prednisone equivalent for ≥2 weeks**), combination with [[thiopurines]] and [[anti-tnf-agents|anti-TNF agents]], older age, comorbidity (e.g., chronic lung disease), opioids, and active poorly controlled IBD itself ([[ecco-2026-infections-ibd]]).
+- Immunosuppression **does not raise opportunistic infection risk *per se***; incidence varies by treatment (Statement 1, EL2). Grade risk by **mechanism, dose, duration, route** (EL5) ([[ecco-2026-infections-ibd]]).
+- **Amplifiers:** systemic corticosteroids (particularly **≥20 mg/day prednisone equivalent for ≥2 weeks**), combination with [[thiopurines]] and [[anti-tnf-agents|anti-TNF agents]], older age, comorbidity (e.g., chronic lung disease), opioids, active poorly controlled IBD ([[ecco-2026-infections-ibd]]).
 
 | Therapy/class | Degree | Interpretation |
 |---|---|---|
@@ -81,34 +81,45 @@ The US page governs each topic below; the right column shows where ECCO 2026 dif
 *[[ecco-2026-infections-ibd|ECCO 2026 Infections in IBD]]*
 *5-ASA = 5-aminosalicylic acid · TNF = tumor necrosis factor · IL = interleukin · S1P = sphingosine-1-phosphate · JAK = Janus kinase · HZ = herpes zoster*
 
-- Dose shifts the category for steroids and immunomodulators. ECCO places JAK inhibitors in the moderate–severe band although its own text describes low opportunistic infection rates apart from HZ.
-- **"High-dose corticosteroid" is defined three ways in ECCO 2026:** ≥20 mg/day for ≥2 weeks (infection risk); prednisolone ≥15 mg/day for >1 month (latent tuberculosis treatment); ≥15 mg/day for >4 weeks (*Pneumocystis* risk). Use the definition attached to each decision.
+- Dose shifts the category for steroids and immunomodulators (figure legend).
+
+> [!pitfall] "High-dose steroid" has three cutoffs here
+> Infection risk: ≥20 mg/day for ≥2 weeks · latent TB treatment: prednisolone ≥15 mg/day for >1 month · *Pneumocystis* risk: ≥15 mg/day for >4 weeks. Use the one attached to the decision ([[ecco-2026-infections-ibd]]).
 
 ## Baseline Screening
 
-- **Serology for HBV, hepatitis C virus (HCV), human immunodeficiency virus (HIV) and Epstein–Barr virus (EBV):** suggested for all, ideally at diagnosis (EL4); **recommended before immunosuppression** (EL1) (Statement 2) ([[ecco-2026-infections-ibd]]).
-- **No documented immunity to hepatitis A, varicella zoster virus (VZV), measles, mumps, rubella:** serology may be considered at diagnosis (EL4); recommended before immunosuppression (EL1) (Statement 2). ECCO's vaccination section says pre-vaccination hepatitis A serology is not routinely required.
-- HIV test: **combination HIV-1/2 antigen/antibody**. EBV: **especially young males before thiopurines** ([[ecco-2026-infections-ibd]]).
-- **Standardized checklist before treatment, preferably at diagnosis** (Statement 40, EL4) — update before escalation ([[ecco-2026-infections-ibd]]):
-  - History and exposure: prior tuberculosis (TB) and viral infections; travel/residence in endemic areas (TB, malaria, yellow fever, Chagas disease, strongyloidiasis), planned travel.
+- **HBV, hepatitis C virus (HCV), human immunodeficiency virus (HIV), Epstein–Barr virus (EBV) serology:** suggested for all, ideally at diagnosis (EL4); **recommended before immunosuppression** (EL1) (Statement 2). HIV → combination HIV-1/2 antigen/antibody test; EBV → especially young males before thiopurines ([[ecco-2026-infections-ibd]]).
+- **No documented immunity to hepatitis A, varicella zoster virus (VZV), measles, mumps, rubella:** serology may be considered at diagnosis (EL4); recommended before immunosuppression (EL1) (Statement 2). Hepatitis A: pre-vaccination serology not routinely required (vaccination section).
+- **Standardized checklist before treatment, preferably at diagnosis** (Statement 40, EL4); update before escalation ([[ecco-2026-infections-ibd]]):
+  - History: prior TB and viral infections; travel/residence in endemic areas (TB, malaria, yellow fever, Chagas disease, strongyloidiasis), planned travel.
   - Labs: full blood count (neutrophils, lymphocytes), C-reactive protein, hepatitis B and C, EBV, HIV after counseling, TB screening.
   - **Returning travelers or immigrants from endemic areas:** eosinophil count, stool ova and parasites, *Strongyloides stercoralis* and *Trypanosoma cruzi* serology.
 
 ## Tuberculosis
 
-*Anti-TNF pre-treatment basics: [[anti-tnf-agents#Tuberculosis]].*
+Latent tuberculosis infection (LTBI) rules by drug class ([[ecco-2026-infections-ibd]]):
+
+| Drug class | LTBI screening (Statement 17) | Start relative to LTBI treatment (Statement 20) | Rescreening (Statement 19) |
+|---|---|---|---|
+| Anti-TNF agents | **Recommended**, ideally off immunosuppression (EL1) | **Delay ≥3–4 weeks** after starting LTBI treatment (EL5); clinical urgency → simultaneous start of LTBI and biologic therapy may be considered (EL4) | **Should** rescreen after substantial respiratory TB exposure; **annually** suggested if from high-prevalence areas or other TB risk factors (EL4); may be considered if baseline testing was done on immunosuppression (EL5) |
+| JAK inhibitors | **Recommended**, ideally off immunosuppression (EL1) | **Delay ≥3–4 weeks** (EL5); concurrent use acceptable after that (text) | Insufficient evidence (EL5) |
+| Vedolizumab, ustekinumab, anti-IL-23p19 agents, S1P receptor modulators | **Recommended if additional risk factors** present (EL3) | **May start concomitantly** (EL5) | Insufficient evidence (EL5) |
+| Methotrexate, azathioprine, short steroid courses (<15 mg/day, <1 month) or ciclosporin alone | Systematic screening not recommended (text) | Methotrexate or azathioprine need not wait (text) | Not addressed |
+
+*LTBI screening, IBD-drug timing and rescreening by drug class*
+*Source: built from ECCO 2026 Statements 17, 19 and 20 and the Section 5.1 text (the guideline has no table for this)*
+*[[ecco-2026-infections-ibd|ECCO 2026 Infections in IBD]]*
+*LTBI = latent tuberculosis infection · TB = tuberculosis · TNF = tumor necrosis factor · JAK = Janus kinase · IL = interleukin · S1P = sphingosine-1-phosphate · EL = Evidence Level*
 
 ### Who to Screen
-- **Latent tuberculosis infection (LTBI) screening recommended before anti-TNF agents or JAK inhibitors, ideally off immunosuppression** (Statement 17, EL1) ([[ecco-2026-infections-ibd]]).
-- **Vedolizumab, ustekinumab, anti-IL-23p19, S1P modulators** → screen only with **additional risk factors** (Statement 17, EL3): TB exposure, prior untreated/partially treated LTBI, other concomitant immunosuppression, high-risk living/working settings, local TB prevalence.
-- **Methotrexate, azathioprine, short steroid courses (<15 mg/day, <1 month) or ciclosporin alone** → systematic screening not recommended ([[ecco-2026-infections-ibd]]).
-- ECCO's Statement 18 ("should be performed before immunosuppressive therapy", EL3) carries no drug qualifier; Statement 17 is the drug-specific rule.
-- Anti-TNF **plus methotrexate or azathioprine → 13-fold** reactivation risk vs monotherapy ([[ecco-2026-infections-ibd]]).
+- **Additional risk factors** (trigger screening on lower-risk agents): TB exposure, prior untreated/partially treated LTBI, other concomitant immunosuppression, high-risk living/working settings, local TB prevalence ([[ecco-2026-infections-ibd]]).
+- Statement 18 ("should be performed before immunosuppressive therapy", EL3) carries no drug qualifier; Statement 17 is the drug-specific rule.
+- Anti-TNF **plus methotrexate or azathioprine → 13-fold** reactivation risk vs monotherapy.
 
 ### Which Test
 - **Before immunosuppression: one test — tuberculin skin test (TST) or interferon-gamma release assay (IGRA)** (Statement 18, EL4). **Already on immunosuppression: combine both** (EL5) ([[ecco-2026-infections-ibd]]).
-- No universal preference; **IGRA may be favored after bacille Calmette-Guérin (BCG) vaccination**. Low-burden TB settings: single IGRA or tuberculin skin test (TST) in adults; young children before anti-TNF → both tests suggested.
-- Both tests → same day, or **IGRA within 3 days of the TST** (the TST can boost the IGRA) ([[ecco-2026-infections-ibd]]).
+- Young children before anti-TNF (low-burden settings) → both tests.
+- Both tests → same day, or **IGRA within 3 days of the TST** (TST can boost the IGRA).
 - Negative tests still = LTBI with inadequately treated prior TB or recent smear-positive contact.
 
 ### Latent Infection — Treatment and Timing
@@ -117,16 +128,12 @@ The US page governs each topic below; the right column shows where ECCO 2026 dif
 > It prompts LTBI treatment, not a different IBD drug; conversion on advanced therapy → treat LTBI **without interrupting IBD therapy** ([[ecco-2026-infections-ibd]]).
 
 - **Complete a full LTBI regimen** (Statement 20, EL1) — including LTBI found on **prednisolone ≥15 mg/day for >1 month** ([[ecco-2026-infections-ibd]]).
-- **Delay anti-TNF or JAK inhibitor ≥3–4 weeks after starting LTBI treatment** (EL5); concurrent JAK + LTBI treatment acceptable after that.
-- **Clinical urgency:** simultaneous start of LTBI and biologic therapy may be considered (EL4); **vedolizumab may be preferred**.
-- **Vedolizumab, anti-IL-12/23p40, anti-IL-23p19, S1P modulators may start concomitantly** with LTBI treatment (Statement 20, EL5). Methotrexate or azathioprine need not wait.
+- Urgent IBD therapy with LTBI → **vedolizumab may be preferred**.
 - LTBI treatment **lowers but does not eliminate** reactivation risk (Statement 17, EL2).
 
 ### Rescreening
-- **Anti-TNF + substantial respiratory TB exposure → should be rescreened** (Statement 19) ([[ecco-2026-infections-ibd]]).
-- **Annual rescreening suggested** on anti-TNF if from high-prevalence areas or with other risk factors (EL4) — e.g., healthcare workers, close contacts, injection drug use, correctional or long-term care facilities, homeless shelters. ECCO's text says "should".
-- **May be considered** if baseline testing was done under immunosuppression (EL5).
-- **Not recommended:** serial universal rescreening in low-prevalence populations (false positives); evidence insufficient for rescreening on non-anti-TNF advanced therapies (EL5).
+- Risk factors for annual rescreening on anti-TNF: from high-prevalence areas, healthcare workers, close contacts, injection drug use, correctional or long-term care facilities, homeless shelters. ECCO's text says "should" ([[ecco-2026-infections-ibd]]).
+- **Not recommended:** serial universal rescreening in low-prevalence populations (false positives).
 - Positive rescreen, active TB excluded → LTBI treatment without suspending IBD therapy.
 
 ### Chemoprophylaxis Regimens
@@ -146,23 +153,25 @@ The US page governs each topic below; the right column shows where ECCO 2026 dif
 ## Viral Infections
 
 ### Acute Viral Infection on Immunosuppression
-- **Acute severe or disseminated viral infection → temporary stop of immunosuppression may be considered** (Statement 3, EL4); **antivirals may benefit** (Statement 4, EL4). Decide case by case; infectious disease consultation advised ([[ecco-2026-infections-ibd]]).
+- **Acute severe or disseminated viral infection → temporary stop of immunosuppression may be considered** (Statement 3, EL4); **antivirals may benefit** (Statement 4, EL4). Case by case; infectious disease consultation advised ([[ecco-2026-infections-ibd]]).
 
 | Infection | Immunosuppression | Antiviral |
 |---|---|---|
 | HZ, uncomplicated | Continuing JAK inhibitors after HZ does not significantly raise recurrence | Oral valacyclovir or famciclovir — **all immunocompromised patients** |
 | HZ, severe or complicated | Severe (multi-dermatomal, disseminated, ophthalmic) → **stop biologics and small molecules**; may resume once antiviral started and skin lesions resolved | Complicated (multi-dermatomal, ophthalmic, visceral, disseminated) → **intravenous (IV) acyclovir** |
 | HZ, recurrent | Individualize: temporary/definitive stop or switch to lower-risk agent | — |
-| Varicella, HSV | Withdraw during active infection | HSV primary infection: acyclovir, valacyclovir or famciclovir; IV considered for encephalitis, ocular or genital disease, or herpes complicating atopic dermatitis |
+| Varicella, herpes simplex virus (HSV) | Severity supports withdrawing during active infection | HSV primary infection: acyclovir, valacyclovir or famciclovir; IV considered for encephalitis, ocular or genital disease, or herpes complicating atopic dermatitis |
 | Influenza | Withdraw if pneumonia or multiorgan failure | **Oseltamivir or zanamivir promptly, regardless of severity** |
 | Measles | Stopping reasonable | — |
 
-*ECCO 2026 Statements 3–4 text ([[ecco-2026-infections-ibd]]). HZ antivirals: start **within 72 h of rash onset**, continue **7–10 days**.*
+*ECCO 2026 Statements 3–4 text ([[ecco-2026-infections-ibd]]).*
+
+- HZ antivirals: start **within 72 h of rash onset**, continue **7–10 days**.
 
 ### Viral Hepatitis
-- Specialist hepatology consultation; HBV → US page in [[#Where Each Topic Lives]] ([[ecco-2026-infections-ibd]]).
+- Specialist hepatology consultation; HBV → [[#Where Each Topic Lives]] ([[ecco-2026-infections-ibd]]).
 - **[[hepatitis-a|Hepatitis A]]:** supportive care, **avoid hepatotoxins** (Statement 5, EL5).
-- **[[hepatitis-c|HCV]]:** treat per national/international guidelines (Statement 8, EL5); **[[direct-acting-antivirals|direct-acting antivirals]] effective and safe on immunosuppression** (EL3) — sustained virologic response 96%; **immunosuppression need not be delayed**. Cure ≠ immunity → HCV RNA retesting may be considered with ongoing risk ([[ecco-2026-infections-ibd]]).
+- **[[hepatitis-c|HCV]]:** treat per national/international guidelines (Statement 8, EL5); **[[direct-acting-antivirals|direct-acting antivirals]] effective and safe on immunosuppression** (EL3), sustained virologic response 96%; **immunosuppression need not be delayed**. Cure ≠ immunity → HCV RNA retesting may be considered with ongoing risk.
 - **[[hepatitis-e|Hepatitis E virus (HEV)]]:** test when liver enzymes are abnormal (Statement 9, EL4); no systematic screening. No spontaneous clearance → immunosuppression de-escalation, antiviral (**ribavirin**), or both may be considered (EL4).
 
 ### HIV
@@ -171,27 +180,27 @@ The US page governs each topic below; the right column shows where ECCO 2026 dif
 
 ### Cytomegalovirus
 
-- **Immunosuppressed with acute severe UC or refractory disease → could benefit from testing to exclude CMV colitis** (Statement 11, EL3); strongest evidence in **steroid-refractory acute severe UC** (prevalence ~10%–30%) ([[ecco-2026-infections-ibd]]).
+- **Immunosuppressed with acute severe UC or refractory disease → could benefit from testing to exclude CMV colitis** (Statement 11, EL3); acute severe UC pathway → US page ([[#Where Each Topic Lives]]) ([[ecco-2026-infections-ibd]]).
 
 > [!pitfall] Blood tests miss half of CMV colitis
 > Blood polymerase chain reaction (PCR) and pp65 antigenemia — pooled sensitivity ~**50%**. Use **tissue immunohistochemistry (IHC), tissue PCR, or both**; IHC is less sensitive but highly specific ([[ecco-2026-infections-ibd]]).
 
-- Proposed tissue viral-load cut-off for clinically relevant infection: **>250 copies/mg** ([[ecco-2026-infections-ibd]]).
+- Proposed tissue viral-load cut-off for clinically relevant infection: **>250 copies/mg**.
 - **Intestinal CMV reactivation → immunosuppression can continue** (Statement 12, EL3); **antivirals considered in steroid-refractory CMV colitis** (EL3).
 - **Disseminated CMV (viremia, "CMV syndrome")** → stop immunosuppression (statement: "may benefit", EL4; text: "recommended"); **IV ganciclovir → oral valganciclovir**; poor response → genotypic resistance testing, then maribavir, foscarnet or cidofovir ([[ecco-2026-infections-ibd]]).
 
 ### Epstein–Barr Virus
-- EBV-negative patients on immunosuppression, **primarily thiopurines**, have more lymphoma → **thiopurines in EBV-IgG-negative patients should be carefully considered** (Statement 13, EL3). Seropositivity only **48%–76%** in pediatric and young-adult IBD ([[ecco-2026-infections-ibd]]).
+- EBV-negative patients on immunosuppression, **primarily thiopurines**, have more lymphoma → **thiopurines in EBV-IgG-negative patients should be carefully considered** (Statement 13, EL3) ([[ecco-2026-infections-ibd]]).
 - No increased lymphoproliferative risk shown with JAK inhibitors, ustekinumab or vedolizumab.
-- **EBV-related lymphoproliferative disease → stop immunosuppression** (Statement 14, EL3) — thiopurines and anti-TNF; some later restart biologics. ([[ecco-2026-infections-ibd]]).
+- **EBV-related lymphoproliferative disease → suggest stopping immunosuppression** (Statement 14, EL3) — thiopurines and anti-TNF; some later restart biologics.
 
 ## Bacterial Infections
 
 ### Enteric Pathogens at a Flare
-- **Every flare: screen for CDI** (EL3) **and bacterial enteritis** (EL4) (Statement 32); CDI testing and treatment → US page above ([[ecco-2026-infections-ibd]]).
-- **On immunosuppression with a flare: stool cultures** suggested (Statement 33, EL5); **multiplex PCR panel** may replace culture where available (EL4). Statement 32 covers all flares; Statement 33 only immunosuppressed patients.
-- *Shigella*, *Escherichia coli*, [[campylobacter-infection|*Campylobacter*]] can mimic or trigger flares → targeted antimicrobials; consider withholding immunosuppression if severe or refractory.
-- Parasite/fungal screening should also be considered with relevant travel or long-term residency in endemic areas (Statement 33, EL5); otherwise unnecessary without that exposure or strong clinical suspicion.
+- **Every flare: screen for CDI** (EL3) **and bacterial enteritis** (EL4) (Statement 32); CDI testing and treatment → US page ([[ecco-2026-infections-ibd]]).
+- **On immunosuppression with a flare: stool cultures** suggested (Statement 33, EL5); **multiplex PCR panel** may replace culture where available (EL4).
+- [[shigellosis|*Shigella*]], *Escherichia coli*, [[campylobacter-infection|*Campylobacter*]] can mimic or trigger flares → targeted antimicrobials; consider withholding immunosuppression if severe or refractory.
+- Parasite/fungal screening: should be considered with relevant travel or long-term endemic residence (Statement 33, EL5); otherwise unnecessary without strong clinical suspicion.
 
 ### Salmonella and Listeria
 - **Severe systemic *Salmonella enteritidis*, *S. typhimurium* or *Listeria monocytogenes* → withhold immunosuppression until resolution** (Statement 24, EL5); duration undefined ([[ecco-2026-infections-ibd]]).
@@ -225,7 +234,7 @@ The US page governs each topic below; the right column shows where ECCO 2026 dif
 - **Individualize by degree of immunosuppression and comorbidity** (Statement 31):
   - **Triple immunosuppression → TMP-SMX should be strongly considered** (EL4). ECCO's text calls this only "may also be reasonable".
   - **Double immunosuppression → may be considered, particularly with a calcineurin inhibitor** (EL4).
-  - **Also consider** with high-dose corticosteroids, lymphopenia, JAK inhibitor therapy, or combinations (EL5). ECCO's text: current evidence does not support routine prophylaxis for JAK inhibitor monotherapy.
+  - **Also consider** with high-dose corticosteroids, lymphopenia, JAK inhibitor therapy, or combinations (EL5). Text: evidence does not support routine prophylaxis for JAK inhibitor monotherapy.
 - Risk factors: **≥15 mg/day prednisone for >4 weeks**, **lymphocytes <200 cells/mm³**, older age (especially with steroids), chronic lung disease. Caution with methotrexate co-administration (low-dose may be acceptable).
 
 | Line | Drug | Dose | Note |
@@ -242,7 +251,7 @@ The US page governs each topic below; the right column shows where ECCO 2026 dif
 
 ### Travel
 - **Pre-travel counseling for all on immunosuppression** — vaccines, malaria chemoprophylaxis (Statement 34, EL4); endemic destinations case by case; **no recommendation against travel** ([[ecco-2026-infections-ibd]]).
-- **Standby antibiotics** may be given; **azithromycin** if fluoroquinolone unsuitable (resistance, no response in 36–48 h, contraindication); **rifaximin not recommended**. Traveler's diarrhea ≠ automatic flare; **continue immunosuppression unless severe systemic infection**.
+- **Standby antibiotics** may be given; **azithromycin** if fluoroquinolone unsuitable (resistance, no response in 36–48 h, contraindication); **[[rifaximin]] not recommended**. Traveler's diarrhea ≠ automatic flare; **continue immunosuppression unless severe systemic infection**.
 - TB-endemic travel → repeat TB screening after return may be considered. Fever after travel: [[fever-returning-traveler]].
 
 ### Healthcare Workers
@@ -252,7 +261,7 @@ The US page governs each topic below; the right column shows where ECCO 2026 dif
 - **Insufficient evidence to withhold immunosuppression** for age (Statement 38, EL5) or frailty (Statement 39, EL5) alone — individualize ([[ecco-2026-infections-ibd]]).
 
 ## See Also
-[[inflammatory-bowel-disease]], [[ibd-preventive-care]], [[ulcerative-colitis]], [[crohns-disease]], [[anti-tnf-agents]], [[jak-inhibitors]], [[vedolizumab]], [[il-23-and-il-12-23-inhibitors]], [[thiopurines]], [[methotrexate]], [[corticosteroids-ibd]], [[calcineurin-inhibitors]], [[clostridioides-difficile]], [[cdiff-antibiotics]], [[chronic-hepatitis-b]], [[hepatitis-c]], [[hepatitis-e]], [[ibd-in-older-adults]], [[fever-returning-traveler]], [[anal-cancer-screening]]
+[[inflammatory-bowel-disease]], [[ibd-preventive-care]], [[ulcerative-colitis]], [[crohns-disease]], [[anti-tnf-agents]], [[jak-inhibitors]], [[vedolizumab]], [[il-23-and-il-12-23-inhibitors]], [[thiopurines]], [[methotrexate]], [[corticosteroids-ibd]], [[calcineurin-inhibitors]], [[clostridioides-difficile]], [[cdiff-antibiotics]], [[chronic-hepatitis-b]], [[hepatitis-a]], [[hepatitis-c]], [[hepatitis-e]], [[salmonella-infection]], [[shigellosis]], [[campylobacter-infection]], [[ibd-in-older-adults]], [[fever-returning-traveler]], [[anal-cancer-screening]]
 
 ---
 

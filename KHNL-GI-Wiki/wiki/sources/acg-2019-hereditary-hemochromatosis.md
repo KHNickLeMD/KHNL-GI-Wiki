@@ -3,9 +3,10 @@ title: "ACG 2019: Hereditary Hemochromatosis"
 category: source
 tags: [hemochromatosis, iron-overload, hfe, phlebotomy, liver, hpb, genetics, ferritin, transferrin-saturation]
 created: 2026-05-19
-updated: 2026-09-30
+updated: 2026-11-29
 sources: []
 raw: "GI Guidelines/ACG/ACG 2019 Hereditary Hemochromatosis.pdf"
+verified: 2026-11-29
 ---
 
 ## Bibliographic Info
@@ -62,12 +63,12 @@ AD, autosomal dominant; AR, autosomal recessive; TFR1, transferrin receptor 1.
 
 - Prevalence of *HFE*-related HH ~1 in 200–400; incidence varies from 1.5–3 cases per 1,000 up to 1 case per 200–400 persons; prevalence among non-Hispanic whites in the United States 1 in 300.
 - C282Y allelic frequency in the general European population approaches 6.2% (pooled cohort of 127,613); 80.6% of phenotypic HH is attributed to C282Y homozygosity (meta-analysis of 2,802 patients).
-- C282Y homozygous mutation prevalence: non-Hispanic whites 0.44%, Hispanics 0.027%, African-Americans 0.014%, Pacific Islanders 0.012%, Asians 0.000039%.
+- C282Y homozygous mutation prevalence: non-Hispanic whites 0.44%, Native Americans 0.11%, Hispanics 0.027%, African-Americans 0.014%, Pacific Islanders 0.012%, Asians 0.000039%.
 - **Biochemical penetrance** (increased TS with or without elevation in SF): ~75% in men, ~50% in women.
 - **Clinical penetrance:** Melbourne Collaborative Cohort Study (31,192 patients) — documented iron overload–related disease in **28.4% of men vs 1.2% of women**; French Mediterranean registry — 19% men vs 13% women.
 - C282Y/H63D compound heterozygote prevalence ~2%–4% of northern Europeans; penetrance for clinically significant iron overload **0.5%–2%** unless cofactors such as alcohol or hepatitis C virus (HCV) are involved.
 - H63D homozygotes/heterozygotes are not at increased risk of developing clinical iron overload, though they may show elevated TS and SF. S65C has not been associated with excess tissue iron stores and can be considered a polymorphism without clinical significance.
-- Non-*HFE* disease is very rare: iron overload from pathogenic variants of *HFE2* (hemojuvelin) in 1 in 5–6 million; *TFR2* variants less common still.
+- Non-*HFE* disease is very rare: iron overload from pathogenic variants of *HFE2* (hemojuvelin) and *TFR2* in 1 in 5–6 million; hepcidin-gene variants even less common.
 
 ### Clinical manifestations (Table 4)
 
@@ -114,12 +115,12 @@ AD, autosomal dominant; AR, autosomal recessive; TFR1, transferrin receptor 1.
 - H63D is more common than C282Y and found in most populations worldwide; ~20% of whites carry at least 1 copy. S65C heterozygote frequency ~2% among whites.
 - **Neither the homozygous nor the heterozygous H63D or S65C mutation is a cause of pathologic iron overload.**
 - Before pursuing testing for non-*HFE* hemochromatosis, alternative explanations for elevated serum iron tests should be excluded, because abnormal iron studies due to conditions such as AUD or NAFLD are far more common than non-*HFE* hemochromatosis. Sequencing of non-*HFE* genes may be considered in atypical cases — e.g., a younger patient presenting with endocrine or cardiac involvement.
-- **Children of a proband:** test the other parent first — if the other parent's *HFE* testing is normal, the child is an obligate heterozygote and need not undergo further testing. Genotyping the spouses of probands could reduce the number of children needing screening by 39%. **If the other parent cannot be tested, the child need not be tested until age 18 years**, because clinical manifestations of HH rarely present beforehand.
+- **Children of a proband:** test the other parent first — if the other parent's *HFE* testing is normal, the child is an obligate heterozygote and need not undergo further testing. Genotyping the spouses of probands could reduce the cost of screening their children by 39%. **If the other parent cannot be tested, the child need not be tested until age 18 years**, because clinical manifestations of HH rarely present beforehand.
 
 ### Liver biopsy
 
 - Primary utility in HH is **staging of fibrosis**, particularly among C282Y homozygotes with **SF >1,000 ng/mL**.
-- Among C282Y homozygotes with **SF <1,000 ng/mL, liver biopsy is not indicated** unless there is a concurrent risk factor for cirrhosis. In the absence of such risk factors, **less than 2%** of C282Y homozygotes with SF <1,000 ng/mL have advanced fibrosis or cirrhosis.
+- Among C282Y homozygotes with **SF <1,000 ng/mL, liver biopsy is not indicated** unless there is a concurrent risk factor for cirrhosis; if there are clinical features of advanced fibrosis (exam, labs or imaging), a liver biopsy can be considered. In the absence of such risk factors, **less than 2%** of C282Y homozygotes with SF <1,000 ng/mL have advanced fibrosis or cirrhosis.
 - Staining: hematoxylin and eosin; Masson's trichrome for fibrosis staging; Perls' Prussian blue to identify and characterise the distribution of stored iron.
 - **Hepatic iron index (HII)** = HIC divided by the patient's age in years. An **HII ≥1.9 and/or an HIC of 71 µmol/g dry weight** can distinguish homozygous HH from compound heterozygosity or secondary iron overload. For fibrosis staging, **SF is considered a more accurate predictor of fibrosis than HIC**.
 - **Diagnostic features of liver histology in type 1 HH:**
@@ -183,7 +184,7 @@ flowchart TD
 - Patients with HH should be advised to **avoid vitamin C supplements**, because ascorbic acid increases iron absorption.
 - **Elimination of red meat and other sources of dietary iron is not necessary** in the patient undergoing phlebotomy, although a systematic review did suggest that dietary iron restriction may reduce the amount of blood needed to be phlebotomised by **0.5–1.5 L**.
 - Blood removed by phlebotomy has been used for transfusion from patients undergoing both induction and maintenance treatment; there are no universal policies, and many blood banks do not accept blood from patients with HH, although others have done so without complications.
-- **Effects of phlebotomy:** liver fibrosis and [[portal-hypertension|portal hypertension]] — improvement reported mainly with mild-to-moderate fibrosis at baseline; cardiomyopathy — may improve; skin pigmentation — slowly regresses. **Diabetes does not improve** with iron depletion; **arthropathy** — phlebotomy does not reverse established joint disease, which may progress despite treatment, though some patients report diminished arthralgias; **hypogonadism** — in most cases does not improve.
+- **Effects of phlebotomy:** **cirrhosis does not improve** (nor arthropathy, diabetes, hypogonadism — summary sentence); liver fibrosis and [[portal-hypertension|portal hypertension]] — improvement reported mainly with mild-to-moderate fibrosis at baseline; cardiomyopathy — may improve; skin pigmentation — slowly regresses. **Diabetes does not improve** with iron depletion; **arthropathy** — phlebotomy does not reverse established joint disease, which may progress despite treatment, though some patients report diminished arthralgias; **hypogonadism** — in most cases does not improve.
 
 ### Counseling the patient who will undergo phlebotomy (Box 2)
 
@@ -204,7 +205,7 @@ Three chelating agents are approved by the US Food and Drug Administration (FDA)
 
 | Agent | Route | Dose as given | Notable toxicity |
 |---|---|---|---|
-| Deferoxamine | Subcutaneous or intravenous infusion | 20–60 mg/kg over 8–24 h, 5–7 times weekly | Retinopathy, auditory toxicity |
+| Deferoxamine | Subcutaneous or intravenous infusion | 20–60 mg/kg/d over 8–24 h, 5–7 times weekly | Retinopathy, auditory toxicity |
 | Deferiprone | Oral | 75–100 mg/kg/d, 3 times daily (approved for transfusion-dependent thalassemia when deferoxamine is inadequate) | Neutropenia, agranulocytosis |
 | Deferasirox | Oral | See trial doses below | Gastrointestinal upset, rash, aminotransferase elevation, renal toxicity (>10% of patients) |
 
@@ -230,7 +231,7 @@ Three chelating agents are approved by the US Food and Drug Administration (FDA)
 - Both phlebotomy and chelation may have a therapeutic role in iron-loading anemias, though **chelation is preferred** because of concerns about exacerbating anemia from phlebotomy.
 - In secondary iron overload from excess transfusions, a correlation has been established between **SF >1,000 ng/mL** and elevated HIC on liver biopsy.
 - For **non–transfusion-dependent iron-loading anemias** such as thalassemia intermedia, SF may underestimate HIC — an **SF threshold of >800 ng/mL** should lead to initiation of treatment in such patients.
-- Indications for phlebotomy in AUD, HCV, and NAFLD remain controversial. **All patients should be screened for AUD before treatment and counseled to abstain from alcohol in the appropriate setting, rather than proceeding with the treatment.**
+- Indications for phlebotomy in AUD, HCV, and NAFLD remain controversial. **We suggest that all patients should be screened for AUD before treatment and counseled to abstain from alcohol in the appropriate setting, rather than proceeding with the treatment.**
 - In HCV, phlebotomy and iron depletion improve virologic response to interferon-based therapy, although these findings are less relevant given the cure rates of direct antiviral therapy. In NAFLD, one RCT of phlebotomy vs standard of care demonstrated a greater reduction in SF but **no significant improvement** in ALT levels, hepatic fat, or insulin resistance.
 
 ### Liver transplantation
@@ -293,7 +294,7 @@ The guideline's treatment text and its patient-counseling box state the same goa
 
 - Anchors [[hereditary-hemochromatosis]] — genotype categories, TS/SF thresholds, biopsy and MRI criteria, the Figure 4 algorithm, treatment-initiation thresholds, phlebotomy induction/maintenance targets, chelation, erythrocytapheresis, and transplant indications.
 - [[iron-overload-and-iron-metabolism]] — hepcidin/ferroportin physiology, intestinal iron absorption, definitions of TS, UIBC, and TIBC, and the distinction between primary and secondary iron overload.
-- [[hepatocellular-carcinoma]] and [[hcc-surveillance]] — HCC surveillance in HH cirrhosis is identical to other chronic liver disease (ultrasound ± AFP every 6 months) and continues after iron depletion; no surveillance in stage 3 fibrosis or less.
+- [[hepatocellular-carcinoma]] and [[hcc-surveillance]] — HCC surveillance in HH cirrhosis is identical to other chronic liver disease (ultrasound ± AFP every 6 months) and continues after iron depletion; suggest against routine surveillance in stage 3 fibrosis or less.
 - [[alcohol-associated-liver-disease]] — alcohol as a cofactor for iron overload and cirrhosis in HH (>60 g/d, 9-fold cirrhosis risk), and AUD screening before treating secondary iron overload.
 - [[nafld-masld]] and [[hepatitis-c]] — hyperferritinemia and secondary iron overload that mimic HH; phlebotomy in these settings remains controversial.
 - [[liver-transplantation]] — LT normalises hepcidin and iron metabolism; inability to de-iron preoperatively is not a contraindication.
@@ -308,10 +309,11 @@ The guideline's treatment text and its patient-counseling box state the same goa
 - **MRI is better at excluding than confirming iron overload** (NPV 0.83–0.88 vs PPV 0.74–0.81), so a positive study does not establish clinically significant iron overload.
 - **Transient elastography is not validated in HH** — readings did not correlate with SF and were never compared directly with liver biopsy.
 - **PPIs** demonstrably reduce phlebotomy burden in an RCT (2.6 vs 1.3 procedures) yet routine use is recommended against; the guideline allows the benefit to be taken incidentally when a PPI is needed for another indication, but sets no threshold for deliberate adjunctive use.
-- **Erythrocytapheresis** halves the number of annual treatments (1.9 vs 3.3) but costs more and is not universally available; no long-term outcome comparison with phlebotomy is cited.
-- **Chelation in HH rests on two small studies** (49 and 10 patients); none of the three chelators is FDA-approved for HH itself — all three are approved for secondary iron overload.
+- **Erythrocytapheresis** is equally effective with significantly fewer treatments annually (1.9 vs 3.3) but costs more; no long-term outcome comparison with phlebotomy is cited.
+- **Chelation in HH rests on two small studies** (49 and 10 patients); the three chelators cited are FDA-approved for secondary iron overload.
 - **Phlebotomy in AUD, HCV, and NAFLD remains controversial** — the NAFLD RCT lowered SF but did not improve ALT, hepatic fat, or insulin resistance.
 - **Post-transplant outcomes in HH are inconsistent** — older series reported inferior survival, more recent series similar 1- and 5-year survival; all limited by HH comprising ~1% of transplants.
+- **Rec wording differs between Table 1 and the in-text boxes:** Rec 5 box "suspected iron overload" vs Table 1 "suspected HH"; Rec 10 box "recommend that LT be used" vs Table 1 "be considered" (wiki quotes Table 1).
 - **Internal unit inconsistencies in the published document.** The key concept prints the phlebotomy goal as "50 and 100 µg/dL" while the treatment text and counseling box give 50–100 ng/mL; Figure 4's boxes give SF thresholds in µg/L while its legend prints "µg/mL". The operative values are 50–100 ng/mL for the goal and 1,000 ng/mL (= 1,000 µg/L) for the biopsy/phlebotomy threshold.
 - **Relationship to [[aasld-2011-hemochromatosis|AASLD 2011]]:** cited in support of the treatment-initiation threshold, the 500 mL weekly phlebotomy volume, the 50–100 ng/mL ferritin goal, iron removal in compound heterozygotes with elevated HIC, and the position against general population screening. No disagreement with it is stated.
 - **General population screening** is not indicated, based on the variable prevalence of the C282Y gene across ethnicities and the incomplete penetrance of the mutation; the US Preventive Services Task Force recommendation statement is cited alongside.

@@ -3,9 +3,10 @@ title: "AGA Clinical Practice Update on Management of Refractory Celiac Disease:
 category: source
 tags: [celiac, refractory-celiac, small-bowel, malabsorption, eatl, lymphoma, aga, cpu]
 created: 2026-09-05
-updated: 2026-09-23
+updated: 2026-11-29
 sources: [acg-2022-celiac]
 raw: "GI Guidelines/AGA/AGA 2022 CPU Refractory Celiac Disease.pdf"
+verified: 2026-11-29
 ---
 
 ## Bibliographic Info
@@ -50,10 +51,10 @@ Corticosteroids — **open-capsule budesonide** preferentially — are first-lin
 | Cytoplasmic CD3 (cytCD3) | + | + |
 | CD8 | **+** | **–** (unusually may be +) |
 | CD7 | — | **+** |
-|| Surface CD4 (sCD4) || — | – |
+| Surface CD4 (sCD4) | — | – |
 | CD103 | — | + |
-|| Surface T-cell receptor (sTCR) || **+** | **–** |
-|| T-cell receptor (TCR) β/γ rearrangement || Polyclonal | Clonal/monoclonal supports RCD2 |
+| Surface T-cell receptor (sTCR) | **+** | **–** |
+| T-cell receptor (TCR) β/γ rearrangement | Polyclonal | Clonal/monoclonal supports RCD2 |
 
 - **TCR rearrangement alone cannot diagnose RCD2.** Clones are detectable in newly diagnosed celiac disease, celiac on a gluten-free diet, and RCD1. Prominent clonal peaks can persist without progression. Conversely, RCD2 can occur *without* clonal TCR rearrangement — absence does not exclude it.
 - Immunohistochemistry (IHC) detects approximate CD3+ lymphocyte numbers but **cannot distinguish sCD3 from cytCD3** — flow cytometry is required for that.
@@ -88,13 +89,13 @@ Corticosteroids — **open-capsule budesonide** preferentially — are first-lin
 - Dietitian review experienced in celiac disease is **essential**.
 - **Negative serologies do not exclude** intermittent or low-level ingestion.
 - Stool/urinary **gluten immunodominant peptides** are commercially available; not validated or widely available in Europe.
-- If prior workup was equivocal/discrepant → test **HLA-DQ2 / DQ8**.
+- If prior workup was equivocal/discrepant → testing for **HLA-DQ2 / DQ8** can be considered.
 - Seronegative celiac disease exists; diagnosis can rest on clinical + histologic response to gluten-free diet with consistent pathology and compatible HLA.
 
 ### Biopsy protocol
 
 - Initial diagnosis: ≥1–2 biopsies from the **duodenal bulb** and ≥4 from the **distal duodenum**. The optimal protocol for RCD follow-up is **not well defined**.
-- If suspicion for RCD is strong (weight loss, anemia, GI bleeding, persistent nutritional deficiencies) → obtain **up to 6 additional distal duodenal biopsies**, of which **2–3 in normal saline or RPMI medium** for flow cytometry, plus tissue for IHC and TCR rearrangement.
+- If suspicion for RCD is strong (weight loss, anemia, GI bleeding, persistent nutritional deficiencies) → the endoscopist should also consider obtaining **up to 6 additional distal duodenal biopsies**, of which **2–3 in normal saline or RPMI medium** for flow cytometry, plus tissue for IHC and TCR rearrangement.
 - Take targeted biopsies from any abnormal mucosa.
 
 ### Other causes of villous atrophy to exclude
@@ -105,6 +106,7 @@ Corticosteroids — **open-capsule budesonide** preferentially — are first-lin
 - **Tropical sprue** — requires travel/residence in the tropics; folate and/or B12 deficiency characteristic; partial, often patchy villous atrophy with **less** intraepithelial lymphocytosis; responds rapidly to folic acid + tetracycline.
 - "Unclassified sprue" / idiopathic villous atrophy
 - On re-review by an experienced GI pathologist: EATL, low-grade CD4+ lymphoma, tuberculosis, *Mycobacterium avium* complex, giardiasis, Whipple's disease. Human immunodeficiency virus (HIV) enteropathy should be excluded.
+- **Other causes of persistent symptoms (BPA 3):** lactose and fructose intolerance and small intestinal bacterial overgrowth (SIBO) → **breath testing**; irritable bowel syndrome (IBS) may respond to fermentable oligo-, di-, and monosaccharides and polyols (FODMAP) restriction (dietitian referral helpful), but a **low-FODMAP diet is not indicated in all** nonresponsive patients; pancreatic insufficiency is common → **gluten-free pancreatic enzyme supplements**; **colonoscopy is indicated** in celiac disease with persistent or recurrent diarrhea (increased risk of microscopic colitis and inflammatory bowel disease).
 - ⚠ **Frequent misstep named by the authors:** labeling a patient with consistent pathology as celiac and starting a gluten-free diet **without celiac serologic testing**. Villous atrophy from non-celiac causes will not respond to the diet.
 
 ### Imaging (BPA 5)
@@ -146,6 +148,8 @@ Corticosteroids — **open-capsule budesonide** preferentially — are first-lin
 - **IV methylprednisolone** is an alternative for severe disease, followed by oral prednisone or open-capsule budesonide.
 - ⚠ **Initial doses and taper recommendations for steroids have not been rigorously examined.** Whether steroids reduce lymphoma risk **remains uncertain**; resolution of RCD2 molecular/genetic abnormalities with steroids is **controversial**.
 - **Second-line:** optimal choice unknown. Adding an immunosuppressant (azathioprine, mercaptopurine, tioguanine) to steroids appears effective **in RCD1**; azathioprine is the immunosuppressant of choice for long-term RCD1 treatment (linked to villous atrophy in case reports). **Immunosuppressants are not advised in RCD2** for fear of accelerated lymphoma development, though data are scarce and not definitive.
+- **Maintenance:** low-dose steroids alone or with immunosuppressants have maintained response in small case series; prospective data lacking.
+- **Life-threatening disease:** elemental diet, cladribine (only suggested for RCD2), small intestinal release mesalamine and biologics should be considered **case by case** (evidence limited to small series/case reports).
 - **Cladribine outcomes in RCD2:** in 17 patients, 58% histologic improvement, 35% decrease in aberrant IELs — but **41% were diagnosed with EATL and died**. A later series of 32 patients showed **5-year survival 63% among responders** with **EATL risk 16%**.
 - **Surgery** is rarely needed — reserved for acute abdomen from bowel perforation, or RCD2 with localized ulcerative jejunitis causing obstruction or recurrent GI bleeding.
 
@@ -157,11 +161,14 @@ Corticosteroids — **open-capsule budesonide** preferentially — are first-lin
 - Assess clinical and laboratory parameters each visit with aggressive correction of nutritional deficiencies.
 - Dietitian follow-up: malnutrition management, adherence assessment, reinforcement of strict gluten-free diet.
 - No response to steroids → refer to an expertise center or for clinical trial enrollment.
+- Emerging gluten-ingestion biomarkers may help in **RCD1** to rule out low-degree inadvertent gluten ingestion.
+- **Repeat biopsy:** optimal frequency not well defined. Repeat intestinal biopsy **3–6 months after starting therapy** is advised (mucosal recovery, resolution of IEL molecular/genetic abnormalities). Authors' practice: repeat **within 12 months after the second biopsy** if good clinical response. No response to initial therapy → repeat biopsy considered after **≥3–6 months** of an alternative medication or intervention.
+- **Imaging in follow-up:** capsule endoscopy, MR/CT enterography and 18F-fluorodeoxyglucose positron-emission tomography (PET) should be strongly considered case by case whenever overt lymphoma is suspected, particularly in RCD2; role of routine imaging with good clinical response is unknown.
 
 ## Relevance to Wiki
 
 - **[[celiac-disease]]** — supplies the entire nonresponsive/refractory limb: the RCD definition and 12-month threshold, the nonresponsive differential diagnosis (DDx), the RCD1-vs-RCD2 immunophenotype table, the biopsy protocol for flow cytometry, imaging rules, nutritional panel, and the therapy ladder with doses.
-- **[[small-intestinal-bacterial-overgrowth|small intestinal bacterial overgrowth (SIBO)]] / [[microscopic-colitis]] / [[irritable-bowel-syndrome]] / [[exocrine-pancreatic-insufficiency]]** — named as the systematic exclusions in nonresponsive celiac (BPA 3).
+- **[[small-intestinal-bacterial-overgrowth|SIBO]] / [[microscopic-colitis]] / [[irritable-bowel-syndrome]] / [[exocrine-pancreatic-insufficiency]]** — named as the systematic exclusions in nonresponsive celiac (BPA 3).
 - **[[capsule-endoscopy]]**, CT enterography / **[[mri-mrcp|MR enterography]]** — the RCD2 staging imaging pair.
 - **Budesonide / corticosteroid pages** — the open-capsule budesonide regimen and its administration detail.
 - Establishes **EATL** and **ulcerative jejunoileitis** as the complications that drive the whole RCD2 workup.
@@ -169,11 +176,11 @@ Corticosteroids — **open-capsule budesonide** preferentially — are first-lin
 ## Contradictions / Open Questions
 
 - **No contradiction with [[acg-2022-celiac|American College of Gastroenterology (ACG) 2022]]** was identified; this CPU extends rather than overrides it, covering the post-diagnosis refractory limb that the ACG guideline treats more briefly. ACG 2022 is the newer *guideline*; within tier 1 it would win any direct conflict, but none arises here.
-- **Steroid dosing for RCD is not rigorously established by any source** — the CPU says so explicitly. The prednisone range (40–60 mg daily, slow taper over several months) and budesonide 3 mg TID come from Table 1's cited case series, not from trial data. **No taper schedule is given.**
+- **Steroid dosing for RCD is not rigorously established by any source** — the CPU says so explicitly. The prednisone range (40–60 mg daily, slow taper over several months) and budesonide 3 mg TID come from Table 1's cited case series, not from trial data. **No detailed taper schedule is given** beyond "slow taper over several months".
 - Whether steroids reduce lymphoma risk in RCD2 is **unresolved**.
 - The optimal biopsy protocol for **follow-up** and RCD evaluation is explicitly "not well-defined."
 - The classification of RCD2 as a single entity "does not completely reflect the atypical RCD2 variants that are encountered."
-- Figure 1 (diagnostic/management algorithm) is not reproduced; the algorithm is represented on the entity page as text derived from the BPAs.
+- Figure 1 (diagnostic/management algorithm) is not reproduced here. Branches it adds to the BPA text: poor adherence → diet instruction, support group, close clinical follow-up; persistent villous atrophy absent → consider other causes (IBS, pancreatic insufficiency, lactose/fructose intolerance, microscopic colitis, SIBO) and treat; RCD2 → small bowel imaging again if new symptoms or signs concerning for EATL. Figure 1 lists "CT/MR enterography **or** capsule endoscopy" for RCD2, whereas BPA 5 says capsule **and** CT/MR — BPA 5 wording is used on the wiki.
 
 ---
 

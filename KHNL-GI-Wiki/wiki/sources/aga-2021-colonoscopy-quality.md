@@ -3,9 +3,10 @@ title: "AGA 2021 Clinical Practice Update on Strategies to Improve Quality of Sc
 category: source
 tags: [colonoscopy, quality, adr, sdr, withdrawal-time, cecal-intubation, bowel-prep, polypectomy, crc-screening, colorectal, aga]
 created: 2026-09-23
-updated: 2026-10-04
+updated: 2026-11-29
 sources: []
 raw: "GI Guidelines/AGA/AGA 2021 CPU Quality of Screening and Surveillance Colonoscopy.pdf"
+verified: 2026-11-29
 ---
 
 ## Bibliographic Info
@@ -72,7 +73,7 @@ The source's own numbering. No statement carries a grade.
 - **Split dose** = one-half to three-quarters of the purgative the evening before colonoscopy, the remainder **4–6 hours before the start** of colonoscopy. Randomized controlled trials (RCTs) and meta-analyses demonstrate superiority of split-dose vs evening-before dosing for cleansing and for detection of adenomas, advanced adenomas, and sessile serrated lesions (SSLs). Patient tolerability and acceptability of split-dose is comparable if not superior to evening-before dosing.
 - **Same-day preparation** (purgative taken only the morning of the procedure, finished **2–4 hours before the scheduled appointment**) is **equally efficacious to split-dose for afternoon examinations** and may be preferred due to less disruption of regular activities and sleep.
 - More than one-third of the US population has limited health literacy, with higher prevalence in underserved groups; instructions should be written at a **sixth-grade (or lower) reading level**. Language-concordant written instructions effectively improve colonoscopy preparations.
-- Instructional videos and **patient navigation** (using trained staff to help patients overcome barriers to care) improve colonoscopy completion adequacy and bowel preparation adequacy, particularly in low-literacy populations. Smartphone applications and text messaging have improved preparation quality but **may not be as universally effective as traditional patient navigation**.
+- Instructional videos and **patient navigation** (using trained staff to help patients overcome barriers to care) improve colonoscopy completion rates and bowel preparation adequacy, particularly in low-literacy populations. Smartphone applications and text messaging have improved preparation quality but **may not be as universally effective as traditional patient navigation**.
 
 ### High-definition colonoscopes (BPA 4)
 
@@ -107,7 +108,7 @@ The source's own numbering. No statement carries a grade.
 
 - **ADR varies up to 5-fold among colonoscopists.** Unless ADR is measured, colonoscopists will be unaware of their performance relative to peers.
 - **Standard denominator:** all **screening** colonoscopies performed in patients **aged 50–75 years**; **surveillance and diagnostic colonoscopies are excluded**. **Numerator:** colonoscopies with **confirmed adenomas**; **serrated polyps are excluded**.
-- To increase precision, calculate at intervals of **at least 250 screening colonoscopies** — in most units this translates to measurement **semi-annually (if high volume) or annually (if lower volume)**. The impact of initiating screening at age 45 on ADR is unclear and requires further study.
+- To increase precision, units should consider calculating at intervals of **at least 250 screening colonoscopies** — in most units this translates to measurement **semi-annually (if high volume) or annually (if lower volume)**. The impact of initiating screening at age 45 on ADR is unclear and requires further study.
 - Prior guidelines suggested an ADR of at least **25%** is adequate; recent data suggest the risk of interval CRC is further reduced when the ADR is **roughly 35% or higher**. Colonoscopists with an ADR **<30% (and certainly <25%) should undergo focused efforts to improve ADR**.
 - The hypothesis that an even higher ADR (≥35%) confers additional impact on interval CRC incidence rests on an **apparent linear relationship, as ADR improved from 19% to 33.5% in prior research**; additional high-quality studies are needed to confirm.
 - **As adenoma prevalence is significantly higher in males, calculation of sex-based ADRs may be needed for clinicians with a significantly male- or female-predominant practice.**
@@ -127,7 +128,7 @@ The source's own numbering. No statement carries a grade.
 - **Standard cold forceps** polypectomy is discouraged due to the **high risk of residual neoplasia**; **hot biopsy forceps should not be used** due to potential for **deep thermal injury**.
 - **However:** larger "jumbo" forceps can be useful for removal of **diminutive polyps ≤2 mm in size**, or **polyps ≤5 mm that are in challenging locations that preclude use of a snare**. **Forceps should not be used as a primary modality for removal of polyps >5 mm.**
 - Available data support **cold snare polypectomy as the dominant strategy for sessile polyps 3–9 mm.** Compared with hot snare polypectomy, cold snare polypectomy is **equally efficacious**, **substantially reduces the risk of delayed post-polypectomy bleeding**, avoids risk of thermal injury, and likely reduces the risk of polypectomy-associated bleeding and perforation.
-- Recording colonoscopists' polypectomy technique with focused feedback improved polypectomy technique (as rated by experts), but this impact was demonstrated on **diminutive and small polyps** and it is unclear whether this actually improves completeness of polypectomy. Until higher-quality data are available, units should at a minimum emphasize the best practice of polypectomy, **including use of cold techniques for polyps <1 cm, as well as avoiding forceps except for polyps ≤2 mm**.
+- Recording colonoscopists' polypectomy technique with focused feedback improved polypectomy technique (as rated by experts), but this impact was demonstrated on **diminutive and small polyps** and it is unclear whether this actually improves completeness of polypectomy. Until higher-quality data are available, at a minimum, units should consider emphasizing the best practice of polypectomy, **including use of cold techniques for polyps <1 cm, as well as avoiding forceps except for polyps ≤2 mm**.
 
 ### Complex polyps (BPA 12)
 
@@ -149,7 +150,7 @@ The source's own numbering. No statement carries a grade.
 
 - The most serious colonoscopy adverse events include **perforation of the colon; adjacent organ injury, such as splenic rupture; and serious post-procedure bleeding.**
 - **Delayed bleeding and perforation are uncommon after routine colonoscopy (approximately 0.24% and 0.06%, respectively).**
-- **Bleeding and perforation risk increases substantially when performing endoscopic resection of large polyps (4.3%–7.6% and 0.2%–0.6%, respectively)**, although these adverse event rates predominantly reflect polypectomy performed by high-volume experts.
+- **Bleeding and perforation risk increases substantially when performing endoscopic resection of large polyps using cautery (4.3%–7.6% and 0.2%–0.6%, respectively)**, although these adverse event rates predominantly reflect polypectomy performed by higher-volume experts.
 - **Most adverse events occur within 14 days of colonoscopy**, with the risk increasing with patient age and comorbidity and performance of polypectomy.
 - At a minimum, all patients should be educated by the colonoscopist performing the procedure about the range of possible post-procedure adverse events and associated symptoms. Units should provide contact information and instruct patients to contact them or seek emergency care if they develop **severe abdominal pain, fever, significant bleeding, or other worrisome symptoms**.
 - Larger practices may adopt a process for systematic monitoring of delayed adverse events: **scheduled phone calls; monitoring of administrative data regarding post-procedure bleeding and perforation events, hospital readmission or emergency department visits, patient deaths, and interval CRC events.**

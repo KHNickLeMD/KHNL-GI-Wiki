@@ -60,7 +60,7 @@ Acute syndrome of jaundice and liver failure arising on a background of heavy al
 - **Moderate AH = MELD ≤20** (Key concept 21) — significant morbidity and mortality, but no steroid indication.
 - **MELD 25–39 derives maximum benefit** from corticosteroids; **weigh risks carefully if MELD >50** (Key concept 26).
 - MELD >20 carries ~20% 90-day mortality; trajectory (rising vs falling) is itself prognostic.
-- MELD + Lille together: MELD ≥21 **and** Lille ≥0.45 → 1.9-fold higher 2-month mortality than MELD 21 with Lille 0.16 (23.7% vs 12.5%) [[aasld-2020-ald]].
+- MELD + Lille together: MELD 21 **and** Lille 0.45 → 1.9-fold higher 2-month mortality than MELD 21 with Lille 0.16 (23.7% vs 12.5%) [[aasld-2020-ald]].
 
 > [!pitfall] Every AH score rules out better than it rules in
 > MELD, Maddrey discriminant function (MDF), Glasgow Alcoholic Hepatitis Score (GAHS) and the age-bilirubin-international normalized ratio-creatinine (ABIC) score all exclude severe disease well (**86–100%**) but carry a **positive predictive value of only 17–50%** — a high score is not a reliable prediction that this patient will die ([[aasld-2020-ald]]).
@@ -79,7 +79,7 @@ Acute syndrome of jaundice and liver failure arising on a background of heavy al
 | **MELD** | + | + | + | — | — | — | Severe ≥21, but a continuous scale | Prognosis only |
 | **ABIC** | + | + | + | + | — | — | Low risk <6.71 (three-tiered) | Prognosis only |
 | **GAHS** | + | + | + | + | — | + | Poor prognosis ≥9 | Initiate corticosteroids **if ≥9 AND MDF ≥32** |
-| **Lille** | + | + | + | + | + | — | ≥0.45 nonresponse / <0.45 response | Day-7 (or day-4) stop-vs-continue decision |
+| **Lille** | + | + | + | + | + | — | >0.45 nonresponse / ≤0.45 response (AASLD 2020 Table 7: ≥0.45 / <0.45) | Day-7 (or day-4) stop-vs-continue decision |
 
 - **ABIC** — threshold for initiating steroids uncertain; not verified outside Spain.
 - **GAHS** — improves specificity of identifying which MDF ≥32 patients need corticosteroids (lowers the number needed to treat); **not validated outside the UK**.
@@ -88,8 +88,8 @@ Acute syndrome of jaundice and liver failure arising on a background of heavy al
 
 **Applying the Lille score** — the one *dynamic* score; computed from paired **day-0 and day-7** values, so it answers "is this patient responding?", not "should steroids start?" ([[acg-2024-ald]] Key concept 27):
 
-- **≥0.45 = non-responder** → discontinue prednisolone.
-- **<0.45 = responder** → continue prednisolone to 28 days total.
+- **>0.45 = non-responder** → discontinue prednisolone.
+- **≤0.45 = responder** → continue prednisolone to 28 days total.
 - **Day-4 Lille is as accurate as day-7** and spares 3 days of futile steroid exposure in non-responders.
 - **Assess at days 4 *and* 7** to limit steroid exposure and infection risk in non-responders ([[aasld-easl-2026-aclf-global-consensus]] Statement 20, A1). ⚠ [[acg-2024-ald]] and its algorithm below say day 4 *or* 7; the newer consensus governs.
 
@@ -191,7 +191,7 @@ flowchart TD
 
 **IV N-acetylcysteine (NAC) — add it to prednisolone** ([[acg-2024-ald]] **Rec 20**, *strong, moderate*; [[aasld-2020-ald]] GS-15 calls it a possible benefit — the newer ACG grading governs):
 
-- Dosing (hepatoprotective): day 1 **150 mg/kg over 1 h → 12.5 mg/kg/h × 4 h → 6.25 mg/kg/h × 16 h**, then continue a reduced infusion to **5 days** total.
+- No dose is printed in ACG 2024; the network meta-analysis benefit it cites was for prednisolone plus **5 days of NAC infusion** ([[acg-2024-ald]]).
 - Evidence: Nguyen-Khac RCT — 1-month mortality **8% vs 24%** with prednisolone + placebo (P = 0.006), no benefit at 3 or 6 months; network meta-analysis (22 RCTs, n = 2,621) relative risk 0.28.
 
 **What not to give:**
@@ -200,7 +200,7 @@ flowchart TD
 - **No universal antibiotic prophylaxis** ([[acg-2024-ald]] **Rec 15**, *strong, moderate*). Prednisolone + antibiotic × 30 days lowered cumulative infections (42 vs 59 events; hazard ratio 0.616, P = 0.015) but **not 60-day mortality** (24 vs 31 deaths). Treat documented infection only.
 - **Granulocyte colony stimulating factor and microbiome-based therapies — insufficient data** to determine a role ([[acg-2024-ald]] **Rec 19**, *conditional, moderate*).
 
-**Then assess response at days 4 and 7 with [[#Severity Assessment|Lille]].** Non-response (≥0.45) → stop prednisolone (no taper) and consider early transplant referral. **Four or more organ failures + steroid non-response + ineligible for early liver transplantation (LT) → engage palliative care** ([[acg-2024-ald]] Key concept 28).
+**Then assess response at days 4 and 7 with [[#Severity Assessment|Lille]].** Non-response (>0.45) → stop prednisolone (no taper) and consider early transplant referral. **Four or more organ failures + steroid non-response + ineligible for early liver transplantation (LT) → engage palliative care** ([[acg-2024-ald]] Key concept 28).
 
 ### Moderate AH (MELD ≤20)
 
@@ -220,7 +220,7 @@ flowchart TD
 **Candidate criteria** (center-dependent, not universal):
 
 - Severe AH as the **first** liver-decompensating event (no prior ALD diagnosis, no prior AH episode).
-- **Non-responder to medical therapy** (Lille ≥0.45).
+- **Non-responder to medical therapy** (Lille >0.45).
 - No prior decompensation from cirrhosis.
 - Insight into AUD, commitment to abstinence, strong psychosocial support — requires addiction-specialist evaluation.
 - **Return-to-drinking risk assessment** covers social/familial support, prior decompensation history and prior abstinence failures; select per national/local multidisciplinary early-LT guidelines (Statement 22, B1).

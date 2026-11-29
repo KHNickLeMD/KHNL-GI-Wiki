@@ -85,7 +85,7 @@ Pulmonary disease in the LT candidate falls into three groups; HPS/POPH are grou
 | Bubble echocardiography (agitated saline contrast) | **Most sensitive** test for IPVDs/HPS; recommended for screening when available pre-LT | Weak, Level 1 |
 | Bubble echocardiography — targeted use | In centers not screening routinely, perform when **pulmonary symptoms or oxygenation abnormalities** are present (dyspnea without cardiac dysfunction, platypnea, orthodeoxia) | Strong, Level 3 |
 | Pulse oximetry + ABG | Consider once contrast echo confirms IPVDs, to determine **severity and urgency for transplantation** | Strong, Level 3 |
-| Right heart catheterization | Required when TTE shows **right ventricular systolic pressure (RVSP) >45 mm Hg** or abnormal right ventricular (RV) structure/function, with subspecialty consultation if POPH is confirmed | Strong, Level 1 |
+| Right heart catheterization | Required when TTE shows **right ventricular systolic pressure (RVSP) ≥45 mm Hg** or abnormal right ventricular (RV) structure/function, with subspecialty consultation if POPH is confirmed | Strong, Level 1 |
 
 - The guideline authors could **not reach consensus** on routine bubble echo for every candidate — hence "when available and when HPS is suspected."
 - Pulse oximetry alone is insensitive for HPS; pair it with ABG.

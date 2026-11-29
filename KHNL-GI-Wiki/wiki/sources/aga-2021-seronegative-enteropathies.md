@@ -3,9 +3,10 @@ title: "AGA Clinical Practice Update on the Evaluation and Management of Seroneg
 category: source
 tags: [celiac, seronegative-enteropathy, villous-atrophy, small-bowel, malabsorption, hla, budesonide, aga, cpu]
 created: 2026-09-11
-updated: 2026-09-11
+updated: 2026-11-29
 sources: []
 raw: "GI Guidelines/AGA/AGA 2021 CPU Seronegative Enteropathies.pdf"
+verified: 2026-11-29
 ---
 
 ## Bibliographic Info
@@ -99,12 +100,12 @@ Where an alternative etiology is found it is treated on its own terms (Table 2 o
 
 ### Management
 
-- **Seronegative CeD:** dietitian meetings **frequently in the first year**, then **annual** dietitian follow-up. Serologic markers cannot be used for follow-up — **clinical and histologic improvement on the GFD is what confirms the diagnosis**.
+- **Seronegative CeD:** dietitian meetings **frequently in the first year**, then **annual** dietitian follow-up; meet a dietitian **before any repeat endoscopy** to confirm the GFD is followed correctly. Serologic markers cannot be used for follow-up — **clinical and histologic improvement on the GFD is what confirms the diagnosis**.
 - Follow-up EGD timing depends on clinical status and GFD adherence, but **can occur at approximately 12 months after diagnosis, or sooner in those with severe illness**; the same biopsy protocol applies, and a GI pathologist should compare initial and follow-up specimens.
 - No response to the GFD → consider **referral to a CeD center** for workup and treatment of **refractory CeD**. Refractory CeD may complicate CeD or seronegative CeD; patients might or might not have positive serology. If **refractory type 2 CeD** is considered, perform **flow cytometry and T-cell gene rearrangement studies**.
-- **Open-capsule budesonide, starting at 9 mg daily, first-line for refractory CeD.** Treatment length depends on symptoms; budesonide should be **tapered slowly during a 9-month period**. Alternatives to consider: **prednisone and azathioprine**, pending clinical status and treatment response.
+- Clinicians **should consider open-capsule budesonide, starting at 9 mg daily, as first-line for refractory CeD.** Treatment length depends on symptoms; budesonide should be **tapered slowly during a 9-month period**. Alternatives to consider: **prednisone and azathioprine**, pending clinical status and treatment response.
 - **Identified etiology** → treat accordingly; follow-up EGD with biopsy might not be indicated, depending on etiology, treatment, and clinical status.
-- **No etiology identified (idiopathic villous atrophy):** in a series of **200 cases** of seronegative villous atrophy, **18%** had no identifiable underlying etiology; **72% of those idiopathic cases had resolution of villous atrophy without intervention 9 months after the initial biopsy**, suggesting transient atrophy. For stable patients, **repeating endoscopy after a period of time without intervention can be considered**. Clinically unstable patients with no identified etiology → **budesonide 9 mg daily as first-line, followed by prednisone or azathioprine** per clinical status and response.
+- **No etiology identified (idiopathic villous atrophy):** in a series of **200 cases** of seronegative villous atrophy, **18%** had no identifiable underlying etiology; **72% of those idiopathic cases had resolution of villous atrophy without intervention 9 months after the initial biopsy**, suggesting transient atrophy. For stable patients, **repeating endoscopy after a period of time without intervention can be considered**. Clinically unstable patients with no identified etiology → clinicians **might consider budesonide, starting at 9 mg daily, as first-line, followed by prednisone or azathioprine** per clinical status and response.
 
 ### Figures and tables in the source
 
@@ -120,8 +121,8 @@ Where an alternative etiology is found it is treated on its own terms (Table 2 o
 
 ## Contradictions / Open Questions
 
-- **Biopsy count vs [[acg-2022-celiac|American College of Gastroenterology (ACG) 2022]].** This update asks for a **total of 4–6 specimens** from the second portion of the duodenum and the bulb; ACG 2022 asks for **1–2 bulb specimens plus ≥4 postbulbar specimens (≥6 total)** in separately labeled jars. [[celiac-disease]] follows the newer ACG figure; when villous atrophy is already present and the question is its cause, 4–6 oriented specimens from both sites is the operative minimum here.
-- **Budesonide taper vs [[aga-2022-refractory-celiac|AGA 2022]].** This update gives a defined **9-month slow taper** from 9 mg daily; the 2022 refractory-CeD update states that initial doses and taper recommendations for steroids "have not been examined rigorously" and supplies no schedule. Both are AGA expert reviews without evidence grades; the 2022 statement is the newer characterization of the evidence, and the 9-month period here is the only taper duration either document names.
+- **Biopsy count vs [[acg-2022-celiac|American College of Gastroenterology (ACG) 2022]].** This update asks for a **total of 4–6 specimens** from the second portion of the duodenum and the bulb; ACG 2022 asks for **1–2 bulb specimens (9- or 12-o'clock position) plus ≥4 postbulbar specimens**. [[celiac-disease]] follows the newer ACG figure.
+- **Budesonide taper vs [[aga-2022-refractory-celiac|AGA 2022]].** This update gives a defined **9-month slow taper** from 9 mg daily; the 2022 refractory-CeD update states that initial doses and taper recommendations for steroids "have not been examined rigorously"; its Table 1 gives only prednisone 40–60 mg daily "with slow taper over several months". Both are AGA expert reviews without evidence grades; the 2022 statement is the newer characterization of the evidence.
 - **Mild enteropathy without villous atrophy in HLA-compatible relatives** — the update reports the view that this may represent CeD, then states the optimal management is unknown. Unresolved.
 - **The Corazza–Villanacci grades themselves are not printed** in this update, so the histologic strata it endorses cannot be applied from this document alone.
 - **tTG-specific mucosal deposits** are described in the literature but not clinically available — no assay-based route to a seronegative diagnosis yet.

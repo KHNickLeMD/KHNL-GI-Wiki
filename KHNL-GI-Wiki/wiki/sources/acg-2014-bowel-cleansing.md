@@ -3,9 +3,10 @@ title: "Optimizing Adequacy of Bowel Cleansing for Colonoscopy: Recommendations 
 category: source
 tags: [bowel-prep, colonoscopy, split-dose, peg, bowel-cleansing, crc-screening, mstf]
 created: 2026-06-10
-updated: 2026-10-09
+updated: 2026-11-29
 sources: []
 raw: "GI Guidelines/ACG/ACG 2014 Optimizing Adequacy of Bowel Cleansing for Colonoscopy.pdf"
+verified: 2026-11-29
 ---
 
 > ⚠ **Historical / superseded source.** This 2014 US Multi-Society Task Force on Colorectal Cancer (USMSTF) bowel-prep guidance is superseded by [[usmstf-2025-bowel-prep|USMSTF 2025: Optimizing Bowel Preparation Quality for Colonoscopy]] (published simultaneously in three journals, so also cited as "ACG 2025 Bowel Prep" and "ASGE 2025 Bowel Preparation Quality" — same document). Split dosing, the 4–6 h / ≥2 h timing rule and intraprocedural grading of preparation quality carried forward unchanged; the adequacy benchmark, purgative volume, adjunct stance and repeat-colonoscopy timing did not. Where the two differ, the 2025 document governs — differences listed under [[#Contradictions / Open Questions]].
@@ -158,9 +159,9 @@ For a scale to be clinically useful it must be both **valid** (measures what it 
 | Poor | Semisolid stool that could **not** be suctioned or washed away, and **<90%** of surface seen |
 | Inadequate | Re-preparation needed |
 
-- Intraclass correlation coefficients range from **0.79 (cecum) to 0.31 (distal colon)**. Because reliability is poor **and the scale downgrades quality for retained fluid, the Aronchick scale is not recommended for clinical practice.**
+- Intraclass correlation coefficients range from **0.79 (cecum) to 0.31 (distal colon)**. Because there are no reliability data **and the scale downgrades quality for retained fluid, the Aronchick scale is not recommended for clinical practice.**
 - **Ottawa scale** (Figure 1) — cleanliness scored **0–4 for each of right, mid, and rectosigmoid** segments, **plus** a single whole-colon fluid-quantity rating of **0–2**, summed to a total of **0 (perfect) to 14**. Validation showed higher Pearson correlation than Aronchick (0.89 vs 0.62) and higher κ / intraclass correlation (0.94 vs 0.77). **Because it scores the preparation before washing and suctioning, the Ottawa scale is also not recommended for clinical practice.** Observers need a calibration exercise before using it in a study or audit.
-- **Boston Bowel Preparation Scale (BBPS)** (Table 2) — developed specifically for application **after withdrawal of the colonoscope, once all cleansing is complete**; each of right, transverse and left colon scored **0–3**, total **0–9**. If the procedure is **aborted** for inadequate preparation, **the proximal segments are assigned a score of 0**. Scoring descriptors and the current adequacy cut-point are on [[colonoscopy]]; the 2014 cut-points are under [[#Contradictions / Open Questions]].
+- **Boston Bowel Preparation Scale (BBPS)** (Table 2) — developed specifically for application **during withdrawal of the colonoscope, after all bowel cleansing has been completed**; each of right, transverse and left colon scored **0–3**, total **0–9**. If the procedure is **aborted** for inadequate preparation, **the proximal segments are assigned a score of 0**. Scoring descriptors and the current adequacy cut-point are on [[bowel-preparation]]; the 2014 cut-points are under [[#Contradictions / Open Questions]].
   - Intra-observer weighted κ **0.77**; interobserver intraclass correlation **0.74**.
   - Polyp detection rate **40% with BBPS ≥5 vs 24% with <5** (*P* <0.02); repeat colonoscopy for inadequate preparation was recommended **2%** of the time at BBPS ≥5 vs **73%** at <5.
   - The developers published **4 endoscopic images** depicting preparations scoring 0–3, and a **15-minute training video**.
@@ -172,7 +173,7 @@ Across 10 observational studies using multivariate analysis (25,376 participants
 
 | Factor | Finding |
 |---|---|
-| Older age | OR 1.10 (1.00–1.02 as printed) in the large multicenter predictive model; associated in several studies |
+| Older age | OR 1.10 (1.00–1.02 as printed) in the large multicenter predictive model; occasionally associated |
 | Male sex | OR 1.2 (1.02–1.15 as printed); occasionally associated |
 | Higher body mass index | OR 1.1 (1.03–1.1); associated in 2 of the 7 studies recording it |
 | Inpatient status | Significant association in 4 studies |
@@ -193,7 +194,7 @@ Across 10 observational studies using multivariate analysis (25,376 participants
 - NaP (and sodium picosulfate) can cause **mucosal lesions that mimic early IBD** — inflammation was 10-fold greater with NaP than PEG in one trial; aphthoid-like lesions in 24.5% receiving NaP vs 2.3% receiving PEG. The histologic appearance is distinctive and permits differentiation from idiopathic IBD, but the endoscopic changes may resemble [[crohns-disease|Crohn's disease]].
 - **PEG-ELS is iso-osmotic** and is therefore often the preferred regimen in patients less able to tolerate fluid shifts — renal insufficiency, congestive heart failure, advanced liver disease.
 - **PEG-3350 powder** (OTC, marketed for constipation): an 8.3-oz (238 g) bottle, typically mixed with 64 ounces of a sports drink to create a 2-L PEG formulation. Hyponatremia is a theoretical risk with a hypotonic lavage solution; reported with evening-before but not with split-dose regimens. The FDA has specifically recognized only **2 bowel cleansing kits** as meeting OTC monograph requirements: (i) magnesium citrate oral solution, bisacodyl tablets and bisacodyl suppositories; (ii) magnesium citrate oral solution, phenolphthalein, and sodium bicarbonate–sodium bitartrate suppositories.
-- **Magnesium citrate** 300 mL ×3 added to NaP 45 mL ×2 gave good or excellent cleansing in **94% (right) and 97% (left)** colon. A transient rise in serum magnesium may occur. **Avoid magnesium-based preparations in chronic kidney disease**; a PEG-ELS–based regimen is preferred.
+- **Magnesium citrate** 300 mL ×3 was **superior to NaP solution** 45 mL ×2, giving good or excellent cleansing in **94% (right) and 97% (left)** colon. A transient rise in serum magnesium may occur. **Avoid magnesium-based preparations in chronic kidney disease**; a PEG-ELS–based regimen is preferred.
 - **Senna**: high-dose = 24 tablets of 12 mg each (as effective as 4 L PEG-ELS, but significantly more cramps and abdominal pain); low-dose = 3–12 tablets combined with 2 L PEG-ELS.
 - **Simethicone**, the best-studied adjunct: overall efficacy not improved (OR 2.06; 0.56–7.53; *P* = 0.27) despite a marked reduction in intraluminal bubbles (OR 39.3; 11.4–135.9; *P* ≤0.01). Doses studied **120–240 mg, or 45 mL of a 30% solution**.
 - **Pediatric detail:** clear liquids for 24 h plus a normal saline enema **10 mL/kg** usually suffices for infants with normal or frequent bowel movements; PEG-3350 **1.5 g/kg/d for 4 days** before the procedure with clear liquids on day 4 is an alternative. Maintaining hydration during preparation is important.
@@ -209,7 +210,7 @@ Across 10 observational studies using multivariate analysis (25,376 participants
 - **[[colonoscopy-quality-indicators]]** — historical origin of the adequate-preparation rate as a measured indicator, and of the "improvement initiative below benchmark" expectation. The **85%** figure is historical only; the current target is ≥90% at endoscopist **and** unit level.
 - **[[inflammatory-bowel-disease]]** — NaP- and picosulfate-induced mucosal lesions mimicking early IBD, and the recommendation to avoid NaP in known or suspected IBD.
 - **[[colonoscopy-surveillance]]** — recommendation 3 of the first section (adequate preparation → follow standard screening/surveillance intervals) and recommendation 2 (repeat within 1 year if inadequate; sooner if advanced neoplasia was also found).
-- **[[colorectal-cancer]]** — the link between preparation quality and missed neoplasia: adenoma miss rates **47% / 37%** for advanced adenomas with poor preparation vs **21% / 9%** with excellent preparation (*P* = 0.024); adequate preparation predicted detection of polyps of all sizes (OR 1.73; 1.28–2.36).
+- **[[colorectal-cancer]]** — the link between preparation quality and missed neoplasia: in 19 patients with poor preparation (single tandem-colonoscopy study), adenoma and advanced adenoma miss rates were **47% and 37%** vs **21% and 9%** with excellent preparation (*P* = 0.024); adequate preparation predicted detection of polyps of all sizes (OR 1.73; 1.28–2.36).
 - Supplies the **BBPS, Ottawa and Aronchick scoring criteria** that the 2025 document names but does not reproduce.
 
 ## Contradictions / Open Questions

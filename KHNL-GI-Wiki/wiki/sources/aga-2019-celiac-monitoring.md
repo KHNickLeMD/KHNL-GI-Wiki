@@ -3,9 +3,10 @@ title: "AGA Clinical Practice Update on Diagnosis and Monitoring of Celiac Disea
 category: source
 tags: [celiac, serology, ttg, marsh, histology, monitoring, mucosal-healing, gluten-challenge, small-bowel, aga, cpu]
 created: 2026-09-10
-updated: 2026-09-23
+updated: 2026-11-29
 sources: [acg-2022-celiac, aga-2022-refractory-celiac]
 raw: "GI Guidelines/AGA/AGA 2019 CPU Celiac Serology and Histology Monitoring.pdf"
+verified: 2026-11-29
 ---
 
 ## Bibliographic Info
@@ -17,7 +18,7 @@ raw: "GI Guidelines/AGA/AGA 2019 CPU Celiac Serology and Histology Monitoring.pd
 - **DOI:** [10.1053/j.gastro.2018.12.010](https://doi.org/10.1053/j.gastro.2018.12.010)
 - **Type:** guideline (AGA Clinical Practice Update — expert review)
 
-**Evidence grading:** the document applies **no formal evidence-quality or strength rating** to any statement. Its stated method is that "the recommendations outlined in this expert review are based on available published evidence, including cohort and case-control studies of the diagnostic process as well as controlled and descriptive studies of disease management." It issues **12 Best Practice Advice statements**, numbered **1–11 with an additional 2a**; statements 1–9 cover diagnosis and 10–11 are labeled MANAGEMENT.
+**Evidence grading:** the document applies **no formal evidence-quality or strength rating** to any statement. Its stated method is that "the recommendations outlined in this expert review are based on available published evidence, including cohort and case-control studies of the diagnostic process as well as controlled and descriptive studies of disease management." It issues **12 Best Practice Advice statements**, numbered **1–11 with an additional 2a**; the document places a "MANAGEMENT" label before statement 10.
 
 ## Summary
 
@@ -69,7 +70,7 @@ The update is candid that "the utility of serology vs histology in follow-up has
 
 - TG2-IgA (enzyme-linked immunosorbent assay [ELISA]) is the screening test; **EMA** is well suited to second-line confirmation because of its high specificity, but is labor-intensive and judgment-dependent.
 - **DGP** antibody assays have reasonably high accuracy but are **inferior to TG2-IgA**.
-- Commercial TG2-IgA assays are not uniformly standardized; laboratories are encouraged to participate in national/international quality control.
+- Many commercial TG2-IgA assays have been developed and standardized; laboratories are encouraged to participate in national/international quality control.
 
 ### HLA-DQ2 / DQ8 — gene dose effect
 
@@ -88,7 +89,7 @@ The update is candid that "the utility of serology vs histology in follow-up has
 ### Biopsy-avoiding diagnostic pathway (Figure 1)
 
 - European Society for Paediatric Gastroenterology, Hepatology and Nutrition (ESPGHAN) 2012 first-line screening with quantitative TG2-IgA. In a **symptomatic** patient with titer **>10× upper limit of normal (ULN)** and normal IgA, further tests (TG2-IgA, EMA, HLA-DQ2/DQ8) on a **second blood sample**; if all confirmatory, the child may be diagnosed **provided symptoms subside after starting a GFD**.
-- TG2-IgA **<10× ULN, or low IgA** → biopsy; **Marsh 2–3** confirms CD, otherwise **potential celiac disease** with further follow-up.
+- Second sample not confirmatory (TG2-IgA >10× ULN and EMA positive not met), TG2-IgA **<10× ULN, or low IgA** → biopsy; TG2-IgA negative → not celiac disease; **Marsh 2–3** confirms CD, otherwise **potential celiac disease** with further follow-up.
 - The **asymptomatic / at-risk** arm always goes to biopsy — a positive TG2-IgA there leads to biopsy and histological analysis.
 - In practice the strategy **reduces the need for EGD by 30%–50%**.
 - Adults: all guidelines (including the American College of Gastroenterology [ACG]) recommend serology first and biopsy if positive where CD prevalence is low (**<5%**).
@@ -137,7 +138,7 @@ The update is candid that "the utility of serology vs histology in follow-up has
 - In children who attend registered follow-up and grow and develop normally without symptoms, **routine testing for vitamin and mineral deficiencies seems unnecessary**.
 - Long-term GFD harms relate to **lack of vitamins and fiber**; nonadherence risks ongoing malabsorption, anemia, and osteoporosis.
 - Growth in weight and height is the essential marker of GFD success in children; adults improve more subtly.
-- Dietitian-led, team-based care; online/short-message support may improve adherence.
+- Team-based care in which the dietitian has an important role; online/short-message support may improve adherence.
 
 ## Relevance to Wiki
 

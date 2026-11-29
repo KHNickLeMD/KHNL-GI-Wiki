@@ -3,11 +3,12 @@ title: "ACG 2022: Diagnosis and Management of Celiac Disease"
 category: source
 tags: [celiac-disease, gluten, malabsorption, small-bowel, ttg, marsh]
 created: 2026-05-15
-updated: 2026-11-12
+updated: 2026-11-29
 sources: []
 raw:
   - "GI Guidelines/ACG/ACG 2022 Update Diagnosis and Management of Celiac Disease.pdf"
   - "GI Guidelines/ACG/ACG 2022 Update Diagnosis and Management of Celiac Disease - Supplementary Digital Content 1.docx"
+verified: 2026-11-29
 ---
 
 ## Bibliographic Info
@@ -25,9 +26,9 @@ Celiac disease (CD) affects ~1% of the US population and is defined as a permane
 
 **Key recommendations (8 questions):**
 
-1. **Diagnosis — biopsy vs. serology:** [[upper-endoscopy|esophagogastroduodenoscopy (EGD)]] with multiple duodenal biopsies remains the standard for confirmation in children and adults (strong/moderate). A nonbiopsy approach — tissue transglutaminase (TTG)-IgA >10× upper limit of normal (ULN) plus confirmatory endomysial antibody (EMA) in a second sample — is conditionally acceptable in children and may be applied to symptomatic adults who cannot undergo endoscopy (conditional/moderate).
+1. **Diagnosis — biopsy vs. serology:** [[upper-endoscopy|esophagogastroduodenoscopy (EGD)]] with multiple duodenal biopsies remains the standard for confirmation in children and adults (strong/moderate). A nonbiopsy approach — tissue transglutaminase (TTG)-IgA >10× upper limit of normal (ULN) plus confirmatory endomysial antibody (EMA) in a second sample — is conditionally acceptable in children; in symptomatic adults **unwilling or unable** to undergo endoscopy the same criteria may be considered **after the fact, as a diagnosis of likely CD** (conditional/moderate).
 
-2. **Goal of gluten-free diet (GFD) therapy:** Mucosal (histologic) healing is the preferred endpoint of GFD therapy, beyond clinical and serological remission alone (conditional/low). Follow-up biopsy after ~2 years on GFD is reasonable in adults.
+2. **Goal of gluten-free diet (GFD) therapy:** Mucosal (histologic) healing is the preferred endpoint of GFD therapy, beyond clinical and serological remission alone (conditional/low). Key concepts: upper endoscopy with biopsies helps monitoring when there is lack of clinical response or relapse despite a GFD; follow-up biopsy **could be considered in adults without symptoms after 2 years** on a GFD, after shared decision-making. Follow-up biopsy in **asymptomatic children** on a GFD is **not recommended**.
 
 3. **Gluten detection devices:** Routine use is not recommended (conditional/low). Standard of care for adherence assessment is interview with a dietitian expert in GFD.
 
@@ -45,9 +46,9 @@ Celiac disease (CD) affects ~1% of the US population and is defined as a permane
 
 - **Biopsy protocol:** 1–2 biopsies from duodenal bulb (9-o'clock or 12-o'clock position) + ≥4 biopsies from postbulbar (distal) duodenum. Studies show that ≥4 specimens significantly increase diagnostic yield (new CD detected in 1.8% vs 0.7% when <4 specimens, P <0.0001). Only 39% of clinically suspicious cases had ≥4 biopsies obtained in practice.
 
-- **Serology performance:** TTG-IgA sensitivity ranges 63–93% and specificity 96–100% across laboratories. Negative TTG-IgA has high negative predictive value when pretest probability is low-moderate; EGD with biopsy should still be considered when pretest probability is high despite negative serology (seronegative CD exists).
+- **Serology performance:** TTG-IgA sensitivity ranges 63–93% and specificity 96–100% across laboratories. Negative TTG-IgA has high negative predictive value when pretest probability is low-moderate; Symptomatic patients with **high pretest suspicion (>5%)** should undergo upper endoscopy with duodenal biopsy **irrespective of serologic results** (imperfect serology sensitivity, seronegative CD, other enteropathies).
 
-- **IgA deficiency caveat:** If total IgA is deficient, use DGP-IgG or TTG-IgG. IgA-based tests (TTG-IgA, EMA-IgA) will be falsely negative.
+- **IgA deficiency caveat:** Measure total IgA with TTG-IgA if not previously tested. If IgA deficiency is present, measure an IgG serology (commonly DGP and/or TTG).
 
 - **Nonbiopsy diagnosis in children:** Requires TTG-IgA >10× ULN confirmed by a positive EMA in a second blood sample, with family agreement. HLA testing is no longer required per European Society for Paediatric Gastroenterology, Hepatology and Nutrition (ESPGHAN) 2020.
 
@@ -57,33 +58,47 @@ Celiac disease (CD) affects ~1% of the US population and is defined as a permane
 
 - **Nonresponsive CD (NRCD):** Defined as persistent symptoms/signs/labs despite 6–12 months of GFD. Most common cause is inadvertent gluten exposure. Systematic workup includes dietitian assessment, repeat serology, testing for lactose/fructose intolerance, pancreatic insufficiency, microscopic colitis, and [[small-intestinal-bacterial-overgrowth|small intestinal bacterial overgrowth (SIBO)]].
 
-- **Refractory CD (RCD):** Villous atrophy with malabsorption despite strict GFD for >12 months in the absence of other disorders. <1% of CD patients. RCD type 1: polyclonal T-cell infiltrate — may respond to strict elemental diet, budesonide (open-capsule), prednisone, immunomodulators, mesalamine, biologics. RCD type 2: clonal T-cell infiltrate — poor prognosis, precursor to enteropathy-associated T-cell lymphoma (EATL); options include open-capsule budesonide, cladribine, autologous stem-cell transplant; parenteral nutrition often needed.
+- **Refractory CD (RCD):** Villous atrophy with malabsorption despite strict GFD for >12 months in the absence of other disorders. <1% of CD patients. RCD type 1: polyclonal T-cell population — may be managed with **further dietary restriction** (eliminating nearly all processed foods for a defined period). Medications used to treat RCD (either type): open-capsule budesonide, prednisone, immunomodulators, mesalamine, biologics — placebo-controlled data lacking. RCD type 2: clonal T-cell infiltrate — poor prognosis, precursor to enteropathy-associated T-cell lymphoma (EATL); options include open-capsule budesonide, cladribine, autologous stem-cell transplant; parenteral nutrition often needed.
 
-- **Conditions warranting CD testing (Table 4 highlights):** Diarrhea + weight loss, chronic diarrhea, iron deficiency anemia, metabolic bone disease/early osteoporosis, unexplained elevated transaminases, dermatitis herpetiformis, peripheral neuropathy, Down syndrome, Turner syndrome, type 1 diabetes mellitus (DM) (3–10% prevalence of CD), first-degree relatives of CD patients.
+- **Conditions warranting CD testing (Table 4 highlights):** Diarrhea + weight loss, chronic diarrhea, iron deficiency anemia, metabolic bone disease/early osteoporosis, abnormal elevated liver enzymes, dermatitis herpetiformis, peripheral neuropathy, thyroid disease, Down and Turner syndromes. Also (text, Rec 7 key concepts): **first-degree relatives** — test if possible signs/symptoms/lab evidence; consider testing asymptomatic relatives. CD prevalence in type 1 diabetes mellitus (DM) estimated **3–10%**.
 
 - **Case finding, not mass screening:** CD does not fulfill World Health Organization (WHO) mass-screening criteria. Active case finding using serology in symptomatic/at-risk patients is the preferred strategy.
 
 - **Pneumococcal risk:** ~1/3 of CD patients have subclinical functional hyposplenism (pitted red cell counting). CD is associated with ~2-fold increased risk of pneumococcal infection.
 
-- **Oats:** Gluten-free oats are safe for most; a small subset react to avenin. Finnish pure oats (Avena sativa "Irina" and "Potenza") have been validated as safe in children.
+- **Oats:** Gluten-free oats are safe for most; a small subset react to avenin. Finnish pure oats and the *Avena sativa* oat varieties are safe added to GFDs of **children and adults** with CD ("Irina" and "Potenza" were the varieties tested in a children's trial).
+
+- **Pneumococcal regimen (Rec 6 text, following the Centers for Disease Control and Prevention [CDC]):** adults with CD and **functional asplenia**, unvaccinated or unknown history → **1 dose of pneumococcal conjugate vaccine (PCV) 15 or PCV20**; after PCV15 give **pneumococcal polysaccharide vaccine (PPSV) 23 ≥1 year later**; after PCV20, PPSV23 not indicated. Adults with CD and no other condition with a specific CDC recommendation → ACG suggests **PCV20 alone, or PCV15 then consider PPSV23 ≥1 year later**. Complex cases → vaccination clinic or infectious disease consult. Key concepts: vaccine is safe and effective; widely recommended for all adults >65 y and smokers 19–64 y or adults with certain underlying conditions.
+
+- **Children <2 y (Rec 8 key concepts/evidence):** TTG-IgA and EMA-IgA reported as less accurate under 2 y, and prior guidelines combined TTG-IgA with DGP-IgG; in the largest study (348 children <2 y) TTG-IgA sensitivity exceeded DGP-IgG (100% vs 89%) → combining them is no longer justified in IgA-sufficient children.
+
+- **Figure 1 — diagnostic algorithm (adults and children ≥2 y on a regular gluten-containing diet):** normal diet → TTG-IgA + total IgA. TTG-IgA positive → adults biopsy; children meeting nonbiopsy criteria (TTG-IgA >10× ULN + positive EMA in a second sample, family agrees) → CD. TTG-IgA negative → CD unlikely, unless high suspicion → biopsy. IgA deficiency → TTG/DGP-IgG → biopsy if positive. Marsh 1–3 → CD; normal biopsy with positive serology → potential CD. Biopsy atrophy with negative serology → other enteropathy (olmesartan, common variable immunodeficiency, tropical sprue, autoimmune enteropathy, others) or seronegative CD (improvement on GFD). **Already gluten-free →** HLA-DQ2/DQ8: negative → not CD; positive → **gluten challenge: 3 g gluten daily for 2 weeks**; well tolerated → continue **up to 6 additional weeks**; repeat serology **at end of challenge** and **2–6 weeks after** it; positive TTG-IgA → duodenal biopsy (Marsh 1–3 = CD). Poorly tolerated → consider serology.
+
+- **Figure 2 — monitoring schedule:** diagnosis (symptoms, serology, other tests, intestinal biopsy, dietitian, support group, dual-energy x-ray absorptiometry [DXA] [?]) → **follow-up 3–6 months** (symptoms, serology, vaccines, testing first-degree family members, other tests) → **1 year** (symptoms, serology, other tests, DXA [?]) → **every 6–12 months** (symptoms, serology; intestinal biopsy at year 2 per text). Inadequate response → dietitian; good GFD adherence → observation/workup for other NRCD causes if indicated; poor adherence → facilitate adherence + workup. Other tests per footnote: complete blood count, alanine and aspartate aminotransferase, vitamins A, D, E, B12, copper, zinc, folic acid, ferritin, iron.
+
+- **Figure 3 — NRCD/RCD:** abnormal intestinal lymphocytes (RCD type 2) shown by immunohistochemistry or flow cytometry as increased CD3-positive cells **lacking CD8**, or by **clonal T-cell receptor gene rearrangement**.
 
 ## Recommendations
 
 | Recommendation | Strength | Evidence Quality |
 |---|---|---|
 | **Diagnosis** | | |
-| EGD with multiple duodenal biopsies (1–2 bulb + ≥4 distal) as standard for confirmation in adults | Strong | Moderate |
-| Nonbiopsy approach (TTG-IgA >10× ULN + confirmatory EMA) acceptable in children; may apply to symptomatic adults unable to undergo endoscopy | Conditional | Moderate |
-| Case finding (targeted testing in symptomatic or high-risk individuals); NOT mass population screening | Strong | Low |
-| TTG-IgA preferred test in IgA-sufficient children <2 years; DGP-IgG or TTG-IgG in IgA-deficient children | Strong | Moderate |
+| **1A.** Recommend EGD with multiple duodenal biopsies for confirmation of diagnosis in **both children and adults** with suspicion of CD | Strong | Moderate |
+| **1B.** Suggest high-level TTG-IgA (>10× ULN) with positive EMA in a second blood sample as reliable for diagnosis in **children**; in symptomatic adults **unwilling or unable** to undergo EGD, same criteria may be considered after the fact as a diagnosis of **likely CD** | Conditional | Moderate |
+| **7A.** Recommend case finding to increase detection of CD in clinical practice | Strong | Low |
+| **7B.** Recommend **against** mass screening for CD in the community | Strong | Low |
+| **8A.** Recommend TTG-IgA as the preferred single test in children <2 y who are not IgA deficient | Strong | Moderate |
+| **8B.** Recommend IgG-based antibodies (DGP-IgG or TTG-IgG) for testing children with IgA deficiency | Strong | Moderate |
 | **Treatment Goals** | | |
-| Mucosal (histologic) healing is the preferred endpoint of GFD therapy beyond clinical and serological remission | Conditional | Low |
+| **2.** Suggest intestinal healing as an end point of GFD therapy; individualized discussion of GFD goals beyond clinical and serological remission | Conditional | Low |
 | **Dietary Management** | | |
-| Gluten-free oats recommended for most patients with CD | Strong | Moderate |
-| Routine use of gluten detection devices is not recommended | Conditional | Low |
-| Insufficient evidence to recommend probiotics for or against in CD | — | Very Low |
+| **5.** Recommend gluten-free oats in the diet; contamination, variable toxicity of oat varieties and small risk of avenin reaction require monitoring for oat tolerance | Strong | Moderate |
+| **3.** Suggest **against** routine use of gluten detection devices in food or biospecimens | Conditional | Low |
+| **4.** Insufficient evidence to recommend for or against probiotics for treatment of CD | Evidence gap | Very low |
 | **Preventive Care** | | |
-| Pneumococcal vaccination in patients with CD due to increased risk from functional hyposplenism | Conditional | Low |
+| **6.** Suggest vaccination to prevent pneumococcal disease in patients with CD | Conditional | Low |
+
+Numbers are the guideline's own (Table 1). Table 1 lists a dissent of 1 for Recs 1A, 3 and 4; the Rec 4 text box says dissent 0.
 
 ## Supplementary Digital Content 1
 
@@ -106,7 +121,7 @@ The guideline's main text defines only the low-grade lesions; the grade-by-grade
 
 ### Dissents
 
-The supplement records that the guideline was developed with significant agreement between content experts and the GRADE methodologist, with **only two dissents in the whole document** — in both, a single content expert dissented and the GRADE methodologists' decision stood.
+The supplement records that the guideline was developed with significant agreement between content experts and the GRADE methodologist, with **only two dissents in the whole document** — in both, a single content expert dissented and the GRADE methodologists' decision stood. (The main PDF's Table 1 also prints a dissent of 1 against Rec 4, probiotics, while its Rec 4 box prints 0.)
 
 | Rec | Statement | Grade | Dissenting argument |
 |---|---|---|---|

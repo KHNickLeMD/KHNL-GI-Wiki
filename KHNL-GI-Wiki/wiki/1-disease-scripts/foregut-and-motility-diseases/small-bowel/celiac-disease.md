@@ -82,7 +82,7 @@ Quantified risks in at-risk groups:
 
 - TTG-IgA sensitivity 63–93%, specificity 96–100% across labs
 - Negative TTG-IgA has high negative predictive value when pretest probability is low-moderate
-- If pretest probability is high, proceed to esophagogastroduodenoscopy (EGD) with biopsy regardless of serology (seronegative CD exists)
+- If pretest suspicion is high (>5%), proceed to esophagogastroduodenoscopy (EGD) with biopsy regardless of serology (seronegative CD exists)
 - Testing must be performed on a gluten-containing diet; if already on GFD, human leukocyte antigen (HLA) testing is the preferred initial step
 - **Do not reduce or avoid gluten before testing** — it lowers the sensitivity of both serology *and* biopsy ([[aga-2019-celiac-monitoring|AGA 2019]], best practice advice [BPA] 7)
 - **TTG-IgG is not specific in the absence of IgA deficiency** — use IgG isotypes only when total IgA is low (BPA 3–4)
@@ -96,7 +96,6 @@ Biopsy protocol (ACG 2022 — strong recommendation):
 
 - 1–2 biopsies from the **duodenal bulb** (9-o'clock or 12-o'clock position)
 - ≥4 biopsies from the **postbulbar (distal) duodenum**
-- Total: ≥6 specimens in separate labeled jars
 - Rationale: Histological abnormalities are patchy. ≥4 specimens increase new CD diagnosis yield from 0.7% to 1.8% (P<0.0001) — yet ≥4 were obtained in only 39% of biopsied patients. Bulb biopsies catch 9–13% of cases with atrophy limited to the bulb; **targeted 9- or 12-o'clock bulb biopsy plus distal duodenal biopsies has 96% sensitivity** for CD.
 - **Normal-looking duodenum does not exclude CD** — endoscopic appearance is normal in **one-third**, so biopsy anyway; **duodenal scalloping or flattened Kerckring's folds must always prompt duodenal biopsies**, especially when CD was not suspected ([[lenti-2025-ueg-malabsorption-part-1|European malabsorption consensus 2025]])
 - Interpret bulb biopsies cautiously — normal surface architecture overlying Brunner glands and acute peptic duodenitis both mimic injury.

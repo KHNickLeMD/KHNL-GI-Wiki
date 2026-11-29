@@ -3,9 +3,10 @@ title: "AASLD 2019/2020 Practice Guidance: Diagnosis and Treatment of Alcohol-As
 category: source
 tags: [ald, alcoholic-hepatitis, corticosteroids, prednisolone, lille-score, mdf, meld, nac, liver-transplant, aud, baclofen, acamprosate, pentoxifylline, hpb]
 created: 2026-05-28
-updated: 2026-09-15
+updated: 2026-11-29
 sources: []
 raw: "GI Guidelines/AASLD/AASLD 2020 Alcohol-Associated Liver Disease.pdf"
+verified: 2026-11-29
 ---
 
 ## Bibliographic Info
@@ -90,7 +91,7 @@ The guidance devotes substantial attention to [[liver-transplantation|liver tran
 | Score | Components | Severe threshold | Clinical use |
 |---|---|---|---|
 | MDF | Bilirubin + prothrombin time (PT)/international normalized ratio (INR) | ≥32 | Initiate corticosteroids |
-| MELD | Bilirubin + PT/INR + creatinine (Cr) | ≥21 (continuous scale) | Prognosis only; ≥20 prompts steroid consideration |
+| MELD | Bilirubin + PT/INR + creatinine (Cr) | ≥21 (continuous scale) | Prognosis only (guidance statement: MELD >20 should also prompt consideration of steroids) |
 | ABIC | Bili + PT/INR + Cr + Age | Low: <6.71 | Prognosis only |
 | GAHS | Bili + PT/INR + Cr + Age + white blood cell count (WBC) | Poor prognosis: ≥9 | Initiate corticosteroids if ≥9 and MDF ≥32 |
 | Lille | Bili + PT/INR + Cr + Age + albumin (Alb) (day 0 and day 7) | ≥0.45: non-response; <0.45: response | Day 7 cessation or continuation of corticosteroids |
@@ -131,20 +132,20 @@ The guidance devotes substantial attention to [[liver-transplantation|liver tran
 
 ## Key Findings / Claims
 
-- **ALD natural history (Fig. 1):** Steatosis develops in 90% with >60g alcohol/day for 2 weeks; reverses with 4–6 weeks abstinence. 10–35% develop steatohepatitis; 40–50% have concurrent fibrosis. 8–20% progress to cirrhosis; 20–40% develop decompensated cirrhosis/[[acute-on-chronic-liver-failure|acute-on-chronic liver failure (ACLF)]]; 3–10% develop HCC.
-- **MDF remains the primary threshold** for initiating corticosteroids (≥32); MELD ≥20 should also prompt consideration — but MELD threshold for initiating steroids has not been formally established.
-- **STOPAH trial:** Prednisolone vs. pentoxifylline, 1,103 patients with severe AH. Prednisolone associated with improved 28-day survival on post hoc multivariable analysis (odds ratio [OR] 0.609; P = 0.015) but not 90 days or 1 year. Pentoxifylline showed no benefit at any time point.
+- **ALD natural history (Fig. 1):** Steatosis develops in 90% with >60g alcohol/day for 2 weeks; reverses with 4–6 weeks abstinence. 10–35% develop steatohepatitis; 20–40% steatosis → fibrosis; 40–50% steatohepatitis ↔ fibrosis; >75% steatohepatitis → cirrhosis; 8–20% fibrosis → cirrhosis; 20–40% develop decompensated cirrhosis/[[acute-on-chronic-liver-failure|acute-on-chronic liver failure (ACLF)]]; 3–10% develop HCC.
+- **MDF remains the primary threshold** for initiating corticosteroids (≥32); MELD >20 should also prompt consideration (text: "at least 20 has been proposed") — but MELD threshold for initiating steroids has not been formally established.
+- **STOPAH trial:** 2-by-2 factorial RCT (prednisolone vs placebo; pentoxifylline vs placebo), 1,103 patients with severe AH. No significant 28-day survival benefit for prednisolone on primary analysis (OR 0.72; 95% CI 0.52–1.01; P = 0.06); prednisolone associated with improved 28-day survival on post hoc multivariable analysis (odds ratio [OR] 0.609; P = 0.015) but not 90 days or 1 year. Pentoxifylline showed no benefit at any time point.
 - **Corticosteroid meta-analysis (Mathurin et al., 11 randomized controlled trials [RCTs], n=2,111):** Corticosteroids significantly reduced mortality at 28 days vs. placebo (hazard ratio [HR] 0.64; 95% confidence interval [CI] 0.48-0.86), 36% risk reduction. Even patients with MDF ≥68 (highest quartile) had statistically similar responses.
-- **NAC:** Single French RCT (Nguyen-Khac et al.): prednisolone + IV NAC improved 1-month survival vs. prednisolone + placebo (8% vs. 24%; P = 0.006). Network meta-analysis of 22 RCTs (n=2,621) supported NAC addition (relative risk 0.28; 95% CI 0.10–0.69). Classified as "potential benefit" — promising but requires further validation.
+- **NAC:** Single French RCT (Nguyen-Khac et al.): prednisolone + IV NAC improved **1-month mortality** vs. prednisolone + placebo (8% vs. 24%; P = 0.006), not sustained at 3 or 6 months. Network meta-analysis of 22 RCTs (n=2,621) supported NAC addition (relative risk 0.28; 95% credible interval 0.10–0.69). Classified as "potential benefit" — promising but requires further validation.
 - **Pentoxifylline explicitly abandoned:** STOPAH and individual patient data (IPD) meta-analysis both failed to demonstrate benefit; two French trials failed to show rescue benefit in non-responders. Tumor necrosis factor-α (TNF-α) inhibitors (infliximab, etanercept) terminated early due to infection-related mortality.
-- **Lille score:** Day 4 Lille has also been validated, potentially reducing unnecessary corticosteroid exposure; requires additional validation. MELD ≥21 + Lille ≥0.45 = 1.9-fold higher risk of death at 2 months vs. MELD 21 + Lille 0.16 (23.7% vs. 12.5%).
+- **Lille score:** Day 4 Lille has also been validated, potentially reducing unnecessary corticosteroid exposure; requires additional validation. MELD 21 + Lille 0.45 = 1.9-fold higher risk of death at 2 months vs. MELD 21 + Lille 0.16 (23.7% vs. 12.5%).
 - **AKI in AH:** AKI (serum creatinine >2.5 mg/dL) is a relative contraindication to steroids in most trials; if AKI resolves, corticosteroids should be reconsidered. Avoid nephrotoxins (IV contrast, aminoglycosides, nonsteroidal anti-inflammatory drugs [NSAIDs]).
 - **GI bleeding is NOT an absolute contraindication** to prednisolone: retrospective study of 105 biopsy-proven AH patients — both GI bleeding (GIB) and non-GIB groups given prednisolone; GIB group started ~5 days after bleeding episode; no survival difference at 1, 3, 6 months.
-- **6-month rule:** No longer a mandatory listing criterion. Duration of abstinence alone is an inadequate predictor of drinking after LT. The 6-month rule increasingly questioned. Strict adherence penalizes patients unlikely to survive that duration.
+- **6-month rule:** consensus on it "appears to be diminishing in the United States"; selection should not rest solely on a fixed interval of abstinence. Duration of abstinence alone is an inadequate predictor of drinking after LT. The 6-month rule increasingly questioned. Strict adherence penalizes patients unlikely to survive that duration.
 - **Early LT for severe AH:** Mathurin et al. (France/Belgium): 26 patients; 6-month survival 77% ± 8% vs. 23% ± 8% historical controls (P < 0.001). American multicenter study: 147 patients, 12 centers, median MELD 39; cumulative patient survival 94% at 1 year, 84% at 3 years; sustained alcohol use 10% at 1 year, 17% at 3 years. At least 25% of LT centers in United Network for Organ Sharing (UNOS) database have performed at least one early AH LT.
 - **Alcohol biomarkers:** PEth: half-life 10–14 days; sensitivity 97–100%, specificity 66–96% at 20 ng/mL cutoff; not affected by liver disease — preferred over carbohydrate-deficient transferrin (CDT). Urine EtG (sensitivity 76–89%, specificity 93–99% at 500 ng/mL cutoff; 3-day detection window) and EtS also not affected by liver disease. CDT has poor sensitivity (21–50%) and false positives in severe liver disease.
-- **Relapse pharmacotherapy in ALD:** Disulfiram NOT listed (not recommended in any liver disease). Naltrexone: hepatic metabolism, hepatotoxicity concerns, not studied in AH/alcohol-associated cirrhosis (AC). Acamprosate: no hepatic metabolism, renal excretion, no hepatotoxicity. Baclofen: single RCT in patients with AC showing improved abstinence at 12 months; patients with hepatic encephalopathy (HE) excluded. Gabapentin and topiramate: not studied in ALD.
-- **Genetic susceptibility:** PNPLA3 (I148M), TM6SF2, MBOAT7 polymorphisms increase risk of ALD; HSD17B13 truncating variant is protective.
+- **Relapse pharmacotherapy in ALD:** Disulfiram NOT listed (not recommended in patients with ALD). Naltrexone: hepatic metabolism, hepatotoxicity concerns, not studied in AH/alcohol-associated cirrhosis (AC). Acamprosate: no hepatic metabolism, renal excretion, no hepatotoxicity. Baclofen: single RCT in patients with AC showing improved abstinence at 12 months; patients with hepatic encephalopathy (HE) excluded. Gabapentin and topiramate: not studied in ALD.
+- **Genetic susceptibility:** PNPLA3, TM6SF2, MBOAT7 polymorphisms increase risk of ALD; an HSD17B13 polymorphism confers protection against progression from steatosis to steatohepatitis (Table 5 nonetheless lists HSD17B13 among risk genes, noting alleles can act either way).
 
 ---
 
@@ -157,7 +158,7 @@ The guidance devotes substantial attention to [[liver-transplantation|liver tran
 
 ## Contradictions / Open Questions
 
-- **MELD threshold for steroids not formally established:** Guidance says MDF ≥32 is the primary criterion; MELD ≥20 "should also prompt consideration" but the threshold has not been formally validated in trials (most trials use MDF).
+- **MELD threshold for steroids not formally established:** Guidance says MDF ≥32 is the primary criterion; a MELD score greater than 20 "also should prompt consideration" but the threshold has not been formally validated in trials (most trials use MDF).
 - **NAC remains investigational per AASLD 2020** (classified as "potential benefit"), whereas American College of Gastroenterology (ACG) 2024 recommends it more strongly. The STOPAH trial (which did not include a NAC arm) and the network meta-analysis represent different evidence streams.
 - **GAHS is not validated outside the United Kingdom** — the guidance notes this limitation explicitly.
 - **Day-4 Lille score:** Promising but requires additional validation before replacing day-7 cutoff.
