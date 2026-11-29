@@ -34,6 +34,24 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 - *Cards:* none — neither topic page carries `verified:` (CARDS: new cards only from verified pages); both pages are in the quality-review queue.
 - `ingest: partial` removed.
 
+**Pick 3 (started with ~$12 left):** `Taipei Global Consensus II 2025 H pylori Screening (Liou).pdf` (~23,500 words; "© Author(s) 2025. No commercial re-use", no CC licence). US sources on file address opportunistic testing only.
+
+**`[[taipei-ii-2025-h-pylori-screening]]` — new source (Liou J-M, et al. *Gut* 2025;74:1767–1791; doi:10.1136/gutjnl-2025-336027).**
+- *Extract* (fresh agent; whole file; Table 1 and Figures 3–8 rendered): all **28** statements numbered as printed, level of evidence + Strong/Conditional as printed (per-statement agreement % sits in an online supplement not on file; the 29th, failed statement noted). Figure 6 (eradication algorithm) redrawn as Mermaid; Figure 7 (surveillance indications, raster) as a table. 8 conflicts with US pages, 4 internal inconsistencies.
+- *Gate:* ABSENT 15 — thin-space numbers in the text layer (180 284 etc.) and Figure 7 raster values; Figure 7 values (19.17 [13.65–24.70], 11.69 [5.29–18.10], 14.4, 18.4–29.9) confirmed on the rendered p. 15 here · NOMATCH 5 (summary / US-comparison prose) · SIGN 12 (rendered by extractor and verifier).
+- *Verify* (fresh agent; 28/28 statements and grades vs Table 1; Figures 6–7 rendered): 0 management, 4 minor — NSAID ulcer data framed as "eradication before NSAIDs"; amoxicillin-dosing note filed under St 17 (belongs to CQ16); drug holds credited to St 20 (they are St 8); "severe or open-type" credited to the St 22 conclusion (Figure 7 only) → all fixed. `verified: 2026-11-29`.
+- *Propagated to [[helicobacter-pylori-infection]]* (non-invasive tests): ¹³C-UBT 95%/95% and monoclonal stool antigen 94%/97% with the cold-chain caveat and the screening preference (St 8), replacing the "not stated" cells and the "no test-performance figures" note; PCAB ≥2 weeks and bismuth ≥4 weeks holds added to the pre-test requirement; PCAB expansion moved to its new first use. Gate: no flags on new lines. *Changed-line check* (fresh agent, 7 claims, rendered p. 9): all supported.
+- **Not propagated this pass (budget):** remaining US-silent items — population screen-and-treat and stool antigen added to FIT programmes (St 10–11), screening start age (St 13), genetic evaluation triggers (St 14), eradication and GERD / Barrett's (St 23–24), microbiota and resistance recovery (St 26–27), Figure 7 incidence data. Listed with target pages on the source page's *Relevance* section. **Not propagated (US governs):** serology in low prevalence, pepsinogen triggers, 2–3-y / 5-y surveillance intervals, penicillin-allergy PCAB regimens, 10–14-day BQT, empiric clarithromycin at <15% resistance.
+- `index.md`: source row (Sources → Other); [[helicobacter-pylori-infection]] 4 → 5 sources.
+- *Cards:* none — [[helicobacter-pylori-infection]] has no `verified:`.
+- `ingest: partial` removed.
+
+**Stopped ingesting with ~$6 left** — not enough for another extract → verify → propagate → verify cycle (each file this pass cost ~$5–6).
+
+**Not run this pass:** *Validate the stalest pages*, *Expand stubs*, *Fill coverage gaps*, *Slim long pages*: **paused (ingest backlog)**. *Quality review* and card quality review not run (separate cron steps). [[colonic-stenting]] (~2,800 words) and [[chronic-diarrhea]] (~3,000 words) are now over the length ceiling — slim candidates. Deck not rebuilt (`node` not run) — the 05:00 pass builds the 3 new colonic-stenting notes.
+
+**Backlog status:** backlog mode stays **ON** — 8 non-US guideline/consensus files remain (BSG 2026 coeliac, ECCO-ESGAR 2025 Parts 1–2, EASL 2025 eCCA, Fiesole 2026, IAP 2025, Maastricht VI, UEG-ESNM 2025); NCCN ×3 skipped (EULA); IANS 2024 has no text layer; 7 co-published USMSTF twins are not backlog; gated lectures untouched (need Nick's names). No source page carries `ingest: partial`.
+
 ---
 
 ## [2026-11-29] update | Card pass — dedup, 8 stale verified pages re-carded, card quality review

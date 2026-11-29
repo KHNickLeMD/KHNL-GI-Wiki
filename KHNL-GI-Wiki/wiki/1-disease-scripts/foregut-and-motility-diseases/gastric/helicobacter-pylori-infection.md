@@ -3,8 +3,8 @@ title: "Helicobacter pylori Infection"
 category: disease-script
 tags: [h-pylori, peptic-ulcer, gastric-cancer, malt-lymphoma, eradication, dyspepsia, gastric, foregut]
 created: 2026-05-07
-updated: 2026-11-16
-sources: [acg-2024-hp-treatment, aga-2024-pcab, aga-2021-refractory-h-pylori]
+updated: 2026-11-29
+sources: [acg-2024-hp-treatment, aga-2024-pcab, aga-2021-refractory-h-pylori, taipei-ii-2025-h-pylori-screening]
 ---
 
 ## Contents
@@ -111,17 +111,17 @@ sources: [acg-2024-hp-treatment, aga-2024-pcab, aga-2021-refractory-h-pylori]
 
 ## Diagnostics
 
-**Pre-test requirement:** Stop [[proton-pump-inhibitors|proton pump inhibitors (PPIs)]] ≥2 weeks and antibiotics ≥4 weeks before any test to avoid false negatives.
+**Pre-test requirement:** Stop [[proton-pump-inhibitors|proton pump inhibitors (PPIs)]] ≥2 weeks and antibiotics ≥4 weeks before any test to avoid false negatives. Taipei II 2025 (non-US, Statement 8) adds **[[potassium-competitive-acid-blockers|potassium-competitive acid blockers (PCABs)]] ≥2 weeks** and **bismuth ≥4 weeks** before UBT or stool antigen.
 
 ### Non-Invasive Tests
 
 | Test | Sensitivity | Specificity | Notes |
 |---|---|---|---|
-| Urea breath test (UBT) | *not stated* | *not stated* | Acceptable for diagnosis **and** for test of cure ≥4 wk after therapy. **PPIs stop 2 weeks before** — they cause false negatives [[acg-2024-hp-treatment]] |
-| Stool/fecal antigen test (SAT/FAT) | *not stated* | *not stated* | Same standing as UBT for diagnosis and test of cure; same 2-week PPI hold [[acg-2024-hp-treatment]] |
+| Urea breath test (UBT) | **95%** (¹³C-UBT)† | **95%**† | Acceptable for diagnosis **and** for test of cure ≥4 wk after therapy. **PPIs stop 2 weeks before** — they cause false negatives [[acg-2024-hp-treatment]] |
+| Stool/fecal antigen test (SAT/FAT) | **94%** (monoclonal)† | **97%**† | Same standing as UBT for diagnosis and test of cure; same 2-week PPI hold [[acg-2024-hp-treatment]]. Needs **cold-chain transport** to avoid false negatives† |
 | Serology (immunoglobulin G [IgG]) | *not stated* | *not stated* | Cannot distinguish active from past infection; **not** for post-treatment confirmation. **Not recommended in low-prevalence populations** absent a high pre-test probability (e.g. peptic ulcer) [[acg-2024-hp-treatment]] |
 
-> ⚠ **No test-performance figures (sensitivity/specificity) are given on this page.** [[acg-2024-hp-treatment]] "elected not to review standard testing modalities (e.g., fecal antigen testing, breath testing, and serology)," so UBT, SAT, serology, biopsy-based tests, and the monoclonal-vs-polyclonal SAT distinction are not characterized here; see the ACG 2017 H. pylori guideline or a dedicated diagnosis guideline.
+† Non-US Taipei Global Consensus II 2025 (Statement 8; [[taipei-ii-2025-h-pylori-screening]]) — ¹³C-UBT vs histology ± culture (Cochrane); monoclonal stool antigen from a meta-analysis. It prefers ¹³C-UBT or monoclonal stool antigen for screening. [[acg-2024-hp-treatment]] did not review testing modalities, so no US source on file gives test-performance figures.
 
 ### Invasive Tests (Endoscopy-Based)
 
@@ -129,7 +129,7 @@ Endoscopic sampling is what enables **antibiotic susceptibility testing**, which
 
 | Test | Notes |
 |---|---|
-| Rapid urease test (RUT) | Biopsy urease test; usable for test of cure when endoscopy is needed anyway — sensitivity reduced by recent PPI (possibly potassium-competitive acid blocker [PCAB]), bismuth, or antibiotics |
+| Rapid urease test (RUT) | Biopsy urease test; usable for test of cure when endoscopy is needed anyway — sensitivity reduced by recent PPI (possibly PCAB), bismuth, or antibiotics |
 | Histology | Hematoxylin & eosin staining of gastric biopsies; also shows gastritis pattern, atrophy, metaplasia. Usable for test of cure, with the same drug-hold caveat |
 | Culture | Phenotypic susceptibility testing on gastric biopsies; available in the US but **not widely used** — workflow complexity, low culture success rates, uncertain incremental value; no universally accepted gold standard |
 | Molecular (polymerase chain reaction [PCR] / next-generation sequencing [NGS]) | Best suited to **clarithromycin and levofloxacin**, where a few specific mutations explain almost all resistance; PCR on gastric biopsies **or stool**; stool NGS 92% concordant with biopsy NGS; increasingly available in the US |
@@ -336,3 +336,4 @@ Lists of treatments present appropriate options, **not** a treatment hierarchy. 
 1. [[acg-2024-hp-treatment|ACG Clinical Guideline: Treatment of Helicobacter pylori Infection (2024)]]
 2. [[aga-2024-pcab|AGA Clinical Practice Update on Integrating Potassium-Competitive Acid Blockers Into Clinical Practice (2024)]]
 3. [[aga-2021-refractory-h-pylori|AGA Clinical Practice Update on the Management of Refractory Helicobacter pylori Infection: Expert Review (2021)]]
+4. [[taipei-ii-2025-h-pylori-screening|Taipei Global Consensus II (2025): Screening and Eradication of Helicobacter pylori for Gastric Cancer Prevention]]
