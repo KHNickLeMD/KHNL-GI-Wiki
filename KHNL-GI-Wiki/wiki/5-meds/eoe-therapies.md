@@ -5,6 +5,8 @@ tags: [eoe, eosinophilic-esophagitis, topical-steroid, budesonide, fluticasone, 
 created: 2026-10-03
 updated: 2026-11-29
 sources: [acg-2025-eoe, asge-2026-eoe-endoscopic-management-part-2, aga-2020-eoe]
+quality_reviewed: 2026-11-29
+verified: 2026-11-29
 ---
 
 Drug and diet therapy for [[eosinophilic-esophagitis|eosinophilic esophagitis (EoE)]] — doses, delivery, induction duration, response targets, maintenance, safety. Diagnosis and the overall management algorithm live on [[eosinophilic-esophagitis]].
@@ -116,7 +118,7 @@ Every placebo-controlled STC trial, budesonide or fluticasone, showed significan
 | Elemental formula | Amino acid–based hypoallergenic formula | >90% (if adherent) |
 | Allergy test–directed | Not recommended | — |
 
-- **Start less restrictive** (1FED or 2FED) — most patients do; more restrictive diets per preference (ACG 2025 algorithm). AGA 2020 framed its empiric recommendation around 6FED; a step-up approach reached similar responses with 20% fewer endoscopies and less time to identify triggers.
+- **Start less restrictive** (1FED or 2FED) — most patients do; more restrictive diets per preference (ACG 2025 algorithm). AGA 2020 framed its empiric recommendation around 6FED; a step-up approach reached similar responses with endoscopies and trigger-identification time both reduced by 20%.
 - Best diet = the one the patient and family can adhere to and have the resources to complete.
 - **Elemental formula** — rarely first choice: poor palatability (may need a percutaneous gastrostomy), insurance coverage in a minority of US states, registered-dietitian monitoring. Reserve for infants and severe, refractory EoE without other options.
 - **Trigger identification** (every diet except 1FED): after histologic response (usually <15 eos/hpf) to the initial **6–8-week** course, add back one food or food group every **6–8 weeks**, with an endoscopy after each.

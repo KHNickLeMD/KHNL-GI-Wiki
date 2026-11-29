@@ -5,6 +5,8 @@ tags: [vedolizumab, anti-integrin, alpha4beta7, biologic, ibd, crohns, ulcerativ
 created: 2026-09-04
 updated: 2026-11-29
 sources: [acg-2025-uc, acg-2025-crohns, acg-2019-uc, acg-2018-crohns, aga-2024-uc-pharm, aga-2025-crohns-pharm, aga-2021-crohns-pharm, aga-2024-pouchitis, aga-2021-ici-colitis-hepatitis, aga-2024-ibd-malignancy, acg-2025-ibd-preventive-care, aga-2024-pregnancy-gi-liver, global-consensus-2025-pregnancy-ibd]
+quality_reviewed: 2026-11-29
+verified: 2026-11-29
 ---
 
 A **gut-selective anti-integrin** monoclonal antibody for [[inflammatory-bowel-disease|inflammatory bowel disease (IBD)]]. Best safety profile of the IBD advanced therapies; its limits are **slower onset than [[anti-tnf-agents|anti–tumor necrosis factor (TNF)]]** and **lower efficacy after prior advanced-therapy exposure**. Also used for chronic [[pouchitis]] and glucocorticoid-refractory [[immune-checkpoint-inhibitor-colitis|immune checkpoint inhibitor (ICI) colitis]].
@@ -163,7 +165,7 @@ Both AGA living guidelines advise a **higher-efficacy agent first**, with tiers 
 | **CD** ([[aga-2025-crohns-pharm]]) | **Higher-efficacy** tier | **Lower-efficacy** tier (with certolizumab pegol) — prefer higher (adalimumab, risankizumab, guselkumab, upadacitinib) or intermediate (ustekinumab, mirikizumab) |
 
 - Over no treatment: UC Rec 1 **Strong** (moderate-high certainty); CD Rec 2 **Conditional** (moderate certainty), alongside certolizumab pegol.
-- After prior advanced therapies, lower-efficacy drugs may need **longer treatment** to show response ([[aga-2024-uc-pharm]]).
+- After **multiple prior biologic failures**, lower-efficacy drugs may need **longer treatment** to show response ([[aga-2024-uc-pharm]]).
 
 > [!pearl] Prior exposure, not the drug alone, sets the tier
 > Vedolizumab is higher-efficacy in the advanced-therapy–naïve patient and lower-efficacy after prior advanced therapy (AGA Recs 3–4) — the same signal as the GEMINI LTS anti-TNF-naïve vs anti-TNF-failure split above ([[aga-2025-crohns-pharm]], [[acg-2025-crohns]]).
@@ -186,7 +188,7 @@ Both AGA living guidelines advise a **higher-efficacy agent first**, with tiers 
 *From [[aga-2021-ici-colitis-hepatitis]] Best Practice Advice 6 and text; workup and grading on [[immune-checkpoint-inhibitor-colitis]].*
 
 - **Glucocorticoid-refractory** ICI colitis: vedolizumab **300 mg IV at weeks 0, 2 and 6** or infliximab 5 mg/kg (same schedule) — **no data distinguish them**. Response typically **<1 week** (unlike IBD).
-- **Choose by risk factor:** hematologic malignancy (avoid infliximab) or severe congestive heart failure (infliximab with caution) → vedolizumab. Primary gastrointestinal (GI) malignancy or GI metastases (vedolizumab may interfere with antitumor responses in the GI mucosa) → infliximab.
+- **Risk factors:** avoid infliximab with hematologic malignancy; use infliximab with caution in severe congestive heart failure; vedolizumab may interfere with antitumor responses in primary gastrointestinal (GI) malignancy or GI metastases.
 - **No response to the first biologic → switch class** without waiting for a standard washout.
 - Maintenance vedolizumab during continued immunotherapy may reduce recurrence (small case series); long-term safety and tumor effect undetermined.
 
@@ -197,7 +199,7 @@ Both AGA living guidelines advise a **higher-efficacy agent first**, with tiers 
 | Domain | Finding | Source |
 |---|---|---|
 | **Before starting** | Hepatitis B virus (HBV) and tuberculosis screening before any biologic; HBV screening before most advanced CD therapies | [[aga-2024-uc-pharm]], [[acg-2025-crohns]] |
-| **Infection** | Vedolizumab and anti-interleukin therapies possibly cause fewer infectious complications than anti-TNF → may be preferred at higher risk of immunosuppression-related infection or malignancy | [[aga-2024-uc-pharm]] |
+| **Infection** | Vedolizumab and anti-interleukin therapies may be associated with fewer infectious complications than anti-TNF → may be preferred at higher risk of immunosuppression-related infection or malignancy | [[aga-2024-uc-pharm]] |
 | **PML** | **1 confirmed case in >470,000 person-years** postmarketing — in a patient with new human immunodeficiency virus (HIV) infection, low CD4 count and prolonged concomitant immunosuppression; adjudicated as caused by those factors, **not vedolizumab**. **No PML** in 7,999 person-years of GEMINI LTS | [[acg-2025-crohns]] |
 | **Discontinuation** | GEMINI LTS: stopped for adverse events in **229/1,349 CD patients (17%)**, most often **CD exacerbation (8%)**; every other cause <1%. No new infection, malignancy or infusion-reaction trends | [[acg-2025-crohns]] |
 | **Malignancy** | **No demonstrated increased risk in IBD** (long-term data limited); no incident-cancer signal in patients with prior cancer | [[aga-2024-ibd-malignancy]] |
@@ -221,7 +223,7 @@ Both AGA living guidelines advise a **higher-efficacy agent first**, with tiers 
 - **Infant clearance is faster than other biologics** — mean about **3 months**, **100% by 6 months**; median time to undetectable **11 weeks (range 5–19)**.
 - **Inactive vaccines on schedule** regardless of in utero exposure (Consensus statement 33).
 - **Live rotavirus may be given** after in utero biologic exposure (GRADE 33, Conditional / very low) — no serious adverse events in 168 exposed infants (anti-TNF, vedolizumab, ustekinumab). Given between **2 and 6 months** of age.
-- **The 6-month live bacille Calmette-Guérin (BCG) hold is written for in utero anti-TNF** (GRADE 34, Strong / very low); where BCG must be given early, measure the infant's serum drug level first.
+- **The 6-month live bacille Calmette-Guérin (BCG) hold is written for in utero anti-TNF** (GRADE 34, Strong / very low); where BCG must be given early, the infant's serum drug level can be measured first.
 - **Breastfed infant of a mother on a biologic: live vaccines not withheld** (Consensus statement 35).
 
 ---

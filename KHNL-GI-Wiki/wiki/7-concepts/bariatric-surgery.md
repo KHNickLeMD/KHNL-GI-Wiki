@@ -5,6 +5,8 @@ tags: [obesity, bariatric, weight-management, sleeve-gastrectomy, gastric-bypass
 created: 2026-06-04
 updated: 2026-11-29
 sources: [sages-2013-hiatal-hernia, aga-2021-intragastric-balloons, aasld-2023-nafld, asge-2024-gerd, acg-2021-gerd, aga-2024-ida-management, aga-2022-obesity-pharm, aga-2020-bariatric-surgery-cirrhosis, aga-2018-surgical-risk-perioperative-cirrhosis, aga-2021-early-complications-bariatric-surgery, aga-2017-endoscopic-bariatric-therapies, baveno-viii-2026-portal-hypertension, asmbs-ifso-2022-bariatric-indications, lenti-2025-ueg-malabsorption-part-2]
+quality_reviewed: 2026-11-29
+verified: 2026-11-29
 ---
 
 Surgical weight-loss procedures — laparoscopic **sleeve gastrectomy (SG)**, **Roux-en-Y gastric bypass (RYGB)**, adjustable gastric banding, duodenal switch — for [[obesity]]. Only ~**1.1% of eligible patients** receive primary bariatric surgery, and **<5%** of patients seeking weight loss are aware of endoscopic alternatives ([[aga-2021-intragastric-balloons]]).
@@ -48,7 +50,7 @@ The 2022 joint statement of the [[asmbs-ifso-2022-bariatric-indications|American
 |---|---|---|
 | General population | **BMI ≥35 kg/m²** | **Recommended**, regardless of presence, absence or severity of co-morbidities |
 | Type 2 diabetes (T2D) | **BMI ≥30 kg/m²** | **Recommended** |
-| Metabolic disease, no T2D | **BMI 30–34.9 kg/m²** | **Consider** — after nonsurgical methods fail to achieve substantial or durable weight loss or co-morbidity improvement (medical weight loss is more durable below BMI 35 than above it) |
+| Metabolic disease | **BMI 30–34.9 kg/m²** | **Consider** — after nonsurgical methods fail to achieve substantial or durable weight loss or co-morbidity improvement (medical weight loss is more durable below BMI 35 than above it) |
 | Asian populations | Clinical obesity at **BMI ≥25**; **offer MBS at BMI ≥27.5 kg/m²** | BMI understates cardiometabolic risk; access **should not be denied solely on traditional BMI risk zones** |
 | Children / adolescents | **BMI >120% of the 95th percentile + a major co-morbidity**, or **>140% of the 95th percentile** | Consider, **after multidisciplinary evaluation in a specialty center**. No Tanner stage or bone age is required — surgery does not impair puberty or linear growth |
 | Older adults | **No upper age limit** | Consider after careful assessment of **co-morbidities and frailty**; frailty, not age alone, is independently associated with postoperative complications |
@@ -257,7 +259,7 @@ De novo reflux is common after SG, and the pooled [[barretts-esophagus|Barrett's
 
 **Endoscopy recommendation after SG:**
 
-- **Symptomatic** → perform [[upper-endoscopy|upper endoscopy]].
+- **Symptomatic** → suggest [[upper-endoscopy|upper endoscopy]].
 - **Asymptomatic** → consider screening endoscopy at **3 years**, then **every 5 years**.
 - Barrett's esophagus found → follow-up per existing Barrett's surveillance guidelines.
 

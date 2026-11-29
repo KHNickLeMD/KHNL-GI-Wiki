@@ -6,6 +6,7 @@ created: 2026-06-04
 updated: 2026-11-29
 sources: []
 raw: "GI Guidelines/AGA/AGA 2020 Management of EoE.pdf"
+verified: 2026-11-29
 ---
 
 # AGA/JTF Clinical Guideline: Management of Eosinophilic Esophagitis (2020)
