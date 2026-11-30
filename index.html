@@ -29,6 +29,13 @@
   window.__bundleFetch = fetch('website_files/search/wiki-bundle.json').catch(() => null);
 </script>
 <title>Digestpedia</title>
+<!-- SEO: build-seo.mjs rewrites these four per page in the deploy; updateHead() keeps them current in the SPA. -->
+<link rel="canonical" href="https://www.digestpedia.com/">
+<meta name="description" content="Free GI and hepatology reference for clinicians: disease scripts, diagnostic schemas, procedures and medications, built from society guidelines.">
+<meta property="og:title" content="Digestpedia">
+<meta property="og:description" content="Free GI and hepatology reference for clinicians: disease scripts, diagnostic schemas, procedures and medications, built from society guidelines.">
+<meta property="og:url" content="https://www.digestpedia.com/">
+<meta property="og:type" content="website">
 <link rel="icon" type="image/svg+xml" href="/website_files/icons/favicon.svg">
 <link rel="apple-touch-icon" href="/website_files/icons/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1637,8 +1644,8 @@ function viewToPath(view) {
 function pathToView(path) {
   let s = (path || '').replace(/^\/+|\/+$/g, '');
   try { s = decodeURIComponent(s); } catch (e) {}
-  s = s.toLowerCase();
-  if (!s)                 return 'overview';
+  s = s.toLowerCase().replace(/\.html$/, '');
+  if (!s || s === 'index' && /\.html$/i.test(path || '')) return 'overview';
   if (s === 'about')      return 'about';
   if (s === 'how-to-use') return 'howto';
   if (s === 'graph')      return 'graph';
@@ -1662,11 +1669,21 @@ function pathToView(path) {
 function recordNav(view) {
   // notify decoupled listeners (social layer: per-page star/reviewed toggles)
   try { document.dispatchEvent(new CustomEvent('khnl:nav', { detail: { view: view } })); } catch (e) {}
+  updateHead(view);
   if (_suppressPush) return;     // we're already mid-route (popstate / boot)
   if (currentView === view) return;
   _pos += 1; _max = _pos;
   history.pushState({ view: view, idx: _pos }, '', viewToPath(view));
   updateNavBtns();
+}
+// Title + canonical for the current view (Google renders the SPA; stubs set the same on first load).
+function updateHead(view) {
+  let title = '';
+  if (view && view.startsWith('page:')) { const p = wikiData[view.slice(5)]; title = p ? p.title : ''; }
+  else if (view && view.startsWith('toc:')) title = (SECTION_META[view.slice(4)] || {}).label || '';
+  document.title = title ? title + ' | Digestpedia' : 'Digestpedia';
+  const c = document.querySelector('link[rel="canonical"]');
+  if (c) c.href = 'https://www.digestpedia.com' + viewToPath(view);
 }
 function updateNavBtns() {
   const b = document.getElementById('back-btn');
@@ -3250,12 +3267,12 @@ function inlineRender(text) {
       const display = label || heading || pagePart;
       if (!pagePart) return `<a class="wiki-link" onclick="scrollToAnchor('${jsStr(anchorId)}')">${escHtml(display)}</a>`;
       const np = pagePart.toLowerCase().replace(/\s+/g,'-');
-      return `<a class="wiki-link" onclick="navigateTo('${jsStr(np)}')">${escHtml(display)}</a>`;
+      return `<a class="wiki-link" href="/${escHtml(encodeURIComponent(np))}#${escHtml(anchorId)}" onclick="navigateTo('${jsStr(np)}')">${escHtml(display)}</a>`;
     }
     const display = label || target;
     const ns = target.toLowerCase().replace(/\s+/g,'-');
     const exists = wikiData[ns] || Object.keys(wikiData).some(k=>k.toLowerCase()===ns.toLowerCase());
-    return `<a class="wiki-link${exists?'':' missing'}" onclick="navigateTo('${jsStr(ns)}')">${escHtml(display)}</a>`;
+    return `<a class="wiki-link${exists?'':' missing'}" href="/${escHtml(encodeURIComponent(ns))}" onclick="navigateTo('${jsStr(ns)}')">${escHtml(display)}</a>`;
   });
   out = out.replace(/\[([^\]]+)\]\(([^)]+)\)/g, (m, label, url) => `<a href="${safeUrl(url)}" target="_blank" rel="noopener">${label}</a>`);
   out = out.replace(/(\d+)/g, (m, i) => esc[i] === '*' ? '&#42;' : '&#95;');

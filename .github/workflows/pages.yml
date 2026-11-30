@@ -1,0 +1,61 @@
+name: Deploy site
+
+# Replaces the branch-based "pages build and deployment": builds per-page HTML
+# (build-seo.mjs) so clean URLs like /gastroparesis return 200 instead of the
+# 404.html SPA fallback Google was indexing as Not found. Needs repo Settings →
+# Pages → Source = "GitHub Actions".
+on:
+  push:
+    branches: [main]
+  # The embeddings bot commits with [skip ci], which skips push triggers — redeploy
+  # after it so the fresh wiki-bundle.json goes live.
+  workflow_run:
+    workflows: ['Rebuild search embeddings']
+    types: [completed]
+  workflow_dispatch:
+
+# Queue, never cancel: a cancelled Pages deploy wedged prod on a stale build before
+# (2026-07-04). GitHub keeps only the newest pending run, so bursts collapse.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main   # workflow_run: deploy current main, not the triggering commit
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+
+      # Same files the branch deploy served (Jekyll skipped dot/underscore paths);
+      # the wiki tree itself isn't fetched from this origin (bundle + raw.githubusercontent).
+      - name: Assemble site
+        run: |
+          mkdir _site
+          git ls-files | grep -Ev '(^|/)[._]|^KHNL-GI-Wiki/' | while IFS= read -r f; do
+            mkdir -p "_site/$(dirname "$f")" && cp "$f" "_site/$f"
+          done
+
+      # ponytail: stdlib only, no npm ci.
+      - name: Build page stubs, sitemap, robots
+        run: node website_files/scripts/build-seo.mjs _site
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+      - id: deployment
+        uses: actions/deploy-pages@v4
