@@ -6,6 +6,32 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-11-30] lint | Quality review — release sweep (manual, by budget $40)
+
+**Start state:** `git pull --rebase` up to date. Queue: 315/380 pages quality-reviewed, 172/380 verified; 370/503 source pages verified.
+
+**Skipped:** NCCN-sourced pages ([[gallbladder-cancer]], [[somatostatin-analogs]], [[igg4-related-cholangitis]], [[gastroenteropancreatic-neuroendocrine-tumors]], [[colorectal-cancer]], [[hereditary-diffuse-gastric-cancer]], [[li-rads]]) — EULA bars LLM use, awaiting Nick; [[drug-induced-liver-injury]] ([[aasld-2022-dili]] needs re-extraction, not verification).
+
+**Source pages verified (fresh agent each, against `raw:`):**
+
+- [[aasld-ast-2025-liver-transplant-non-graft-complications]] — ~175 claims, 87/87 statements present; 4 minor fixed: ~19% is all herpes viral infections incl. CMV (not CMV alone); Figure 2 timeline regrouped (TB 1–12 mo; community-acquired after 6 mo); HBV vaccine 2-dose CpG-adjuvanted option added; "immunosuppression not held for surgery" narrowed to CNIs. Internal inconsistency on CMV prophylaxis duration (Stmt 37 vs rationale) added to Contradictions. `verified: 2026-11-30`.
+- [[borhofen-2016-rfh-npt-cirrhosis]] — ~45 claims; 3 minor fixed: 68 = moderate-to-high (not high) risk; the inclusion/follow-up correlation is MELD vs RFH-NPT; no issue number in the citation. NRS Kaplan–Meier internal inconsistency noted. `verified: 2026-11-30`.
+- [[ishen-2013-nutrition-hepatic-encephalopathy]] — ~110 claims, 12/12 graded statements present; **2 management**: probiotics are not "not recommended" (no graded recommendation; Table 5 lists probiotics and/or BCAA to consider when HE is poorly controlled); BCAA not limited to protein intolerance. Minor: RFH-GA split points (BMI 20, MAMC 5th percentile, intake bands) added off rendered p. 5; manganese wording; hypercalcemia/hypomagnesemia correction, post-LT magnesium monitoring, iron deficiency, sodium ≥60 mmol/day added from p. 9; abstract 35–45 vs tables 35–40 kcal/kg inconsistency noted. `verified: 2026-11-30`. Copy on [[nutrition-in-liver-disease]] fixed in its review below.
+- [[aasld-2021-malnutrition-cirrhosis]] — verifier found a 258-word summary with **0 of 39 guidance statements** and 2 management errors (CT psoas index instead of SMI; protein dose without ideal body weight) → re-extracted in full by a fresh agent, then re-verified (see below).
+
+**Verify-only pages:**
+
+- [[globus]] — ~50 claims; 1 minor: Table 2 response cells printed "Symptoms – 75%" / "Patients – 66%" (not reductions) → fixed. `verified: 2026-11-30`.
+- [[functional-dysphagia]] — ~55 claims; 1 minor: "rings/webs" not in Rome V → "strictures or obstructive lesions". `verified: 2026-11-30`.
+- [[hepatitis-c-in-pregnancy]] — ~50 claims; 5 minor, all fixed: "not FDA-approved" and "specialist-managed" not in any source (→ AASLD 2021 "not currently routinely recommended"); "vaginal delivery is preferred" removed; ACG Rec 27 narrowed to invasive procedures "minimized"; uncited AIH-mimic claim → AASLD 2021 postpartum ALT flare. `verified: 2026-11-30`.
+
+**Pages:**
+
+- [[functional-heartburn]] — review: ~2,900 → ~1,950 words. **Fidelity:** "refractory heartburn" on double-dose PPI is Rome V's **refractory GERD** (also fixed on [[rome-v-2026-functional-esophageal-disorders]]); <40 / >80 reflux episodes re-paired with AET (<4% and <40 rules out; >6% and >80 suggests GERD); wireless AET <4% on all days qualified (negative symptom association) + >6% on ≥2 days added; Rome V frequency shown as both box (once weekly) and text (≥2 days/week); SI >50% is AGA's, ≥50% Rome V's; reflux hypersensitivity SI/SAP "and/or" (Rome V) vs "both" (AGA); excluded motor disorders listed for criterion 4; unsourced inferences removed. **Visuals:** old flowchart converted to role-class + caption; Rome V vs AGA 2020 comparison table; Lyon 2.0 thresholds table by test type. 2 callouts. Gate: 0 ABSENT/OTHER, 2 NOMATCH (prose). *Verification* (fresh agent, ~85 claims): no findings. `quality_reviewed` + `verified: 2026-11-30`. **For triage:** AGA 2020 requires EoE biopsies, Rome V says not mandatory without dysphagia/food-related chest pain/suggestive signs — both shown; Nick to decide whether Rome V (filed under Other) counts as US tier-1.
+- [[colonoscopy-quality-indicators]] — review: ~3,900 → ~3,040 words (incl. tables). **Fidelity:** "newest quality document on the wiki" → newest full colonoscopy indicator set; unsourced "only indicator with this allowance" (cecal intubation) removed; AGA 2021 "increasing evidence" hedge restored on the 10-year interval. Montreal E1–E3 and IBD-surveillance entry detail removed (owned by [[ulcerative-colitis]]); USMSTF 2026 SDR aside removed (owned by [[serrated-polyposis-syndrome]]). **Visual:** `xychart-beta` bar chart of unadjusted post-colonoscopy CRC risk by endoscopist SSLDR (New Hampshire registry, ASGE/ACG 2024 p. 362) with 4-line caption. Gate: 0 ABSENT/OTHER, 1 NOMATCH (commentary). *Verification* (fresh agent, ~150 claims): 2 minor fixed — indicator 8's denominator is restricted to normal exams without biopsy/polypectomy; USMSTF 2021 ADR ≥25% is the "high-quality colonoscopy" definition, not a modelling assumption; also filled the USMSTF 2020 benchmarks (>85% adequate prep, >95% cecal) the comparison table showed as "—". **Source copy fixed:** [[asge-acg-2024-colonoscopy-quality-indicators]] — the "Indicator text prints 1C" note sat on row 13 (belongs on row 15, confirmed in the text layer); SES-CD expanded as printed ("Simple Endoscopic Activity Score in Crohn's Disease"). `quality_reviewed` + `verified: 2026-11-30`. **For triage:** [[ulcerative-colitis]] lacks ASGE/ACG 2024's "PSC: surveillance from PSC diagnosis" and "HD colonoscopy + one chromoendoscopy modality" statements (kept here meanwhile).
+
+---
+
 ## [2026-11-30] lint | Lint pass — 06:00, ingest by budget ($25)
 
 **Start state:** `git pull --rebase` up to date; working tree clean (no untracked files under `raw/`, nothing to commit from the inbox; raw PDFs are gitignored). No source page carries `ingest: partial`.

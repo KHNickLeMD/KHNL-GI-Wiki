@@ -6,6 +6,7 @@ created: 2026-11-05
 updated: 2026-11-11
 sources: [rome-v-2026-functional-esophageal-disorders]
 quality_reviewed: 2026-11-11
+verified: 2026-11-30
 ---
 
 ## Contents
@@ -123,14 +124,14 @@ Treatment follows a systematic order: rule out structural lesions → assess for
 
 | Drug | Dose | n | Response | Side effects |
 |---|---|---|---|---|
-| Amitriptyline | 25 mg/day | 30 | Symptoms −75% | Mild |
-| Gabapentin | 300 mg three times daily | 87 | Patients −66% | Mild |
+| Amitriptyline | 25 mg/day | 30 | Symptoms – 75% | Mild |
+| Gabapentin | 300 mg three times daily | 87 | Patients – 66% | Mild |
 
 *Randomized controlled trials of neuromodulators in globus*
 *Source: redrawn from Table 2 of the Rome V functional esophageal disorders chapter (globus rows only; side effects graded none / mild / significant)*
 *[[rome-v-2026-functional-esophageal-disorders|Functional Esophageal Disorders (Rome V, 2026)]]*
 
-Response is reproduced as the chapter prints it — "Symptoms" = reduction in symptoms, "Patients" = reduction in patients; Rome V does not define the two metrics further.
+Response is reproduced as the chapter prints it ("Symptoms – 75%", "Patients – 66%"); Rome V does not define the two metrics further.
 
 ---
 

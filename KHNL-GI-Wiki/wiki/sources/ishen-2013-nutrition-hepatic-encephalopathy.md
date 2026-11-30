@@ -3,7 +3,8 @@ title: "The Nutritional Management of Hepatic Encephalopathy in Patients With Ci
 category: source
 tags: [hepatic-encephalopathy, cirrhosis, nutrition, malnutrition, protein, bcaa, rfh-npt, ishen]
 created: 2026-11-12
-updated: 2026-11-12
+updated: 2026-11-30
+verified: 2026-11-30
 sources: []
 raw: "GI Guidelines/Other/ISHEN 2013 Nutritional Management of Hepatic Encephalopathy in Cirrhosis (Amodio).pdf"
 ---
@@ -22,7 +23,7 @@ Expert-panel consensus commissioned by the International Society for Hepatic Enc
 
 Its most durable contribution to the wiki is the **two Royal Free Hospital instruments reproduced as figures**: the RFH Global Assessment (RFH-GA, Figure 1) and the **RFH Nutritional Prioritizing Tool (RFH-NPT, Figure 2)**. Figure 2 is the only place in the ingested corpus that prints the RFH-NPT's **item-level scoring** — which answers score which points, and the point bands that map to management. [[borhofen-2016-rfh-npt-cirrhosis]] validates the tool and prints the bands but not the items; [[aasld-2021-malnutrition-cirrhosis]] names the tool and its three input domains only.
 
-On substance, the panel's position is that **energy and protein requirements in HE do not differ materially from cirrhosis per se** (35–40 kcal/kg and 1.2–1.5 g/kg ideal body weight daily), that **protein restriction should be avoided**, and that meal pattern matters as much as totals — small meals through the waking hours, and a late-evening snack of at least 50 g complex carbohydrate. Vegetable and dairy protein are preferred to meat and fish protein; branched-chain amino acid (BCAA) supplements are reserved for the occasional genuinely protein-intolerant patient. Fiber 25–45 g/day is encouraged, probiotics are explicitly *not* settled, a 2-week multivitamin course is justifiable in decompensated cirrhosis, and hyponatremia must always be corrected slowly.
+On substance, the panel's position is that **energy and protein requirements in HE do not differ materially from cirrhosis per se** (35–40 kcal/kg and 1.2–1.5 g/kg ideal body weight daily), that **protein restriction should be avoided**, and that meal pattern matters as much as totals — small meals through the waking hours, and a late-evening snack of at least 50 g complex carbohydrate. Vegetable and dairy protein are preferred to meat and fish protein; branched-chain amino acid (BCAA) supplements are for the occasional protein-intolerant patient and, with probiotics, are an option to consider when HE is incompletely or poorly controlled (Table 5). Fiber 25–45 g/day is encouraged, the utility of probiotics is "as yet, unclear", a 2-week multivitamin course is justifiable in decompensated cirrhosis, and hyponatremia must always be corrected slowly.
 
 Nutritional assessment in cirrhosis is treated as a methodological problem in its own right: percentage ideal body weight and plasma albumin are unusable (fluid retention, altered protein metabolism); anthropometry, bioelectric impedance analysis and dual-energy X-ray absorptiometry rest on fat-free-mass density and hydration assumptions that cirrhosis violates; and **hand-grip dynamometry and CT-defined central sarcopenia have no predictive validity in women**, because muscle function correlates with muscle mass in men but not women and muscle mass is better preserved in women with cirrhosis.
 
@@ -62,7 +63,7 @@ Nutritional assessment in cirrhosis is treated as a methodological problem in it
 | 11 | **Hyponatremia should always be corrected slowly.** | 1A |
 | 12 | **Avoid long-term treatment with manganese-containing nutritional formulations.** | 2B |
 
-> **Probiotics are deliberately not recommended.** The panel reviewed them and concluded the benefits and harms remain uncertain; comparative efficacy, optimal doses and duration are listed as research questions, not advice. Lactulose is classified by some as a prebiotic and its efficacy in HE is treated as proven.
+> **Probiotics: no graded recommendation.** The panel found their benefits and harms still uncertain (comparative efficacy, optimal doses and duration are research questions); Table 5 nonetheless lists probiotics and/or BCAA supplements as an option to consider when HE is incompletely or poorly controlled. Lactulose is classified by some as a prebiotic and its efficacy in HE is treated as proven.
 
 ### Table 5 — nutritional management of patients with HE, by nutritional status and body weight
 
@@ -126,7 +127,7 @@ The schema takes **less than 3 minutes**, can be used by non-specialist staff, h
 - Semi-structured algorithm combining **BMI calculated from estimated dry body weight**, **mid-arm muscle circumference (MAMC)** and **dietary intake**, sorting patients into **adequately nourished · moderately malnourished (or suspected of being) · severely malnourished**.
 - A **subjective override** — based on factors such as profound recent weight loss, or recent significant improvement in appetite and dietary intake — **may modify the classification by one category only**.
 - Excellent intra- and interobserver reproducibility; validated against a multicomponent model of body composition. **Needs skilled staff and takes up to 1 hour**, which is why the RFH-NPT was developed.
-- *The figure's branch-by-branch assignment of BMI / MAMC / intake combinations to the three categories is a raster image whose arrow paths cannot be read unambiguously; it is not reproduced here.*
+- **Split points printed in the figure:** BMI **≥20 vs <20** → MAMC **≥5th vs <5th percentile** → dietary intake **adequate / inadequate / negligible**. The arrows assigning each of the 12 end branches to a category cross and are not reliably readable, so the branch-by-branch assignment is not reproduced.
 
 ### Why the usual assessment tools fail in cirrhosis
 
@@ -152,22 +153,24 @@ The schema takes **less than 3 minutes**, can be used by non-specialist staff, h
 - **Distinguishing Wernicke's encephalopathy from HE:** ataxia, confusion and memory loss occur in both; **nystagmus, ptosis and paralysis of lateral conjugate gaze** point to Wernicke's.
 - **Hyponatremia** may worsen HE and is more likely when sodium intake is low while water intake is maintained or increased; correct slowly, especially in HE, because the risk of **central pontine myelinolysis** is high, particularly around liver transplantation.
 - **Zinc:** tissue concentrations are reduced in cirrhosis and the mechanistic case is good (ornithine transcarbamylase and glutamine synthetase are zinc-dependent), but supplementation trials conflict and **the largest double-blind trial showed no significant benefit** on neuropsychometric performance.
-- **Manganese:** total body levels are elevated in cirrhosis and accumulate in globus pallidus, caudate and putamen (T1-MRI hyperintensity), but **no clear relationship** links accumulation to HE development. Hence the recommendation is to avoid long-term manganese-containing formulations, not to treat.
-- Hypercalcemia and hypomagnesemia can themselves produce confusion → coma and confound the diagnosis of HE.
+- **Manganese:** total body levels are elevated in cirrhosis and accumulate in globus pallidus, caudate and putamen (T1-MRI hyperintensity), but **no clear relationship** links accumulation to HE development. Hence it "would seem sensible" to avoid manganese-containing nutritional supplements (Table 4: avoid long-term manganese-containing formulations).
+- Changes in calcium, magnesium and iron can alter mental function (confusion → coma) and confound the diagnosis of HE. **Hypercalcemia and hypomagnesemia should be excluded or corrected** in confused or comatose patients with cirrhosis; **monitor plasma magnesium after LT** (cyclosporine and tacrolimus cause hypomagnesemia); **exclude or correct iron deficiency** in persistent, otherwise unexplained, mild cognitive dysfunction.
+- **Sodium in ascites:** intake should **not be reduced below 60 mmol/day**, or the diet becomes unpalatable.
 
 ## Relevance to Wiki
 
 - **[[nutrition-in-liver-disease]]** — closes the standing decision gap: the RFH-NPT item-level scoring (Steps 1–3, every item and point value, and the management attached to each band) is now on the page. Adds the Table 5 energy/protein matrix by nutritional status and BMI band, the 2 g/kg protein-retention ceiling, the 30–40 g/day vegetable protein target, the 25–45 g/day fiber target, and the 3–6 hour daytime fasting limit.
-- **[[hepatic-encephalopathy]]** — ISHEN is the HE-specific nutrition source: no protein restriction, the late-evening snack with its 50 g complex-carbohydrate floor, vegetable/dairy nitrogen source, BCAA reserved for true protein intolerance, probiotics unsettled, slow correction of hyponatremia, and the Wernicke's-vs-HE discriminators.
+- **[[hepatic-encephalopathy]]** — ISHEN is the HE-specific nutrition source: no protein restriction, the late-evening snack with its 50 g complex-carbohydrate floor, vegetable/dairy nitrogen source, BCAA for protein intolerance or poorly controlled HE, probiotics unsettled (consider when HE is poorly controlled), slow correction of hyponatremia, and the Wernicke's-vs-HE discriminators.
 - **[[cirrhosis]]**, **[[nutrition-in-hospitalized-patients]]** — assessment-tool caveats (albumin unusable; BIA/DXA/anthropometry unreliable singly; grip strength and CT sarcopenia invalid in women).
 - **[[borhofen-2016-rfh-npt-cirrhosis]]** — the validation study; this is the instrument it validates.
-- **[[lactulose]]**, **[[rifaximin]]**, **[[probiotics]]** — probiotics explicitly not recommended for HE by this consensus.
+- **[[lactulose]]**, **[[rifaximin]]**, **[[probiotics]]** — probiotics carry no graded recommendation; Table 5 lists them as an option to consider when HE is incompletely or poorly controlled.
 
 ## Contradictions / Open Questions
 
 - **Energy target vs newer guidance.** ISHEN 2013 gives **35–40 kcal/kg ideal body weight**; [[acg-2026-preventive-care-cirrhosis]] gives **30–35 kcal/kg/day** and [[aasld-2021-malnutrition-cirrhosis]] **≥35 kcal/kg/day**. The newer guidelines are higher-priority by publication date and are what the wiki pages assert; ISHEN's figure is recorded here and its obesity-banded version (Table 5) agrees with ACG 2026's banding (25–35 at BMI 30–40, 20–25 at BMI >40).
 - **Protein in obesity.** ISHEN Table 5 drops protein to **1.0–1.5 g/kg** for *adequately nourished* obese patients while holding **1.2–1.5 g/kg** everywhere else — a distinction no newer wiki source makes.
-- **Probiotics.** ISHEN finds the evidence insufficient to recommend them. Newer HE guidance on the wiki should be read as superseding this if it recommends them; flag any page asserting a probiotic recommendation sourced only to older material.
+- **Probiotics.** ISHEN calls their utility unclear and gives no graded recommendation, yet Table 5 lists them (with BCAA) as an option to consider when HE is poorly controlled. Newer HE guidance on the wiki should be read as superseding this if it recommends them; flag any page asserting a probiotic recommendation sourced only to older material.
 - **Zinc.** ISHEN reports the largest double-blind trial as negative for neuropsychometric benefit, while [[acg-2024-ald]] recommends zinc supplementation in alcohol-associated hepatitis on deficiency-prevalence and mortality-association grounds. These are different questions (correcting deficiency vs treating cognition) and both stand.
-- **RFH-GA branch map** is not reproduced — the figure is a raster image whose arrow paths are not unambiguously readable. The three input variables, three output categories and the one-category subjective override are captured.
+- **RFH-GA branch map** — the split points (BMI 20, MAMC 5th percentile, intake adequate/inadequate/negligible) are captured; the crossing arrows to the three categories are not reliably readable and are not reproduced.
+- **Energy target, internal inconsistency:** the abstract prints "35-45 kcal/g", while Tables 3 and 5 give 35–40 kcal/kg; the tables are used here.
 - **Figures cannot be embedded:** the article carries no Creative Commons licence (© 2013 AASLD), so Figures 1 and 2 are recreated as native tables rather than screenshotted.

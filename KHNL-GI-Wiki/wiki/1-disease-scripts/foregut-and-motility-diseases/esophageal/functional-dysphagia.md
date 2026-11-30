@@ -6,6 +6,7 @@ created: 2026-11-05
 updated: 2026-11-11
 sources: [rome-v-2026-functional-esophageal-disorders]
 quality_reviewed: 2026-11-11
+verified: 2026-11-30
 ---
 
 ## Contents
@@ -61,7 +62,7 @@ Functional dysphagia is **the sensation of food sticking or passing abnormally t
 - [[eosinophilic-esophagitis|Eosinophilic esophagitis (EoE)]] — a key exclusion; **biopsies may miss it** if taken on proton pump inhibitor (PPI) therapy or in fibro-stenotic phenotypes
 - **Other mucosal disease without visible endoscopic findings** — lichen planus, pemphigus, pemphigoid, [[lymphocytic-esophagitis|lymphocytic esophagitis]]
 - [[gerd|GERD]] — may occasionally present solely with dysphagia, or cause a subtle stricture
-- Subtle [[esophageal-stricture|strictures]], rings/webs, **[[hiatal-hernia|paraesophageal hernias]]** — may be missed on endoscopy; found on barium study
+- Subtle [[esophageal-stricture|strictures]] or obstructive lesions, incl. **[[hiatal-hernia|paraesophageal hernias]]** — may be missed on endoscopy; found on barium study
 - [[achalasia]], conclusive [[esophagogastric-junction-outflow-obstruction|EGJOO]], absent contractility, hypercontractile esophagus, distal esophageal spasm — exclusionary major motor disorders
 - **Opioid-induced esophageal dysfunction** — see below
 

@@ -3,7 +3,8 @@ title: "AASLD AST Practice Guideline on Adult Liver Transplantation: Diagnosis a
 category: source
 tags: [liver-transplant, post-transplant, bone-health, vaccination, cmv, ptld, cancer-surveillance, metabolic-syndrome, cardiovascular, obesity, glp-1, bariatric-surgery, hypertension, dyslipidemia, diabetes, pregnancy, infection, chronic-kidney-disease, hernia]
 created: 2026-05-25
-updated: 2026-09-27
+updated: 2026-11-30
+verified: 2026-11-30
 sources: []
 raw: "GI Guidelines/AASLD/AASLD AST 2025 Liver Transplant Non-Graft Complications.pdf"
 ---
@@ -96,7 +97,7 @@ Much of the evidence base is retrospective cohort data, systematic review, and e
 | 21 | Household contacts should avoid **vaccinia/smallpox and polio vaccine**, but may receive other live attenuated vaccines **when no inactivated alternatives are available**, as with measles, mumps, or rubella, while exercising diligent handwashing for **2 weeks** | Strong | 4 |
 | 22 | Consult a **travel medicine specialist** before traveling to regions with higher rates of infection, and be advised on vaccine-preventable illnesses and antimicrobial prophylaxis based on destination-associated infection risks | Strong | 4 |
 
-*Vaccination is deferred for 3–6 months after LT or after treatment of acute allograft rejection because of reduced vaccine response. Table 2 gives organism-by-organism schedules (influenza one dose seasonally; pneumococcal per ACIP sequencing rules; recombinant zoster for recipients aged ≥19 who did not receive 2 doses pre-LT; tetanus, diphtheria, and acellular pertussis (Tdap) then booster every 10 y; hepatitis B 3–4 doses with titer check >4 wk post-vaccination and revaccination if hepatitis B surface antibody (anti-HBs) <10 IU/L; human papillomavirus (HPV) 3-dose regimen up to age 45; respiratory syncytial virus (RSV) in adults ≥50; Haemophilus influenzae type B, rabies, and Mpox **not routinely recommended**).*
+*Vaccination is deferred for 3–6 months after LT or after treatment of acute allograft rejection because of reduced vaccine response. Table 2 gives organism-by-organism schedules (influenza one dose seasonally; pneumococcal per ACIP sequencing rules; recombinant zoster for recipients aged ≥19 who did not receive 2 doses pre-LT; tetanus, diphtheria, and acellular pertussis (Tdap) then booster every 10 y; hepatitis B 3 or 4 doses (conventional / high-dose) or 2 doses (CpG-adjuvanted) with titer check >4 wk post-vaccination and revaccination if hepatitis B surface antibody (anti-HBs) <10 IU/L; human papillomavirus (HPV) 3-dose regimen up to age 45; respiratory syncytial virus (RSV) in adults ≥50; Haemophilus influenzae type B, rabies, and Mpox **not routinely recommended**).*
 
 ### Reproductive health (Statements 23–28)
 
@@ -143,9 +144,9 @@ Much of the evidence base is retrospective cohort data, systematic review, and e
 | 42 | **Maribavir 400 mg twice daily** is the preferred therapy for refractory or resistant CMV infection **with low viral load (≤20,000 IU)**; **intravenous foscarnet** should be used for refractory disease with **high viral load (>20,000–50,000 IU/mL)**, severe disease, or concern for poor gastrointestinal absorption | Strong | 1 |
 | 43 | On treatment for CMV infection, **CMV viral load should be monitored once a week while on therapy**. Therapy should be continued **until CMV viral load becomes undetectable**, then **weekly monitoring for 4 weeks off therapy**; **secondary prophylaxis is not recommended** | Strong | 1 |
 
-*With routine prophylaxis, CMV incidence is ~19%. Highest risk is primary infection (D+/R−); intermediate in seropositive recipients (D−/R+ or D+/R+); risk is low (<2%) if both donor and recipient are seronegative (D−/R−). In the randomized trial of 205 D+/R− recipients, pre-emptive therapy vs universal valganciclovir prophylaxis gave CMV disease rates of 9% vs 19% (p=0.04) with no difference in rejection (28% vs 25%), graft loss (2% vs 2%), neutropenia (13% vs 10%), or mortality (15% vs 19%).*
+*With routine prophylaxis, the incidence of herpes viral infections (including CMV) is ~19%. Highest risk is primary infection (D+/R−); intermediate in seropositive recipients (D−/R+ or D+/R+); risk is low (<2%) if both donor and recipient are seronegative (D−/R−). In the randomized trial of 205 D+/R− recipients, pre-emptive therapy vs universal valganciclovir prophylaxis gave CMV disease rates of 9% vs 19% (p=0.04) with no difference in rejection (28% vs 25%), graft loss (2% vs 2%), neutropenia (13% vs 10%), or mortality (15% vs 19%).*
 
-**Timeline of common post-transplant infections (Figure 2):** donor-derived viruses and early bacterial/nosocomial infections (anastomotic leaks, *C. difficile*, line infection, wound infection, nosocomial pneumonia) <4 weeks; CMV, Epstein–Barr virus (EBV), HSV, human herpesvirus (HHV)-6/7, post-transplant lymphoproliferative disorder (PTLD), VZV, *Listeria*, *Nocardia*, endemic fungi, *Pneumocystis* mainly 1–12 months; community-acquired respiratory viruses, HPV, JC polyomavirus/progressive multifocal leukoencephalopathy (PML), *Cryptococcus neoformans*, and mycobacteria >12 months.
+**Timeline of common post-transplant infections (Figure 2):** donor-derived viruses and early bacterial/nosocomial infections (anastomotic leaks, *C. difficile*, line infection, wound infection, nosocomial pneumonia) <4 weeks; CMV, Epstein–Barr virus (EBV), HSV, human herpesvirus (HHV)-6/7, post-transplant lymphoproliferative disorder (PTLD), VZV, *Listeria*, *Nocardia*, endemic fungi, *Pneumocystis*, tuberculosis mainly 1–12 months; community-acquired infections (respiratory viruses, HPV, JC polyomavirus/progressive multifocal leukoencephalopathy (PML), *Cryptococcus neoformans*) usually after 6 months. Bars in the figure overlap these bands.
 
 ### Oncologic complications — de novo cancer screening (Statements 44–51)
 
@@ -271,7 +272,7 @@ Much of the evidence base is retrospective cohort data, systematic review, and e
 | 86 | **Use of mesh is recommended for ventral repair** because of the large defect. Avoiding tension is key to successful ventral hernia repair and essential to minimize the risk of recurrence | Strong | 2 |
 | 87 | The **method of surgical repair (open vs. minimally invasive) should be based on the surgeon's expertise**. While open and minimally invasive approaches have equivalent outcomes in terms of recurrence, the latter are associated with shorter recovery times, decreased pain, and less early complications | Strong | 2 |
 
-*Immunosuppression is not held for surgery; high-dose steroids should be reduced if possible; given the long half-life, mTOR inhibitors (everolimus or sirolimus) are typically held ~4–6 weeks before elective surgery to facilitate wound healing. Incisional hernia incidence 5–35% within the first 2 years after LT; "Mercedes" incisions carry higher incidence than inverted L-shaped or vertical midline incisions.*
+*Calcineurin inhibitors (CNIs) are not held for or after surgery; high-dose steroids should be reduced if possible; given the long half-life, mTOR inhibitors (everolimus or sirolimus) are typically held ~4–6 weeks before elective surgery to facilitate wound healing. Incisional hernia incidence 5–35% within the first 2 years after LT; "Mercedes" incisions carry higher incidence than inverted L-shaped or vertical midline incisions.*
 
 ---
 
@@ -304,6 +305,7 @@ Much of the evidence base is retrospective cohort data, systematic review, and e
 ## Contradictions / Open Questions
 
 - Pre-emptive CMV monitoring is preferred only where reliable weekly PCR is achievable; universal valganciclovir prophylaxis is the alternative, with duration set by donor/recipient serostatus rather than a single 3–6 month block.
+- Internal inconsistency on prophylaxis duration: Statement 37 gives 6 months for D+/R−, while the CMV rationale text says 3 months for most patients and 6 months for those receiving lymphocyte-depleting therapies.
 - Serial EBV PCR for PTLD is not supported (Weak, Level 3), while some transplant centers continue routine monitoring.
 - SGLT2 inhibitor and GLP-1 receptor agonist evidence post-LT is extrapolated from non-transplant populations; the guideline rates both first-line diabetes statements at Level 5.
 - The two CNI-switching statements point in opposite directions (tacrolimus→cyclosporine for glycemia, cyclosporine→tacrolimus for hypertension) and are both Weak/Level 3; elsewhere the document notes tacrolimus reduced stages 4–5 CKD by 66% versus cyclosporine.

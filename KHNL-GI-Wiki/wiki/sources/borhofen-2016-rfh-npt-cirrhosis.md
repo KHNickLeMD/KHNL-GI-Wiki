@@ -3,17 +3,18 @@ title: "The Royal Free Hospital-Nutritional Prioritizing Tool Is an Independent 
 category: source
 tags: [cirrhosis, malnutrition, nutrition, rfh-npt, nrs, prognosis, hepatology]
 created: 2026-10-28
-updated: 2026-10-28
+updated: 2026-11-30
+verified: 2026-11-30
 sources: []
 raw: "GI Other Studies/Borhofen 2016 RFH-NPT Nutritional Prioritizing Tool Cirrhosis.pdf"
 ---
 
 ## Bibliographic Info
 
-- **Article:** [Borhofen SM, Gerner C, Lehmann J, Fimmers R, Görtzen J, Hey B, Geiser F, Strassburg CP, Trebicka J. The Royal Free Hospital-Nutritional Prioritizing Tool Is an Independent Predictor of Deterioration of Liver Function and Survival in Cirrhosis. *Dig Dis Sci* 2016;61(6):1735–1743.](https://doi.org/10.1007/s10620-015-4015-z)
+- **Article:** [Borhofen SM, Gerner C, Lehmann J, Fimmers R, Görtzen J, Hey B, Geiser F, Strassburg CP, Trebicka J. The Royal Free Hospital-Nutritional Prioritizing Tool Is an Independent Predictor of Deterioration of Liver Function and Survival in Cirrhosis. *Dig Dis Sci* 2016;61:1735–1743.](https://doi.org/10.1007/s10620-015-4015-z)
 - **Authors:** Sarah Maria Borhofen, Carmen Gerner, Jennifer Lehmann, Rolf Fimmers, Jan Görtzen, Beate Hey, Franziska Geiser, Christian P. Strassburg, Jonel Trebicka
 - **Year:** 2016 (accepted 16 December 2015)
-- **Journal/Publisher:** *Digestive Diseases and Sciences* 2016;61(6):1735–1743 (Springer)
+- **Journal/Publisher:** *Digestive Diseases and Sciences* 2016;61:1735–1743 (Springer)
 - **DOI:** [10.1007/s10620-015-4015-z](https://doi.org/10.1007/s10620-015-4015-z)
 - **Type:** observational cohort study (single-centre, with a separate validation cohort)
 
@@ -59,9 +60,9 @@ The authors are measured about what this supports: the study is **observational 
 - **Amelioration of the RFH-NPT was associated with significantly improved survival time.**
 - RFH-NPT correlated significantly with **Child score (p = 0.001)** and **MELD (p = 0.002)**, and with **ascites, hepatorenal syndrome and hepatic encephalopathy** episodes.
 - Higher RFH-NPT scores were associated with **low sodium (p = 0.046)**, **low total protein (p = 0.001)** and **low albumin (p = 0.011)**.
-- RFH-NPT scores at inclusion and follow-up correlated with each other in **both** the first and the validation cohort.
+- **MELD and the matching RFH-NPT scores** at inclusion and follow-up correlated significantly with each other in the first and the validation cohort.
 - **Transplant-free survival** by Kaplan–Meier: **median MELD discriminated survivors from non-survivors (p = 0.046)**; **median Child score did not (p = 0.068)**; **NRS risk groups did (p = 0.047)**.
-- Risk classification differed between the tools: in the first cohort **68 high risk by RFH-NPT** vs **41 low / 40 moderate-to-high by NRS**; in the validation cohort **RFH-NPT identified 48 at moderate-to-high risk** vs **26 by NRS**.
+- Risk classification differed between the tools: in the first cohort **68 moderate-to-high risk by RFH-NPT** vs **41 low / 40 moderate-to-high by NRS**; in the validation cohort **RFH-NPT identified 48 at moderate-to-high risk** vs **26 by NRS**.
 
 ### Cohort detail and limits
 
@@ -83,5 +84,5 @@ The authors are measured about what this supports: the study is **observational 
 
 - **⚠ The paper does not contain the algorithm the wiki needed it for.** Its Methods say the RFH-NPT "was assessed as previously described" and point to the **ISHEN consensus**, now ingested as **[[ishen-2013-nutrition-hepatic-encephalopathy]]**, whose Figure 2 prints the item-level scoring in full. The gap is closed there; this paper remains the validation evidence.
 - **No contradiction with [[aasld-2021-malnutrition-cirrhosis]]**, which identifies RFH-NPT as the screening tool most consistently associated with a diagnosis of malnutrition in cirrhosis and reports the same direction of association with outcomes. This paper is a source of that evidence.
-- **NRS is not validated in cirrhosis**, as this paper states — yet it discriminated transplant-free survival here (p = 0.047) while the Child score did not (p = 0.068). The authors do not claim NRS is adequate for liver disease, and neither does the wiki.
+- **NRS is not validated in cirrhosis**, as this paper states — yet it discriminated transplant-free survival here (p = 0.047, Figure 4) while the Child score did not (p = 0.068). The paper is internally inconsistent: its Discussion calls the NRS Kaplan–Meier trend not significant. The authors do not claim NRS is adequate for liver disease, and neither does the wiki.
 - **Prognostic association is not a treatment indication.** The study was not stratified or randomised by RFH-NPT, so "improvement in RFH-NPT is associated with improved survival" is an association; whether acting on the score changes outcome is untested, and the authors say so.

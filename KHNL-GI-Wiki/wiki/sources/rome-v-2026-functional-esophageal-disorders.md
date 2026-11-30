@@ -72,7 +72,7 @@ The chapter also sharpens the **functional heartburn vs reflux hypersensitivity*
 | Symptom association probability | **≥95%** | Positive reflux-symptom association |
 
 - **Off vs on therapy:** wireless pH monitoring off PPI is preferred for assessing day-to-day AET variability and for ruling out nonerosive reflux disease (NERD). Testing **off acid suppression** is advised when clinical suspicion for GERD remains high after PPI nonresponse. To detect baseline GERD (LA grade B/C/D), **endoscopy** should ideally be done after **2 to 4 weeks** off PPIs (no washout interval is given for pH testing).
-- **Refractory heartburn on double-dose PPI** is defined by **AET >4% and >80 reflux episodes**; **functional heartburn on double-dose PPI** by **AET <1%, <40 reflux episodes and MNBI >2500 Ω**.
+- **Refractory GERD** is defined by **AET >4% and >80 reflux episodes** on pH-impedance on double-dose PPI; **functional heartburn on double-dose PPI** by **AET <1%, <40 reflux episodes and MNBI >2500 Ω**.
 - **A poor PPI response carries high negative predictive value for GERD** and supports an E-DGBI diagnosis.
 
 ### A1. Diagnostic criteria for functional chest pain

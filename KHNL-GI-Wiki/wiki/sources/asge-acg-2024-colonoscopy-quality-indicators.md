@@ -50,9 +50,9 @@ All numbering, grades, measure types and targets are the document's own (Table 3
 | **10** | **4–9 mm lesions resected with a cold snare** | **1A** | Process | **≥90%** |
 | **11** | ⭐ **Use of appropriate screening and surveillance intervals** | **1C** | Process | **≥90%** |
 | **12** | **Serious adverse events** (perforation, postpolypectomy bleeding, mortality) tracked, documented and **reviewed by a quality-improvement committee** | **1C** | Process | **≥95%** |
-| **13** | **UC:** formal assessment of **disease extent and activity** recorded (Mayo Endoscopic Score [MES], Modified MES, Ulcerative Colitis Endoscopic Index of Severity [UCEIS], or Ulcerative Colitis Colonoscopic Index of Severity) | **3** (Table 3; the Indicator 15 text prints 1C) | Process | **≥90%** |
-| **14** | **Crohn's disease (CD):** formal **endoscopic activity score** reported (Crohn's Disease Endoscopic Index of Severity [CDEIS], Simple Endoscopic Score for Crohn's Disease [SES-CD], or Rutgeerts score) | **3** | Process | **≥90%** |
-| **15** | Appropriate **follow-up surveillance interval** recommended after dysplasia screening in UC / indeterminate colitis **with no dysplasia detected** | **3** | Process | **≥90%** |
+| **13** | **UC:** formal assessment of **disease extent and activity** recorded (Mayo Endoscopic Score [MES], Modified MES, Ulcerative Colitis Endoscopic Index of Severity [UCEIS], or Ulcerative Colitis Colonoscopic Index of Severity) | **3** | Process | **≥90%** |
+| **14** | **Crohn's disease (CD):** formal **endoscopic activity score** reported (Crohn's Disease Endoscopic Index of Severity [CDEIS], Simple Endoscopic Activity Score in Crohn's Disease [SES-CD], or Rutgeerts score) | **3** | Process | **≥90%** |
+| **15** | Appropriate **follow-up surveillance interval** recommended after dysplasia screening in UC / indeterminate colitis **with no dysplasia detected** | **3** (Table 3; the Indicator 15 text prints 1C) | Process | **≥90%** |
 
 ⭐ = **priority indicator** (Table 2): ADR, SSLDR, use of recommended screening/surveillance intervals, bowel preparation adequacy rate, cecal intubation rate. **Measurement of the priority indicators is considered essential.** **SSLDR and bowel preparation adequacy rate are new to the priority list** in this edition.
 

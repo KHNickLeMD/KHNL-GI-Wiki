@@ -6,6 +6,7 @@ created: 2026-05-19
 updated: 2026-11-11
 sources: [aasld-idsa-2023-hcv, acg-2016-liver-disease-pregnancy, aasld-2021-reproductive-liver, aga-2024-pregnancy-gi-liver]
 quality_reviewed: 2026-11-11
+verified: 2026-11-30
 ---
 
 *Pregnancy-specific management of [[hepatitis-c|hepatitis C virus (HCV)]]. General pregnancy liver context: [[liver-disease-in-pregnancy]].*
@@ -68,7 +69,7 @@ ACG 2016 gives the transmission risk at birth as 3–10%, highest with HIV co-in
   - [[acute-fatty-liver-of-pregnancy|acute fatty liver of pregnancy]] (AFLP)
   - HELLP (hemolysis, elevated liver enzymes, low platelets) syndrome
 - [[drug-induced-liver-injury]] — medication history
-- [[autoimmune-hepatitis]] — postpartum flare can mimic HCV
+- [[autoimmune-hepatitis]] — ALT flares most likely postpartum ([[aasld-2021-reproductive-liver]])
 - [[chronic-hepatitis-b]] — test hepatitis B surface antigen (HBsAg) for co-infection
 
 ---
@@ -87,8 +88,8 @@ ACG 2016 gives the transmission risk at birth as 3–10%, highest with HIV co-in
 ### Antiviral Therapy
 
 - **Cure before conception when possible** — preconception antiviral therapy eliminates the risk of vertical transmission and is the priority for people of childbearing age with HCV ([[aasld-2021-reproductive-liver]]).
-- **[[direct-acting-antivirals|Direct-acting antiviral (DAA)]] therapy is not approved by the US Food and Drug Administration (FDA) in pregnancy.** AASLD-IDSA (Infectious Diseases Society of America) 2023 supports **case-by-case DAA use during pregnancy** after a discussion of potential risks and benefits — smaller studies and case series have shown no safety concerns, but there are no published large-scale clinical trials ([[aasld-idsa-2023-hcv]]; AGA 2024 CPU concurs and notes results of ongoing pregnancy treatment trials are awaited, [[aga-2024-pregnancy-gi-liver]]).
-  - Pregnancy **excludes a patient from the simplified AASLD-IDSA treatment algorithm** — treatment in pregnancy is specialist-managed ([[aasld-idsa-2023-hcv]]). Regimen selection and 12-week sustained virological response (SVR12) assessment: [[hepatitis-c]].
+- **[[direct-acting-antivirals|Direct-acting antiviral (DAA)]] treatment during pregnancy is not currently routinely recommended** ([[aasld-2021-reproductive-liver]]). AASLD-IDSA (Infectious Diseases Society of America) 2023 supports **case-by-case DAA use during pregnancy** after a discussion of potential risks and benefits — smaller studies and case series have shown no safety concerns, but there are no published large-scale clinical trials ([[aasld-idsa-2023-hcv]]; AGA 2024 CPU concurs and notes results of ongoing pregnancy treatment trials are awaited, [[aga-2024-pregnancy-gi-liver]]).
+  - Pregnancy **excludes a patient from the simplified AASLD-IDSA treatment algorithm** ([[aasld-idsa-2023-hcv]]). Regimen selection and 12-week sustained virological response (SVR12) assessment: [[hepatitis-c]].
   - *Older stance:* ACG 2016 recommended HCV therapy **not** be offered in pregnancy, either to treat the mother or to reduce transmission (Rec 30 — strong, very low) ([[acg-2016-liver-disease-pregnancy]]); AASLD 2021 judged DAA safety data insufficient to recommend their use in pregnancy as a means of reducing transmission ([[aasld-2021-reproductive-liver]]). The case-by-case option is the shift.
 - **Conception while already on a DAA** — the decision to continue weighs risk of virologic relapse, risk of vertical transmission, access and cost, patient and clinician preference, and the limited pregnancy safety data ([[aasld-2021-reproductive-liver]]).
 - **Interferon and ribavirin are strictly contraindicated** ([[acg-2016-liver-disease-pregnancy]]). Ribavirin is embryocidal and teratogenic: **both women and men** on a ribavirin-containing regimen require highly effective contraception and must **defer conception ≥6 months after the last ribavirin dose** ([[aasld-2021-reproductive-liver]]).
@@ -99,10 +100,10 @@ ACG 2016 gives the transmission risk at birth as 3–10%, highest with HIV co-in
 
 ### Delivery and Peripartum Care
 
-- **Mode of delivery does not change transmission risk** — elective cesarean section should not be performed to prevent infection of the fetus; vaginal delivery is preferred ([[acg-2016-liver-disease-pregnancy]] Rec 28 — strong, very low; [[aasld-2021-reproductive-liver]]).
-- **Avoid, to reduce transmission** ([[aasld-2021-reproductive-liver]]; [[acg-2016-liver-disease-pregnancy]] Rec 27 — strong, very low):
+- **Mode of delivery does not change transmission risk** — elective cesarean section should not be performed to prevent infection of the fetus ([[acg-2016-liver-disease-pregnancy]] Rec 28 — strong, very low; [[aasld-2021-reproductive-liver]]).
+- **Avoid, to reduce transmission** ([[aasld-2021-reproductive-liver]]):
   - prolonged rupture of membranes
-  - invasive fetal monitoring
+  - invasive fetal monitoring — ACG: invasive procedures (amniocentesis, invasive fetal monitoring) **should be minimized** ([[acg-2016-liver-disease-pregnancy]] Rec 27 — strong, very low)
   - episiotomy
   - amniocentesis and other invasive prenatal procedures — counsel on the possible transmission risk; where invasive testing is unavoidable, **amniocentesis avoiding placental contact** is favored over chorionic villus sampling and fetal blood sampling
 - These measures target maternal–fetal blood contact and lack empiric evidence; no perinatal intervention reliably prevents transmission ([[aasld-2021-reproductive-liver]], [[acg-2016-liver-disease-pregnancy]]).
