@@ -24,6 +24,26 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 - *Cards:* none — [[cholangiocarcinoma]] has no `verified:`.
 - `ingest: partial` removed.
 
+**Pick 2 (started with ~$15.5 left):** `ECCO-ESGAR-ESP-IBUS 2025 IBD Diagnostics Monitoring Part 2 (Yanai).pdf` (~24,700 words; next-smallest backlog file).
+
+**`[[ecco-esgar-2025-ibd-diagnostics-monitoring-part-2]]` — new source (Yanai H, Feakins R, et al. *J Crohns Colitis* 2025;19(7):jjaf107; doi:10.1093/ecco-jcc/jjaf107).**
+- *Extract* (fresh agent; pp. 1–21 read, pp. 2–19 rendered, sign pages opened, Table 6 at 300 dpi): all **21** boxed recommendations, **Recs 38–58** as printed (numbering continues Part 1), EL1–EL5 per sentence + agreement %; Tables 1–9 recreated incl. full IUS / MRE / histology score formulas and cut-offs. No figures. Licence: "© The Author(s) 2025 … All rights reserved" — no CC, nothing embedded. 7 internal inconsistencies surfaced (UC-IUS points and range, IBUS-SAS vs UC-IUS validation status, PDAI = pouch vs perianal index, "CE" = capsule vs chromoendoscopy, MaRIA OR, patency-capsule timing, DAE training number).
+- *Gate:* ABSENT 11 — all number-format false alarms ("4×BWT … ULN" cells, "300 000", "1 in 20 000", "five years", "≥ 1 re-dilation"), checked against the PDF · NOMATCH 5 (summary / comparison prose) · SIGN 25 — histology remission cut-offs (RHI ≤3, NI = 0, Geboes ≤2.0) read off rendered p. 11 here; the rest by extractor and verifier (pp. 5–12, 19).
+- *Verify* (fresh agent, ~230 claims; 21/21 recs, EL tags and agreement %, Tables 1–9 cell by cell incl. every formula coefficient; comparison claims checked in the ACG 2025 CD, ASGE 2025 IBD, AGA 2024 pregnancy and 2025 pregnancy-consensus raw files): **0 management, 2 minor** — Relevance credited section-text details (IUS probe frequency / Doppler settings / SICUS; MRE 1000 mL / 45 min; withdrawal time / Boston scale) to Recs 54, 52 and 45–48 → re-attributed. `verified: 2026-11-30`.
+- *Propagated:* [[ibd-endoscopic-scoring]] — new *Histological Remission (UC)* subsection: Rec 41 (suggest a validated histology score for UC; EL5, 90%), Nancy index most suitable for routine use, remission cut-offs table (RHI ≤3, NI = 0, Geboes ≤2.0, PHRI no neutrophils), CD histology scores not fully validated; PICaSSO now expanded at its first use, later re-expansion removed; Contents updated. [[pouchitis]] — ECCO Table 1: active pouchitis PDAI ≥7, remission <7, arbitrary and not validated (beside AGA's case-series PDAI >7). Gate: no flags on new lines beyond the read signs. *Changed-line check* (fresh agent, 6 claims, pp. 3, 10, 11 rendered): 5 supported, 1 minor ("not validated" → "none fully validated") → fixed on the page and the source page's copy. [[pouchitis]] keeps `verified: 2026-11-23` (check passed); [[ibd-endoscopic-scoring]] has no `verified:`.
+- **Not propagated this pass (budget):** [[intestinal-ultrasound]] (Tables 5–6 formulas, Recs 54–56), [[mri-mrcp]] (Table 7, Rec 52), [[capsule-endoscopy]] (Recs 49–50, retention / patency definitions — note the patency-testing conflict with ACG 2025 and ASGE 2025 St 10, US governs), [[treat-to-target-ibd]] (Rec 42), [[device-assisted-enteroscopy]] (Rec 51) — listed on the source page's *Relevance*.
+- `index.md`: source row (Sources → Other, after ECCO 2026); [[pouchitis]] 7 → 10 and [[ibd-endoscopic-scoring]] 1 → 6 sources (counts were stale).
+- *Cards:* none. [[ibd-endoscopic-scoring]] has no `verified:`; the only new fact on verified [[pouchitis]] (PDAI ≥7) is an arbitrary, unvalidated European definition that sits beside AGA's PDAI >7 — fails the high-yield test.
+- `ingest: partial` removed.
+
+**Stopped ingesting with ~$9 left** — each file this pass cost ~$6–8.5 (extract → gate → verify → propagate → changed-line check), so a third would not finish verification inside the cap.
+
+**Not run this pass:** *Validate the stalest pages*, *Expand stubs* (none exist), *Fill coverage gaps*, *Slim long pages* — **paused (ingest backlog)**. *Quality review* and card passes not run (separate cron steps). Daily source fetch not run (not the 06:00 pass). Deck not rebuilt (no card files touched).
+
+**Backlog status:** backlog mode stays **ON** — 6 non-US guideline/consensus files remain (BSG 2026 coeliac, ECCO-ESGAR 2025 Part 1, Fiesole 2026, IAP 2025, Maastricht VI, UEG-ESNM 2025); NCCN ×3 skipped (EULA); IANS 2024 has no text layer; 7 co-published USMSTF twins are not backlog; gated lectures untouched (need Nick's names). No source page carries `ingest: partial`.
+
+**For Nick:** the EASL 2025 eCCA PDF reserves "text and data mining, AI training, and similar technologies" (Elsevier copyright line). That is not the NCCN EULA ban on LLM use, and earlier passes ingested sources with the same line, so it was ingested. Flagging it in case you want the same hold as NCCN.
+
 ---
 
 ## [2026-11-29] lint | Quality review — release sweep, run 4 (budget $40)

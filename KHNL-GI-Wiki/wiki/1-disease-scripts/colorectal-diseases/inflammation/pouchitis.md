@@ -3,8 +3,8 @@ title: "Pouchitis"
 category: disease-script
 tags: [pouchitis, ipaa, j-pouch, ulcerative-colitis, ibd, cuffitis, crohns-like-disease-of-the-pouch, antibiotics, probiotics, biologics]
 created: 2026-06-04
-updated: 2026-11-24
-sources: [asge-2025-ibd-endoscopy-consensus, aga-2024-pouchitis, aga-2020-probiotics, aga-2020-probiotics-technical-review, asge-2015-ibd, aga-2024-fmt, aga-2026-cdiff-ibd, aga-2026-therapeutic-endoscopy-ibd, aga-2021-ibd-colorectal-dysplasia]
+updated: 2026-11-30
+sources: [asge-2025-ibd-endoscopy-consensus, aga-2024-pouchitis, aga-2020-probiotics, aga-2020-probiotics-technical-review, asge-2015-ibd, aga-2024-fmt, aga-2026-cdiff-ibd, aga-2026-therapeutic-endoscopy-ibd, aga-2021-ibd-colorectal-dysplasia, ecco-esgar-2025-ibd-diagnostics-monitoring-part-2]
 quality_reviewed: 2026-11-23
 verified: 2026-11-23
 ---
@@ -52,6 +52,7 @@ Pouchitis is inflammation of the ileal pouch — the most common complication af
   - **mPDAI remission = mPDAI ≤4 *and* a ≥2-point reduction from baseline** — EARNEST trial primary endpoint (week 14).
   - **Acute pouchitis = PDAI >7 lasting <4 weeks** — the definition used in the one sulfasalazine case series.
   - AGA 2024 does not print the PDAI item point values.
+- European cut-off ([[ecco-esgar-2025-ibd-diagnostics-monitoring-part-2|ECCO-ESGAR-ESP-IBUS 2025]], Table 1): **active pouchitis = PDAI ≥7, remission <7** — defined arbitrarily, and the index is **not validated**.
 - Endoscopic scoring varies greatly between observers, but **documenting ulceration and ulcerated surface area in the pouch body is consistent** ([[asge-2025-ibd-endoscopy-consensus]]).
 - **Treatment goal = resolution of symptoms.** Endoscopic/histologic resolution was not a critical goal; asymptomatic patients with endoscopic pouch inflammation may not routinely warrant treatment (AGA 2024 Table 4).
 
@@ -234,3 +235,4 @@ All 13 AGA 2024 recommendations (10 conditional + 3 "no recommendation" knowledg
 7. [[aga-2026-therapeutic-endoscopy-ibd|AGA Clinical Practice Update on the Role of Therapeutic Endoscopy in Inflammatory Bowel Disease: Commentary (2026)]]
 8. [[aga-2021-ibd-colorectal-dysplasia|AGA Clinical Practice Update on Endoscopic Surveillance and Management of Colorectal Dysplasia in Inflammatory Bowel Diseases: Expert Review (2021)]]
 9. [[asge-2025-ibd-endoscopy-consensus|Endoscopic diagnosis and management of adult inflammatory bowel disease: a consensus document from the American Society for Gastrointestinal Endoscopy IBD Endoscopy Consensus Panel (2025)]]
+10. [[ecco-esgar-2025-ibd-diagnostics-monitoring-part-2|ECCO-ESGAR-ESP-IBUS Guideline on Diagnostics and Monitoring of Patients with IBD: Part 2 (2025)]]

@@ -3,8 +3,8 @@ title: "IBD Endoscopic Scoring Indices"
 category: concept
 tags: [ibd, crohns, ulcerative-colitis, endoscopy, scoring, mayo-endoscopic-score, uceis, ses-cd, cdeis, rutgeerts-score]
 created: 2026-07-23
-updated: 2026-11-11
-sources: [asge-acg-2024-colonoscopy-quality-indicators, aga-2024-ibd-endoscopic-scoring, aga-2017-crohns-after-surgical-resection, narula-2022-mm-ses-cd-categories, asge-2025-ibd-endoscopy-consensus]
+updated: 2026-11-30
+sources: [asge-acg-2024-colonoscopy-quality-indicators, aga-2024-ibd-endoscopic-scoring, aga-2017-crohns-after-surgical-resection, narula-2022-mm-ses-cd-categories, asge-2025-ibd-endoscopy-consensus, ecco-esgar-2025-ibd-diagnostics-monitoring-part-2]
 ---
 
 Standardized endoscopic scoring indices for [[ulcerative-colitis|ulcerative colitis (UC)]] (Mayo Endoscopic Subscore [MES], Ulcerative Colitis Endoscopic Index of Severity [UCEIS]) and [[crohns-disease|Crohn's disease (CD)]] (Crohn's Disease Endoscopic Index of Severity [CDEIS], Simple Endoscopic Score for Crohn's Disease [SES-CD], modified Rutgeerts), per the American Gastroenterological Association (AGA) 2024 Clinical Practice Update. They provide objectivity and uniformity of mucosal reporting and are advised for assessing prognosis and treatment efficacy.
@@ -18,6 +18,7 @@ Standardized endoscopic scoring indices for [[ulcerative-colitis|ulcerative coli
 - [[#MM-SES-CD]]
 - [[#Modified Rutgeerts Score]]
 - [[#Response and Remission Cutoffs]]
+  - [[#Histological Remission (UC)]]
 - [[#Emerging Indices]]
 - [[#See Also]]
 - [[#Sources]]
@@ -181,10 +182,26 @@ Plus **number of segments with ulcerations × 4** (max 5 segments → 20).
 - **CDEIS endoscopic response** was originally a baseline decrease of ≥**4 or 5** points; later studies defined it as a decrease of ≥**3 or 5 points, or 75%**.
 - **SONIC:** patients attaining endoscopic response/mucosal healing (**SES-CD decrease ≥50%**) had corticosteroid-free clinical remission at week 50.
 
+### Histological Remission (UC)
+
+European guidance ([[ecco-esgar-2025-ibd-diagnostics-monitoring-part-2|ECCO-ESGAR-ESP-IBUS 2025]]) — US sources above do not set histology cut-offs:
+- **Use a validated histological scoring system for UC** — suggested (Rec 41; evidence level 5, 90% agreement).
+- **Nancy index (NI)** called the most suitable score for routine use (simple: ulceration plus acute and chronic infiltrate density).
+- Few histology scores exist specifically for CD, and **none is fully validated**.
+
+| Score | Remission after UC treatment |
+|---|---|
+| Robarts Histopathology Index (RHI) | **≤3** |
+| Nancy index (NI) | **0** |
+| Geboes score | **≤2.0** |
+| Paddington International Virtual Chromoendoscopy Score (PICaSSO) Histologic Remission Index (PHRI) | **No neutrophils** |
+
+Other remission criteria in use: histological normalization; absence of ulceration, erosions and mucosal neutrophils.
+
 ## Emerging Indices
 
 - **Virtual chromoendoscopy (VCE) platforms** named by the Update: **narrow-band imaging (NBI)** (Olympus), **optical enhancement iSCAN-OE** (Pentax), **flexible imaging color enhancement (FICE) / LASEREO** with linked-color imaging and blue-laser imaging (Fujinon).
-- **PICaSSO** (Paddington International Virtual Chromoendoscopy Score): scores **mucosal changes** (elongated crypts, scars, micro-erosions, ulcers) and **vascular changes** (sparse vessels, vessel dilation, crowding, bleeding); **range 0–15**, **endoscopic remission ≤3**. Strong correlation with 5 histological scores; PICaSSO remission **not inferior** to combined endoscopy + histology for predicting clinical outcomes.
+- **PICaSSO**: scores **mucosal changes** (elongated crypts, scars, micro-erosions, ulcers) and **vascular changes** (sparse vessels, vessel dilation, crowding, bleeding); **range 0–15**, **endoscopic remission ≤3**. Strong correlation with 5 histological scores; PICaSSO remission **not inferior** to combined endoscopy + histology for predicting clinical outcomes.
 - **Endocytoscopy and probe-based [[confocal-laser-endomicroscopy]]:** ultra-structural characterization predicting outcomes, but interpretation is subjective and needs high expertise/specialized equipment (referral centers only).
 - **[[artificial-intelligence-endoscopy|Artificial intelligence]]:** used to grade UC activity/extent; reduces practice variability and improves endoscopy quality — more studies needed.
 - **Transmural healing** endpoints explored via [[intestinal-ultrasound]] and [[mri-mrcp|magnetic resonance imaging (MRI)]] (MaRIA score).
@@ -203,3 +220,4 @@ Plus **number of segments with ulcerations × 4** (max 5 segments → 20).
 3. [[asge-acg-2024-colonoscopy-quality-indicators|ASGE/ACG 2024: Quality Indicators for Colonoscopy]]
 4. [[narula-2022-mm-ses-cd-categories|Categorising Endoscopic Severity of Crohn's Disease Using the Modified Multiplier SES-CD (MM-SES-CD, 2022)]]
 5. [[asge-2025-ibd-endoscopy-consensus|Endoscopic diagnosis and management of adult inflammatory bowel disease: a consensus document from the American Society for Gastrointestinal Endoscopy IBD Endoscopy Consensus Panel (2025)]]
+6. [[ecco-esgar-2025-ibd-diagnostics-monitoring-part-2|ECCO-ESGAR-ESP-IBUS Guideline on Diagnostics and Monitoring of Patients with IBD: Part 2 (2025)]]
