@@ -204,7 +204,7 @@ For food bolus impaction — the most common esophageal foreign body in Western 
 ## Relevance to Wiki
 
 - Establishes the new page [[ingested-foreign-body]] (diagnostic schema) — sole source for the timing triage, size/length thresholds, object-class rules, and endoscopic technique.
-- [[eosinophilic-esophagitis]] — corroborates food impaction as the classic adult presentation and supplies the post-impaction obligation (mid + distal esophageal biopsies; defer dilation pending pathology when EoE is suspected); EoE found in up to 33% of food bolus impactions.
+- [[eosinophilic-esophagitis]] — corroborates food impaction as the classic adult presentation and supplies the post-impaction obligation (mid + distal esophageal biopsies; dilation may be deferred pending pathology when EoE is suspected); EoE found in up to 33% of food bolus impactions.
 - [[dysphagia]] — food impaction as a red flag now links to a dedicated management page.
 - [[upper-endoscopy]] — adds foreign body retrieval as an indication, with the device/overtube/protector-hood specifics.
 - [[endoscopy-sedation]] — conscious sedation adequate for most adults; general anesthesia + endotracheal intubation for pediatric cases, proximal esophageal objects, multiple/difficult objects, and rigid esophagoscopy.

@@ -3,7 +3,8 @@ title: "Antibiotic Prophylaxis Is Not Required for EUS-Guided Fine-Needle Aspira
 category: source
 tags: [eus-fna, pancreatic-cysts, antibiotic-prophylaxis, ciprofloxacin, infection, rct, endoscopic-ultrasound]
 created: 2026-07-30
-updated: 2026-07-30
+updated: 2026-11-30
+verified: 2026-11-30
 sources: []
 raw: "GI RCTs/Abx PPX for EUS FNA Panc Cysts RCT.pdf"
 ---
@@ -43,7 +44,7 @@ At 5 Spanish centers (Sept 2014–June 2018), 226 patients with a pancreatic cys
 
 **Primary outcome — FNA-related infection**
 - Only **1 infection (0.44% overall)**, in the **placebo** group (0.87%): a patient hospitalized for acute pancreatitis/suspected pseudocyst the day before FNA who developed post-procedure exacerbation + *Klebsiella pneumoniae* bacteremia and subphrenic abscess (no cyst infection on imaging); treated with imipenem, 28-day admission, resolved.
-- **Non-inferiority met:** difference in proportions 0.87% (95% CI −0.84% to 2.59%), within the 3% margin.
+- **Non-inferiority met:** difference in proportions 0.87% (95% CI −0.84% to 2.59%), within the 3% margin; per-protocol 0.97% (95% CI −0.92 to 2.86), also within the margin.
 
 **Secondary outcomes**
 - **Fever:** 4 patients (1.8%) — 2 (1.8%) in each group (P=1.00); none with positive blood cultures or other infection signs.
@@ -54,7 +55,9 @@ At 5 Spanish centers (Sept 2014–June 2018), 226 patients with a pancreatic cys
 **Authors' conclusions / caveats**
 - Risk of infection after EUS-FNA of pancreatic cysts is **low** and does **not** increase without antibiotic prophylaxis → results may change future guideline recommendations and avoid unnecessary antibiotics (resistance, adverse effects).
 - **Limitation:** the 3% non-inferiority margin is relatively large given the very low event rate (could allow a rise from ~1/100 to ~1/25); short 3-week follow-up may miss late/resistant infections.
-- **Not addressed (still may warrant prophylaxis):** mediastinal/enteric **duplication cysts** (higher infection risk; excluded from trial); incompletely drained cysts (prior data suggested higher risk, not confirmed here); immunosuppressed populations were included but not powered as subgroups.
+- **Not addressed:** mediastinal/enteric **duplication cysts** (higher infection risk; excluded from trial).
+- **Incompletely drained cysts:** one prior study reported higher infection risk; not a risk factor here → authors would **not** recommend prophylaxis in this setting.
+- **Higher-risk patients included** (immunosuppressive treatment, cirrhosis, diabetes, HIV) — presented by the authors as a strength.
 
 ---
 
@@ -66,5 +69,5 @@ At 5 Spanish centers (Sept 2014–June 2018), 226 patients with a pancreatic cys
 
 ## Contradictions / Open Questions
 
-- **Directly contradicts** the standing guideline suggestion (ASGE 2015 [[asge-2015-antibiotic-prophylaxis]]; ESGE 2017) to give routine prophylaxis for EUS-FNA of pancreatic/peripancreatic cysts. Per source priority, the ASGE 2015 *guideline* (tier 1) still governs the primary recommendation on the entity pages over this RCT (tier 2) until a newer guideline incorporates the RCT — but the "suggested" Grading of Recommendations Assessment, Development and Evaluation (GRADE) rating was low-quality and this RCT is the strongest evidence to date; the contradiction is surfaced on the affected pages.
-- Whether prophylaxis remains warranted for duplication/mediastinal cysts, incompletely drained cysts, or immunosuppressed patients is unresolved (excluded or underpowered).
+- **Directly contradicts** the standing guideline suggestion (ASGE 2015 [[asge-2015-antibiotic-prophylaxis]]; ESGE 2017) to give routine prophylaxis for EUS-FNA of pancreatic/peripancreatic cysts. Per source priority, the ASGE 2015 *guideline* (tier 1) still governs the primary recommendation on the entity pages over this RCT (tier 2) until a newer guideline incorporates the RCT. Per the trial authors, the guideline suggestion rests on "longstanding clinical practice" and the absence of evidence against prophylaxis; this RCT is the first trial evidence. The contradiction is surfaced on the affected pages.
+- Whether prophylaxis remains warranted for duplication/mediastinal cysts is unresolved (excluded from the trial).

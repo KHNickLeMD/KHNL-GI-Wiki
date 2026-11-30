@@ -100,7 +100,7 @@ Risk of **high-grade dysplasia (HGD) or invasive carcinoma (IC)** is stratified 
 
 #### Multiple Features Are Additive
 
-**Risk of HGD/IC by number of worrisome features: 1 → 22% · 2 → 34% · 3 → 59% · ≥4 → 100%.** Where several HRS/WF are positive, the guideline weakly recommends using a **nomogram** to weigh the operative indication (reported area under the curve 0.739–0.955). ([[iap-2024-kyoto-ipmn]])
+**Risk of HGD/IC by number of worrisome features: 1 → 22% · 2 → 34% · 3 → 59% · ≥4 → 100%.** Where several HRS/WF are positive, the guideline weakly recommends carefully considering surgery using tools such as a **nomogram** (CQ1-5); during surveillance, nomograms "could be useful" (reported area under the curve 0.739–0.955; CQ2-4). ([[iap-2024-kyoto-ipmn]])
 
 - Nomogram limitations the guideline names: several do not distinguish BD- from MD-IPMN, resected-IPMN numbers are small in some regions, and external validation is lacking. Pick the one best fitted to the local population.
 

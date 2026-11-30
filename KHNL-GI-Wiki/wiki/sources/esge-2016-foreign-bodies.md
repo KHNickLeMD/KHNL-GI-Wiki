@@ -3,7 +3,8 @@ title: "ESGE 2016: Removal of Foreign Bodies in the Upper Gastrointestinal Tract
 category: source
 tags: [foreign-body, food-bolus-impaction, button-battery, magnets, sharp-pointed-object, body-packing, overtube, esge]
 created: 2026-10-26
-updated: 2026-10-26
+updated: 2026-11-30
+verified: 2026-11-30
 sources: []
 raw: "GI Guidelines/Other/ESGE 2016 Removal of Foreign Bodies in the Upper GI Tract (Birk).pdf"
 ---
@@ -20,7 +21,7 @@ raw: "GI Guidelines/Other/ESGE 2016 Removal of Foreign Bodies in the Upper GI Tr
 
 A short, entirely practical guideline on ingested foreign bodies and food bolus impaction **in adults**, organised as six nonendoscopic and seven endoscopic recommendations. Its single most useful contribution to this wiki is that it **puts a clock on "emergent"**: **preferably within 2 hours, at the latest within 6 hours**, with **urgent = within 24 hours** and **nonurgent = within 72 hours**. [[asge-2011-foreign-body-ingestion|ASGE 2011]], the other guideline on this topic in the corpus, defines "emergent" only by indication and attaches no hour value — a gap [[ingested-foreign-body]] had stated plainly on its own face.
 
-It also replaces a vaguer prior position in two places: it makes the **push technique the suggested first move** for an esophageal food bolus rather than one of three equal options, and it puts **batteries in the stomach or small bowel in the urgent (24-hour) band** rather than ASGE's observe-to-48-hours.
+It differs from ASGE 2011 in two places: it makes the **push technique the suggested first move** for an esophageal food bolus rather than one of three equal options, and it puts **batteries in the stomach or small bowel in the urgent (24-hour) band** rather than ASGE's observe-to-48-hours. Under the wiki's US-over-non-US rule, ASGE 2011 keeps those two decisions; ESGE fills only the gaps ASGE leaves (the hour values).
 
 The whole object × location timing matrix is printed as a single table (its Table 3), which is the form the decision actually takes at the bedside.
 
@@ -74,16 +75,25 @@ The whole object × location timing matrix is printed as a single table (its Tab
 - **Spontaneous passage:** **80%–90%** of ingested foreign bodies pass without complication; once past the esophagus most objects pass in **4–6 days**. **Failure to pass beyond the stomach within 3–4 weeks → endoscopic extraction.**
 - **Sites of impaction:** physiological narrowings — **upper esophageal sphincter, aortic arch, left main stem bronchus, lower esophageal sphincter, pylorus, ileocecal valve, anus** — plus one physiological **angulation, the duodenal sweep**.
 
+### After endoscopy (text under Rec 13)
+- **Consider admission** after difficult extraction, multiple objects, high-risk objects (sharp, batteries, magnets, >5–6 cm) or extensive mucosal injury.
+- **Object not removed:** inpatient observation for sharp objects and batteries; **daily radiographs** for sharp objects; radiographs **every 3–4 days** for batteries beyond the duodenum.
+- **Consider surgery** if a dangerous object past the ligament of Treitz fails to progress within **3 days**.
+
+### Body packing
+- Packet rupture can cause fatal intoxication; conservative management fails in only **2%–5%**.
+
 ### Imaging
 - **Plain radiography is the initial screening method**, to minimise radiation — but ⚠ **false-negative rates are as high as 47%**.
 - **No imaging at all** for an uncomplicated nonbony food bolus.
-- **Radiocontrast evaluation should not delay a necessary endoscopy**, and barium is specifically rejected: aspiration risk (barium can cause pulmonary edema if aspirated) and degraded endoscopic visualization.
+- **Barium is rejected** (Rec 4): aspiration risk, and it coats the mucosa and degrades endoscopic visualization.
+- **Water-soluble contrast** (e.g. Gastrografin) **can be considered** when the object is not seen on plain film, ⚠ **except when esophageal obstruction is suspected** — then contraindicated (hypertonic; pulmonary edema if aspirated). Radiocontrast evaluation should not delay a necessary endoscopy.
 - **CT for any suspected perforation or complication that might need surgery.**
 
 ### Food bolus impaction
 - **The push technique is primary**, with **success rates over 90%** and minimal complications. **Before pushing, try to bypass the bolus with the endoscope** to assess obstructive pathology beyond it; where that is not possible, most boluses can still be pushed safely with **air insufflation and gentle pressure**.
 - ⚠ **An underlying esophageal pathology is found in more than 75% of patients presenting with food bolus impaction** — most often **(mainly peptic) stricture in more than 50%** and **eosinophilic esophagitis in about 40%**. Less often esophageal cancer or a motility disorder (achalasia, diffuse esophageal spasm, nutcracker esophagus). This is why recommendation 9 makes histology part of the same episode of care.
-- **When a stricture is found:** proton pump inhibitor therapy, with **dilation performed 2–4 weeks later**.
+- **When a stricture or Schatzki ring is found:** dilate **in the same session** if there is no substantial mucosal damage. Mucosal abrasion or erythema from the bolus → proton pump inhibitor therapy, with **dilation 2–4 weeks later**.
 - **Glucagon** has a limited side-effect profile but is commonly associated with **nausea and vomiting**, and ⚠ **could increase the risk of perforation and aspiration in the presence of a severe impaction**.
 
 ### Technique and devices
@@ -97,11 +107,11 @@ The whole object × location timing matrix is printed as a single table (its Tab
 ## Relevance to Wiki
 - **[[ingested-foreign-body]]** — the one entity page this document updates. It supplies the hour values for "emergent" and "nonurgent" the page lacked, the object × location timing matrix, the 14.1× complication figure, the push-technique preference, and the >75% underlying-pathology figure.
 - **[[eosinophilic-esophagitis]]**, **[[esophageal-stricture]]** — only via the food bolus workup, which [[ingested-foreign-body]] owns.
-- **[[upper-endoscopy]]**, **[[esophageal-dilation]]** — the post-impaction proton pump inhibitor-then-dilate-at-2–4-weeks sequence belongs to the dilation page's existing framework and is pointed at, not duplicated.
+- **[[upper-endoscopy]]**, **[[esophageal-dilation]]** — post-impaction dilation timing (same session without substantial mucosal damage; otherwise proton pump inhibitor then dilation at 2–4 weeks) belongs to the dilation page's existing framework and is pointed at, not duplicated.
 
 ## Contradictions / Open Questions
-- ⚠ **Batteries in the stomach — the two guidelines give different windows.** [[asge-2011-foreign-body-ingestion|ASGE 2011]] places a gastric battery in the **nonurgent** band, observable **up to 48 hours** (and its two internal statements disagree about the <20 mm battery — documented on [[ingested-foreign-body]]). **ESGE 2016 places batteries in the stomach or small bowel in the urgent, within-24-hour band**, reasoning from liquefaction necrosis on leakage rather than electrical burn. **ESGE is newer within the same tier and governs the page**; the ASGE position and its internal contradiction are kept on the record beside it.
+- ⚠ **Batteries in the stomach — the two guidelines give different windows.** [[asge-2011-foreign-body-ingestion|ASGE 2011]] places a gastric battery in the **nonurgent** band, observable **up to 48 hours** (and its two internal statements disagree about the <20 mm battery — documented on [[ingested-foreign-body]]). **ESGE 2016 places batteries in the stomach or small bowel in the urgent, within-24-hour band**, reasoning from liquefaction necrosis on leakage rather than electrical burn. **US guidelines beat non-US whatever the date → ASGE 2011 governs the page**; the ESGE position is surfaced beside it.
 - **Food bolus technique — a preference, not a prohibition.** ASGE 2011 treats en bloc removal, piecemeal removal and the push technique as **all acceptable**; ESGE 2016 **suggests pushing first** and retrieving only if that fails (weak, low). The page states the preference with its grade; neither document forbids the alternatives.
 - **Underlying pathology after food bolus impaction — the eosinophilic esophagitis figure moved.** ASGE 2011 reports eosinophilic esophagitis in "as many as 33%"; ESGE 2016 reports **>75% have some underlying pathology — stricture >50%, eosinophilic esophagitis about 40%**. Newer figure governs; both are additive rather than contradictory in direction.
 - **Size thresholds are expressed as ranges, not points.** ESGE uses **>2–2.5 cm** diameter and **>5–6 cm** length where ASGE uses **>2.5 cm** and **>6 cm**. Not a conflict — ESGE is the looser statement of the same anatomy, and the page uses the ranges with both attributions.
-- **European guideline.** There is **no American update on ingested foreign bodies since 2011** in the corpus, so this is used because nothing newer and US exists, not in preference to one. It covers **adults only**; pediatric content on [[ingested-foreign-body]] remains ASGE's.
+- **European guideline.** Used only where ASGE 2011 is silent (hour values for the timing bands, water-soluble contrast, post-impaction dilation timing, follow-up of unretrieved objects); where ASGE 2011 speaks, ASGE governs. It covers **adults only**; pediatric content on [[ingested-foreign-body]] remains ASGE's.

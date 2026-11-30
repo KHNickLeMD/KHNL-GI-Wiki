@@ -3,7 +3,8 @@ title: "ACG Clinical Guideline: Evidenced Based Approach to the Diagnosis and Ma
 category: source
 tags: [eosinophilic-esophagitis, esophagus, eosinophilia, ppi-ree, dysphagia]
 created: 2026-06-09
-updated: 2026-10-07
+updated: 2026-11-30
+verified: 2026-11-30
 sources: []
 raw: "GI Guidelines/ACG/ACG 2013 Esophageal Eosinophilia and Eosinophilic Esophagitis.pdf"
 ---
@@ -28,7 +29,7 @@ For treatment the guideline positioned swallowed topical steroids (fluticasone o
 ## Grading Vocabulary
 - Grading of Recommendations Assessment, Development and Evaluation (GRADE) system; the document's own numbering runs 1–21 (Table 1).
 - **Strength:** *strong* (desirable effects outweigh undesirable) or *conditional* (trade-offs less certain). The authors note most of their recommendations are conditional rather than strong.
-- **Evidence quality:** *high* (further research unlikely to change confidence in the estimate) · *moderate* (further research likely to have an important impact) · *low* (further research very likely to change the estimate) · *very low* (estimate very uncertain).
+- **Evidence quality:** *strong* (methods wording; Rec 10's grade says "high") (further research unlikely to change confidence in the estimate) · *moderate* (further research likely to have an important impact) · *low* (further research very likely to change the estimate) · *very low* (estimate very uncertain).
 - Strength and evidence are stated in the document's own order per statement (e.g. "Recommendation strong, evidence moderate" vs "Strong recommendation, low evidence") — reproduced as published below.
 
 ## Key Findings / Claims — Recommendations
@@ -122,10 +123,10 @@ Proposed grading system for the endoscopic features of EoE (adopted by the guide
 | Budesonide (aqueous, as oral viscous budesonide) | Children | 1 mg/day |
 | | Adults | 2 mg/day, typically in a divided dose |
 
-- Fluticasone: multi-dose inhaler; patient puffs the medication into the mouth during a breath hold, then swallows it, to minimize pulmonary deposition. No spacer, not inhaled.
+- Fluticasone: multi-dose inhaler; patient puffs the medication into the mouth during a breath hold, then swallows it, to minimize pulmonary deposition (swallowed rather than inhaled). After dosing, no eating or drinking for 30–60 minutes.
 - Specific doses in children are determined by age, height, or weight.
 - Oral viscous budesonide: aqueous budesonide 1 mg/2 mL mixed with 5 g of sucralose.
-- Initial duration 8 weeks (Recommendation 10). After dosing, no eating or drinking for 30–60 minutes.
+- Initial duration 8 weeks (Recommendation 10).
 
 *These are the 2013 doses. Current dosing, including the US Food and Drug Administration (FDA)-approved budesonide oral suspension and orodispersible tablet, is on [[eoe-therapies]].*
 

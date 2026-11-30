@@ -1,32 +1,35 @@
 ---
 title: "Nutrition in Liver Disease"
 category: disease-script
-tags: [liver, cirrhosis, malnutrition, sarcopenia, hepatic-encephalopathy, bcaa, vitamin-e, mash, masld, ald, coffee, nutrition]
+tags: [liver, cirrhosis, malnutrition, sarcopenia, frailty, hepatic-encephalopathy, bcaa, vitamin-e, mash, masld, ald, coffee, nutrition]
 created: 2026-05-07
-updated: 2026-11-25
-sources: [baveno-viii-2026-portal-hypertension, acg-2026-preventive-care-cirrhosis, acg-2025-liver-nutrition, aasld-2021-malnutrition-cirrhosis, borhofen-2016-rfh-npt-cirrhosis, acg-2024-ald, aasld-2020-ald, ishen-2013-nutrition-hepatic-encephalopathy, aspen-sccm-2016-critical-care-nutrition]
+updated: 2026-11-30
+sources: [acg-2026-preventive-care-cirrhosis, acg-2025-liver-nutrition, aasld-2021-malnutrition-cirrhosis, acg-2024-ald, aasld-2020-ald, ishen-2013-nutrition-hepatic-encephalopathy, borhofen-2016-rfh-npt-cirrhosis, aspen-sccm-2016-critical-care-nutrition]
 ---
 
-Malnutrition (most commonly sarcopenia) is a common complication of liver disease, severity-dependent, and independently associated with higher mortality, waitlist mortality, post-transplant mortality, length of stay, and infections. Malnutrition is underrecognized because weight loss is masked by fluid retention ([[ascites]], edema), and [[obesity]] does not exclude sarcopenic obesity.
+Malnutrition — deficiency, excess or imbalance of nutrients — is common in liver disease, worsens with disease severity, and most often presents as sarcopenia and/or frailty. It is linked to higher mortality (in-hospital, waitlist, post-transplant), length of stay, complications and infections ([[acg-2025-liver-nutrition]]). Weight loss is masked by fluid retention ([[ascites]], edema), and [[obesity]] does not exclude muscle loss.
 
 ## Contents
 - [[#Assessment]]
-  - [[#Who to Assess]]
+  - [[#Establishing the Diagnosis]]
   - [[#Screening for Malnutrition Risk]]
-  - [[#Diagnostic Methods]]
-  - [[#Definitions]]
-  - [[#Severity Assessment — Validated Cut-Points]]
+  - [[#Severity Assessment]]
 - [[#Differential Diagnosis]]
 - [[#Diagnostics]]
-  - [[#Labs]]
-  - [[#Imaging]]
+  - [[#Frailty and Muscle-Mass Tools]]
+  - [[#Labs and Contributing Factors]]
 - [[#Therapeutics]]
   - [[#Energy and Protein Targets]]
-  - [[#Core Nutritional Principles (Stable Outpatient Cirrhosis)]]
-  - [[#Nutritional Supplementation]]
-  - [[#Disease-Specific Nutritional Recommendations]]
-  - [[#Micronutrient Supplementation]]
-  - [[#Monitoring]]
+  - [[#Meal Pattern and Diet]]
+  - [[#Exercise]]
+  - [[#Hospitalized Patients]]
+  - [[#Alcohol-Associated Hepatitis]]
+  - [[#Hepatic Encephalopathy]]
+  - [[#MASH Without Cirrhosis]]
+  - [[#Sodium and Fluid]]
+  - [[#Micronutrients]]
+  - [[#Testosterone]]
+  - [[#Prevention Levels and Transplant]]
 - [[#See Also]]
 - [[#Sources]]
 
@@ -34,25 +37,50 @@ Malnutrition (most commonly sarcopenia) is a common complication of liver diseas
 
 ## Assessment
 
-### Who to Assess
+### Establishing the Diagnosis
 
-- **All patients with [[cirrhosis]]** — assess for frailty and/or sarcopenia at diagnosis and periodically
-- **Hospitalized cirrhosis** — assess and address nutritional status early
-- **[[alcohol-associated-liver-disease|Alcohol-associated hepatitis]] (AAH)** — detailed dietary assessment essential
+| Term | Definition |
+|---|---|
+| Malnutrition | Nutrient deficiency **or** excess with measurable harm to body form, function or outcome — underweight to obese |
+| Frailty | Impaired muscle **contractile function** |
+| Sarcopenia | Loss of muscle **mass**; the most frequent phenotype of malnutrition ([[acg-2025-liver-nutrition]]) |
+| Sarcopenic obesity | Low sex-adjusted skeletal muscle index (SMI) **and** body mass index (BMI) **≥25 kg/m²**; independent mortality risk in [[cirrhosis]] |
+| Cachexia | Muscle **and** fat loss with inflammation ([[acg-2025-liver-nutrition]]) |
+
+*Definitions: [[aasld-2021-malnutrition-cirrhosis]] unless noted.*
+
+**Who and when** ([[aasld-2021-malnutrition-cirrhosis]] Statements 1, 1a, 6, 10):
+
+- **All cirrhosis:** standardized frailty and/or sarcopenia tool at baseline and longitudinally; no tool preferred. Muscle-mass testing when frailty testing is impractical (acute severe illness, very young children).
+- **Reassess with the same tool:** compensated — at least annually · decompensated or under active management — as often as every **8–12 weeks** (Statement 10; Statement 1a says 3–6 months).
+- **Hospitalized:** see [[#Hospitalized Patients]].
+- **[[alcohol-associated-liver-disease|Alcohol-associated liver disease (ALD)]]:** dietary assessment ([[acg-2025-liver-nutrition]] Key Concept 12).
+
+```mermaid
+flowchart TD
+    A(["All patients with cirrhosis"]) --> B["Screen for malnutrition<br/>and assess for frailty and/or sarcopenia<br/>(Diagnostic Toolbox)"]
+    B -- "Both normal" --> C(["Educate patients and caregivers about the association<br/>between malnutrition/frailty/sarcopenia and outcomes"])
+    B -- "Either is abnormal" --> D["Identify contributing factors<br/>(Diagnostic Toolbox)"]
+    D --> E(["Management strategies<br/>(Management Toolbox)"])
+    C --> F["Reassess for malnutrition, frailty, and/or sarcopenia<br/>(Diagnostic Toolbox)"]
+    E --> F
+    class A start
+    class B,D,F test
+    class C,E act
+```
+*Screening, assessment and management of malnutrition, frailty and sarcopenia in cirrhosis*
+*Source: redrawn from Figure 3 of the AASLD 2021 guidance*
+*[[aasld-2021-malnutrition-cirrhosis|AASLD 2021 Malnutrition, Frailty, and Sarcopenia Guidance]]*
+
+- Toolboxes: [[#Diagnostics]] and [[#Therapeutics]].
 
 ### Screening for Malnutrition Risk
 
-**Royal Free Hospital Nutrition Prioritizing Tool (RFH-NPT)** — the screening tool **most consistently associated with a diagnosis of malnutrition** in cirrhosis across the evaluated tools ([[aasld-2021-malnutrition-cirrhosis]]). Classifies into **low / moderate / high** nutritional risk on three inputs:
+**Royal Free Hospital Nutritional Prioritizing Tool (RFH-NPT)** — the screen most consistently associated with a diagnosis of malnutrition in cirrhosis ([[aasld-2021-malnutrition-cirrhosis]]). Under 3 min; usable by non-specialist staff ([[ishen-2013-nutrition-hepatic-encephalopathy]] Figure 2).
 
-1. Presence of acute hepatitis **or** need for enteral nutritional support
-2. Low body mass index (BMI), unexplained weight loss, **or** maintenance of volitional nutritional intake
-3. Whether fluid overload interferes with the ability to eat
+**Step 1 — acute alcoholic hepatitis, or tube fed?** No = 0 → Step 2. **Yes = 6 → high risk**; stop.
 
-**Scored in three steps** ([[ishen-2013-nutrition-hepatic-encephalopathy]] Figure 2). Takes <3 min; usable by non-specialist staff.
-
-**Step 1 — acute alcoholic hepatitis, or being tube fed?** No = 0, go to Step 2. **Yes = 6 points → high risk outright**; stop scoring.
-
-**Step 2 — fluid overload (peripheral oedema/ascites)?** No = 0 → score the left column. Yes = 1 → score the right column.
+**Step 2 — fluid overload (peripheral edema/ascites)?** No = 0 → left column. Yes = 1 → right column.
 
 | No fluid overload | Pts | | Fluid overload present | Pts |
 |---|---|---|---|---|
@@ -74,90 +102,66 @@ Malnutrition (most commonly sarcopenia) is a common complication of liver diseas
 | **2–7** | High | **Discuss referral with dietitian** · monitor food charts · encourage eating, offer snacks · rescreen weekly |
 
 > [!pitfall] Step 1 overrides the arithmetic
-> **Acute alcoholic hepatitis or tube feeding scores 6 and is high risk on its own** — do not score the BMI/weight-loss/intake items and arrive at a lower band ([[ishen-2013-nutrition-hepatic-encephalopathy]]).
+> **Acute alcoholic hepatitis or tube feeding scores 6 and is high risk on its own** — do not score the other items and land in a lower band ([[ishen-2013-nutrition-hepatic-encephalopathy]]).
 
-- **High risk** → worse outcomes: reduced survival, worsened liver function, reduced quality of life. **Improvement in the RFH-NPT is associated with improved survival** — so it is a repeatable measure, not a one-off. It is an **independent predictor of clinical deterioration and transplant-free survival** on multivariate analysis, and correlates with **Child score and MELD** ([[borhofen-2016-rfh-npt-cirrhosis]]). ⚠ Association only — no study has stratified treatment by the score.
-- **Royal Free Hospital Global Assessment (RFH-GA)** is the reference instrument the RFH-NPT was validated against: BMI (from estimated dry weight) + **mid-arm muscle circumference (MAMC)** + dietary intake → *adequately nourished · moderately malnourished (or suspected) · severely malnourished*, with a **subjective override that may shift the result by one category only**. It needs skilled staff and up to an hour, which is why the NPT exists ([[ishen-2013-nutrition-hepatic-encephalopathy]]).
-- **Comparator — Nutritional Risk Screening (NRS):** max **3 points** for dietary intake, weight loss, BMI and disease severity, **+1 for age >70 y**; **0 = no risk · 1–2 = low · 3–7 = medium-to-high**. ⚠ **Not validated specifically in cirrhosis** ([[borhofen-2016-rfh-npt-cirrhosis]]).
-- Also recommended as a screen: the two-item **Hunger Vital Sign** for food insecurity (abnormal if either item is true).
+- High risk → worse survival, liver function and quality of life; **improvement in the score is associated with improved survival** ([[aasld-2021-malnutrition-cirrhosis]]). Independent predictor of deterioration and transplant-free survival in a small observational cohort ([[borhofen-2016-rfh-npt-cirrhosis]]).
+- General-inpatient screening tools: [[nutrition-in-hospitalized-patients]].
 
-### Diagnostic Methods
+### Severity Assessment
 
-| Method | Notes |
-|---|---|
-| Anthropometry (BMI, weight, mid-arm circumference) | Easily measured; confounded by edema, ascites, bone density |
-| Waist circumference | Correlates better with metabolic disease risk than BMI; invalid with ascites |
-| Grip strength (handgrip dynamometry) | Inexpensive; surrogate for muscle function; predicts outcomes |
-| Liver Frailty Index (LFI) | Cirrhosis-specific, ~3 min, ambulatory **and** inpatient. Composite of grip strength + timed chair stands + balance testing; changes in LFI track outcomes. Cut-points below. [[aasld-2021-malnutrition-cirrhosis]] |
-| 6-minute walk test, sit-to-stand test | Contractile function; predicts outcomes |
-| Bioelectrical impedance | Improving; validates well against gold-standard body potassium |
-| Computed tomography (CT) at L3 level | **Most consistent and reproducible** method to quantify muscle mass in cirrhosis; skeletal muscle index (SMI) cut-points below. **Do not order CT solely for muscle mass** (radiation) — quantify when an abdominal CT is obtained for clinical care, or when contractile-function testing is impractical (acutely ill, very young). Magnetic resonance imaging (MRI) theoretically equivalent but **not validated** in cirrhosis. No bedside tool has sufficient data to substitute. [[aasld-2021-malnutrition-cirrhosis]] |
-| Subjective global assessment (SGA) | Requires training; "truly subjective" per [[acg-2025-liver-nutrition]]. Classes not defined here — see note below |
-| Serum albumin/prealbumin | Unreliable as nutritional markers (synthesized by liver) |
-
-> **SGA classes are not defined on this page.** [[acg-2025-liver-nutrition]] and [[aasld-2021-malnutrition-cirrhosis]] both use SGA without printing its **A / B / C classes or its history-and-physical domains**. [[hepatic-cysts]] conditions **Model for End-Stage Liver Disease (MELD)-exception eligibility** on an SGA-C score (alongside **Global Leadership Initiative on Malnutrition (GLIM)**, **American Society for Parenteral and Enteral Nutrition (ASPEN)**, and **Nutrition Focused Physical Examination (NFPE)** criteria, likewise not defined here); use the primary SGA instrument (Detsky) and the GLIM/ASPEN consensus criteria to assign the class.
->
-> **Nutritional Risk Screening 2002 (NRS-2002)** is not used by either liver-specific source; its full scoring table lives on [[nutrition-in-hospitalized-patients]] ([[acg-2016-nutrition-hospitalized]] Table 5) — link there rather than restating it.
-
-**Baveno VIII adds further standardised tools** to the ones above, grouped by what they measure ([[baveno-viii-2026-portal-hypertension]] Supplementary Table S1, cited by statement 4.16):
-
-- **Performance-based:** Fried Frailty phenotype · Short Physical Performance Battery · gait speed — alongside the Liver Frailty Index, handgrip strength and the 6-minute walk test already listed.
-- **Imaging-based:** CT-derived transversal psoas muscle thickness index (TPMT-Index) at L3 · MRI-derived muscle measures — alongside the CT-derived SMI at L3.
-- **Body composition / bedside:** dual-energy X-ray absorptiometry (DEXA) · bioelectrical impedance analysis · ultrasound-based muscle assessment · anthropometric measures.
-
-> [!pearl] Two tools carry the evidence
-> Of everything above, **most supporting evidence exists for the Liver Frailty Index (frailty) and the CT-derived skeletal muscle index at L3 (sarcopenia)** — Baveno VIII names these two as the validated tools ([[baveno-viii-2026-portal-hypertension]]).
-
-### Definitions
-
-- **Sarcopenia:** loss of skeletal muscle mass ± contractile strength; most consequential phenotype of malnutrition in liver disease
-- **Sarcopenic obesity:** muscle loss + excess fat; adverse outcomes from both components
-- **Cachexia:** malnutrition + inflammation; combination of muscle + fat loss
-
-### Severity Assessment — Validated Cut-Points
-
-*The tools above only support a decision once they are graded. All cut-points from [[aasld-2021-malnutrition-cirrhosis]].*
-
-| Metric | Bands | What it predicts |
+| Tool | Bands | What it means |
 |---|---|---|
-| **Liver Frailty Index** | **Robust <3.2** · **Prefrail 3.2–4.3** · **Frail ≥4.4** | Frailty severity; one of only two tools (with Karnofsky Performance Status [KPS]) whose *longitudinal* change has been tied to outcomes in cirrhosis. Each **0.1-unit** change in LFI is an increment of risk |
-| **CT skeletal muscle index (L3)** | Sarcopenic if **<39 cm²/m² in women**, **<50 cm²/m² in men** | **Waitlist mortality.** Derived in ~400 North American liver transplantation (LT) candidates, validated in a separate all-White cohort — ⚠ derivation cohort predominantly non-Hispanic and Hispanic White; validation in more diverse cohorts still needed |
-| **KPS** | **High 80–100** · **Moderate 50–70** · **Low 10–40** | Performance status; longitudinally validated in cirrhosis |
+| **Liver Frailty Index (LFI)** | Robust **<3.2** · Prefrail **3.2–4.3** · Frail **≥4.4** | Each **0.1-unit** rise over 3 months → waitlist-mortality hazard ratio 2.04 (1,093 transplant candidates), independent of baseline frailty and Model for End-Stage Liver Disease-Sodium (MELD-Na) |
+| **Karnofsky Performance Status (KPS)** | High **80–100** · Moderate **50–70** · Low **10–40** | With LFI, the only tools also studied longitudinally against outcomes |
+| **Computed tomography (CT) SMI at L3** | Sarcopenic if **<39 cm²/m² (women)** · **<50 cm²/m² (men)** | Predicts waitlist mortality; derived in a mostly White transplant-listed cohort — validation in diverse cohorts needed |
 
-- Pooled CT-defined sarcopenia (across heterogeneous cut-points, 2000–2015): waitlist mortality **hazard ratio (HR) 1.72** (95% confidence interval [CI] 0.99–3.00), post-transplant mortality **HR 1.84** (1.11–3.05).
-- ⚠ **The guidance stops short of recommending a specific threshold for intervention** — it grades severity but does not name an LFI or SMI value at which a given therapy is triggered.
+*All bands: [[aasld-2021-malnutrition-cirrhosis]].*
 
 ---
 
 ## Differential Diagnosis
 
-*No diagnostic schema covers malnutrition — this is a contributor list, not a list of competing diagnoses, and the assessment tools above are the workup. For the liver disease driving it, see [[cirrhosis]] and [[abnormal-liver-chemistries]].*
+*Workup of the underlying liver disease: see [[abnormal-liver-chemistries]].*
 
-Malnutrition in liver disease is multifactorial:
+Causes of malnutrition in liver disease — often several at once ([[acg-2025-liver-nutrition]] Table 5):
 
-- Poor food availability/quality; anorexia; altered taste/smell
+- Poor food availability or quality; anorexia; altered taste/smell
 - [[nausea-and-vomiting|Nausea, vomiting]], [[gastroparesis|delayed gastric emptying]]
-- [[chronic-diarrhea|Diarrhea]]/malabsorption/[[small-intestinal-bacterial-overgrowth|bacterial overgrowth]]
-- Unpalatable sodium-restricted or protein-restricted diets
-- Hormonal (decreased testosterone) and cytokine (tumor necrosis factor [TNF]) effects
-- Complications of liver disease: [[ascites]], [[hepatic-encephalopathy|hepatic encephalopathy (HE)]] impairing dietary intake
-- Fasting for procedures; interruption of [[nutrition-in-hospitalized-patients|feeding in hospital]]
-- Alcohol calories ("empty calories") replacing protein-rich food in alcohol use disorder (AUD)
+- [[chronic-diarrhea|Diarrhea]], malabsorption, [[small-intestinal-bacterial-overgrowth|bacterial overgrowth]], dysbiosis
+- Unpalatable diets (low sodium, low protein)
+- Hormone (low testosterone) and cytokine (tumor necrosis factor) effects
+- Liver-disease complications — [[hepatic-encephalopathy|hepatic encephalopathy (HE)]], [[ascites]]
+- Fasting for procedures; interrupted feeding
+- Alcohol use: alcohol can supply ~50% of calories as "empty calories", while protein intake falls as liver disease progresses
 
 ---
 
 ## Diagnostics
 
-### Labs
+### Frailty and Muscle-Mass Tools
 
-- Complete blood count (CBC), comprehensive metabolic panel (CMP) (albumin reflects synthetic function, not nutritional status)
-- Zinc level (hypozincemia common in cirrhosis)
-- Vitamin D level
-- Consider: ammonia (in HE management context)
+| Tool | Strengths | Limits |
+|---|---|---|
+| **LFI** — grip strength + timed chair stands + balance | Cirrhosis-specific; ~3 min; ambulatory **and** inpatient; changes track outcomes | Needs dynamometer, stopwatch, chair |
+| **KPS**, Clinical Frailty Scale, activities of daily living | <1–3 min, no equipment, inpatient or outpatient | Subjective |
+| **Handgrip strength** | Inexpensive; measures contractile function; predicts outcomes | Less predictive in women ([[ishen-2013-nutrition-hepatic-encephalopathy]]) |
+| **6-minute walk, gait speed** | Contractile function; predict outcomes | 6-minute walk is time-consuming |
+| **CT SMI at L3** | **Recommended** — most consistent, reproducible muscle-mass measure (Statement 4) | **No CT solely for muscle mass** (radiation) — measure on a CT done for care, or when contractile testing is impractical (5) |
+| **Magnetic resonance imaging (MRI)** | Theoretically equals CT | Not validated in cirrhosis (4b) |
+| **Bioelectrical impedance** | Easy; correlates with total body potassium, incl. ascites ([[acg-2025-liver-nutrition]]) | Lean-mass estimate affected by fluid; limited availability |
+| **Anthropometry** (BMI, arm and waist circumference, skinfolds) | Cheap | Confounded by edema, ascites; waist circumference beats BMI for metabolic risk but is invalid with ascites (ACG 2025 Key Concept 2) |
+| **Subjective global assessment** | Inexpensive | Subjective, needs training ([[acg-2025-liver-nutrition]]); underestimates malnutrition ([[ishen-2013-nutrition-hepatic-encephalopathy]]) |
+| **Albumin, prealbumin** | — | Made by the liver — not nutritional markers |
 
-### Imaging
+*Statements: [[aasld-2021-malnutrition-cirrhosis]]. No bedside muscle-mass tool has enough data (4a).*
 
-- CT scan at L3: extract skeletal muscle and fat mass index (if available)
+- Exam: muscle wasting (temples, clavicle, shoulder, scapula/ribs, quadriceps, thumb–forefinger interosseous), walking aid, unable to rise from a chair unaided ([[aasld-2021-malnutrition-cirrhosis]] Figure 4).
+
+### Labs and Contributing Factors
+
+- **Micronutrient levels** at least annually — see [[#Micronutrients]]; testosterone in men — see [[#Testosterone]].
+- **Zinc:** serum **<60 µg/dL = deficiency**, **60–80 µg/dL = marginal** (Japanese Society of Clinical Nutrition criteria, cited by [[acg-2025-liver-nutrition]]).
+- **Food insecurity — Hunger Vital Sign** (past 12 months; abnormal if either is true): worried food would run out before money to buy more · food bought didn't last and no money for more ([[aasld-2021-malnutrition-cirrhosis]] Figure 4).
 
 ---
 
@@ -165,105 +169,166 @@ Malnutrition in liver disease is multifactorial:
 
 ### Energy and Protein Targets
 
-| Target | Value |
-|---|---|
-| **Calories** | **≥35 kcal/kg/day** (non-obese cirrhosis) [[aasld-2021-malnutrition-cirrhosis]] · **30–35 kcal/kg/day** [[acg-2026-preventive-care-cirrhosis]] |
-| **Protein** | **1.2–1.5 g/kg/day** — do **NOT** protein-restrict, even with [[hepatic-encephalopathy\|HE]] [[aasld-2021-malnutrition-cirrhosis]]. [[acg-2026-preventive-care-cirrhosis\|ACG 2026]] specifies **1.2–1.5 g/kg *ideal body weight*/day** |
-| **Calories with obesity** | **25–35 kcal/kg/day** if body mass index (BMI) **30–40 kg/m²**; **20–25 kcal/kg/day** if BMI **≥40 kg/m²** [[acg-2026-preventive-care-cirrhosis]] |
-
-- Critically ill / [[acute-on-chronic-liver-failure|acute-on-chronic liver failure (ACLF)]] inpatients use different (weight-based, ideal body weight [IBW]) targets — initial 12–25 kcal/kg IBW/day, protein 1.2–2.0 g/kg IBW/day; see [[acute-on-chronic-liver-failure]]. The older Society of Critical Care Medicine (SCCM)/ASPEN 2016 guideline instead uses dry or usual weight in intensive care unit (ICU) patients with cirrhosis or hepatic failure (K1, expert consensus) [[aspen-sccm-2016-critical-care-nutrition]].
-- **Deliver the targets through a dietician** — ACG 2026 Rec 15 (*conditional, low*) recommends dietician-guided interventions rather than a number handed to the patient; the trials that improved frailty and hospitalization used dietician-supported intensive therapy.
-
-> [!pearl] Nutrition works when it is paired with exercise
-> Protein or branched-chain amino acid (BCAA) supplementation **alone** did not significantly improve muscle mass in meta-analysis (standardized mean difference 0.69 and 0.33, both non-significant). Combined with exercise the effect is large and consistent (exercise + protein 2.12, exercise + BCAA 1.55, exercise + protein + BCAA 1.55). Prescribe both or expect neither to work ([[acg-2026-preventive-care-cirrhosis]]).
-
-- **Structured aerobic *and* resistance exercise** in ambulatory cirrhosis improves muscle mass, physical function and falls (ACG 2026 Rec 16, *conditional, low*); programs run **8–14 weeks**, center- or home-based, with serious adverse events no higher than control (6%–12%). Nonambulatory patients: aquatic, chair-based or recumbent exercise, or cardiopulmonary/physical rehabilitation. **Dedicated trial data in nonambulatory and advanced decompensated patients are limited** — most trials enrolled Child A, few included Child C.
-
-### Core Nutritional Principles (Stable Outpatient Cirrhosis)
-
-- **Small frequent meals** — avoid prolonged fasting (depleted glycogen → starvation within hours). **Do not fast longer than 3–6 hours during the daytime** ([[ishen-2013-nutrition-hepatic-encephalopathy]])
-- **Late evening snack (7–10 PM):** counsel all cirrhotics — improves BMI, lean muscle mass, reduces risk of ascites and HE (Strong/Moderate) [[acg-2025-liver-nutrition]]. Content: **≥50 g complex carbohydrate** (ISHEN 1A; the optimal formulation is not determinable from published data)
-- **Fiber 25–45 g/day** (ISHEN 2B) — especially in overweight patients; ⚠ care not to induce diarrhea in patients already on [[lactulose]]
-- **Coffee ≥2 cups/day** — reduces hepatic fibrosis progression and [[hepatocellular-carcinoma|hepatocellular carcinoma (HCC)]] development risk (Conditional/Low)
-- **Low-fructose diet** — all stages of chronic liver disease (CLD); high fructose drives hepatic de novo lipogenesis, insulin resistance, [[nafld-masld|metabolic dysfunction-associated steatotic liver disease (MASLD)]]/fibrosis
-
-### Nutritional Supplementation
-
-| Setting | Recommendation | Strength |
+| Target | [[acg-2026-preventive-care-cirrhosis\|ACG 2026]] (newest) | [[aasld-2021-malnutrition-cirrhosis\|AASLD 2021]] |
 |---|---|---|
-| Hospitalized cirrhosis with poor oral intake | Early oral/enteral nutrition supplementation | Conditional/Low |
-| Cirrhosis or AAH | Nutritional supplementation therapy | Conditional/Very low |
-| Preferred route | [[enteral-access\|Enteral]] (over parenteral) | — |
+| Energy, nonobese | **30–35 kcal/kg/day** | **≥35 kcal/kg/day** (ideal body weight [IBW]) |
+| Energy, BMI **30–40 kg/m²** | 25–35 kcal/kg/day | 25–35 kcal/kg/day (nonhospitalized, clinically stable) |
+| Energy, BMI **≥40 kg/m²** | 20–25 kcal/kg/day | 20–25 kcal/kg/day (nonhospitalized, clinically stable) |
+| Protein | **1.2–1.5 g/kg IBW/day** | **1.2–1.5 g/kg IBW/day** (Statement 21) · critically ill **1.2–2.0 g/kg IBW/day** (21a, 33) |
 
-### Disease-Specific Nutritional Recommendations
+- Nonobese energy differs; ACG 2026 is newer. The older International Society for Hepatic Encephalopathy and Nitrogen Metabolism (ISHEN) 2013 consensus gives 35–40 kcal/kg IBW ([[ishen-2013-nutrition-hepatic-encephalopathy]]).
+- **Dietician-guided**, with protein and calorie targets (ACG 2026 Rec 15, *conditional, low*); indirect calorimetry when possible (AASLD Statement 20a).
+- **Dry weight with fluid retention:** post-paracentesis weight, or subtract **5% / 10% / 15%** (mild / moderate / severe), **+5%** for bilateral pedal edema to the knees ([[aasld-2021-malnutrition-cirrhosis]]).
+- **Intensive care unit (ICU):** the Society of Critical Care Medicine/American Society for Parenteral and Enteral Nutrition (SCCM/ASPEN) 2016 guideline uses dry or usual weight, not IBW (K1, expert consensus) ([[aspen-sccm-2016-critical-care-nutrition]]). [[acute-on-chronic-liver-failure|Acute-on-chronic liver failure]]: see that page.
+- **Weight loss with obesity:** multidisciplinary supervision · caution if decompensated · keep protein target **and** activity (AASLD Statement 28). Compensated: **5%–10%** loss is associated with less progression and portal hypertension.
 
-**Metabolic dysfunction-associated steatohepatitis (MASH) without cirrhosis:**
+### Meal Pattern and Diet
 
-- Natural vitamin E 800 IU/day (Conditional/Low) — reduces hepatic inflammation; not studied in MASH with cirrhosis
-- Lifestyle modification (diet + exercise): decreases adverse clinical outcomes; encourage **independent of MASH disease severity** (Key Concept 15). ⚠ Data that lifestyle modification **reverses hepatic fibrosis** are **limited** (Key Concept 16) — set expectations accordingly
-- Dysbiosis is associated with development/progression of many forms of liver disease (Key Concept 6)
+- **Fasting:** ≤**3–4 h** between intakes while awake (AASLD Statement 24; older ISHEN allowed 3–6 h) — cirrhosis enters starvation within hours ([[acg-2025-liver-nutrition]]).
+- **Late-evening snack, 7–10 PM** — counsel **all** cirrhosis: improves BMI and lean muscle, lowers ascites and HE risk ([[acg-2025-liver-nutrition]] Rec 9, *strong, moderate*); and/or early breakfast (AASLD Statement 25). Content **≥50 g complex carbohydrate** (ISHEN); studied snacks 149–710 kcal.
+- **Protein:** diverse sources, incl. vegetable and dairy (AASLD Statement 21b).
+- **Fiber 25–45 g/day** (ISHEN, *2B*) — avoid diarrhea on [[lactulose]].
+- **Coffee, preferably ≥2 cups/day** in chronic liver disease — lowers risk of fibrosis progression and [[hepatocellular-carcinoma|hepatocellular carcinoma (HCC)]] (ACG 2025 Rec 4, *conditional, low*).
+- **Low-fructose diet** at every stage of chronic liver disease (ACG 2025 Key Concept 5).
 
-**[[alcohol-associated-hepatitis|Alcohol-associated hepatitis (AH)]]** — the one setting with its own caloric target and escalation rule ([[acg-2024-ald]]):
+### Exercise
+
+- **Combined aerobic + resistance**, tailored to reassessment ([[aasld-2021-malnutrition-cirrhosis]] Statements 36–37); optimize ascites, variceal prophylaxis and HE **first**.
+- **Ambulatory:** structured aerobic and resistance exercise ([[acg-2026-preventive-care-cirrhosis]] Rec 16, *conditional, low*) — **8–14 weeks**, center- or home-based; serious adverse events no different from control (6%–12%).
+- **Nonambulatory:** aquatic, chair-based or recumbent exercise, or rehabilitation; little trial data (most trials Child A).
+
+| Frequency, intensity, time, type (FITT) | Prescription ([[aasld-2021-malnutrition-cirrhosis]] Figure 4) |
+|---|---|
+| Frequency | Aerobic 4–7 days/week · resistance 2–3 days/week |
+| Intensity | Talk test (short of breath, can still speak a full sentence) · resistance 3 sets of 10–15 repetitions |
+| Time | Start slow and build up · aerobic 150 min/week |
+| Type | Aerobic, resistance, flexibility, balance |
+| Who | Certified exercise physiologist or physical therapist |
+
+> [!pearl] Prescribe nutrition and exercise together
+> Protein or branched-chain amino acid (BCAA) supplements **alone** did not significantly raise muscle mass; combined with exercise the gain was large ([[acg-2026-preventive-care-cirrhosis]]).
+
+```mermaid
+xychart-beta
+    title "Muscle mass gain by intervention in cirrhosis"
+    x-axis ["Protein alone", "BCAA alone", "Exercise + protein", "Exercise + BCAA", "Exercise + protein + BCAA"]
+    y-axis "Standardized mean difference" 0 --> 2.5
+    bar [0.69, 0.33, 1.55, 1.55, 2.12]
+```
+*Effect on muscle mass of supplements with and without exercise (supplement-alone values not significant)*
+*Source: data from the meta-analysis in patients with cirrhosis cited in ACG 2026 Preventive Care (reference 118)*
+*[[acg-2026-preventive-care-cirrhosis|ACG 2026 Preventive Care for Patients With Cirrhosis]]*
+*BCAA = branched-chain amino acids*
+
+### Hospitalized Patients
+
+| Step | Rule ([[aasld-2021-malnutrition-cirrhosis]] Statements 29–34 unless noted) |
+|---|---|
+| Admission | Registered dietician consult within **24 h**; else RFH-NPT (29) |
+| Fasting | Minimize nil per os (NPO): pre-bedtime snack, early snack before a late procedure, advance diet fast (30) |
+| First line | **Oral nutritional supplements (ONS)** (31); early oral or enteral supplementation ([[acg-2025-liver-nutrition]] Rec 1, *conditional, low*) |
+| Still short | **Enteral nutrition (EN)** (32) — within **48–72 h** of admission; ICU and unable to eat → within **24–48 h**. Guard against aspiration, hyperglycemia (32a) |
+| Varices | **Not an absolute contraindication** to a feeding tube; watch for rebleeding after recent banding (32b) |
+| Parenteral nutrition (PN) | Only if EN not tolerated or not possible **and** oral intake inadequate (32c, 34) |
+
+- Supplementation in cirrhosis or alcohol-associated hepatitis (ACG 2025 Rec 2, *conditional, very low*); outpatients short orally may get EN (Statement 26).
+- ICU: EN preferred, standard formulas (SCCM/ASPEN K2–K3, expert consensus).
+
+> [!pitfall] No percutaneous gastrostomy with ascites
+> Percutaneous gastrostomy tubes **should not be placed** in cirrhosis with ascites (AASLD Statement 27). Place an enteric tube only after failed oral supplements — 15% of patients with varices bled within 48 h of placement in one series.
+
+### Alcohol-Associated Hepatitis
+
+[[alcohol-associated-hepatitis|Alcohol-associated hepatitis (AH)]] has its own caloric goal and escalation rule ([[acg-2024-ald]]):
 
 | Element | Rule |
 |---|---|
-| Goal | **35 kcal/kg/day** + **1.2–1.5 g/kg/day protein** (Key concept 24) |
-| Floor that mandates support | Intake **<21 kcal/kg/day** |
-| Escalation (Rec 16, *strong, moderate*) | Oral diet → add **oral nutritional supplements (ONS)** → **enteral nutrition** if still short. [[enteral-access\|Nasogastric (NG) tube]] if oral intake inadequate; **parenteral nutrition only if enteral feeding is contraindicated** (no short-term survival advantage) |
-| Micronutrients (Key concept 25) | **Thiamine, vitamin B12 and zinc** — commonly deficient, supplement them. **Thiamine intravenously before any glucose-containing fluid** (Wernicke prevention) |
-| Antioxidants | **Do not** give routine vitamin A/C/E, selenium or beta-carotene — no benefit on meta-analysis, worse outcomes in one comparison ([[aasld-2020-ald]]) |
+| Goal | **35 kcal/kg/day** + **1.2–1.5 g/kg/day protein** (Key Concept 24) — extrapolated from critical-illness studies, not AH trials |
+| Floor that mandates support | Intake **<21 kcal/kg/day** → nutritional support, preferably oral/enteral (Key Concept 24) |
+| Escalation (Rec 16, *strong, moderate*) | Malnourished or short on oral diet → add **ONS** → still short → **EN** |
+| PN | If unable to eat or EN contraindicated; no short-term survival advantage |
+| Varices | Feeding tube safe without active bleeding or recent banding |
+| Micronutrients (Key Concept 25) | **Thiamine, vitamin B12, zinc** — commonly deficient; supplement |
 
-- ⚠ **What changed:** [[aasld-2020-ald]] framed the target as simply *>21 kcal/kg/day*; ACG 2024 (newer, tier 1) makes **35 the goal** and **21 the floor** that triggers support. ACG's goal is extrapolated from critical-illness populations, not AH-specific trials.
-- **Feeding tubes are safe with esophageal varices** that are not actively bleeding and were not recently banded.
-- Why it matters: intake **<21.5 kcal/kg/day** carried higher infection rates and 6-month mortality (**62.9% vs 34.2%**, P <0.001); **85%** of AH patients are zinc-deficient, and zinc deficiency independently predicted 28-day mortality (odds ratio 10.6 per 1 µmol/L fall) ([[acg-2024-ald]]).
-- ⚠ **Intensive enteral nutrition does not substitute for corticosteroids** — in the STOPAH-era trial it added no survival benefit over conventional nutrition, with poor NG-tube tolerance.
+- Why: intake **<21.5 kcal/kg/day** → higher mortality (6-month **62.9% vs 34.2%** in one trial); **85%** are zinc-deficient, which predicted 28-day mortality ([[acg-2024-ald]]).
+- Older [[aasld-2020-ald]]: enteral goal **>21 kcal/kg**; more infections below 21.5 kcal/kg/day; therapeutic-dose zinc in moderate–severe AH.
+- **Intensive EN:** no survival benefit over conventional nutrition when both arms got corticosteroids; nasogastric tubes poorly tolerated ([[aasld-2020-ald]]).
+- **Antioxidants** (vitamins A, C, E, selenium, beta-carotene): no benefit ([[aasld-2020-ald]], [[acg-2024-ald]]); worse than corticosteroids in one comparison ([[aasld-2020-ald]]).
 
-**[[hepatic-encephalopathy|Hepatic Encephalopathy]]:**
+### Hepatic Encephalopathy
 
-- **Do NOT restrict dietary protein** in decompensated cirrhosis with HE (Conditional/Very low) — protein restriction worsens sarcopenia without improving HE. The only exception [[ishen-2013-nutrition-hepatic-encephalopathy]] allows is a **very short period during stabilization of GI bleeding**. Protein retention stays efficient **up to 2 g/kg/day without precipitating or exacerbating HE**, so a depleted patient losing weight can be pushed above the usual range
-- Diet enriched in vegetarian sources of protein in HE needing nutritional supplementation — better tolerated than animal protein (Conditional/Low). Target **30–40 g/day of vegetable protein**, usually achievable *provided the patient is not also salt-restricted* (which makes the diet unpalatable) (ISHEN 2B)
-- **Branched chain amino acids (BCAAs) + standard of care** ([[lactulose]] + [[rifaximin]]): augments efficacy; recommend when available (Strong/Moderate). ⚠ ISHEN 2013 is narrower — BCAA supplements only to **attain nitrogen intake in the occasional truly protein-intolerant patient** (2B), finding little evidence of a direct effect on HE; its Table 5 also lists them as an option when HE is poorly controlled. ACG 2025 is newer and is what this page recommends
-  - ⚠ SCCM/ASPEN 2016 (ICU) found no evidence of further benefit of BCAA formulations on coma grade in encephalopathy already treated with first-line luminal-acting antibiotics and lactulose, and suggests standard enteral formulas (K3, expert consensus) [[aspen-sccm-2016-critical-care-nutrition]]
-- **[[probiotics|Probiotics]]: no graded recommendation** for HE in ISHEN 2013 — utility unclear, benefits and harms still uncertain; its Table 5 lists probiotics and/or BCAA supplements as an option to consider where HE is incompletely or poorly controlled
+- **Do not restrict protein** in decompensated cirrhosis with HE ([[acg-2025-liver-nutrition]] Rec 6, *conditional, very low*; AASLD Statement 23) — restriction worsens sarcopenia without improving HE. ISHEN: only very briefly while stabilizing gastrointestinal bleeding; retention stays efficient **up to 2 g/kg/day** without precipitating HE.
+- **Vegetarian protein** when supplementation is needed — better tolerated than animal protein (ACG 2025 Rec 7, *conditional, low*); **30–40 g/day** vegetable protein is usually achievable unless also salt-restricted (ISHEN).
+- **BCAA (when available) + standard of care** ([[lactulose]] + [[rifaximin]]) (ACG 2025 Rec 8, *strong, moderate*). Older sources differ — AASLD 2021: not beyond meeting protein targets (21c); ISHEN: for protein intolerance (*2B*), or with probiotics when HE is poorly controlled (Table 5); SCCM/ASPEN: no added benefit in ICU encephalopathy already on lactulose and luminal antibiotics (K3).
+- **[[probiotics|Probiotics]]:** no graded ISHEN recommendation; Table 5 option when HE is poorly controlled.
+- **Wernicke vs HE:** nystagmus, ptosis or lateral-gaze palsy → Wernicke; give **parenteral thiamine** when suspected ([[ishen-2013-nutrition-hepatic-encephalopathy]]).
 
-**Fluid/electrolyte management:**
+### MASH Without Cirrhosis
 
-- Ascites/edema: free water restriction may be needed when serum **Na <126 mEq/L** ([[acg-2025-liver-nutrition]] Key Concept 17)
-  - ⚠ *Source inconsistency: the same guideline's body text states fluid restriction "when the serum sodium falls below **125 mEq/L** due to dilutional or isotonic hyponatremia." The Key Concept number (126) is what this page asserts; the 1 mEq/L discrepancy is the source's own.*
-- Sodium restriction: **insufficient evidence — no recommendation** for or against strict sodium-restricted diets in cirrhosis with ascites managed on diuretics ([[acg-2025-liver-nutrition]] Rec 5)
+- **Natural vitamin E 800 IU/day** in metabolic dysfunction-associated steatohepatitis (MASH) without cirrhosis ([[acg-2025-liver-nutrition]] Rec 3, *conditional, low*). Discuss long-term high-dose risks first (all-cause mortality, hemorrhagic stroke, prostate cancer signals).
+- Diet + exercise at any severity (Key Concept 15); fibrosis-reversal data limited (16). Detail: [[nafld-masld]].
 
-### Micronutrient Supplementation
+### Sodium and Fluid
 
-| Nutrient | Recommendation |
+- **Strict sodium restriction** with ascites on diuretics: **no recommendation** — insufficient evidence ([[acg-2025-liver-nutrition]] Rec 5).
+- Positive frailty/sarcopenia screen and targets unmet on a sodium-restricted diet → **consider liberalizing sodium** (AASLD Statement 20c). ISHEN: not below 60 mmol/day.
+- **Free-water restriction** with ascites/edema when sodium **<126 mEq/L** (ACG 2025 Key Concept 17; its text says <125 mEq/L).
+- **Correct hyponatremia slowly** (ISHEN, *1A*) — central pontine myelinolysis.
+
+### Micronutrients
+
+- Assess at least annually, replete, reassess (AASLD Statement 35); empiric oral multivitamin with any frailty or sarcopenia ([[aasld-2021-malnutrition-cirrhosis]]). ISHEN: 2-week multivitamin course if decompensated or at risk (*2A*); avoid long-term manganese-containing formulas (*2B*).
+- **Zinc:** consider with hypozincemia and/or deficiency signs — skin lesions, poor wound healing, anorexia, altered taste/smell (ACG 2025 Key Concept 14); **≤50 mg elemental/day with a meal** to limit nausea and copper deficiency. No neuropsychometric benefit in HE in the largest trial (ISHEN).
+- **Vitamin D:** evidence limited; supplement if low (ACG 2025 Key Concept 13).
+
+| Micronutrient | Repletion ([[aasld-2021-malnutrition-cirrhosis]] Table 4) |
 |---|---|
-| Zinc | Supplement if hypozincemia or signs/symptoms of zinc deficiency (poor wound healing, skin lesions) |
-| Vitamin D | Supplement if level low; bone-related and possible liver-related benefits |
-| Vitamin E | 800 IU/day in MASH without cirrhosis only |
-| Protein restriction | Do NOT restrict in cirrhosis or HE |
+| Vitamin A | 2,000–200,000 IU/day orally (PO) by syndrome and severity, 4–8 weeks · monitor levels (toxicity >120 µg/dL) |
+| Vitamin D | 50,000 IU/week D2 or D3 × 8 weeks, then 1,500–2,000 IU/day · target 25-OH vitamin D >30 ng/mL |
+| Vitamin E | α-tocopherol acetate 400–800 IU/day PO |
+| Vitamin K | Phytonadione 1–10 mg PO, subcutaneous or intravenous (IV) |
+| Thiamine (B1) | Asymptomatic 100 mg/day · suspected Wernicke **500 mg IV 3×/day days 1–2**, then **250 mg IV 3×/day days 3–5** |
+| Niacin (B3) | 300–1,000 mg/day PO |
+| Pyridoxine (B6) | 100 mg/day PO |
+| Folic acid (B9) | 1–5 mg/day PO |
+| Cobalamin (B12) | 1,000 µg intramuscular monthly **or** 1,000–2,000 µg PO/day |
+| Vitamin C | 500–1,000 mg/day PO |
+| Zinc | 30–50 mg elemental/day PO · high doses → copper deficiency |
+| Selenium | 50–100 µg/day PO |
+| Copper | 2–4 mg IV × 6 days, then 3–8 mg/day PO until normal |
 
-### Monitoring
+### Testosterone
 
-- Reassess frailty/sarcopenia every 3–6 months in cirrhosis (changes detectable at 3–6 months by CT)
-- Monitor for anorexia/malnutrition at each visit — interventions indicated with poor dietary intake
-- In alcohol-associated liver disease (ALD)/AAH: formal dietary assessment
-- Pre/post-[[liver-transplantation|liver transplant]]: structured sarcopenia assessment and rehabilitation programs
+- Men who may be candidates: check testosterone at baseline (AASLD Statement 38).
+- Replacement **may be considered** in select men with low testosterone to improve muscle mass (39). **Relative contraindications:** history of HCC, other malignancy, or thrombosis (39a).
+
+### Prevention Levels and Transplant
+
+| Level | Who | Action ([[aasld-2021-malnutrition-cirrhosis]] Statements 8–12) |
+|---|---|---|
+| Primary | **All** cirrhosis | Education, behavioral-skills support |
+| Secondary | Positive screen | Evaluate causes; personalized plan |
+| Tertiary | Progression despite secondary measures | **Refer at minimum to a registered dietician and an exercise physiologist/physical therapist**; consider center-based rehabilitation, intensive supplementation |
+
+- Monitor for anorexia and poor intake in all chronic liver disease ([[acg-2025-liver-nutrition]] Key Concept 7).
+- Treat drivers — hepatitis C, insulin resistance, obesity, alcohol use disorder, HE, ascites (Statements 13–14). [[tips|Transjugular intrahepatic portosystemic shunt (TIPS)]] for standard indications may indirectly improve muscle mass (15).
+- [[liver-transplantation|Liver transplantation]]: not a treatment for frailty or sarcopenia (16); they are **not an absolute contraindication** (17); no threshold yet set for transplant decisions.
 
 ---
 
 ## See Also
 
-[[hepatic-encephalopathy]], [[ascites]], [[probiotics]], [[lactulose]], [[nafld-masld]], [[alcohol-associated-liver-disease]], [[alcohol-associated-hepatitis]], [[hepatocellular-carcinoma]], [[rifaximin]], [[liver-transplantation]], [[acute-on-chronic-liver-failure]], [[nutrition-in-hospitalized-patients]], [[hepatic-cysts]], [[obesity]], [[gastroparesis]], [[small-intestinal-bacterial-overgrowth]], [[chronic-diarrhea]], [[nausea-and-vomiting]], [[enteral-access]], [[cirrhosis]], [[abnormal-liver-chemistries]]
+[[cirrhosis]], [[hepatic-encephalopathy]], [[ascites]], [[alcohol-associated-liver-disease]], [[alcohol-associated-hepatitis]], [[nafld-masld]], [[obesity]], [[nutrition-in-hospitalized-patients]], [[acute-on-chronic-liver-failure]], [[liver-transplantation]], [[tips]], [[lactulose]], [[rifaximin]], [[probiotics]], [[hepatocellular-carcinoma]], [[abnormal-liver-chemistries]], [[gastroparesis]], [[small-intestinal-bacterial-overgrowth]], [[chronic-diarrhea]], [[nausea-and-vomiting]]
 
 ---
 
 ## Sources
 
-1. [[acg-2025-liver-nutrition|ACG 2025: Malnutrition and Nutritional Recommendations in Liver Disease]]
-2. [[aasld-2021-malnutrition-cirrhosis|AASLD Practice Guidance: Malnutrition, Frailty, and Sarcopenia in Cirrhosis (2021)]]
-3. [[borhofen-2016-rfh-npt-cirrhosis|The Royal Free Hospital-Nutritional Prioritizing Tool Is an Independent Predictor of Deterioration of Liver Function and Survival in Cirrhosis (2016)]]
+1. [[acg-2026-preventive-care-cirrhosis|ACG Clinical Guideline: Preventive Care for Patients With Cirrhosis (2026)]]
+2. [[acg-2025-liver-nutrition|ACG 2025: Malnutrition and Nutritional Recommendations in Liver Disease]]
+3. [[aasld-2021-malnutrition-cirrhosis|AASLD Practice Guidance: Malnutrition, Frailty, and Sarcopenia in Cirrhosis (2021)]]
 4. [[acg-2024-ald|ACG Clinical Guideline: Alcohol-Associated Liver Disease (2024)]]
 5. [[aasld-2020-ald|AASLD 2019/2020 Practice Guidance: Diagnosis and Treatment of Alcohol-Associated Liver Diseases]]
-6. [[acg-2026-preventive-care-cirrhosis|ACG Clinical Guideline: Preventive Care for Patients With Cirrhosis (2026)]]
-7. [[ishen-2013-nutrition-hepatic-encephalopathy|The Nutritional Management of Hepatic Encephalopathy in Patients With Cirrhosis: ISHEN Consensus (2013)]]
-8. [[baveno-viii-2026-portal-hypertension|Baveno VIII: Advancing Consensus in Portal Hypertension (2026)]]
-9. [[aspen-sccm-2016-critical-care-nutrition|Guidelines for the Provision and Assessment of Nutrition Support Therapy in the Adult Critically Ill Patient: SCCM and ASPEN (2016)]]
+6. [[ishen-2013-nutrition-hepatic-encephalopathy|The Nutritional Management of Hepatic Encephalopathy in Patients With Cirrhosis: ISHEN Consensus (2013)]]
+7. [[borhofen-2016-rfh-npt-cirrhosis|The Royal Free Hospital-Nutritional Prioritizing Tool Is an Independent Predictor of Deterioration of Liver Function and Survival in Cirrhosis (2016)]]
+8. [[aspen-sccm-2016-critical-care-nutrition|Guidelines for the Provision and Assessment of Nutrition Support Therapy in the Adult Critically Ill Patient: SCCM and ASPEN (2016)]]

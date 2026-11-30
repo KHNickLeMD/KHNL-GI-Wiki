@@ -130,7 +130,7 @@ There is no ASGE recommendation here — the guidance is graded by neutrophil co
 | Bile duct obstruction, incomplete drainage | ERCP | **Recommended**, continue after | Moderate quality |
 | Solid lesion, upper GI / lower GI | EUS-FNA | Not recommended | High / Moderate (Table 3); Rec 5 grades both Moderate |
 | Mediastinal cyst | EUS-FNA | **Suggested** | Low quality |
-| Pancreatic/peripancreatic cyst | EUS-FNA | **Suggested** (Low quality) — but RCT ([[colan-hernandez-2020-eus-fna-panc-cyst-antibiotics\|2020]]) shows not needed | Low quality |
+| Pancreatic/peripancreatic cyst | EUS-FNA | **Suggested** (Low quality) — guideline governs; a later RCT ([[colan-hernandez-2020-eus-fna-panc-cyst-antibiotics\|2020]]) found omitting it non-inferior | Low quality |
 | All patients | PEG/PEJ placement | **Recommended** (cefazolin) | High quality |
 | Cirrhosis + acute GI bleed | Any/none | **On admission** (ceftriaxone) | High quality |
 | Synthetic vascular graft / nonvalvular cardiovascular (CV) device | Any | Not recommended | High quality |

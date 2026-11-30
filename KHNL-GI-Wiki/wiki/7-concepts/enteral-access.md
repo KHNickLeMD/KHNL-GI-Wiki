@@ -134,7 +134,7 @@ quality_reviewed: 2026-11-16
   - **Anticoagulants — periprocedural management is based on a multidisciplinary discussion including the patient**, weighing bleeding against cardiovascular risk (**Recommendation 2b; conditional, very low quality of evidence**). Data on direct oral anticoagulants (DOACs) were too limited to be included in that guideline.
   - Same multidisciplinary-discussion route for anyone on antithrombotics who is at high bleeding risk or cannot receive blood products (antibodies, religious beliefs).
   - If antithrombotics held, resume as soon as possible considering indication, in consultation with initiating service.
-- **Laboratory thresholds:** platelets **>50,000/mL**; international normalized ratio (INR) **<1.5** — [[preprocedure-testing|preprocedural workup]] is full blood count + coagulation testing ([[aga-2025-endoscopic-enteral-access]]).
+- **Laboratory thresholds:** platelets **>50,000/µL**; international normalized ratio (INR) **<1.5** — [[preprocedure-testing|preprocedural workup]] is full blood count + coagulation testing ([[aga-2025-endoscopic-enteral-access]]).
   - **Unfractionated heparin:** hold for percutaneous placement; can give **2–6 h after** procedure.
   - **DOACs:** hold for placement; resume with the **evening dose** after placement ([[aga-2025-endoscopic-enteral-access]]).
 

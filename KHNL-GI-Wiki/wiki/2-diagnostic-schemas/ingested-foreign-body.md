@@ -3,8 +3,8 @@ title: "Ingested Foreign Body and Food Bolus Impaction"
 category: diagnostic-schema
 tags: [foreign-body, food-impaction, esophagus, button-battery, magnets, sharp-pointed-object, body-packing, coins, endoscopy]
 created: 2026-08-28
-updated: 2026-10-26
-sources: [esge-2016-foreign-bodies, asge-2011-foreign-body-ingestion]
+updated: 2026-11-30
+sources: [asge-2011-foreign-body-ingestion, esge-2016-foreign-bodies]
 ---
 
 ## Contents
@@ -12,17 +12,16 @@ sources: [esge-2016-foreign-bodies, asge-2011-foreign-body-ingestion]
   - [[#Who Ingests]]
   - [[#Where Objects Get Stuck]]
 - [[#Differential Diagnosis]]
-  - [[#Underlying Esophageal Pathology Behind a Food Bolus Impaction]]
+  - [[#Esophageal Disease Behind a Food Bolus]]
   - [[#Conditions to Exclude at Presentation]]
 - [[#Diagnostic Algorithm]]
-  - [[#Step 1 — Airway and Surgical Screen]]
-  - [[#Step 2 — Localize the Object]]
-  - [[#Step 3 — Timing Triage]]
-  - [[#Step 4 — Size and Length Thresholds]]
-  - [[#Step 5 — Object-Class Management]]
-  - [[#Step 6 — Endoscopic Technique]]
-  - [[#Step 7 — Post-Retrieval Obligations]]
-  - [[#Non-Operative Observation and Follow-Up]]
+  - [[#Airway and Surgical Screen]]
+  - [[#Imaging]]
+  - [[#Timing of Endoscopy]]
+  - [[#Management by Object]]
+  - [[#Endoscopic Technique]]
+  - [[#After Removal]]
+  - [[#Observation and Follow-Up]]
 - [[#Key Tests]]
 - [[#Red Flags / Alarm Features]]
 - [[#See Also]]
@@ -32,215 +31,216 @@ sources: [esge-2016-foreign-bodies, asge-2011-foreign-body-ingestion]
 
 ## Definition / Scope
 
-- Covers **true foreign body ingestion** (nonfood objects) and **esophageal food bolus impaction** — the most common esophageal foreign body in adults in the Western world is impacted meat or other food.
-- **Most pass spontaneously** — ≥80% of foreign objects pass without intervention in pre-endoscopic series. The task is identifying the minority that will not.
-- Intentional ingestion is different: endoscopic intervention **63%–76%**, surgical intervention **12%–16%**.
-- Mortality extremely low — no deaths in 852 adults; 1 death in 2206 children across compiled series.
-- Once past the esophagus, most foreign bodies — **including sharp objects** — pass uneventfully, typically in **4–6 days**.
+- Covers **true foreign body (FB) ingestion** (nonfood objects) and **esophageal food bolus impaction**. Impacted meat or other food = most common esophageal FB in adults in the Western world ([[asge-2011-foreign-body-ingestion|American Society for Gastrointestinal Endoscopy (ASGE) 2011]]).
+- **Governing guideline:** ASGE 2011 (US). The [[esge-2016-foreign-bodies|European Society of Gastrointestinal Endoscopy (ESGE) 2016]] guideline (non-US, adults only) fills gaps ASGE leaves; where the two disagree, ASGE sets the page and the ESGE position is shown beside it.
+- **Most pass spontaneously:** ≥80% without intervention in pre-endoscopic series (ASGE). ESGE: 80%–90% pass; ~10%–20% need endoscopic removal; <1% need surgery.
+- **Intentional ingestion** needs more intervention: endoscopic 63%–76%, surgery 12%–16% (ASGE).
+- Once in the stomach, most objects pass in **4–6 days** (ASGE); rarely up to 4 weeks (ESGE).
 
 ### Who Ingests
 
-| Group | Detail |
+| Group | Detail ([[asge-2011-foreign-body-ingestion]]) |
 |---|---|
-| Children | Majority of all ingestions; peak incidence **6 months–6 years** |
-| Button battery ingestion | Children **<5 years** most likely; sources = hearing aids, watches, games, toys, calculators |
-| Adults, true (nonfood) foreign body (FB) | Psychiatric disorders, developmental delay, alcohol intoxication, incarcerated individuals seeking secondary gain (release to a medical facility). Multiple objects and repeat episodes common |
-| Edentulous adults | Obstructing food bolus, or ingestion of their own dental prosthesis |
-| Prior gastrointestinal (GI) surgery / congenital gut malformation | Increased risk of impaction, perforation, obstruction |
-| Food bolus impaction | Often have **underlying esophageal pathology directly causing the impaction** |
+| Children | Majority of ingestions; peak **6 months–6 years** |
+| Button battery | Children **<5 years** most likely; hearing aids, watches, games, toys, calculators |
+| Adults, true FB | Psychiatric disorders, developmental delay, alcohol intoxication, incarcerated people seeking secondary gain; multiple objects and repeat episodes common |
+| Edentulous adults | Obstructing food bolus or own dental prosthesis |
+| Prior gastrointestinal (GI) surgery or congenital gut malformation | Higher risk of impaction, perforation, obstruction |
 
 ### Where Objects Get Stuck
 
-- Impaction, perforation, or obstruction occurs at **GI angulations or narrowing**. **[[esge-2016-foreign-bodies|ESGE 2016]] names the full set:** physiological **narrowings** — upper esophageal sphincter, **aortic arch**, **left main stem bronchus**, lower esophageal sphincter, pylorus, **ileocecal valve**, anus — plus one physiological **angulation, the duodenal sweep**.
-- Named levels in the guideline:
-  - **Cricopharyngeus / upper esophageal sphincter** — proximal impaction; ear, nose, and throat (ENT) consult advised at or above this level; direct laryngoscopy or rigid esophagoscopy may be needed.
-  - **Esophagus** — the pressure point; anything lodged here has a 24-hour ceiling.
-  - **Pylorus** — objects >2.5 cm in diameter are less likely to pass it.
-  - **Duodenum** — objects >6 cm in length are likely to have difficulty passing it.
-- Objects that increase perforation risk: sharp and pointed objects, animal or fish bones, bread bag clips, magnets, medication blister packs.
+- At **narrowings and angulations** ([[esge-2016-foreign-bodies|ESGE]]): upper esophageal sphincter, aortic arch, left main stem bronchus, lower esophageal sphincter, pylorus, ileocecal valve, anus; angulation = duodenal sweep.
+- **Higher perforation risk:** sharp and pointed objects, animal or fish bones, bread bag clips, magnets, medication blister packs (ASGE).
+
+| Threshold | [[asge-2011-foreign-body-ingestion\|ASGE 2011]] | [[esge-2016-foreign-bodies\|ESGE 2016]] |
+|---|---|---|
+| **Diameter** | **>2.5 cm** — less likely to pass the pylorus (limited data) | **>2–2.5 cm** — generally will not pass the pylorus or ileocecal valve |
+| **Length** | **>6 cm** — difficulty passing the duodenum; 112 of 139 objects >6 cm still proximal to the pylorus at endoscopy | **>5–6 cm** — generally will not pass the duodenal sweep; usually lodge in the duodenal curve; **perforation risk 15%–35%** |
 
 ---
 
 ## Differential Diagnosis
 
-*Underlying swallowing disorder — full differential and workup: see [[dysphagia]].*
+*Workup: see [[dysphagia]].*
 
-### Underlying Esophageal Pathology Behind a Food Bolus Impaction
+### Esophageal Disease Behind a Food Bolus
 
-⚠ **An underlying esophageal pathology is found in more than 75% of adults presenting with a food bolus impaction** — the impaction is a presenting sign of disease, not an accident. ([[esge-2016-foreign-bodies]])
+- Food bolus impaction often has an underlying esophageal disease **directly causing it** (ASGE) — found in **>75%** of patients (ESGE).
 
-| Cause | Frequency among food bolus impactions | Detail |
-|---|---|---|
-| **[[esophageal-stricture\|Esophageal stricture]]** (mainly peptic) | **>50%** | Dilation after extraction is generally safe when a stricture is found, and reduces recurrence. **Treat with a [[proton-pump-inhibitors\|proton pump inhibitor]] and dilate 2–4 weeks later** ([[esge-2016-foreign-bodies]]) |
-| **[[eosinophilic-esophagitis\|Eosinophilic esophagitis]]** | **~40%** ([[esge-2016-foreign-bodies]]); "as many as 33%" in the older [[asge-2011-foreign-body-ingestion\|ASGE 2011]] | Must be actively looked for, not assumed absent — biopsy at the same procedure |
-| **[[esophageal-cancer\|Esophageal cancer]]** | Less frequent | — |
-| **Motility disorder** — [[achalasia]], diffuse esophageal spasm, nutcracker esophagus | Less frequent | Workup: [[dysphagia]] |
+| Cause | Share of food bolus impactions |
+|---|---|
+| [[esophageal-stricture\|Esophageal stricture]] (mainly peptic) | **>50%** (ESGE) |
+| [[eosinophilic-esophagitis\|Eosinophilic esophagitis (EoE)]] | **~40%** (ESGE); "as many as 33%" (ASGE) |
+| [[esophageal-cancer\|Esophageal cancer]] | Less frequent (ESGE) |
+| Motility disorders — [[achalasia]], [[distal-esophageal-spasm\|diffuse esophageal spasm]], nutcracker esophagus | Less frequent (ESGE) |
 
-- **Therefore: a diagnostic work-up for the underlying disease, including histological evaluation, is part of the same episode of care as the therapeutic endoscopy** — not a follow-up item (strong recommendation, [[esge-2016-foreign-bodies]]).
+- Lack of follow-up predicts **recurrent** food impaction (ESGE) → work-up: [[#After Removal]].
 
 ### Conditions to Exclude at Presentation
 
-- **Aspirated object** (airway rather than esophagus) — biplane radiographs help exclude.
-- **Perforation** — oropharyngeal or proximal esophageal perforation causes neck swelling, erythema, tenderness, or crepitus; free mediastinal or peritoneal air on radiograph.
-- **Peritonitis** and **[[small-bowel-obstruction|small-bowel obstruction]]** — these require surgery, and endoscopy must not delay surgical consultation.
-- Note: the **area of discomfort often does not correlate with the site of impaction**, and symptoms frequently occur well after ingestion — so reported location is not a localizing test.
-- In young children, mentally impaired adults, and psychiatric illness, presentation may be nonspecific: choking, refusal to eat, vomiting, drooling, wheezing, blood-stained saliva, or respiratory distress.
+- **Aspirated object** (airway, not esophagus) — radiographs help exclude.
+- **Perforation:** neck swelling, erythema, tenderness, crepitus with oropharyngeal or proximal esophageal perforation (ASGE); fever, tachycardia, peritonitis, subcutaneous crepitus, neck or chest swelling (ESGE).
+- **Peritonitis** or **[[small-bowel-obstruction|small-bowel obstruction]]** → surgery; endoscopy must not delay surgical consultation (ASGE).
+- **Already passed:** FB sensation with dysphagia can persist for hours after the object has left the esophagus, mimicking impaction (ESGE).
+- Site of discomfort often **does not match** the site of impaction; symptoms may start well after ingestion (ASGE).
+- Young children, mentally impaired adults, psychiatric illness → nonspecific: choking, refusal to eat, vomiting, drooling, wheezing, blood-stained saliva, respiratory distress (ASGE).
 
 ---
 
 ## Diagnostic Algorithm
 
+### Airway and Surgical Screen
+
+- **First:** ventilatory status and airway evaluation (ASGE).
+- **Unable to manage secretions** (ESGE: hypersalivation, inability to swallow liquids) = complete esophageal obstruction, high aspiration risk → **emergent** endoscopy ([[asge-2011-foreign-body-ingestion|ASGE]] Rec 3: *recommend*, ⊕⊕◯◯).
+- **Endotracheal intubation** (usually under general anesthesia): proximal esophageal FB needing airway protection, objects difficult to remove, multiple objects, planned rigid esophagoscopy (ASGE). ESGE adds: uncooperative patient or high aspiration risk (full stomach, proximal FB, food bolus).
+- Children: often general anesthesia + intubation (smaller, more compliant airways). Most adults: conscious [[endoscopy-sedation|sedation]] (ASGE).
+- FB **at or above the cricopharyngeus** → otorhinolaryngology consultation (ASGE Rec 2: *suggest*, ⊕◯◯◯).
+- Peritonitis or small-bowel obstruction → surgical consultation first (see above).
+
+### Imaging
+
 ```mermaid
 flowchart TD
-    A["Suspected ingestion or food bolus impaction"] --> B{"Airway / ventilatory status<br/>Able to manage secretions?"}
-    B -- "No — cannot manage secretions" --> C["EMERGENT endoscopy<br/>± endotracheal intubation"]
-    B -- "Yes" --> D{"Peritonitis or<br/>small-bowel obstruction?"}
-    D -- "Yes" --> E["Surgical consultation<br/>do not delay with endoscopy"]
-    D -- "No" --> F{"Suspected uncomplicated<br/>nonbony food bolus?"}
-    F -- "Yes" --> G["Endoscopy without radiographs"]
-    F -- "No" --> H["Biplane radiographs<br/>no contrast study"]
-    H --> I{"Object seen?"}
-    I -- "No, but persistent<br/>esophageal symptoms" --> J["Endoscopy anyway"]
-    I -- "Yes" --> K["Triage by object class,<br/>size and location"]
+    A(["Suspected foreign body or food bolus"]) -- "Nonbony food bolus, no perforation or respiratory distress (ASGE Diagnosis; ESGE Rec 2)" --> B(["Endoscopy without radiographs"])
+    A -- "Radiopaque object or unknown type (ESGE Rec 2)" --> C["Biplane radiographs"]
+    A -- "Suspected perforation or complication needing surgery (ESGE Rec 3)" --> D["Computed tomography (CT)"]
+    C -- "Negative, but persistent esophageal symptoms (ASGE Diagnosis)" --> E(["Endoscopy anyway"])
+    C -- "Object located (ASGE Timing)" --> F(["Time endoscopy by object and site"])
+    class A start
+    class C,D test
+    class B,E,F act
 ```
+*Imaging before endoscopy for a suspected ingested foreign body*
+*Source: built from ASGE 2011 Diagnosis and Timing sections and ESGE 2016 Recommendations 2 and 3 (neither guideline has a flowchart)*
+*[[asge-2011-foreign-body-ingestion|ASGE 2011]] · [[esge-2016-foreign-bodies|ESGE 2016]]*
+*ASGE = American Society for Gastrointestinal Endoscopy · ESGE = European Society of Gastrointestinal Endoscopy · CT = computed tomography*
 
-### Step 1 — Airway and Surgical Screen
+- Radiograph performance and CT: [[#Key Tests]]. Timing by object: [[#Timing of Endoscopy]].
+- **Contrast studies — avoid before removal** (ASGE Rec 1: *suggest*, ⊕◯◯◯): aspiration risk; contrast coats the object and mucosa and compromises [[upper-endoscopy|endoscopy]].
+  - ⚠ **ESGE differs:** **barium** not recommended (Rec 4: strong, low quality — aspiration, worse endoscopic view), but **water-soluble contrast** (e.g. Gastrografin) **can be considered** when an esophageal object is suspected yet not seen on plain radiography — **except** with clinically suspected esophageal obstruction, where it is **contraindicated** (hypertonic → **pulmonary edema if aspirated**). Contrast should never delay a needed endoscopy. ASGE's "avoid contrast" governs this page.
 
-- Assess ventilatory status and airway first.
-- **Unable to manage secretions** = high aspiration risk → emergent endoscopy.
-- Endotracheal intubation (typically under general anesthesia) for: proximal esophageal foreign bodies needing airway protection, objects difficult to remove, multiple objects, and when rigid esophagoscopy is planned.
-- Pediatric cases often need general anesthesia + endotracheal intubation — smaller, more compliant airways raise the risk of airway obstruction during endoscopy.
-- Most adult cases can be managed with conscious [[endoscopy-sedation|sedation]].
-- Screen for peritonitis / small-bowel obstruction — surgery, and endoscopy must not delay the surgical consult.
-
-### Step 2 — Localize the Object
-
-- **Biplane radiographs** first for suspected true foreign bodies — confirm location, size, shape, and number, and help exclude an aspirated object.
-- **Do not use contrast studies** before removal — aspiration risk, and contrast coats the object and mucosa, compromising subsequent [[upper-endoscopy|endoscopy]] (American Society for Gastrointestinal Endoscopy [ASGE] 2011 Rec 1, ⊕◯◯◯).
-- **Negative radiograph does not end the workup** — persistent esophageal symptoms should be evaluated by endoscopy even when imaging is negative, and many sharp-pointed objects are radiolucent.
-- **Suspected uncomplicated nonbony food bolus** (no perforation, no respiratory distress) → proceed to endoscopy **without** radiographs.
-
-### Step 3 — Timing Triage
-
-**All three bands now have hour values** ([[esge-2016-foreign-bodies|ESGE 2016]], the newer guideline — [[asge-2011-foreign-body-ingestion|ASGE 2011]] defines "emergent" by indication only and gives it no clock):
+### Timing of Endoscopy
 
 | Band | Window |
 |---|---|
-| **Emergent** | **preferably within 2 hours, at the latest within 6 hours** |
-| **Urgent** | **within 24 hours** |
-| **Nonurgent** | **within 72 hours** |
+| **Emergent** | Preferably **<2 h**, at the latest **<6 h** (ESGE) |
+| **Urgent** | **<24 h** (ESGE) |
+| **Nonurgent** | **<72 h** (ESGE) |
 
-> [!pitfall] The 24-hour esophageal ceiling is not arbitrary
-> **Major complications — perforation with or without mediastinitis, retropharyngeal abscess, aorto-esophageal fistula — are 14.1 times more frequent when a foreign body has been impacted in the esophagus for more than 24 hours.** Delay also lowers the chance of getting it out at all. ([[esge-2016-foreign-bodies]])
+- ASGE Table 2 uses the same three bands with no clock, except that **esophageal FBs and food impactions should be out within 24 h** (delay lowers success and raises complications, including perforation).
 
-**Object × location, at a glance** ([[esge-2016-foreign-bodies]] Table 3):
+| Object | Esophagus — ASGE | Stomach / duodenum — ASGE | ESGE Table 3 (esophagus / stomach–small bowel) |
+|---|---|---|---|
+| Complete esophageal obstruction (food or FB) | **Emergent** (Rec 3) | — | Emergent (Rec 7) |
+| Food bolus without complete obstruction | **Urgent** | — | Urgent (also if asymptomatic) |
+| **Disk battery** | **Emergent** (Rec 7) | **Nonurgent** — observe up to **48 h** if no signs of GI injury; remove if still gastric at 48 h | Emergent / ⚠ **Urgent** |
+| Sharp-pointed object | **Emergent** | **Urgent** (removal: Rec 6) | Emergent / Urgent |
+| Magnet within endoscopic reach | **Urgent** (Rec 8) | **Urgent** (Rec 8) | Urgent / Urgent |
+| Coin, asymptomatic | **Nonurgent** — observe 12–24 h; remove within 24 h of ingestion if not passed (Rec 9) | Most pass; serial radiographs | Blunt small (<2–2.5 cm): Urgent / Nonurgent |
+| Other blunt object | **Urgent** (any esophageal object not sharp-pointed) | **Nonurgent** if diameter **>2.5 cm** (removal: Rec 5) | >2–2.5 cm: Urgent / Nonurgent |
+| Long object **>6 cm**, at or above the proximal duodenum | **Urgent** | **Urgent** (removal: Rec 6) | >5–6 cm: Urgent / Urgent |
 
-| Object | Esophagus | Stomach / small bowel |
-|---|---|---|
-| **Battery** | **Emergent** | **Urgent** ⚠ *see the note below — this differs from ASGE 2011* |
-| **Magnet** | **Urgent** | **Urgent** |
-| **Sharp-pointed** | **Emergent** | **Urgent** |
-| **Blunt, small (<2–2.5 cm diameter)** | **Urgent** | **Nonurgent** |
-| **Blunt, medium (>2–2.5 cm diameter)** | **Urgent** | **Nonurgent** |
-| **Large (>5–6 cm)** | **Urgent** | **Urgent** |
-| **Food bolus** | **Emergent** — *urgent if asymptomatic or without complete obstruction* | — |
+*Timing of endoscopy by object and location, US guideline governing*
+*Source: data from ASGE 2011 Table 2 and Recommendations 3 and 5–9, with ESGE 2016 Table 3 alongside*
+*[[asge-2011-foreign-body-ingestion|ASGE 2011]] · [[esge-2016-foreign-bodies|ESGE 2016]]*
+*FB = foreign body · GI = gastrointestinal · ASGE = American Society for Gastrointestinal Endoscopy · ESGE = European Society of Gastrointestinal Endoscopy*
 
-> ⚠ **Contradiction: the gastric battery.** [[asge-2011-foreign-body-ingestion|ASGE 2011]] puts a battery in the stomach in the **nonurgent** band, observable **up to 48 hours** (and contradicts itself on the <20 mm battery — see the note in [[#Step 4 — Size and Length Thresholds]]). **[[esge-2016-foreign-bodies|ESGE 2016]] puts it in the urgent, within-24-hour band**, reasoning not from electrical burn — which it agrees is a low risk once past the esophagus — but from **liquefaction necrosis if the casing leaks**. **The page follows ESGE as the newer same-tier guideline: retrieve a gastric battery within 24 h.** Both positions are on the record; neither has been silently dropped.
+- ⚠ **Gastric battery — ASGE vs ESGE.** ASGE: nonurgent, observable up to 48 h. ESGE: urgent, remove within 24 h — electrical-burn risk in the stomach is low, but casing leakage causes **liquefaction necrosis**. **ASGE governs this page.**
+- ⚠ **ASGE states the gastric-battery rule twice:** Table 2 → remove **any** battery still in the stomach at 48 h; battery narrative → retrieve only with signs of GI injury, or a **>20 mm** battery still gastric at 48 h on repeat radiograph. Both agree on GI-injury signs and >20 mm; they differ on an asymptomatic **≤20 mm** battery at 48 h.
+- ESGE Table 3 lists small blunt gastric objects as nonurgent, but ESGE Rec 5 recommends **observation without endoscopic removal** for asymptomatic small blunt objects (except batteries and magnets).
+- Stable patients without high-grade obstruction usually do **not** need urgent endoscopy. Consent problems in mentally incompetent patients may delay removal — still aim for 24 h. Children: esophageal dwell time often unknown; some advocate urgent removal (ASGE).
 
-*The rest of this section is [[asge-2011-foreign-body-ingestion|ASGE 2011]] Table 2 detail, which remains the fuller account of the pediatric and coin scenarios ESGE does not cover (ESGE is an adults-only document).*
+> [!pitfall] Past 24 hours, esophageal complications multiply
+> Major complications (perforation ± mediastinitis, retropharyngeal abscess, aortoesophageal fistula) are **14.1 times** more frequent when an FB has been impacted in the esophagus >24 h ([[esge-2016-foreign-bodies]]).
 
-| Urgency | Situation |
+### Management by Object
+
+Timing: table above. Recommendation numbers and grades are [[asge-2011-foreign-body-ingestion|ASGE 2011]]'s unless marked ESGE.
+
+| Object | Management |
 |---|---|
-| **Emergent** | Esophageal obstruction — patient **unable to manage secretions** |
-| **Emergent** | **Disk battery in the esophagus** |
-| **Emergent** | **Sharp-pointed object in the esophagus** |
-| **Urgent** (within 24 h) | Esophageal foreign object that is **not** sharp-pointed |
-| **Urgent** (within 24 h) | Esophageal **food impaction without complete obstruction** |
-| **Urgent** (within 24 h) | Sharp-pointed object in the **stomach or duodenum** |
-| **Urgent** (within 24 h) | Object **>6 cm in length at or above the proximal duodenum** |
-| **Urgent** (within 24 h) | **Magnets within endoscopic reach** |
-| **Nonurgent** | Coin in the esophagus in an **asymptomatic** patient — may be observed **12–24 h** before endoscopic removal |
-| **Nonurgent** | Object in the **stomach with diameter >2.5 cm** |
-| **Nonurgent** | **Disk or cylindrical battery in the stomach without signs of GI injury** — may be observed up to **48 h**; remove if still there beyond 48 h (⚠ the guideline states this rule twice with different size qualifiers — see [[#Step 4 — Size and Length Thresholds]]) |
+| **Food bolus** | En bloc removal, piecemeal removal, or **gentle push technique** — all acceptable (Rec 4: *suggest*, ⊕⊕⊕◯). ⚠ **ESGE differs:** push into the stomach **first**, retrieval only if pushing fails (ESGE Rec 8: weak, low quality). ESGE: boluses that cannot be pushed, especially with bones or sharp edges → en bloc or piecemeal retrieval. Technique: [[#Endoscopic Technique]] |
+| **Disk (button) battery, esophagus** | **Emergent removal** (Rec 7: *recommend*, ⊕⊕◯◯) — liquefaction necrosis and perforation occur rapidly. Cannot retrieve → **push into the stomach** and retrieve there with basket or net |
+| **Disk battery, beyond the esophagus** | Most pass. Past the duodenum, **85% pass within 72 h**. **Emetics not beneficial** (retrograde migration into the esophagus reported); cathartics and acid suppression no proven role; GI lavage may expedite passage |
+| **Cylindrical battery** | Limited data (one series: no major life-threatening symptoms; 18% minor/moderate). Retrieve if **>48 h in the stomach** or signs of GI injury; ask whether the casing was defective before ingestion |
+| **Magnets** | **Urgent removal of all magnets within endoscopic reach** (Rec 8: *recommend*, ⊕⊕◯◯); beyond reach → close observation + surgical consultation if not progressing. Remove even if only **1 magnet** is seen or reported (ASGE: "some advocate"; ESGE: recommended) — undetected magnets or co-ingested metal attract across bowel wall → pressure necrosis, fistula, perforation, obstruction, volvulus, peritonitis |
+| **Sharp-pointed, esophagus** | **Medical emergency.** At or above the cricopharyngeus → direct laryngoscopy is an option; otherwise (or if laryngoscopy fails) rigid or flexible endoscopy |
+| **Sharp-pointed, stomach / proximal duodenum** | Endoscopic removal (Rec 6: *suggest*, ⊕⊕◯◯) **if it can be done safely** — complication risk up to **35%** (ESGE adds: weigh fasting status and aspiration risk). Not removed → daily radiographs; **surgery if no progression after 3 days** |
+| **Long object (>6 cm)** at or above the proximal duodenum | Endoscopic removal (Rec 6) — toothbrushes, utensils; use a **>45 cm overtube** past the gastroesophageal junction |
+| **Blunt object >2.5 cm**, stomach | Endoscopic removal (Rec 5: *suggest*, ⊕◯◯◯; "limited data") |
+| **Small blunt object**, asymptomatic | Conservative outpatient management (ASGE; some favor early removal); ESGE Rec 5: observation without endoscopic removal, except batteries and magnets (strong, low quality) |
+| **Coin, esophagus** | Asymptomatic → observe, remove within 24 h of ingestion if not passed (Rec 9: *suggest*, ⊕⊕◯◯). **Drooling, chest pain, or stridor → emergent removal.** Distal coins pass more often than proximal (**56% vs 27%**, randomized trial) |
+| **Coin, stomach and beyond** | Most pass; serial radiographs. Zinc toxicity reported after massive ingestion of pennies minted after 1982 |
+| **Drug packets (body packing)** | **No endoscopic removal** (Rec 10: *recommend against*, ⊕⊕◯◯) — rupture can be fatal. Surgery if packets fail to progress or obstruction; suspected rupture → surgery + urgent medical consultation for drug toxicity. ESGE adds: asymptomatic → close observation (inpatient, whole bowel irrigation, radiographic follow-up; conservative failure 2%–5%) (ESGE Rec 6: strong, low quality) |
+| **Small-bowel objects** | Single- or double-balloon [[device-assisted-enteroscopy\|enteroscopy]] (e.g. retained video [[capsule-endoscopy\|capsules]]); data limited — weigh stability, accessories, procedure length, antegrade vs retrograde route |
 
-- Timing depends on patient age and clinical condition; the size, shape, content, and anatomic location of the object(s); and time since ingestion. The judgment is of the risks of **aspiration, obstruction, or perforation**.
-- Most clinically stable patients without high-grade obstruction do **not** need urgent endoscopy — the object commonly passes on its own.
-- Consent issues in mentally incompetent patients may delay removal beyond 24 h, but the 24-hour standard should be attempted whenever possible.
-- In children the duration of an esophageal foreign body is often unknown; some advocate urgent removal in this group because of transmural erosion and fistula formation.
+### Endoscopic Technique
 
-### Step 4 — Size and Length Thresholds
+- **Flexible endoscopy first-line** (ASGE): 0 perforations in 76 flexible cases vs 2 of 63 (3.2%, P <.002) with rigid esophagoscopy. ESGE: success >95%, complications 0%–5%.
+- **Rigid esophagoscopy:** proximal objects at the upper esophageal sphincter or hypopharynx; protects the airway without an overtube (ASGE).
+- Standard or therapeutic endoscopes preferred; small-caliber transnasal removal reported (ASGE).
+- **Do not use nonendoscopic retrieval** (fluoroscopic forceps, Foley balloon, magnet-tipped nasogastric tube): no airway protection, no view of underlying pathology or injury, no control of the object (ASGE).
+- Object hard to grasp in the esophagus → may **advance it into the stomach** if visualization is adequate (ASGE).
+- **Practice grasping a similar object** before the procedure to choose the device and grip (ASGE; ESGE).
+- **Papain or other proteolytic enzymes — never** (hypernatremia, mucosal erosion, perforation) (ASGE).
 
-| Threshold | Anatomic reason | Action |
+| Object | Devices (ESGE Table 4) | Tips |
 |---|---|---|
-| **Diameter >2.5 cm**, object in the stomach | Less likely to pass the **pylorus** | Endoscopic removal suggested (⊕◯◯◯ — "limited data exist to support this recommendation") |
-| **Length >6 cm** ([[esge-2016-foreign-bodies\|ESGE 2016]]: **>5–6 cm**), at or above the proximal duodenum | Usually lodges **at the duodenal curve** | Endoscopic removal, **urgent**. ⚠ **Perforation risk 15%–35%** if left ([[esge-2016-foreign-bodies]]). Supporting data: 112 of 139 objects >6 cm remained proximal to the pylorus at endoscopy |
-| Battery in the stomach **>48 h** — see the ⚠ note below; the source gives two different rules | Large-diameter battery hangs up at the pylorus | Remove. **Unconditionally if >20 mm**; for <20 mm the guideline is self-contradictory |
-| Object failing to pass beyond the **stomach by 3–4 weeks** | — | Endoscopic removal |
-| Object **distal to the duodenum**, same location **>1 week**, not endoscopically reachable | — | Consider surgical removal |
-| Sharp-pointed object failing to progress after **3 days** (daily radiographs) | — | Consider surgery |
+| Blunt | Grasping forceps, retrieval graspers, [[polypectomy]] snare, basket, retrieval net | Smooth round → net or basket; **net superior** in an in vivo study (ASGE). Coins: rat-tooth or alligator forceps, snare, net (ASGE) |
+| Disk battery | (blunt) | Stone retrieval basket or net; or a **through-the-scope balloon** passed beyond the battery, inflated, withdrawn — balloon, battery and scope out as a unit; **overtube or endotracheal tube essential** (ASGE) |
+| Sharp-pointed | Grasping forceps, snare, basket, net; **transparent cap or latex rubber hood** | **Point trailing**; overtube or protector hood (ASGE) |
+| Long | Snare, basket | Grasp at the **very end** (ESGE); draw into a >45 cm overtube; withdraw object + overtube + scope **in one motion** (ASGE) |
+| Food bolus | Grasping forceps, retrieval graspers, snare, basket, net | Nets/bags grip more securely for en bloc removal (ESGE) |
 
-> ⚠ **Source-internal contradiction — batteries retained in the stomach ([[asge-2011-foreign-body-ingestion]]).** The guideline states the rule twice, and the two versions disagree for a **<20 mm** battery:
-> - **Timing-of-endoscopy table:** *"Disk batteries and cylindrical batteries that are in the stomach of patients without signs of GI injury may be observed for as long as 48 hours. Batteries remaining in the stomach longer than 48 hours should be removed."* → **any** battery, remove at 48 h.
-> - **Disk-battery narrative:** batteries past the esophagus *"need not be retrieved unless the patient has signs of injury to the GI tract. A large-diameter battery (>20 mm in diameter) remaining in the stomach longer than 48 hours … should be removed."* → only **>20 mm**, or any battery with signs of injury.
->
-> **They agree on:** remove any battery with signs of GI injury; remove any battery **>20 mm** still gastric at 48 h. **They differ only on the asymptomatic <20 mm battery at 48 h.** The guideline does not resolve it. This page follows the **more conservative table rule** (retrieve at 48 h) — note the narrative permits observation, so document the reasoning if you elect to observe.
+*Retrieval devices by object type*
+*Source: data from ESGE 2016 Table 4, with ASGE 2011 technique text in the Tips column*
+*[[esge-2016-foreign-bodies|ESGE 2016]] · [[asge-2011-foreign-body-ingestion|ASGE 2011]]*
+*ASGE = American Society for Gastrointestinal Endoscopy · ESGE = European Society of Gastrointestinal Endoscopy*
 
-### Step 5 — Object-Class Management
+- ESGE device notes: 2–5-prong graspers for **soft** objects only (grip not secure for hard or heavy ones); **standard biopsy forceps not recommended** (opening too small).
+- **Overtubes and hoods:**
+  - Standard overtube past the upper esophageal sphincter → protects the airway, eases repeated passage (multiple objects, piecemeal bolus clearance), shields mucosa from sharp objects (ASGE; ESGE).
+  - Sharp or pointed objects **distal to the esophagus** → longer overtube crossing the gastroesophageal junction (ASGE); ESGE: 45–60 cm.
+  - No overtube → **protector hood** for sharp objects (ASGE); ESGE: transparent cap or latex rubber hood (one randomized trial in upper-esophageal FBs: cap shortened the procedure and cleared the view).
+  - Less used in children (insertion injury); softer tubes may help in older children (ASGE).
 
-| Object class | Location | Management |
+> [!howto] Pushing a food bolus
+> 1. Try to pass the endoscope **alongside** the bolus to check for obstruction beyond it; if that fails, most boluses can still be pushed safely (ESGE).
+> 2. Gentle pressure on the **center** of the bolus with air insufflation (ASGE; ESGE); approaching from the **right side** may ease passage — the gastroesophageal junction angles to the patient's left (ESGE).
+> 3. Too large → break it apart (piecemeal), then push again (ASGE; ESGE).
+> 4. **Significant resistance → stop pushing**; excessive force risks perforation (ESGE; ASGE). Two series: no perforations in 375 patients (ASGE).
+
+- **Glucagon 1.0 mg intravenous (IV)** may relax the distal esophagus while endoscopy is arranged; effectiveness questioned (one small randomized study: no benefit over placebo); relatively safe, acceptable (ASGE). **Must not delay endoscopy** (ASGE; ESGE Rec 8: strong, low quality). ESGE: less successful with a fixed anatomic obstruction; nausea and vomiting may raise perforation and aspiration risk in a severe impaction.
+
+### After Removal
+
+- **Biopsy for EoE:** when EoE is suspected, biopsy the **mid and distal** esophagus (ASGE).
+  - ESGE goes further: diagnostic work-up including **histology** in **every** food bolus impaction (Rec 9: strong, low quality); biopsies of the **upper, middle and lower thirds** plus white-exudate areas, at the index or a repeat endoscopy; ~10% of EoE looks subtle or normal.
+- **Dilation of a stricture or Schatzki ring** ([[esophageal-dilation]]):
+  - Generally safe right after bolus extraction and reduces recurrence; **caution after prolonged impaction**; suspected EoE → dilation **may be deferred** pending pathology (ASGE).
+  - ESGE: dilate **in the same session** if no substantial mucosal damage; **mucosal abrasion or erythema** → [[proton-pump-inhibitors|proton pump inhibitor (PPI)]], dilate **2–4 weeks later**.
+- **Disposition (ESGE Rec 13: weak, low quality):** uncomplicated removal → discharge. Consider admission after difficult extraction, multiple objects, high-risk objects (sharp-pointed, batteries, magnets, >5–6 cm), or extensive mucosal injury.
+
+### Observation and Follow-Up
+
+- Not removed → regular diet; patient checks stools for the object (ASGE).
+- **Unretrieved sharp-pointed objects or batteries:** inpatient care and close observation mandatory (ESGE).
+
+| Object | Radiograph interval | Escalate when |
 |---|---|---|
-| **Food bolus** | Esophagus | En bloc removal, piecemeal removal, or the **gentle push technique** — all acceptable (Rec 4, ⊕⊕⊕◯). Complete obstruction → emergent (Rec 3, ⊕⊕◯◯) |
-| **Disk (button) battery** | Esophagus | **Emergent removal** (Rec 7, ⊕⊕◯◯) — liquefaction necrosis and perforation occur rapidly. If it cannot be retrieved, **push it into the stomach** and retrieve there with a basket or net |
-| **Disk battery** | Beyond esophagus | Retrieve if **signs of GI tract injury**, or **>20 mm** diameter sitting in the stomach >48 h; for an asymptomatic <20 mm gastric battery at 48 h the guideline contradicts itself — see the ⚠ note in [[#Step 4 — Size and Length Thresholds]]. Past the duodenum, **85% pass within 72 h**. **Emetics are not beneficial** and have caused retrograde migration back into the esophagus; cathartics and acid suppression have no proven role (GI lavage may expedite passage) |
-| **Cylindrical battery** | Stomach | Limited data; in one retrospective series no life-threatening symptoms and 18% minor/moderate symptoms. Retrieve if **>48 h in the stomach**, or if signs of GI injury. Ask whether the battery had an **encasement defect** before ingestion |
-| **Magnets** | Within endoscopic reach | **Urgent removal of all magnets** (Rec 8, ⊕⊕◯◯). Beyond reach → close observation + surgical consultation for nonprogression. Remove even when **only 1 magnet** is seen on radiograph or reported — undetected additional magnets or co-ingested metal cause the injury |
-| **Magnets — mechanism** | Any | Attraction across bowel wall (magnet–magnet or magnet–metal) traps bowel between the objects → pressure necrosis, fistula, perforation, obstruction, volvulus, peritonitis |
-| **Sharp-pointed objects** | Esophagus | **Medical emergency.** At or above the cricopharyngeus → direct laryngoscopy is an option; otherwise rigid or flexible endoscopy |
-| **Sharp-pointed objects** | Stomach / proximal duodenum | Retrieve endoscopically **if it can be done safely** (Rec 6, ⊕⊕◯◯) — complication risk from a sharp-pointed object is **as high as 35%**. Otherwise daily radiographs; surgery if no progression after 3 days |
-| **Long objects (>6 cm)** | At or above proximal duodenum | Remove — toothbrushes, eating utensils. Use a **>45 cm overtube** past the gastroesophageal junction |
-| **Coins** | Esophagus | Observe 12–24 h if asymptomatic; remove within 24 h if no spontaneous passage (Rec 9, ⊕⊕◯◯). **Drooling, chest pain, or stridor → emergent removal.** Distal esophageal coins pass spontaneously more often than proximal — **56% vs 27%** in a randomized prospective trial |
-| **Coins** | Stomach / beyond | Most pass without obstruction; serial radiographs. Zinc toxicity reported after massive ingestion of pennies minted after 1982 |
-| **Narcotic packets (body packing)** | Any | **Do not attempt endoscopic removal** (Rec 10, ⊕⊕◯◯) — rupture and leakage can be fatal. Surgery if packets fail to progress or there are signs of intestinal obstruction. Suspected rupture → surgery **plus** urgent medical consultation for drug toxicity |
-| **Small-bowel objects** | Small bowel | Single- and [[device-assisted-enteroscopy\|double-balloon enteroscopy]] can access the small intestine — case reports of retrieving retained video [[capsule-endoscopy\|capsules]] and obstruction-prone objects. Data limited; weigh patient stability, accessory availability, procedure length, and antegrade vs retrograde approach |
+| Small blunt, asymptomatic | **Weekly** (passage can take 4 weeks) | Not past the stomach by **3–4 weeks** → endoscopic removal |
+| Sharp-pointed | **Daily** | No progression after **3 days** → consider surgery (ESGE: dangerous objects past the ligament of Treitz) |
+| Battery past the duodenum | Every **3–4 days** | — |
+| Any object distal to the duodenum, out of endoscopic reach | — | Same location **>1 week** → consider surgery |
+| Long object lodged in the duodenum | — | Endoscopy fails → surgery (ESGE) |
 
-- Foreign bodies **at or above the level of the cricopharyngeus** → otorhinolaryngology consultation suggested (Rec 2, ⊕◯◯◯).
+*Follow-up of objects left to pass*
+*Source: data from ASGE 2011 Timing and True foreign bodies sections and ESGE 2016 Rec 13 text*
+*[[asge-2011-foreign-body-ingestion|ASGE 2011]] · [[esge-2016-foreign-bodies|ESGE 2016]]*
+*ASGE = American Society for Gastrointestinal Endoscopy · ESGE = European Society of Gastrointestinal Endoscopy*
 
-### Step 6 — Endoscopic Technique
-
-- **Flexible endoscopy is first-line.** Retrospective comparison: **0 perforations in 76** flexible cases vs **2 of 63 (3.2%, P < .002)** with rigid esophagoscopy.
-- **Rigid esophagoscopy** retains a role for proximal objects impacted at the upper esophageal sphincter / hypopharynx — it protects the airway without an overtube.
-- Standard or therapeutic endoscopes preferred; small-caliber transnasal removal has been reported.
-- **Retrieval devices:** rat-tooth and alligator forceps, [[polypectomy]] snares, polyp graspers, Dormia baskets, retrieval nets, magnetic probes, friction-fit adaptors, banding caps. **Practice grasping a duplicate object before the procedure** to pick the device and the grasp.
-  - Smooth, round objects → **retrieval net or basket**; the net was superior in a prospective in vivo study.
-  - Disk battery in the esophagus → stone retrieval basket or retrieval net; alternatively a **through-the-scope balloon** passed distal to the battery, inflated, and withdrawn — balloon, battery, and endoscope come out as a unit. **An overtube or endotracheal tube is essential for airway protection** during this maneuver.
-  - Long object → grasp with snare or basket, draw into the **>45 cm overtube**, and withdraw object + overtube + endoscope **in one motion** so the grasp is not lost inside the overtube.
-- **Overtube** — protects the airway, eases repeat passage for multiple objects or piecemeal food bolus clearance, and shields esophageal mucosa from laceration by sharp objects. Use a **longer overtube that crosses the gastroesophageal junction** for sharp or pointed objects distal to the esophagus. Overtube use is less common in children (insertion injury risk); newer softer tubes may mitigate this in older children.
-- **Protector hood** — in the absence of an overtube, a foreign body protector hood is recommended to protect the esophagus during removal of sharp or pointed objects.
-- **Sharp objects: orient the point trailing** during extraction; that plus an overtube or protector hood minimizes mucosal injury.
-- **Do not use nonendoscopic retrieval** (fluoroscopic forceps, Foley catheter balloon, magnet-tipped nasogastric tube) — no airway protection, no direct view of the esophagus for underlying pathology or mucosal injury, no control of the object. Endoscopic approaches are recommended.
-- Objects not easily grasped in the esophagus may be **advanced into the stomach**, where retrieval is often easier — provided visualization is adequate.
-- **Push technique for food bolus — the suggested first move**, not merely one of three options ([[esge-2016-foreign-bodies]]; ASGE 2011 treats en bloc, piecemeal and push as equally acceptable). **Success over 90%** with minimal complications.
-  - ⚠ **Try to pass the endoscope alongside the bolus first** to assess obstructive pathology beyond it. Where that is impossible, most boluses can still be pushed safely with **air insufflation and gentle pressure** on the **center** of the bolus. If advancement fails, reduce the bolus piecemeal, then reapply gentle pressure. Two large series reported **no perforations in 375 patients**; perforation remains a risk if excessive force is used.
-- **Glucagon 1.0 mg intravenous (IV)** — may relax the distal esophagus and allow spontaneous passage while endoscopy is being arranged. Effectiveness is contested (a single small randomized study showed no significant improvement over placebo); it is relatively safe and remains an acceptable option, but ⚠ **no medical treatment may delay endoscopy** (strong recommendation, [[esge-2016-foreign-bodies]]), and glucagon's common **nausea and vomiting could raise the risk of perforation and aspiration in a severe impaction**.
-- **Device choice by shape** ([[esge-2016-foreign-bodies]]): retrieval forceps (rat-tooth, alligator-tooth, shark-tooth); **2–5-prong graspers for soft objects only** — the grip is not secure enough for harder or heavier ones; [[polypectomy|polypectomy]] snares (widely available, inexpensive); baskets for round objects; nets or bags for a more secure grasp. ⚠ **Standard biopsy forceps cannot be recommended** — the jaw opening is too small and removal rarely succeeds.
-- **Overtube length is chosen by where the sharp object is** ([[esge-2016-foreign-bodies]]): a **standard-length** tube past the **upper** esophageal sphincter protects the airway and eases repeated passage; a **45–60 cm** tube past the **lower** esophageal sphincter is for sharp-pointed objects **distal to the esophagus**. **No overtube available → transparent cap or latex rubber hood.** A randomized trial of **cap-assisted endoscopy for upper-esophageal foreign bodies** found it safe and effective, with **significantly shorter operating time and a clearer visual field** than conventional endoscopy.
-- **Flexible endoscopy succeeds in >95% with complication rates of 0%–5%.** ([[esge-2016-foreign-bodies]])
-- **Papain and other proteolytic enzymes should never be used** — hypernatremia, mucosal erosion, and esophageal perforation have resulted.
-
-### Step 7 — Post-Retrieval Obligations
-
-- **Biopsy the esophagus after a food impaction when eosinophilic esophagitis (EoE) is suspected** — take biopsies of the **mid and distal esophagus**; EoE is found in as many as 33% of food bolus impactions.
-- **Dilation:** generally safe after food bolus extraction when an esophageal stricture is present, and reduces recurrence. **Defer dilation pending pathology results** when EoE is suspected, and use caution after a prolonged impaction.
-
-### Non-Operative Observation and Follow-Up
-
-- Conservative outpatient management is appropriate for most **asymptomatic gastric** foreign bodies (some authors favour early endoscopic removal).
-- If endoscopy is deferred: **regular diet**, and the patient observes stools for passage of the object.
-- **Radiograph intervals:**
-  - Small blunt objects, asymptomatic → **weekly** radiographs; passage may take as long as 4 weeks.
-  - Sharp-pointed object beyond endoscopic retrieval → **daily** radiographs.
-  - Battery past the duodenum → radiograph every **3–4 days**.
-- Instruct the patient to report immediately: **abdominal pain, vomiting, persistent temperature elevations, hematemesis, or melena.**
+- Patient reports at once: **abdominal pain, vomiting, persistent fever, hematemesis, melena** (ASGE).
 
 ---
 
@@ -248,46 +248,30 @@ flowchart TD
 
 | Test | Role | Limits |
 |---|---|---|
-| **Biplane radiographs** | First-line for suspected true foreign body — identifies most true foreign objects, steak bones, and free mediastinal or peritoneal air; gives location, size, shape, number; helps exclude an aspirated object | **Not readily seen:** fish or chicken bones, wood, plastic, glass, thin metal objects |
-| **Contrast radiography** | **Avoid before removal** (Rec 1) | Aspiration risk; contrast coats the object and mucosa and compromises subsequent endoscopy |
-| **Computed tomography (CT)** | May be useful; helpful for narcotic packets | May not detect radiolucent objects; sensitivity improved with **3-dimensional reconstruction**; false-negative scans reported in body packing |
-| **Metal detector** | Localizes most swallowed metal objects; especially helpful in pediatric patients | Metal objects only |
-| **Upper endoscopy** | Diagnostic **and** therapeutic; indicated for persistent esophageal symptoms even when radiographs are negative; proceed without radiographs for uncomplicated nonbony food bolus | — |
-| **Esophageal biopsy (mid + distal)** | After food impaction when EoE is suspected | Dilation may be deferred pending results |
+| **Biplane radiographs** | Location, size, shape, number; identify most true FBs, steak bones, free mediastinal or peritoneal air; help exclude aspiration (ASGE). ESGE: neck, chest and abdomen | **Missed:** fish or chicken bones, wood, plastic, glass, thin metal (ASGE; ESGE). ESGE: plain-film false negatives up to **47%** (biplanar if plain film negative); food bolus ~**87%** false negative; fish-bone sensitivity **32%** |
+| **CT** | ESGE Rec 3: **all suspected perforation** or complication that may need surgery (strong, low quality) — also shows abscess, mediastinitis, fistula. Fish bones: sensitivity 90%–100%, specificity 93.7%–100% (ESGE). Helpful for drug packets (ASGE) | May miss radiolucent objects; 3-dimensional reconstruction improves sensitivity; false-negative scans in body packing (ASGE). **Free air almost never seen** in FB perforation — look for thickened bowel, localized pneumoperitoneum, fat infiltration, obstruction (ESGE) |
+| **Contrast studies** | Avoid before removal (ASGE Rec 1) — see [[#Imaging]] | — |
+| **Metal detector** | Localizes most swallowed metal; helpful in children (ASGE) | Metal only |
+| **[[upper-endoscopy\|Upper endoscopy]]** | Diagnostic and therapeutic; persistent esophageal symptoms despite negative imaging; may proceed without radiographs for uncomplicated nonbony food bolus | — |
 
 ---
 
 ## Red Flags / Alarm Features
 
-**Emergent endoscopy (do not wait):**
-- Inability to manage secretions / complete esophageal obstruction.
-- Disk battery lodged in the esophagus.
-- Sharp-pointed object lodged in the esophagus.
-- Coin in the esophagus **with** drooling, chest pain, or stridor.
-
-**Surgery, not endoscopy:**
-- Peritonitis — immediate surgical evaluation.
-- Small-bowel obstruction.
-- Narcotic packets: failure to progress, signs of intestinal obstruction, or suspected rupture (add urgent medical consultation for drug toxicity).
-- Sharp-pointed object failing to progress after 3 days; object distal to the duodenum stationary >1 week and out of endoscopic reach.
-
-**Signs of perforation:**
-- Neck swelling, erythema, tenderness, or crepitus (oropharyngeal / proximal esophageal perforation).
-- Free mediastinal or peritoneal air on radiograph.
-
-**Nonspecific presentations that still warrant urgency** (young children, mentally impaired adults, psychiatric illness): choking, refusal to eat, vomiting, drooling, wheezing, blood-stained saliva, respiratory distress.
-
-**Symptoms the patient must report during observation:** abdominal pain, vomiting, persistent temperature elevations, hematemesis, melena.
+- **Emergent endoscopy:** unable to manage secretions (complete obstruction); disk battery or sharp-pointed object in the esophagus; esophageal coin with drooling, chest pain or stridor.
+- **Perforation:** neck or chest swelling, crepitus, erythema, tenderness, fever, tachycardia → CT; peritonitis → immediate surgical evaluation.
+- **Surgery, not endoscopy:** small-bowel obstruction; drug packets failing to progress, obstructing, or suspected ruptured.
+- **During observation:** abdominal pain, vomiting, persistent fever, hematemesis, melena.
 
 ---
 
 ## See Also
 
-[[eosinophilic-esophagitis]], [[esophageal-stricture]], [[esophageal-cancer]], [[achalasia]], [[dysphagia]], [[upper-endoscopy]], [[esophageal-dilation]], [[endoscopy-sedation]], [[device-assisted-enteroscopy]], [[capsule-endoscopy]], [[polypectomy]], [[proton-pump-inhibitors]], [[small-bowel-obstruction]]
+[[dysphagia]], [[eosinophilic-esophagitis]], [[esophageal-stricture]], [[esophageal-cancer]], [[achalasia]], [[distal-esophageal-spasm]], [[upper-endoscopy]], [[esophageal-dilation]], [[endoscopy-sedation]], [[device-assisted-enteroscopy]], [[capsule-endoscopy]], [[polypectomy]], [[proton-pump-inhibitors]], [[small-bowel-obstruction]]
 
 ---
 
 ## Sources
 
-1. [[esge-2016-foreign-bodies|ESGE 2016: Removal of Foreign Bodies in the Upper Gastrointestinal Tract in Adults — European Society of Gastrointestinal Endoscopy Clinical Guideline]]
-2. [[asge-2011-foreign-body-ingestion|ASGE Guideline: Management of Ingested Foreign Bodies and Food Impactions (2011)]]
+1. [[asge-2011-foreign-body-ingestion|ASGE Guideline: Management of Ingested Foreign Bodies and Food Impactions (2011)]]
+2. [[esge-2016-foreign-bodies|ESGE 2016: Removal of Foreign Bodies in the Upper Gastrointestinal Tract in Adults — European Society of Gastrointestinal Endoscopy Clinical Guideline]]

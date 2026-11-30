@@ -245,7 +245,7 @@ flowchart TD
 
 - **Measure the diameter before choosing a dilator** — by esophagography (optionally with a barium tablet), EndoFLIP, or a sizing technique; see [[esophageal-dilation#Establishing Esophageal Diameter]] for the full menu
 - Pediatric: esophagram before dilation to detect unrecognized narrowing; **dilate a symptomatic stricture or narrow-caliber esophagus regardless of disease activity** — adverse-event rates did not differ by activity in the largest pediatric series (68 dilations: no perforation, no significant hemorrhage, 14.7% postprocedure pain). Dilate at the index endoscopy, or defer until inflammation is controlled and re-assess if symptoms persist ([[asge-2026-eoe-endoscopic-management-part-2|ASGE 2026]], Statement 8)
-- **After an acute food bolus impaction:** EoE is found in as many as **33%** of food bolus impactions, so take biopsies of the **mid and distal esophagus** at that endoscopy and **defer dilation pending pathology**; use caution after a prolonged impaction ([[asge-2011-foreign-body-ingestion]])
+- **After an acute food bolus impaction:** EoE is found in as many as **33%** of food bolus impactions, so take biopsies of the **mid and distal esophagus** at that endoscopy; dilation **may be deferred pending pathology**; use caution after a prolonged impaction ([[asge-2011-foreign-body-ingestion]])
 
 ### Maintenance Therapy
 

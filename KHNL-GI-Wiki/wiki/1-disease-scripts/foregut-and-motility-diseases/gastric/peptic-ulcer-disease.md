@@ -45,7 +45,7 @@ quality_reviewed: 2026-11-11
 | **Stomach** | **>3 cm** | 10%–24% of all GUs in older literature; now rarely encountered with widespread antisecretory therapy. Barium may miss them — large, shallow craters |
 | **Duodenum** | **>2 cm** | Higher incidence of complications — bleeding, penetration, perforation. Barium may mistake them for the entire duodenal bulb, a pseudodiverticulum, or a true bulb diverticulum |
 
-- Across both sites, patients with giant ulcers are **older**, may present atypically (anorexia, weight loss), and have more aggressive disease: **mortality 10% vs 3%** and **urgent surgery 65% vs 12%** compared with smaller ulcers [[asge-2010-pud]]
+- Giant **gastric** ulcers: patients are **older**, may present atypically (anorexia, weight loss), and have more aggressive disease: **mortality 10% vs 3%** and **urgent surgery 65% vs 12%** compared with smaller ulcers [[asge-2010-pud]]
 - [[upper-endoscopy|Esophagogastroduodenoscopy (EGD)]] is preferred over barium here, and also excludes malignancy and the rare causes of giant ulcers — [[crohns-disease|Crohn's disease]], eosinophilic gastroenteritis, ischemia
 - No data clearly show that surveillance endoscopy of giant peptic ulcers improves outcomes, though documenting healing can be justified by their higher adverse-event rates [[asge-2010-pud]]
 

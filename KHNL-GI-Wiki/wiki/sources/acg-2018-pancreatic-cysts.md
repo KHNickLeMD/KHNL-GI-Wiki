@@ -130,7 +130,7 @@ Evidence grade key: "Strong" = evidence clearly shows benefit outweighs risk; "C
 - SEER-database analysis (assuming all pancreatic cancer arises in cysts): probability a cyst harbors malignancy **at the time of imaging 0.25%**; overall conversion rate to invasive cancer **0.24% per year**
 - Surgically resected series report far higher rates — pooled proportion of cysts with pancreatic cancer **15%** (27 studies, n=2,796); restricted to resected IPMNs, HGD-or-cancer **42%** (99 studies, n=9,249). *(Resection series are selected populations — this is the reason for the gap.)*
 - Suspected IPMNs followed non-operatively (n=3,980): overall risk of developing pancreatic cancer **2.8% (95% confidence interval [CI] 1.8–4.0%)**, ≈ **0.72%/year (95% CI 0.48–1.08)**
-- Side-branch IPMN pooled cumulative incidence of HGD or cancer (systematic review/meta-analysis, n=3,236; **"high risk" defined in that analysis as a mural nodule or dilated main pancreatic duct**):
+- IPMN pooled cumulative incidence of HGD or cancer (systematic review/meta-analysis, n=3,236; **"high risk" defined in that analysis as a mural nodule or dilated main pancreatic duct**):
 
 | | 1 year | 5 years | 10 years |
 |---|---|---|---|

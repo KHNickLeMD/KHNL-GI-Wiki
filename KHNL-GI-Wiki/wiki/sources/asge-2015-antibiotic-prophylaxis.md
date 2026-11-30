@@ -3,14 +3,15 @@ title: "ASGE Guideline: Antibiotic Prophylaxis for GI Endoscopy (2015)"
 category: source
 tags: [antibiotic-prophylaxis, infective-endocarditis, ercp, peg, eus-fna, cirrhosis, gi-bleeding, bacteremia, endoscopy, asge, guideline]
 created: 2026-06-27
-updated: 2026-10-20
+updated: 2026-11-30
+verified: 2026-11-30
 sources: []
 raw: "GI Guidelines/ASGE/ASGE 2015 Antibiotic Prophylaxis for Endoscopy.pdf"
 ---
 
 ## Bibliographic Info
 - **Article:** [Khashab MA, Chithadi KV, Acosta RD, et al. (ASGE Standards of Practice Committee). Antibiotic prophylaxis for GI endoscopy. Gastrointest Endosc 2015;81(1):81-89. doi:10.1016/j.gie.2014.08.008.](https://doi.org/10.1016/j.gie.2014.08.008)
-- **Authors:** Khashab MA, Chithadi KV, Acosta RD, Bruining DH, Chandrasekhara V, Eloubeidi MA, Fanelli RD, Faulx AL, Fonkalsrud L, Lightdale JR, Muthusamy VR, Pasha SF, Saltzman JR, Shaukat A, Wang A, Cash BD, DeWitt JM (ASGE Standards of Practice Committee)
+- **Authors:** Khashab MA, Chithadi KV, Acosta RD, Bruining DH, Chandrasekhara V, Eloubeidi MA, Fanelli RD, Faulx AL, Fonkalsrud L, Lightdale JR, Muthusamy VR, Pasha SF, Saltzman JR, Shaukat A, Wang A, Cash BD (ASGE Standards of Practice Committee)
 - **Year:** 2015
 - **Journal/Publisher:** Gastrointestinal Endoscopy 2015;81(1):81-89
 - **DOI:** [10.1016/j.gie.2014.08.008](https://doi.org/10.1016/j.gie.2014.08.008)
@@ -21,9 +22,9 @@ Update of the 2008 American Society for Gastrointestinal Endoscopy (ASGE) docume
 ## Summary
 American Society for Gastrointestinal Endoscopy (ASGE) Standards of Practice Committee guideline on periprocedural antibiotics for gastrointestinal (GI) endoscopy, addressing both prevention of infective endocarditis (IE) and prevention of local/remote infections. Endoscopy can cause transient bacteremia (highest with esophageal dilation 12–22%, variceal sclerotherapy up to 52%, and instrumentation of obstructed bile ducts), but clinically significant infection is extremely rare — among millions of procedures only ~25 temporally associated IE cases have been reported, and there is no causal link between endoscopy and IE nor evidence that prophylaxis prevents it. Transient bacteremia from routine daily activities (brushing, flossing, chewing) often exceeds endoscopy-associated rates.
 
-**Antibiotic prophylaxis is NOT indicated solely to prevent IE for any GI endoscopic procedure**, regardless of cardiac risk lesion, consistent with the American Heart Association's (AHA) shift away from procedure-based IE prophylaxis. The exception: patients with high-risk cardiac conditions who also have an established GI infection where enterococci may be part of the flora may receive coverage (directed at the infection, not the procedure).
+**Antibiotic prophylaxis is NOT indicated solely to prevent IE for any GI endoscopic procedure**, regardless of cardiac risk lesion, consistent with the American Heart Association's (AHA) shift away from procedure-based IE prophylaxis. The exception: patients with high-risk cardiac conditions who have an established GI infection where enterococci may be part of the flora, or who receive antibiotics to prevent wound infection or sepsis from a GI procedure — their regimen should include an agent active against enterococci (Table 2).
 
-Prophylaxis IS warranted in specific scenarios to prevent local infection: endoscopic retrograde cholangiopancreatography (ERCP) with anticipated **incomplete biliary drainage** (and after liver transplant or known/suspected obstruction with possible incomplete drainage); **percutaneous endoscopic gastrostomy/jejunostomy (PEG/PEJ)** placement (parenteral cefazolin); **endoscopic ultrasound (EUS)–guided fine-needle aspiration (FNA; EUS-FNA) of cystic lesions** (mediastinal, pancreatic/peripancreatic); and **all cirrhotic patients admitted with GI bleeding** (antibiotics started at admission regardless of endoscopy — ceftriaxone intravenous (IV), or oral norfloxacin if intolerant). Prophylaxis is NOT recommended for ERCP with complete drainage and no obstruction, EUS-FNA of solid lesions, synthetic vascular grafts/nonvalvular cardiovascular devices, or orthopedic prostheses; it is suggested for lower-GI endoscopy in continuous ambulatory peritoneal dialysis patients.
+Prophylaxis IS warranted in specific scenarios to prevent local infection: endoscopic retrograde cholangiopancreatography (ERCP) with anticipated **incomplete biliary drainage** (and after liver transplant or known/suspected obstruction with possible incomplete drainage); **percutaneous endoscopic gastrostomy/jejunostomy (PEG/PEJ)** placement (parenteral cefazolin); **endoscopic ultrasound (EUS)–guided fine-needle aspiration (FNA; EUS-FNA) of cystic lesions** (mediastinal, pancreatic/peripancreatic); and **all cirrhotic patients admitted with GI bleeding** (antibiotics started at admission regardless of endoscopy — ceftriaxone intravenous (IV), or oral norfloxacin if intolerant). Prophylaxis is NOT recommended for ERCP when obstruction is not suspected **or** complete drainage is anticipated, EUS-FNA of solid lesions, synthetic vascular grafts/nonvalvular cardiovascular devices, or orthopedic prostheses; it is suggested for lower-GI endoscopy in continuous ambulatory peritoneal dialysis patients.
 
 ## Key Findings / Claims
 
@@ -63,10 +64,14 @@ Prophylaxis IS warranted in specific scenarios to prevent local infection: endos
 12. We suggest administration of antibiotic prophylaxis before endoscopy of the lower GI tract in patients undergoing continuous ambulatory peritoneal dialysis. **(Very low quality)**
 
 ### Additional points
-- IE prophylaxis: high-risk cardiac conditions (Table 2) include prosthetic cardiac valve/prosthetic repair material, prior IE, unrepaired cyanotic congenital heart disease (CHD) (incl. palliative shunts/conduits), completely repaired CHD with prosthetic material/device within 6 months, repaired CHD with residual defects at/adjacent to a prosthetic patch/device, and cardiac transplant recipients with valvulopathy. Even for these, prophylaxis is not given solely for the endoscopic procedure.
-- **PEG/PEJ:** cefazolin ~30 min before placement reduces peristomal infection; methicillin-resistant *Staphylococcus aureus* (MRSA) decolonization where endemic.
+- IE prophylaxis: high-risk cardiac conditions (Table 2) include prosthetic (mechanical or bioprosthetic) cardiac valve, prior IE, unrepaired cyanotic congenital heart disease (CHD) (incl. palliative shunts/conduits), completely repaired CHD with prosthetic material/device within 6 months, repaired CHD with residual defects at/adjacent to a prosthetic patch/device, and cardiac transplant recipients with valvulopathy. Even for these, prophylaxis is not given solely for the endoscopic procedure.
+  - Table 2 statement (Low quality): in these patients with established GI infection where enterococci may be part of the flora, **or** receiving antibiotics to prevent wound infection/sepsis from a GI procedure, include an agent active against enterococci — penicillin, ampicillin, piperacillin, or vancomycin.
+- **Acute cholangitis:** treat with antibiotics; additional single-dose ERCP prophylaxis not recommended (ungraded text).
+- **PEG/PEJ:** cefazolin 1 g IV 30 min before the procedure reduces peristomal infection; where methicillin-resistant *Staphylococcus aureus* (MRSA) is prevalent, decontamination of patients who test positive on preprocedure screening.
+- **Peritoneal dialysis (with Rec 12):** International Society for Peritoneal Dialysis position — ampicillin 1 g plus a single dose of an aminoglycoside, ± metronidazole, IV immediately before the procedure may lower peritonitis risk; abdomen emptied of fluid before the procedure (ungraded text).
+- **Immunocompromised patients (ungraded text):** normal neutrophil counts (eg, organ transplant recipients, HIV) → routine prophylaxis not recommended. Severe neutropenia (absolute neutrophil count <500 cells/µL) and/or advanced hematologic malignancy → insufficient evidence; decision individualized.
 - **EUS-FNA cysts:** antibiotics (eg, fluoroquinolone) before and often 3–5 days after FNA of cystic lesions; rationale is cyst-infection prevention.
-- **Cirrhosis + GI bleed:** Cochrane meta-analysis (12 randomized controlled trials [RCTs], 1241 patients) — antibiotics reduce infections, rebleeding, and mortality; start at admission regardless of whether/when endoscopy occurs.
+- **Cirrhosis + GI bleed:** Cochrane meta-analysis (12 randomized controlled trials [RCTs], 1241 patients) — antibiotics reduce mortality, bacterial infections and infectious deaths; rebleeding and length of stay "may be reduced"; start at admission regardless of whether/when endoscopy occurs.
 
 ## Relevance to Wiki
 - Anchors the new concept page [[antibiotic-prophylaxis-endoscopy]] (when periprocedural prophylaxis is and is not indicated).
@@ -76,4 +81,4 @@ Prophylaxis IS warranted in specific scenarios to prevent local infection: endos
 ## Contradictions / Open Questions
 - No causal link between endoscopy and IE and no evidence prophylaxis prevents it — basis for recommending against procedure-based IE prophylaxis (aligns with AHA).
 - American Academy of Orthopaedic Surgeons (AAOS) 2009 statement recommending prophylaxis for all joint-replacement patients before invasive procedures was later withdrawn for lack of evidence; ASGE recommends against prophylaxis for orthopedic prostheses.
-- Evidence for EUS-FNA cyst prophylaxis and peritoneal-dialysis prophylaxis is low/very-low quality.
+- Evidence for EUS-FNA cyst prophylaxis and peritoneal-dialysis prophylaxis is low/very-low quality. The document grades peritoneal dialysis twice: Table 3 Low (⊕⊕◯◯) vs Rec 12 Very low (⊕◯◯◯).

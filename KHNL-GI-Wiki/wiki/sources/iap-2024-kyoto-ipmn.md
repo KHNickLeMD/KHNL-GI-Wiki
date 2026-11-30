@@ -3,7 +3,8 @@ title: "International Evidence-Based Kyoto Guidelines for the Management of Intr
 category: source
 tags: [ipmn, pancreatic-cysts, pancreatic-cancer, surveillance, high-risk-stigmata, worrisome-features, iap, guideline]
 created: 2026-11-12
-updated: 2026-11-12
+verified: 2026-11-30
+updated: 2026-11-30
 sources: []
 raw: "GI Guidelines/Other/IAP 2024 Kyoto Guidelines IPMN (Ohtsuka).pdf"
 ---
@@ -23,7 +24,7 @@ The fourth revision of the International Association of Pancreatology (IAP) cons
 
 **Two changes matter most clinically.** First, **endoscopic ultrasound (EUS) findings and EUS-guided fine-needle aspiration (FNA) cytology are now part of the HRS/WF assessment** — suspicious or positive cytology is itself an HRS. The working group does not recommend EUS in every case and acknowledges that its quality is operator- and resource-dependent. Second, the guideline **offers an exit from lifelong surveillance**: for a branch-duct IPMN (BD-IPMN) under 20 mm that has not changed and has no worrisome features over 5 years, the two options are "stop surveillance" or "continue surveillance for possible development of concomitant pancreatic ductal adenocarcinoma (PDAC)". The surveillance protocol for non-resected disease is simplified and stratified into three cyst-size bands.
 
-The HRS and WF criteria themselves are **unchanged from 2017** apart from two additions to WF (new onset or acute exacerbation of diabetes within the past year; cystic growth rate ≥2.5 mm/year, replacing the previous ≥5 mm/2 years). The panel explicitly considered and **rejected** two proposed revisions — raising the enhancing-mural-nodule HRS threshold to ≥10 mm and making any main pancreatic duct (MPD) dilation ≥5 mm a WF — for lack of supporting evidence.
+The nodule and MPD thresholds are **the same as in 2017**, and the WF list is "almost the same" apart from two additions (new onset or acute exacerbation of diabetes within the past year; cystic growth rate ≥2.5 mm/year, replacing the previous ≥5 mm/2 years); EUS cytology entering the HRS/WF assessment is the "one major revision". The panel explicitly considered and **rejected** two proposed revisions — raising the enhancing-mural-nodule HRS threshold to ≥10 mm and making any main pancreatic duct (MPD) dilation ≥5 mm a WF — for lack of supporting evidence.
 
 Other content: IPMN classification on imaging (branch-duct, main-duct, mixed); morphological subtypes (gastric, intestinal, pancreatobiliary) and their prognostic meaning; separation of intraductal oncocytic papillary neoplasm (IOPN) as a distinct entity; terminology rulings ("carcinoma in situ" is an acceptable synonym for high-grade dysplasia, "malignant IPMN" is discouraged); frozen-section and margin management; operative principles and post-resection surveillance; multifocal disease; concomitant PDAC; family history; and cyst-fluid molecular markers.
 
@@ -56,7 +57,8 @@ Other content: IPMN classification on imaging (branch-duct, main-duct, mixed); m
 - **Cyst size:** mean diameter of malignant IPMN is 30–40 mm; ≥30 mm is a WF (weak recommendation). Growth rate ≥2.5 mm/year is **recommended** as a WF — reported predictive rates range 0.96–3.5 mm/year, with 2.5 mm/year most frequently reported (CQ1-4; 2+, C).
 - **CA19-9 >37 U/L** for IPMN with IC: sensitivity 41–74%, specificity 85–96%. New-onset diabetes occurs in **25%** of IPMN patients and raises the risk of HGD (risk ratio 1.27) and IC (risk ratio 1.61); "new onset" and "acute exacerbation" are not formally defined.
 - **Thickened/enhancing cyst wall is an ambiguous factor** — no established measurement method or cut-off. One report gives an odds ratio of 3.51 for HGD/IC when septal thickness is ≥2.5 mm by EUS, comparable to the odds ratio of 3.36 for a ≥5 mm mural nodule.
-- **Multiple WF are additive** (CQ1-5; 2−, C): risk of HGD/IC rises stepwise with the count — **22% with 1, 34% with 2, 59% with 3, and 100% with ≥4 WF**. Where multiple HRS/WF are positive, the panel weakly recommends using a **nomogram** to weigh the operative indication (reported area under the curve 0.739–0.955; CQ2-4; 2+, C). Nomogram limitations: several do not distinguish BD- from MD-IPMN, small resected-IPMN numbers in some regions, and lack of external validation.
+- **Multiple WF are additive** (CQ1-5; 2−, C): risk of HGD/IC rises stepwise with the count — **22% with 1, 34% with 2, 59% with 3, and 100% with ≥4 WF**. If multiple HRS/WF are positive, it is **weakly recommended to carefully consider indications for surgery** using diagnostic tools such as **nomograms** (CQ1-5).
+- **Nomograms during surveillance** (CQ2-4; 2+, C): could be useful in predicting HGD/IC of IPMN during surveillance, but additional studies and new methods are needed to improve accuracy; reported area under the curve 0.739–0.955. Nomogram limitations: several do not distinguish BD- from MD-IPMN, small resected-IPMN numbers in some regions, and lack of external validation.
 - **"Increase in size of MPD" was considered as a WF and not included** — insufficient evidence on this dynamic measure.
 - Cytology graded "suspicious" or "positive" by World Health Organization definition carries an absolute HGD/IC risk of **91–100%** and **100%** respectively, which is why cytology joined the HRS list (CQ4-8; 2+, C).
 - **The guideline deliberately keeps the terms "HRS" and "WF" rather than "absolute" and "relative" indication for surgery** — operative indication rests on the degree of suspicion *plus* the patient's general condition, comorbidity, life expectancy and preference.
@@ -68,6 +70,16 @@ Other content: IPMN classification on imaging (branch-duct, main-duct, mixed); m
 - **Asymptomatic cysts ≤5 mm:** management remains controversial; for the time being surveillance is still recommended.
 - **Mixed IPMN categories left unchanged** despite acknowledged imaging–pathology discordance in both directions.
 - **Incidence:** pancreatic cysts on 1.2–2.6% of CT and 2.4–49.1% of MRI; population-based 2.6% (Germany), 2.2% (Korea), rising with age (0% in the 20s, 0.2% in the 30s, 6.6% in the 70s on ultrasound screening). **~80% of incidentally discovered cysts are BD-IPMN.**
+
+### Management algorithm for suspected BD-IPMN (Fig. 3)
+
+- **Any HRS** → **consider surgery, if clinically appropriate**.
+- **No HRS, any WF** → are any of: (i) repeated acute pancreatitis worsening quality of life; (ii) multiple WF augmenting the likelihood of HGD/IC; (iii) young, fit for surgery?
+  - **Yes** → consider surgery, if clinically appropriate.
+  - **No** → is the only WF **cyst ≥30 mm alone**? Yes → size-based surveillance (below). No → **surveillance at 1–6-month intervals according to estimated risk**.
+- **No HRS, no WF** → size-based surveillance (below).
+- **Progression** on surveillance → back to the HRS assessment. **No progression:** <20 mm → stop if stable for 5 years, or continue; ≥20 mm → continue surveillance.
+- Text (p. 260): an operation should be considered in patients with repeated episodes of acute pancreatitis.
 
 ### Surveillance of non-resected IPMN
 
@@ -106,6 +118,7 @@ Other content: IPMN classification on imaging (branch-duct, main-duct, mixed); m
 - **Three morphological subtypes** (CQ4-2; 2+, C): **gastric** (most frequent, mostly LGD BD-IPMN, best prognosis), **intestinal** (intermediate; mostly colloid carcinoma, prognostically more favourable than ordinary PDAC), **pancreatobiliary** (highest risk of neoplastic progression; tubular ductal adenocarcinoma). Where several subtypes coexist, assign the subtype of the **highest grade of dysplasia**. **Low-grade gastric IPMNs are ancestors of co-occurring high-grade components and cannot be dismissed as no-risk.**
 - **IOPN is a distinct entity and should be separated from IPMN** (CQ4-3; 2+, C) — recurrent *PRKACA*/*PRKACB* fusion genes.
 - **Mutations:** KRAS 60–70%, GNAS 50–70%, RNF43 15%. KRAS is a founder mutation; TP53, CDKN2A and SMAD4 are progressor mutations. **KRAS and GNAS are not reliably associated with prognosis of resected IPMN** (CQ4-4; 2+, C); genetic studies underscore multifocality and polyclonality, suggesting IPMN is a disease of the whole pancreas.
+- **Associated vs concomitant carcinoma** (CQ4-5; 2+, C): clinical and pathological features accurately distinguish IPMNs with associated vs concomitant carcinomas in most cases; concordant or discordant genetic alterations may help in challenging cases. Mimickers of IPMN may co-occur with PDAC and should be distinguished pathologically from true IPMNs.
 - **Mimickers to exclude pathologically:** MCN (ovarian-type stroma), intraductal tubulopapillary neoplasm (no mucin secretion, no MUC5AC), retention cyst (flat columnar lining, upstream obstruction), large-duct-type PDAC (invasive dilated ducts without ductal contour).
 - **Frozen section at the margin** (CQ4-6; 2+, C): **LGD at the margin does not justify completion pancreatectomy**; HGD or IC at the margin warrants clinical consideration of additional resection; **a denuded duct is not a negative margin** and further resection should be considered. HGD and IC are often grossly indistinguishable from LGD, so a representative frozen section cannot exclude them.
 - **T staging** (CQ4-7, ungraded): measure and report the **size of the invasive component separately** from the IPMN, microscopically in cm. Verona recommended sub-staging T1 as 1a ≤0.5 cm, 1b >0.5 and ≤1 cm, 1c >1 cm, and discouraged "minimally invasive"; few reports have followed this.
@@ -128,6 +141,7 @@ Other content: IPMN classification on imaging (branch-duct, main-duct, mixed); m
 - **Risk factors for clinically significant remnant lesions** (CQ3-4; 2+, C): **HGD on the initial pathology** and **family history of pancreatic cancer**. HGD marks an aggressive phenotype that disseminates through the gland by intraductal spread (skip progression).
 - **Three mechanisms** of remnant lesions: new or progressing multifocal IPMN; true recurrence of the resected IPMN (margin-positive local recurrence or margin-negative skip progression); and concomitant PDAC. Only the second is real recurrence.
 - Outcomes after resection of IPMN with IC mirror ordinary PDAC — distant recurrence in liver, peritoneum, node or lung, with **equivalent stage-for-stage overall survival**.
+- **Fig. 5 — after resection:** invasive carcinoma → **same surveillance as ordinary PDAC** (follow the protocol used in the country/region); non-invasive lesion → every 1 year without a risk factor, or every 6 months with one; continue until unfit for surgery.
 
 ### Concomitant PDAC, multifocality, family history, extra-pancreatic neoplasms
 
@@ -139,7 +153,7 @@ Other content: IPMN classification on imaging (branch-duct, main-duct, mixed); m
 
 ### Chemotherapy, radiotherapy, ablation
 
-- No established role for chemotherapy or radiotherapy in unresectable IPMN with IC, nor for adjuvant/neoadjuvant therapy in resectable disease; in practice most physicians use ordinary PDAC regimens. Node-positive, MUC2-negative tubular carcinoma may benefit from adjuvant chemotherapy.
+- No established role for chemotherapy or radiotherapy in unresectable IPMN with IC, nor for adjuvant/neoadjuvant therapy in resectable disease (lack of high-quality evidence); in practice most physicians use ordinary PDAC regimens. Fig. 5 operative principle (vi): "adjuvant or neoadjuvant treatment is option". Node-positive, MUC2-negative tubular carcinoma may benefit from adjuvant chemotherapy.
 - **Cyst ablation (ethanol ± gemcitabine/paclitaxel) should only be done in a clinical trial.** Reported efficacy 9–72%, adverse events 9–23%, most commonly pancreatitis. Candidate profile in the literature: contraindication to surgery but long life expectancy, unilocular or oligolocular mucinous cyst without definite MPD communication, larger cysts without a mural nodule.
 
 ## Relevance to Wiki
@@ -152,7 +166,7 @@ Other content: IPMN classification on imaging (branch-duct, main-duct, mixed); m
 
 ## Contradictions / Open Questions
 
-- **Supersedes [[acg-2018-pancreatic-cysts]] on IPMN surveillance intervals and risk criteria** (same tier, newer publication date). ACG 2018 drives surveillance from cyst size bands of its own and uses its own feature list; Kyoto 2024 uses the HRS/WF framework with 6/18-month, 6/6/12-month and 6-month protocols by size. Both remain cited: ACG 2018 still owns cyst typing, the cyst-fluid CEA and amylase cutoffs, and management of the non-IPMN entities, none of which Kyoto addresses the same way.
+- **Differs from [[acg-2018-pancreatic-cysts]] on IPMN surveillance intervals and risk criteria.** ACG 2018 drives surveillance from cyst size bands of its own and uses its own feature list; Kyoto 2024 uses the HRS/WF framework with 6/18-month, 6/6/12-month and 6-month protocols by size. Kyoto is an international (non-US) consensus: under the wiki's US-over-non-US rule, where ACG 2018 makes a recommendation, ACG 2018 governs and Kyoto is shown as the contradiction; Kyoto fills only what ACG 2018 does not address.
 - **Stopping surveillance** — Kyoto 2024 permits discontinuation at 5 years for a stable BD-IPMN <20 mm, while deliberately presenting "continue" as an equally acceptable option and warning that it may not apply to younger patients or those with familial/genetic risk. This is a genuine open question the guideline declines to close, not a recommendation to stop.
 - **The concomitant-PDAC risk is region-dependent and the panel says so:** 3–5× the age-matched population in Japanese series, but similar to the general population in Western series. Cited as a possible artefact of pathological sampling and awareness.
 - **Internal tension on mural-nodule size:** the panel reports evidence that a **10 mm** nodule height on EUS predicts HGD/IC far better (odds ratio 7.90) than 5–10 mm (odds ratio 2.93), then **keeps 5 mm** as the HRS threshold for lack of evidence strong enough to revise. The same applies to the MPD threshold. Readers who recall a proposed ≥10 mm nodule rule should know it was considered and rejected.

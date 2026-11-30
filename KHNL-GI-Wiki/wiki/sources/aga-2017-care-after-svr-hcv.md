@@ -3,7 +3,8 @@ title: "AGA Institute Clinical Practice Update — Expert Review: Care of Patien
 category: source
 tags: [hepatitis-c, hcv, svr, daa, hcc-surveillance, varices, fibrosis, elastography, cirrhosis, aga]
 created: 2026-09-16
-updated: 2026-09-16
+updated: 2026-11-30
+verified: 2026-11-30
 sources: []
 raw: "GI Guidelines/AGA/AGA 2017 CPU Care After SVR in HCV.pdf"
 ---
@@ -20,7 +21,7 @@ raw: "GI Guidelines/AGA/AGA 2017 CPU Care After SVR in HCV.pdf"
 
 ## Summary
 
-Answers the question that begins the day a patient is cured: **who stays in follow-up, who is discharged, with which tests, how often, and for how long.** Sustained virologic response (SVR) after all-oral direct-acting antiviral (DAA) therapy is virologic cure — late relapse in the absence of reinfection occurs in <1% (0.2–0.5% in the two largest series) — but cure reduces risk **relatively, not absolutely**. Liver damage already accrued before SVR continues to carry risk, and the dominant residual risk is **hepatocellular carcinoma (HCC)**.
+Answers the question that begins the day a patient is cured: **who stays in follow-up, who is discharged, with which tests, how often, and for how long.** Sustained virologic response (SVR) after all-oral direct-acting antiviral (DAA) therapy is virologic cure — late relapse in the absence of reinfection occurs in <1% (true relapse 4/1054 and 5/3004 in the two largest series) — but cure reduces risk **relatively, not absolutely**. Liver damage already accrued before SVR continues to carry risk, and the dominant residual risk is **hepatocellular carcinoma (HCC)**.
 
 The organizing variable throughout is **pretreatment fibrosis stage**. Stage F3 or cirrhosis → indefinite twice-yearly HCC surveillance and variceal screening. Stages F0–F2 → no HCC surveillance. The update explicitly rejects two intuitive moves: **intensifying** screening in the immediate post-SVR window, and **relaxing or stopping** it when noninvasive fibrosis measures improve. No elastography score, and no serum fibrosis index, has been shown to identify a post-SVR patient whose HCC risk has fallen far enough to stop surveillance — the update's central negative finding.
 
@@ -52,7 +53,7 @@ The 2016 alarm over accelerated **recurrent** HCC after DAA therapy is reviewed 
 
 ### Definitions and thresholds
 - **SVR12** = undetectable HCV RNA 12 wk after completion of treatment, on a highly sensitive polymerase chain reaction (PCR) assay, **lower limit of detection <12 IU/mL**.
-- Late relapse (true relapse, not reinfection) after SVR12: **0.5%** (5/1054, paritaprevir/ritonavir/ombitasvir + dasabuvir; 3 by wk 24, 1 by wk 48, all genotype 1a) and **0.2%** (5/3004, sofosbuvir-containing).
+- Virologic failure after SVR12: **5/1054 (0.5%)** with paritaprevir/ritonavir/ombitasvir + dasabuvir — **4 true relapses** (3 by wk 24, 1 by wk 48, all genotype 1a) + 1 reinfection; true relapse **0.2%** (5/3004, sofosbuvir-containing).
 - HCC surveillance interval: **every 6 months** (twice annually), liver imaging **± AFP** — AFP is adjunctive or optional, not required.
 - Imaging modality: **ultrasound (US)** is the recommended modality. Computed tomography (CT) and magnetic resonance imaging (MRI) have better sensitivity for small HCC; consider cross-sectional imaging where US is limited — **obesity, "indeterminate" lesions, inadequate parenchymal visualization**.
 - Fibrosis stage driving the decision is the **pretreatment** stage: F3/F4 → surveil; F0–F2 → do not.
@@ -90,7 +91,7 @@ Four scenarios, by what the prior endoscopy showed:
 - Position: insufficient evidence to change surveillance strategy, and insufficient evidence to withhold DAA therapy after locoregional HCC treatment. Some clinicians may intensify imaging to every 3 months for a year — offered as an option, not advice.
 
 ### Reinfection and lifestyle
-- Reinfection incidence in people who inject drugs: **4.6/100 person-years** (95% CI 1.7–10.0) at 24 wk post-treatment; **1.7/100 person-years** with a history of injection drug use, rising to **4.9/100 person-years** in those who relapse to injection use.
+- Reinfection incidence in patients treated in addiction treatment centers (many actively using illicit drugs during treatment): **4.6/100 person-years** (95% CI 1.7–10.0) at 24 wk post-treatment; **1.7/100 person-years** with a history of injection drug use, rising to **4.9/100 person-years** in those who relapse to injection use.
 - Monitor by periodic HCV RNA for as long as exposure risk continues; refer to addiction management.
 - **Alcohol: no safe limit established post-SVR.** Avoid significant intake in all; **complete abstinence is prudent in advanced fibrosis or cirrhosis.**
 - Evaluate all SVR patients for modifiable injury: alcohol, drug use, fatty liver, diabetes. Diabetes remains an HCC risk factor post-SVR, including in non-cirrhotics.

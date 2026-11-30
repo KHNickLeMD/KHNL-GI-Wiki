@@ -6,6 +6,29 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-11-30] lint | Quality review — release sweep (manual, evening, by budget $40)
+
+**Start state:** `git pull --rebase` up to date. Queue: 317/380 pages quality-reviewed, 177/380 verified; 374/503 source pages verified.
+
+**Skipped (same reasons as the earlier run today):** NCCN-sourced pages (EULA hold, awaiting Nick); [[drug-induced-liver-injury]] ([[aasld-2022-dili]] needs re-extraction).
+
+**Hygiene:** stray tracked scratch file `.tmp-fc-q3.txt` (committed by the 14:00 UTC cron pass) removed.
+
+**Source pages verified (fresh agent each, against `raw:`):**
+
+- [[colan-hernandez-2020-eus-fna-panc-cyst-antibiotics]] — ~45 claims; **1 management**: incompletely drained cysts were listed as possibly still warranting prophylaxis — authors found no added risk and would **not** recommend it; immunosuppression "underpowered" not in source (authors cite inclusion of higher-risk patients as a strength); "low-quality GRADE" on the ASGE suggestion not in this file → removed; per-protocol result added. `verified: 2026-11-30`.
+- [[asge-2015-antibiotic-prophylaxis]] — ~90 claims; 12/12 recs and Table 3 correct. **4 management**: summary's ERCP "complete drainage **and** no obstruction" → "or" (Rec 3); Table 2 enterococcal-coverage statement added (incl. antibiotics given to prevent wound infection/sepsis); PEG cefazolin dose (1 g IV) and MRSA screen-positive qualifier; Rec 12 peritoneal-dialysis regimen (ampicillin 1 g + aminoglycoside ± metronidazole; drain fluid) and immunocompromised/neutropenia guidance added. Minor: acute cholangitis statement; rebleeding "may be reduced"; "prosthetic repair material" not in source; DeWitt not an author; Table 3 vs Rec 12 grade inconsistency surfaced. All confirmed in the text layer. `verified: 2026-11-30`.
+- [[esge-2016-foreign-bodies]] — ~75 claims; 13/13 recs and Table 3 correct. **2 management**: pulmonary edema is from **water-soluble** contrast (contraindicated with suspected obstruction), not barium — water-soluble option added; stricture/Schatzki ring → dilate **same session** without substantial mucosal damage, PPI + dilation at 2–4 weeks only with abrasion/erythema. Added Rec 13 follow-up (admission criteria, daily/3–4-day radiographs, surgery if no progress past Treitz in 3 days) and body-packing 2–5% failure — confirmed in the text layer. **Source-priority fix:** page claimed ESGE "governs" over ASGE 2011 on gastric batteries — rewritten per US-over-non-US (ASGE governs; ESGE fills gaps). `verified: 2026-11-30`.
+- [[acg-2013-eoe]] — ~115 claims; 21/21 recs correct. 3 minor: "no spacer" not in source; 30–60-min nothing-by-mouth is fluticasone-only; top evidence level is "strong" in the methods. `verified: 2026-11-30`.
+- [[iap-2024-kyoto-ipmn]] — ~150 claims, no wrong numbers/signs/grades. **1 management:** Fig. 3 management branches (HRS → consider surgery; WF + repeated pancreatitis / multiple WF / young-fit → consider surgery; cyst ≥30 mm alone → size surveillance; otherwise 1–6-month surveillance; progression loops back) added off the rendered figure; Fig. 5 post-resection surveillance (invasive → as PDAC) and "adjuvant or neoadjuvant treatment is option" added. Minor: nomogram recommendation is CQ1-5 (CQ2-4 is a separate surveillance statement); CQ4-5 captured; "HRS unchanged from 2017" vs cytology-added inconsistency fixed. **Source-priority fix:** "supersedes ACG 2018 (same tier, newer)" rewritten — Kyoto is non-US, ACG 2018 governs where it speaks. Copy fixed: [[intraductal-papillary-mucinous-neoplasm]] nomogram line. `verified: 2026-11-30`.
+- [[aga-2025-endoscopic-enteral-access]] — ~110 claims; commentary CPU with no numbered statements (page correct). 3 minor: platelet threshold unit **/mL → /µL** (copies fixed on [[enteral-access]] and its card `7-concepts/enteral-access.md`); hold-and-resume advice covers anticoagulants generally ("in particular" UFH); full blood count + coagulation testing added. No CC licence. `verified: 2026-11-30`.
+- [[asge-2010-pud]] — ~95 claims; 12/12 recs and symbols correct. 5 minor: endoscopy reduces need for surgery (not rebleeding); giant-ulcer 10% vs 3% / 65% vs 12% figures are **gastric** only (copies fixed on [[peptic-ulcer-disease]] and its card); age <50 H. pylori testing is "may", NSAIDs stopped "if possible"; rebleeding "as many as" 10%; "supersedes" not in source. `verified: 2026-11-30`.
+- [[aga-2017-care-after-svr-hcv]] — ~75 claims; 11/11 BPAs verbatim, ungraded (correct). 2 minor: 5/1054 (0.5%) is all virologic failure — 4 relapses + 1 reinfection; 4.6/100 person-years is patients treated in addiction centres, not "people who inject drugs". `verified: 2026-11-30`.
+
+**Pages:**
+
+---
+
 ## [2026-11-30] lint | Quality review — release sweep (manual, by budget $40)
 
 **Start state:** `git pull --rebase` up to date. Queue: 315/380 pages quality-reviewed, 172/380 verified; 370/503 source pages verified.
