@@ -6,6 +6,10 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-11-30] ops | Cron spend cut (credit limit)
+
+The 06:00 full pass hit the 5-hour plan limit ("out of usage credits") partway through the review step. Nick asked for lower cron usage. `lint-cron.sh` changes: lint $25 → $15, quality review $40 → $20, card step stays at $10. Nominal spend goes from ~$250/day to ~$150/day; the 06:00 run drops from $75 to $45. Models and effort are unchanged (Opus, high). Backup: `lint-cron.sh.bak-2026-11-30`. The review sweep now moves about half as fast.
+
 ## [2026-11-30] lint | Quality review — release sweep (manual, evening, by budget $40)
 
 **Start state:** `git pull --rebase` up to date. Queue: 317/380 pages quality-reviewed, 177/380 verified; 374/503 source pages verified.
