@@ -58,6 +58,42 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
   - The existing card files for both pages test no line that changed. Their `page_updated` is now behind the page; the card pass will diff it.
 - `ingest: partial` removed.
 
+**Pick 2 (started with ~$12 left):** `BSG 2026 Adult Coeliac Disease (Penny).pdf` (~29,400 words; next-smallest backlog file). Licence: CC BY-NC 4.0 (p. 1 and p. 24), plus the BMJ text-and-data-mining / AI-training stamp on every page. No images were embedded; all figures were redrawn.
+
+**`[[bsg-2026-adult-coeliac-disease]]` — new source (Penny HA, Shiha MG, Raju SA, et al. *Gut* 2026; doi:10.1136/gutjnl-2025-337747). Verified, propagation pending.**
+- *Extract* (fresh agent; whole file; pp. 5, 7–9, 11, 17, 18, 20, 21 rendered):
+  - All **40** statements are numbered by the document per type: REC 1–15 (GRADE certainty + strong/conditional), GPS 1–19 and EO 1–6 (ungraded). Agreement % and abstentions are out of 33.
+  - Tables 1–6 and Boxes 1–8 recreated, including the Box 8 persistent-villous-atrophy score (0–1 / 2 / ≥ 3 → 5% / 16% / 73%).
+  - Figures 1A–C and 3 redrawn as role-class Mermaid flowcharts; Figure 2 (follow-up schedule) recreated as a table.
+  - 6 internal inconsistencies surfaced, e.g. non-responsive disease at 12 months in the text vs > 6–12 months in Figure 3, and the type 2 refractory IHC threshold 40–50% vs 40%.
+- *Gate:*
+  - ABSENT 1: "2 day", printed as "first two days" on p. 12.
+  - NOMATCH 3: summary and US-comparison prose, all checked by the verifier.
+  - SIGN 42: read rendered by the extractor and verifier.
+- *Verify* (fresh agent, ~180 claims; 40/40 statements, grades and %, all figures, Box 8 and Table 6 rendered; every US comparison checked in the ACG 2022, AGA 2019, AGA 2022 and AGA 2020 IDA raw files): **0 management, 1 minor.** The AGA 2020 IDA Rec 6 population dropped "and plausible celiac disease"; fixed. `verified: 2026-11-30`.
+- **Stays `ingest: partial`.** Propagation was not started: with ~$6 left there was not enough budget for propagation plus a changed-line check. **Next pass: propagate first, from the verified source page's *Relevance* section.**
+  - US-silent targets:
+    - [[celiac-disease]]: selective IgA deficiency cut-offs, biopsy handling and report (Box 1), potential and seronegative coeliac disease, Box 8 score, follow-up schedule, bone and vaccine statements, refractory disease flow cytometry and drug detail.
+    - [[capsule-endoscopy]] / [[device-assisted-enteroscopy]] (REC 14).
+    - [[upper-endoscopy]] (REC 4).
+    - [[thiopurines]] (refractory type 1).
+  - US governs: no-biopsy diagnosis, Marsh 1 handling, gluten challenge, oats strength, serology schedule, non-responsive disease timing, pneumococcal vaccine, first-line refractory disease therapy.
+- `index.md`: source row added (Sources → BSG, after BSG 2018).
+- *Cards:* none yet; that step comes after propagation.
+
+**Not run this pass:** *Validate the stalest pages*, *Expand stubs*, *Fill coverage gaps* and *Slim long pages* are **paused (ingest backlog)**. The *Quality review* and card passes were not run because they are separate cron steps. The deck was not rebuilt because no card files were touched.
+
+**Housekeeping:** a scratch script briefly overwrote the tracked repo-root `.rawdiff.py`. It was restored from HEAD before the first commit; the file is unchanged.
+
+**Backlog status:** backlog mode stays **ON**.
+- 4 non-US guideline/consensus files remain untouched: Fiesole 2026, IAP 2025, Maastricht VI, UEG-ESNM 2025.
+- BSG 2026 coeliac is verified but awaiting propagation (`ingest: partial`).
+- Not backlog:
+  - NCCN ×3 are skipped under the EULA hold.
+  - IANS 2024 has no text layer.
+  - The 7 co-published USMSTF twins are already covered by their twin source pages.
+  - The gated lectures are untouched; they need Nick's names.
+
 ---
 
 ## [2026-11-30] update | Card pass — dedup, re-card 4 verified pages, card quality review
