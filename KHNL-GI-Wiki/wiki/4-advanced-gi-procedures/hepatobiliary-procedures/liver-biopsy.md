@@ -4,6 +4,8 @@ category: advanced-procedure
 tags: [liver-biopsy, hepatology, fibrosis-staging, percutaneous, transjugular, eus-guided, coagulation, complications, specimen-adequacy]
 created: 2026-06-04
 updated: 2026-11-30
+quality_reviewed: 2026-11-30
+verified: 2026-11-30
 sources: [aasld-2026-expo-liver-biopsy, aasld-2009-liver-biopsy, aga-2021-cirrhosis-coagulation, acg-2025-eus-quality, aga-2023-nafld-noninvasive-biomarkers, aasld-2024-nilda-blood, multisociety-2026-psvd-ncpf-criteria]
 ---
 
@@ -97,7 +99,7 @@ flowchart TD
 ## Technique
 
 ### Percutaneous
-- **Setup:** supine, right arm behind the head; local anesthesia (lidocaine 1%) from skin to peritoneum; moderate sedation optional ([[aasld-2009-liver-biopsy]]). Operators: gastroenterologists, hepatologists or radiologists, with formal training ([[aasld-2026-expo-liver-biopsy]]).
+- **Setup:** supine, right arm behind the head; local anesthesia (lidocaine 1%) from skin to peritoneum; sedation selective, light sedation preferred ([[aasld-2009-liver-biopsy]] Rec 10, Class IIb, Level B). Operators: gastroenterologists, hepatologists or radiologists, with formal training ([[aasld-2026-expo-liver-biopsy]]).
 - **Imaging:** **imaging localization immediately before or in real time for every adult percutaneous biopsy** ([[aasld-2026-expo-liver-biopsy]], Statement 5). **Stronger than 2009**, which made ultrasound marking preferred but not mandatory (Rec 13, Class I, Level B). **Ultrasound preferred** over computed tomography (CT) — no radiation, real-time adjustment, cheaper; keeps the path off gallbladder, large vessels, colon and lung.
 - **Needle:** **≥16-gauge preferred** ([[aasld-2026-expo-liver-biopsy]], Statement 11). Cutting (Tru-Cut style, spring-loaded) or core-aspiration (Menghini, Jamshidi, Klatskin); **suspected [[cirrhosis]] → cutting needle** — suction fragments cirrhotic cores (Rec 27, Class I, Level B).
 
@@ -135,7 +137,7 @@ flowchart TD
 - Outside AASLD 2026's scope. Needle or wedge under direct vision with direct bleeding control; **wedge biopsies overestimate fibrosis** (subcapsular); laparoscopy diagnosed cirrhosis more accurately than percutaneous biopsy in most comparisons ([[aasld-2009-liver-biopsy]]).
 
 ## Pre-Procedure Coagulation Assessment
-**No international normalized ratio (INR) or platelet threshold defines high risk.** AASLD Guidance on Procedural Bleeding classes **both percutaneous biopsy and TJLB as high-bleeding-risk** but names **no INR or platelet threshold requiring correction**; bleeding risk shows no clear difference with vs without cirrhosis ([[aasld-2026-expo-liver-biopsy]]). Same message in 2009: no PT-INR or platelet cutoff reliably predicts bleeding — decide by local practice and risk–benefit (Rec 18, Class I, Level C). Rebalanced hemostasis: [[cirrhosis-hemostasis]].
+**No international normalized ratio (INR) threshold defines high risk; risk rises as platelets fall, but transfusion cutoffs are unclear.** AASLD Guidance on Procedural Bleeding classes **both percutaneous biopsy and TJLB as high-bleeding-risk** but names **no INR or platelet threshold requiring correction**; bleeding risk shows no clear difference with vs without cirrhosis ([[aasld-2026-expo-liver-biopsy]]). Same message in 2009: no PT-INR or platelet cutoff reliably predicts bleeding — decide by local practice and risk–benefit (Rec 18, Class I, Level C). Rebalanced hemostasis: [[cirrhosis-hemostasis]].
 
 | Situation | Guidance |
 |---|---|
@@ -257,7 +259,7 @@ Same three indications as adults (Statement 15). **Choose the approach by tissue
 
 ## Noninvasive Alternatives
 - Sequential noninvasive testing is the routine first step for fibrosis staging; pathway and cutoffs: [[noninvasive-liver-disease-assessment]] and [[liver-stiffness-measurement]]. AASLD 2026 expects NILDA to **complement histology, not eliminate it**.
-- **Biopsy anyway when** noninvasive tests are **indeterminate or discordant**, conflict with other clinical, laboratory or radiologic findings, or an **alternative etiology** is suspected ([[aga-2023-nafld-noninvasive-biomarkers|AGA 2023]], Best Practice Advice 6; same sense as AASLD 2026 Statement 2).
+- **Biopsy anyway when** noninvasive tests are **indeterminate or discordant**, conflict with other clinical, laboratory or radiologic findings, or an **alternative etiology** is suspected ([[aga-2023-nafld-noninvasive-biomarkers|AGA 2023]] Best Practice Advice 6, in NAFLD; same sense as AASLD 2026 Statement 2).
 - Blood-based NILDA is **not** for following fibrosis progression or regression — AASLD **suggests against** it (Statement 8, ungraded) ([[aasld-2024-nilda-blood]]).
 
 ## See Also

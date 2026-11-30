@@ -4,6 +4,8 @@ category: disease-script
 tags: [gerd, reflux, esophageal, foregut, motility]
 created: 2026-05-15
 updated: 2026-11-30
+quality_reviewed: 2026-11-30
+verified: 2026-11-30
 sources: [asge-2024-gerd, acg-2021-gerd, lyon-2024-gerd-diagnosis, aga-2024-pcab, aga-2023-extraesophageal-gerd, afs-2024-ge-valve-after-antireflux-surgery, aga-2022-personalized-gerd, aga-2020-functional-heartburn]
 ---
 
@@ -227,7 +229,7 @@ flowchart TD
 - Regurgitation as the primary PPI-refractory symptom + objectively documented reflux → consider antireflux surgery or TIF (Refractory 4, Conditional/Low)
 - Surgery-vs-medical data and technique trade-offs: [[antireflux-surgery]]
 
-**Recurrent GERD or new late dysphagia after antireflux surgery:** Hill and AFS grades describe the native valve only; describe the operated valve with the AFS 2024 post-surgical schema (groove depth, collar apposition, valve length, squamocolumnar junction position, and whether the hiatal aperture is still visible in retroflexion) — on [[antireflux-surgery#Endoscopic Assessment of the Post-Surgical GE Valve|antireflux surgery]] ([[afs-2024-ge-valve-after-antireflux-surgery|AFS 2024]]).
+**Recurrent GERD or new late dysphagia after antireflux surgery:** no standardized reporting method existed for the operated valve (after MSA, assess it as in the non-operated patient); describe a fundoplication valve with the AFS 2024 post-surgical schema (groove depth, collar apposition, valve length, squamocolumnar junction position, and whether the hiatal aperture is still visible in retroflexion) — on [[antireflux-surgery#Endoscopic Assessment of the Post-Surgical GE Valve|antireflux surgery]] ([[afs-2024-ge-valve-after-antireflux-surgery|AFS 2024]]).
 
 ### Extraesophageal GERD Manifestations
 

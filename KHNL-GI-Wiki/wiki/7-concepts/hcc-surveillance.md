@@ -3,11 +3,11 @@ title: "HCC Surveillance"
 category: concept
 tags: [hcc, hepatocellular-carcinoma, surveillance, cirrhosis, hepatitis-b, biomarker, afp, galad]
 created: 2026-06-01
-updated: 2026-11-28
-sources: [easl-2024-genetic-cholestatic-liver-diseases, easl-2025-autoimmune-hepatitis, aga-2026-hcc-surveillance, acg-2026-preventive-care-cirrhosis, aasld-2023-hcc, aasld-idsa-2025-chb-treatment, aga-2020-hcc-screening-nafld, acr-2024-li-rads-us-surveillance-core, papatheodoridis-2016-page-b, aga-2026-older-adult-cyst-hcc-surveillance]
+updated: 2026-11-30
+sources: [easl-2024-genetic-cholestatic-liver-diseases, easl-2025-autoimmune-hepatitis, aga-2026-hcc-surveillance, acg-2026-preventive-care-cirrhosis, aasld-2023-hcc, aasld-idsa-2025-chb-treatment, aga-2020-hcc-screening-nafld, acr-2024-li-rads-us-surveillance-core, papatheodoridis-2016-page-b, aga-2026-older-adult-cyst-hcc-surveillance, aga-2017-care-after-svr-hcv]
 ---
 
-Framework for hepatocellular carcinoma (HCC) surveillance — who, how, how often, and emerging tools. **This page is the single home for the surveillance-indication table**; other pages link here rather than reproducing it. For tumor diagnosis/staging/treatment see [[hepatocellular-carcinoma]]; for imaging classification see [[li-rads]]; for the post-abnormal-test recall algorithm see [[hepatocellular-carcinoma]] → *Surveillance Recall Algorithm*.
+Hepatocellular carcinoma (HCC) surveillance — who, how, how often. **Single home for the surveillance-indication table**; other pages link here. Tumor diagnosis, staging and treatment → [[hepatocellular-carcinoma]] (incl. the AASLD recall algorithm); CT/MRI classification → [[li-rads]].
 
 ## Contents
 - [[#Who to Survey]]
@@ -15,12 +15,12 @@ Framework for hepatocellular carcinoma (HCC) surveillance — who, how, how ofte
   - [[#Insufficient Risk / Do Not Survey]]
   - [[#Older Adults]]
   - [[#Qualifiers That Change the Answer]]
+- [[#Risk-Stratification Scores]]
 - [[#Surveillance Modality]]
 - [[#Reporting the Surveillance Ultrasound (LI-RADS US Surveillance v2024)]]
 - [[#Interval]]
 - [[#Harms & Limitations]]
 - [[#Emerging Biomarkers]]
-- [[#Risk-Stratification Scores]]
 - [[#Prevention (Upstream of Surveillance)]]
 - [[#See Also]]
 - [[#Sources]]
@@ -35,15 +35,15 @@ Surveillance is targeted to those who **would be candidates for HCC treatment** 
 
 | Population | Defining criteria | Annual HCC incidence |
 |---|---|---|
-| [[cirrhosis\|Cirrhosis]], **Child-Pugh A–B**, any etiology | [[chronic-hepatitis-b\|Hepatitis B]]; [[hepatitis-c\|hepatitis C]] (viremic **or** post-sustained virologic response [SVR]); [[alcohol-associated-liver-disease\|alcohol-associated cirrhosis]]; [[nafld-masld\|nonalcoholic steatohepatitis]]; other etiologies ([[primary-biliary-cholangitis\|primary biliary cholangitis (PBC)]], [[autoimmune-hepatitis\|autoimmune hepatitis (AIH)]], [[hereditary-hemochromatosis\|hereditary hemochromatosis (HH)]], [[wilson-disease\|Wilson]]) | ≥1.0%/y |
-| Cirrhosis, **Child-Pugh C** | **Only if a [[liver-transplantation\|transplant]] candidate** — early-stage HCC raises waitlist priority. All patients listed for liver transplantation (LT) undergo semiannual surveillance (GS 7b, Level 3, Strong) | ≥1.0%/y |
+| [[cirrhosis\|Cirrhosis]], **Child-Pugh A–B**, any etiology | [[chronic-hepatitis-b\|Hepatitis B]]; [[hepatitis-c\|hepatitis C]] (viremic **or** post-sustained virologic response [SVR]); [[alcohol-associated-liver-disease\|alcohol-associated cirrhosis]]; [[nafld-masld\|nonalcoholic steatohepatitis]]; other etiologies — e.g. [[primary-biliary-cholangitis\|primary biliary cholangitis]] and [[autoimmune-hepatitis\|autoimmune liver disease]] ([[aga-2026-hcc-surveillance]] Table 1) | ≥1.0%/y |
+| Cirrhosis, **Child-Pugh C** | **Only if a [[liver-transplantation\|transplant]] candidate** — early-stage HCC raises waitlist priority. All patients listed for liver transplantation (LT) undergo semiannual surveillance (GS 7b, Level 3, Strong) | Varies, >1.0% ([[aga-2026-hcc-surveillance]]; none given in [[aasld-2023-hcc]] Table 1) |
 | Chronic HBV **without** cirrhosis | Man from an **endemic country**, age **>40 y** | ≥0.2%/y |
 | | Woman from an **endemic country**, age **>50 y** | ≥0.2%/y |
 | | Person **from Africa**, at an earlier age (see qualifiers) | ≥0.2%/y |
 | | **Family history of HCC** | ≥0.2%/y |
 | | **PAGE-B score ≥10** | ≥0.2%/y |
 | | **HBV/hepatitis D virus (HDV) co-infection** — all adults, **independent of cirrhosis status** ([[hepatitis-d\|HDV]]; Rec 7, Conditional/Very Low) | — |
-| | **HBV/HIV co-infection** — men **≥18 y**, women **≥40 y** (Rec 8, Conditional/Very Low) | — |
+| | **HBV/human immunodeficiency virus (HIV) co-infection** — men **≥18 y**, women **≥40 y** (Rec 8, Conditional/Very Low) | — |
 | After **hepatitis B surface antigen (HBsAg) loss** | Continue surveillance if: cirrhosis; family history of HCC; **man who lost HBsAg after age 40**; **woman who lost HBsAg after age 50** (Rec 6, Conditional/Very Low) | — |
 | **Genetic cholestasis** (European guidance; no US statement) | [[progressive-familial-intrahepatic-cholestasis\|Bile salt export pump (BSEP) deficiency]] — from diagnosis in childhood, interval by genotype; pathogenic *ABCB4* variants — interval by manifestation. Intervals: [[progressive-familial-intrahepatic-cholestasis#BSEP Deficiency]] ([[easl-2024-genetic-cholestatic-liver-diseases]]) | — |
 
@@ -52,12 +52,14 @@ Surveillance is targeted to those who **would be candidates for HCC treatment** 
 | Population | Annual HCC incidence | Statement |
 |---|---|---|
 | [[hepatitis-c\|hepatitis C virus (HCV)]] with **stage 3 fibrosis**, no cirrhosis — including post-SVR advanced fibrosis | <0.2%/y | GS 8, Level 3, Weak — *against* routine surveillance |
-| *(reversed position)* — [[aga-2017-care-after-svr-hcv]] BPA 4 advised twice-yearly imaging ± α-fetoprotein (AFP) indefinitely for **stage 3 fibrosis or cirrhosis** post-SVR, extending the cirrhosis rule to F3. The 2026 update withdraws it for F3 without cirrhosis. Follow the 2026 position; the change is the decision. | — | superseded |
-| **Non-cirrhotic [[nafld-masld\|nonalcoholic fatty liver disease/metabolic dysfunction-associated steatotic liver disease (NAFLD/MASLD)]]**, including advanced fibrosis without cirrhosis | <0.2%/y (0.008 per 100 person-years in non-cirrhotic NAFLD) | GS 9, Level 3, Weak — *against* routine surveillance |
+| **Non-cirrhotic [[nafld-masld\|nonalcoholic fatty liver disease/metabolic dysfunction-associated steatotic liver disease (NAFLD/MASLD)]]**, including advanced fibrosis without cirrhosis | <0.2%/y for stage 3 fibrosis or lower ([[aga-2026-hcc-surveillance]] Table 1); 0.008 per 100 person-years in non-cirrhotic NAFLD | GS 9, Level 3, Weak — *against* routine surveillance |
 | Child-Pugh C cirrhosis **not** eligible for transplant | — | GS 7a, Level 3, Strong — competing risk of liver-related mortality |
 | **Life-limiting comorbidity** — life expectancy **<1–2 years** that cannot be remedied by transplant or other directed therapy | — | GS 7c, Level 5, Strong |
 
 - **Non-cirrhotic, non-HBV etiologies are not surveyed** ([[aga-2026-hcc-surveillance]] BPA 3) — low annual incidence.
+- ⚠ **Older US advice that differs — follow the newer position:**
+  - Post-SVR **stage 3 fibrosis**: [[aga-2017-care-after-svr-hcv]] BPA 4 advised twice-yearly imaging ± α-fetoprotein (AFP) indefinitely for stage 3 fibrosis or cirrhosis; American Association for the Study of Liver Diseases (AASLD) 2023 (GS 8) and American Gastroenterological Association (AGA) 2026 (Table 1) now advise against routine surveillance without cirrhosis.
+  - NAFLD with advanced fibrosis: [[aga-2020-hcc-screening-nafld]] BPA 2 — **≥2 concordant noninvasive tests, each from a different test group** (point-of-care score, specialized blood panel, elastography), showing advanced fibrosis or cirrhosis → "should be considered for" screening. AASLD 2023 (GS 9) and AGA 2026 advise against routine surveillance without cirrhosis; see the case-by-case exception below.
 
 ### Older Adults
 
@@ -66,8 +68,9 @@ Surveillance is targeted to those who **would be candidates for HCC treatment** 
 - **No absolute age cutoff** to stop surveillance (Figure 2 legend).
 - **Viral hepatitis:** oral antivirals lower but do not eliminate HCC risk; base surveillance on **fibrosis stage and HCC risk, not age alone** (BPA 7). In HCV cirrhosis, older age is an independent HCC risk factor after SVR → ongoing surveillance.
 - **Cirrhosis, any etiology:** surveillance should be **considered** because age increases risk, unless life expectancy is low, **<1–2 years** (BPA 8).
-- **Stop** if estimated life expectancy is **<1–2 years** from comorbidities, impaired functional status, or decompensation (eg, Child-Pugh C) **where transplant is not an option**; shared decision-making can inform the choice (BPA 9).
-- Without a transplant option, surveillance stays rational in **well-compensated** older adults: transarterial chemoembolization outcomes are similar at age **≥80 vs <80 y**; the American Society of Clinical Oncology (as cited by the CPU) recommends systemic therapy for **Child-Pugh A with Eastern Cooperative Oncology Group (ECOG) 0–1**.
+- **Stop** if estimated life expectancy is **<1–2 years** from comorbidities, impaired functional status, or decompensation (eg, Child-Turcotte-Pugh [CTP] C) **where transplant is not an option**; shared decision-making can inform the choice (BPA 9).
+- \* **HBV special populations** (Figure 2 legend): PAGE-B ≥10; born in an HBV-endemic country and age **50 or older (women) / 40 or older (men)** — AASLD Table 1 says >50 / >40; born in Africa; family history of HCC.
+- **Eastern Cooperative Oncology Group (ECOG) performance status ≥3** = symptomatic and in bed at least 50% of waking hours (Figure 2 legend). Screening = liver ultrasound (US) + AFP.
 
 ```mermaid
 flowchart TD
@@ -89,25 +92,36 @@ flowchart TD
 *[[aga-2026-older-adult-cyst-hcc-surveillance|AGA 2026 CPU: Pancreatic Cyst and HCC Surveillance in Older Adults]]*
 *HCC = hepatocellular carcinoma · HCV = hepatitis C virus · HBV = hepatitis B virus · US = ultrasound · AFP = alpha-fetoprotein · CTP = Child-Turcotte-Pugh · ECOG = Eastern Cooperative Oncology Group performance status*
 
-- \* **HBV special populations** (Figure 2 legend): PAGE-B ≥10; born in an HBV-endemic country and age **50 or older (women) / 40 or older (men)** — the AASLD table above says >50 / >40; born in Africa; family history of HCC.
-- **ECOG ≥3** = symptomatic and in bed at least 50% of waking hours (Figure 2 legend).
-
 ### Qualifiers That Change the Answer
 
-- **"Endemic country" = ≥2% chronic HBV prevalence** — most of Africa, Asia, the Middle East, and Eastern Europe ([[aasld-idsa-2025-chb-treatment]] Table 4 footnote a). [[aasld-2023-hcc]] only defers to "AASLD [American Association for the Study of Liver Diseases] HBV guidance" for the definition.
+- **"Endemic country" = ≥2% chronic HBV prevalence** — most of Africa, Asia, the Middle East, and Eastern Europe ([[aasld-idsa-2025-chb-treatment]] Table 4 footnote a). [[aasld-2023-hcc]] only defers to "AASLD HBV guidance" for the definition.
 - **"Person from Africa at earlier age"** — surveillance **can start as early as the third decade of life**, given a median age of **46 y** at HCC diagnosis (both guidances, footnote b).
 - **PAGE-B ≥10** — validated in Western populations **on antiviral therapy**. Other calculators (**REACH-B**, validated in **untreated** persons; **REAL-B**) can be considered.
-- **HCV cirrhosis after SVR** — HCC risk stays elevated for **up to 10 years** after SVR, so surveillance **continues indefinitely** unless future data show sufficiently reduced incidence.
-- **Advanced fibrosis, case-by-case exception to GS 8/9** — surveillance "may be considered in select patients with advanced fibrosis on a case-by-case basis, **particularly for those in whom there is clinical suspicion of understaging of fibrosis** by noninvasive markers or biopsy." Non-cirrhotic MASLD is a genuine dilemma: ~¼ of MASLD-related HCC arises without cirrhosis, yet incidence is far below the cost-effectiveness threshold.
+- **HCV cirrhosis after SVR** — HCC risk stays elevated for **up to 10 years** after SVR, so surveillance **continues indefinitely** ([[aasld-2023-hcc]]; [[aga-2026-hcc-surveillance]]).
+- **Advanced fibrosis, case-by-case exception to GS 8/9** — surveillance "may be considered in select patients with advanced fibrosis on a case-by-case basis, **particularly for those in whom there is clinical suspicion of understaging of fibrosis** by noninvasive markers or biopsy." AGA 2026 likewise allows individualized discussion for uncertain fibrosis staging or added risk factors (e.g. family history of HCC). Nearly one fourth of NAFLD-related HCC arises without cirrhosis ([[aasld-2023-hcc]]; AGA 2026: up to 20%), yet incidence is far below the cost-effectiveness threshold.
 - **Triple/quadruple viral co-infection** — follow the surveillance rule of the co-infection with the **highest associated risk** (e.g. HBV+HDV+HCV → follow the HBV/HDV rule).
 - **Cleared co-infection** — prior HCV (anti-HCV+, HCV RNA−) or prior HDV (anti-HDV+, HDV RNA−): surveillance is the **same as HBV alone**. HBV/HCV co-infection → treat HCV with [[direct-acting-antivirals|direct-acting antivirals (DAAs)]] and survey per HBV mono-infection criteria (Rec 9).
 - **HBsAg loss at unknown timing** — individualize, weighing cirrhosis and family history.
 - **Children/adolescents with HBV/HDV co-infection** — HCC risk is largely unknown; individualize on age, family history, and fibrosis stage (the "all adults" rule does not extend to them).
-- **AIH-related cirrhosis — survey, although the risk sits below the cost-effectiveness threshold.** The table above groups AIH with the ≥1.0%/y etiologies ([[aasld-2023-hcc]]); [[easl-2025-autoimmune-hepatitis]] puts it lower — cumulative incidence after cirrhosis is diagnosed **2.6% / 4.6% / 5.6% / 6.6% at 5 / 10 / 15 / 20 years**, an annual risk **below the 0.5%/y threshold** proposed for cost-effective surveillance — yet still makes **6-monthly ultrasound ± AFP in AIH-related cirrhosis a strong recommendation**, allowing personalised strategies. Across AIH overall, HCC runs **1.44 cases/1,000 patient-years** (prevalence 1.7%).
-  - Independent HCC risk factors within AIH: **obesity · age ≥50 y · alcohol ≥25 g/day · an AIH/[[primary-sclerosing-cholangitis|primary sclerosing cholangitis (PSC)]] variant syndrome at baseline**.
-- **What changed:** the incidence threshold for initiating surveillance in cirrhosis is now modeled at **~1.0%/y**, *lower* than the traditional **1.5%/y** cutoff readers may still carry.
-- **Component variables and risk bands** ([[aga-2026-hcc-surveillance]], Table 3) — **PAGE-B:** age, sex, platelet count (low <10 · intermediate 10–17 · high ≥18). **REAL-B:** age, male sex, alcohol use, cirrhosis, diabetes, platelet count, alpha-fetoprotein (low <4 · intermediate 4–7 · high 8–13). **AASL-HCC:** age, male sex, albumin, cirrhosis (low ≤5 · intermediate 6–19 · high ≥20). **aMAP:** age, gender, platelet count, albumin-bilirubin grade — C-index 0.78, incidence 0.98 / 7.05 / 29.1 per 1000 person-years across the low/moderate/high bands.
-- **PAGE-B point values** ([[acr-2024-li-rads-us-surveillance-core]], footnote d) — add one from each column:
+- **Autoimmune hepatitis (AIH) cirrhosis** — surveyed with the other cirrhosis etiologies (table above). [[easl-2025-autoimmune-hepatitis]] notes the annual risk sits **below the 0.5%/y** cost-effectiveness threshold (1.44 cases/1,000 patient-years across AIH; cumulative incidence after cirrhosis **6.6% at 20 years**) yet still recommends 6-monthly ultrasound ± AFP in AIH cirrhosis.
+- **What changed:** the incidence threshold for initiating surveillance in cirrhosis is now modeled at **~1.0%/y**, *lower* than the traditional **1.5%/y** ([[aasld-2023-hcc]]); [[aga-2020-hcc-screening-nafld]] still used **approximately ≥1.5%/y**.
+
+## Risk-Stratification Scores
+
+- Many cirrhosis risk scores exist but **few are sufficiently validated** for clinical use ([[aga-2026-hcc-surveillance]] BPA 7).
+- In **non-cirrhotic chronic HBV**, **PAGE-B** and **REAL-B** can stratify future HCC risk (BPA 8); PAGE-B ≥10 marks sufficient risk to survey. Endemic region, age and family history of HCC still factor in.
+
+| Score (chronic HBV, no cirrhosis) | Components | Low · intermediate · high |
+|---|---|---|
+| **PAGE-B** | Age, sex, platelet count | <10 · 10–17 · ≥18 |
+| **REAL-B** | Age, male, alcohol use, cirrhosis, diabetes, platelet, AFP | <4 · 4–7 · 8–13 |
+| **AASL-HCC** | Age, male, albumin, cirrhosis | ≤5 · 6–19 · ≥20 |
+
+*[[aga-2026-hcc-surveillance]] Table 3 gives components and bands, not REAL-B or AASL-HCC point values — use a calculator.*
+
+- **aMAP** (cirrhosis risk model, [[aga-2026-hcc-surveillance]] Table 2): age, gender, platelet count, albumin–bilirubin score — C-index 0.78; incidence 0.98 / 7.05 / 29.1 per 1000 person-years for low / moderate / high.
+
+**PAGE-B point values** ([[acr-2024-li-rads-us-surveillance-core]], footnote d) — add one from each column:
 
 | Age | Points | Sex | Points | Platelets (/µL) | Points |
 |---|---|---|---|---|---|
@@ -118,29 +132,27 @@ flowchart TD
 | 60–69 | 8 | | | | |
 | ≥70 | 10 | | | | |
 
-- **What the PAGE-B bands imply** — 5-year cumulative HCC incidence in the derivation / external validation cohorts ([[papatheodoridis-2016-page-b]]): **≤9 → 0% / 0% · 10–17 → 3% / 4% · ≥18 → 17% / 16%**. Score range 0–25; c-index 0.82 in both. The bands are the **25th and 75th percentiles** of the derivation distribution, not clinically chosen cut-points.
+- **What the PAGE-B bands imply** — 5-year cumulative HCC incidence, derivation / external validation cohorts of Caucasian patients on entecavir or tenofovir ([[papatheodoridis-2016-page-b]]): **≤9 → 0% / 0% · 10–17 → 3% / 4% · ≥18 → 17% / 16%**. Score range 0–25; c-index 0.82 in both. Bands = **25th and 75th percentiles** of the derivation distribution, not clinically chosen cut-points.
+- **PAGE-B does not replace knowing about cirrhosis** — it discriminated poorly in cirrhosis; the authors advise that all cirrhotic patients on entecavir/tenofovir stay under surveillance whatever the score. Virological remission did not change HCC incidence ([[papatheodoridis-2016-page-b]]).
 
 > [!pearl] Why the surveillance trigger is 10 and not some other number
 > **10 is the highest cut-off with 100% sensitivity and 100% negative predictive value** — every patient scoring ≤10 was free of HCC at 5 years. It is a rule-out threshold, which is what surveillance needs. The cut-off that best balances sensitivity and specificity is a different number, **17** (76.0% / 77.3%), and answers a different question ([[papatheodoridis-2016-page-b]]).
 
-- Point values for the other scores (REAL-B, AASL-HCC, aMAP) are in their derivation papers, not the guidances — use a calculator for the arithmetic.
-
 ## Surveillance Modality
 
-- **Semiannual ultrasound (US) + AFP, in combination** (GS 10, Level 2, Strong; [[aga-2026-hcc-surveillance]] BPA 2).
-  - US alone for early-stage HCC: sensitivity **53%** (95% confidence interval [CI] 35–70%), specificity **91%** (95% CI 86–94%). US + AFP: sensitivity **63%** (95% CI 48–75%) — [[aasld-2023-hcc]]. Table 2 of the same guidance lists the US+AFP pair at sensitivity 61% / specificity 92%. [[aga-2026-hcc-surveillance]] quotes **63% vs 51%**; the figures overlap within the AASLD confidence interval.
-  - Small specificity trade-off, but a higher diagnostic odds ratio than US alone, and US+AFP was the **most cost-effective** strategy on formal analysis.
-  - **AFP cutoff 20 ng/mL** — sensitivity ~60%, specificity ~90%; the most common surveillance threshold, though the optimal cutoff **may be lower in nonviral cirrhosis**.
-  - US is highly **operator dependent** and performs worse in [[obesity]]; visualization limits (LI-RADS visualization score B or C) occur in ~20%, especially with obesity and nonviral cirrhosis.
-- **Computed tomography (CT)- or magnetic resonance imaging (MRI)-based surveillance is not recommended routinely**, nor are tumor biomarkers other than AFP, in at-risk patients with cirrhosis or chronic HBV (GS 11, Level 5, Weak) — radiation/contrast exposure with repeated semiannual CT, radiology service capacity, patient acceptance, and cost.
-  - **Exception (GS 11a, Level 3, Weak):** alternative imaging such as **contrast-enhanced MRI may be considered in select patients in whom US-based surveillance is suboptimal** — e.g. truncal obesity or marked parenchymal heterogeneity.
-  - ⚠ Countervailing signal in the same guidance: early data suggest MRI-based surveillance may have **poorer** performance in **Child-Pugh B or C** cirrhosis, a group where blood-based biomarkers may matter more. (The "CT/MRI may be preferred in obesity, alcohol/NASH cirrhosis, or Child-Pugh B–C" note is a footnote to the **recall** algorithm, not a surveillance-modality recommendation — see [[hepatocellular-carcinoma]].)
-  - Abbreviated MRI protocols reached sensitivity 80–90% / specificity 91–98% in small cohorts; not yet guideline-endorsed.
-- A positive surveillance test triggers diagnostic recall imaging → see [[li-rads]] and [[hepatocellular-carcinoma]].
+- **Semiannual US + AFP, in combination** (GS 10, Level 2, Strong; [[aga-2026-hcc-surveillance]] BPA 2; [[acg-2026-preventive-care-cirrhosis]] Rec 7, Strong, in cirrhosis patients who are candidates for HCC therapies).
+  - Early-stage HCC: US alone sensitivity **53%** (95% confidence interval [CI] 35–70%), specificity **91%** (95% CI 86–94%); US + AFP sensitivity **63%** (95% CI 48–75%) ([[aasld-2023-hcc]]; its Table 2 lists 61% / 92%). AGA 2026 quotes **63% vs 51%**.
+  - Small specificity loss, higher diagnostic odds ratio; US + AFP was the **most cost-effective** strategy.
+  - **AFP cutoff 20 ng/mL** — sensitivity ~60%, specificity ~90%; optimal cutoff **may be lower in nonviral cirrhosis**.
+  - US is **operator dependent** and worse in [[obesity]]; visualization score B or C in ~20%, especially obesity and nonviral cirrhosis.
+- **Computed tomography (CT)- or magnetic resonance imaging (MRI)-based surveillance not routine**, nor tumor biomarkers other than AFP (GS 11, Level 5, Weak) — radiation/contrast, radiology capacity, acceptance, cost.
+  - **Exception (GS 11a, Level 3, Weak):** **contrast-enhanced MRI may be considered when US-based surveillance is suboptimal** — e.g. truncal obesity, marked parenchymal heterogeneity.
+  - Early data: MRI-based surveillance may perform **worse in Child-Pugh B or C** cirrhosis.
+  - Abbreviated MRI: sensitivity 80–90% / specificity 91–98% in small cohorts; not guideline-endorsed.
 
 ## Reporting the Surveillance Ultrasound (LI-RADS US Surveillance v2024)
 
-*Every surveillance ultrasound carries **two whole-liver assessments** — what was seen (US category) and how well it could be seen (visualization score). Both drive management. ([[acr-2024-li-rads-us-surveillance-core]])*
+*Every surveillance ultrasound gets **two whole-liver assessments** under the Liver Imaging Reporting and Data System (LI-RADS) — what was seen (US category) and how well (visualization score). Both drive management. ([[acr-2024-li-rads-us-surveillance-core]])*
 
 | US category | Definition |
 |---|---|
@@ -158,74 +170,79 @@ flowchart TD
 
 **AFP positive** = **AFP ≥20 ng/mL**, **or** doubling (or more), **or** increasing on two consecutive tests — e.g. 10 → 15 → 19 ng/mL is positive ([[acr-2024-li-rads-us-surveillance-core]], aligned with [[aasld-2023-hcc]]).
 
-**Management — the first row that applies governs:**
+**Management — rows read in order; the first that applies governs** (diagnostic imaging = MRI, CT or contrast-enhanced ultrasound [CEUS]):
 
 ```mermaid
 flowchart TD
-    A["Surveillance US in patient<br/>at high risk for HCC"] --> B{"US-3 Positive?"}
-    B -->|Yes| B1["Diagnostic MRI, CT, or CEUS"]
-    B -->|No| C{"AFP positive?"}
-    C -->|Yes| C1["Diagnostic MRI or CT<br/>(not CEUS — no US correlate)"]
-    C -->|No| D{"VIS-C?"}
-    D -->|Yes| D1["Repeat US within 3 months x 1<br/>OR alternative surveillance modality"]
-    D -->|No| E{"US-2 Subthreshold?"}
-    E -->|Yes| E1["Repeat US in 3-6 months x 2"]
-    E -->|No| F["US-1, VIS-A or VIS-B<br/>Repeat US in 6 months"]
+    A(["Surveillance US in patient at high risk for HCC"]) --> B["US-3 Positive?"]
+    B -- "Yes" --> B1(["Diagnostic MRI, CT, or CEUS"])
+    B -- "Otherwise" --> C["AFP positive (but not US-3)?"]
+    C -- "Yes" --> C1(["Diagnostic MRI or CT"])
+    C -- "Otherwise" --> D["VIS-C Severe limitations?"]
+    D -- "Yes" --> D1(["Repeat US within 3 months × 1<br/>OR consider alternative surveillance modality"])
+    D -- "Otherwise" --> E["US-2 Subthreshold?"]
+    E -- "Yes" --> E1(["Repeat US in 3 to 6 months × 2"])
+    E -- "Otherwise: US-1 Negative" --> F(["Repeat US in 6 months"])
+    class A start
+    class B,C,D,E test
+    class B1,C1,D1,E1,F act
 ```
+*Management of a surveillance ultrasound*
+*Source: redrawn from the LI-RADS US Surveillance Management figure of the ACR LI-RADS US Surveillance v2024 Core*
+*[[acr-2024-li-rads-us-surveillance-core|ACR LI-RADS Ultrasound Surveillance v2024 Core]]*
+*US = ultrasound · HCC = hepatocellular carcinoma · MRI = magnetic resonance imaging · CT = computed tomography · CEUS = contrast-enhanced ultrasound · AFP = alpha-fetoprotein · VIS = visualization score*
 
-- **US-2 can be walked back down:** if the observation is no longer seen or stays <10 mm over **two** follow-up exams it is considered benign — recategorize **US-1** and return to 6-month surveillance.
-- **VIS-C — which branch depends on named risk factors for *repeat* VIS-C:** **MASH- or alcohol-related cirrhosis · Child-Turcotte-Pugh class B or C · body mass index ≥35 kg/m²**. None present → repeat the ultrasound within 3 months (the score often improves). **One or more present → consider an alternative strategy after the first VIS-C**, because the repeat is likely to be VIS-C again. Alternatives are full MRI, abbreviated MRI or multiphase CT, with **no evidence favoring one**.
-- **Alternative imaging is not recommended for VIS-A or VIS-B** — HCC detection sensitivity is **>75%** for both.
+- **AFP positive without US-3 → MRI or CT, not CEUS** — CEUS needs a sonographic correlate.
+- US-2 and US-1 rows include VIS-A and VIS-B.
+- **US-2 can be walked back down:** observation no longer seen or still <10 mm on follow-up (up to two repeats at 3–6 months) → recategorize **US-1**, return to 6-month surveillance.
+- **VIS-C — branch set by risk factors for *repeat* VIS-C:** **metabolic dysfunction-associated steatohepatitis (MASH)- or alcohol-related cirrhosis · CTP class B or C · body mass index ≥35 kg/m²**. None → repeat US within 3 months; still VIS-C → consider an alternative strategy. **≥1 present → consider an alternative after the first VIS-C.** Alternatives: full MRI, abbreviated MRI or multiphase CT — **no evidence favors one**.
+- **Alternative imaging is not recommended for VIS-A or VIS-B** — HCC detection sensitivity **>75%** for both.
+- ⚠ [[aga-2020-hcc-screening-nafld]] (BPA 5, NAFLD cirrhosis) advised CT or MRI ± AFP **every 6 months** whenever US quality is suboptimal; the newer AASLD 2023 (GS 11a) and LI-RADS 2024 make alternative imaging a consideration, tied to visualization score.
 - **Tiebreak runs toward suspicion:** unsure between two categories → take the higher (US-1 vs US-2 → US-2). ⚠ The **opposite** of the diagnostic tiebreak on [[li-rads]], which takes the lower-certainty category.
 
 > [!pitfall] VIS-B: the one place LI-RADS and AASLD disagree
 > [[aasld-2023-hcc]] suggests **two short-interval ultrasounds** for a VIS-B exam; **LI-RADS US v2024 keeps VIS-B on routine 6-month surveillance**, on evidence that VIS-B and VIS-A have similar sensitivity. The newer document carries this page. **VIS-B alone ≠ US-2** — a subthreshold *observation* still earns short-interval follow-up whatever the visualization score. ([[acr-2024-li-rads-us-surveillance-core]])
 
-**Getting a usable exam** — surveillance ultrasound should be done in **outpatients** whenever possible; in acutely ill inpatients visualization is more often limited, producing false negatives and falsely poor visualization scores. **Nil per os 4–6 hours**, adjust positioning, inspiration and acoustic window, use adequate probe pressure, and balance resolution against penetration. Document the **entire liver** plus main portal vein patency on grayscale and color Doppler; record each observation's size in **3 dimensions**, segment, and any **arterialized flow in an occluded vein** (which indicates tumor in vein). ([[acr-2024-li-rads-us-surveillance-core]])
+**Getting a usable exam** ([[acr-2024-li-rads-us-surveillance-core]]):
+- **Outpatient** whenever possible — acutely ill inpatients more often get limited views, false negatives and falsely poor visualization scores.
+- **Nil per os 4–6 hours**; adjust positioning, inspiration and acoustic window; adequate probe pressure; balance resolution against penetration.
+- Document the **entire liver** and main portal vein patency (grayscale + color Doppler); each observation's size in **3 dimensions** and segment; **arterialized flow in an occluded vein** = tumor in vein.
 
 ## Interval
 
 - **Semiannual — approximately every 6 months** (GS 10, Level 2, Strong).
-  - Rationale started from HCC tumor doubling time; semiannual then beat annual on tumor stage and lead-time-adjusted survival (**40.3 vs 30 months**, p = 0.03).
-  - A multicenter randomized controlled trial (RCT) found **quarterly surveillance did not improve** early detection or survival over semiannual — 3-monthly is not better.
-- Major problem is **underuse**: fewer than 1 in 4 patients with cirrhosis (~24% even under subspecialist care); only 30–40% of HCC is diagnosed at an early stage. **Outreach** (mailed invitations) and **in-reach** (electronic medical record [EMR] best-practice alerts, provider education) significantly improve participation and are recommended (GS 10a, Level 2, Strong).
+  - Semiannual beat annual on tumor stage and lead-time-adjusted survival (**40.3 vs 30 months**, p = 0.03); quarterly did not improve early detection or survival over semiannual (multicenter randomized controlled trial [RCT]).
+- **Underuse** is the main problem: fewer than 1 in 4 patients with cirrhosis (~24% even under subspecialists); only 30–40% of HCC found at an early stage. **Outreach** (mailed invitations) and **in-reach** (electronic medical record reminders/best-practice alerts, provider education) are recommended (GS 10a, Level 2, Strong).
 
 ## Harms & Limitations
 
-- Consider physical, psychological, and financial harms (BPA 4): false positives/negatives, downstream diagnostic procedures, emotional distress, cost. Shared decision making is key.
-- Harms from false-positive and indeterminate tests occur in **~10% of patients with cirrhosis** and are **mostly mild** — AASLD judges benefit to outweigh harm.
-- Strongest direct evidence: randomized HBV trial — surveillance reduced HCC mortality (**hazard ratio [HR] 0.63; 95% CI 0.41–0.98**). No RCTs in cirrhosis (an attempted trial failed to enroll), but cohort meta-analyses show earlier detection, more curative treatment, and improved survival (**pooled HR 0.67; 95% CI 0.61–0.72**, 12 cohort studies), persisting after adjustment for lead- and length-time bias.
+- Weigh physical, psychological and financial harms ([[aga-2026-hcc-surveillance]] BPA 4) — false positives, downstream procedures, distress, cost; shared decision making.
+- Harms from false-positive/indeterminate tests occur in **~10% of patients with cirrhosis**, **mostly mild** — AASLD judges benefit to outweigh harm.
+- Evidence: randomized HBV trial — reduced HCC mortality (**hazard ratio [HR] 0.63; 95% CI 0.41–0.98**). No RCT in cirrhosis; cohort meta-analysis — earlier detection, more curative treatment, better survival (**pooled HR 0.67; 95% CI 0.61–0.72**, 12 studies), persisting in studies adjusted for lead- and length-time bias.
 
 ## Emerging Biomarkers
 
 - Novel **blood-based** biomarkers (e.g., **GALAD**) and **radiologic** biomarkers are under validation; some commercially available but **evidence insufficient** to replace guideline tests (BPA 5).
 - **Multicancer detection (MCD) blood panels should NOT be used** for HCC screening/surveillance (BPA 6).
 
-## Risk-Stratification Scores
-
-- Many cirrhosis risk scores exist but **few are sufficiently validated** for clinical use (BPA 7).
-- In **non-cirrhotic chronic HBV**, **PAGE-B** and **REAL-B** can stratify future HCC risk (BPA 8); PAGE-B ≥10 marks sufficient risk to survey.
-
 ## Prevention (Upstream of Surveillance)
 
 - The best way to reduce HCC morbidity/mortality is to **prevent cirrhosis** (BPA 1): vaccinate and treat viral hepatitis ([[chronic-hepatitis-b|HBV]] nucleos(t)ide analogs; [[hepatitis-c|HCV]] [[direct-acting-antivirals|direct-acting antivirals]] → cure lowers HCC risk), treat alcohol use disorder, manage metabolic syndrome, and address liver disease early.
-- Screen HBV patients for HCV, HDV ([[hepatitis-d]]), and human immunodeficiency virus (HIV) coinfection — all raise HCC risk above HBV monoinfection.
+- Screen HBV patients for HCV, HDV and HIV coinfection — each raises HCC risk above HBV monoinfection.
 
-**No drug is recommended for HCC chemoprevention in cirrhosis** ([[acg-2026-preventive-care-cirrhosis]]):
+**No drug is recommended solely for HCC chemoprevention in cirrhosis:**
 
-| Agent | Position | Why |
-|---|---|---|
-| **Aspirin** | **Not suggested** solely to prevent HCC (Rec 8, *conditional, very low certainty*) | Cohort meta-analyses suggesting benefit mostly did not separate cirrhotic from non-cirrhotic patients. The largest study using the most robust methods — a national Danish cohort of 115,000 patients with cirrhosis — found **no protective effect**, and another found **increased bleeding risk** in aspirin users |
-| **Statins** | **Should not be offered** for HCC chemoprevention absent conventional cardiovascular risks (key concept 2) | The retrospective signal is large (>50% absolute HCC reduction where annual risk was ~4%, two to three times the expected effect) and cumulative-incidence curves **separate immediately** — the signature of immortal-time and selection bias, not of drug effect. Where a standard cardiovascular indication exists in compensated cirrhosis, statins **should** be considered |
+| Agent | Position |
+|---|---|
+| **Aspirin** | **Not suggested** to prevent HCC ([[acg-2026-preventive-care-cirrhosis]] Rec 8, Conditional; very low) — a Danish cohort of 115,000 patients with cirrhosis found no protection; another study found more bleeding |
+| **Statins** | **Should not be offered** for HCC chemoprevention absent conventional cardiovascular risks ([[acg-2026-preventive-care-cirrhosis]] key concept 2, ungraded) |
+| Statins, aspirin, metformin | Not advised solely to reduce HCC risk (GS 6, Level 5, Weak); with other indications they may be used in chronic liver disease (GS 6a, Level 3, Weak) ([[aasld-2023-hcc]]) |
 
-> [!pitfall] A cardiovascular indication is the only reason to start a statin here
-> The HCC-prevention literature looks compelling and is confounded. Do not add a statin, or continue one, on the strength of liver benefit alone — and do not stop one that is indicated for cardiovascular risk ([[acg-2026-preventive-care-cirrhosis]]).
-
-- **Smoking cessation** is the lifestyle intervention with a direct HCC link — smoking carries a hazard ratio of **1.86 (95% confidence interval 1.57–2.20)** for HCC and **1.47 (1.07–2.02)** for intrahepatic [[cholangiocarcinoma]], dose-dependently; counseling active smokers is a **strong** recommendation ([[acg-2026-preventive-care-cirrhosis]], Rec 17).
+- **Smoking-cessation counseling** for active smokers with cirrhosis ([[acg-2026-preventive-care-cirrhosis]] Rec 17, Strong; low).
 
 ## See Also
 
-[[hepatocellular-carcinoma]], [[li-rads]], [[cirrhosis]], [[chronic-hepatitis-b]], [[hepatitis-c]], [[hepatitis-d]], [[nafld-masld]], [[alcohol-associated-liver-disease]], [[autoimmune-hepatitis]], [[primary-biliary-cholangitis]], [[primary-sclerosing-cholangitis]], [[hereditary-hemochromatosis]], [[wilson-disease]], [[noninvasive-liver-disease-assessment]], [[liver-transplantation]], [[direct-acting-antivirals]], [[portal-hypertension]], [[obesity]]
+[[hepatocellular-carcinoma]], [[li-rads]], [[cirrhosis]], [[chronic-hepatitis-b]], [[hepatitis-c]], [[hepatitis-d]], [[nafld-masld]], [[alcohol-associated-liver-disease]], [[autoimmune-hepatitis]], [[primary-biliary-cholangitis]], [[progressive-familial-intrahepatic-cholestasis]], [[noninvasive-liver-disease-assessment]], [[liver-transplantation]], [[direct-acting-antivirals]], [[portal-hypertension]], [[obesity]]
 
 ---
 
@@ -241,3 +258,4 @@ flowchart TD
 8. [[papatheodoridis-2016-page-b|PAGE-B Predicts the Risk of Developing Hepatocellular Carcinoma in Caucasians with Chronic Hepatitis B on 5-Year Antiviral Therapy (J Hepatol 2016)]]
 9. [[aga-2026-older-adult-cyst-hcc-surveillance|AGA Clinical Practice Update on Surveillance of Pancreatic Cystic Lesions and Hepatocellular Carcinoma in Older Adults: Expert Review (2026)]]
 10. [[easl-2024-genetic-cholestatic-liver-diseases|EASL Clinical Practice Guidelines on Genetic Cholestatic Liver Diseases (2024)]]
+11. [[aga-2017-care-after-svr-hcv|AGA Institute Clinical Practice Update — Expert Review: Care of Patients Who Have Achieved a Sustained Virologic Response After Antiviral Therapy for Chronic Hepatitis C Infection (2017)]]

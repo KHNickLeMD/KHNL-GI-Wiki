@@ -336,7 +336,7 @@ updated: 2026-11-03
 - [[intraductal-ultrasound]] — IDUS: the 6 malignant criteria (incl. wall thickness >9 mm), its role as a *targeting* tool that cannot sample, performance figures with their populations for indeterminate strictures / hilar CCA staging / ampullary T staging, ESGE's weak "selected patients" recommendation, and the ASGE-vs-ACG disagreement on whether it is still available (5 sources)
 - [[brush-cytology]] — ERCP-based exfoliative cytology for biliary strictures (2 sources)
 - [[confocal-laser-endomicroscopy]] — Optical biopsy (probe-, endoscope- and needle-based CLE): each guideline's position and the diagnostic performance for indeterminate biliary strictures, Barrett's esophagus, pancreatic cysts and IBD surveillance; owns the Miami and Paris criteria (11 sources)
-- [[liver-biopsy]] — Hepatic tissue sampling: indications, percutaneous/transjugular/EUS-guided approaches, coagulation assessment, complications, specimen adequacy (4 sources)
+- [[liver-biopsy]] — Hepatic tissue sampling: indications, approach-selection algorithm (AASLD 2026), percutaneous/transjugular/EUS-guided/surgical technique, coagulation and antithrombotic holds, complications, specimen adequacy, stains, children (7 sources)
 
 ## Meds
 
