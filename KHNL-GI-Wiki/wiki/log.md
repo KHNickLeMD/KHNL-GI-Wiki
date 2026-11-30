@@ -6,6 +6,38 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-11-30] update | Card pass — dedup, re-card 4 verified pages, card quality review
+
+**Scope:** manual card pass (budget $10). Not committed. `git pull --rebase` was not approved this session — worked on the local clone. No wiki pages edited; card files only (`/cards`).
+
+**Dedup:** 2 candidate pairs, both judged distinct and marked (radiofrequency-ablation a4f005/a4f008 — indication vs adverse event; proctalgia-syndromes f2a002/f2a007 — diagnostic finding vs test eligibility).
+
+**Pages carded (re-carded against today's verified pages; `page_updated: 2026-11-30`):**
+- [[ercp]] — RE-CHECK of a re-sourced page. 15 notes retired (BSG 2017 / AGA 2016 / AGA 2026 electrosurgery no longer page sources; perforation detail now owned by [[endoscopic-management-of-perforation]] → merged into ef7007/ef7012; e52a94 → electrosurgery 68480f); BSG notes rewritten to the WEO 2025 / ASGE wording on the page; PEP risk factors re-sourced to ASGE 2026 Table 2 ("age <40", ampullectomy and covered-stent items were not on the page); SOD type I/III note rewritten to the Rome V-era "biliary pain, normal enzymes, nondilated duct → no ERCP"; 4 new notes (cholangitis route/timing ASGE 2021, ASGE 2026 difficult-cannulation definition, early precut, no routine sphincterotomy before malignant stenting).
+- [[liver-biopsy]] — 18 → 20 notes: added absolute contraindications (AASLD 2009 Table 7) and special-stain-by-question (AASLD 2026 Table 3); removed Back Extra lines not on the page (formalin shrinkage, thromboelastography, 56,000 platelet figure, IASL system); 2 tables added (antithrombotic holds, three techniques).
+- [[anti-tnf-agents]] — 18 → 19 active: golimumab induction note retired (doses are label-sourced on the page); IV→SC switch notes merged (af0002 → af0003); adalimumab note now tests the off-label weekly escalation (certolizumab dose is label-only); added certolizumab placental transfer and stable infliximab dosing in pregnancy (global consensus 2025); HBV serology table added.
+- [[gerd]] — 8 → 11 notes: HRM-before-antireflux note said "strong, low" — it is an ungraded ACG key concept (fixed); lifestyle note tested trigger-food avoidance as "not recommended" — ASGE makes no recommendation and ACG suggests it (bullet removed; ASGE-vs-ACG table added); broken `{at:}` fixed; added LA C/D repeat endoscopy, prokinetics/sucralfate limits, AGA 2022 re-evaluation of PPI for unproven GERD.
+
+**Not carded (standing skips):** [[peginterferon-alfa-2a]] (label-sourced), [[li-rads-treatment-response]] (sole source is a Radiology review).
+
+**Card quality review (`cards_reviewed: 2026-11-30`):**
+- ercp, liver-biopsy, anti-tnf-agents, gerd — RE-CHECK rows, covered by the re-carding above.
+- [[eus-guided-biliary-drainage]] — 8 → 7: e5b008 (ESGE altered-anatomy route) retired as merged into ercp e5c3a2 (ASGE 2024 Rec 4 — US guideline governs); e5b002 re-sourced from JGES to ASGE 2024 Rec 2 (Back Extra numbers were not on the page); e5b006 rewritten to ASGE 2024 Rec 1 with ESGE as context. ⚠ The page itself says "ESGE 2026 governs" over ASGE 2024 in three places — contradicts *US guidelines beat non-US* and the verified [[ercp]] page; fix at its quality review.
+- [[functional-dysphagia]] — 7 → 7, test table added.
+- [[acute-fatty-liver-of-pregnancy]] — 7 → 6: fa7007 merged into fa7004 (both transplant-centre triggers); biopsy indication now includes "diagnosis in doubt".
+- [[lean-nafld]] — 7 → 7, fibrosis-pathway cut-point table added.
+- [[dysfunctional-gallbladder-disorder]] — 7 → 7, pain-pattern figure (CC BY-NC-ND, whole) and GBEF decision table added.
+- [[familial-pancreatic-cancer]] — 7 → 7: fc5003 re-sourced ASGE → ACG 2015; who-qualifies table added.
+- [[sphincter-of-oddi-dysfunction]] — 7 → 7: two Back Extra lines not on the page removed.
+- [[gastric-outlet-obstruction]] — 7 → 7: 0c1004 rewritten from the i-EUS 2026 stance to AGA 2021 BPA 10 (i-EUS as Back Extra context); unsupported pooled EUS-GE numbers removed from 0c1006. ⚠ The page says the international i-EUS consensus "governs" over AGA/ASGE — needs a source-priority call at its quality review.
+- [[baclofen]] — 7 → 7: two Back Extra lines not on the page removed (cramp alternatives; "no controlled study" claim); AUD dosing table added. Tag `GI::Meds::GabaBAgonists` is not in the CLAUDE.md node table — left for Nick's sign-off.
+- [[methotrexate]] — 7 → 7: c70005 Back Extra stated the superseded AGA 2024 "≥6 months before conception" washout as fact — now gives the page's 1–3 months (global consensus 2025) with AGA 2024 as context; unverified Back Extra phrases trimmed. Deck grep: no other copy of the 6-month washout.
+- Skipped: [[cholangiocarcinoma]] — 6 of 8 notes NCCN-sourced; held pending Nick's NCCN decision.
+
+**Build:** clean except the standing "cards stale" backlog (51 problems before this pass's last rebuild → only stale lines remain).
+
+---
+
 ## [2026-11-30] lint | Quality review — release sweep, run 6 (budget $40)
 
 **Scope:** Quality review step only (manual run; no ingest, no new pages). `git pull --rebase` up to date. Queue from `review-queue.py --pages 25`.
