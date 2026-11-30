@@ -9,6 +9,34 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 ## [2026-11-30] ops | Cron spend cut (credit limit)
 
 The 06:00 full pass hit the 5-hour plan limit ("out of usage credits") partway through the review step. Nick asked for lower cron usage. `lint-cron.sh` changes: lint $25 → $15, quality review $40 → $20, card step stays at $10. Nominal spend goes from ~$250/day to ~$150/day; the 06:00 run drops from $75 to $45. Models and effort are unchanged (Opus, high). Backup: `lint-cron.sh.bak-2026-11-30`. The review sweep now moves about half as fast.
+## [2026-11-30] update | Card pass — dedup, re-carding verified pages, card quality review (manual, $10 budget)
+
+**Dedup (anki-dupes.mjs):** 12 candidate pairs judged → 2 merged, 10 distinct (all marked in the ledger).
+- `ercp` [d7a1e2] (WEO balloon-dilation rule) merged into `ercp` [a05c96]; its table kept as Back Extra
+- `liver-transplantation` [1a3038] (ESGE post-LT stent stance) merged into `ercp` [0d5f39], which gains `{also:liver-transplantation}`
+- Found outside the script: `biliary-stricture` [e7b002] merged into `brush-cytology` [bc1003] (same ACG Rec 3 fact); ledger marked
+
+**Re-carded (verified pages with stale card files, guideline tier, newest source first):** every note correlated against the verified page; `page_updated` + `cards_reviewed` set to 2026-11-30.
+- `biliary-stricture` — 17 → 18 notes: e7b003 rewritten to ASGE Rec 2/3 wording + ASGE pooled-sensitivity table; 2 added (tumor board after 2 negative sampling sessions; palliative perihilar drainage not mandatory)
+- `colonoscopy-quality-indicators` — 18 → 16 notes. **Errors fixed:** c91012 said ADR "carries no sex-specific threshold" (2024 sets men 40% / women 30%); c9101f said inadequate prep was the *only* reason for a <10-year interval (page also gives high-risk family history → 5 y). c91003 retired (unit-level bowel-prep metric superseded by USMSTF 2025); c91011 retired (14-day fact now only on the unverified colonoscopy page). Back Extras trimmed of claims not on the page; Table 3 detection-indicator table added
+- `esophageal-dilation` — 29 → 31 notes. **Error fixed:** ed500a classed all esophageal dilation as high bleeding risk; ACG/CAG 2022 splits it (bougie/pneumatic high, balloon low/moderate). No other verified copy found in `wiki/` or the deck. ed500c re-sourced to ACG 2025 (critical stricture only); ed5006 "highest of any procedure" overstatement removed; stent-outcomes table added; 2 added (pediatric EoE dilation regardless of disease activity; contrast study for suspected perforation)
+- `pancreatic-cysts` — 13 → 14 notes. 0c1003 used Table 3's "upstream atrophy" where Rec 11 names focal duct dilation, now fixed; 0c1004 "at 6 months" → "within 6 months"; Figure 2 table added; AGA 2026 stop-surveillance note re-added now that the page is verified
+- `nutrition-in-liver-disease` — 15 → 19 notes. 11 broken `{at:}` anchors repointed; 9e1003 dropped a lipogenesis mechanism not on the page; 9e100a re-sourced to ACG 2026 targets; RFH-NPT band table added; 4 added (no gastrostomy with ascites / varices not an absolute contraindication to a feeding tube; Wernicke IV thiamine regimen; vegetarian protein in HE; testosterone contraindications)
+- `functional-heartburn` — 12 → 13 notes: f4e003 now tests the Rome V 2026 biopsy rule (newer) instead of AGA 2020's "always biopsy"; f4e00b anchor fixed; Back Extras trimmed; TCA titration note added
+- `treat-to-target-ibd` — 8 → 9 notes: ECCO 2025 monitoring-interval note added (non-US, fills a gap)
+- `ingested-foreign-body` — 20 → 21 notes. 19 broken anchors repointed. f06014/f06016 rewritten from ESGE stances to the governing ASGE 2011 rules; f06015 re-scoped to ESGE's actual population (mucosal abrasion or erythema, not all peptic strictures); ASGE gastric disk-battery observation note added
+
+**Card quality review (review-queue.py --cards):** `cards_reviewed` set to 2026-11-30.
+- `globus` (RE-CHECK), `probiotics`, `anorectal-sensory-dysfunction`, `early-onset-colorectal-cancer`, `esophagogastric-junction-outflow-obstruction` — all notes match the page, no change
+- `colonic-polyposis-of-unknown-etiology` — 6 → 6; 4 `{at:}` anchors moved to the surveillance sections; a MUTYH thyroid claim not on the page dropped from Back Extra
+- `igg4-related-cholangitis` — 6 → 5; [19c402] (ALP workup → IgG4) merged into [19c401] (both tested "send IgG4"); NCCN-sourced [19c403] left for Nick's NCCN decision
+- `anal-cancer-screening` — 7 → 7; invented "TW" abbreviation removed, cloze hints added, Category A table added to Back Extra
+- `salmonella-infection` — 6 → 5; S. Typhi clearance rule retired as low yield (public-health, not a GI decision)
+- Skipped: `cholangiocarcinoma` — 6 of its 8 notes cite the NCCN source, which awaits Nick's decision (NCCN licence bars LLM use)
+
+**Not carded:** `peginterferon-alfa-2a`, `li-rads-treatment-response` (standing non-cardable skips).
+
+---
 
 ## [2026-11-30] lint | Quality review — release sweep (manual, evening, by budget $40)
 
