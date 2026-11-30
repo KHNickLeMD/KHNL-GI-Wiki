@@ -4,6 +4,8 @@ category: diagnostic-schema
 tags: [foreign-body, food-impaction, esophagus, button-battery, magnets, sharp-pointed-object, body-packing, coins, endoscopy]
 created: 2026-08-28
 updated: 2026-11-30
+quality_reviewed: 2026-11-30
+verified: 2026-11-30
 sources: [asge-2011-foreign-body-ingestion, esge-2016-foreign-bodies]
 ---
 
@@ -103,7 +105,7 @@ sources: [asge-2011-foreign-body-ingestion, esge-2016-foreign-bodies]
 ```mermaid
 flowchart TD
     A(["Suspected foreign body or food bolus"]) -- "Nonbony food bolus, no perforation or respiratory distress (ASGE Diagnosis; ESGE Rec 2)" --> B(["Endoscopy without radiographs"])
-    A -- "Radiopaque object or unknown type (ESGE Rec 2)" --> C["Biplane radiographs"]
+    A -- "Radiopaque object or unknown type (ESGE Rec 2)" --> C["Plain radiographs<br/>(biplanar if not seen)"]
     A -- "Suspected perforation or complication needing surgery (ESGE Rec 3)" --> D["Computed tomography (CT)"]
     C -- "Negative, but persistent esophageal symptoms (ASGE Diagnosis)" --> E(["Endoscopy anyway"])
     C -- "Object located (ASGE Timing)" --> F(["Time endoscopy by object and site"])
@@ -166,7 +168,7 @@ Timing: table above. Recommendation numbers and grades are [[asge-2011-foreign-b
 | **Cylindrical battery** | Limited data (one series: no major life-threatening symptoms; 18% minor/moderate). Retrieve if **>48 h in the stomach** or signs of GI injury; ask whether the casing was defective before ingestion |
 | **Magnets** | **Urgent removal of all magnets within endoscopic reach** (Rec 8: *recommend*, ⊕⊕◯◯); beyond reach → close observation + surgical consultation if not progressing. Remove even if only **1 magnet** is seen or reported (ASGE: "some advocate"; ESGE: recommended) — undetected magnets or co-ingested metal attract across bowel wall → pressure necrosis, fistula, perforation, obstruction, volvulus, peritonitis |
 | **Sharp-pointed, esophagus** | **Medical emergency.** At or above the cricopharyngeus → direct laryngoscopy is an option; otherwise (or if laryngoscopy fails) rigid or flexible endoscopy |
-| **Sharp-pointed, stomach / proximal duodenum** | Endoscopic removal (Rec 6: *suggest*, ⊕⊕◯◯) **if it can be done safely** — complication risk up to **35%** (ESGE adds: weigh fasting status and aspiration risk). Not removed → daily radiographs; **surgery if no progression after 3 days** |
+| **Sharp-pointed, stomach / proximal duodenum** | Endoscopic removal (Rec 6: *suggest*, ⊕⊕◯◯) **if it can be done safely** — complication risk up to **35%** (ESGE adds: weigh fasting status and aspiration risk). Not removed → daily radiographs; **consider surgery** if no progression after 3 days |
 | **Long object (>6 cm)** at or above the proximal duodenum | Endoscopic removal (Rec 6) — toothbrushes, utensils; use a **>45 cm overtube** past the gastroesophageal junction |
 | **Blunt object >2.5 cm**, stomach | Endoscopic removal (Rec 5: *suggest*, ⊕◯◯◯; "limited data") |
 | **Small blunt object**, asymptomatic | Conservative outpatient management (ASGE; some favor early removal); ESGE Rec 5: observation without endoscopic removal, except batteries and magnets (strong, low quality) |

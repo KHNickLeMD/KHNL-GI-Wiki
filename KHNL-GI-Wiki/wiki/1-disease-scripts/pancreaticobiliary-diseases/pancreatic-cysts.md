@@ -4,6 +4,8 @@ category: disease-script
 tags: [pancreatic-cysts, ipmn, mcn, serous-cystadenoma, pseudocyst, spn, pancreas, eus-fna, mrcp, surveillance, pancreatic-cancer]
 created: 2026-05-19
 updated: 2026-11-30
+quality_reviewed: 2026-11-30
+verified: 2026-11-30
 sources: [acg-2018-pancreatic-cysts, colan-hernandez-2020-eus-fna-panc-cyst-antibiotics, asge-2015-antibiotic-prophylaxis, aga-2015-asymptomatic-neoplastic-pancreatic-cysts, iap-2024-kyoto-ipmn, aga-2026-older-adult-cyst-hcc-surveillance]
 ---
 
@@ -35,7 +37,7 @@ Heterogeneous lesions, mostly found incidentally on cross-sectional imaging: non
 
 ### Establishing the Diagnosis
 
-- **Frequency:** cysts on 2.4–13.5% of magnetic resonance imaging (MRI) in asymptomatic populations; 40% in patients >70 y scanned for other reasons; cysts >2 cm only 0.8%. Most incidental cysts are side-branch IPMNs.
+- **Frequency:** 2.4–13.5% prevalence in asymptomatic populations; 40% on magnetic resonance imaging (MRI) in patients >70 y scanned for other reasons; cysts >2 cm only 0.8%. Most incidental cysts are side-branch IPMNs.
 - **Low baseline risk:** Surveillance, Epidemiology, and End Results (SEER) estimate — 0.25% probability of malignancy at time of imaging; conversion to invasive cancer 0.24%/y.
 - **Symptoms:** most cysts are asymptomatic — use caution attributing symptoms to a cyst (Rec 1; Conditional, very low quality).
 - **Imaging:** MRI/[[mri-mrcp|magnetic resonance cholangiopancreatography (MRCP)]] first; [[endoscopic-ultrasound|endoscopic ultrasound (EUS)]] ± fine-needle aspiration (FNA) when the diagnosis is unclear or high-risk features are present (see [[#Imaging]]).
@@ -141,7 +143,7 @@ Three ACG lists for IPMN/MCN overlap but are not the same ([[acg-2018-pancreatic
 - **Supporting data:** mural nodule odds ratio (OR) 9.3 for HGD/cancer; MPD >6 mm OR 7.27 (ACG chooses a conservative >5 mm cutoff); CA 19-9 >37 U/mL sensitivity 40%, specificity 89%, OR 4.34.
 - **Size ≥3 cm:** many such cysts may still be surveyed absent other features — referral is to discuss surgery vs surveillance.
 - **Growth:** ≥2 mm/y carried higher risk in two retrospective studies; interobserver variability in cyst size can reach 4 mm.
-- **DM:** ~1% of adults >50 y with new-onset DM develop pancreatic cancer within 3 y → MRI or EUS at 6 months; stable with no concerning features → back to standard surveillance.
+- **DM:** ~1% of adults >50 y with new-onset DM develop pancreatic cancer within 3 y → MRI or EUS at 6 months; cyst size stable, or no concerning features → back to standard surveillance.
 
 ---
 

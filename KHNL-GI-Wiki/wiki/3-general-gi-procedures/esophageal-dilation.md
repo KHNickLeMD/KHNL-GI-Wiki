@@ -4,6 +4,8 @@ category: general-procedure
 tags: [esophagus, dilation, stricture, dysphagia, eoe, bougie, balloon, endoscopy, perforation]
 created: 2026-10-04
 updated: 2026-11-30
+quality_reviewed: 2026-11-30
+verified: 2026-11-30
 sources: [acg-2025-eoe, asge-2026-eoe-endoscopic-management-part-2, acg-2013-eoe, asge-2014-dysphagia, aga-2021-gi-perforations-endoscopic-management, asge-2015-antibiotic-prophylaxis, asge-2011-foreign-body-ingestion, acg-2025-egd-quality, aga-2022-personalized-gerd, acg-cag-2022-anticoag-gi-bleeding, afs-2023-transoral-incisionless-fundoplication]
 ---
 
@@ -43,7 +45,7 @@ sources: [acg-2025-eoe, asge-2026-eoe-endoscopic-management-part-2, acg-2013-eoe
 | **Children** with EoE and a **symptomatic stricture or narrow-caliber esophagus** on esophagram or endoscopy | **Consider** dilation **regardless of disease activity** (Statement 8) — at the initial endoscopy, or deferred until inflammation is controlled if symptoms persist | [[asge-2026-eoe-endoscopic-management-part-2\|American Society for Gastrointestinal Endoscopy (ASGE) 2026]] |
 | Stricture found after [[ingested-foreign-body\|food bolus extraction]] | Dilating then is considered safe in most circumstances, to reduce recurrence; caution after prolonged impaction or if EoE is suspected | [[asge-2011-foreign-body-ingestion]] |
 | **Malignant stricture** | Most respond, but relief may be **short term** (stent may be needed); dilation also enables gastrostomy, stenting, and completing the exam incl. [[endoscopic-ultrasound\|endoscopic ultrasound (EUS)]] staging | [[asge-2014-dysphagia]] |
-| Before [[antireflux-surgery\|transoral incisionless fundoplication (TIF)]] | Some endoscopists dilate empirically to aid device passage: **57–60 Fr (18–20 mm) Savary-Gilliard** over a wire, or an **18–20 mm TTS balloon**, at the upper esophageal sphincter | [[afs-2023-transoral-incisionless-fundoplication]] |
+| Before [[antireflux-surgery\|transoral incisionless fundoplication (TIF)]] | Some endoscopists dilate empirically to aid device passage: **57–60 Fr (18–20 mm) Savary-Gilliard** of the esophagus, or an **18–20 mm TTS balloon** at the upper esophageal sphincter | [[afs-2023-transoral-incisionless-fundoplication]] |
 | **Extrinsic compression**; [[distal-esophageal-spasm\|diffuse esophageal spasm]]; hypomotility from connective-tissue disorders | **Not amenable** to dilation (Table 2) | [[asge-2014-dysphagia]] |
 
 - **What changed in EoE:** American College of Gastroenterology (ACG) 2013 (Rec 17) used dilation for strictures **persisting despite** medical or dietary therapy, and initially for severely symptomatic stenosis ([[acg-2013-eoe]]); ASGE 2014 (Rec 4, adults) reserved it for a dominant stricture or ring, or symptoms despite medical therapy ([[asge-2014-dysphagia]]). ACG 2025 (above) governs.
@@ -168,7 +170,7 @@ flowchart TD
 
 - **Goal (adults and adolescents):** a luminal diameter that relieves dysphagia and food impaction, **typically ≥16 mm**, reached over **≥1 sessions** depending on the initial caliber and the effect seen (Table 7); Figure 3 gives **16–18 mm** ([[acg-2025-eoe]]).
 - **Start size in practice:** if a standard adult upper endoscope (**9–10 mm**) passes without resistance, start just above that; assess the mucosa after every size, balloon or bougie; **no further dilation that session once a mucosal rent, disruption or laceration is seen** ([[acg-2013-eoe]]).
-- **What changed:** ACG 2013 goal **15–18 mm** (retrospective data, expert opinion) ([[acg-2013-eoe]]); ASGE 2014 said not to exceed **18 mm** in EoE ([[asge-2014-dysphagia]]); ACG 2025 sets **≥16 mm**.
+- **What changed:** ACG 2013 goal **15–18 mm** (retrospective data, expert opinion) ([[acg-2013-eoe]]); ASGE 2014 cited an EoE consensus ceiling of **18 mm** ([[asge-2014-dysphagia]]); ACG 2025 sets **≥16 mm**.
 
 ## Dilation Treats the Stricture, Not the Disease
 

@@ -4,10 +4,12 @@ category: disease-script
 tags: [liver, cirrhosis, malnutrition, sarcopenia, frailty, hepatic-encephalopathy, bcaa, vitamin-e, mash, masld, ald, coffee, nutrition]
 created: 2026-05-07
 updated: 2026-11-30
+quality_reviewed: 2026-11-30
+verified: 2026-11-30
 sources: [acg-2026-preventive-care-cirrhosis, acg-2025-liver-nutrition, aasld-2021-malnutrition-cirrhosis, acg-2024-ald, aasld-2020-ald, ishen-2013-nutrition-hepatic-encephalopathy, borhofen-2016-rfh-npt-cirrhosis, aspen-sccm-2016-critical-care-nutrition]
 ---
 
-Malnutrition — deficiency, excess or imbalance of nutrients — is common in liver disease, worsens with disease severity, and most often presents as sarcopenia and/or frailty. It is linked to higher mortality (in-hospital, waitlist, post-transplant), length of stay, complications and infections ([[acg-2025-liver-nutrition]]). Weight loss is masked by fluid retention ([[ascites]], edema), and [[obesity]] does not exclude muscle loss.
+Malnutrition — deficiency, excess or imbalance of nutrients — is common in liver disease, worsens with disease severity, and most often presents as sarcopenia and/or frailty. In hospitalized patients with cirrhosis it is linked to higher mortality (in-hospital, waitlist, post-transplant), length of stay, complications and infections ([[acg-2025-liver-nutrition]]). Weight loss is masked by fluid retention ([[ascites]], edema), and [[obesity]] does not exclude muscle loss.
 
 ## Contents
 - [[#Assessment]]
@@ -179,7 +181,7 @@ Causes of malnutrition in liver disease — often several at once ([[acg-2025-li
 - Nonobese energy differs; ACG 2026 is newer. The older International Society for Hepatic Encephalopathy and Nitrogen Metabolism (ISHEN) 2013 consensus gives 35–40 kcal/kg IBW ([[ishen-2013-nutrition-hepatic-encephalopathy]]).
 - **Dietician-guided**, with protein and calorie targets (ACG 2026 Rec 15, *conditional, low*); indirect calorimetry when possible (AASLD Statement 20a).
 - **Dry weight with fluid retention:** post-paracentesis weight, or subtract **5% / 10% / 15%** (mild / moderate / severe), **+5%** for bilateral pedal edema to the knees ([[aasld-2021-malnutrition-cirrhosis]]).
-- **Intensive care unit (ICU):** the Society of Critical Care Medicine/American Society for Parenteral and Enteral Nutrition (SCCM/ASPEN) 2016 guideline uses dry or usual weight, not IBW (K1, expert consensus) ([[aspen-sccm-2016-critical-care-nutrition]]). [[acute-on-chronic-liver-failure|Acute-on-chronic liver failure]]: see that page.
+- **Intensive care unit (ICU):** the Society of Critical Care Medicine/American Society for Parenteral and Enteral Nutrition (SCCM/ASPEN) 2016 guideline uses dry or usual weight instead of actual weight in predictive equations (K1, expert consensus) ([[aspen-sccm-2016-critical-care-nutrition]]). [[acute-on-chronic-liver-failure|Acute-on-chronic liver failure]]: see that page.
 - **Weight loss with obesity:** multidisciplinary supervision · caution if decompensated · keep protein target **and** activity (AASLD Statement 28). Compensated: **5%–10%** loss is associated with less progression and portal hypertension.
 
 ### Meal Pattern and Diet
