@@ -6,6 +6,26 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-11-30] lint | Lint pass — ingest by budget ($25)
+
+**Start state:** `git pull --rebase` up to date; working tree clean (no untracked files under `raw/`, nothing to commit from the inbox). No source page carries `ingest: partial`.
+
+**Backlog audit:** same as 2026-11-29 after its three ingests — 8 non-US guideline/consensus files remain; 7 co-published USMSTF twins (not backlog); NCCN ×3 skipped (EULA); IANS 2024 has no text layer. No stubs in `wiki/`.
+
+**Pick 1:** `EASL 2025 Extrahepatic Cholangiocarcinoma.pdf` (~24,200 words; smallest remaining backlog file; "© 2025 EASL … All rights are reserved, including those for text and data mining, AI training" → no CC licence, no figure capture). Fills a US gap: no US guideline on file covers eCCA management (the NCCN biliary file is under the EULA hold).
+
+**`[[easl-2025-extrahepatic-cholangiocarcinoma]]` — new source (EASL CPG, *J Hepatol* 2025;83:211–238; doi:10.1016/j.jhep.2025.03.007).**
+- *Extract* (fresh agent; PDF pp. 2–3 and 5–22 rendered — every box, table, figure and the Appendix): all **47** boxed recommendations (document numbers none; #1–47 is the wiki's, document order), Oxford LoE 1–5 + Strong / Weak-or-open + consensus label and Appendix agreement %; Tables 1–3 and the Fig. 4 AJCC/Blumgart panels recreated; Fig. 3 (diagnostic) and Fig. 5 (therapeutic) algorithms redrawn as role-class Mermaid. 8 internal inconsistencies surfaced (consensus labels vs %, LT "<3 cm" vs "≤3 cm", CA19-9 in PSC surveillance, Fig. 5 vs #29/#31, Fig. 3 legend vs #18–19, #40 wording, N2 vs M1 nodes, printed sensitivities).
+- *Gate:* ABSENT 3 (ACG Rec 5 / Rec 11 values in comparison lines — confirmed on the verified [[acg-2023-biliary-strictures]] page) · NOMATCH 8 (summary / comparison prose) · SIGN 12 — FLR >25–30% / >40%, LT ≤3 cm vs "less than 3 cm", CA19-9 ≥37 / >1,000, Lewis-negative 5–10%, <4 min read off rendered pp. 8, 10, 13 here; the rest by extractor and verifier.
+- *Verify* (fresh agent, ~250 claims; 47/47 boxes, LoE/strength/consensus, Appendix %, both flowcharts branch by branch, tables cell by cell): **3 management, 3 minor — all in the comparison sections, none in the recommendations.** ASGE 2021 palliative Bismuth III–IV drainage is Rec 3b "EBD or PTBD" (page had the preoperative 3a stance); ASGE 2021 favours SEMS for **short** (not longer) life expectancy; NCCN-credited comparison lines (staging-system utility, N1/N2 by count, follow-up schedule, adjuvant observation, corroboration lines) removed — NCCN is on the EULA hold and not citable; ACG >14.6 mg/dL is in the Rec 5 discussion, not the recommendation; ACG Key Concept 2 is pancreatic-mass-only; headline "covered SEMS in dCCA" limited to preoperative drainage (#39). N2-vs-M1 kept as an internal inconsistency. `verified: 2026-11-30`. Frontmatter `sources:` synced with the page's Sources list.
+- *Propagated to [[cholangiocarcinoma]]* (US-silent items only, labelled EASL 2025): no FDG-PET (#24), nodal EUS-FNA/FNB before surgery with the 14% / 6% yields (#23), CA 19-9 prognostic cut-offs (#15), equivocal-tissue → stage-appropriate surgery after MDT (#17), FLR >25–30% / >40%, N1 resection rule (#27), vascular reconstruction (#28), 3-monthly response assessment (#47). Gate: new-line SIGNs = the rendered values above; other flags on pre-existing lines. *Changed-line check* (fresh agent, 12 claims): 11 supported, 1 minor (90-day mortality ~13% sat in the N1 bullet; it is pCCA resection overall) → fixed. Page has no `verified:` (unchanged); NCCN content on it left for Nick's EULA decision.
+- **Not propagated this pass (budget):** [[biliary-stricture]] (#36 extra drainage triggers, #37/#39 dCCA preoperative route and stent, #40), [[radiofrequency-ablation]] (#45 dCCA), [[mri-mrcp]] (#13), listed on the source page's *Relevance*.
+- `index.md`: source row (Sources → EASL); [[cholangiocarcinoma]] row 3 → 6 sources (count was stale). **Coverage Gaps +1:** choledochal cyst (#8, #11).
+- *Cards:* none — [[cholangiocarcinoma]] has no `verified:`.
+- `ingest: partial` removed.
+
+---
+
 ## [2026-11-29] lint | Quality review — release sweep, run 4 (budget $40)
 
 **Result:** 3 pages reviewed + verified ([[bariatric-surgery]], [[vedolizumab]], [[eoe-therapies]]); [[colonoscopy-quality-indicators]] reviewed but not verified (budget — requeues); 14 source pages verified ([[aga-2020-eoe]] rebuilt). Queue after: 310/380 reviewed, 167/380 verified; source pages 335/499 verified. No figures captured. Stopped at ~$5 left of $40. Card files edited in place (page_updated not bumped): bariatric-surgery, vedolizumab, colonoscopy-quality-indicators, antireflux-surgery. Not run: `build-anki.mjs` (card anchors on [[vedolizumab]] unchecked — the 05:00 build will report any `at:` breakage).

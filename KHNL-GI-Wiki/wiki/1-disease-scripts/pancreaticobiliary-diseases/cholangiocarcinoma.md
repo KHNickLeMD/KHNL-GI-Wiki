@@ -3,8 +3,8 @@ title: "Cholangiocarcinoma"
 category: disease-script
 tags: [cholangiocarcinoma, biliary-stricture, hepatobiliary, ercp, eus, cholangioscopy, liver-transplantation]
 created: 2026-06-01
-updated: 2026-11-17
-sources: [nccn-2026-biliary-tract-cancers, asge-2023-indeterminate-biliary-strictures, asge-2021-malignant-hilar-obstruction, esge-2026-biliary-strictures, acg-2023-biliary-strictures]
+updated: 2026-11-30
+sources: [nccn-2026-biliary-tract-cancers, asge-2023-indeterminate-biliary-strictures, asge-2021-malignant-hilar-obstruction, esge-2026-biliary-strictures, acg-2023-biliary-strictures, easl-2025-extrahepatic-cholangiocarcinoma]
 ---
 
 Cholangiocarcinoma (CCA) is an adenocarcinoma arising from the biliary epithelium, classified anatomically as **intrahepatic (iCCA)**, **perihilar (Klatskin)**, or **distal extrahepatic**. US incidence is ~8000 cases/year and rising; overall 5-year survival ~10%, but earlier-stage diagnosis carries a meaningfully better prognosis ([[asge-2023-indeterminate-biliary-strictures]]) — so prompt tissue diagnosis when a patient presents with a [[biliary-stricture|biliary stricture]] matters.
@@ -154,6 +154,11 @@ Per [[nccn-2026-biliary-tract-cancers]], for suspected extrahepatic CCA presenti
 - Consider **serum IgG4** to exclude [[igg4-related-cholangitis|IgG4-related sclerosing cholangitis]] (refer such patients to an expert center).
 - Consider **[[endoscopic-ultrasound|endoscopic ultrasound (EUS)]] — after surgical consultation**, not before.
 
+**Extrahepatic CCA additions from [[easl-2025-extrahepatic-cholangiocarcinoma|EASL 2025]]** (European; used where US sources are silent):
+- **No 18F-fluorodeoxyglucose positron-emission tomography (FDG-PET)** for diagnosis or local staging (#24 — level of evidence [LoE] 3, strong).
+- **When surgery is possible: EUS-guided fine-needle aspiration/biopsy of lymph nodes** to rule out nodal metastases (#23 — LoE 4, strong). EUS found nodal metastases in **14%** of presumed-resectable perihilar CCA and changed management in **6%** even when cross-sectional imaging showed no suspicious nodes.
+- **CA 19-9 as a prognostic marker** for overall survival (#15 — LoE 4, weak): ≥37 IU/ml associated with advanced tumour stage; >1,000 U/ml at presentation an independent poor prognostic factor in unresectable perihilar CCA. Unusable in Lewis antigen–negative people (5%–10%).
+
 ### Tissue Acquisition
 
 The modality-by-modality sampling algorithm and per-test yields — [[brush-cytology|brush cytology]], fluoroscopic forceps biopsy, [[cholangioscopy]]-directed biopsy, [[endoscopic-ultrasound|EUS]]-guided fine-needle aspiration/biopsy (FNA/FNB), [[fish|fluorescence in situ hybridization (FISH)]], [[confocal-laser-endomicroscopy|probe-based confocal laser endomicroscopy (pCLE)]]/[[intraductal-ultrasound|intraductal ultrasound (IDUS)]] — live on [[biliary-stricture]]. CCA-specific points:
@@ -162,6 +167,7 @@ The modality-by-modality sampling algorithm and per-test yields — [[brush-cyto
 
 - **Core biopsy is preferred over FNA** — molecular profiling needs adequate tissue ([[nccn-2026-biliary-tract-cancers]]).
 - **Establish resection/transplant candidacy *before* biopsy.** In a potential transplant candidate, refer to the transplant center first; **transperitoneal and surgical biopsy may be contraindicated**, and for a hilar mass, needle-track/transperitoneal seeding can permanently exclude the patient from [[liver-transplantation|liver transplantation]] — the only potentially curative option for many perihilar CCA patients. If EUS is done for a proximal/hilar stricture, sample **regional lymph nodes only, never the biliary mass** (a positive node is already a transplant contraindication, so nodal sampling costs nothing). All three American Society for Gastrointestinal Endoscopy (ASGE) 2023 recommendations on stricture sampling are conditional with very low quality of evidence.
+- **Sampling equivocal but suspicion strong** ([[easl-2025-extrahepatic-cholangiocarcinoma|EASL 2025]] #17 — LoE 5, open): at least two sampling attempts can be made; if cytology/histology remain equivocal, proceeding to **stage-appropriate surgery** for a potentially resectable lesion is suggested after full multidisciplinary-team and patient discussion; **chemotherapy or radiotherapy usually require tumour tissue**.
 - Pathology reporting: establish cholangiocyte differentiation (histology ± immunohistochemistry [IHC] and albumin in situ hybridization [ISH]); report small-vessel invasion and poor/undifferentiated grade; for iCCA report **small-duct vs large-duct** histologic type; report background liver disease, fibrosis stage, and presence/absence of [[cirrhosis|cirrhosis]].
 
 ## Therapeutics
@@ -191,7 +197,9 @@ flowchart TD
 - **Contraindications found at exploration:** distant metastatic disease to liver, peritoneum, or **lymph nodes beyond the porta hepatis**. Further exploration must then confirm local resectability.
 - Because hilar tumors abut/invade the central liver, resection is a **major hepatectomy on the involved side plus caudate resection** to clear the confluence.
 - **Future liver remnant (FLR)** must be assessed (biliary drainage + volumetrics); with a small FLR, consider preoperative **biliary drainage of the FLR** and **contralateral portal vein embolization**. ESGE 2026 puts a number on "small": the preoperative-drainage indications in hilar malignancy are **severe jaundice, cholangitis, or a predicted FLR ≤30%** — it is otherwise **against routine preoperative drainage**, with indication and route set by the multidisciplinary team (conditional, low — [[esge-2026-biliary-strictures]]).
-- Portal vein and/or hepatic artery resection–reconstruction may be required. Reconstruction is generally **Roux-en-Y hepaticojejunostomy**; regional lymphadenectomy of the porta hepatis is performed; **frozen section of proximal and distal duct margins** is recommended if further resection is feasible.
+- **FLR cut-offs** ([[easl-2025-extrahepatic-cholangiocarcinoma|EASL 2025]]): **>25%–30%** usually considered safe with healthy liver; **>40%** used in perihilar CCA with longstanding biliary obstruction.
+- **Node-positive perihilar CCA (N1):** resect **only if positivity is limited to perihilar nodes and anticipated postoperative mortality is acceptable** (EASL #27 — LoE 3, weak). For context, perihilar CCA resection overall carries ~13% 90-day mortality in expert centres.
+- Portal vein and/or hepatic artery resection–reconstruction may be required — EASL #28: selected patients **may** undergo it if needed for R0 (LoE 3, weak). Reconstruction is generally **Roux-en-Y hepaticojejunostomy**; regional lymphadenectomy of the porta hepatis is performed; **frozen section of proximal and distal duct margins** is recommended if further resection is feasible.
 
 **Distal CCA:** rule out distant metastatic disease, confirm local resectability, then **pancreaticoduodenectomy** with typical reconstruction; consider frozen section of the proximal bile-duct margin.
 
@@ -214,6 +222,8 @@ Comprehensive multi-gene profiling is recommended for **all patients with unrese
 ### Systemic Therapy for Advanced Disease
 
 First-line is a **gemcitabine + cisplatin backbone plus a checkpoint inhibitor** (durvalumab per TOPAZ-1, or pembrolizumab per KEYNOTE-966); carboplatin may substitute when cisplatin is contraindicated. Biomarker-matched agents (FGFR2-fusion inhibitors, IDH1 inhibitors, HER2-directed therapy, BRAF/MEK inhibitors, NTRK/RET inhibitors, immunotherapy for MSI-H/dMMR or TMB-H) are used in subsequent lines when the target is present.
+
+- **Response assessment on palliative systemic or locoregional therapy:** imaging plus CA 19-9, CEA ± CA125 **every 3 months** ([[easl-2025-extrahepatic-cholangiocarcinoma|EASL 2025]] #47 — LoE 4, strong).
 
 ### Drainage and Palliation
 
@@ -248,3 +258,4 @@ Drainage decisions (self-expanding metal stents [SEMS] vs plastic stents, sector
 3. [[asge-2021-malignant-hilar-obstruction|ASGE Guideline: Endoscopic Management of Malignant Hilar Obstruction (2021)]]
 4. [[esge-2026-biliary-strictures|Biliary Stricture Management: European Society of Gastrointestinal Endoscopy (ESGE) Guideline (2026)]]
 5. [[acg-2023-biliary-strictures|ACG 2023: Diagnosis and Management of Biliary Strictures]]
+6. [[easl-2025-extrahepatic-cholangiocarcinoma|EASL Clinical Practice Guidelines on the Management of Extrahepatic Cholangiocarcinoma (2025)]]
