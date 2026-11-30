@@ -3,7 +3,8 @@ title: "AASLD 2009 Position Paper: Liver Biopsy"
 category: source
 tags: [liver-biopsy, hepatology, fibrosis, coagulation, percutaneous, transjugular, aasld, guideline]
 created: 2026-06-04
-updated: 2026-11-10
+updated: 2026-11-30
+verified: 2026-11-30
 sources: []
 raw: "GI Guidelines/AASLD/AASLD 2009 Liver Biopsy.pdf"
 ---
@@ -140,7 +141,7 @@ Use of liver biopsy by disease (Table 4). AASLD 2009 gives no key for the `−` 
 | [[hereditary-hemochromatosis\|Hemochromatosis]] | + | ++++ | +(+) | + |
 | [[wilson-disease\|Wilson disease]] | ++ | ++++ | + | − |
 | Alpha-1-antitrypsin disease (A1-AT) | + | +++ | +(+) (depends on whether lung disease) | (+) |
-| [[autoimmune-hepatitis\|Autoimmune hepatitis (AIH)]] | +++ | ++++ | +++ | ++++ |
+| [[autoimmune-hepatitis\|Autoimmune hepatitis (AIH)]] | +++ | ++++ | +(+) | ++++ |
 | [[primary-biliary-cholangitis\|Primary biliary cirrhosis (PBC)]] | ++ (antimitochondrial antibody [AMA]-negative; ? overlap syndrome) | ++++ | +++ | ++ |
 | [[primary-sclerosing-cholangitis\|Primary sclerosing cholangitis (PSC)]] | ++ (small duct disease; overlap syndrome?) | + | − | (+) |
 | Alcohol | +(+) | +++ | ++ | (+) |
@@ -209,8 +210,8 @@ Comparability of three simple systems for chronic hepatitis — International As
 ## Key Findings / Claims
 - **Three roles** of liver biopsy: diagnosis, prognosis/staging, and therapeutic management.
 - **Methods:** (1) percutaneous (palpation/percussion-guided, image-guided, real-time image-guided; also plugged biopsy); (2) transvenous (transjugular or transfemoral) for ascites, coagulopathy, small/hard cirrhotic liver, morbid obesity, or when hepatic venous pressure gradient (HVPG) measurement is desired; (3) surgical/laparoscopic.
-- **Coagulation:** Conventional tests (PT-INR, platelets, bleeding time) are unreliable predictors of bleeding; standard practice often withholds percutaneous biopsy at PT-INR >1.5, but no validated cutoff exists. Hyperfibrinolysis occurs in 10%-15% of chronic liver disease patients and is undetectable conventionally. INR(liver) — the INR recalibrated against liver disease reference patients — and thromboelastography are emerging measures, neither validated nor routinely available.
-- **Platelets:** transfuse for counts <50,000-60,000/mL; in vitro data suggest ~56,000 may be an adequate target for thrombin generation in cirrhosis (not validated in vivo).
+- **Coagulation:** Conventional tests (PT-INR, platelets, bleeding time) are unreliable predictors of bleeding; standard practice often withholds percutaneous biopsy at PT-INR >1.5, but no validated cutoff exists. Hyperfibrinolysis occurs in 10%-15% of chronic liver disease patients and is undetectable conventionally. INR(liver) — the INR recalibrated against liver disease reference patients — and thromboelastography are emerging measures needing further study; INR(liver) is not currently available in clinical practice.
+- **Platelets:** platelet transfusion should be considered for counts <50,000-60,000/mL (Rec 20); in vitro data suggest ~56,000 may be an adequate target for thrombin generation in cirrhosis (not validated in vivo).
 - **Specimen adequacy:** ideal ~3 cm length after formalin fixation, 16-gauge, >11 complete portal tracts; formalin shrinks specimens (~19.6 → 18.3 mm in one study). Short specimens (<2-2.5 cm) under-grade/stage and miss cirrhosis in up to 20%. Cutting needles superior to suction when cirrhosis suspected.
 - **Complications:** pain most common (up to 84%); bleeding most important — severe (intraperitoneal, requiring transfusion/intervention) in ~1 in 2,500 to 1 in 10,000, less severe bleeding ~1 in 500; mortality typically ≤1 in 10,000. Severe bleeding usually evident within 2-4 hours; delayed bleeding possible up to one week.
 - **Transvenous route:** in a systematic review of 7,649 transvenous biopsies, minor complications 6.5%, major 0.6%, mortality 0.09% — but the comparison with percutaneous biopsy is retrospective and selection-biased (higher-risk patients are referred for transvenous).

@@ -3,7 +3,8 @@ title: "AGA Clinical Practice Update on Screening and Surveillance for Hepatocel
 category: source
 tags: [hcc, hepatocellular-carcinoma, nafld, masld, nash, surveillance, screening, cirrhosis, fibrosis, ultrasound, li-rads, fib-4, elf, vcte, mre, alcohol, tobacco, diabetes, dyslipidemia, statin, metformin, obesity, bariatric-surgery, aga, cpu]
 created: 2026-09-14
-updated: 2026-09-14
+updated: 2026-11-30
+verified: 2026-11-30
 sources: []
 raw: "GI Guidelines/AGA/AGA 2020 CPU HCC Screening in NAFLD.pdf"
 ---
@@ -22,7 +23,7 @@ An AGA Institute Clinical Practice Update addressing a gap the major society gui
 
 The document deliberately uses **"screening" for both the index assessment and ongoing periodic assessment** (normally called surveillance), and says so explicitly in its introduction.
 
-Two decision-critical contributions stand out. First, an operational way to decide screening in a NAFLD patient **without** biopsy- or imaging-proven cirrhosis: combine **at least 2 noninvasive tests, each from a different one of the 3 test groups** (point-of-care scores, specialized blood panels, imaging elastography), use **high cut-points chosen for specificity**, and screen only when both tests are concordant. Second, the **Liver Imaging Reporting and Data System (LI-RADS) ultrasound visualization score (A/B/C)** with its definitions, which converts "the ultrasound was hard" into a documented category that drives the next imaging choice.
+Two decision-critical contributions stand out. First, an operational way to decide screening in a NAFLD patient **without** biopsy- or imaging-proven cirrhosis: combine **at least 2 noninvasive tests, each from a different one of the 3 test groups** (point-of-care scores, specialized blood panels, imaging elastography), use **high cut-points chosen for specificity**, and consider screening when both tests are concordant. Second, the **Liver Imaging Reporting and Data System (LI-RADS) ultrasound visualization score (A/B/C)** with its definitions, which converts "the ultrasound was hard" into a documented category that drives the next imaging choice.
 
 The update is **ungraded** — see the note below.
 
@@ -65,7 +66,7 @@ Applies when advanced fibrosis or cirrhosis has **not** been established by hist
 **The combination rule — the decision:**
 
 - Combine **at least 2 noninvasive testing modalities, each drawn from 1 of the 3 main groups of tests.**
-- Screen only if **both tests are concordant** for advanced fibrosis or cirrhosis.
+- Individuals with **both tests concordant** for advanced fibrosis or cirrhosis **should be considered for** HCC screening.
 - Interpret in the context of full clinical information — physical examination, laboratory profile, imaging findings.
 - When using noninvasive tests for this purpose, **a higher cut-point is desirable to maximize specificity (90%)**.
 
@@ -159,11 +160,11 @@ Applies when advanced fibrosis or cirrhosis has **not** been established by hist
 | **Insulin** | **OR 2.61 (95% CI 1.46–4.65)** — increased |
 
 - Bottom line given: **metformin is associated with a significant decrease in incident HCC among patients with T2DM who have cirrhosis and may be used where T2DM treatment is indicated**, pending further investigation in coexisting NASH.
-- Metformin, sulfonylureas, insulin, sodium-glucose cotransporter 2 (SGLT2) inhibitors, and dipeptidyl peptidase-4 (DPP-4) inhibitors have **not** shown meaningful improvement in liver histology in NAFLD. Glucagon-like peptide-1 (GLP-1) receptor agonists and thiazolidinediones (peroxisome proliferator-activated receptor [PPAR] α/γ/δ agonism) have shown potential activity on steatosis, inflammation, ballooning, and fibrosis; **pioglitazone and liraglutide** achieved NASH resolution in randomized controlled trials (RCTs) of biopsy-proven NASH — but **no association with a change in HCC risk has been demonstrated** for any of them.
+- Metformin, sulfonylureas, insulin, sodium-glucose cotransporter 2 (SGLT2) inhibitors, and dipeptidyl peptidase-4 (DPP-4) inhibitors have **not** shown meaningful improvement in liver histology in NAFLD. Glucagon-like peptide-1 (GLP-1) receptor agonists and thiazolidinediones (peroxisome proliferator-activated receptor [PPAR] α/γ/δ agonism) have shown potential activity on steatosis, inflammation, ballooning, and fibrosis; **pioglitazone and liraglutide** achieved NASH resolution in randomized controlled trials (RCTs) of biopsy-proven NASH — but for pioglitazone and liraglutide **no association with a change in HCC risk has been demonstrated**.
 
 **Dyslipidemia and statins**
 
-- Dyslipidemia is a well-established risk factor for NAFLD (prevalence ~53.8% among lipid-clinic attendees; 78.0% in the subgroup with the highest total cholesterol (TC)/high-density lipoprotein (HDL) or triglyceride (TG)/HDL ratios) and is associated with NASH and cardiovascular disease — but has **not** been shown to be an independent risk factor for liver-related mortality, and **data are inadequate to confirm an association with HCC**.
+- Dyslipidemia is a well-established risk factor for NAFLD (prevalence ~53.8% among lipid-clinic attendees; 78.0% in the subgroup with the highest total cholesterol (TC)/high-density lipoprotein (HDL) or triglyceride (TG)/HDL ratios) and is associated with NASH and cardiovascular disease — but has **not** been shown to be an independent risk factor for liver-related mortality, and **data are inadequate to confirm an association with HCC** (recent data suggest a possible association with HCC in noncirrhotic biopsy-proven NASH).
 - Statins show **no histologic improvement** in steatosis, steatohepatitis, or fibrosis in biopsy-proven NASH, and mixed cardiovascular-outcome results in NAFLD.
 - Statins are **not** associated with higher drug-induced liver injury (DILI) risk in NAFLD than in patients without NAFLD, and **can be used safely** to treat dyslipidemia.
 - Outside NAFLD, statin use is associated with decreased HCC — meta-analysis of 10 studies (4298 HCC cases among 1,459,417 patients): **OR 0.63 (95% CI 0.52–0.76)**.
@@ -178,6 +179,7 @@ Applies when advanced fibrosis or cirrhosis has **not** been established by hist
 - **However:** neither medical weight loss nor moderate-intensity exercise has been associated with a **decreased risk of incident HCC**.
 - **Bariatric surgery** is associated with **NASH resolution in up to 85%** and **fibrosis improvement in 33%** of patients; **data are inadequate to confirm any impact on HCC incidence or outcomes**.
 - The impact of **pharmacotherapy, meal replacement, and bariatric endoscopy** on HCC risk **has not been studied**.
+- **Weight-loss interventions are strongly recommended** to improve NAFLD-related outcomes; their effect on HCC risk needs further study.
 
 ## Relevance to Wiki
 
@@ -192,5 +194,5 @@ Applies when advanced fibrosis or cirrhosis has **not** been established by hist
 - **Screening threshold drift.** AGA 2020 anchors screening to an annual HCC incidence of **approximately ≥1.5%**; [[aasld-2023-hcc]] models the initiation threshold in cirrhosis at **~1.0%/y**. Newer guidance wins; the older number is what many readers still carry.
 - **AFP.** AGA 2020 attaches AFP only as optional ("with or without α-fetoprotein") to the CT/MRI fallback and never states an ultrasound + AFP screening pair. [[aasld-2023-hcc]] GS 10 and [[aga-2026-hcc-surveillance]] BPA 2 both recommend **ultrasound + AFP in combination**. The newer combination recommendation stands.
 - **CT as a fallback modality.** AGA 2020 BPA 5 permits **either CT or MRI** when ultrasound is suboptimal. [[aasld-2023-hcc]] GS 11a names **contrast-enhanced MRI** as the alternative in suboptimal ultrasound, and GS 11 advises against routine CT/MRI-based surveillance generally (citing repeated radiation/contrast exposure). The newer, MRI-specific framing is what the wiki asserts.
-- **Metformin, sulfonylureas, and insulin and HCC risk** are observational associations (meta-analysis of observational studies), not trial evidence; the update itself calls for RCTs of antidiabetic and lipid-lowering chemoprevention in NAFLD cirrhosis. [[aasld-2023-nafld]] GS 28 separately advises against metformin **as a treatment for NASH** — a different question from HCC chemoprevention, and not in conflict.
+- **Metformin, sulfonylureas, and insulin and HCC risk** come from a meta-analysis (Singh et al, 10 studies), not trial evidence; the update itself calls for RCTs of antidiabetic and lipid-lowering chemoprevention in NAFLD cirrhosis. [[aasld-2023-nafld]] GS 28 separately advises against metformin **as a treatment for NASH** — a different question from HCC chemoprevention, and not in conflict.
 - **Open questions the source names:** the appropriate follow-up interval for CT or MRI screening and its combination with AFP; whether genetic risk scores could identify an early-fibrosis population at high enough risk to screen; whether bariatric surgery, weight-loss pharmacotherapy, meal replacement, or bariatric endoscopy change HCC incidence.

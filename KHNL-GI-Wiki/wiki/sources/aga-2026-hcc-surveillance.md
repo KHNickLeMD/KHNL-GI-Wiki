@@ -3,7 +3,8 @@ title: "AGA Clinical Practice Update on Risk Stratification and Emerging Surveil
 category: source
 tags: [hcc, hepatocellular-carcinoma, surveillance, biomarker, cirrhosis, hepatitis-b, masld, galad, page-b, real-b, amap, risk-score]
 created: 2026-06-27
-updated: 2026-10-15
+updated: 2026-11-30
+verified: 2026-11-30
 sources: []
 raw: "GI Guidelines/AGA/AGA 2026 CPU HCC Risk Stratification and Surveillance.pdf"
 ---
@@ -79,7 +80,7 @@ Emerging blood-based biomarkers (e.g., **GALAD**) and radiologic biomarkers are 
 - Surveillance is **not advised when life expectancy is <1–2 years** from comorbidities that cannot be remedied by transplantation or HCC therapies.
 - The Child-Turcotte-Pugh score itself is not reproduced here — see [[cirrhosis]] for the full table.
 
-**Non-cirrhotic populations the update discusses but does not move into surveillance:**
+**Post-SVR and non-cirrhotic populations:**
 - **Post-SVR HCV with cirrhosis** — HCC risk stays elevated for **up to 10 y** after SVR → surveillance continues **indefinitely**.
 - **Post-SVR, never cirrhotic** — incidence is significantly lower than the cost-effectiveness threshold. Modeling shows surveillance is cost-effective at an annual HCC incidence of **approximately 1.0% per year**.
 - **MASLD without cirrhosis** — accounts for **up to 20%** of MASLD-HCC, but overall incidence in that group is low (**~0.008 per 100 person-years**) → more accurate tools are needed to avoid unnecessary screening.
@@ -110,7 +111,7 @@ Emerging blood-based biomarkers (e.g., **GALAD**) and radiologic biomarkers are 
 | **aMAP** (Johnson, 2022) | 55% HCV, 24% HBV; 25% cirrhosis | Age, gender, platelet count, albumin–bilirubin (ALBI) score | C-index **0.78** (95% confidence interval [CI] 0.76–0.80) | Incidence **0.98 / 7.05 / 29.1** per 1000 person-years for low / moderate / high aMAP | **Yes** |
 | Ioannou, 2019 | Alcohol- or MASLD-related, 100% cirrhosis | Age, gender, diabetes, body mass index, platelet count, serum albumin, aspartate aminotransferase–to–alanine aminotransferase ratio | Area under the receiver operating characteristic curve (AUROC) **0.75** MASLD cirrhosis, **0.76** alcohol-associated liver disease cirrhosis | High **>3%/y** · Medium **1%–3%/y** · Low **<1%/y** | No |
 | Nahon, 2023 | Alcohol-related and/or HCV-cured, 100% cirrhosis | 5 genetic variants (PNPLA3, TM6SF2, HSD17B13, APOE, MBOAT7) + WNT3A-WNT9A rs708113, ± clinical factors (age, sex, diabetes, platelet, γ-glutamyl transferase, albumin) | C-index **0.769** clinical → **0.786** adding genetic risk score | 5-y HCC incidence by group: **5.4% / 10.7% / 15.3%** | Not applicable |
-| Kanwal, 2023 | Multi-etiology, 100% cirrhosis | Age, sex, smoking, alcohol use, body mass index, etiology, albumin, alanine aminotransferase, platelet | AUROC **0.77** (95% CI 0.71–0.83) at 2 y | 3-y risk by decile: lowest **0.4%** → highest **18.7%** | **Yes** |
+| Kanwal, 2023 | Multi-etiology, 100% cirrhosis | Age, sex, smoking, alcohol use, body mass index, etiology, AFP, albumin, alanine aminotransferase, platelet | AUROC **0.77** (95% CI 0.71–0.83) at 2 y | 3-y risk by decile: lowest **0.4%** → highest **18.7%** | **Yes** |
 | El-Serag, 2024 | Multi-etiology, 100% cirrhosis | Kanwal clinical model + 9-marker biomarker panel | AUROC **0.78** (95% CI 0.77–0.78) at 1 y; **0.748** (95% CI 0.74–0.75) | Not reported | No |
 
 - Annual HCC incidence in cirrhosis ranges **1% to 8%** — the spread that motivates risk stratification.
@@ -144,7 +145,7 @@ Emerging blood-based biomarkers (e.g., **GALAD**) and radiologic biomarkers are 
   - Phase 3 validation, 1558 patients with cirrhosis: at a **cutoff of −1.36**, assessed **6 months before** HCC diagnosis — sensitivity **65%**, specificity **82%**.
   - These cutoffs are typically benchmarked at ~**80% specificity**, ie, a **~20% false-positive rate**, to prioritize early-stage detection.
 - **HES (Hepatocellular Carcinoma Early Detection Screening) algorithm, version 2.0** — AFP trends plus lectin-reactive fraction of AFP, des-γ-carboxyprothrombin, alanine aminotransferase, platelet count, age, and cirrhosis etiology. Better overall performance than GALAD and ASAP in phase 3, but **sensitivity for early-stage HCC only 47%**; optimal cutoffs need further validation.
-- **Liquid biopsy** (cell-free DNA methylation, circulating tumor cells, extracellular vesicle profiling): some early-phase sensitivities and specificities **>80%**, but most data are phase 2 and several have Food and Drug Administration breakthrough device designation only — **not recommended for clinical use**.
+- **Liquid biopsy** (cell-free DNA methylation, circulating tumor cells, extracellular vesicle profiling): some early-phase sensitivities and specificities **>80%**, but most data are phase 2 and few have Food and Drug Administration breakthrough device designation — **not recommended for clinical use**.
 - **Biomarker as an adjunct to imaging** (rather than replacement) **cannot be recommended at this time**: no prospective study has compared adjunct biomarker-plus-imaging with either modality alone, and the strategy increases cost without addressing patient-level barriers to imaging.
 - The **TRACER** trial (National Liver Cancer Screening Trial) will provide more definitive data on effectiveness and harms of biomarker-based surveillance.
 

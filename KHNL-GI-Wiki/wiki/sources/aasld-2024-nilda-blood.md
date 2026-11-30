@@ -3,7 +3,8 @@ title: "AASLD 2024 Practice Guideline: Blood-Based Noninvasive Liver Disease Ass
 category: source
 tags: [nilda, fibrosis, fib-4, elf, masld, nafld, noninvasive, blood-based, biomarkers, cirrhosis, hpb, liver]
 created: 2026-05-31
-updated: 2026-10-05
+updated: 2026-11-30
+verified: 2026-11-30
 sources: []
 raw: "GI Guidelines/AASLD/AASLD 2024 Noninvasive Assessment Blood-Based.pdf"
 ---
@@ -30,9 +31,9 @@ This American Association for the Study of Liver Diseases (AASLD) Practice Guide
 
 The central clinical message: blood-based markers are **better at ruling out (high negative predictive value [NPV]) the absence of fibrosis or confirming the presence of cirrhosis than at distinguishing intermediate fibrosis stages**, and they have been studied predominantly in [[hepatitis-c|hepatitis C virus (HCV)]] and [[nafld-masld|nonalcoholic fatty liver disease (NAFLD)]]. Simple, cheap, widely available nonproprietary panels — chiefly **Fibrosis-4 Index (FIB-4)** (and aspartate aminotransferase-to-platelet ratio index [APRI], NAFLD fibrosis score [NFS] in NAFLD) — are recommended as initial tests over complex proprietary panels (FibroTest/FibroSURE, Enhanced Liver Fibrosis [ELF], FibroMeter, HepaScore, FibroSpect II), whose diagnostic accuracy is **not significantly different** in clinical practice. Markers perform worse for advanced fibrosis in [[chronic-hepatitis-b|hepatitis B virus (HBV)]] (cutoffs derived in HCV cause higher false-negative rates) and there are insufficient data to recommend blood-based NILDA for [[alcohol-associated-liver-disease|alcohol-associated liver disease (ALD)]] or chronic cholestatic disease ([[primary-biliary-cholangitis|primary biliary cholangitis (PBC)]]/[[primary-sclerosing-cholangitis|primary sclerosing cholangitis (PSC)]]) fibrosis staging.
 
-For longitudinal use, the guideline recommends **against** using blood-based NILDA to follow progression, stability, or regression of histologic fibrosis stage, because extracellular matrix deposition/degradation is non-linear, etiology-dependent, and markers incorporating aminotransferases/acute-phase reactants reflect inflammation rather than true fibrosis change (notably post–sustained virological response [SVR] in HCV and on antiviral therapy in HBV, where biochemical improvement causes false-negative staging). For **steatosis**, the guideline recommends **against** blood-based NILDA to detect steatosis in NAFLD — the many serum steatosis indices (fatty liver index [FLI], hepatic steatosis index [HSI], NAFLD liver fat score [NLFS], etc.) are not accurate enough for daily practice, and **imaging-based NILDA (controlled attenuation parameter [CAP], magnetic resonance imaging–proton density fat fraction [MRI-PDFF], magnetic resonance spectroscopy [MRS])** is preferred.
+For longitudinal use, the guideline **suggests against** (ungraded) using blood-based NILDA to follow progression, stability, or regression of histologic fibrosis stage, because extracellular matrix deposition/degradation is non-linear, etiology-dependent, and markers incorporating aminotransferases/acute-phase reactants reflect inflammation rather than true fibrosis change (notably post–sustained virological response [SVR] in HCV and on antiviral therapy in HBV, where biochemical improvement causes false-negative staging). For **steatosis**, the guideline recommends **against** blood-based NILDA to detect steatosis in NAFLD — the many serum steatosis indices (fatty liver index [FLI], hepatic steatosis index [HSI], NAFLD liver fat score [NLFS], etc.) are not accurate enough for daily practice, and **imaging-based NILDA (controlled attenuation parameter [CAP], magnetic resonance imaging–proton density fat fraction [MRI-PDFF], magnetic resonance spectroscopy [MRS])** is preferred.
 
-A simplified clinician algorithm (Figure 1) operationalizes a **sequential strategy**: begin with FIB-4 (or NFS in NAFLD); results below the rule-out threshold → F0–F1; above the rule-in threshold → F3–F4 (refer for [[hcc-surveillance|hepatocellular carcinoma (HCC) surveillance]] per AASLD HCC guidance); **indeterminate** values (up to one-third of patients) require **confirmatory testing**, ideally imaging-based NILDA or ELF when FIB-4 ≥1.3.
+A simplified clinician algorithm (Figure 1) operationalizes a **sequential strategy**: begin with FIB-4 (or NFS in NAFLD); results below the rule-out threshold → F0–F1; above the rule-in threshold → F3–F4 (refer for [[hcc-surveillance|hepatocellular carcinoma (HCC) surveillance]] per AASLD HCC guidance); **indeterminate** values (up to one-third of patients) require **confirmatory testing**, ideally imaging-based NILDA (in NAFLD, imaging NILDA or ELF when FIB-4 ≥1.3).
 
 ## Key Findings / Claims
 
@@ -45,7 +46,7 @@ A simplified clinician algorithm (Figure 1) operationalizes a **sequential strat
 - **HBV caveat:** cutoffs established in HCV give higher false-negative rates for advanced fibrosis/cirrhosis in HBV; FibroTest/FibroMeter/HepaScore optimal cutoffs were lower in HBV than HCV.
 - **Post-SVR (HCV) and on-treatment (HBV):** routine blood markers (which include aminotransferases) substantially underestimate significant fibrosis after viral clearance; no validated post-SVR thresholds exist.
 - **Sequential combination** (e.g., FIB-4 → ELF, or FIB-4 → NFS) reduces indeterminate/misclassification rates and unnecessary referrals (one NAFLD primary-care pathway of FIB-4 followed by ELF cut referrals to secondary care by 80%, though it applied to only about half of referrals); adding a second test mainly reclassifies indeterminate patients.
-- **Clinical factors degrade accuracy** (Table 6): age extremes (FIB-4, NFS, King's, eLift, ELF, HepaScore, FibroMeter); splenectomy/thrombocytopenia (platelet-based tests — APRI, FIB-4, NFS, FibroMeter); active alcohol use and Gilbert/cholestasis/hemolysis (FibroTest, HepaScore — gamma-glutamyl transferase [GGT]/bilirubin/haptoglobin effects); elevated alanine aminotransferase (ALT)/aspartate aminotransferase (AST) inflammation; chronic kidney disease (CKD); malnutrition (NFS albumin); postprandial state (NFS — glucose); gastrectomy and extra-hepatic fibrosing conditions (hyaluronic-acid-based — FibroSpect, HepaScore, ELF).
+- **Clinical factors degrade accuracy** (Table 6): age extremes (FIB-4, NFS, King's, eLift, ELF, HepaScore, FibroMeter); splenectomy/thrombocytopenia (platelet-based tests — APRI, FIB-4, NFS, FibroMeter); active alcohol use and Gilbert/cholestasis/hemolysis (FibroTest, HepaScore — gamma-glutamyl transferase [GGT]/bilirubin/haptoglobin effects); elevated alanine aminotransferase (ALT)/aspartate aminotransferase (AST) inflammation; chronic kidney disease (CKD); malnutrition (NFS albumin); postprandial state (NFS — glucose); gastrectomy (FibroSpect, HepaScore, ELF) and extra-hepatic fibrosing conditions (FibroMeter, FibroSpect, ELF).
 - **Steatosis:** blood-based indices (FLI, HSI, lipid accumulation product [LAP], NLFS, index of NAFLD [ION], SteatoTest, triglyceride-glucose index [TyG], visceral adiposity index [VAI], Dallas) are insufficiently accurate for daily practice; AASLD recommends imaging-based NILDA (CAP/MRI-PDFF/MRS) for steatosis.
 - **Pediatrics:** APRI and FIB-4 are the most studied but vary widely; FIB-4 performs poorly in young children (age in the index); rapid somatic growth and alkaline-phosphatase fluctuation confound results; FibroTest correlates poorly with histology in children.
 - Recommendations developed under prior NAFLD/nonalcoholic steatohepatitis (NASH) nomenclature are expected to apply to metabolic dysfunction–associated steatotic liver disease/steatohepatitis (MASLD/MASH) (>98% overlap).
@@ -76,7 +77,7 @@ A simplified clinician algorithm (Figure 1) operationalizes a **sequential strat
 | Threshold | Use | Performance |
 |---|---|---|
 | ELF 7.7 (lower) | Rule out / screening | High sensitivity (0.93) but limited specificity (0.34) at this lower threshold |
-| ELF higher thresholds (≥9.13–9.49 used in studies) | Rule in | Higher thresholds and F3–4 prevalence ≥30% needed to raise ELF PPV to >0.8 for advanced fibrosis; ELF had highest DOR (21.49) among advanced-fibrosis tests |
+| ELF higher thresholds (no NAFLD cutoff given) | Rule in | Higher thresholds and F3–4 prevalence of at least 30% needed to raise ELF PPV to >0.8 for advanced fibrosis; data insufficient to compare DOR for ELF (cutoff 9.8) |
 
 **Cutoffs used in the comparative (test-vs-test) analyses — each only valid for the population it was studied in:**
 
@@ -112,19 +113,27 @@ Fibrosis staging begins with a simple nonproprietary blood test; proprietary tes
 
 ```mermaid
 flowchart TD
-    A["Chronic liver disease<br/>needing fibrosis staging"] --> B["Simple blood-based NILDA<br/>FIB-4 (or NFS in NAFLD)"]
-    B --> C["Below rule-out cutoff"]
-    B --> D["Indeterminate band"]
-    B --> E["Above rule-in cutoff"]
-    C --> F["F0-F1"]
-    D --> G["Confirmatory testing<br/>imaging NILDA, or ELF if FIB-4 ≥1.3"]
-    G --> F
-    G --> H["F3-F4"]
-    E --> H
-    H --> I["Refer for HCC surveillance"]
+    N(["No advanced fibrosis<br/>Non-NAFLD: FIB-4 < 1.45<br/>NAFLD: FIB-4 < 1.3 or NFS < -1.455"])
+    I(["Indeterminate result<br/>Non-NAFLD: FIB-4 1.45–3.25<br/>NAFLD: FIB-4 1.3–2.67 or NFS -1.455–0.676"])
+    A(["Advanced fibrosis<br/>Non-NAFLD: FIB-4 > 3.25<br/>NAFLD: FIB-4 > 2.67 or NFS > 0.676"])
+    C["Confirmatory testing"]
+    F1(["F0–F1"])
+    F3(["F3–F4"])
+    N --> F1
+    N -.-> C
+    I --> C
+    A --> C
+    A -.-> F3
+    C --> F1
+    C --> F3
+    class N,I,A start
+    class C test
+    class F1,F3 act
 ```
-
-*Figure 1 — Simplified blood-based NILDA algorithm for the clinician, recreated as text. ([[aasld-2024-nilda-blood]])*
+*Simplified blood-based NILDA algorithm for the clinician (dashed arrows as drawn in the figure)*
+*Source: redrawn from Figure 1 of the AASLD 2024 blood-based NILDA guideline*
+*[[aasld-2024-nilda-blood|AASLD 2024 Blood-Based Noninvasive Liver Disease Assessment]]*
+*NILDA = noninvasive liver disease assessment · NAFLD = nonalcoholic fatty liver disease · FIB-4 = fibrosis-4 index · NFS = NAFLD fibrosis score · F = fibrosis stage*
 
 ## Table 5 — Components of the Blood-Based Fibrosis Algorithms
 
@@ -153,7 +162,7 @@ Upper limit of normal (ULN); body mass index (BMI); impaired fasting glucose (IF
 | Thrombocytopenia not related to portal hypertension | APRI, FIB-4, Fibroindex, FibroMeter, NFS | Falsely **higher** estimate |
 | Active alcohol use | FibroTest, HepaScore | ↑ GGT → falsely elevated |
 | Elevated ALT and/or AST (inflammatory hepatitis) | APRI, FIB-4, Fibroindex, FibroMeter, NFS | Falsely elevated |
-| Chronic kidney disease (CKD) | Fibroindex, APRI, FIB-4, FibroMeter | ↑ urea → falsely lower (Fibroindex); hemodialysis lowers ALT/AST → falsely lower |
+| Chronic kidney disease (CKD) | Fibroindex, APRI, FIB-4, FibroMeter | elevated urea → falsely lower estimation; hemodialysis lowers ALT/AST → falsely lower |
 | Malnutrition | NFS | Albumin reduction disproportionate to liver dysfunction → falsely elevated |
 | Inflammatory condition | FibroTest, Fibroindex, HepaScore, FibroMeter | ↑ A2M and α-globulin → falsely elevated |
 | Hemolysis | FibroTest, HepaScore | ↓ haptoglobin, ↑ total bilirubin → falsely elevated |
@@ -244,9 +253,8 @@ Statement numbers **1–10 and the grades below are the document's own**, not th
 
 ## Relevance to Wiki
 
-- **[[nafld-masld]]** — primary entity updated. Supplies the blood-based half of the sequential noninvasive test (NIT) strategy (FIB-4 → ELF), the **FIB-4 rule-out (1.3) / rule-in (2.67) thresholds in NAFLD**, the **NFS rule-out (−1.455) / rule-in (0.676) thresholds**, the **ELF diagnostic cutoffs (7.7 as the lower/screening threshold; 9.13–9.49 as rule-in, requiring F3–4 prevalence ≥30% to reach PPV >0.8)**, the recommendation **against** using blood markers to monitor fibrosis over time, and the recommendation **against** blood-based steatosis indices (use imaging/CAP/MRI-PDFF instead). Reinforces that FIB-4 should not be used alone as a rule-in test in low-prevalence settings.
-- **[[portal-hypertension]]** — platelet-based markers (FIB-4, APRI, NFS, FibroMeter) are confounded by splenectomy and non-portal-hypertensive thrombocytopenia; FIB-4 >2.67/>3.25 or NFS >0.676 (rule-in advanced fibrosis) flags patients needing HCC surveillance and portal-hypertension workup; companion AASLD document covers NILDA for clinically significant portal hypertension specifically.
-- **[[abnormal-liver-chemistries]]** — FIB-4 as an initial triage step for incidentally abnormal liver function tests (LFTs).
+- **[[nafld-masld]]** — primary entity updated. Supplies the blood-based half of the sequential noninvasive test (NIT) strategy (FIB-4 → ELF), the **FIB-4 rule-out (1.3) / rule-in (2.67) thresholds in NAFLD**, the **NFS rule-out (−1.455) / rule-in (0.676) thresholds**, the **ELF diagnostic cutoffs (7.7 as the lower/screening threshold; higher thresholds plus F3–4 prevalence ≥30% needed to reach PPV >0.8)**, the suggestion **against** using blood markers to monitor fibrosis over time, and the recommendation **against** blood-based steatosis indices (use imaging/CAP/MRI-PDFF instead). Reinforces that FIB-4 should not be used alone as a rule-in test in low-prevalence settings.
+- **[[portal-hypertension]]** — platelet-based markers (FIB-4, APRI, NFS, FibroMeter) are confounded by splenectomy and non-portal-hypertensive thrombocytopenia; FIB-4 >2.67/>3.25 or NFS >0.676 (rule-in advanced fibrosis) flags patients for HCC surveillance referral (imaging NILDA can be considered for confirmation); companion AASLD document covers NILDA for clinically significant portal hypertension specifically.
 - **[[alcohol-associated-liver-disease]]** — insufficient evidence to recommend blood-based NILDA for ALD fibrosis staging (Guideline Statement [GS] 3); proprietary tests (FibroTest, FibroMeter, HepaScore, ELF) outperform APRI but with heterogeneity.
 - **[[primary-biliary-cholangitis]] / [[primary-sclerosing-cholangitis]]** — disease-specific blood-based thresholds not established; insufficient evidence (GS 3).
 - HBV/HCV entity pages (if present) — FIB-4/APRI as initial pre-treatment staging (GS 1, 4); HCV cutoffs unreliable in HBV; post-SVR/on-treatment staging unreliable.
@@ -254,7 +262,7 @@ Statement numbers **1–10 and the grades below are the document's own**, not th
 
 ## Contradictions / Open Questions
 
-- **No conflict** with [[aasld-2025-semaglutide-mash]], but the two documents use ELF for different purposes and the bands do not overlap. This guideline gives only **diagnostic** ELF cutoffs (7.7 lower threshold, sensitivity 0.93/specificity 0.34; 9.13–9.49 rule-in; 10.5 in ALD; 9.8 in NAFLD). It does not define an ELF cirrhosis range — the 9.2–10.5 / 10.5–11.3 / >11.3 candidacy bands belong to the semaglutide document alone.
+- **No conflict** with [[aasld-2025-semaglutide-mash]], but the two documents use ELF for different purposes and the bands do not overlap. This guideline gives only **diagnostic** ELF cutoffs (7.7 lower threshold, sensitivity 0.93/specificity 0.34; 9.13–9.49 in HCV; 10.5 in ALD; 9.8 in NAFLD). It does not define an ELF cirrhosis range — the 9.2–10.5 / 10.5–11.3 / >11.3 candidacy bands belong to the semaglutide document alone.
 - This guideline issues a strong recommendation to prefer **simple FIB-4/NFS over proprietary ELF for diagnosis**, while the semaglutide guidance uses ELF as a candidacy/monitoring tool — these are not contradictory (diagnosis vs. treatment selection) but note that the AASLD diagnostic stance favors FIB-4 first.
 - Recommends **against** serial blood markers to monitor fibrosis change — the semaglutide page describes an ELF decrease ≥0.5 as a treatment-response signal; flag that this longitudinal use is **outside** the evidence base of this diagnostic/staging guideline (drug-specific guidance, not a general endorsement of monitoring with blood markers).
 - All NAFLD evidence predates the MASLD/MASH nomenclature; the guideline assumes carry-over (>98% overlap) but explicitly lists MASLD/steatotic liver disease (SLD) validation as a future-research need.

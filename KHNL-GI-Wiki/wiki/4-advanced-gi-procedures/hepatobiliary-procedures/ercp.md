@@ -4,6 +4,8 @@ category: advanced-procedure
 tags: [ercp, biliary, pancreatic, hepatobiliary, sphincterotomy, stent, stone-extraction]
 created: 2026-05-16
 updated: 2026-11-30
+quality_reviewed: 2026-11-30
+verified: 2026-11-30
 sources: [acg-asge-2026-ercp-quality-indicators, asge-2026-ercp-adverse-events, asge-2024-therapeutic-eus-biliary, asge-2024-chronic-pancreatitis-endoscopy, asge-2023-post-ercp-pancreatitis, asge-2023-post-transplant-biliary-strictures, asge-2021-cholangitis, asge-2019-choledocholithiasis, asge-2015-ercp-benign-biliary, aga-2024-pregnancy-gi-liver, aga-2022-recurrent-pancreatitis-endoscopy, aga-2021-gi-perforations-endoscopic-management, rome-v-2026-gallbladder-sphincter-of-oddi, jagtap-2026-urgent-vs-early-ercp-cholangitis, stapfer-2000-duodenal-perforation-ercp, weo-2025-ercp-cannulation-sphincterotomy, esge-2026-biliary-strictures]
 ---
 
@@ -46,7 +48,7 @@ sources: [acg-asge-2026-ercp-quality-indicators, asge-2026-ercp-adverse-events, 
 | Postoperative bile leak | **First-line** (ASGE 2015 Rec 5, high) — biliary sphincterotomy and/or stent |
 | Benign [[biliary-stricture\|biliary stricture]] | Dilation + stent (ASGE 2015 Rec 4, moderate); stent type by cause on the stricture page |
 | Post–[[liver-transplantation\|liver transplant]] stricture | ERCP **over PTBD** as initial therapy (Rec 1, conditional, very low) · **covered self-expandable metal stent (cSEMS) over multiple plastic stents** for extrahepatic strictures (Rec 2, conditional, low to moderate) ([[asge-2023-post-transplant-biliary-strictures]]) |
-| [[primary-sclerosing-cholangitis\|Primary sclerosing cholangitis (PSC)]] | MRCP for diagnosis; ERCP **primarily therapeutic** in symptomatic patients, or to evaluate malignancy with cholestasis or indeterminate strictures on MRCP ([[acg-asge-2026-ercp-quality-indicators\|American College of Gastroenterology (ACG)/ASGE 2026]]) |
+| [[primary-sclerosing-cholangitis\|Primary sclerosing cholangitis (PSC)]] | MRCP for diagnosis; ERCP **primarily therapeutic** in symptomatic patients and/or those with cholestasis, or to evaluate malignancy in dominant and/or indeterminate strictures on MRCP ([[acg-asge-2026-ercp-quality-indicators\|American College of Gastroenterology (ACG)/ASGE 2026]]) |
 | Indeterminate stricture | [[cholangioscopy\|Cholangioscopy]] with directed biopsy as an adjunct (ASGE 2015 Rec 7, low) |
 | [[sphincter-of-oddi-dysfunction\|Sphincter of Oddi (SO) disorder]] | [[rome-v-2026-gallbladder-sphincter-of-oddi\|Rome V 2026]] abandons the modified Milwaukee type I–III subtyping that ASGE 2015 graded ERCP by (Recs 8–9). Typical biliary pain with elevated liver tests and/or a dilated duct → grade the evidence of obstruction: **high → ERCP**; medium–low → shared decision-making about ERCP with sphincterotomy |
 
@@ -81,7 +83,7 @@ sources: [acg-asge-2026-ercp-quality-indicators, asge-2026-ercp-adverse-events, 
 ### Cannulation
 
 - **Primary cannulation: wire-guided** over contrast-guided ([[asge-2023-post-ercp-pancreatitis|ASGE 2023]] Rec 3, conditional, moderate) — how-to in the [[#Post-ERCP Pancreatitis]] table.
-- **Difficult cannulation** = **>5 papillary engagements, >5 min, >1 inadvertent pancreatic cannulation, and/or pancreatic opacification** ([[asge-2026-ercp-adverse-events|ASGE 2026]]). WEO uses >10 min, >5 attempts, or ≥2 unintended pancreatic duct (PD) cannulations; ASGE governs.
+- **Difficult cannulation** = **>5 papillary engagements, >5 min, >1 inadvertent pancreatic cannulation, and/or pancreatic opacification** ([[asge-2026-ercp-adverse-events|ASGE 2026]]). WEO uses >10 min, >5 attempts, or ≥2 unintended pancreatic duct (PD) cannulations or duct opacification with contrast; ASGE governs.
 - **Advanced techniques count as success** — double-guidewire (DGW), cannulation over a pancreatic stent, needle-knife sphincterotomy, fistulotomy; ERCP endoscopists should be familiar with at least one (ACG/ASGE 2026).
 
 ```mermaid
@@ -145,7 +147,7 @@ flowchart TD
 
 - **Non-US difference:** WEO prefers LA-ERCP over E-ERCP after RYGB (Statement 22) and starts Billroth II with a cap-fitted forward-viewing scope or a duodenoscope (Statement 19), [[device-assisted-enteroscopy|balloon enteroscopy]] only after they fail; ASGE 2024 governs.
 - **Billroth II** (WEO): biliary orifice at **5 o'clock** → **rotatable or Billroth II-dedicated sphincterotomes, or bendable cannulas** (Statement 20, conditional, very low).
-- **Pass a forward-viewing endoscope first** to mark the pancreatobiliary limb before the duodenoscope ([[aga-2021-gi-perforations-endoscopic-management|AGA 2021]]).
+- In surgically altered anatomy, **starting with a standard upper endoscope** to mark the pancreatobiliary limb before the duodenoscope **may reduce perforation risk** ([[aga-2021-gi-perforations-endoscopic-management|AGA 2021]]).
 - **Duodenal obstruction** (WEO; [[gastric-outlet-obstruction]]): proximal to the papilla → ERCP through a duodenal self-expandable metal stent (SEMS) only if its end sits **above the papilla**; involving the ampulla → low success; distal → standard ERCP. Papilla unreachable → EUS-BD ([[#Failed ERCP]]), with **EUS-guided hepaticogastrostomy (EUS-HGS)** preferred when duodenal cancer or an enteral stent compromises the choledochoduodenostomy (EUS-CDS) site (ASGE 2024 Rec 2).
 
 ### Failed ERCP
@@ -194,7 +196,7 @@ flowchart TD
 ### Post-ERCP Pancreatitis
 
 - **PEP** — the most frequent serious adverse event of ERCP: **~8% average-risk, ~15% high-risk** ([[asge-2023-post-ercp-pancreatitis|ASGE 2023]]); fatal in **2.6%** of cases ([[asge-2026-ercp-adverse-events|ASGE 2026]]). Definition and measurement: [[ercp-quality-indicators]].
-- **Risk factors** (ASGE 2026 Table 2):
+- **Risk factors** (ASGE 2026 Table 2 and text):
   - *Patient:* female sex · younger age · prior pancreatitis (higher with prior PEP) · suspected or confirmed SO dysfunction · nondilated CBD · normal bilirubin · **absence** of CP.
   - *Procedure:* difficult cannulation · pancreatic guidewire cannulation (even once) · precut · pancreatic contrast injection · pancreatic sphincterotomy · sphincteroplasty of an intact papilla · SEMS vs multiple plastic stents.
   - ASGE 2023 sets no standardized high-risk definition; its Rec 4b names difficult cannulation, prior PEP, and precut without fistulotomy.
@@ -254,7 +256,7 @@ flowchart TD
 
 *Context: [[liver-disease-in-pregnancy]].*
 
-- **Urgent indications only** — choledocholithiasis, cholangitis, some gallstone pancreatitis; ideally **second trimester**; if deferral could harm patient or fetus, a multidisciplinary team decides ([[aga-2024-pregnancy-gi-liver|AGA 2024]] BPA 8). Confirm the stone first with MRCP (no contrast) or EUS.
+- **May be performed for urgent indications** — choledocholithiasis, cholangitis, some gallstone pancreatitis; non-emergent but necessary procedures ideally in the **second trimester**; if deferral could harm patient or fetus, a multidisciplinary team decides ([[aga-2024-pregnancy-gi-liver|AGA 2024]] BPA 8). Confirm the stone first with MRCP (no contrast) or EUS.
 - **PEP 12% vs 5%** — pregnancy is an independent risk factor (AGA 2024); rectal NSAIDs traditionally avoided (ductus arteriosus) ([[asge-2026-ercp-adverse-events|ASGE 2026]]).
 - **Position:** **left pelvic tilt / left lateral** in the second and third trimesters.
 - **Fetal radiation:** teratogenic threshold ~**50 mGy**; no fetal/gonadal shielding. Minimize (AGA 2024 Table 2): **pulsed fluoroscopy** with collimation · **last-image-hold**, short taps, no spot films or magnification · bile aspiration, cholangioscopy or EUS during cannulation · **large stones → stent now, clear after delivery**.

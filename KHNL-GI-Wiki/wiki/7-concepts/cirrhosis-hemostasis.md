@@ -97,8 +97,8 @@ Scope: every [[aga-2021-cirrhosis-coagulation|AGA 2021]] recommendation below ap
 ## Thresholds, Doses and Qualifiers
 
 - **No validated transfusion trigger exists.** [[aga-2021-cirrhosis-coagulation]] states the threshold defining severe thrombocytopenia or coagulopathy "could not be clearly defined from the literature and remains a matter of clinical judgment." Reference points, none of them a validated clinical trigger:
-  - Studies reviewed typically defined coagulopathy as **INR >1.8 and/or platelets <50,000/µL** (AGA 2021).
-  - *In vitro* thrombin generation is adequate at platelets **≥50,000/µL**, and ranges of **50–60,000/µL** are often recommended for high-risk procedures (ACG 2020); AGA 2021 cites *in vitro* data for **>55,000/µL**.
+  - The AGA 2021 viscoelastic-testing trials typically defined coagulopathy as **INR >1.8 and/or platelets <50,000** (AGA prints the unit as /mL).
+  - *In vitro* thrombin generation is adequate at platelets **≥50,000/µL**, and ranges of **50–60,000/µL** are often recommended for high-risk procedures (ACG 2020); AGA 2021 cites *in vitro* data for **>55,000** (printed /mL).
   - **Fibrinogen >120–150 mg/dL** has been recommended before high-risk procedures, extrapolated from trauma data (ACG 2020).
   - A single adult platelet dose does not improve thrombin generation — in one variceal-banding study it raised the median platelet count from **39,000 to 52,000/µL** with no effect on thrombin generation and only mild ROTEM improvement, and no procedure-related bleeding occurred in any patient (ACG 2020).
 - **Procedure risk strata:** the AGA technical review split procedures into low vs high bleeding risk at a **1.5%** threshold, from literature review and expert interpretation of indirect evidence.
@@ -138,7 +138,7 @@ Scope: every [[aga-2021-cirrhosis-coagulation|AGA 2021]] recommendation below ap
 
 - **Viscoelastic testing.** [[acg-2020-hepatic-mesenteric-circulation|ACG 2020]] Key concept 5 (**ungraded**) says TEG/ROTEM "may be useful to avoid unnecessary use of blood products" before invasive procedures in cirrhosis with a prolonged INR, while stating that transfusion parameters are not established. [[aga-2021-cirrhosis-coagulation|AGA 2021]] reviewed the same question and made **no recommendation**, labelling it an evidence gap: VET did not change post-procedural bleeding (RR 0.33, 95% CI 0.01–7.87) or mortality up to 90 days (RR 1.05, 95% CI 0.45–2.44), with a clear trend toward lower blood-product use. Both are society guidelines, so the newer **AGA 2021 position governs this page** — VET is not established for periprocedural bleeding-risk prediction, and both documents agree it is not ready to set transfusion thresholds.
   - **Newest position, for ACLF** ([[aasld-easl-2026-aclf-global-consensus]], Statement 51, B1): VET may better reflect dynamic haemostatic status than INR, aPTT, fibrinogen and platelet count, and abnormal VET parameters are associated with bleeding and may predict short-term mortality — but further clinical validation is required before routine adoption. Consistent with AGA 2021.
-- **Platelet substrate threshold.** ACG 2020 cites **≥50,000/µL** as adequate for thrombin generation *in vitro*; AGA 2021 cites **>55,000/µL**. Neither is a validated clinical trigger, and neither guideline endorses transfusing to a number.
+- **Platelet substrate threshold.** ACG 2020 cites **≥50,000/µL** as adequate for thrombin generation *in vitro*; AGA 2021 cites **>55,000** (printed /mL). Neither is a validated clinical trigger, and neither guideline endorses transfusing to a number.
 - **DOACs in advanced cirrhosis.** ACG 2020 reports DOACs are generally avoided in CTP class B and C. The later [[puente-2025-cirroxaban-rivaroxaban-cirrhosis|CIRROXABAN]] trial dosed rivaroxaban 10 mg/day in CTP 7–10 and found the excess bleeding was minor and concentrated at CTP ≥8. The guideline position stands on this page; the trial supplies the magnitude.
 
 ---

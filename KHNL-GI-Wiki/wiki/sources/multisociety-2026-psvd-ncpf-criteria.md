@@ -3,7 +3,8 @@ title: "A Multisociety Consensus Statement on a New Common Definition and Diagno
 category: source
 tags: [psvd, ncpf, porto-sinusoidal-vascular-disorder, non-cirrhotic-portal-fibrosis, idiopathic-portal-hypertension, nodular-regenerative-hyperplasia, obliterative-portal-venopathy, portal-hypertension, liver-biopsy, liver-pathology, spleen-stiffness, consensus]
 created: 2026-11-10
-updated: 2026-11-10
+updated: 2026-11-30
+verified: 2026-11-30
 sources: []
 raw: "GI Guidelines/Other/Multisociety 2026 PSVD Definition and Diagnostic Criteria (Hernandez-Gea).pdf"
 ---
@@ -66,7 +67,7 @@ Applied only **after** cirrhosis is excluded on an adequate biopsy **and** no ex
 - **Within each domain, score the highest applicable criterion only; points are not cumulative within a domain.** If both minor and major histological criteria are present, only the major is counted.
 - More than one major histological lesion **does not** raise the score beyond 5; multiple signs of portal hypertension likewise add nothing.
 - The combination of major and minor criteria does not generate additional points.
-- A **possible** result (3–4) should prompt further investigation — new liver biopsy, liver stiffness measurement — **referral to a centre expert in vascular liver disease**, and follow-up for new signs appearing later.
+- A **possible** result (3–4) should prompt further investigation (e.g., new liver biopsy, liver stiffness measurement), **referral to a centre expert in vascular liver disease**, and/or follow-up for new signs appearing later. Supportive features (low liver stiffness with high spleen stiffness, periportal hyperintensity on magnetic resonance imaging, nodular surface with normal or enlarged segment IV) may strengthen suspicion but **add no points**.
 - **Metabolic syndrome without histological evidence of MASLD is not counted as a cause of cirrhosis** and therefore does **not** trigger the −1.
 
 Voting analysis showed **major histological criteria were the strongest factor** supporting the diagnosis, followed by specific signs of portal hypertension; **coexisting cause of cirrhosis reduced diagnostic confidence**.
@@ -82,7 +83,7 @@ Voting analysis showed **major histological criteria were the strongest factor**
 | **Spleen stiffness >40 kPa** in the absence of myeloproliferative neoplasia | |
 
 - **Footnote:** hepatic venous pressure gradient (HVPG) **or** direct measurement of the portocaval pressure gradient **≥10 mm Hg** are unequivocal signs of portal hypertension and **should be considered specific signs**.
-- HVPG **underestimates** portal pressure in PSVD/NCPF because the predominant component is presinusoidal; direct portocaval gradient by percutaneous puncture without general anesthesia is the most reliable measurement but is not widely available. EUS-guided porto-caval gradient assessment is "probably useful" but **validated cutoffs remain to be established**.
+- HVPG **may underestimate** portal pressure in PSVD/NCPF because the predominant component is presinusoidal; direct portocaval gradient by percutaneous puncture without general anesthesia is the most reliable measurement but is not widely available. EUS-guided porto-caval gradient assessment is "probably useful" but **validated cutoffs remain to be established**.
 
 ### Exclusion criteria (Table 3) — all 14
 
@@ -130,14 +131,15 @@ A recognized cause of chronic liver disease **lowers the pretest probability** b
 
 - **[[porto-sinusoidal-vascular-disorder]]** — the primary source for the definition, criteria and score that the page previously carried **second-hand through [[baveno-viii-2026-portal-hypertension]]**. Closes all three gaps the page had flagged: the unlabeled lower score band (**≤2 = no PSVD or NCPF**), the exclusion-criteria list (Table 3), and the associated-conditions list (Table 4). Adds the within-domain scoring rules, the MASLD carve-out, the HVPG/portocaval ≥10 mm Hg specific-sign footnote, and the agreement percentages.
 - **[[liver-biopsy]]** — the 15 mm / one ≥10 mm fragment adequacy standard for excluding cirrhosis, and the explicit limit that no data define adequacy for identifying PSVD lesions.
-- **[[portal-hypertension]]** — the specific vs nonspecific sign split, and the statement that HVPG underestimates portal pressure where the block is presinusoidal.
+- **[[portal-hypertension]]** — the specific vs nonspecific sign split, and the statement that HVPG may underestimate portal pressure where the block is presinusoidal.
 - **[[liver-stiffness-measurement]]** / spleen stiffness — spleen stiffness >40 kPa as a *specific* sign of portal hypertension absent myeloproliferative neoplasia.
 
 ## Contradictions / Open Questions
 
 - **No contradiction with [[baveno-viii-2026-portal-hypertension]].** Baveno VIII statements 8.38–8.44 relay this consensus accurately — the four domains, the point values, the major/minor histological split and the biopsy-adequacy standard all match. This document is the primary source and supplies the detail Baveno VIII compressed out.
-- **Supersedes the older society definitions it was convened to harmonize** — the AASLD 2021 vascular liver disease guidance, the EASL vascular liver disease CPG and the APASL NCPF/IPH recommendations each used a different definition; this statement is endorsed by all three bodies and replaces those definitions.
-- **Baveno VII's specific/compatible histology split is superseded** — see [[porto-sinusoidal-vascular-disorder]] for the full before/after.
+- **Supersedes the older society definitions it was convened to harmonize** — the AASLD 2021 vascular liver disease guidance, the EASL vascular liver disease CPG and the APASL NCPF/IPH recommendations each used a different definition; AASLD, EASL and APASL are all endorsing organizations; the stated aim is to harmonize nomenclature and diagnostic criteria.
+- **"Specific lesions" abandoned** for limited diagnostic specificity; replaced by major and minor histological criteria — see [[porto-sinusoidal-vascular-disorder]].
+- **Internal inconsistency on biopsy length:** the abstract says a high-quality biopsy (≥10 mm); Statement 4 sets 15 mm with ≥1 fragment ≥10 mm — the page follows Statement 4.
 - **The score is expert-derived, not prospectively validated.** The authors state this directly and call for validation studies. The derivation biopsy cohort was exclusively European and contained only patients with *specific* signs of portal hypertension, so performance in patients without portal hypertension — a group the definition explicitly admits — is untested.
 - **Pediatric application is explicitly uncertain.** Pediatric liver biopsies were not in the analyzed dataset and age-specific clinical, laboratory and elastographic thresholds are not defined; the authors caution against direct application in children.
 - **EUS-guided portosystemic gradient has no validated cutoff** in this setting, although the group considers the technique probably useful.

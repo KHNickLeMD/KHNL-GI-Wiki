@@ -3,7 +3,8 @@ title: "AASLD 2023 Practice Guidance on Prevention, Diagnosis, and Treatment of 
 category: source
 tags: [hcc, hepatocellular-carcinoma, bclc, surveillance, li-rads, tace, tare, sorafenib, lenvatinib, atezolizumab, bevacizumab, durvalumab, tremelimumab, liver-transplant, milan, downstaging, ablation, resection, adjuvant, systemic-therapy, aasld, hpb]
 created: 2026-05-28
-updated: 2026-09-23
+updated: 2026-11-30
+verified: 2026-11-30
 sources: [aasld-2025-hcc-critical-update]
 raw: "GI Guidelines/AASLD/AASLD 2023 HCC Prevention Diagnosis Treatment.pdf"
 ---
@@ -25,7 +26,7 @@ This American Association for the Study of Liver Diseases (AASLD) Practice Guida
 
 Primary prevention strategies include hepatitis B virus (HBV) vaccination, antiviral therapy for HBV/hepatitis C virus (HCV), and healthy lifestyle counseling. Surveillance uses ultrasound+AFP every 6 months in at-risk populations (cirrhosis from any etiology; non-cirrhotic HBV meeting age/sex/geography criteria). The [[li-rads|Liver Imaging Reporting and Data System (LI-RADS)]] diagnostic algorithm guides noninvasive HCC diagnosis on multiphasic computed tomography (CT) or magnetic resonance imaging (MRI); biopsy remains essential in non-cirrhotic and LR-M/LR-TIV cases.
 
-Treatment follows Barcelona Clinic Liver Cancer (BCLC) 2022: resection or ablation for early-stage disease, transarterial chemoembolization (TACE)/transarterial radioembolization (TARE) for intermediate-stage, systemic therapy for advanced-stage or TACE-refractory/unsuitable intermediate-stage. At the time of publication, atezolizumab+bevacizumab (IMbrave150) was the recommended first-line advanced HCC therapy with median overall survival (OS) 19.2 months, and durvalumab+tremelimumab (HIMALAYA) was a preferred alternative. Sorafenib and lenvatinib remain alternatives for patients who cannot receive ICI-based regimens. **Note: The adjuvant use of atezolizumab+bevacizumab (Guidance Statement 32 as originally written in this document) was subsequently reversed by the AASLD 2025 Critical Update — see [[aasld-2025-hcc-critical-update]].**
+Treatment follows Barcelona Clinic Liver Cancer (BCLC) 2022: resection or ablation for early-stage disease, transarterial chemoembolization (TACE)/transarterial radioembolization (TARE) for intermediate-stage, systemic therapy for advanced-stage or TACE-refractory/unsuitable intermediate-stage. At the time of publication, atezolizumab+bevacizumab (IMbrave150) was the recommended first-line advanced HCC therapy with median overall survival (OS) 19.2 months, and durvalumab+tremelimumab (HIMALAYA) was listed equally as a preferred first-line option. Sorafenib and lenvatinib remain alternatives for patients who cannot receive ICI-based regimens. **Note: The adjuvant use of atezolizumab+bevacizumab (Guidance Statement 32 as originally written in this document) was subsequently reversed by the AASLD 2025 Critical Update — see [[aasld-2025-hcc-critical-update]].**
 
 ---
 
@@ -33,12 +34,19 @@ Treatment follows Barcelona Clinic Liver Cancer (BCLC) 2022: resection or ablati
 
 ### Epidemiology and Prevention
 
-- HCC is 6th most common cancer globally; 3rd leading cause of cancer-related deaths (2020)
-- Cirrhosis present in >80% of patients with HCC; ~2% annual risk in Child-Pugh A–B cirrhosis
-- [[alcohol-associated-liver-disease|Alcohol-associated cirrhosis]] increases HCC risk up to 5-fold; [[nafld-masld|nonalcoholic fatty liver disease (NAFLD)]] is the fastest growing cause of HCC in [[liver-transplantation|liver transplantation (LT)]] candidates
+- Primary liver cancer is the 6th most common cancer globally; 3rd leading cause of cancer-related deaths (2020)
+- Cirrhosis present in >80% of patients with HCC; ~2% annual risk in cirrhosis from any etiology
+- [[alcohol-associated-liver-disease|Alcohol use]] as a cofactor with other etiologies increases HCC risk as much as 5-fold; [[nafld-masld|nonalcoholic fatty liver disease (NAFLD)]] is the fastest growing cause of HCC in [[liver-transplantation|liver transplantation (LT)]] candidates
 - [[chronic-hepatitis-b|HBV]] vaccination significantly reduces HCC risk; antiviral therapy for HBV and [[hepatitis-c|HCV]] is the most effective primary prevention
-- Coffee consumption (≥1 cup/day) dose-dependently associated with reduced HCC risk; can be recommended to patients with chronic liver disease (Level 5, Weak — 12/15 agree)
-- Statins, aspirin, metformin not recommended solely for HCC chemoprevention (Level 5, Weak)
+- Coffee consumption (≥1 cup/day) dose-dependently associated with reduced HCC risk
+
+**Prevention guidance statements (GS 1–6):**
+- **GS 1:** Public health policies and interventions should address the significant HCC mortality in the United States (**Level 5, Strong**).
+- **GS 2:** HBV vaccination for all newborns and high-risk adults not vaccinated at birth, to reduce HCC risk (**Level 2, Strong**).
+- **GS 3:** Antivirals for all patients meeting AASLD HBV/HCV treatment criteria; HBV suppression and HCV eradication decrease HCC risk (**Level 2, Strong**).
+- **GS 4:** Counsel patients with chronic liver disease to keep a healthy weight, balanced diet, avoid tobacco and alcohol, and control comorbid conditions incl. metabolic syndrome (**Level 3, Strong**).
+- **GS 5:** Coffee may be recommended in chronic liver disease (**Level 5, Weak**, 12 of 15 agree). **5a:** insufficient data for a specific dose (dose–response suggested).
+- **GS 6:** AASLD does not advise statins, aspirin or metformin solely to reduce HCC risk (**Level 5, Weak**). **6a:** with other indications, these agents may be used in chronic liver disease (**Level 3, Weak**).
 
 ### Surveillance Target Populations (Table 1)
 
@@ -112,7 +120,7 @@ Treatment follows Barcelona Clinic Liver Cancer (BCLC) 2022: resection or ablati
 - **LR-TIV:** Tumor in vein → multidisciplinary discussion; may include biopsy
 
 **LI-RADS CT/MRI criteria (Figure 6):**
-LR-5 requires: Arterial phase hyperenhancement (APHE) + observation size ≥20 mm with any one additional major feature (enhancing capsule, nonperipheral washout) OR observation ≥10 mm with two additional major features. For 10–19 mm: APHE and washout OR APHE and two major criteria required. Threshold growth qualifies as an additional major feature.
+LR-5 requires: Arterial phase hyperenhancement (APHE) + observation size ≥20 mm with any one additional major feature (enhancing capsule, nonperipheral washout) OR observation ≥10 mm with two additional major features. For 10–19 mm: nonrim APHE and either washout or threshold growth, or APHE and two major criteria (capsule alone → LR-4).
 
 **LI-RADS applicability (Figure 7):**
 
@@ -135,19 +143,19 @@ MRI has higher sensitivity (82% vs. 66%) but similar specificity (92% vs. 91%) c
 
 | Stage | Prognosis Basis | Tumor Characterization | 1st Treatment Option | Expected Survival |
 |---|---|---|---|---|
-| Very early (0) | Single ≤2 cm; preserved liver function; PS 0 | Potential LT candidate → No → check portal pressure/bilirubin | Ablation (if portal hypertension/bilirubin↑) or Resection (if normal portal pressure, normal bilirubin) | >5 years |
-| Early (A) | Single or ≤3 nodules each ≤3 cm; preserved liver function; PS 0 | Single (consider LT if clinically significant portal hypertension [CSPH]/bilirubin↑) or ≤3 nodules (consider LT; extended criteria by size/AFP) | Resection, Ablation, or Transplant | >5 years |
-| Intermediate (B) | Multinodular; preserved liver function; PS 0 | Well-defined nodules, preserved portal flow, selective access vs. diffuse/infiltrative/bilobar | TACE | >2.5 years |
-| Advanced (C) | Portal invasion and/or extrahepatic spread; PS 1–2 | — | Systemic treatment (Atezolizumab+bevacizumab [atezo+bev] or durvalumab+tremelimumab; if not feasible: sorafenib or durvalumab) | >2 years |
+| Very early (0) | Single ≤2 cm; preserved liver function; PS 0 | Potential LT candidate? **No → ablation**; **yes → portal pressure/bilirubin** (as for a single early-stage tumor) | Ablation; or by the portal-pressure branch: **normal → resection**; **increased → contraindications to LT? yes → ablation, no → transplant** | >5 years |
+| Early (A) | Single, or ≤3 nodules each ≤3 cm; preserved liver function; PS 0 | **Single → portal pressure/bilirubin** (normal → resection; increased → contraindications to LT?); **≤3 nodules each ≤3 cm → contraindications to LT?** (yes → ablation; no → transplant) | Resection, Ablation, or Transplant | >5 years |
+| Intermediate (B) | Multinodular; preserved liver function; PS 0 | Extended LT criteria (size, AFP) · well-defined nodules, preserved portal flow, selective access · diffuse, infiltrative, extensive bilobar involvement | **Transplant** · **TACE** · **systemic treatment**, respectively | >2.5 years |
+| Advanced (C) | Portal invasion and/or extrahepatic spread; PS 1–2 | — | Systemic treatment (Atezolizumab+bevacizumab [atezo+bev] or durvalumab+tremelimumab; if not feasible: sorafenib or lenvatinib or durvalumab) | >2 years |
 | Terminal (D) | Any tumor burden; end-stage liver function; PS 3–4 | — | Best supportive care (BSC) | ~3 months |
 
-Second-line systemic therapy:
+Second-line systemic therapy (Figure 9):
 
-- Post-sorafenib: Regorafenib, Cabozantinib, Ramucirumab (AFP ≥400 ng/mL)
-- Post-atezo+bev: sorafenib or lenvatinib
-- Post-durvalumab+tremelimumab: sorafenib or lenvatinib
-- Third line: Cabozantinib
+- Post-sorafenib: regorafenib (sorafenib-tolerant), cabozantinib, ramucirumab (AFP ≥400 ng/mL)
+- Post-atezo+bev, post-durvalumab+tremelimumab, post-lenvatinib or durvalumab: no regimen in the figure — "alternative sequences may be considered but they have not been proved"; sorafenib or lenvatinib after first-line ICI comes from GS 48a/48b
+- Third line: cabozantinib
 - Clinical trials at all lines
+- Stage migration: early-stage options not feasible or failed → TACE, or radioembolization (single lesion ≤8 cm); TACE not feasible or failed → systemic treatment; successful downstaging → transplant
 
 ### Multidisciplinary Care (GS 27)
 
@@ -189,7 +197,7 @@ Background: IMbrave050 (at original first interim analysis, median follow-up 17.
   - **GS 36a:** Patients with AFP >1000 ng/mL must be downstaged to AFP <500 ng/mL to be considered downstaged (**Level 2, Strong Recommendation**).
 - **GS 37:** AASLD advises surveillance for detection of post-transplant HCC recurrence using multiphasic contrast-enhanced abdominal CT or MRI and chest CT scan (**Level 2, Strong Recommendation**).
 
-**Milan criteria:** Single lesion ≤5 cm OR ≤3 lesions each ≤3 cm; no macrovascular invasion; no extrahepatic spread. Post-LT 10-year median OS, ~10% vs. 50–60% recurrence with resection/ablation.
+**Milan criteria:** Single lesion ≤5 cm OR ≤3 lesions each ≤3 cm; no macrovascular invasion; no extrahepatic spread. Post-LT median survival 10 years; 5-year recurrence ~10% vs. 50–60% with resection/ablation.
 
 **Expanded criteria (Table 3):**
 
@@ -250,7 +258,7 @@ Background: IMbrave050 (at original first interim analysis, median follow-up 17.
 
 - Tumor: Beyond UNOS-DS criteria; multinodular bilobar with >50% liver involvement; infiltrative/nodular with poorly defined margins
 - Tumor marker: Marked AFP elevation
-- Portal vein tumor thrombus (PVTT): Large vessel involvement (main PVTT or Vp4 or hepatic vein thrombus)
+- Portal vein tumor thrombus (PVTT): Large vessel involvement (main PVTT or hepatic vein thrombus)
 - Liver function: albumin-bilirubin (ALBI) grade 2–3, especially if tumor exceeds segmental treatment zone; deteriorating liver function over time
 
 **TACE/TARE-refractory criteria (Table 6):**
@@ -279,7 +287,7 @@ Background: IMbrave050 (at original first interim analysis, median follow-up 17.
     - Cabozantinib, regorafenib, or ipilimumab+nivolumab may also be used (**Level 5, Weak Recommendation**).
   - **GS 48b:** AASLD advises sorafenib or lenvatinib as preferred agents after first-line durvalumab+tremelimumab if not eligible for clinical trials (**Level 5, Weak Recommendation**).
   - **GS 48c:** AASLD advises cabozantinib or regorafenib (or ramucirumab in AFP ≥400 ng/mL) as preferred agents after sorafenib or lenvatinib (**Level 1, Strong Recommendation**).
-    - Pembrolizumab (no prior anti-PD1/PDL1 exposure) or ipilimumab+nivolumab may also be used (**Level 5, Weak Recommendation / Phase II data**).
+    - Pembrolizumab (no prior anti-PD1/PDL1 exposure) or ipilimumab+nivolumab may also be used (no level or strength printed).
 
 **All lines:**
 
@@ -295,16 +303,16 @@ Background: IMbrave050 (at original first interim analysis, median follow-up 17.
 | HIMALAYA | Durvalumab vs. sorafenib | 16.6 vs. 13.8 mo | 0.86 (0.73–1.03) | 3.7 vs. 4.1 mo | 17.0% vs. 5.1% |
 | REFLECT | Lenvatinib vs. sorafenib | 13.6 vs. 12.3 mo | 0.92 (0.79–1.06) | 7.3 vs. 3.6 mo | 18.8% vs. 6.5% |
 
-**Key systemic therapy dosing:**
+**Key systemic therapy data (Tables 7–8; the guidance prints no doses):**
 
-- **Sorafenib:** 400 mg orally twice daily; reduce to 400 mg once daily or 400 mg every other day for toxicity. Common adverse events (AEs): hand-foot skin reaction (palmar-plantar erythrodysesthesia [PPE]), diarrhea (49%), fatigue, hypertension, alopecia.
-- **Lenvatinib:** Weight-based — **12 mg orally once daily** if body weight ≥60 kg; **8 mg orally once daily** if body weight <60 kg. Common AEs: hypertension (42%), weight decrease (31%), diarrhea (39%), PPE (27%), decreased appetite (34%), fatigue (30%), hypothyroidism (16%), proteinuria (25%).
-- **Atezolizumab + Bevacizumab:** Atezolizumab 1200 mg intravenously (IV) every 3 weeks + bevacizumab 15 mg/kg IV every 3 weeks. Pre-treatment EGD required. AEs: hypertension (30%), fatigue (20%), proteinuria (20%), aspartate aminotransferase (AST) increase (20%), diarrhea (19%).
-- **Durvalumab + Tremelimumab (STRIDE):** Durvalumab 1500 mg IV + tremelimumab 300 mg IV single dose (priming dose), then durvalumab 1500 mg IV every 4 weeks. 36-month OS rate: 30.7% vs. 20.2% sorafenib. Serious immune-related adverse events (irAEs): 12.6%.
-- **Regorafenib:** 160 mg orally once daily for 21 days on, 7 days off. Post-sorafenib only (RESORCE: must have tolerated but progressed on sorafenib). Median OS: 10.6 vs. 7.8 months (HR 0.63).
-- **Cabozantinib:** 60 mg orally once daily. Second or third line (CELESTIAL). Median OS: 10.2 vs. 8.0 months (HR 0.76). Also active as third-line per CELESTIAL (~25% received ≥2 prior systemic regimens).
-- **Ramucirumab:** 8 mg/kg IV every 2 weeks. Only for patients with AFP ≥400 ng/mL (REACH-2). Median OS: 8.5 vs. 7.3 months (HR 0.71).
-- **Pembrolizumab:** 200 mg IV every 3 weeks. Second-line (accelerated FDA approval; KEYNOTE-240 Phase III missed primary endpoint; KEYNOTE-394 hit OS endpoint in Asian population). Use in patients without prior anti-PD1/anti-PD-L1 therapy.
+- **Sorafenib:** Common adverse events (AEs): hand-foot skin reaction (palmar-plantar erythrodysesthesia [PPE]), diarrhea (49%), fatigue, hypertension, alopecia.
+- **Lenvatinib:** Common AEs: hypertension (42%), weight decrease (31%), diarrhea (39%), PPE (27%), decreased appetite (34%), fatigue (30%), hypothyroidism (16%), proteinuria (25%).
+- **Atezolizumab + Bevacizumab:** Pre-treatment EGD required. AEs: hypertension (30%), fatigue (20%), proteinuria (20%), aspartate aminotransferase (AST) increase (20%), diarrhea (19%).
+- **Durvalumab + Tremelimumab (STRIDE):** 36-month OS rate: 30.7% vs. 20.2% sorafenib. Serious immune-related adverse events (irAEs): 12.6%.
+- **Regorafenib:** Post-sorafenib only (RESORCE: must have tolerated but progressed on sorafenib). Median OS: 10.6 vs. 7.8 months (HR 0.63).
+- **Cabozantinib:** Second or third line (CELESTIAL). Median OS: 10.2 vs. 8.0 months (HR 0.76). Also active as third-line per CELESTIAL (~25% had received up to two previous systemic regimens).
+- **Ramucirumab:** Only for patients with AFP ≥400 ng/mL (REACH-2). Median OS: 8.5 vs. 7.3 months (HR 0.71).
+- **Pembrolizumab:** Second-line (accelerated FDA approval; KEYNOTE-240 Phase III missed primary endpoint; KEYNOTE-394 hit OS endpoint in Asian population). Use in patients without prior anti-PD1/anti-PD-L1 therapy.
 - **Nivolumab + Ipilimumab:** Phase II (CheckMate 040); ORR 32%; used second-line or beyond in post-sorafenib patients.
 
 **Contraindications to immune-based regimens:**
@@ -317,9 +325,9 @@ Background: IMbrave050 (at original first interim analysis, median follow-up 17.
 
 1. Assess for contraindications to immunotherapy (autoimmune disease, post-LT)
 2. If no contraindications: assess GI/esophageal bleeding risk
-   - No high bleed risk: Atezo+bev (1st line) → regorafenib/cabozantinib/ramucirumab (2nd line)
+   - No high bleed risk: Atezo+bev (1st line) → sorafenib or lenvatinib preferred (2nd line, GS 48a); cabozantinib, regorafenib or ipilimumab+nivolumab may be used
    - High bleed risk: Durvalumab+tremelimumab (1st line) → consider multitargeted tyrosine kinase inhibitor [mTKI] (2nd line)
-3. If ICI-contraindicated: Sorafenib or lenvatinib (1st line) → nivolumab+ipilimumab or pembrolizumab (2nd line)
+3. If ICI-contraindicated: Sorafenib or lenvatinib (1st line) → cabozantinib or regorafenib, or ramucirumab if AFP ≥400 ng/mL (2nd line, GS 48c); nivolumab/pembrolizumab appear only as an unproven (dotted) branch
 
 ### Advance Care Planning (GS 50)
 
@@ -335,7 +343,7 @@ This source updates [[hepatocellular-carcinoma]] with:
 - Full surveillance criteria (Table 1) and recall algorithm (Figure 5)
 - LI-RADS diagnostic framework with complete category definitions and CT/MRI criteria (Figure 6–8)
 - Locoregional therapy ladder: resection → ablation → TACE/TARE → systemic
-- Systemic therapy dosing for all agents (sorafenib, lenvatinib, atezo+bev, durvalumab+tremelimumab, regorafenib, cabozantinib, ramucirumab, pembrolizumab)
+- Systemic therapy efficacy and adverse events for all agents (no doses — the guidance prints none)
 - Transplant criteria: Milan, UCSF/expanded criteria (Table 3), UNOS-DS (Table 4), AFP biomarker thresholds
 - TACE unsuitability and refractoriness criteria (Tables 5–6)
 - Adjuvant therapy GS 32 (original) — superseded by [[aasld-2025-hcc-critical-update]]
@@ -348,7 +356,7 @@ This source updates [[hepatocellular-carcinoma]] with:
 2. **NAFLD surveillance:** No clear guidance for non-cirrhotic NAFLD; surveillance not recommended but "case-by-case for advanced fibrosis" acknowledged. Further study needed.
 3. **Post-SVR HCV surveillance:** Semiannual surveillance recommended indefinitely for HCV post-SVR with cirrhosis; not recommended for post-SVR advanced fibrosis without cirrhosis — some heterogeneity in practice.
 4. **Downstaging beyond UNOS-DS:** AASLD acknowledges National Liver Review Board (NLRB) review on case-by-case basis for patients exceeding UNOS-DS but does not make a firm recommendation for LT.
-5. **Living donor LT (LDLT):** LDLT is increasingly used, especially for patients beyond standard criteria; AASLD does not formally expand LDLT criteria beyond deceased donor criteria.
+5. **Living donor LT (LDLT):** LDLT is increasingly used, especially for patients beyond standard criteria; Figure 10: LDLT can be considered case by case for patients beyond UNOS-DS criteria.
 6. **Neoadjuvant therapy:** Early-phase data promising (cabozantinib+nivolumab: 80% margin-negative resection, 42% major pathologic response); no recommendation for routine use outside of clinical trials.
 
 ## See Also

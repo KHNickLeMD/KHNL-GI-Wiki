@@ -202,7 +202,7 @@ flowchart TD
 ### Imaging and Pressure Measurement
 
 - **Contrast-enhanced cross-sectional imaging at diagnosis** (8.49) — anatomy and patency of the portal venous system, spontaneous portosystemic collaterals, **hepatic veno-venous communications**, and nodules.
-- **HVPG is typically <10 mm Hg and underestimates portal pressure** — the predominant component is **pre-sinusoidal** and the wedged technique does not capture it. A value ≥10 mm Hg is nonetheless unequivocal evidence of portal hypertension.
+- **HVPG is typically <10 mm Hg and may underestimate portal pressure** — the predominant component is **pre-sinusoidal** and the wedged technique does not capture it. A value ≥10 mm Hg is nonetheless unequivocal evidence of portal hypertension.
 - **Directly measured portocaval gradient** by percutaneous puncture without general anaesthesia is the most reliable measurement, but is not widely available.
 - [[interventional-eus-vascular|Endoscopic ultrasound (EUS)-guided portosystemic gradient]] is "probably useful" in this setting, but **validated cutoffs have not been established** ([[multisociety-2026-psvd-ncpf-criteria]]).
 

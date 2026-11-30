@@ -3,8 +3,8 @@ title: "Gastroesophageal Reflux Disease"
 category: disease-script
 tags: [gerd, reflux, esophageal, foregut, motility]
 created: 2026-05-15
-updated: 2026-11-19
-sources: [asge-2024-gerd, acg-2021-gerd, sages-2021-gerd-surgery, lyon-2024-gerd-diagnosis, aga-2024-pcab, aga-2023-extraesophageal-gerd, acg-2020-esophageal-physiologic-testing, afs-2024-ge-valve-after-antireflux-surgery, aga-2022-personalized-gerd, aga-2020-functional-heartburn, esge-2020-gi-motility-part-2]
+updated: 2026-11-30
+sources: [asge-2024-gerd, acg-2021-gerd, lyon-2024-gerd-diagnosis, aga-2024-pcab, aga-2023-extraesophageal-gerd, afs-2024-ge-valve-after-antireflux-surgery, aga-2022-personalized-gerd, aga-2020-functional-heartburn]
 ---
 
 ## Contents
@@ -19,7 +19,7 @@ sources: [asge-2024-gerd, acg-2021-gerd, sages-2021-gerd-surgery, lyon-2024-gerd
   - [[#High-Resolution Manometry]]
   - [[#CYP2C19 Genotyping]]
 - [[#Therapeutics]]
-  - [[#Step 1: Lifestyle Modifications (Strong, Low Evidence)]]
+  - [[#Step 1: Lifestyle Modifications]]
   - [[#Step 2: Medical Management]]
   - [[#Step 3: Endoscopic Anti-Reflux Therapies]]
   - [[#Step 4: Surgical Options]]
@@ -33,65 +33,55 @@ sources: [asge-2024-gerd, acg-2021-gerd, sages-2021-gerd-surgery, lyon-2024-gerd
 
 ### Establishing the Diagnosis
 
-**Clinical diagnosis** is sufficient to initiate empiric treatment in most patients:
+- **Definition:** gastroesophageal reflux disease (GERD) = troublesome heartburn and/or regurgitation ([[asge-2024-gerd|American Society for Gastrointestinal Endoscopy (ASGE) 2025]]); objectively = characteristic mucosal injury on endoscopy and/or abnormal esophageal acid exposure on reflux monitoring — no gold standard ([[acg-2021-gerd|American College of Gastroenterology (ACG) 2021]])
+- **Classic heartburn/regurgitation, no alarm symptoms → 8-week empiric [[proton-pump-inhibitors|proton pump inhibitor (PPI)]] trial, once daily before a meal** (ACG Diagnosis 1, Strong/Moderate)
+  - Symptoms respond → attempt to discontinue PPI (Diagnosis 2, Conditional/Low)
+  - Response = "GERD likely", not proof: empiric PPI trial pooled sensitivity 78%, specificity 54% (ACG); PPI response alone is insufficient ([[lyon-2024-gerd-diagnosis|Lyon Consensus 2.0]])
+  - No adequate response, or symptoms return off PPI → diagnostic [[upper-endoscopy|esophagogastroduodenoscopy (EGD)]], ideally after PPIs stopped 2–4 weeks (Diagnosis 3, Strong/Low)
+- **Diagnosis suspected but unclear, EGD shows no objective evidence → reflux monitoring off therapy** (Diagnosis 7, Strong/Low)
+  - **Not** solely to diagnose GERD when Los Angeles (LA) grade C/D esophagitis or long-segment Barrett's is already documented (Diagnosis 8, Strong/Low)
+- Chest pain without heartburn, heart disease adequately excluded → objective testing (endoscopy and/or reflux monitoring) (Diagnosis 4, Conditional/Low)
+- **Not diagnostic tests for GERD:** barium swallow (Diagnosis 5, Conditional/Low); high-resolution manometry (HRM) (key concept, ungraded)
 
-- Cardinal symptoms: troublesome heartburn and/or regurgitation (Montreal definition)
-- **8-week empiric [[proton-pump-inhibitors|proton pump inhibitor (PPI)]] trial** for typical symptoms is recommended (Strong/Moderate, American College of Gastroenterology [ACG] 2021); if symptoms resolve, attempt PPI discontinuation (Conditional/Low)
-- Symptom-response to empiric PPI trial supports the diagnosis
-- Uncomplicated, typical gastroesophageal reflux disease (GERD) does not require endoscopy before therapy
-- Reflux monitoring off PPI for patients with unclear GERD diagnosis before procedural therapy (Strong/Low, ACG 2021)
+**What counts as objective GERD:**
 
-**Endoscopy is recommended** (strong, moderate evidence) for alarm symptoms:
+| Evidence | Conclusive | Borderline / not sufficient |
+|---|---|---|
+| Endoscopy (off PPI) | LA grade B, C or D esophagitis; [[barretts-esophagus\|Barrett's]] >3 cm (ACG Figure 1); Lyon 2.0 adds biopsy-proven Barrett's and peptic stricture | LA grade A — not reliably distinguished from normal (ACG); borderline (Lyon 2.0) |
+| Reflux monitoring off PPI (Lyon 2.0) | Acid exposure time (AET) >6% | AET 4–6% = inconclusive |
 
-- [[dysphagia|Dysphagia]], odynophagia
-- Weight loss
-- [[upper-gi-bleeding|gastrointestinal (GI) bleeding]] (hematemesis, melena, [[iron-deficiency-anemia|iron deficiency anemia]])
-- Persistent vomiting
+- ACG: LA grade B **can** be diagnostic with typical symptoms and PPI response; LA C virtually always diagnostic. Lyon 2.0 upgraded LA B from borderline to **conclusive**. LA criteria: [[reflux-testing#Erosive Esophagitis: Los Angeles (LA) Grade|reflux testing]]
+- Nonerosive reflux disease (NERD) can only be diagnosed on an endoscopy done off PPIs (ACG)
 
-**Endoscopy is suggested** (conditional, low evidence) for:
+**Endoscopy indications** ([[asge-2024-gerd|ASGE 2025]]):
 
-- [[barretts-esophagus|Barrett's esophagus (BE)]] risk factor screening: family history of BE or [[esophageal-adenocarcinoma|esophageal adenocarcinoma]]; OR GERD plus at least one of: age >50, male sex, white race, smoking, [[obesity]]
-- Pediatric GERD with atypical/suggestive features: poor weight gain, unexplained anemia, concern for GI bleeding, recurrent pneumonia, regurgitation/vomiting
+| Indication | Strength / Evidence |
+|---|---|
+| Alarm symptoms: [[dysphagia]], odynophagia, weight loss, [[upper-gi-bleeding\|gastrointestinal (GI) bleeding]], persistent vomiting, unexplained [[iron-deficiency-anemia\|iron deficiency anemia]] | Strong / Moderate |
+| No alarm symptoms + Barrett's esophagus (BE) risk factors: family history of BE or [[esophageal-adenocarcinoma\|esophageal adenocarcinoma]]; or GERD plus another risk factor (>50 y, male sex, white race, smoking, [[obesity]]) | Conditional / Low |
+| Infants and children with suggestive symptoms: poor weight gain, unexplained anemia, concern for GI bleeding, recurrent pneumonia, regurgitation and/or vomiting | Conditional / Low |
+| After sleeve gastrectomy or peroral endoscopic myotomy — see [[#Monitoring]] | Conditional / Very low |
 
-**Special populations requiring endoscopic evaluation:**
-
-- Post-[[bariatric-surgery|sleeve gastrectomy]] (SG) with reflux symptoms: conditional endoscopy; if asymptomatic, screen at 3 years then every 5 years given pooled BE rate of 11.4% post-SG (exceeds American Society for Gastrointestinal Endoscopy (ASGE) 10% screening threshold)
-- Post-[[poem|per-oral endoscopic myotomy (POEM)]] with symptomatic GERD: conditional endoscopy; consider periodic evaluation even in asymptomatic patients given pooled esophagitis rate ~29% post-POEM (see [[achalasia]])
+- ACG agrees: endoscopy is the first test for dysphagia or other alarm symptoms and for multiple Barrett's risk factors (Diagnosis 6, Strong/Low)
 
 ### Severity Assessment
 
-Objective severity is assessed endoscopically and with [[reflux-testing|reflux testing]], which is the home page for what each endoscopic descriptor is used for.
-
-> ⚠ Every GERD guideline here (**[[acg-2021-gerd]], [[asge-2024-gerd]], [[acg-2020-esophageal-physiologic-testing]], [[lyon-2024-gerd-diagnosis|Lyon 2.0]]**) *uses* the **Los Angeles (LA) A–D** and **Hill I–IV** grades to drive real decisions, but **none of them defines the grades**, and none defines the **American Foregut Society (AFS)** flap-valve grade. The definitions are in **Lundell 1999** (LA classification), **Hill & Kozarek, *J Clin Gastroenterol* 1996** (flap valve), and the AFS hiatus-grade white paper. See [[reflux-testing]].
-
-**Endoscopic findings — required documentation elements (strong, very low evidence):**
-
-- Erosive esophagitis: grade by LA classification (A–D)
-  - LA-A/B: mild-to-moderate esophagitis
-  - LA-C/D: severe esophagitis; LA-D is associated with Barrett's
-- [[barretts-esophagus|Barrett's esophagus]]: describe by Prague C&M classification
-- [[esophageal-stricture|Peptic stricture]]
-- [[hiatal-hernia|Hiatal hernia]]: measure axial length in cm; classify by Hill grade or AFS grade
-- Gastroesophageal junction (GEJ) landmarks: top of gastric folds, Z-line, diaphragmatic impression (forward view and retroflexion)
-
-**Hiatal hernia size + Hill grade is the operative decision point** — the procedure-selection table is under [[#Step 3: Endoscopic Anti-Reflux Therapies]] (not repeated here); sizing in two dimensions and the rest of the hernia workup are on [[hiatal-hernia]].
-
-**Reflux testing** (for objective confirmation before procedural therapy):
-
-- 24- or 48-hour ambulatory pH monitoring: acid exposure time (AET) = % time pH <4. The Lyon 2.0 cut-points that actually decide the case (>6% / 4–6% / <4%, each with its qualifier) are under [[#pH Monitoring]] — not repeated here
-- Refractory GERD definition: persistent troublesome GERD symptoms despite double-dose PPI for ≥8 weeks with documented pathologic reflux on testing
+- **Endoscopic severity = LA grade.** LA C/D = severe reflux esophagitis (ACG) → maintenance PPI indefinitely or antireflux surgery ([[#Step 2: Medical Management]]); follow-up endoscopy under [[#Monitoring]]
+  - LA D may not reliably index severity in hospitalized patients (ACG)
+- **Complications to document:** [[esophageal-stricture|peptic stricture]], [[barretts-esophagus|Barrett's esophagus]] (Prague C&M) — documentation list under [[#Endoscopy]]
+- **Antireflux barrier:** [[hiatal-hernia|hiatal hernia]] axial length (cm) + Hill or American Foregut Society (AFS) grade of the gastroesophageal junction (GEJ) flap valve — decides procedure choice ([[#Step 3: Endoscopic Anti-Reflux Therapies]]); Hill and AFS criteria on [[reflux-testing#Endoscopic Evaluation of the GEJ|reflux testing]]
 
 ### Classification / Typing
 
 | Category | Features |
 |----------|----------|
-| Erosive reflux disease (ERD) | Visible mucosal breaks on esophagogastroduodenoscopy (EGD); LA grade A–D |
-| Non-erosive reflux disease (NERD) | Symptoms without mucosal breaks; may have abnormal AET on pH study |
-| Heartburn-predominant GERD | Responds well to PPI; [[transoral-incisionless-fundoplication\|transoral incisionless fundoplication (TIF)]] and combined TIF + hiatal hernia repair (cTIF) applicable |
-| Regurgitation-predominant GERD | Often less PPI-responsive; a specific TIF indication |
-| Refractory GERD | Persistent symptoms on double-dose PPI ≥8 weeks with confirmed pathologic reflux |
-| Complicated GERD | Peptic stricture, Barrett's esophagus, erosive esophagitis LA-C/D |
-| Post-procedural GERD | De novo GERD post-SG or post-POEM; distinct surveillance protocols apply |
+| Erosive esophagitis (EE) | Mucosal breaks on EGD; LA grade A–D |
+| NERD | No mucosal breaks; abnormal acid exposure on reflux monitoring ([[aga-2020-functional-heartburn\|American Gastroenterological Association (AGA) 2020]]) |
+| Heartburn-predominant GERD | More likely to respond to PPI than regurgitation or extraesophageal symptoms (ACG) |
+| Regurgitation-predominant GERD | Specific indication for [[transoral-incisionless-fundoplication\|transoral incisionless fundoplication (TIF)]] and magnetic sphincter augmentation (MSA) ([[#Step 4: Surgical Options]]) |
+| Refractory GERD | Persistent troublesome symptoms despite double-dose PPI ≥8 weeks with documented pathologic reflux (ASGE) |
+| Severe GERD | LA grade C/D esophagitis (ACG) |
+| Post-procedural GERD | De novo GERD after sleeve gastrectomy or peroral endoscopic myotomy — own surveillance schedule ([[#Monitoring]]) |
 
 ---
 
@@ -101,13 +91,15 @@ Objective severity is assessed endoscopically and with [[reflux-testing|reflux t
 
 | Condition | Key Distinguishing Features |
 |-----------|----------------------------|
-| [[eosinophilic-esophagitis\|Eosinophilic esophagitis]] | Dysphagia-predominant; younger patients; rings/furrows/exudate on EGD; >15 eos/high-power field (HPF) on biopsy; often atopic; PPI trial may partially respond but diagnosis requires biopsy |
-| [[achalasia\|Achalasia]] | Regurgitation of undigested food; dysphagia to liquids and solids; bird-beak on barium; elevated lower esophageal sphincter (LES) pressure on high-resolution manometry (HRM); absent peristalsis |
-| [[functional-heartburn\|Functional heartburn]] | Normal AET on pH study, normal impedance; symptom-reflux correlation absent; [[disorders-of-gut-brain-interaction\|Rome V]] criteria; PPI often ineffective |
-| [[peptic-ulcer-disease\|Peptic ulcer disease]] | Epigastric pain; [[helicobacter-pylori-infection\|H. pylori]] association; EGD shows ulceration; not position-related |
-| [[chicago-classification-v4\|Esophageal dysmotility]] | Dysphagia, chest pain; manometry distinguishes; consider pre-TIF workup |
-| Laryngopharyngeal reflux / [[extraesophageal-reflux\|extraesophageal reflux]] | Throat-clearing, hoarseness, globus, chronic cough; see [[laryngopharyngeal-symptoms]]; diagnosis challenging, hypopharyngeal-esophageal multichannel intraluminal impedance with dual pH (HEMII-pH) may be required |
-| [[gastroparesis\|Gastroparesis]] | Postprandial bloating, nausea, early satiety; GERD guideline explicitly excludes this population |
+| [[eosinophilic-esophagitis\|Eosinophilic esophagitis (EoE)]] | Seen in 1%–8% of refractory GERD; biopsies on an EGD done off PPI — PPIs can obscure the histology (ACG) |
+| [[achalasia\|Achalasia]] | Found in 1%–3% of refractory GERD when manometry is done (ACG); heartburn reported in up to 35% of achalasia ([[aga-2020-functional-heartburn\|AGA 2020]]) — HRM before any antireflux procedure |
+| Absent contractility ([[chicago-classification-v4\|Chicago v4.0]]) | Esophageal aperistalsis in ~3% of manometry studies for GERD; poor response to antireflux surgery (ACG) |
+| [[reflux-hypersensitivity\|Reflux hypersensitivity]] | Physiologic acid exposure with a **positive** reflux–symptom association (AGA 2020) |
+| [[functional-heartburn\|Functional heartburn]] | Physiologic acid exposure, **negative** symptom association, no major motor disorder or mucosal pathology; PPIs have no therapeutic value unless proven GERD overlaps (AGA 2020) — diagnostic criteria on [[functional-heartburn]] |
+| [[extraesophageal-reflux\|Extraesophageal reflux]] | Laryngeal symptoms, chronic cough, asthma, dental erosions; 50–60% do not have GERD ([[aga-2023-extraesophageal-gerd\|AGA 2023]]) — see [[#Extraesophageal GERD Manifestations]] |
+| Rumination | Effortless regurgitation soon after eating, with rechewing, reswallowing or spitting; surgery not recommended (ACG) — see [[reflux-testing#Rumination and Supragastric Belching\|reflux testing]] |
+| [[gastroparesis\|Gastroparesis]] | Nonesophageal cause of PPI-refractory symptoms (ACG); prokinetics only with objective evidence of gastroparesis |
+| Heart disease | Chest pain without heartburn — exclude before GERD testing (ACG) |
 
 ---
 
@@ -115,7 +107,7 @@ Objective severity is assessed endoscopically and with [[reflux-testing|reflux t
 
 ```mermaid
 flowchart TD
-    A(["Heartburn and/or regurgitation without alarm symptoms<br/>Symptoms with sufficient frequency<br/>and intensity to impair QOL"]) --> P["8-week once before meal<br/>daily PPI trial"]
+    A(["Heartburn and/or regurgitation without alarm symptoms<br/>Symptoms with sufficient frequency<br/>and intensity to impair<br/>quality of life (QOL)"]) --> P["8-week once before meal<br/>daily PPI trial"]
     P -- "Complete relief:<br/>GERD likely" --> D(["Discontinue PPI"])
     D -- "Symptoms recur" --> E["EGD off PPI 2–4 weeks"]
     P -- "Incomplete relief" --> E
@@ -135,56 +127,119 @@ flowchart TD
 
 ### Endoscopy
 
-Perform [[upper-endoscopy|upper endoscopy]] per indications above. High-quality examination requires (strong, very low evidence):
+[[upper-endoscopy|Upper endoscopy]] per the indications above. **Document and photo-document** (ASGE, Strong/Very low):
 
-- Adequate mucosal inspection and cleanliness (Barcelona scale or Toronto Upper GI Cleaning Score)
-- Systematic documentation and photo-documentation of:
-  - LA-graded esophagitis or absence thereof
-  - Prague C&M classification of any Barrett's segment
-  - Hiatal hernia axial length (cm)
-  - Hill grade or AFS grade of GEJ flap valve (forward view and retroflexion)
-  - Z-line, top of gastric folds, diaphragmatic impression
-  - Fundoplication status if prior surgery
+- Objective GERD findings when present: erosive esophagitis (LA grade), Barrett's esophagus (Prague classification), peptic stricture
+- GEJ landmarks and integrity: hiatal hernia dimensions with Hill or AFS grade in forward view **and** retroflexion; top of gastric folds, Z-line, diaphragmatic impression; existing fundoplication (if present)
+- Panel discussion (not part of the graded statement): adequate mucosal inspection and cleanliness, e.g. Barcelona scale or Toronto Upper Gastrointestinal Cleaning Score
+- Refractory GERD: if not already done off PPIs, EGD with esophageal biopsies after stopping PPI, ideally 2–4 weeks — biopsies even if mucosa looks normal (ACG key concept)
 
 ### pH Monitoring
 
-- Indication: objective confirmation of pathologic acid reflux before procedural therapy (TIF, cTIF, surgery); evaluation of PPI-refractory symptoms
-- Standard: 24-hour or 48-hour ambulatory pH study (Bravo capsule for extended monitoring)
-- Endpoint: AET (% time esophageal pH <4); **Lyon Consensus 2.0 thresholds** ([[lyon-2024-gerd-diagnosis]]) — note the qualifiers, they carry the decision:
-  - **AET >6% off PPI** = diagnostic of GERD (on wireless monitoring, requires ≥2 days above 6%)
-  - **AET 4–6%** = inconclusive; requires adjunctive evidence
-  - **AET <4% on *all* recording days *with a negative* reflux-symptom association** = GERD excluded. **AET <4% on all days *with a positive* symptom association = [[reflux-hypersensitivity|reflux hypersensitivity]]**, not exclusion — the association is what separates the two
-- **LA grade B on endoscopy is now CONCLUSIVE for GERD** per Lyon 2.0 (upgraded from "borderline" in Lyon 1.0; ACG 2021 predates this update)
-- Reflux episode counts (off PPI): **>80/day** = adjunctive evidence *for* GERD; **40–80/day** = inconclusive as a stand-alone metric; **<40/day** = adjunctive evidence *against* pathologic GERD
-- **AET >4% *and* >80 reflux episodes on an optimized antisecretory regimen** = actionable refractory GERD (the combination, not either alone)
-- **PSPW (post-reflux swallow-induced peristaltic wave) index is not a diagnostic metric** — Lyon 2.0 keeps it as a predominantly *research* tool for phenotyping patients with already-proven GERD; mean nocturnal baseline impedance (MNBI), by contrast, is retained as adjunctive diagnostic evidence
-- Combined pH-impedance testing: detects non-acid and weakly acid reflux episodes; useful for regurgitation-predominant or PPI-refractory presentations
-- See [[ambulatory-reflux-monitoring]] for full Lyon 2.0 framework and test selection guidance
+- **Off therapy** (PPI stopped 7 days) when the diagnosis is unclear and before antireflux surgery or endoscopic therapy; **on PPI** (impedance-pH) when GERD is objectively established but symptoms persist (ACG)
+- Modalities: transnasal catheter pH or impedance-pH, generally 24 h; wireless capsule 48–96 h; neither superior for clinical purposes (ACG). Lyon 2.0 prefers prolonged wireless monitoring (48–96 h; 96 h highest yield) for unproven GERD
+- **Off-therapy AET bands (Lyon 2.0):** >6% = GERD (wireless: on ≥2 days) · 4–6% = inconclusive · <4% on all days = GERD excluded if reflux–symptom association negative, [[reflux-hypersensitivity|reflux hypersensitivity]] if positive
+- Reflux-episode counts, mean nocturnal baseline impedance, symptom index (SI)/symptom association probability (SAP) cut-offs and on-therapy thresholds: [[ambulatory-reflux-monitoring]]; test selection: [[reflux-testing]]
 
 ### High-Resolution Manometry
 
-- Role in GERD: primarily to assess GEJ integrity and exclude major motility disorder (achalasia, absent contractility) before anti-reflux surgery or TIF — see [[high-resolution-manometry]]
-- See [[hrm-antireflux-surgery]] and [[flip-panometry]] for detailed pre-procedural assessment
+- **Not** a diagnostic test for GERD (ACG key concept)
+- **Before any antireflux surgery or endoscopic therapy:** HRM to rule out achalasia and absent contractility; in ineffective esophageal motility, add provocative testing for contractile reserve (e.g., multiple rapid swallows) (ACG key concept, ungraded)
+- Refractory GERD with normal endoscopy and normal reflux monitoring → consider manometry (ACG key concept)
+- Detail: [[high-resolution-manometry]], [[hrm-antireflux-surgery]], [[flip-panometry]]
 
 ### CYP2C19 Genotyping
 
-- Conditional, very low evidence: consider in patients with suboptimal PPI response despite adherence ([[asge-2024-gerd|ASGE 2025]])
-- **Rapid metabolizers *with reflux esophagitis* are more likely to be refractory to PPI than *poor* metabolizers — odds ratio (OR) 1.6 (95% confidence interval [CI] 1.02–2.66; P=.04)**; note the comparator and the erosive-disease qualifier, both of which are part of the finding
-- Efficacy of PPI for GERD resolution falls stepwise across genotypes (intention-to-treat [ITT], P=.047):
-
-| CYP2C19 phenotype | GERD resolution |
-|---|---|
-| Rapid metabolizer | **52.2%** (315/604) |
-| Intermediate metabolizer | **56.7%** (298/526) |
-| Poor metabolizer | **61.3%** (138/225) |
-
-- Not yet widely adopted in practice
+- **Suboptimal response to PPI → consider testing CYP2C19 polymorphism and adjusting PPI dose and selection** (ASGE, Conditional/Very low)
+- Rapid metabolizers with reflux esophagitis are more often PPI-refractory than poor metabolizers: odds ratio (OR) 1.6 (95% confidence interval [CI] 1.02–2.66); GERD resolution on PPI 52.2% rapid vs 56.7% intermediate vs 61.3% poor metabolizers (ASGE)
+- Not yet widely implemented in practice (ASGE)
 
 ---
 
 ## Therapeutics
 
-**Symptoms incompletely responsive to PPI** — two entry points ([[acg-2021-gerd]]):
+### Step 1: Lifestyle Modifications
+
+| Measure | [[asge-2024-gerd\|ASGE 2025]] | [[acg-2021-gerd\|ACG 2021]] |
+|---|---|---|
+| Weight loss (overweight or obese) | Recommend — Strong / Low | Recommend — Strong / Moderate (Management 1) |
+| No meals before bedtime | Within **3 h** — Strong / Low | Within **2–3 h** — Conditional / Low (Management 2) |
+| Smoking cessation | Recommend — Strong / Low | Suggest — Conditional / Low (Management 3) |
+| Head-of-bed elevation | Recommend — Strong / Low | For **nighttime** symptoms — Conditional / Low (Management 5) |
+| Avoid "trigger foods" | Data inconclusive — no recommendation | Suggest — Conditional / Low (Management 4) |
+| Alcohol cessation | Insufficient data — no recommendation | — |
+
+- ASGE 2025 (newer) grades all four measures Strong; ACG 2021 grades all but weight loss Conditional, and suggests trigger-food avoidance where ASGE found the data inconclusive
+### Step 2: Medical Management
+
+**PPIs — confirmed GERD with predominant heartburn: lowest possible dose for the shortest possible time, while discussing long-term management** ([[asge-2024-gerd|ASGE]], Strong/Moderate)
+
+- Vs placebo: OR 4.2 for symptom relief, OR 11.4 for esophagitis healing (ASGE)
+- Long-term PPI de-escalation: [[#Monitoring]]
+
+**[[acg-2021-gerd|ACG 2021]] medical management statements:**
+
+| Situation | Statement | Strength / Evidence |
+|---|---|---|
+| Dose timing | PPI 30–60 min before a meal, not at bedtime (Management 8) | Strong / Moderate |
+| Healing EE | PPI over histamine-2 receptor antagonist (H2RA) (Management 6) | Strong / High |
+| Maintaining healed EE | PPI over H2RA (Management 7) | Strong / Moderate |
+| **LA grade C/D esophagitis** | **Maintenance PPI indefinitely, or antireflux surgery** (Management 12) | Strong / Moderate |
+| No EE or Barrett's, symptoms resolved on PPI | Attempt to stop PPI or switch to on-demand therapy (Management 9) | Conditional / Low |
+| NERD | On-demand or intermittent PPI for heartburn (Management 16) | Conditional / Low |
+| Maintenance needed | Lowest dose that controls symptoms and maintains healing (Management 10) | Conditional / Low |
+| No response to one PPI | One switch to another PPI is reasonable; more than one switch is not supported (key concept) | Ungraded |
+| [[baclofen\|Baclofen]] | Not without objective evidence of GERD (Management 13) | Strong / Moderate |
+| Prokinetics | Against, unless objective evidence of [[gastroparesis]] (Management 14) | Strong / Low |
+| Sucralfate | Not for GERD except in pregnancy (Management 15) | Strong / Low |
+
+- **Long-term PPI safety:** large randomized controlled trial (RCT), n=17,598, mean 3 years — no significant increase in all-cause mortality, cardiovascular events, chronic kidney disease, *C. difficile*, pneumonia, fractures or dementia; only enteric infections increased (ASGE). Counselling wording and monitoring (no routine bone density, B12 or creatinine checks without other risk factors): [[proton-pump-inhibitors]]
+- **H2RAs:** inferior to PPIs for EE and uncontrolled GERD; use as adjunct, as needed, or when faster onset is needed, case by case (ASGE)
+- **[[potassium-competitive-acid-blockers|Potassium-competitive acid blockers (P-CABs)]]** (e.g., [[vonoprazan]]): [[aga-2024-pcab|AGA 2024 Clinical Practice Update]] — generally **not first-line** for uninvestigated heartburn, NERD, or LA A/B EE; may use in documented acid-related reflux failing **twice-daily PPI**; **may use** for healing and maintenance of **LA C/D** EE, though cost and no comparison with double-dose PPI argue against routine first-line use. ASGE: likely more potent than PPIs for EE; long-term safety data not yet available
+- CYP2C19-guided dosing: [[#CYP2C19 Genotyping]]
+
+### Step 3: Endoscopic Anti-Reflux Therapies
+
+*Full procedure comparison (TIF 2.0, combined TIF + hiatal hernia repair [cTIF], Stretta, investigational techniques) lives on [[antireflux-surgery]]; TIF selection, technique and aftercare on [[transoral-incisionless-fundoplication]].*
+
+**The gate before any endoscopic or surgical antireflux therapy:**
+
+1. **Objectively confirmed GERD** — not a symptom diagnosis ([[#Establishing the Diagnosis]])
+2. **Complete endoscopic assessment of the GEJ** — hiatal hernia size + Hill grade
+3. **HRM** to rule out achalasia and absent contractility ([[#High-Resolution Manometry]])
+4. Caution before invasive therapy when the PPI-refractory symptom is not regurgitation (ACG key concept)
+
+**Anatomy decides the procedure** ([[asge-2024-gerd|ASGE 2025]]):
+
+| Hiatal hernia | Hill grade | Option |
+|---|---|---|
+| **≤2 cm** | **I or II** | Evaluate for TIF 2.0 as an alternative to long-term medical management (Conditional / Low) — if ≥1 of: chronic GERD ≥6 months; PPI use ≥6 months; refractory GERD; regurgitation-predominant GERD; preference to avoid long-term PPI |
+| **>2 cm** | **III or IV** | Evaluate for cTIF in a multidisciplinary review (Conditional / Very low) |
+| **<2 cm** | **I or II** | Stretta (radiofrequency) can be considered **only when** endoscopic or surgical fundoplication is unavailable or not feasible (best practice advice, ungraded) |
+
+- **ACG 2021:** suggest TIF for troublesome regurgitation or heartburn in patients who do not want antireflux surgery and have no LA C/D esophagitis or hiatal hernia >2 cm (Surgical 5, Conditional/Low); **cannot recommend Stretta** as an alternative to medical or surgical therapy — data inconsistent and highly variable (Surgical 4, Conditional/Low)
+
+### Step 4: Surgical Options
+
+- **[[antireflux-surgery|Antireflux surgery]]** by an experienced surgeon — long-term option for patients **with objective evidence of GERD**, especially LA C/D esophagitis, large hiatal hernias, and/or persistent troublesome symptoms ([[acg-2021-gerd|ACG]] Surgical 1, Strong/Moderate)
+- **MSA** — alternative to laparoscopic fundoplication for **regurgitation that fails medical management** (Surgical 2, Strong/Moderate)
+- **Roux-en-Y gastric bypass** — option in patients with [[obesity]] who are candidates and accept its risks and lifestyle requirements (Surgical 3, Conditional/Low); see [[bariatric-surgery]]
+- Regurgitation as the primary PPI-refractory symptom + objectively documented reflux → consider antireflux surgery or TIF (Refractory 4, Conditional/Low)
+- Surgery-vs-medical data and technique trade-offs: [[antireflux-surgery]]
+
+**Recurrent GERD or new late dysphagia after antireflux surgery:** Hill and AFS grades describe the native valve only; describe the operated valve with the AFS 2024 post-surgical schema (groove depth, collar apposition, valve length, squamocolumnar junction position, and whether the hiatal aperture is still visible in retroflexion) — on [[antireflux-surgery#Endoscopic Assessment of the Post-Surgical GE Valve|antireflux surgery]] ([[afs-2024-ge-valve-after-antireflux-surgery|AFS 2024]]).
+
+### Extraesophageal GERD Manifestations
+
+*Algorithm and workup: [[extraesophageal-reflux]]; laryngeal symptoms: [[laryngopharyngeal-symptoms]].*
+
+- Evaluate for non-GERD causes before ascribing symptoms to GERD (ACG Extraesophageal 1, Strong/Moderate); no single test proves reflux causes the symptoms ([[aga-2023-extraesophageal-gerd|AGA 2023]] best practice advice [BPA] 3)
+- **Extraesophageal symptoms without typical GERD symptoms → reflux testing before PPI** (ACG Extraesophageal 2, Strong/Moderate; AGA BPA 4)
+- **Extraesophageal + typical symptoms → twice-daily PPI for 8–12 weeks before more testing** (ACG Extraesophageal 3, Conditional/Low); AGA BPA 4: single-dose trial titrated up to twice daily
+- Improvement on PPI does not confirm GERD (AGA BPA 5); one failed trial (up to 12 weeks) → objective testing, not more PPI switches (BPA 6)
+- Antireflux procedures only with objective evidence of reflux (ACG Extraesophageal 6, Conditional/Low); lack of PPI response predicts lack of surgical response (AGA BPA 10)
+
+### Refractory GERD (ACG 2021)
 
 ```mermaid
 flowchart TD
@@ -211,7 +266,7 @@ flowchart TD
     A(["Previously objectively defined<br/>GERD (LA B/C/D)"]) --> B["Optimize PPI<br/>2- to 4-week therapy"]
     B -- "Symptom relief" --> C(["Continue current treatment<br/>Discuss long-term<br/>management options"])
     B -- "Unsatisfactory symptom relief" --> F(["If primary symptoms regurgitation,<br/>consider MSA, TIF, or fundoplication<br/>in appropriate patient"])
-    B -- "Unsatisfactory symptom relief" --> I["Perform impedance pH<br/>monitoring on PPI BID"]
+    B -- "Unsatisfactory symptom relief" --> I["Perform impedance pH<br/>monitoring on PPI twice daily"]
     I -- "Normal" --> L(["Look for other causes<br/>Treat coexistent functional disease"])
     I -- "Abnormal" --> S(["Consider surgical/endoscopic intervention<br/>Consider escalating medical therapy"])
     class A start
@@ -222,117 +277,32 @@ flowchart TD
 *GERD symptoms incompletely responsive to PPI, in previously objectively defined GERD*
 *Source: redrawn from the ACG 2021 GERD management algorithm (panel b)*
 *[[acg-2021-gerd|ACG 2021 GERD Guideline]]*
-*GERD = gastroesophageal reflux disease · LA = Los Angeles · PPI = proton pump inhibitor · MSA = magnetic sphincter augmentation · TIF = transoral incisionless fundoplication · BID = twice daily*
+*GERD = gastroesophageal reflux disease · LA = Los Angeles · PPI = proton pump inhibitor · MSA = magnetic sphincter augmentation · TIF = transoral incisionless fundoplication*
 
-### Step 1: Lifestyle Modifications (Strong, Low Evidence)
+**Steps ([[acg-2021-gerd|ACG 2021]]):**
 
-Recommend for all patients with GERD symptoms:
+1. **Optimize PPI first** (Refractory 1, Strong/Moderate) — check compliance; PPI 30–60 min before the first meal (and before dinner if twice daily)
+2. GERD **not** yet established (no prior positive pH study, long-segment Barrett's or LA C/D) → pH monitoring **off** PPI — wireless, catheter pH, or impedance-pH (Refractory 2, Conditional/Low)
+3. GERD established, inadequate response to **twice-daily** PPI → impedance-pH **on** PPI (Refractory 3, Conditional/Low); actionable refractory GERD on optimized therapy = AET >4% **and** >80 reflux episodes/day ([[lyon-2024-gerd-diagnosis|Lyon 2.0]])
+4. **Stop PPI** after a normal off-PPI pH study, or a normal on-PPI impedance-pH study with negative SI and SAP, unless there is another indication for PPI (key concept)
+5. Against routinely adding other medical therapies in PPI nonresponders (Management 11, Conditional/Moderate)
+6. Invasive therapy: [[#Step 3: Endoscopic Anti-Reflux Therapies]] gate, incl. HRM
 
-| Intervention | Evidence Summary |
-|---|---|
-| Weight loss | Dose-dependent: body mass index (BMI) decrease >3.5 units → OR 0.64–1.98 for reflux symptom reduction; 81% symptom score improvement in one randomized controlled trial (RCT) with BMI 34.7→30.2 |
-| Smoking cessation | OR 5.67 for symptom improvement in normal-weight daily smokers on medical therapy |
-| Head of bed elevation | Fewer reflux episodes (102 vs 148, P<0.01); reduced AET on pH study |
-| Avoid meals within 3 hours of bedtime | Late meal significantly increases supine reflux — % supine time pH <4 was 2.3 ± 0.8 with an early meal, with a mean increase of 5.2 ± 1.6 for the late meal (P=.002) |
-| Alcohol cessation | Insufficient evidence for formal recommendation |
-| Dietary restriction (citrus, spicy foods, caffeine) | No evidence supporting avoidance; not recommended as isolated interventions |
-
-### Step 2: Medical Management
-
-**PPIs — Strong, Moderate Evidence**
-
-- Recommend for symptomatic confirmed GERD with predominant heartburn, at lowest effective dose for shortest necessary duration
-- Efficacy vs placebo: OR 4.2 for symptom relief, OR 11.4 for esophagitis healing
-- De-escalate after ≥6 months of therapy; address long-term management plans
-- Safety (large RCT, n~17,600, 3 years): no significant increase in cardiovascular events, chronic kidney disease (CKD), [[clostridioides-difficile|C. diff]], pneumonia, fractures, or dementia; only confirmed harm is modest enteric infection increase
-
-**H2 receptor antagonists (H2RAs)**
-
-- Inferior to PPIs for erosive esophagitis and uncontrolled GERD
-- Role as adjunct therapy, as-needed (PRN) use, or when faster onset is needed (e.g., nocturnal breakthrough)
-
-**[[potassium-competitive-acid-blockers|Potassium-competitive acid blockers (P-CABs)]]** (e.g., [[vonoprazan]])
-
-- More potent acid suppression; superior to PPI for erosive esophagitis healing in one RCT
-- Long-term safety data not yet available; positioning relative to PPIs evolving
-- Panel: not yet superior to PPI overall for GERD; likely to be used for confirmed GERD after shared discussion
-- **American Gastroenterological Association (AGA) 2024 P-CAB Clinical Practice Update (CPU)** ([[aga-2024-pcab]]): generally **not first-line** for uninvestigated heartburn, NERD, or milder erosive esophagitis (**LA grade A/B**) — use in documented reflux failing **twice-daily PPIs**; **may use** for **severe erosive esophagitis (EE; LA grade C/D)** healing/maintenance, though cost limits routine first-line use over standard-dose PPI
-
-**CYP2C19-guided therapy**
-
-- In suboptimal PPI responders: test polymorphism and adjust PPI dose or agent
-- Conditional, very low evidence
-
-### Step 3: Endoscopic Anti-Reflux Therapies
-
-*Full procedure comparison — TIF 2.0, cTIF, Stretta, and the investigational techniques, with their efficacy, safety, and cost data — lives on [[antireflux-surgery]]; TIF-specific selection, technique and aftercare on [[transoral-incisionless-fundoplication]]. Only the eligibility gate is stated here.*
-
-**The gate — all three required before any endoscopic antireflux therapy:**
-
-1. **Confirmed (objectively documented) GERD** — not a symptom diagnosis
-2. **Complete endoscopic assessment of the GEJ** — hiatal hernia axial length in cm and Hill grade (grade definitions not given by the guidelines — see Severity Assessment)
-3. **Multidisciplinary review** (especially for cTIF)
-
-**Plus mandatory [[high-resolution-manometry|HRM]] before any antireflux procedure or endoscopic therapy** to rule out [[achalasia]] and absent contractility (Strong/Low, [[acg-2021-gerd]]) — among patients with **refractory** GERD, manometry finds achalasia in **1%–3%**, and **esophageal aperistalsis in roughly 3%** of manometry studies done to evaluate GERD; the aperistalsis group responds poorly to antireflux surgery.
-
-**The anatomy decides the procedure** ([[asge-2024-gerd|ASGE 2025]]) — hernia size + Hill grade is the operative decision point:
-
-| Hiatal hernia | Hill grade | Option |
-|---|---|---|
-| **≤2 cm** | **I or II** | TIF 2.0 (Conditional / Low) — Stretta only if TIF and surgical fundoplication are unavailable/infeasible |
-| **>2 cm** | **III or IV** | cTIF after multidisciplinary review (Conditional / Very Low), or surgical fundoplication |
-
-**TIF 2.0 also requires ≥1 of:** chronic GERD ≥6 months; long-term [[proton-pump-inhibitors|PPI]] use ≥6 months; refractory GERD (persistent symptoms on double-dose PPI ≥8 weeks with documented pathologic reflux); regurgitation-predominant GERD; or patient preference to avoid long-term PPI.
-
-**European view — older, more restrictive ([[esge-2020-gi-motility-part-2|European Society of Gastrointestinal Endoscopy (ESGE) 2020]]):** against widespread TIF use as an alternative to PPI or antireflux surgery, possible role in mild GERD with patients unwilling to take PPIs or have surgery (Strong / Moderate); against Medigus ultrasonic surgical endostapler (MUSE) outside clinical trials and against antireflux mucosectomy (ARMS) in routine practice (both Strong / Low); Stretta only in selected patients without erosive esophagitis or hiatal hernia (Weak / Moderate). The newer ASGE 2025 statements above set practice; conflicts detailed on [[transoral-incisionless-fundoplication]] and [[antireflux-surgery#Endoscopic Alternatives|antireflux surgery]].
-
-### Step 4: Surgical Options
-
-**Indications for [[antireflux-surgery|antireflux surgery]] (Strong/Moderate, [[acg-2021-gerd|ACG 2021]]):** LA grade C/D erosive esophagitis, large hiatal hernia, or troublesome regurgitation/symptoms.
-
-- **[[antireflux-surgery|Magnetic sphincter augmentation (MSA/LINX)]]** — alternative to fundoplication for **regurgitation-predominant GERD** (Strong/Moderate, ACG 2021); caution with [[ineffective-esophageal-motility|dysmotility]].
-- **Roux-en-Y gastric bypass (RYGB)** — for patients with [[obesity|obesity]] and GERD (Conditional/Low, ACG 2021).
-- **Stretta is NOT recommended** by ACG 2021 (inconsistent, variable evidence); [[asge-2024-gerd|ASGE 2025]] made no recommendation for or against it (Best Practice Advice only: when TIF is not feasible or available).
-
-*The surgery-vs-medical-management data and every technique trade-off (robotic vs laparoscopic, complete vs partial wrap, short-gastric division) live on [[antireflux-surgery]] — not duplicated here.*
-
-**Recurrent GERD (or new late dysphagia) after anti-reflux surgery** — the question is whether the valve has failed and how. The Hill and AFS grades describe the *native* valve and do not apply to a reconstructed one; use the four-attribute post-surgical schema (groove depth, collar apposition, valve length, squamocolumnar junction (SCJ) position, plus loss of the hiatal aperture in retroflexion) on [[antireflux-surgery#Endoscopic Assessment of the Post-Surgical GE Valve|antireflux surgery]] ([[afs-2024-ge-valve-after-antireflux-surgery|AFS 2024]]). Pathologic reflux for this purpose = abnormal esophageal acid exposure on pH-metry **or** **LA grade B, C, or D** esophagitis on endoscopy.
-
-### Extraesophageal GERD Manifestations
-
-*Full framework: see [[extraesophageal-reflux]] (umbrella) and [[laryngopharyngeal-symptoms|laryngopharyngeal symptoms / laryngopharyngeal reflux disease (LPRD)]] (laryngeal-specific).*
-
-**Laryngopharyngeal reflux (LPR), chronic cough, asthma, dental erosions:**
-
-- **No single test conclusively proves gastroesophageal reflux (GER) causes the symptoms**; 50–60% of extraesophageal reflux (EER) patients don't have GERD ([[aga-2023-extraesophageal-gerd|AGA 2023 CPU]], Best Practice Advice (BPA) 3). Evaluate for non-GERD causes first, multidisciplinary approach (ACG 2021, Strong/Moderate)
-- If isolated extraesophageal symptoms without typical GERD: perform reflux monitoring **before** starting PPI (Strong/Moderate; AGA 2023 BPA 4)
-- If BOTH typical AND extraesophageal symptoms: single-dose PPI titrating up to twice daily (BID), ×8–12 weeks (Conditional/Low)
-- **Symptom improvement on PPI does NOT confirm GERD** (non-acid-suppression mechanisms; AGA 2023 BPA 5). After one failed 12-week trial, pursue objective testing rather than trying different PPIs (BPA 6)
-- Anti-reflux surgery only with objectively-defined GERD; lack of PPI response predicts lack of surgical response (AGA 2023 BPA 10)
-- No oropharyngeal/pharyngeal pH monitoring; no salivary pepsin testing (insufficient evidence)
-
-### Refractory GERD (ACG 2021)
-
-1. Optimize PPI therapy first — compliance and administration timing (30–60 min before meals) (Strong/Moderate)
-2. pH monitoring (Bravo, catheter-based, or combined impedance-pH) **off PPI** if GERD has not been established by a previous pH monitoring study or by endoscopy showing long-segment Barrett's esophagus or LA grade C/D esophagitis (Conditional/Low)
-3. Impedance-pH monitoring **on PPI** for established GERD whose symptoms have not responded adequately to twice-daily PPI (Conditional/Low)
-4. **Stop PPI** if **off-therapy** reflux testing is negative, unless another indication for continuing PPIs is present (Key Concept 1). ACG also lists a normal on-PPI impedance-pH study with negative symptom index (SI) and symptom association probability (SAP) as grounds to stop — see [[reflux-testing]]
-5. HRM before any anti-reflux procedure
-6. Against routine addition of medical therapies in PPI nonresponders (Conditional/Moderate)
+> [!pitfall] Refractory heartburn is often not GERD
+> In one study of 366 patients with PPI-refractory heartburn, extensive workup confirmed reflux-related refractory heartburn in only 78 (21%); 27% had functional heartburn ([[acg-2021-gerd|ACG 2021]]).
 
 ### Monitoring
 
-- Barrett's esophagus surveillance: if detected on any endoscopy (including post-SG), follow existing BE surveillance guidelines
-- Post-SG asymptomatic: repeat EGD at 3 years then every 5 years
-- Post-POEM: periodic endoscopy even in asymptomatic patients (best practice advice)
-- Long-term PPI users (>6 months): reassess need; attempt de-escalation; document ongoing indication
-- Post-TIF: symptom reassessment; repeat pH study if symptoms recur or inadequate response
+- **LA C/D esophagitis:** repeat endoscopy after PPI treatment to confirm healing and evaluate for Barrett's (ACG); Barrett's found on any endoscopy → [[barretts-esophagus]] surveillance
+- **After [[bariatric-surgery|sleeve gastrectomy]]** (ASGE, Conditional/Very low): endoscopy if reflux symptoms; if asymptomatic, screening endoscopy 3 years after surgery, then every 5 years (pooled Barrett's rate 11.4% after sleeve gastrectomy)
+- **After [[poem|peroral endoscopic myotomy (POEM)]]** (ASGE, Conditional/Very low): endoscopy if symptomatic GERD; best practice advice — consider periodic endoscopy even if asymptomatic, given the high GERD rate (pooled esophagitis 29.4%); see [[achalasia]]
+- **Long-term PPI:** >6 months → consider optimization and de-escalation (ASGE); PPI continued for **unproven** GERD → re-evaluate within 12 months and offer endoscopy with prolonged wireless reflux monitoring off PPI ([[aga-2022-personalized-gerd|AGA 2022]] BPA 5)
 
 ---
 
 ## See Also
 
-[[dysphagia]], [[dyspepsia]], [[barretts-esophagus]], [[esophageal-adenocarcinoma]], [[eosinophilic-esophagitis]], [[achalasia]], [[ineffective-esophageal-motility]], [[chicago-classification-v4]], [[peptic-ulcer-disease]], [[gastroparesis]], [[helicobacter-pylori-infection]], [[upper-gi-bleeding]], [[extraesophageal-reflux]], [[laryngopharyngeal-symptoms]], [[ambulatory-reflux-monitoring]], [[reflux-testing]], [[high-resolution-manometry]], [[hrm-antireflux-surgery]], [[flip-panometry]], [[antireflux-surgery]], [[poem]], [[proton-pump-inhibitors]], [[potassium-competitive-acid-blockers]], [[vonoprazan]], [[upper-endoscopy]], [[bariatric-surgery]], [[obesity]], [[iron-deficiency-anemia]]
+[[dyspepsia]], [[dysphagia]], [[barretts-esophagus]], [[esophageal-adenocarcinoma]], [[esophageal-stricture]], [[hiatal-hernia]], [[eosinophilic-esophagitis]], [[achalasia]], [[chicago-classification-v4]], [[reflux-hypersensitivity]], [[functional-heartburn]], [[gastroparesis]], [[upper-gi-bleeding]], [[extraesophageal-reflux]], [[laryngopharyngeal-symptoms]], [[ambulatory-reflux-monitoring]], [[reflux-testing]], [[high-resolution-manometry]], [[hrm-antireflux-surgery]], [[flip-panometry]], [[antireflux-surgery]], [[transoral-incisionless-fundoplication]], [[poem]], [[proton-pump-inhibitors]], [[potassium-competitive-acid-blockers]], [[vonoprazan]], [[baclofen]], [[upper-endoscopy]], [[bariatric-surgery]], [[obesity]], [[iron-deficiency-anemia]]
 
 ---
 
@@ -340,12 +310,9 @@ Recommend for all patients with GERD symptoms:
 
 1. [[asge-2024-gerd|ASGE 2025: Diagnosis and Management of GERD]]
 2. [[acg-2021-gerd|ACG 2021 Clinical Guideline: Diagnosis and Management of GERD]]
-3. [[sages-2021-gerd-surgery|SAGES 2021 Guidelines for Surgical Treatment of Gastroesophageal Reflux (GERD)]]
-4. [[lyon-2024-gerd-diagnosis|Lyon Consensus 2.0 (2024): Evidence-Based Diagnosis of GERD]]
-5. [[aga-2024-pcab|AGA Clinical Practice Update on Integrating Potassium-Competitive Acid Blockers Into Clinical Practice (2024)]]
-6. [[aga-2023-extraesophageal-gerd|AGA Clinical Practice Update on the Diagnosis and Management of Extraesophageal Gastroesophageal Reflux Disease: Expert Review (2023)]]
-7. [[acg-2020-esophageal-physiologic-testing|ACG 2020: Clinical Use of Esophageal Physiologic Testing]]
-8. [[afs-2024-ge-valve-after-antireflux-surgery|American Foregut Society White Paper on the Endoscopic Assessment of the Gastroesophageal Valve After Anti-Reflux Surgery (2024)]]
-9. [[aga-2022-personalized-gerd|AGA Clinical Practice Update on the Personalized Approach to the Evaluation and Management of GERD: Expert Review (2022)]]
-10. [[aga-2020-functional-heartburn|AGA Clinical Practice Update on Functional Heartburn: Expert Review (2020)]]
-11. [[esge-2020-gi-motility-part-2|Endoscopic management of gastrointestinal motility disorders – part 2: European Society of Gastrointestinal Endoscopy (ESGE) Guideline (2020)]]
+3. [[lyon-2024-gerd-diagnosis|Lyon Consensus 2.0 (2024): Evidence-Based Diagnosis of GERD]]
+4. [[aga-2024-pcab|AGA Clinical Practice Update on Integrating Potassium-Competitive Acid Blockers Into Clinical Practice (2024)]]
+5. [[aga-2023-extraesophageal-gerd|AGA Clinical Practice Update on the Diagnosis and Management of Extraesophageal Gastroesophageal Reflux Disease: Expert Review (2023)]]
+6. [[afs-2024-ge-valve-after-antireflux-surgery|American Foregut Society White Paper on the Endoscopic Assessment of the Gastroesophageal Valve After Anti-Reflux Surgery (2024)]]
+7. [[aga-2022-personalized-gerd|AGA Clinical Practice Update on the Personalized Approach to the Evaluation and Management of GERD: Expert Review (2022)]]
+8. [[aga-2020-functional-heartburn|AGA Clinical Practice Update on Functional Heartburn: Expert Review (2020)]]

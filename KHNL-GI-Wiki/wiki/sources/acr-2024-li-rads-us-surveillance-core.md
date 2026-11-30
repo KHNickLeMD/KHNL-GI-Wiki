@@ -3,7 +3,8 @@ title: "ACR LI-RADS Ultrasound Surveillance v2024 Core"
 category: source
 tags: [li-rads, hcc, surveillance, ultrasound, visualization-score, afp, cirrhosis, hepatitis-b, imaging]
 created: 2026-10-27
-updated: 2026-10-27
+updated: 2026-11-30
+verified: 2026-11-30
 sources: []
 raw: "GI Guidelines/Other/ACR LI-RADS US Surveillance v2024 Core.pdf"
 ---
@@ -11,10 +12,10 @@ raw: "GI Guidelines/Other/ACR LI-RADS US Surveillance v2024 Core.pdf"
 ## Bibliographic Info
 
 - **Article:** [LI-RADS® Ultrasound Surveillance v2024 Core. American College of Radiology, 2024.](https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/LI-RADS/LI-RADS-US-Surveillance)
-- **Authors:** American College of Radiology LI-RADS Steering Committee — a consortium of diagnostic radiologists and hepatologists with expertise in hepatobiliary imaging
+- **Authors:** ACR LI-RADS Surveillance Working Group (co-chairs Aya Kamaya, Shuchi Rodgers) — a consortium of diagnostic radiologists and hepatologists; reviewed and approved by the LI-RADS Steering Committee
 - **Year:** 2024
 - **Journal/Publisher:** American College of Radiology (ACR)
-- **DOI:** none — ACR Core documents carry no digital object identifier
+- **DOI:** none printed
 - **Type:** guideline (standardized imaging reporting system; the ACR calls it a dynamic document)
 
 ## Summary
@@ -111,7 +112,8 @@ The document states one **explicit disagreement with AASLD 2023**, in its own de
 **Stated gaps in knowledge**
 
 - Whether patients **without cirrhosis or hepatitis B but with multiple other HCC risk factors** should undergo surveillance is unknown.
-- Which alternative imaging strategy, combination, or interval is optimal after repeat VIS-C is unknown.
+- Which alternative imaging strategy, combination, or interval is optimal in patients with repeat VIS-C exams or risk factors for repeat VIS-C is unknown.
+- **Internal inconsistency:** the reporting template's US-2 recategorization uses "≤1 cm after 2 exams"; the rest of the document uses <10 mm.
 
 ## Relevance to Wiki
 
@@ -124,5 +126,5 @@ The document states one **explicit disagreement with AASLD 2023**, in its own de
 
 - ⚠ **Explicit disagreement with [[aasld-2023-hcc]] over VIS-B, named by the document itself.** AASLD suggests **two short-interval ultrasound exams** (each at 3–6-month intervals) for a VIS-B exam, returning to 6-month surveillance if stable. **LI-RADS US v2024 recommends continuing routine 6-month surveillance for VIS-B**, citing a study showing similar sensitivity for HCC diagnosis in VIS-B and VIS-A exams. Both are tier-1; **LI-RADS v2024 is the newer publication**, so it carries the page, with the AASLD position stated beside it. Neither recommends alternative imaging modalities for VIS-B.
 - **The two tiebreaking rules run in opposite directions** and are easy to mix up — surveillance resolves upward (greater suspicion, maximize sensitivity), diagnosis resolves downward (lower certainty, maximize specificity). Both are deliberate and both are in the LI-RADS documents.
-- **LI-RADS defers AFP management to the referrer.** The radiologist may report AFP but the document repeatedly states the referring clinician determines whether AFP is positive and acts on it — so a report that does not mention AFP is not evidence it was normal.
+- **LI-RADS defers AFP management to the referrer.** The radiologist may report AFP but the document repeatedly states the referring clinician determines whether AFP is positive and acts on it.
 - No contradiction with [[acr-2018-li-rads-ct-mri-core]]; the two systems address different exams and the surveillance document routes US-3 into the diagnostic algorithms.

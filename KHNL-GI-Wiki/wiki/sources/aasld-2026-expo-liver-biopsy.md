@@ -3,7 +3,8 @@ title: "AASLD EXPO: Liver Biopsy"
 category: source
 tags: [liver-biopsy, hepatology, percutaneous, transjugular, eus-guided, specimen-adequacy, complications, coagulation, pediatrics]
 created: 2026-11-10
-updated: 2026-11-10
+updated: 2026-11-30
+verified: 2026-11-30
 sources: []
 raw: "GI Guidelines/AASLD/AASLD 2026 EXPO Liver Biopsy (Verna).pdf"
 ---
@@ -76,7 +77,7 @@ Patient with abnormal liver tests / suspicion of liver disease → **full noninv
 | **Typical use cases** | Most common technique | Bleeding risk; ascites or obesity; HVPG wanted | Patients needing endoscopic evaluation; difficult anatomy or obesity |
 
 - Percutaneous needles named: Menghini, Jamshidi, Klatskin, Tru-Cut, Vim-Silverman (not common). **Ultrasound is the preferred imaging modality** — no ionizing radiation (unlike computed tomography), allows real-time visualization and immediate adjustment, more economical and readily available.
-- TJLB specimens are taken with devices obtaining cores **15–20 mm in length**. **Perivenular specimens that primarily include a longitudinal piece of vein wall are inadequate** — care must be taken to ensure liver parenchyma is included.
+- TJLB specimens are taken with devices obtaining cores **15–20 mm in length**. **Perivenular specimens that primarily include a longitudinal piece of vessel wall may be inadequate** — care must be taken to ensure liver parenchyma is included.
 - EUS-LB uses preferably a **19-gauge EUS needle** with the **"wet heparin suction" technique**. A prospective randomized trial showed **19-gauge fine-needle biopsy yielded longer cores and aggregate specimen lengths than a 22-gauge** fine-needle biopsy, with less fragmentation during tissue processing. EUS-LB is **performed under sedation, which must be considered in the risk profile**.
 
 ### Complications by approach (Table 2)
@@ -85,22 +86,24 @@ Patient with abnormal liver tests / suspicion of liver disease → **full noninv
 |---|---|---|---|
 | **Pain (severe)** | 20%–30%, immediate–hours | 10%–20% (neck or local needle site), immediate–hours | 10%–15% (epigastric or right upper quadrant), immediate–hours |
 | **Major haemorrhage** | Intra-abdominal/intraparenchymal **0.3%–0.6%**, within 6–24 h | Intraperitoneal **<0.1%–0.3%**, within 24 h | Intra-abdominal/intraparenchymal **0.50%**, within 6–24 h |
-| **Other minor** | Vasovagal 1%–3%; minor bleeding (subclinical hematoma) 1%–2%; hypotension (nonvasovagal) <1% | Transient arrhythmias 1%–5%; neck hematoma 1%–2%; **capsular perforation without bleeding 0.1–0.3** | Sore throat/dysphagia <5%; transient hypotension <1% |
+| **Other minor** | Vasovagal 1%–3%; minor bleeding (subclinical hematoma) 1%–2%; hypotension (nonvasovagal) <1% | Transient arrhythmias 1%–5%; neck hematoma 1%–2%; **capsular perforation without bleeding <0.1–0.3** | Sore throat/dysphagia <5%; transient hypotension <1% |
 | **Other major** | Hemobilia <0.1% (days, up to ~5 d); bile peritonitis <0.1%; pneumothorax/hemothorax <0.1% | Major neck hematoma <0.5%; **carotid artery puncture <0.5%** | Perforation (GI tract) <0.1%; bile leak/bile peritonitis very rare |
 | **Death** | **~0.01%** | **~0.01%** | Very rare |
 
 - Overall: major adverse event rate of percutaneous biopsy is low, **major complication being bleeding in ~0.3%–0.6%**; **mortality <0.1%**.
-- **Pain is the most common complication, in up to 80%**, typically minor, mild and transient — right upper quadrant or **right shoulder** (referred from stretching of the liver capsule). **Severe pain occurs in <10%.** In a large Italian multicenter study of **1838 biopsies, severe pain was the sole significant independent predictor of major complications (hazard ratio 30.6, p<0.05)**. Severe pain needing hospitalization usually warrants radiological evaluation — contrast-enhanced computed tomography or computed tomography angiography.
+- **Pain is the most common complication, in up to 80%**, typically minor, mild and transient — right upper quadrant or **right shoulder** (referred from stretching of the liver capsule). **Severe pain occurs in <10%.** In a large Italian multicenter study of **1838 biopsies, severe pain was the sole significant independent predictor of major complications (hazard ratio 30.6, p<0.05)**. **Severe pain within the first 2 hours** after the biopsy, or ongoing pain, should alert to possible **severe bleeding**. Severe pain needing hospitalization usually warrants radiological evaluation — contrast-enhanced computed tomography or computed tomography angiography.
 - **Major complications of TJLB occur in <1%** and are similar to percutaneous, including perforation of other organs (especially lung and gallbladder), intrahepatic arteriovenous fistula, vena cava injury, hemoperitoneum, and capsular perforation and bleeding.
 
 ### Safety in specific conditions
 
-- **Hepatic amyloidosis:** a long-standing concern about bleeding risk that **larger studies have failed to confirm**. In 98 patients with biopsy-proven hepatic amyloidosis (1975–1997), **no hepatic rupture or death** due to liver biopsy; **4 patients (4%) bled**. In another study, bleeding complications occurred in **5.6% with amyloidosis vs 4.2% without**.
+- **Hepatic amyloidosis:** a long-standing concern about bleeding risk that **larger studies have failed to confirm**. In 98 patients with biopsy-proven **primary amyloid light-chain** hepatic amyloidosis (1975–1997), **no hepatic rupture or death** due to liver biopsy; **4 patients bled**. In another study, bleeding complications occurred in **5.6% with amyloidosis vs 4.2% without**.
 - **Sickle cell disease:** percutaneous biopsy **during acute intrahepatic sickle crisis has been considered a contraindication**. In 14 patients, **5 of 14 (36%) suffered serious hemorrhage, 4 of whom died (28% overall mortality)**; **4 of the 5 with complications were in acute sickle crisis**, whereas **none of the 9 without complications were in crisis**. **Timing matters — acute vs stable disease state.**
 - Histopathologic features strongly associated with complications: chronic venous outflow obstruction, marked hepatic sequestration of erythrocytes, sinusoidal dilatation.
 
 ### Coagulation, antithrombotics and sedation
 
+- Interventional radiologists can **embolize the percutaneous biopsy tract** to reduce bleeding risk.
+- **EUS-guided liver biopsy (EUS-LB) in ascites:** data limited; if used, **peri-procedure prophylactic antibiotics may be considered**.
 - **No specific prothrombin time/INR threshold defines high risk**, and in general studies suggest **no clear difference in bleeding risk between patients with and without cirrhosis**. The current **AASLD Guidance on Procedural Bleeding classifies both percutaneous biopsy and TJLB as high-risk-of-bleeding procedures**, but makes **no recommendation regarding specific INR or platelet thresholds that require correction**.
 - For **thrombocytopenia**, bleeding risk appears to increase with decreasing platelet levels, but **cutoffs at which platelet transfusion is warranted are unclear**. In 497 patients with cirrhosis and thrombocytopenia undergoing ultrasound-guided biopsy, of whom 42 received prophylactic platelet transfusion, **there was no effect on rates of any bleeding (odds ratio 1.318; p=0.449) or major bleeding (OR 1.754; p=0.420)**.
 - A recent study of elective percutaneous biopsies (2018–2021) did identify **thrombocytopenia as an independent risk factor for post-biopsy bleeding**, but did not specify whether patients had cirrhosis.

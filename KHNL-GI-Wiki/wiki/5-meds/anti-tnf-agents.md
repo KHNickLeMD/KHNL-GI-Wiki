@@ -4,6 +4,8 @@ category: med
 tags: [anti-tnf, infliximab, adalimumab, certolizumab-pegol, golimumab, biologic, ibd, crohns, ulcerative-colitis, immunogenicity, therapeutic-drug-monitoring, biosimilar, immune-checkpoint-inhibitor]
 created: 2026-09-04
 updated: 2026-11-30
+quality_reviewed: 2026-11-30
+verified: 2026-11-30
 sources: [acg-2025-crohns, acg-2025-uc, acg-2019-uc, aga-2021-crohns-pharm, aga-2024-uc-pharm, aga-2021-ici-colitis-hepatitis, aga-2018-biologic-biosimilar-switching-ibd, cimzia-2025-certolizumab-pegol-label, humira-2025-adalimumab-label, simponi-2025-golimumab-label, ecco-2017-crohns-part-1, global-consensus-2025-pregnancy-ibd, aga-2024-pregnancy-gi-liver]
 ---
 
@@ -86,7 +88,7 @@ Monoclonal tumor necrosis factor-α (TNF-α) antagonists — **infliximab, adali
 ### Switching IV to SC Infliximab
 
 - CD in steroid-free remission on stable IV dosing → SC 120 mg q2wk: relapse by weeks 16–24 **tracked prior IV intensity**, highest coming off **10 mg/kg every 4 weeks**; escalation to 240 mg q2wk recaptured remission in most (REMSWITCH — [[acg-2025-crohns]]).
-- **Prior 10 mg/kg every 4 weeks with fecal calprotectin >250 mg/g** → may need **240 mg SC q2wk from the start**.
+- **Prior 10 mg/kg every 4 weeks with fecal calprotectin >250 µg/g** → may need **240 mg SC q2wk from the start**.
 
 ### Glucocorticoid-Refractory ICI Colitis
 
@@ -147,7 +149,7 @@ Infliximab-vs-cyclosporine choice, bridging, salvage and colectomy: [[ulcerative
 - Immunocompromised host with a **negative** skin test → consider a **second test, classically 1–3 weeks later**. Consider the same testing before **corticosteroids or other immunomodulators** in high-TB-risk patients ([[acg-2025-crohns]]).
 
 > [!pitfall] A negative latent screen does not end the obligation
-> Monitor for active TB throughout treatment even after a negative latent screen — latent-TB tests may also be **falsely negative while on anti-TNF therapy** ([[cimzia-2025-certolizumab-pegol-label]] boxed warning).
+> Monitor for active TB throughout treatment even after a negative latent screen — latent-TB tests may also be **falsely negative while on anti-TNF therapy** ([[cimzia-2025-certolizumab-pegol-label]] boxed warning; false-negative tests: §5.1).
 
 ### Hepatitis B
 
