@@ -6,6 +6,42 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-11-30] lint | Quality review — release sweep, run 5 (budget $40)
+
+**Scope:** Quality review step only (manual run; no ingest, no new pages). `git pull --rebase` up to date. Queue from `review-queue.py --pages 25`.
+
+**Skipped:** NCCN-sourced pages ([[gallbladder-cancer]], [[somatostatin-analogs]], [[igg4-related-cholangitis]], [[gastroenteropancreatic-neuroendocrine-tumors]]) — EULA bars LLM use, awaiting Nick; [[drug-induced-liver-injury]] ([[aasld-2022-dili]] needs re-extraction, not verification).
+
+**Plan:** [[ercp]] and [[acute-cholangitis]] together — they share five unverified source pages (ASGE 2021 cholangitis, ASGE 2019 choledocholithiasis, BSG 2017, Jagtap 2026, Aloysius 2026).
+
+**Source pages verified** (one fresh verifier each; subagents had no Bash and read every PDF page rendered via the Read tool):
+- [[asge-2021-cholangitis]] — 3 management: "earlier for severe/refractory cases" → <24 h only "may be considered" in fluid-refractory septic shock; Rec 3 exceptions (unstable, coagulopathy/antithrombotics, anticoagulation resuming immediately) were missing; Jagtap line implied ASGE endorses <24 h for severe. Recs 1–3 now tabulated with Conditional / Very low–Low grades (Table 1). Verified.
+- [[asge-2019-choledocholithiasis]] — 2 management: Rec 2 is a **strong recommendation against** urgent (<48 h) ERCP in gallstone pancreatitis without cholangitis/obstruction (page said "not routinely" and implied a recommendation for early ERCP); Rec 4 is intraductal therapy **or conventional therapy with papillary dilation**. All 9 recs now listed with grades (Table 4 / Table 17); low risk → cholecystectomy without IOC; the 2010 → 2019 criterion change stated. Verified.
+- [[bsg-2017-common-bile-duct-stones]] — ~130 claims, 2 minor (ALP specificity inference removed; "return to work around 8 days" wording). Verified.
+- [[asge-2026-ercp-adverse-events]] — 1 management: bleeding risk factor is **chronic liver disease**, not chronic kidney disease; post-ERCP cholecystitis 1.5% is with **SEMS placement**, not first-time ERCP; 3 minor. Verified.
+- [[jagtap-2026-urgent-vs-early-ercp-cholangitis]] — 4 minor (technical success 92.1% vs 88.2%; indomethacin "unless contraindicated"; severe cholangitis excluded, not "urgent drainage remains standard"; Du/Lyu/Iqbal attribution). Verified.
+- [[aloysius-2026-ercp-timing-septic-shock-cholangitis]] — 4 minor (authors cite residual confounding; the ASGE 2021 comparison restated as "<24 h may be considered"). Verified.
+- [[acg-asge-2026-ercp-quality-indicators]] — ~150 claims, 5 minor (NSAID restriction belonged to earlier ASGE PEP guidelines, not the 2015 QI document; unsourced "602"; companion-article citation 2024;119(9); 2019 criteria figures belong to the high-risk category). Verified.
+- [[asge-2023-post-ercp-pancreatitis]] — 2 low-level management: NSAID timing (no claim that recovery-room dosing is equivalent; ≥30 min before vs closer/during showed no difference); imaging-skip after PD stent was some panel members' view for ERCP within weeks; 4 minor. Verified.
+- [[asge-2024-therapeutic-eus-biliary]] — 1 management (Rec 1 covers any biliary obstruction after failed ERCP, not only distal malignant). Page was a 3-bullet summary: **rebuilt** with all 6 recommendations (1–4, 5a, 5b), strength and evidence quality (box vs Table 2 differences shown for Recs 3, 4, 5b), every general concept incl. "avoid EUS-GBD in possible liver transplant candidates". Verified.
+- [[asge-2015-ercp-benign-biliary]] — 31 claims, 2 minor (graded PEP recommendation limited to suspected SOD; device-assisted enteroscopy line re-scoped to anastomotic strictures). Verified.
+- [[stapfer-2000-duodenal-perforation-ercp]] — 3 minor (type II mechanism not stated; 14-day stay is the 5 survivors'; type IV "probably"). Verified.
+- [[rome-v-2026-gallbladder-sphincter-of-oddi]] — 4 minor ("more than" one-half normalize GBEF; >65 y not ≥65; modified Milwaukee not Rome III; replaced-terms list). Verified.
+- [[tg18-2018-cholangitis-criteria]] — ~95 claims, 1 wrong count (71/2,709 not 72) + 2 minor. Verified.
+- [[tg18-2018-antimicrobial-therapy]] — ~80 claims, 5 minor (nine boxed recommendations, not seven; 10–20% threshold is "previous guidelines"; bile-penetration line; formula label; footnote c added). Verified.
+- [[tg18-2018-cholangitis-flowchart]] — 2 management: page claimed Tables 1–5 / Figures 1–4 were absent (they are image pages, PDF pp. 29–37) and so carried the running-text **platelet <10⁴/μL** as "unsettled" → Table 3 prints **<100,000/mm³** (albumin <STD × 0.7 confirmed); Table 5 transfer criteria include Grade I. 3 minor. Verified. *Copies:* [[acute-cholangitis]] already carried <100,000/mm³; no other copy.
+- [[aga-2018-biologic-biosimilar-switching-ibd]] — ~60 claims, 2 minor ("adalimumab-atta" as printed; "majority of evidence" hedge restored). Verified.
+- [[ecco-2017-crohns-part-1]] — ~150 claims, 4 minor (Statement 6F vedolizumab maintenance sentence restored; ustekinumab/JAK discussed in text, not "silent"; A1 "below 16"; "up to" 40–50%). Verified. ([[crohns-disease]] "A1 ≤16" left: its cited ACG 2018 says "16 years of age or younger".)
+- [[humira-2025-adalimumab-label]] — 2 management: pediatric Crohn's **17 kg to <40 kg maintenance is 20 mg** every other week (page said 40 mg); pediatric UC ≥40 kg was missing **Day 8 80 mg and Day 15 80 mg** and the 40 mg weekly alternative (read off rendered PDF pp. 9–10); 3 minor. Verified. *Copy fixed:* [[anti-tnf-agents]] pediatric weight-band line (40 → 20 mg q2wk).
+- [[cimzia-2025-certolizumab-pegol-label]] — ~75 claims, 3 minor (TB tests "e.g."; pregnancy PK scoped to its study). Verified.
+- [[simponi-2025-golimumab-label]] — ~50 claims, 0 findings. Verified.
+- *Card copy fixed:* `cards/…/ercp.md` Back Extra "chronic kidney disease" → chronic liver disease (page_updated not bumped).
+
+**Pages finished:**
+- [[acute-cholangitis]] — reviewed + verified. ~4,260 → ~2,500 body words. Old-style flowchart replaced by a role-class redraw of the TG18 cholangitis management flowchart (Figure 2) with caption; new tables: IDSA imaging sequence, TG18 imaging-modality performance, TG18 transfer criteria (Table 5, incl. Grade I). Fixed: ASGE 2021 Rec 3 exceptions (three, not one); TG18 resistance-coverage threshold (>20%; 10–20% was the prior guidelines' rule); bile-penetration claim; Grade I drainage "should be considered"; antibiotic-timing wording; Jagtap adverse-event excess not significant after multiplicity correction; Aloysius residual confounding. BSG 2017 dropped (restated an ASGE 2021 timing rule — US governs). Gate: 3 ABSENT (CRP ≥1 mg/dL, bilirubin ≥2 mg/dL, HR CI 1.42 — format false alarms, confirmed on the rendered TG18 p. 29 / verified source rows), 2 OTHER (bile-isolate %s — TG18 Gomi Table 1), 2 NOMATCH (summary prose). *Independent check* (~150 claims, flowchart checked against TG18 Figure 2): 1 management (transfer "irrespective" line lost its "if the hospital cannot drain or give intensive care" condition) + 1 minor (CT "best" → better than US) — fixed. `quality_reviewed` + `verified` 2026-11-30. index count 10 → 9. **Cards:** facts changed — Rec 3 exceptions, resistance threshold, Grade I drainage/transfer wording, antibiotic timing; any note citing [[bsg-2017-common-bile-duct-stones]] on this page is now orphaned (card pass).
+
+---
+
 ## [2026-11-30] lint | Lint pass — ingest by budget ($25)
 
 **Start state:** `git pull --rebase` up to date; working tree clean (no untracked files under `raw/`, nothing to commit from the inbox). No source page carries `ingest: partial`.

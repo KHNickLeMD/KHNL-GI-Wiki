@@ -3,9 +3,10 @@ title: "Tokyo Guidelines 2018: Antimicrobial Therapy for Acute Cholangitis and C
 category: source
 tags: [cholangitis, cholecystitis, antibiotics, biliary-infection, tokyo-guidelines, antimicrobial-stewardship]
 created: 2026-10-19
-updated: 2026-10-19
+updated: 2026-11-30
 sources: []
 raw: "GI Guidelines/Other/Tokyo Guidelines 2018 Antimicrobial Therapy (Gomi).pdf"
+verified: 2026-11-30
 ---
 
 ## Bibliographic Info
@@ -20,7 +21,7 @@ raw: "GI Guidelines/Other/Tokyo Guidelines 2018 Antimicrobial Therapy (Gomi).pdf
 
 The antimicrobial companion volume of the Tokyo Guidelines 2018 (TG18) family. Its three sibling papers grade severity and set the drainage flowcharts; this one is the **only TG18 paper that names agents, routes, and durations**, which is why both [[acute-cholangitis]] and [[acute-cholecystitis]] previously had to defer all regimen questions to it.
 
-Agents are listed **by antimicrobial class, by TG18 severity grade (I / II / III), and by setting (community-acquired vs healthcare-associated)** in Table 3 — the document's central decision table, carried forward unchanged from TG13 after systematic re-review found no new evidence to modify the agent list. Crucially, the authors repeatedly subordinate the table to **local antibiogram data**: empiric coverage for a resistant organism is advised once that organism exceeds roughly 10–20% of community isolates, and they recommend empiric coverage of resistant isolates occurring in more than 20% of patients. Agents with high resistance prevalence among *Enterobacteriaceae* are separately tabulated (Table 4) as agents that may still be used safely **once susceptibility is proven**.
+Agents are listed **by antimicrobial class, by TG18 severity grade (I / II / III), and by setting (community-acquired vs healthcare-associated)** in Table 3 — the document's central decision table, carried forward unchanged from TG13 after systematic re-review found no new evidence to modify the agent list. Crucially, the authors repeatedly subordinate the table to **local antibiogram data**: previous guidelines advised empiric coverage once a resistant organism exceeds 10–20% of community isolates ("the widely accepted rule"), and the authors recommend empiric coverage of resistant isolates occurring in more than 20% of patients. Agents with high resistance prevalence among *Enterobacteriaceae* are separately tabulated (Table 4) as agents that may still be used safely **once susceptibility is proven**.
 
 The genuinely new material in TG18 versus TG13 is **duration** (Table 5), which is systematically reviewed for the first time. The headline figures are short: **4–7 days for acute cholangitis once the source is controlled**, and for Grade I/II acute cholecystitis **no postoperative antibiotics at all** — therapy limited to before and at the time of surgery. Separate, longer rules govern Gram-positive bacteremia (minimum 2 weeks, for endocarditis risk), liver abscess (until radiologic resolution), and residual stones or unrelieved obstruction.
 
@@ -30,7 +31,7 @@ A deletion is also notable: **prophylactic antimicrobial use for elective [[ercp
 
 ## Key Findings / Claims
 
-### Named recommendations — all seven, as the document grades them
+### Named recommendations — all nine, as the document grades them
 
 **Q1. What specimen should be sent for culture to identify the causative organisms in acute cholangitis and cholecystitis?** *(Q1 and Q2 and their answers are endorsed from TG13.)*
 
@@ -84,6 +85,7 @@ Footnote rules that change the cell contents:
 - **Ampicillin/sulbactam has little activity left against *E. coli*** and was removed from treatment in the North American guidelines. TG18 does not recommend it as empiric therapy where local susceptibility is **<80%**; it is reasonable as **definitive** therapy once susceptibility is known.
 - **Anti-anaerobic therapy** (metronidazole, tinidazole, or clindamycin) **is warranted if a biliary-enteric anastomosis is present.** The carbapenems, piperacillin/tazobactam, ampicillin/sulbactam, cefmetazole, cefoxitin, flomoxef and cefoperazone/sulbactam already have sufficient anti-anaerobic activity. **Clindamycin resistance among *Bacteroides* spp. is significant and it is no longer recommended** in other intra-abdominal infections; **cefoxitin is no longer recommended** by SIS-NA/IDSA for the same reason.
 - **Fluoroquinolone use is recommended only if the susceptibility of cultured isolates is known**, because resistance among Gram-negative isolates is rising significantly.
+- **Cefazolin, cefotiam, cefuroxime, cefmetazole, cefoxitin, flomoxef:** consider local antimicrobial susceptibility patterns (antibiogram) for use.
 
 ### Table 5 — duration of therapy
 
@@ -96,9 +98,9 @@ Footnote rules that change the cell contents:
 
 - **Timing of the first dose: in septic shock, antimicrobials within 1 h of recognition.** In less acutely ill patients, within **6 h of diagnosis** — as long as 6 h may be spent on definitive diagnostics first. **Therapy must be started before any drainage procedure**, percutaneous, endoscopic or operative.
 - **30-day all-cause mortality by TG13 severity grade: 2.4% (Grade I), 4.7% (Grade II), 8.4% (Grade III).**
-- **Renal function must be estimated before dosing**, using the equation the guideline prints: serum creatinine clearance = (140 − age) × optimum body weight (kg) / 72 × serum creatinine (mg/dL).
+- **Renal function must be estimated before dosing**, using the equation the guideline prints (left-hand side printed as "Serum creatinine"): (140 − age) × optimum body weight (kg) / 72 × serum creatinine (mg/dL).
 - **De-escalation** (called "definitive" or "targeted" therapy) is expected once susceptibilities return; the Table 4 high-resistance agents can then be used safely.
-- **Bile penetration is no longer a selection criterion.** As obstruction develops, secretion of antimicrobials into bile stops; well-designed trials comparing agents with and without good biliary penetration are lacking.
+- **Bile penetration:** historically considered; secretion of antimicrobials into bile stops once obstruction develops. Recent international cholecystitis guidelines recommend agents with good infected-site penetration; well-designed trials are needed.
 - **Oral conversion** is possible in patients who tolerate oral feeding. Table 6 lists the agents with good bioavailability: **amoxicillin/clavulanic acid; cephalexin ± metronidazole; ciprofloxacin or levofloxacin ± metronidazole; moxifloxacin.**
 - **Highly resistant organisms:** extended-spectrum β-lactamase (ESBL)-producing *E. coli* is highly susceptible to carbapenems and tigecycline; for ESBL-producing *Enterobacteriaceae*, carbapenems, piperacillin/tazobactam and aminoglycosides are recommended. For *Pseudomonas aeruginosa* with ceftazidime resistance **>20%**, use carbapenems, piperacillin/tazobactam or aminoglycosides pending susceptibilities. **Colistin** is the salvage agent for multidrug-resistant Gram-negative epidemic strains — toxic, dosing uncertain, involve infectious-diseases consultation.
 - **Microbiology (Table 1, bile cultures):** *E. coli* 31–44%, *Klebsiella* spp. 9–20%, *Enterococcus* spp. 3–34%, anaerobes 4–20%, *Pseudomonas* spp. 0.5–19%, *Enterobacter* spp. 5–9%, *Streptococcus* spp. 2–10%. *Bacteroides fragilis* group: 1.1% of blood cultures, 1.6% of bile cultures.
@@ -117,4 +119,4 @@ Footnote rules that change the cell contents:
 - **Agent list is TG13's, unchanged.** The authors state that systematic re-review found "no new significant evidence to modify the list of agents," so Table 3 is 2013 content republished in 2018. Local antibiogram data is repeatedly given precedence over the table.
 - **Grade III cholecystitis duration is the weakest statement in the paper** (Recommendation 2, level D). The guideline records that in the consensus meeting a member stated there were insufficient data to support this duration and that it was difficult to recommend.
 - **Non-inferiority of no postoperative antibiotics was not formally proven.** The two randomized trials integrated in Figure 1 (Loozen 2017, Regimbeau 2014) gave a risk difference for postoperative infection of **0.01 (95% CI −0.04 to 0.06)**; non-inferiority was not proven in either trial, but no clinically significant difference was seen, and the recommendation rests on that plus the costs of extended therapy.
-- **Duration for bacteremic cholangitis is unsettled even among the authors.** Polled at the 6th Asian Pacific Hepatobiliary Pancreatic Surgery Conference (June 2017) on duration for Gram-positive-cocci bacteremic cholangitis after successful drainage, the expert panel split: 14 days 9%, 10 days 3.8%, 7 days 26.9%, 4–5 days 32.1%, ≤3 days 26.9%.
+- **Duration for bacteremic cholangitis is unsettled.** Polled at the 6th Asian Pacific Hepatobiliary Pancreatic Surgery Conference (June 2017) on duration for Gram-positive-cocci bacteremic cholangitis after successful drainage, the expert panel split: 14 days 9%, 10 days 3.8%, 7 days 26.9%, 4–5 days 32.1%, ≤3 days 26.9%.

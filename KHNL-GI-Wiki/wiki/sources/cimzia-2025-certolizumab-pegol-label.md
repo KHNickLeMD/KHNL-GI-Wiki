@@ -3,9 +3,10 @@ title: "CIMZIA (Certolizumab Pegol) — FDA Prescribing Information"
 category: source
 tags: [crohns-disease, ibd, anti-tnf, certolizumab, biologic, dosing, drug-label, fda]
 created: 2026-11-01
-updated: 2026-11-01
+updated: 2026-11-30
 sources: []
 raw: "Drug Labels/Cimzia Certolizumab Pegol Label.pdf"
+verified: 2026-11-30
 ---
 
 ## Bibliographic Info
@@ -49,7 +50,7 @@ The label's Crohn's-specific adverse-reaction data are modest and worth knowing 
 
 **Before starting, and alongside (§2.10, 2.11)**
 
-- **Evaluate every patient for active *and* latent tuberculosis before initiation** — tuberculin skin test and chest x-ray in all patients; specifically consider undetected latent infection in patients who have immigrated from or travelled to high-prevalence countries, or had close contact with an active case.
+- **Evaluate every patient for active *and* latent tuberculosis before initiation** — appropriate screening tests (e.g., tuberculin skin test and chest x-ray) in all patients; specifically consider undetected latent infection in patients who have immigrated from or travelled to high-prevalence countries, or had close contact with an active case.
 - **May be used as monotherapy or with non-biological disease-modifying antirheumatic drugs (DMARDs).**
 - **Combination with biological DMARDs or another TNF blocker is not recommended.**
 
@@ -89,8 +90,8 @@ The label's Crohn's-specific adverse-reaction data are modest and worth knowing 
 
 **Pregnancy and lactation (§8.1–8.2)**
 
-- **Placental transfer is negligible in most infants and low in the rest.** In third-trimester studies, with the last dose a mean 19 days before delivery (range 5–42 d), cord blood ranged from not measurable to **1.66 mcg/mL** and infant blood to **1.58 mcg/mL**, against maternal **1.87–59.57 mcg/mL** — **infant concentrations at least 75% lower than maternal**.
-- **No dosage adjustment is required in pregnancy** — plasma concentrations throughout pregnancy and to ≥12 weeks postpartum stayed within the non-pregnant range for the same diseases.
+- **Placental transfer is negligible in most infants and low in the rest.** In third-trimester studies (one study: 10 women with Crohn's, last dose a mean 19 days before delivery, range 5–42 d), cord blood ranged from not measurable to **1.66 mcg/mL** and infant blood to **1.58 mcg/mL**, against maternal **1.87–59.57 mcg/mL** — **infant concentrations at least 75% lower than maternal**.
+- **No dosage adjustment is required in pregnancy** — with dosing continued to ≥12 weeks postpartum, plasma concentrations throughout pregnancy stayed within the non-pregnant range (psoriasis and rheumatological disease).
 - **Disease activity is itself the risk:** active rheumatoid arthritis or Crohn's disease in pregnancy correlates with **fetal loss, preterm delivery (<37 wk), low birth weight (<2500 g) and small-for-gestational-age** birth.
 - **The infant's vaccines are the open question** — the safety of **live or live-attenuated vaccines in an in-utero–exposed infant is unknown**, and one infant's level fell only from 1.02 to 0.84 mcg/mL over 4 weeks, suggesting **slower elimination in infants than adults**.
 - **Lactation:** minimal concentrations in breast milk in 17 lactating women (200 mg q2wk or 400 mg q4wk), no serious reactions in their infants, and **undetectable plasma levels in 9 breastfed infants at 4 weeks postpartum**.

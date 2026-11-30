@@ -3,9 +3,10 @@ title: "AGA Clinical Practice Update: Switching Between Biologics and Biosimilar
 category: source
 tags: [ibd, crohns, ulcerative-colitis, biosimilar, biologic, infliximab, adalimumab, anti-tnf, immunogenicity, antidrug-antibodies, fda, nor-switch, ct-p13]
 created: 2026-09-28
-updated: 2026-09-28
+updated: 2026-11-30
 sources: []
 raw: "GI Guidelines/AGA/AGA 2018 CPU Switching Between Biologics & Biosimilars in IBD.pdf"
+verified: 2026-11-30
 ---
 
 ## Bibliographic Info
@@ -27,7 +28,7 @@ A three-author AGA commentary written to close an acknowledged education gap: a 
 
 The central regulatory distinction is that **generic drugs are identical to their reference product** (usually a small molecule) whereas **biosimilars are highly similar but not identical** to a reference product that is usually a large, complex protein. Biologics are made in living systems (human, animal, or microbial), so their precise structure cannot be fully characterized with available analytic techniques. Each manufacturing step — cloning and protein expression, cell expansion, bioreactor production, recovery, purification, validation — introduces opportunity for variation in primary amino acid sequence, protein folding, protein–protein interactions, and amino-acid modification such as glycosylation, and those differences can alter immunogenicity. Because biosimilars are not identical, they cannot use the generic pathway.
 
-Clinically, the evidence base in IBD is postmarketing and switch-focused: **no primary equivalence study of a biosimilar has been performed in an IBD population.** The taken-together data in Crohn's disease (CD) and ulcerative colitis (UC) support equivalent efficacy and safety for biosimilar infliximab, with neither increased loss of response nor increased immunogenicity after transition. The commentary's sharpest clinical rule is not about efficacy but about antibodies — antidrug antibodies **cross-react** between originator infliximab and CT-P13, so a patient who has developed antibodies to one must not be switched to the other.
+Clinically, the evidence base in IBD is postmarketing and switch-focused: **no primary equivalence study of a biosimilar has been performed in an IBD population.** The taken-together data in Crohn's disease (CD) and ulcerative colitis (UC) support equivalent efficacy and safety for biosimilar infliximab, with the majority of evidence showing neither increased loss of response nor increased immunogenicity after transition. The commentary's sharpest clinical rule is not about efficacy but about antibodies — antidrug antibodies **cross-react** between originator infliximab and CT-P13, so a patient who has developed antibodies to one must not be switched to the other.
 
 Practically, the authors endorse biosimilars for **new starts** of infliximab; treat transition of a patient already in remission as an **individualized, shared decision** made by the IBD provider with the patient; and single out **children and pregnant women in stable remission** for special caution, advising against nonmedical switching during the antenatal period. At the time of writing **no biologic for IBD had FDA interchangeability designation**, so pharmacy-level substitution rules remain state-by-state.
 
@@ -67,14 +68,14 @@ Practically, the authors endorse biosimilars for **new starts** of infliximab; t
 | Biosimilar nonproprietary | Trade name | Reference product | Manufacturer | Date approved |
 |---|---|---|---|---|
 | Infliximab-dyyb | Inflectra | Remicade | Celltrion | April 2016 |
-| Adalimumab-atto | Amjevita | Humira | Amgen | September 2016 |
+| Adalimumab-atta (as printed) | Amjevita | Humira | Amgen | September 2016 |
 | Infliximab-abda | Renflexis | Remicade | Samsung Bioepis | May 2017 |
 | Adalimumab-adbm | Cyltezo | Humira | Boehringer Ingelheim | August 2017 |
 | Infliximab-qbtx | Ixifi | Remicade | Pfizer | December 2017 |
 
 ### Switching data in IBD
 - **No primary equivalence study of a biosimilar has been performed in an IBD population.** The evidence is postmarketing experience, mostly with CT-P13, and mostly descriptive studies of patients on stable dosing transitioned from originator infliximab (Remicade) to CT-P13. Published switching studies in IBD are **from Europe and Asia**.
-- Overall reading of the data: efficacy and safety of biosimilar infliximab are **equivalent** in the IBD population, with **neither an increased loss of response after transitioning nor increased immunogenicity.**
+- Overall reading of the data: efficacy and safety of biosimilar infliximab are **equivalent** in the IBD population, with the majority of evidence showing **neither an increased loss of response after transitioning nor increased immunogenicity.**
 
 **Table 2 — Switch Studies of Originator Infliximab to Biosimilar CT-P13 in IBD** (recreated from the source; IFX-R = infliximab–Remicade)
 

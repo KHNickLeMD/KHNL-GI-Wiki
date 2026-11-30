@@ -3,9 +3,10 @@ title: "ECCO 3rd European Evidence-based Consensus on the Diagnosis and Manageme
 category: source
 tags: [crohns, ibd, corticosteroids, anti-tnf, thiopurines, vedolizumab, montreal-classification, ecco]
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-11-30
 sources: []
 raw: "GI Guidelines/Other/ECCO 2017 3rd Crohn's Disease Consensus Part 1 Diagnosis and Medical Management incl Steroid Definitions (Gomollon).pdf"
+verified: 2026-11-30
 ---
 
 ## Bibliographic Info
@@ -68,7 +69,7 @@ Wording condensed; direction, population and scope unchanged. Evidence level is 
 
 Supporting detail worth carrying:
 
-- **Chronic diarrhoea is the commonest presenting symptom**; a decrease in faecal consistency for **>6 weeks** separates it from self-limited infectious diarrhoea. Abdominal pain and weight loss precede diagnosis in ~80% and ~60%. Blood and/or mucus in stool in **40–50%** of Crohn's colitis. **Perianal fistulas are present in 4–10% at diagnosis** and may be the presenting complaint.
+- **Chronic diarrhoea is the commonest presenting symptom**; a decrease in faecal consistency for **>6 weeks** separates it from self-limited infectious diarrhoea. Abdominal pain and weight loss precede diagnosis in ~80% and ~60%. Blood and/or mucus in stool in up to **40–50%** of Crohn's colitis. **Perianal fistulas are present in 4–10% at diagnosis** and may be the presenting complaint.
 - **Infectious gastroenteritis is followed by a four-fold increased risk** of developing CD, especially in the following year, though absolute risk is low. The apparent post-appendectomy risk may be diagnostic bias.
 - **Low C-reactive protein and/or low calprotectin carry a 99% negative predictive value** for irritable bowel syndrome when IBD is being considered. In CD, calprotectin has **>90% positive predictive value** for endoscopically active disease; raised faecal markers have **60–70% sensitivity** for concurrent endoscopic activity — better than C-reactive protein and clearly better than CDAI. Calprotectin's value is **diminished in small-bowel-restricted disease** and there are **no uniform thresholds**.
 - **Endoscopic hallmark:** patchy inflammation with skip lesions; longitudinal ulcers, cobblestoning, fistulous orifices, stricture. **Rectal sparing is often encountered**; circumferential continuous inflammation is rare. **Anatomical criteria of severity** = deep ulceration eroding the muscle layer, or mucosal detachment/ulceration limited to submucosa but extending over more than one-third of a defined colonic segment.
@@ -85,7 +86,7 @@ Supporting detail worth carrying:
 | 4B | **The course of CD may be predicted by clinical factors at diagnosis and/or endoscopic findings** — take this into account when choosing a therapeutic strategy | EL2 |
 | 4C | **Serum C-reactive protein and faecal markers** (calprotectin, lactoferrin) can guide therapy and short-term follow-up (EL2) and predict clinical relapse (EL2). **Faecal calprotectin can help distinguish CD from irritable bowel syndrome** (EL2) | EL2 |
 
-- **Montréal classification** — age at diagnosis **A1 ≤16 y · A2 17–40 y · A3 >40 y**; location **L1 terminal ileum · L2 colon · L3 ileocolon · L4 upper gastrointestinal**; behaviour **B1 non-stricturing non-penetrating · B2 stricturing · B3 penetrating**, at any time in the course. **Perianal fistulae and abscesses are a modifier, 'p', appended to B1/B2/B3.** Location tends to stay stable; behaviour progresses over time.
+- **Montréal classification** — age at diagnosis **A1 below 16 y · A2 17–40 y · A3 >40 y**; location **L1 terminal ileum · L2 colon · L3 ileocolon · L4 upper gastrointestinal**; behaviour **B1 non-stricturing non-penetrating · B2 stricturing · B3 penetrating**, at any time in the course. **Perianal fistulae and abscesses are a modifier, 'p', appended to B1/B2/B3.** Location tends to stay stable; behaviour progresses over time.
 - **Poor-prognosis predictors at diagnosis** (three independent cohorts): **perianal lesions, ileocolonic location, young age at diagnosis, and needing steroids for the first flare**. With **two or more predictors**, early thiopurine and/or biologic therapy could be considered. The French cohort: **two criteria present → 84–91% had 'disabling disease' by 5 years; all three → 91–93%**. An independent cohort also found **stricturing behaviour and >5 kg weight loss before diagnosis** independently associated with severe disease. ECCO notes these predictors are present in a large fraction of patients and may discriminate poorly.
 - **Absence of mucosal healing can itself be used as a predictor of a complicated course.**
 - Only **NOD2 variants and the 5q31 haplotype** have reproducibly been linked to ileal location, complicated disease and need for surgery — not enough to justify routine genetic testing.
@@ -136,7 +137,7 @@ Therapy-specific detail:
 | 6C | **For extensive disease, thiopurines are recommended for maintenance** (EL1). **In patients with an aggressive/severe disease course or poor prognostic factors, an anti-TNF-based strategy should be considered** (EL5) | mixed |
 | 6D | **Immunosuppressive-naïve patients who are dependent on corticosteroids should be treated with a thiopurine** (EL1) **or methotrexate** (EL2) **or an anti-TNF-based strategy** (EL1). **Surgical options should also be discussed** (EL4) | mixed |
 | 6E | **Patients on thiopurines who relapse** should be evaluated for **adherence** and for **objective signs of inflammation** (EL5). **Dose optimisation may improve response** (EL4). Where appropriate, change to **methotrexate** (EL2) **or anti-TNF therapy** (EL1). **Surgery should always be considered in localized disease** (EL4) | mixed |
-| 6F | **If remission was achieved with anti-TNF plus a thiopurine in treatment-naïve patients, maintain the same regimen** (EL1). **Thiopurine monotherapy may be an option in selected patients who achieved sustained remission on combination therapy** (EL3). **If remission was achieved with anti-TNF monotherapy, maintenance with anti-TNF monotherapy is appropriate** (EL1) | mixed |
+| 6F | **If remission was achieved with anti-TNF plus a thiopurine in treatment-naïve patients, maintain the same regimen** (EL1). **Thiopurine monotherapy may be an option in selected patients who achieved sustained remission on combination therapy** (EL3). **If remission was achieved with anti-TNF monotherapy, maintenance with anti-TNF monotherapy is appropriate** (EL1). **Maintenance with vedolizumab is appropriate in patients achieving remission with vedolizumab** (EL1) | mixed |
 | 6G | **For patients in long-term remission on thiopurine maintenance, cessation may be considered in the absence of objective signs of inflammation** (EL2). **No recommendation can be given for the duration of methotrexate treatment.** **Prolonged use of anti-TNF agents may be considered if needed** (EL3) | mixed |
 | 6H | **Endoscopic mucosal inflammation may be assessed even if symptom control is maintained**, because mucosal healing correlates with reduced hospitalisation and surgery | EL3 |
 | 6I | **Confirmed loss of response to an anti-TNF agent should first be managed by dose optimisation** (EL3). **Dose increase and interval shortening are equivalent strategies** (EL4). **If dose optimisation is ineffective, switching to a different anti-TNF agent is recommended** (EL2). **Where available, serum anti-TNF trough levels and anti-drug antibodies could be used to guide the optimisation strategy** (EL4) | mixed |
@@ -166,7 +167,7 @@ Therapy-specific detail:
 
 - **ECCO contradicts itself on "early relapse."** Section 1.1.5 defines it as **<3 months** after achieving remission; section 5.3.2 calls it "an arbitrary period of **<6 months**". Both are printed in the same document.
 - **This is a 2017 European consensus.** Where it disagrees with a newer or United States guideline already on the wiki, the newer/US document governs the page — ECCO is used here mainly for the **definitions and numeric anchors that US guidelines leave unstated**.
-- **Vedolizumab is positioned ahead of ustekinumab and the newer agents** simply because the consensus closed before they were available; it is silent on ustekinumab, risankizumab and the small molecules.
+- **Vedolizumab is positioned ahead of ustekinumab and the newer agents** simply as its only graded non-anti-TNF biologic; ustekinumab and JAK inhibitors/tofacitinib are discussed in the text (§5.4.5, §6.2.8) but not graded, and risankizumab is not mentioned.
 - **Certolizumab pegol** is discussed but was **not licensed for CD in Europe** at the time.
 - **'Infrequently relapsing disease' cannot be defined from trial evidence**, and the >1 course of steroids per year threshold is explicitly offered as a may-be-considered figure, not a criterion.
 - **No formal dose-response trial of prednisolone exists**, and there are **no trials comparing steroid tapering regimens** — so no taper schedule is given.

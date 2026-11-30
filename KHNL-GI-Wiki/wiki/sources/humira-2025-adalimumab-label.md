@@ -3,9 +3,10 @@ title: "HUMIRA (Adalimumab) — FDA Prescribing Information"
 category: source
 tags: [crohns-disease, ulcerative-colitis, ibd, anti-tnf, adalimumab, biologic, dosing, drug-label, fda, pregnancy]
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-11-30
 sources: []
 raw: "Drug Labels/Humira Adalimumab Label.pdf"
+verified: 2026-11-30
 ---
 
 ## Bibliographic Info
@@ -23,9 +24,9 @@ The FDA prescribing information for **adalimumab**, fetched to close the second 
 
 The label also supplies something no ingested guideline does — **a stopping rule**. In ulcerative colitis, **discontinue adalimumab in adults without evidence of clinical remission by eight weeks (Day 57)**. The ulcerative colitis regimen is otherwise identical to the Crohn's one, which makes the stopping rule the only thing separating them.
 
-Adalimumab has **the broadest gastrointestinal label in the class**: both **Crohn's disease (adults and children ≥6 years)** and **ulcerative colitis (adults and children ≥5 years)**, where [[cimzia-2025-certolizumab-pegol-label|certolizumab pegol]] has Crohn's only in adults and [[simponi-2025-golimumab-label|golimumab]] has ulcerative colitis only. Against that breadth the label sets a **Limitation of Use** worth reading before a second-line start: **effectiveness has not been established in patients who have lost response to, or were intolerant of, tumor necrosis factor (TNF) blockers.**
+Adalimumab has **the broadest gastrointestinal label in the class**: both **Crohn's disease (adults and children ≥6 years)** and **ulcerative colitis (adults and children ≥5 years)**, where [[cimzia-2025-certolizumab-pegol-label|certolizumab pegol]] has Crohn's only in adults and [[simponi-2025-golimumab-label|golimumab]] has ulcerative colitis only. For ulcerative colitis (§1.6) the label sets a **Limitation of Use** worth reading before a second-line start: **effectiveness has not been established in patients who have lost response to, or were intolerant of, tumor necrosis factor (TNF) blockers.**
 
-Two further points are drug-specific rather than class boilerplate. **The label lists no contraindications** — the section reads "None". And the tuberculosis instruction is not a one-off gate: evaluate for active tuberculosis and test for latent infection **prior to initiating and periodically during therapy**.
+Two further points. **The label lists no contraindications** — the section reads "None". And the tuberculosis instruction is not a one-off gate: evaluate for active tuberculosis and test for latent infection **prior to initiating and periodically during therapy**.
 
 ## Key Findings / Claims
 
@@ -45,14 +46,14 @@ Two further points are drug-specific rather than class boilerplate. **The label 
 | **Day 29** (2 weeks later) onward | **40 mg every other week** |
 
 - **Concomitant therapy permitted:** aminosalicylates and/or corticosteroids may be continued; **azathioprine, 6-mercaptopurine or methotrexate may be continued if necessary**.
-- **Pediatric Crohn's ≥6 y, by weight:** **17 kg to <40 kg** — 80 mg Day 1, 40 mg Day 15, then **40 mg every other week** from Day 29. **≥40 kg** — 160 mg Day 1 (single dose or split over two consecutive days), 80 mg Day 15, then **40 mg every other week** from Day 29.
+- **Pediatric Crohn's ≥6 y, by weight:** **17 kg to <40 kg** — 80 mg Day 1, 40 mg Day 15, then **20 mg every other week** from Day 29. **≥40 kg** — 160 mg Day 1 (single dose or split over two consecutive days), 80 mg Day 15, then **40 mg every other week** from Day 29.
 
 **Dosage — ulcerative colitis, adults (§2.5), subcutaneous**
 
 - **Identical induction and maintenance to Crohn's:** 160 mg Day 1 (one day or split over two consecutive days) → 80 mg Day 15 → **40 mg every other week from Day 29**.
 - ⚠ **Stopping rule: discontinue in adults without evidence of clinical remission by eight weeks (Day 57) of therapy.**
 - Aminosalicylates and/or corticosteroids may be continued; azathioprine and 6-mercaptopurine may be continued if necessary.
-- **Pediatric ulcerative colitis ≥5 y, by weight:** **20 kg to <40 kg** — 80 mg Day 1, 40 mg Day 8, 40 mg Day 15, then from Day 29 **40 mg every other week or 20 mg every week**. **≥40 kg** — 160 mg Day 1 (single or split), then from Day 29 **80 mg every other week** (or the weekly alternative given in the label's table).
+- **Pediatric ulcerative colitis ≥5 y, by weight:** **20 kg to <40 kg** — 80 mg Day 1, 40 mg Day 8, 40 mg Day 15, then from Day 29 **40 mg every other week or 20 mg every week**. **≥40 kg** — 160 mg Day 1 (single or split), 80 mg Day 8, 80 mg Day 15, then from Day 29 **80 mg every other week or 40 mg every week**. Continue the pediatric dosage in patients who turn 18 and are well controlled.
 - Non-GI dosing for contrast (§2.2): rheumatoid, psoriatic and ankylosing disease = **40 mg every other week**, with **40 mg weekly or 80 mg every other week** as an escalation in rheumatoid arthritis patients not on concomitant methotrexate.
 
 **Before starting, and during (§2.1)**
@@ -96,7 +97,7 @@ Two further points are drug-specific rather than class boilerplate. **The label 
 ## Contradictions / Open Questions
 
 - **No contradiction with the guidelines; the label fills their silence.** [[acg-2025-uc]] prints the 160 → 80 → 40 mg sequence for ulcerative colitis and [[acg-2025-crohns]] recommends adalimumab for Crohn's without printing a schedule — which is why the wiki's Crohn's figure carried a caveat. The label's Crohn's regimen matches what the wiki had.
-- ⚠ **The wiki's "40 mg weekly in CD" maintenance option is not in this label.** The label gives **40 mg every other week** for adult Crohn's with no weekly alternative; weekly 40 mg appears only as a **rheumatoid arthritis** escalation for patients not on methotrexate. The wiki's Crohn's weekly figure is guideline-sourced, and a label's silence does not override a guideline — but the two do not agree, and the page should attribute the weekly option to its guideline rather than to labeling.
+- ⚠ **The wiki's "40 mg weekly in CD" maintenance option is not in this label.** The label gives **40 mg every other week** for adult Crohn's with no weekly alternative; weekly 40 mg appears as a **rheumatoid arthritis** escalation for patients not on methotrexate and as an option for pediatric UC ≥40 kg and hidradenitis suppurativa — not for Crohn's. The wiki's Crohn's weekly figure is guideline-sourced, and a label's silence does not override a guideline — but the two do not agree, and the page should attribute the weekly option to its guideline rather than to labeling.
 - **The week-8 stopping rule applies to ulcerative colitis only.** The label sets no analogous non-response endpoint for Crohn's disease.
 - **Placental transfer splits the class three ways**, and all three labels are tier-equal, so these are drug-level differences rather than conflicts: **certolizumab pegol** — infant concentrations ≥75% lower than maternal, no vaccine hold; **adalimumab** — actively transferred in the third trimester, exposed-infant live-vaccine safety **unknown**; **golimumab** — transferred, with a definite **6-month live-vaccine hold** after the mother's last dose. Only golimumab's label names an interval.
 - **Open:** the label gives **no renal or hepatic dose adjustment and no therapeutic drug monitoring guidance**. Neither is answerable from any ingested source for this agent.

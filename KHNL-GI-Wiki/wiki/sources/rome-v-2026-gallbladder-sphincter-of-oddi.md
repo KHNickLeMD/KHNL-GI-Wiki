@@ -3,9 +3,10 @@ title: "Rome V (2026): Gallbladder and Sphincter of Oddi Disorders"
 category: source
 tags: [rome-v, gallbladder, sphincter-of-oddi, biliary-pain, dgbd, sod, recurrent-acute-pancreatitis, ercp]
 created: 2026-11-08
-updated: 2026-11-16
+updated: 2026-11-30
 sources: []
 raw: "GI Guidelines/Other/Rome V 2026 Gallbladder and Sphincter of Oddi Disorders (Elmunzer).pdf"
+verified: 2026-11-30
 ---
 
 ## Bibliographic Info
@@ -18,7 +19,7 @@ raw: "GI Guidelines/Other/Rome V 2026 Gallbladder and Sphincter of Oddi Disorder
 
 ## Summary
 
-The Rome V chapter covering the three biliary disorders of gut–brain interaction (DGBI): **dysfunctional gallbladder disorder (DGBD)**, **biliary sphincter of Oddi (SO) disorder**, and **pancreatic SO disorder**. It is a substantial rewrite rather than an incremental update, and the direction of travel is uniformly **more restrictive**: both of the tests that historically licensed intervention — gallbladder ejection fraction (GBEF) on cholescintigraphy and SO manometry — **have been removed from the diagnostic criteria**, and the Milwaukee/Rome III **type I/II/III subtyping of biliary SOD has been abandoned**.
+The Rome V chapter covering the three biliary disorders of gut–brain interaction (DGBI): **dysfunctional gallbladder disorder (DGBD)**, **biliary sphincter of Oddi (SO) disorder**, and **pancreatic SO disorder**. It is a substantial rewrite rather than an incremental update, and the direction of travel is uniformly **more restrictive**: both of the tests that historically licensed intervention — gallbladder ejection fraction (GBEF) on cholescintigraphy and SO manometry — **have been removed from the diagnostic criteria**, and the modified Milwaukee **type I/II/III subtyping of biliary SOD has been abandoned**.
 
 The organizing idea is that most patients historically labelled with gallbladder or SO dysfunction have **a more classic DGBI** — visceral hypersensitivity and gut–brain dysregulation — rather than a primary sphincter or gallbladder motor disease. Because cholecystectomy and endoscopic retrograde cholangiopancreatography (ERCP) are both risky in this population and predictors of response remain elusive, the chapter's stated aim is to minimize harm and improve the risk-to-benefit ratio of intervention.
 
@@ -60,7 +61,7 @@ Must include **all** of the following:
 1. **Normal liver enzymes, conjugated bilirubin, and pancreatic enzymes during the pain episode**
 2. **Persistence of symptoms despite a trial of nonoperative therapy**
 
-> **Changed from Rome IV:** the term is now **dysfunctional** gallbladder disorder (replacing functional gallbladder disorder, biliary dyskinesia, chronic acalculous GB dysfunction and chronic acalculous cholecystitis), chosen to avoid implying a demonstrable pathologic process. **GBEF was removed** from the supportive criteria. Supportive criterion 2 — persistence through a preoperative observation period — is **new**, and rests on expert opinion plus the natural history of DGBD.
+> **Changed from Rome IV:** the term is now **dysfunctional** gallbladder disorder (replacing GB dyskinesia, biliary dyskinesia, chronic acalculous GB dysfunction and chronic acalculous cholecystitis), chosen to avoid implying a demonstrable pathologic process. **GBEF was removed** from the supportive criteria. Supportive criterion 2 — persistence through a preoperative observation period — is **new**, and rests on expert opinion plus the natural history of DGBD.
 
 ### Box 3 — Diagnostic Criteria for Biliary Sphincter of Oddi Disorder
 
@@ -95,9 +96,9 @@ An episode qualifies as acute pancreatitis on **at least 2 of 3**: typical pain 
 | | Conventional upper limit | Population MRI reference (recent, needs replication) |
 |---|---|---|
 | **In situ gallbladder, <65 y** | 6 mm | **8 mm** |
-| **In situ gallbladder, ≥65 y** | 6 mm | **11 mm** |
+| **In situ gallbladder, >65 y** | 6 mm | **11 mm** |
 | **Post-cholecystectomy, <65 y** | 9 mm | **13 mm** |
-| **Post-cholecystectomy, ≥65 y** | 9 mm | **14 mm** |
+| **Post-cholecystectomy, >65 y** | 9 mm | **14 mm** |
 
 > The chapter notes the diagnosis and classification of SOD depend in part on duct diameter, that the upper limit of normal **is controversial and varies significantly across studies**, and that the new age-dependent reference range **requires prospective validation**. Worked example given: a 75-year-old with biliary pain, normal liver tests, prior cholecystectomy and a 11 mm duct **would not meet criteria** under the new reference standard, though they would have been called SOD II in the past.
 
@@ -135,7 +136,7 @@ An episode qualifies as acute pancreatitis on **at least 2 of 3**: typical pain 
 - **SOD type III is gone**, and the type I/II split is deprecated — the phenotype that matters is **stenosis vs spasm**, not the subtype number.
 - Up to **40%** of patients have persistent or recurrent pain after cholecystectomy; SOD accounts for only **2%–31%** of post-cholecystectomy pain, while **gastric pathology is the most common etiology in the first 3 years** and bile duct stones the most common after 3 years.
 - Cholecystectomy for suspected DGBD rose from **43 to 89 per 1,000,000 population** in the US between 1991 and 2011 — far above international cohorts (typically <25 per 1,000,000) — against a prevalence of Rome IV-defined **functional biliary pain** of **<1%** overall in the Rome Global Epidemiology Study, with only a fraction of this representing DGBD (the prevalence of DGBD itself is unknown). Biliary dyskinesia is the primary reason for cholecystectomy in up to ~**40% of adults and ~60% of children**.
-- **Up to one-half of cholecystectomy candidates with low GBEF normalize their emptying on a second study.**
+- **More than one-half of cholecystectomy candidates with low GBEF normalize their emptying on a second study.**
 - Among patients with idiopathic RAP, sphincter hypertension has been observed in **25%–75%** of referral-center case series.
 
 ## Relevance to Wiki

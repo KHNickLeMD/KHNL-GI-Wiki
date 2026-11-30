@@ -3,9 +3,10 @@ title: "SIMPONI (Golimumab) — FDA Prescribing Information"
 category: source
 tags: [ulcerative-colitis, ibd, anti-tnf, golimumab, biologic, dosing, drug-label, fda, pregnancy]
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-11-30
 sources: []
 raw: "Drug Labels/Simponi Golimumab Label.pdf"
+verified: 2026-11-30
 ---
 
 ## Bibliographic Info

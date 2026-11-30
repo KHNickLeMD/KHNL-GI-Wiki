@@ -3,9 +3,10 @@ title: "BSG 2017: Updated Guideline on the Management of Common Bile Duct Stones
 category: source
 tags: [choledocholithiasis, cbd-stones, ercp, sphincterotomy, epbd, cholangioscopy, cholangitis, gallstone-pancreatitis, laparoscopic-bile-duct-exploration, bsg]
 created: 2026-10-26
-updated: 2026-10-26
+updated: 2026-11-30
 sources: []
 raw: "GI Guidelines/Other/BSG 2017 Common Bile Duct Stones (Williams).pdf"
+verified: 2026-11-30
 ---
 
 ## Bibliographic Info
@@ -108,7 +109,7 @@ Cochrane data restricted to studies with ≥6 months of clinical follow-up in pa
 | **Alkaline phosphatase > twice normal** | 0.38 (0.19–0.59) | 0.97 (0.95–0.99) | 0.095 | 0.61 (0.38–0.80) | 0.06 (0.05–0.08) |
 
 - Ultrasound "positive" was variously defined across studies as **echogenic material in the common bile duct (CBD) *or* CBD dilatation**.
-- The document notes the **average adult alkaline phosphatase is 50–170 IU/L**, so the >125 IU/L cut-point sits inside the reference range — which is why its specificity is only 0.79.
+- The document notes the **average adult alkaline phosphatase is 50–170 IU/L**, (the >125 IU/L cut-point has specificity 0.79).
 - **Clinicians use LFTs and USS together, after taking pre-test probability from the history** — likely more effective than any single parameter in isolation.
 - **MRCP vs EUS:** at a median pre-test probability of **0.41**, Cochrane summary **sensitivity EUS 0.95 vs MRCP 0.93**; **specificity EUS 0.97 vs MRCP 0.96**. Head-to-head studies in the same patients show **no clear superiority of either**. ⚠ These figures **do not transfer to low pre-test probability** (more false positives) or to high pre-test probability (watch for false negatives).
 - **Factors favouring EUS:** intracranial metallic clips, cardiac pacemaker, mechanical heart valve, claustrophobia, morbid obesity. **Factors favouring MRCP:** wide availability, non-invasive, images the intrahepatic ducts, cost-effectiveness, altered gastric/duodenal anatomy, and all images are captured for later review.
@@ -136,7 +137,7 @@ Cochrane data restricted to studies with ≥6 months of clinical follow-up in pa
 - **Over 95% of gall bladders are removed laparoscopically**; only about **20% of bile duct explorations** are currently done laparoscopically, and the UK IOC rate is around **10%**.
 - **Bile duct exploration should always use a choledochoscope** unless no alternative exists — blind instrumentation risks perforation and later stricture.
 - **Transcystic vs transductal:** transcystic is more limited (small stones only, poor access to the common hepatic duct), so **most surgeons use the transductal approach**. Clearance rates approach **100%** with intraductal piezoelectric or laser lithotripsy available.
-- **Primary duct closure beats planned T-tube insertion** — shorter stay, similar bile leaks and recurrent stones, shorter operative time, and return to work about **8 days** sooner. T-tube morbidity includes **10–14 days** with a tube through the abdominal wall, inadvertent early removal with bile leak and peritonitis, and leaks after planned removal.
+- **Primary duct closure beats planned T-tube insertion** — shorter stay, similar bile leaks and recurrent stones, shorter operative time, and faster return to work ("of around 8 days"). T-tube morbidity includes **10–14 days** with a tube through the abdominal wall, inadvertent early removal with bile leak and peritonitis, and leaks after planned removal.
 - Complications of surgical exploration relate mainly to the **choledochotomy (bile leak)** and **T-tube** use; **pancreatitis is rare unless the papilla has been instrumented antegrade**.
 
 ### Stents, gall bladder status and specific settings

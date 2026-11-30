@@ -3,9 +3,10 @@ title: "Tokyo Guidelines 2018: Initial Management of Acute Biliary Infection and
 category: source
 tags: [cholangitis, biliary-infection, tokyo-guidelines, severity-grading, biliary-drainage, ercp, guideline]
 created: 2026-08-25
-updated: 2026-08-25
+updated: 2026-11-30
 sources: []
 raw: "GI Guidelines/Other/Tokyo Guidelines 2018 Acute Cholangitis.pdf"
+verified: 2026-11-30
 ---
 
 # Tokyo Guidelines 2018: Initial Management of Acute Biliary Infection and Flowchart for Acute Cholangitis
@@ -13,13 +14,13 @@ raw: "GI Guidelines/Other/Tokyo Guidelines 2018 Acute Cholangitis.pdf"
 ## Bibliographic Info
 
 - **Article:** [Miura F, Okamoto K, Takada T, Strasberg SM, Asbun HJ, Pitt HA, Gomi H, Solomkin JS, Schlossberg D, Han H, Kim M, Hwang T, Chen M, Huang WS, Kiriyama S, Itoi T, Garden OJ, Liau K, Horiguchi A, Liu K, Su C, Gouma DJ, Belli G, Dervenis C, Jagannath P, Chan ACW, Lau WY, Endo I, Suzuki K, Yoon Y, De Santibañes E, Giménez ME, Jonas E, Singh H, Honda G, Asai K, Mori Y, Wada K, Higuchi R, Watanabe M, Rikiyama T, Sata N, Kano N, Umezawa A, Mukai S, Tokumura H, Hata J, Kozaka K, Iwashita Y, Hibi T, Yokoe M, Kimura T, Kitano S, Inomata M, Hirata K, Sumiyama Y, Inui K, Yamamoto M. Tokyo Guidelines 2018: initial management of acute biliary infection and flowchart for acute cholangitis. *J Hepatobiliary Pancreat Sci* 2018;25(1).](https://doi.org/10.1002/jhbp.509)
-- **Authors:** Miura F, Okamoto K, Takada T, et al. (Tokyo Guidelines Revision Committee — Japanese Society of Hepato-Biliary-Pancreatic Surgery, Japanese Society of Abdominal Emergency Medicine, Japanese Society of Surgical Infection, Japan Biliary Association)
+- **Authors:** Miura F, Okamoto K, Takada T, et al. (supported by the Japanese Society of Hepato-Biliary-Pancreatic Surgery, Japanese Society of Abdominal Emergency Medicine, Japanese Society of Surgical Infection and Japan Biliary Association — Acknowledgments)
 - **Year:** 2018
 - **Journal/Publisher:** Journal of Hepato-Biliary-Pancreatic Sciences, vol. 25, no. 1
 - **DOI:** [10.1002/jhbp.509](https://doi.org/10.1002/jhbp.509)
 - **Type:** guideline (international consensus clinical practice guideline; third revision of the Tokyo Guidelines 2007/2013 [TG07/TG13])
 
-> ⚠ **Version note:** this summary is drawn from the peer-reviewed **accepted manuscript** (Edinburgh Research Explorer deposit), not the typeset version of record. **Tables 1–5 and Figures 1–4 are not included in it** — see *Contradictions / Open Questions*.
+> **Version note:** this summary is drawn from the peer-reviewed **accepted manuscript** (Edinburgh Research Explorer deposit), not the typeset version of record. Tables 1–5 and Figures 1–4 are present as image pages at the end of the manuscript (PDF pp. 29–37).
 
 ---
 
@@ -43,13 +44,13 @@ The grading criteria — the decision input the whole flowchart turns on:
 
 | Grade | Rule | Criteria |
 |---|---|---|
-| **Grade III (severe)** | **Any ONE** organ dysfunction | **Cardiovascular:** requiring dopamine ≥5 μg/kg/min **or** noradrenaline · **Neurological:** disturbance of consciousness · **Respiratory:** PaO₂/FiO₂ ratio <300 · **Renal:** oliguria **or** serum creatinine >2.0 mg/dL · **Hepatic:** prothrombin time–international normalized ratio (PT-INR) >1.5 · **Coagulation:** platelet count <10⁴/μL |
+| **Grade III (severe)** | **Any ONE** organ dysfunction | **Cardiovascular:** requiring dopamine ≥5 μg/kg/min **or** noradrenaline · **Neurological:** disturbance of consciousness · **Respiratory:** PaO₂/FiO₂ ratio <300 · **Renal:** oliguria **or** serum creatinine >2.0 mg/dL · **Hepatic:** prothrombin time–international normalized ratio (PT-INR) >1.5 · **Hematological:** platelet count <100,000/mm³ |
 | **Grade II (moderate)** | **Any TWO** of five | White blood cell count (WBC) **>12,000** or **<4,000** /μL · temperature **≥39 °C** · age **≥75 years** · total bilirubin **≥5 mg/dL** · albumin **< (lower limit of normal × 0.7) g/dL** |
 | **Grade I (mild)** | Diagnosis of cholangitis that **does not meet** the Grade II or Grade III criteria | — |
 
 *Grade II is a "2-of-5" rule: one criterion alone does not make cholangitis moderate. Grade III is a "any-1" rule.*
 
-⚠ Two thresholds in this table are transcribed from the accepted manuscript's running text, since Table 3 itself is absent from the accepted manuscript — see *Contradictions / Open Questions* before relying on the **albumin** and **platelet** cutoffs.
+Thresholds as printed in Table 3 (PDF p. 31); STD = lower limit of normal for albumin. Where the running text differs (platelets, albumin), Table 3 governs.
 
 ### Initial response to suspected acute biliary infection
 
@@ -70,10 +71,10 @@ The grading criteria — the decision input the whole flowchart turns on:
 
 ### Grade-specific management (TG18 flowchart, Figure 2)
 
-- **Grade I (mild):** initial treatment incl. antibiotics is sufficient in most cases; **most patients do not require biliary drainage**. Drainage **if no response** to initial treatment. EST + choledocholithotomy may be done **at the same time** as drainage. Postoperative cholangitis usually resolves on antibiotics alone — drainage not usually required.
+- **Grade I (mild):** initial treatment incl. antibiotics is sufficient in most cases; **most patients do not require biliary drainage**. Drainage **should be considered** if no response to initial treatment. EST + choledocholithotomy may be done **at the same time** as drainage. Postoperative cholangitis usually resolves on antibiotics alone — drainage not usually required.
 - **Grade II (moderate):** **early endoscopic or percutaneous transhepatic biliary drainage is indicated.** Treatment of the underlying etiology after general condition improves; EST + subsequent choledocholithotomy may be performed together with drainage.
 - **Grade III (severe):** condition may deteriorate rapidly — **respiratory/circulatory management first** (tracheal intubation → ventilation, vasopressors). Endoscopic or percutaneous transhepatic drainage **as soon as possible after the patient's condition has been improved** by initial treatment and organ support. Treat the underlying etiology after general status improves.
-- **Transfer criteria (Table 5):** if a hospital cannot perform endoscopic or percutaneous transhepatic drainage or provide intensive care, patients with **moderate or severe** cholangitis should preferably be transferred to one that can — **irrespective of whether those treatments turn out to be required.**
+- **Transfer criteria (Table 5):** **Grade III** — patients needing emergency biliary drainage and critical care → transfer **immediately** to a hospital that can provide them. **Grade II** — treat where biliary drainage and systemic management can be performed; otherwise transfer. **Grade I** — if a common bile duct calculus is present or there is no response to initial treatment (within 24 h), consider the same response as for moderate cholangitis. The running text adds that moderate/severe patients should be transferred irrespective of whether those treatments turn out to be required.
 
 ### Clinical Questions (graded statements)
 
@@ -96,7 +97,7 @@ The grading criteria — the decision input the whole flowchart turns on:
 
 ### Consensus process
 
-- At the TG18 public hearing (**June 9, 2017**), participants responded "Strongly agree" or "Agree" to the flowchart changes, taken as indicating their validity.
+- At the TG18 public hearing (**June 9, 2017**), 90% of participants responded "Strongly agree" or "Agree" to the flowchart changes, taken as indicating their validity.
 
 ---
 
@@ -112,10 +113,8 @@ The grading criteria — the decision input the whole flowchart turns on:
 
 ## Contradictions / Open Questions
 
-- **Tables and figures are missing from the accepted manuscript.** In that version, **Table 1** (TG13/18 diagnostic criteria for acute cholangitis), **Table 2** (diagnostic criteria for acute cholecystitis), **Table 3** (severity assessment criteria for cholangitis), **Table 4** (severity criteria for cholecystitis), **Table 5** (transfer criteria), and **Figures 1–2** (initial-response and cholangitis-management flowcharts) are not present. The severity criteria above are transcribed from the article's **running text**, which states them in full; the **diagnostic criteria (Table 1) are not given** in that text at all. See the published version of record, or the companion TG18 paper on *Diagnostic criteria and severity grading of acute cholangitis* (Kiriyama et al., reference [4–6]).
-- **Two thresholds are internally ambiguous in the accepted manuscript's text and should be verified against the published Table 3 before use:**
-  - **Albumin** — printed as "albumin <(lower limit of normal value × 0.73 g/dL)". The parenthesis placement and the trailing "3" are inconsistent with a multiplier; recorded here as **< (lower limit of normal × 0.7) g/dL**, uncertain.
-  - **Platelet count** — printed as "platelet count <10⁴/μL", i.e. <10,000/μL, which is markedly lower than the threshold usually applied for a coagulation-dysfunction criterion. Recorded verbatim; likely a typesetting loss (e.g. of a "10×" prefix). **Treat this cutoff as unsettled** and verify against the published table.
+- **Table 1** (PDF p. 29) reproduces the TG18/TG13 diagnostic criteria (suspected: one item in A + one in B or C; definite: one item each in A, B and C) — the criteria and thresholds live on [[tg18-2018-cholangitis-criteria]].
+- **Running text vs Table 3:** the text prints the platelet cutoff as "<10⁴/μL" and an ambiguous albumin cutoff ("<(lower limit of normal value × 0.73 g/dL)"); Table 3 prints **platelet count <100,000/mm³** and **albumin <STD × 0.7** (STD = lower limit of normal). Table 3 is used above.
 - **Timing of drainage in moderate cholangitis — TG18 vs the 2026 RCT.** TG18's supporting data favour drainage **within 24 h** for moderate cholangitis (mortality 1.7% vs 3.4%), based on observational multicenter data. [[jagtap-2026-urgent-vs-early-ercp-cholangitis]] (RCT, 2026) found **no** mortality or organ-failure advantage for <24 h over 24–48 h in mild-to-moderate cholangitis and roughly **double** the post-ERCP adverse events. TG18 is **2018** and its own evidence for this point is observational and Level D, while [[asge-2021-cholangitis]] is the **newer guideline** and sets the operative window at **within 48 h**. This page follows American Society for Gastrointestinal Endoscopy (ASGE) 2021 (newer, same tier) with the Jagtap refinement; TG18's 24-h observational signal is recorded here as the contrary evidence.
 - **Single-stage vs two-stage stone clearance.** TG18 amends the flowchart to allow single-stage EST + choledocholithotomy in moderate cholangitis on pragmatic grounds while simultaneously reporting an RCT in which single-stage caused significantly more post-ERCP complications (17.1% vs 0%). The guideline itself flags this as insufficient evidence requiring caution — an internal tension the reader should carry.
 - **rTM** is a Level D, future-research recommendation resting on two small case series with no mortality benefit; it is not available in many practice settings. Recorded, not promoted to the entity page's main therapeutic sequence.

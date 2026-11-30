@@ -3,9 +3,10 @@ title: "ASGE 2026: Adverse Events Associated with ERCP and ERCP-Related Procedur
 category: source
 tags: [ercp, adverse-events, post-ercp-pancreatitis, perforation, cholangitis, cholecystitis, cholangioscopy, quality]
 created: 2026-11-08
-updated: 2026-11-08
+updated: 2026-11-30
 sources: []
 raw: "GI Guidelines/ASGE/ASGE 2026 Adverse Events Associated with ERCP (Forbes).pdf"
+verified: 2026-11-30
 ---
 
 ## Bibliographic Info
@@ -18,7 +19,7 @@ raw: "GI Guidelines/ASGE/ASGE 2026 Adverse Events Associated with ERCP (Forbes).
 
 ## Summary
 
-An update of the 2017 ASGE document "Adverse Events Associated with ERCP". Its purpose is to provide evidence-based summaries of adverse event (AE) rates and risk factors — **it is descriptive and makes no graded recommendations**, and it explicitly does not cover diagnosis or management of AEs in detail, nor the evidence-based mitigation interventions, both of which ASGE has published separately.
+An update of the 2017 ASGE document "Adverse Events Associated with ERCP". Its purpose is to provide evidence-based summaries of adverse event (AE) rates and risk factors — **it is descriptive and makes no graded recommendations**, and it does not cover diagnosis or management of AEs in detail, nor the evidence-based mitigation interventions (ASGE has published separate guidance on the latter).
 
 AEs are presented across four procedure categories — **routine (primarily biliary) ERCP · ERCP with pancreatic interventions · ERCP with cholangioscopy or pancreatoscopy · ERCP in special populations** — and within each, by AE type: **pancreatitis, bleeding, cholangitis, cholecystitis, perforation**, plus technique- or indication-specific events. Sedation-related and cardiorespiratory AEs were deliberately excluded, because rates specific to ERCP are hard to separate from those of advanced endoscopy generally.
 
@@ -82,7 +83,7 @@ The framing message is that ERCP has high AE and UHE rates relative to most othe
 
 - Defined as **clinically significant** bleeding — hematemesis, melena or hematochezia with a **hemoglobin drop of ≥2 g/dL** or transfusion. Intraprocedural bleeding is not necessarily a true AE unless it alters the clinical trajectory.
 - Incidence **1.5% all-comers, 1.9% first-time**. Mean onset **3.2 days**; **77.5% moderate, 9.3% severe, 2.3% fatal**.
-- **Risk factors:** anticoagulant or thienopyridine antiplatelet use · active coagulopathy · cholangitis leading up to ERCP · chronic kidney disease · lower endoscopist volume. **Direct oral anticoagulants carry risk comparable to vitamin K antagonists.** Delayed bleeding is associated with sphincterotomy but **not** sphincteroplasty.
+- **Risk factors:** anticoagulant or thienopyridine antiplatelet use · active coagulopathy · cholangitis leading up to ERCP · chronic liver disease · lower endoscopist volume. **Direct oral anticoagulants carry risk comparable to vitamin K antagonists.** Intraprocedural bleeding after sphincterotomy (but **not** after sphincteroplasty) is associated with delayed bleeding.
 - **Not associated with higher bleeding odds:** aspirin (alone or with other antithrombotics), NSAIDs, prophylactic low-molecular-weight heparin doses.
 - ⚠ **The underestimated agent is antiplatelet therapy** — recent prospective data suggest its risks are underappreciated and its preprocedural management suboptimal, even where anticoagulants are managed appropriately.
 - **Emergent ERCP in a coagulopathic patient:** **avoid sphincterotomy and/or sphincteroplasty in the index session** — biliary **stent placement without sphincterotomy** has been shown to be generally safe.
@@ -100,7 +101,7 @@ The framing message is that ERCP has high AE and UHE rates relative to most othe
 
 ### Cholecystitis
 
-- Pooled incidence **0.8% all-comers, 1.1% first-time**; **0.4% and 1.5%** respectively in a 2024 prospective study of >4,400 with native gallbladders and strict definitions. Historically reported up to **15%** with SEMS placement.
+- Pooled incidence **0.8% all-comers, 1.1% first-time**; **0.4% in all-comers and 1.5% with SEMS placement** in a 2024 prospective study of >4,400 with native gallbladders and strict definitions. Historically reported up to **15%** with SEMS placement.
 - ⚠ **Meta-analysis of SEMS vs plastic stents in malignant distal biliary obstruction found no difference in cholecystitis rates.**
 - Mechanism: intrinsic obstruction or extrinsic compression of the cystic duct, nonsterile contrast into the cystic duct/gallbladder, altered gallbladder motility. Proposed risk factors: **opacification of the gallbladder**, remnant gallstones, biliary and/or cystic duct tumor involvement. **Any** biliary stent — including side-by-side plastic stents — could theoretically precipitate it.
 - **Open question the document poses:** whether SEMS or side-by-side plastic stents should be placed in patients with **native gallbladders** at all.
@@ -136,7 +137,7 @@ The framing message is that ERCP has high AE and UHE rates relative to most othe
 
 ### ERCP in special populations
 
-- **Pediatric:** pooled PEP **4% (95% CI, 3–6)** — similar to adults. Plausible contributors to a higher expected rate: anatomically smaller ducts, lack of dedicated pediatric scopes and devices, and a smaller evidence base for NSAID safety in children leading to reduced use.
+- **Pediatric:** pooled PEP **4% (95% CI, 3–6)** — similar to adults. Plausible contributors to a higher expected rate: a smaller working space, lack of dedicated pediatric scopes and devices, and a smaller evidence base for NSAID safety in children leading to reduced use.
 - **Pregnancy:** **pregnancy is an independent risk factor for PEP — 12% vs 5%, P < .001** (matched study, >3,600 patients). Pooled combined maternal and fetal ERCP-related AEs **15.9% (95% CI, 13.2–19.1)**. ⚠ **Rectal NSAIDs have traditionally been avoided** in pregnancy because of potential ductus arteriosus constriction and premature closure; patient positioning may also differ because of the gravid uterus. **Despite these risks, endoscopists should not avoid ERCP in pregnant patients when there is an appropriate indication** — gallstone pancreatitis and cholangitis can themselves cause significant maternal and fetal morbidity and mortality.
 - **Surgically altered anatomy:** balloon-assisted ERCP (single- or double-balloon enteroscope) helps reach the papilla but is typically performed with forward-viewing scopes; **despite the difficulty of cannulating an often-reversed or distorted papilla, the overall AE profile is comparable to standard ERCP**. Other options are laparoscopic-assisted ERCP and endosonography-directed transgastric ERCP.
 

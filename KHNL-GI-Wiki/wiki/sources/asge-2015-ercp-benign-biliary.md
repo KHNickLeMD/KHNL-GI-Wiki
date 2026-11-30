@@ -3,9 +3,10 @@ title: "ASGE Guideline: The Role of ERCP in Benign Diseases of the Biliary Tract
 category: source
 tags: [ercp, biliary, choledocholithiasis, biliary-stricture, bile-leak, sphincter-of-oddi, cholangioscopy, stent, asge]
 created: 2026-06-28
-updated: 2026-10-22
+updated: 2026-11-30
 sources: []
 raw: "GI Guidelines/ASGE/ASGE 2015 ERCP in Benign Biliary Tract Diseases.pdf"
+verified: 2026-11-30
 ---
 
 ## Bibliographic Info
@@ -20,7 +21,7 @@ raw: "GI Guidelines/ASGE/ASGE 2015 ERCP in Benign Biliary Tract Diseases.pdf"
 
 American Society for Gastrointestinal Endoscopy (ASGE) Standards of Practice statement on [[ercp|endoscopic retrograde cholangiopancreatography (ERCP)]] for benign biliary disease. ERCP has evolved into an almost exclusively therapeutic procedure; cross-sectional imaging (ultrasound [US], computed tomography [CT], magnetic resonance cholangiopancreatography [MRCP], endoscopic ultrasound [EUS]) and intraoperative cholangiography select patients for therapeutic ERCP. Successful endoscopic cholangiography with relief of obstruction should be achievable in >90% of patients.
 
-Core indications covered: [[choledocholithiasis]] (stone extraction, mechanical/cholangioscopy-guided lithotripsy for difficult stones, endoscopic papillary large-balloon dilation [EPLBD]), benign [[biliary-stricture|biliary strictures]] (dilation + stenting; evolving role of fully covered self-expandable metal stents [SEMS]), postoperative bile leaks (ERCP is first-line), sphincter of Oddi dysfunction (SOD; treat type I, do not perform ERCP for type III — EPISOD trial), and congenital choledochocele/choledochal cyst. Post-ERCP pancreatitis (PEP) prophylaxis with rectal indomethacin ± pancreatic stent is recommended for high-risk patients including suspected SOD.
+Core indications covered: [[choledocholithiasis]] (stone extraction, mechanical/cholangioscopy-guided lithotripsy for difficult stones, endoscopic papillary large-balloon dilation [EPLBD]), benign [[biliary-stricture|biliary strictures]] (dilation + stenting; evolving role of fully covered self-expandable metal stents [SEMS]), postoperative bile leaks (ERCP is first-line), sphincter of Oddi dysfunction (SOD; treat type I, do not perform ERCP for type III — EPISOD trial), and congenital choledochocele/choledochal cyst. Post-ERCP pancreatitis (PEP) prophylaxis: pancreatic duct stenting and rectal indomethacin lower PEP risk and severity in high-risk populations; the graded recommendation (Rec 10) is limited to suspected SOD.
 
 ## Key Findings / Claims
 
@@ -42,7 +43,7 @@ Core indications covered: [[choledocholithiasis]] (stone extraction, mechanical/
 - Difficult stones: mechanical lithotripsy, peroral cholangioscopy with electrohydraulic or laser lithotripsy (clears 83%-100% of difficult extrahepatic stones); endoscopic papillary large-balloon (≥12 mm) dilation + sphincterotomy gives high clearance with low (2.3%) PEP rate.
 - Bile leaks: ERCP with biliary sphincterotomy and/or stenting is the preferred strategy.
 - Fully covered SEMS for refractory benign strictures: larger caliber and longer patency allow fewer procedures than serial multiple-plastic-stent exchanges; role still evolving (randomized controlled trials needed).
-- Surgically altered anatomy (Roux-en-Y, Billroth II): device-assisted (balloon) enteroscopy-ERCP or EUS-guided biliary access by experts when standard access fails.
+- Biliary-enteric anastomotic strictures (pancreaticoduodenectomy, liver transplant, liver resection, Roux-en-Y hepaticojejunostomy): device-assisted enteroscopy may be needed to reach the stricture. EUS-guided biliary access by highly experienced practitioners is a viable alternative after failed primary biliary cannulation.
 - EPISOD trial: sphincterotomy did not benefit type III SOD and carried significant adverse-event rates.
 
 ## Relevance to Wiki
@@ -50,4 +51,4 @@ Core indications covered: [[choledocholithiasis]] (stone extraction, mechanical/
 - Cross-links [[choledocholithiasis]], [[biliary-stricture]], [[cholangioscopy]], [[acute-pancreatitis]] (limit ERCP to cholangitis/obstruction).
 
 ## Contradictions / Open Questions
-- Concordant with newer ASGE biliary documents ([[asge-2019-choledocholithiasis]], [[asge-2023-post-ercp-pancreatitis]]); where those are more recent they govern PEP prophylaxis and choledocholithiasis pathways. This source contributes SOD typing, bile-leak, congenital-cyst, and FCSEMS detail.
+- Concordant with newer ASGE biliary documents ([[asge-2019-choledocholithiasis]], [[asge-2023-post-ercp-pancreatitis]]); where those are more recent they govern PEP prophylaxis and choledocholithiasis pathways. This source contributes SOD, bile-leak, congenital-cyst, and FCSEMS detail.

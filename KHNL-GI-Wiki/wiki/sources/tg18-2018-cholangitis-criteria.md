@@ -3,9 +3,10 @@ title: "Tokyo Guidelines 2018: Diagnostic Criteria and Severity Grading of Acute
 category: source
 tags: [cholangitis, biliary-infection, tokyo-guidelines, diagnostic-criteria, severity-grading, biliary-drainage, guideline]
 created: 2026-10-18
-updated: 2026-10-18
+updated: 2026-11-30
 sources: []
 raw: "GI Guidelines/Other/Tokyo Guidelines 2018 Cholangitis Diagnostic Criteria and Severity (Kiriyama).pdf"
+verified: 2026-11-30
 ---
 
 # Tokyo Guidelines 2018: Diagnostic Criteria and Severity Grading of Acute Cholangitis
@@ -88,7 +89,7 @@ Severity grading is justified by its therapeutic consequence rather than by prog
 
 ### Named recommendations and graded statements
 
-The article poses numbered clinical questions and answers each with a boxed statement. **Grades are reproduced exactly as printed.** The article labels statements either `Recommendation <n>, level <A–D>` or `Level <A–D>` alone; **it does not print a legend defining what "Recommendation 1" vs "Recommendation 2" or levels A–D mean**, and the recommendation numbers restart within each topic rather than running continuously. Question numbers 4, 6 and 7 do not appear in the article; the questions below are its own numbering, not the wiki's.
+The article poses numbered clinical questions and answers each with a boxed statement. **Grades are reproduced exactly as printed.** The article labels statements either `Recommendation <n>, level <A–D>` or `Level <A–D>` alone; **it does not print a legend defining what "Recommendation 1" vs "Recommendation 2" or levels A–D mean** (the labels may denote strength rather than sequence). Question numbers 4, 6 and 7 do not appear in the article; the questions below are its own numbering, not the wiki's.
 
 | Question | Type | Boxed statement | Grade as printed |
 |---|---|---|---|
@@ -136,7 +137,7 @@ The article poses numbered clinical questions and answers each with a boxed stat
 | **III** (n=1,521) | 5.4% (42/781) | 4.9% (36/740) | 0.727 | 4.9% (50/1,017) | 5.6% (28/504) | 0.622 |
 | **II** (n=2,019) | **1.7% (16/939)** | **3.4% (37/1,080)** | **<0.05** | **2.0% (25/1,272)** | **3.7% (28/747)** | **<0.05** |
 | **I** (n=2,523) | 1.3% (13/989) | 1.2% (18/1,534) | 0.853 | 1.1% (16/1,441) | 1.4% (15/1,082) | 0.586 |
-| **Total** (n=6,063) | 2.6% (72/2,709) | 2.7% (91/3,354) | 0.873 | 2.4% (91/3,730) | 3.0% (71/2,333) | 0.164 |
+| **Total** (n=6,063) | 2.6% (71/2,709) | 2.7% (91/3,354) | 0.873 | 2.4% (91/3,730) | 3.0% (71/2,333) | 0.164 |
 
 - **This table is the stated rationale for the grading system:** drainage changed 30-day mortality only in Grade II. Grade II patients have not yet progressed to organ dysfunction but are at risk of doing so, which is why identifying them is the grading criteria's most important job — the article says an indicator for biliary drainage is more meaningful in practice than a prognostic prediction.
 - **Why Grade III showed no drainage benefit is unresolved.** The study defined urgent drainage as within 24 h of admission, whereas two other studies used 12 h; prognosis in Grade III may improve with drainage at an even earlier stage, and further research is warranted. It has also been suggested that some patients needing early drainage were misclassified as Grade I, but that came from a small case series and the proportion is unknown.
@@ -160,7 +161,7 @@ The article poses numbered clinical questions and answers each with a boxed stat
 - **[[tg18-2018-cholangitis-flowchart]]** — companion article. Its *Contradictions / Open Questions* flagged the missing Tables 1 and 3 and the two uncertain thresholds; both are now resolved from this source.
 - **[[choledocholithiasis]]**, **[[ercp]]** — the grade that conditions drainage timing is defined here; Table 3 is the mortality dataset behind TG18's preference for drainage within 24 h in moderate cholangitis.
 - **[[jaundice]]**, **[[abnormal-liver-chemistries]]** — the B-domain thresholds (total bilirubin ≥2 mg/dL; ALP/GGT/AST/ALT >1.5 × upper limit of normal) are the cholestasis cut-points TG18 uses.
-- **[[acute-cholecystitis]]** — the TG07 false-positive data (38.8% of TG07-positive cases were actually cholecystitis) is the reason abdominal pain was dropped from the criteria.
+- **[[acute-cholecystitis]]** — the TG07 false-positive data (a high rate — 38.8% — of false positives for acute cholecystitis) is the reason abdominal pain was dropped from the criteria.
 
 ---
 
@@ -173,7 +174,7 @@ The article poses numbered clinical questions and answers each with a boxed stat
 - **The criteria are validated for sensitivity only.** Specificity of the TG13/TG18 diagnostic criteria has never been assessed, and the validation cohort was clinically diagnosed cases — so the false-positive rate in an undifferentiated population is unknown.
 - **Grade III carries no demonstrated drainage benefit in this dataset**, which sits awkwardly beside the flowchart's instruction to drain severe cholangitis as soon as the patient is stabilised. The article attributes this to the 24-h definition of "urgent" possibly being too late for Grade III, not to drainage being unnecessary.
 - **Severity grade does not track mortality in malignant obstruction.** No correlation between TG13 grade and 30-day mortality was observed in cholangitis caused by malignant tumours — consistent with [[jagtap-2026-urgent-vs-early-ercp-cholangitis]], where malignant obstruction rather than drainage timing dominated 30-day mortality.
-- **Question numbering in the article is discontinuous** (Q1–Q3, Q5, Q8–Q10 appear; Q4, Q6 and Q7 are not printed), and the recommendation numbers restart by topic. The article prints no legend for its `Recommendation 1/2` labels or its `level A–D` evidence grades.
+- **Question numbering in the article is discontinuous** (Q1–Q3, Q5, Q8–Q10 appear; Q4, Q6 and Q7 are not printed). The article prints no legend for its `Recommendation 1/2` labels or its `level A–D` evidence grades.
 
 ---
 

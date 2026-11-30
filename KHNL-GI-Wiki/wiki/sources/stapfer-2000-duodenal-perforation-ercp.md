@@ -3,9 +3,10 @@ title: "Management of Duodenal Perforation After Endoscopic Retrograde Cholangio
 category: source
 tags: [ercp, perforation, duodenal-perforation, stapfer-classification, adverse-events, sphincterotomy, surgery, classification]
 created: 2026-10-20
-updated: 2026-11-03
+updated: 2026-11-30
 sources: []
 raw: "GI Other Studies/Stapfer 2000 Duodenal Perforation After ERCP Sphincterotomy.pdf"
+verified: 2026-11-30
 ---
 
 ## Bibliographic Info
@@ -21,11 +22,11 @@ raw: "GI Other Studies/Stapfer 2000 Duodenal Perforation After ERCP Sphincteroto
 
 The derivation paper for the **Stapfer classification** of duodenal and periampullary perforation after endoscopic retrograde cholangiopancreatography (ERCP). A retrospective chart review of **1,413 ERCP procedures** performed at Los Angeles County/USC Medical Center between June 1993 and June 1998 identified **14 periduodenal perforations (1.0%)**. The authors' aim was explicitly to settle a management dispute: some groups advocated routine nonsurgical management, others mandatory surgical exploration, and those favouring a selective approach had **not elaborated distinct criteria** for choosing. The paper's contribution is the classification plus a list of surgical indications.
 
-The central observation is that **mechanism of injury correlates with radiologic findings, and the two considered together are the best guide to surgery.** That yields four types in descending order of severity, keyed to anatomic location and mechanism: type I (duodenal wall, scope-induced), type II (peri-Vaterian, sphincterotomy-induced), type III (distal bile duct, wire/basket-induced) and type IV (retroperitoneal air alone, which the authors argue is **not a true perforation** at all).
+The central observation is that **mechanism of injury correlates with radiologic findings, and the two considered together are the best guide to surgery.** That yields four types in descending order of severity, keyed to anatomic location and mechanism: type I (duodenal wall, scope-induced), type II (peri-Vaterian), type III (distal bile duct, wire/basket-induced) and type IV (retroperitoneal air alone, which the authors argue is **not a true perforation** at all).
 
 Equally important is what the paper found *useless* for triage. **Fever and leukocytosis alone were explicitly not considered justification for surgery**; leukocytosis was present in 9 of 10 patients tested regardless of outcome. **Abdominal examination was not helpful in the first few hours**, and because these injuries are often retroperitoneal, a benign examination does **not** exclude the need for surgery. Early peritonitis should dictate surgery; peritonitis appearing late was a marker of a poor outcome rather than a trigger. A further warning: **3 of 14 patients (21%) thought at ERCP to have a duodenal diverticulum were later found to have large perforations.**
 
-Outcomes drive the urgency. Eight patients were managed nonsurgically at the outset; **five succeeded** (median length of stay 17 days) and **three failed (38%)**, requiring salvage operations with a mean of 3.6 reoperations each, a **median length of stay of 111 days**, and one death. Six patients went to primary surgery (all within 4 hours) with one death and a median stay of 14 days. The authors note that in two of the three failures, antibiotics and nasogastric suction **"produced no significant improvement and possibly delayed definitive management."**
+Outcomes drive the urgency. Eight patients were managed nonsurgically at the outset; **five succeeded** (median length of stay 17 days) and **three failed (38%)**, requiring salvage operations with a mean of 3.6 reoperations each, a **median length of stay of 111 days**, and one death. Six patients went to primary surgery (all within 4 hours) with one death; the five survivors had a median stay of 14 days. The authors note that in two of the three failures, antibiotics and nasogastric suction **"produced no significant improvement and possibly delayed definitive management."**
 
 ⚠ **Evidence quality is low.** This is a retrospective, single-institution series of **14 patients** from the 1990s, predating modern endoscopic closure devices entirely — there is no over-the-scope clip, no endoscopic suturing and no covered stent anywhere in it. Its durable contribution is the **classification vocabulary**, which is still in use; its surgical thresholds should be read against current endoscopic-closure guidance.
 
@@ -36,9 +37,9 @@ Outcomes drive the urgency. Eight patients were managed nonsurgically at the out
 | Type | Location | Mechanism | Typical size / character | Authors' management |
 |---|---|---|---|---|
 | **I** | Lateral or **medial** duodenal wall | The **endoscope** | Large, **remote from the ampulla**; large persistent retroperitoneal or intraperitoneal contrast leak | **Immediate surgery in all** |
-| **II** | **Peri-Vaterian** (periampullary) | Sphincterotomy | Varied severity but usually **more discrete**; often seals spontaneously | Nonsurgical acceptable if minimal/sealed leak and no fluid collection; **43%** needed surgery |
+| **II** | **Peri-Vaterian** (periampullary) | Not stated | Varied severity but usually **more discrete**; often seals spontaneously | Nonsurgical acceptable if minimal/sealed leak and no fluid collection; **43%** needed surgery |
 | **III** | **Distal bile duct** | **Wire or basket** instrumentation near an obstructing entity (e.g. a stone) | Often **small** | Nonsurgical acceptable on the same conditions as type II |
-| **IV** | **Retroperitoneal air alone** | Probably **compressed air** used to maintain luminal patency | **Not a true perforation** | **No surgical intervention**; no additional treatment or workup if the abdominal examination is normal and no extravasation is seen at ERCP |
+| **IV** | **Retroperitoneal air alone** | Probably **compressed air** used to maintain luminal patency | **Not a true perforation** | **No surgical intervention**; *probably* no additional treatment or workup if the abdominal examination is normal and there is no evidence or suspicion of contrast extravasation at ERCP |
 
 - **Type I is the only type the authors send to surgery on the classification alone.** Types II–IV are triaged on the radiographic and clinical findings below.
 - **Types II and III tend to seal spontaneously** and therefore lend themselves to nonsurgical management — but surgical indications can still exist for them (fluid collections, retained stones or hardware).
@@ -88,7 +89,7 @@ Outcomes drive the urgency. Eight patients were managed nonsurgically at the out
 |---|---|---|---|
 | **Nonsurgical, successful** | 5 | 0 | **17 days** (range 7–38) |
 | **Nonsurgical, failed → salvage surgery** | 3 (**38%** of the 8) | 1 | **111 days** |
-| **Primary surgery** (all operated <4 h) | 6 | 1 | **14 days** |
+| **Primary surgery** (all operated <4 h) | 6 | 1 | **14 days** (5 survivors) |
 
 - **Failed nonsurgical management carried high rates of death, complications and reoperation** (mean **3.6** reoperations per patient) — the paper's main argument for aggressive early triage.
 - **None of the 6 primary-surgery patients required reoperation for duodenal leakage.** Two developed a retroperitoneal abscess (one needing open drainage).
