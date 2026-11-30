@@ -3,10 +3,10 @@ title: "Biliary Stricture"
 category: diagnostic-schema
 tags: [biliary-stricture, ercp, eus, cholangioscopy, obstructive-jaundice, cholangiocarcinoma, hepatobiliary]
 created: 2026-05-15
-updated: 2026-11-21
+updated: 2026-11-30
 quality_reviewed: 2026-11-21
-verified: 2026-11-21
-sources: [acg-2023-biliary-strictures, asge-2023-indeterminate-biliary-strictures, asge-2023-post-transplant-biliary-strictures, esge-2026-biliary-strictures]
+verified: 2026-11-30
+sources: [acg-2023-biliary-strictures, asge-2023-indeterminate-biliary-strictures, asge-2023-post-transplant-biliary-strictures, esge-2026-biliary-strictures, aasld-ast-2025-liver-transplant-graft-complications]
 ---
 
 ## Contents
@@ -178,7 +178,7 @@ Sensitivity for malignancy unless stated. ASGE figures are pooled within each of
 | Postcholecystectomy | ACG Rec 4 (fcSEMS); ACG notes no randomized trials here and that PS may be preferable given proximity to the hilum | **Differs:** MPS first; fcSEMS only if >2 cm distal to the main hepatic confluence or the patient cannot return for repeat ERCPs (conditional, very low) |
 | Chronic pancreatitis | ACG Rec 4 (fcSEMS) | Concordant: fcSEMS 6–12 months |
 | Post–liver transplant, anastomotic | ASGE 2023 Rec 2 (cSEMS) — see [[#Post–Liver Transplant Biliary Stricture]] | Differs: MPS or fcSEMS |
-| Post–liver transplant, nonanastomotic | No US recommendation | MPS with balloon dilation if needed, when endoscopically amenable (conditional, very low) |
+| Post–liver transplant, nonanastomotic | AASLD/AST 2025 Rec 22: initial management by endoscopic retrograde cholangiography and stenting if the locations are amenable (Strong, Level 4) ([[aasld-ast-2025-liver-transplant-graft-complications]]) | MPS with balloon dilation if needed, when endoscopically amenable (conditional, very low) |
 | PSC, high-grade stricture | Outside ACG 2023 scope → [[primary-sclerosing-cholangitis]] | Balloon dilation alone, no stent (conditional, low) |
 
 ### Malignant Extrahepatic Stricture
@@ -299,3 +299,4 @@ Sensitivity for malignancy unless stated. ASGE figures are pooled within each of
 2. [[asge-2023-indeterminate-biliary-strictures|ASGE Guideline on the Role of Endoscopy in the Diagnosis of Malignancy in Biliary Strictures of Undetermined Etiology (2023)]]
 3. [[asge-2023-post-transplant-biliary-strictures|ASGE Guideline on Management of Post–Liver Transplant Biliary Strictures: Summary and Recommendations (2023)]]
 4. [[esge-2026-biliary-strictures|Biliary Stricture Management: European Society of Gastrointestinal Endoscopy (ESGE) Guideline (2026)]]
+5. [[aasld-ast-2025-liver-transplant-graft-complications|AASLD/AST Practice Guideline on Adult Liver Transplantation: Graft-Related Complications (2025)]]
