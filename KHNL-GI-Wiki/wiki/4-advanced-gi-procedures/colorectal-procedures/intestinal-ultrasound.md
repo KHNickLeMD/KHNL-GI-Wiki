@@ -3,8 +3,8 @@ title: "Intestinal Ultrasound (IUS)"
 category: advanced-procedure
 tags: [intestinal-ultrasound, ibd, crohns, ulcerative-colitis, monitoring, treat-to-target, imaging]
 created: 2026-07-19
-updated: 2026-11-12
-sources: [aga-2024-intestinal-ultrasound, asge-2025-ibd-endoscopy-consensus]
+updated: 2026-11-30
+sources: [aga-2024-intestinal-ultrasound, asge-2025-ibd-endoscopy-consensus, ecco-esgar-2025-ibd-diagnostics-monitoring-part-1, aga-2023-biomarkers-cd]
 quality_reviewed: 2026-11-12
 ---
 
@@ -14,6 +14,7 @@ quality_reviewed: 2026-11-12
 - [[#Activity Metrics]]
 - [[#IUS vs Other Modalities]]
 - [[#Treat-to-Target Thresholds]]
+- [[#European Guidance Where US Sources Are Silent]]
 - [[#Special Populations]]
 - [[#Limitations]]
 - [[#See Also]]
@@ -85,6 +86,23 @@ By trained operators, IUS is comparable to **magnetic resonance enterography (MR
 - **UC:** BWT normalization seen as early as **2 weeks** after a treatment change.
 - Role of IUS in UC **in remission** is a research gap.
 
+## European Guidance Where US Sources Are Silent
+
+From the [[ecco-esgar-2025-ibd-diagnostics-monitoring-part-1|European Crohn's and Colitis Organisation (ECCO)–European Society of Gastrointestinal and Abdominal Radiology (ESGAR)–European Society of Pathology (ESP)–IBUS 2025 guideline, Part 1]]. Evidence level (EL) and agreement % are as printed. US sources govern wherever they speak.
+
+| Setting | ECCO 2025 statement | Grade |
+|---|---|---|
+| UC or CD after starting or optimizing treatment | Early response assessment **within 12 weeks**. In UC, ultrasonographic assessment is an alternative to endoscopic (Rec 8). In CD, cross-sectional imaging means IUS or MRE (Rec 12) | IUS: EL2 (Rec 8 92%; Rec 12 89%) |
+| UC in stable remission | Patient-reported outcomes, biomarkers, IUS or combinations to monitor for relapse, based on risk stratification (Rec 9). **Milan Ultrasound Criteria score > 6.2** is strongly predictive of relapse | EL3, 94% |
+| CD in clinical remission | Proactive monitoring with biomarkers **and** cross-sectional imaging (IUS or MRE) **every 6–12 months** (Rec 14) | EL3, 86% |
+| After elective treatment withdrawal | Monitor with patient-reported outcomes and objective markers, adding an **early 3-month time point** (Rec 16). An initial IUS at 3 months seems feasible, especially in CD | EL3, 100% |
+| After ileocaecal resection | Cross-sectional imaging (IUS or MRE) **with FC 3–6 months after surgery** could detect early recurrence. Endoscopy at 6–12 months is still recommended (Rec 18). BWT cutoff **3.4 mm**: sensitivity 100%, specificity 86% for Rutgeerts ≥ 2b | Imaging + FC: EL3, 90% |
+| [[pouchitis\|Pouchitis]] | Pouchoscopy with biopsies should be performed (Rec 27). Magnetic resonance imaging (MRI), transperineal ultrasound and computed tomography (CT) might be feasible alternatives, particularly for extramural pouch complications. Pouch-wall thickness **< 3 mm** is 88% sensitive for excluding pouchitis; **≥ 4 mm** is 87% specific for diagnosing it | EL2 / EL4, 97% |
+| Penetrating CD | ECCO recommends cross-sectional imaging (MRE, MRI, IUS or combinations) to detect penetrating disease and abscesses (Rec 21); US sources agree that IUS matches MRE and CTE for complications (above). **New caveat:** IUS detects **deep intra- and retroperitoneal abscesses** less well, so use MRI (or CT) for these (Rec 21 text) | Rec 21: EL1, 97% |
+| Toxic megacolon | Insufficient data to recommend IUS (Rec 23 text) | — |
+
+*US-silent items only. For postoperative FC after surgery, US guidance governs: in asymptomatic patients within 12 months of surgically induced remission who are at low risk or on prophylaxis, FC < 50 µg/g can be used to avoid routine endoscopy ([[aga-2023-biomarkers-cd|AGA 2023 CD]] Rec 10, conditional, moderate certainty), plus the BWT ≥ 3 mm + FC ≥ 50 µg/g rule above.*
+
 ## Special Populations
 
 - **Pregnancy** — preferred monitoring (no radiation/sedation); sensitivity 84%, specificity 98% vs clinical activity/FC; TI + colon visualized in up to 92% in 3rd trimester.
@@ -103,7 +121,7 @@ By trained operators, IUS is comparable to **magnetic resonance enterography (MR
 
 ## See Also
 
-[[inflammatory-bowel-disease]], [[crohns-disease]], [[ulcerative-colitis]], [[ibd-preventive-care]], [[treat-to-target-ibd]], [[colonoscopy]], [[upper-endoscopy]], [[capsule-endoscopy]], [[mri-mrcp]], [[endoscopy-sedation]], [[ibd-endoscopic-scoring]], [[obesity]], [[il-23-and-il-12-23-inhibitors]], [[jak-inhibitors]], [[anti-tnf-agents]], [[corticosteroids-ibd]]
+[[inflammatory-bowel-disease]], [[crohns-disease]], [[ulcerative-colitis]], [[ibd-preventive-care]], [[treat-to-target-ibd]], [[colonoscopy]], [[upper-endoscopy]], [[capsule-endoscopy]], [[mri-mrcp]], [[endoscopy-sedation]], [[ibd-endoscopic-scoring]], [[pouchitis]], [[obesity]], [[il-23-and-il-12-23-inhibitors]], [[jak-inhibitors]], [[anti-tnf-agents]], [[corticosteroids-ibd]]
 
 ---
 
@@ -111,3 +129,5 @@ By trained operators, IUS is comparable to **magnetic resonance enterography (MR
 
 1. [[aga-2024-intestinal-ultrasound|AGA Clinical Practice Update on the Role of Intestinal Ultrasound in Inflammatory Bowel Disease: Commentary]]
 2. [[asge-2025-ibd-endoscopy-consensus|Endoscopic diagnosis and management of adult inflammatory bowel disease: a consensus document from the American Society for Gastrointestinal Endoscopy IBD Endoscopy Consensus Panel (2025)]]
+3. [[ecco-esgar-2025-ibd-diagnostics-monitoring-part-1|ECCO-ESGAR-ESP-IBUS Guideline on Diagnostics and Monitoring of Patients with Inflammatory Bowel Disease: Part 1 — Initial Diagnosis, Monitoring of Known IBD, Detection of Complications (2025)]]
+4. [[aga-2023-biomarkers-cd|AGA Clinical Practice Guideline: Role of Biomarkers for the Management of Crohn's Disease (2023)]]

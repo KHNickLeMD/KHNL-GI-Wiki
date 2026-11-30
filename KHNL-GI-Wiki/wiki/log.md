@@ -6,6 +6,60 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-11-30] lint | Lint pass — 06:00, ingest by budget ($25)
+
+**Start state:** `git pull --rebase` up to date; working tree clean (no untracked files under `raw/`, nothing to commit from the inbox; raw PDFs are gitignored). No source page carries `ingest: partial`.
+
+**Daily source fetch:** nothing qualified, so nothing was downloaded. Every downloadable `needed-sources.md` row is 🔒 or 🌐. The two "file in `raw/`" rows are NCCN, which is on the EULA hold. The rest are figure-capture rows.
+
+**Backlog audit:** 19 non-lecture `raw/` files are named in no source page's `raw:` line: 7 co-published USMSTF twins (not backlog), NCCN ×3 (EULA skip), IANS 2024 (no text layer), 2 Aloysius DDW PNGs (already ingested as [[aloysius-2026-ercp-timing-septic-shock-cholangitis]]), and 6 non-US guideline/consensus files.
+
+**Pick 1:** `ECCO-ESGAR-ESP-IBUS 2025 IBD Diagnostics Monitoring Part 1 (Kucharzik).pdf` (~26,400 words; the smallest remaining backlog file; companion to Part 2, which was ingested earlier today). Licence line: "© The Author(s) 2025 … All rights reserved". No CC licence, so no figures are embedded.
+
+**`[[ecco-esgar-2025-ibd-diagnostics-monitoring-part-1]]` — new source (Kucharzik T, Taylor S, et al. *J Crohns Colitis* 2025;19(7):jjaf106; doi:10.1093/ecco-jcc/jjaf106).**
+- *Extract* (fresh agent; whole file, every sign page rendered): all **36** boxed recommendations, Recs 1–36 as printed. There is no Rec 37; Part 2 starts at 38. EL1–EL5 and agreement % are as printed, including Rec 15's separate CD 100% / UC 91% votes.
+  - Table 1 (micronutrients) recreated.
+  - Figure 2 redrawn as a role-class Mermaid flowchart; Figures 3–4 recreated as tables.
+  - New tables for the Rec 31 surveillance intervals, the FC-to-avoid-endoscopy strata, the postoperative FC cutoffs and stricture imaging accuracy.
+  - 14 internal inconsistencies surfaced (e.g. Rec 9 has no interval except in Figure 3; FC printed in "mg/g" on p. 4; duplicated 95% CI; HDWLE-vs-chromoendoscopy text vs Rec 32).
+- *Gate:*
+  - ABSENT 1: "3–4 months", which is on p. 10.
+  - OTHER 2: AGA 2026 inpatient >6 cm and ECCO's 4.5% misclassified, both confirmed in the raw files.
+  - NOMATCH 5: summary and comparison prose.
+  - SIGN 32: read rendered by the extractor and verifier. Rec 31 (≤ 50 years; 1 / 2–3 / 5-year intervals) was re-read on rendered p. 16 here.
+- *Verify* (fresh agent, ~260 claims; 36/36 recs, EL and % checked, Figures 2–4 and Table 1, every US comparison checked in its raw file): **1 management, 2 minor, all in the US-comparison prose.**
+  - Management: postoperative FC is not US-silent. [[aga-2023-biomarkers-cd|AGA 2023 CD]] Rec 10 uses FC < 50 µg/g, and Rec 11 calls for endoscopy in high-risk patients without prophylaxis. This conflicts with ECCO's > 100 / 150 / 267 µg/g. Confirmed in the raw file and fixed in Relevance and Contradictions.
+  - Minor: AGA 2021 chromoendoscopy is "should be considered" (BPA 6) vs ECCO's "should be used". Rec 3 is "consider" upper endoscopy. Both fixed.
+  - `verified: 2026-11-30`.
+- *Propagated* (US-silent items only, labelled European):
+  - [[intestinal-ultrasound]]: new section *European Guidance Where US Sources Are Silent*.
+    - 12-week response (Recs 8, 12).
+    - UC remission monitoring with Milan Ultrasound Criteria > 6.2 (Rec 9).
+    - CD remission checks every 6–12 months (Rec 14).
+    - 3-month check after withdrawal (Rec 16).
+    - Postoperative IUS/MRE + FC at 3–6 months and BWT 3.4 mm (Rec 18).
+    - Pouch-wall < 3 / ≥ 4 mm (Rec 27).
+    - Deep-abscess caveat (Rec 21) and no IUS for toxic megacolon (Rec 23 text).
+  - [[treat-to-target-ibd]]: new section *Monitoring Schedule*, with ECCO Figure 2 (role-class flowchart), Figure 3 (remission table) and Rec 13 deeper-healing statements.
+  - *Gate:* no ABSENT/OTHER flags on the new lines. The pre-existing ABSENT "1 month" is on a STRIDE-II line.
+  - *Changed-line check* (fresh agent; ECCO pp. 9, 11, 12, 15, AGA 2023 CD p. 9 and AGA 2024 IUS p. 3 rendered): treat-to-target fully supported, so `verified:` re-stamped to 2026-11-30. Intestinal-ultrasound had 2 minor findings, both fixed:
+    - The Rec 21 row now gives ECCO's EL1 recommendation for cross-sectional imaging (including IUS) and acknowledges AGA's IUS ≈ MRE/CTE statement before the deep-abscess caveat.
+    - The AGA 2023 Rec 10 note now carries its population and grade.
+  - [[intestinal-ultrasound]] has no `verified:` (unchanged).
+- **Not propagated this pass (budget):** [[crohns-disease]] (Recs 2–3, 11–16, 18, 20–21), [[perianal-fistulizing-crohns-disease]] (Rec 4 isolated-fistula work-up incl. FC > 150 µg/g; Rec 17 re-imaging within 6 months), [[inflammatory-bowel-disease]] (Rec 1 biopsy count; Recs 5–6), [[pouchitis]] (Rec 24), [[nutrition-in-ibd]] (Table 1). All are listed on the source page's *Relevance* section.
+  - **Not propagated (US governs):** surveillance start and intervals (Recs 28, 31), random biopsies (Rec 35), chromoendoscopy force (Rec 32), toxic-megacolon CT (Rec 23), FC cutoffs, treatment withdrawal, bone density, serology.
+- `index.md`:
+  - Source row added (Sources → Other, before Part 2).
+  - [[intestinal-ultrasound]] row 1 → 4 sources (count was stale).
+  - [[treat-to-target-ibd]] row 1 → 2 sources.
+- *Cards:* none written.
+  - The new facts on verified [[treat-to-target-ibd]] are European-only monitoring intervals with no US equivalent. Recent card reviews retire answers that rest on a non-US stance, so they are held back.
+  - [[intestinal-ultrasound]] is unverified.
+  - The existing card files for both pages test no line that changed. Their `page_updated` is now behind the page; the card pass will diff it.
+- `ingest: partial` removed.
+
+---
+
 ## [2026-11-30] update | Card pass — dedup, re-card 4 verified pages, card quality review
 
 **Scope:** manual card pass (budget $10). Not committed. `git pull --rebase` was not approved this session — worked on the local clone. No wiki pages edited; card files only (`/cards`).

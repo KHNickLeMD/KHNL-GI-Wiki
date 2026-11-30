@@ -3,10 +3,10 @@ title: "Treat-to-Target in IBD (STRIDE-II)"
 category: concept
 tags: [ibd, crohns, ulcerative-colitis, treat-to-target, stride, endoscopic-healing, calprotectin, crp, pediatric-ibd]
 created: 2026-09-09
-updated: 2026-11-28
+updated: 2026-11-30
 quality_reviewed: 2026-11-28
-verified: 2026-11-28
-sources: [ioibd-2021-stride-ii]
+verified: 2026-11-30
+sources: [ioibd-2021-stride-ii, ecco-esgar-2025-ibd-diagnostics-monitoring-part-1]
 ---
 
 Treat-to-target framework for [[crohns-disease|Crohn's disease (CD)]] and [[ulcerative-colitis|ulcerative colitis (UC)]] from the International Organization for the Study of Inflammatory Bowel Disease (IOIBD) Selecting Therapeutic Targets in Inflammatory Bowel Disease (STRIDE)-II consensus: treat to defined objective targets, re-assess at a defined time, and change treatment when the target is not reached. Written for **clinical practice, not the trial setting**; adapt to the individual patient and local resources.
@@ -19,6 +19,7 @@ Treat-to-target framework for [[crohns-disease|Crohn's disease (CD)]] and [[ulce
   - [[#Fecal Calprotectin — Which Cutoff]]
   - [[#Endoscopic Healing — How to Assess]]
 - [[#Not Formal Targets — Transmural and Histologic Healing]]
+- [[#Monitoring Schedule]]
 - [[#Time to Target by Drug]]
 - [[#What Changed from STRIDE-I]]
 - [[#How the Statements Were Rated]]
@@ -112,6 +113,45 @@ The **ultimate** target may be complete deep healing (clinical remission + compl
 
 ---
 
+## Monitoring Schedule
+
+STRIDE-II sets the targets but no monitoring calendar. The European [[ecco-esgar-2025-ibd-diagnostics-monitoring-part-1|European Crohn's and Colitis Organisation (ECCO)–ESGAR–ESP–IBUS 2025 guideline, Part 1]] gives one, built on clinical, biomarker, endoscopic and intestinal ultrasound (IUS) or MRE assessment. It is non-US guidance and fills a gap only. Evidence level (EL) and agreement % are as printed.
+
+```mermaid
+flowchart TD
+    A(["Baseline assessment"]) -- "UC" --> U["Early response assessment within 12 weeks:<br/>clinic (PRO) + biomarkers (CRP and/or FC)<br/>+ endoscopy + histology, or IUS"]
+    A -- "CD" --> C["Early response assessment within 12 weeks:<br/>clinic (PRO) + biomarkers (CRP and/or FC)<br/>+ cross-sectional imaging (MRE or IUS)"]
+    C --> E(["Endoscopic evaluation within 12 months"])
+    class A start
+    class U,C test
+    class E act
+```
+*Monitoring of active IBD after treatment initiation or optimization*
+*Source: redrawn from Figure 2 of the ECCO-ESGAR-ESP-IBUS 2025 Part 1 guideline (Recs 8, 11, 12)*
+*[[ecco-esgar-2025-ibd-diagnostics-monitoring-part-1|ECCO-ESGAR-ESP-IBUS 2025 Part 1]]*
+*IBD = inflammatory bowel disease · UC = ulcerative colitis · CD = Crohn's disease · PRO = patient-reported outcome · CRP = C-reactive protein · FC = fecal calprotectin · IUS = intestinal ultrasound · MRE = magnetic resonance enterography*
+
+- **Within 12 weeks** of starting or optimizing treatment: early response assessment, interpreted against the prior baseline. UC: Rec 8, EL1 (ultrasonographic EL2), 92%. CD: Rec 12, EL1 (imaging EL2), 89%; endoscopic response assessment **within 12 months** (EL1).
+- **In remission, every 6–12 months**, assess for subclinical inflammation:
+
+| | UC | CD |
+|---|---|---|
+| Tools | Clinic (PRO) **and** biomarkers (FC) **and/or** IUS | Clinic (PRO) **and** biomarkers (CRP and/or FC) **and** cross-sectional imaging (IUS or MRE) |
+| Endoscopy | Only if findings are discordant, when considering treatment withdrawal, and for dysplasia surveillance | Same as UC |
+| Recommendation | Rec 9 (EL3, 94%): monitor for relapse based on risk stratification. The box gives no interval; the 6–12 months comes from Figure 3 | Rec 14 (EL3, 86%): proactive monitoring every 6–12 months |
+
+*Monitoring of IBD in clinical remission*
+*Source: redrawn from Figure 3 of the ECCO-ESGAR-ESP-IBUS 2025 Part 1 guideline (Recs 9, 14)*
+*[[ecco-esgar-2025-ibd-diagnostics-monitoring-part-1|ECCO-ESGAR-ESP-IBUS 2025 Part 1]]*
+*UC = ulcerative colitis · CD = Crohn's disease · PRO = patient-reported outcome · CRP = C-reactive protein · FC = fecal calprotectin · IUS = intestinal ultrasound · MRE = magnetic resonance enterography*
+
+- **Deeper healing (ECCO Rec 13, 92%):**
+  - Transmural remission in CD, independent of endoscopic remission, is associated with better long-term outcomes (EL3).
+  - UC with histological activity despite endoscopic remission has a higher relapse risk (EL4).
+  - Treatment adjustment to reach these goals "might be considered" (EL5).
+
+---
+
 ## Time to Target by Drug
 
 Mean number of **weeks** required to achieve each goal after starting treatment, from the Delphi-like process and the systematic review — i.e. how many weeks to allow between starting a treatment and assessing each target.
@@ -199,3 +239,4 @@ Mean number of **weeks** required to achieve each goal after starting treatment,
 ## Sources
 
 1. [[ioibd-2021-stride-ii|STRIDE-II: An Update on the Selecting Therapeutic Targets in Inflammatory Bowel Disease (STRIDE) Initiative of the International Organization for the Study of IBD (IOIBD): Determining Therapeutic Goals for Treat-to-Target strategies in IBD]]
+2. [[ecco-esgar-2025-ibd-diagnostics-monitoring-part-1|ECCO-ESGAR-ESP-IBUS Guideline on Diagnostics and Monitoring of Patients with Inflammatory Bowel Disease: Part 1 — Initial Diagnosis, Monitoring of Known IBD, Detection of Complications (2025)]]
