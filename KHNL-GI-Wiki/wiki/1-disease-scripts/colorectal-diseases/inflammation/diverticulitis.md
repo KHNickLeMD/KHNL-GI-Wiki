@@ -3,10 +3,10 @@ title: "Colonic Diverticulitis"
 category: disease-script
 tags: [diverticulitis, diverticular-disease, colorectal, antibiotics, hinchey, scad, sudd]
 created: 2026-07-23
-updated: 2026-11-21
+updated: 2026-12-01
 quality_reviewed: 2026-11-21
 verified: 2026-11-21
-sources: [acg-2026-diverticulitis, aga-2021-colonic-diverticulitis, aga-2015-acute-diverticulitis, sis-2024-intra-abdominal-infection, idsa-2024-ciai-risk-imaging-microbiology]
+sources: [acg-2026-diverticulitis, aga-2021-colonic-diverticulitis, aga-2015-acute-diverticulitis, sis-2024-intra-abdominal-infection, idsa-2024-ciai-risk-imaging-microbiology, fiesole-2026-diverticular-disease]
 ---
 
 Inflammation in and around a colonic diverticulum. Lifetime risk ~3% (men) / 5% (women). **88%** present as acute *uncomplicated* disease. Two modern reversals define management: antibiotics are **selective, not routine** for low-risk uncomplicated disease, and the number of episodes no longer drives elective surgery ([[acg-2026-diverticulitis|American College of Gastroenterology (ACG) 2026]]).
@@ -83,7 +83,7 @@ Inflammation in and around a colonic diverticulum. Lifetime risk ~3% (men) / 5% 
 - **Smoldering / chronic diverticulitis** — inflammation persisting weeks to months; partial/complete improvement on antibiotics then relapse shortly after stopping (contrast with recurrent disease, which has inflammation-free intervals). 6% of new diagnoses at 6-month follow-up (ACG 2026; AGA 2021: ~5%). Confirm with cross-sectional imaging; some ultimately need segmental resection.
 - **[[segmental-colitis-associated-with-diverticulosis|segmental colitis associated with diverticulosis (SCAD)]]** — chronic inflammation of diverticula-bearing segments, sparing the rectum; histology can resemble [[ulcerative-colitis]] or [[crohns-disease]]; unclear whether distinct entity or [[inflammatory-bowel-disease|inflammatory bowel disease (IBD)]] manifestation.
 - **SUDD** (symptomatic uncomplicated diverticular disease) — controversial: [[abdominal-bloating-and-distention|bloating]], chronic/recurrent abdominal pain, or altered bowel habits (diarrhea or [[chronic-constipation|constipation]]) with diverticulosis, without systemic inflammation or overt diverticulitis.
-- **Diverticulosis** — mucosa and submucosa herniating through the muscularis propria at the points where the vasa recta penetrate the wall. **Among people with diverticulosis, only ~1%–4% develop diverticulitis over 7 years of follow-up.**
+- **Diverticulosis** — mucosa and submucosa herniating through the muscularis propria at the points where the vasa recta penetrate the wall. **Among people with diverticulosis, only ~1%–4% develop diverticulitis over 7 years of follow-up.** Diverticulosis itself needs **no medical treatment** ([[fiesole-2026-diverticular-disease|Fiesole 2026]], Statement 5.1.1; high, strong).
 
 ---
 
@@ -173,6 +173,7 @@ Recurrence is common and rises with each episode (10-yr risk: ≥22% after 1st, 
 - **Avoid regular nonsteroidal anti-inflammatory drugs (NSAIDs)** unless clinically indicated (Rec 6; *conditional, low*): incident hazard ratio (HR) 1.72 nonaspirin, 1.25 aspirin; do not stop NSAIDs with a compelling indication. AGA 2021 BPA 9: regular use = 2 or more times per week.
   - **Aspirin:** AGA 2015 suggests **against routinely advising aspirin avoidance** (*conditional*): any episode relative risk (RR) 1.25 (1.05–1.47), complicated disease RR 1.13 (0.61–2.10); the value of aspirin as secondary prevention in established coronary artery disease outweighs that risk; primary prevention needs an individualized decision. AGA 2021 BPA 9 likewise exempts aspirin for secondary cardiovascular prevention.
   - Nonaspirin NSAIDs — avoid if possible (AGA 2015, *conditional, very low*).
+  - **Immunotherapy, especially tocilizumab**, also increases the risk of diverticular disease complications ([[fiesole-2026-diverticular-disease|Fiesole consensus 2026]], Statement 5.3.1; high, strong). The same statement lists aspirin; for aspirin, AGA 2015 governs (above).
 - **Smoking cessation** (Rec 7; *conditional, very low*) — complicated-disease RR 2.54.
 - **Alcohol moderation** in heavy drinkers (Rec 8; *conditional, very low*).
 - **Weight loss** if [[obesity|overweight/obese]] (Rec 9; *conditional, low*) — in a cohort of women, body mass index (BMI) ≥30.0 vs <22.5 kg/m² → recurrence HR 1.66 (1.09–2.51); visceral adiposity may matter more; whether weight loss reduces recurrence is unknown.
@@ -222,3 +223,4 @@ Recurrence is common and rises with each episode (10-yr risk: ≥22% after 1st, 
 3. [[aga-2015-acute-diverticulitis|American Gastroenterological Association Institute Guideline on the Management of Acute Diverticulitis (2015)]]
 4. [[sis-2024-intra-abdominal-infection|The Surgical Infection Society Guidelines on the Management of Intra-Abdominal Infection: 2024 Update]]
 5. [[idsa-2024-ciai-risk-imaging-microbiology|IDSA 2024 Clinical Practice Guideline Update on Complicated Intra-abdominal Infections: Risk Assessment, Diagnostic Imaging, and Microbiological Evaluation]]
+6. [[fiesole-2026-diverticular-disease|Global Guidelines on Diverticular Disease of the Colon: the Fiesole Consensus Report (2026)]]

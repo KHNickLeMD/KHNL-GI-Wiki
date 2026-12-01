@@ -8,7 +8,9 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ## [2026-12-01] lint | Lint pass + ingest by budget (manual, $15)
 
-**Status:** in progress.
+**Status:** done. Two files finished:
+- BSG 2026 coeliac: was partial, now propagated.
+- Fiesole 2026 diverticular disease: extracted, verified and propagated.
 
 **Git hygiene:** `git pull --rebase` clean; no untracked files under `raw/`.
 
@@ -29,6 +31,66 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 - `index.md`: celiac row → 5 sources.
 - *Cards:* none. [[celiac-disease]] has no `verified:`.
 - `ingest: partial` removed.
+
+**Backlog audit:** matched every source page's `raw:` against `raw/` files.
+- **15 unmatched non-lecture files.**
+- **Not new:** 7 are duplicate journal copies of USMSTF documents already ingested under their ACG copies:
+  - AGA 2020 follow-up, endoscopic removal and malignant polyps
+  - AGA 2022 start/stop age
+  - ASGE 2016 post-CRC-resection surveillance
+  - ASGE 2017 FIT
+  - ASGE 2025 bowel prep
+- **Skipped (EULA):** 3 NCCN files.
+- **Not a PDF:** `raw/GI Guidelines/Other/IANS 2024 Anal Cancer Screening Consensus.pdf` is a 6 KB saved Cloudflare "Just a moment…" HTML page. It cannot be ingested; Nick needs to re-download it.
+- **Left to ingest:** 4 Nick-drop guidelines, all non-US:
+  - Fiesole 2026 diverticular disease
+  - IAP 2025 acute pancreatitis
+  - Maastricht VI H. pylori
+  - UEG-ESNM 2025 chronic nausea and vomiting
+
+**Pick 1: `Fiesole Consensus 2026 Diverticular Disease (Tursi).pdf`** (28 pp., ~29,700 words; smallest of the 4). Licence: "No commercial re-use", no Creative Commons licence → no images.
+- `[[fiesole-2026-diverticular-disease]]`, new source page; `index.md` row added (Sources → Other).
+- *Extract* (fresh agent, all 28 pages read as rendered images):
+  - 46 statements, 1.1–6.7.1: strong 35, conditional 9, weak 2
+  - one Mermaid flowchart built from Statements 4.2.1/4.3.1
+  - four tables built from the evidence summaries
+- *Gate:* 3 ABSENT, all resolved:
+  - "22.0%": the text prints "22%"; the page now says 22%.
+  - "13,905": printed "13 905".
+  - "1653": the page-offset arithmetic.
+  - 8 NOMATCH: summary and US-comparison prose, sent to the verifier. 17 SIGN lines: rendered by the verifier.
+- *Verify* (fresh agent; Fiesole pp. 1–22 read as rendered images; US claims checked in the raw ACG 2026, AGA 2021, AGA 2015, ACG 2023 LGIB and IDSA 2024 PDFs): **~300 claims, 0 management, 6 minor**, all in summary and US-comparison prose. All 6 fixed:
+  - Drug-risk gap narrowed to immunotherapy/tocilizumab: AGA 2021 already names corticosteroids and opiates.
+  - US antibiotic stance in immunosuppressed patients: same force, not weaker.
+  - ACG 2026 CT "essential" re-attributed to the Abstract (Table 4 says "useful").
+  - Occult malignancy 6.1–11% re-scoped to complicated AD.
+  - Ileostomy readmissions attributed to the interval before closure.
+  - Colonoscopy-summary quote restored to its context.
+  - `verified: 2026-12-01`.
+- *Propagated* (from the verified page only; non-US, so gaps only):
+  - [[segmental-colitis-associated-with-diverticulosis]] (unverified page):
+    - histological definition (3.5.1 B) and presentation
+    - new *Classification / Typing* section with the endoscopic types A–D table
+    - ileocolonoscopy with rectum, right colon and terminal ileum biopsies (4.6.1)
+    - misdiagnosis rates
+    - "standard therapy, usually no immunosuppression" (no regimen printed)
+    - also removed a maintainer note from its `index.md` row
+  - [[diverticulitis]] (verified page): two lines.
+    - Diverticulosis needs no medical treatment (5.1.1).
+    - Immunotherapy, especially tocilizumab, raises the complication risk (5.3.1); aspirin is left to AGA 2015.
+  - **Not propagated:**
+    - SUDD diagnosis and treatment, complicated-AD surgical detail, genetic biomarkers, and fecal calprotectin/DICA (DICA criteria are not printed). These are left on the source page as candidates.
+    - Everything US guidance governs: imaging, antibiotics, colonoscopy, elective surgery, prevention drugs, bleeding.
+- *Gate:* topic pages show 0 ABSENT/OTHER/NOMATCH.
+- *Changed-line verify* (fresh agent; pp. 10, 13 and 15 rendered): **12/12 supported.** One wording nuance applied: basal plasmacytosis is "in some cases". [[diverticulitis]] keeps its `verified:`.
+- `ingest: partial` removed.
+- `index.md`: SCAD row → 5 sources; diverticulitis row → 6 sources.
+- *Cards:* none.
+  - [[segmental-colitis-associated-with-diverticulosis]] is unverified.
+  - The [[diverticulitis]] additions rest on a non-US consensus, so they are held back. The page's `page_updated` is now behind; the card pass will diff it.
+- **Budget:** ~$5 was left after this file, not enough for another verified ingest (the other three are 37–50k words). Next pass: UEG-ESNM 2025 nausea and vomiting (~36.6k words), then Maastricht VI, then IAP 2025.
+- **Paused (backlog mode):** stalest-page review, stub expansion, coverage gaps.
+- **Quality review:** not run in this manual pass (budget went to ingest).
 
 ---
 
