@@ -3,7 +3,9 @@ title: "Ambulatory Reflux Monitoring"
 category: concept
 tags: [gerd, ph-monitoring, impedance, diagnosis, lyon-consensus]
 created: 2026-05-15
-updated: 2026-11-05
+updated: 2026-12-01
+quality_reviewed: 2026-12-01
+verified: 2026-12-01
 sources: [lyon-2024-gerd-diagnosis, acg-2020-esophageal-physiologic-testing]
 ---
 
@@ -75,7 +77,7 @@ The Lyon 2.0 framework has two foundational principles:
 
 *Lyon 2.0 uses LA grades A–D without reproducing their criteria (see [[reflux-testing]]).*
 
-**Key update:** LA grade B is now conclusive. Its acid exposure time (AET) on wireless pH monitoring is 8.23% (vs. 9.95% for grade C), and on pH-impedance is 6.0% (vs. 8.7% for grade C). [[proton-pump-inhibitors|Proton pump inhibitor (PPI)]] response rate is 74% for grade B vs. 70% for grade C — comparable to higher grades.
+**Key update:** LA grade B is now conclusive. Its acid exposure time (AET) on wireless pH monitoring is 8.23% (vs. 9.95% for grade C), and on pH-impedance is 6.0% (vs. 8.7% for grade C). [[proton-pump-inhibitors|Proton pump inhibitor (PPI)]] response is similar for grade B and grade C (74% vs. 70%).
 
 LA grade A is **borderline** — found in 5–7.5% of healthy subjects; insufficient alone for conclusive diagnosis.
 
@@ -113,7 +115,7 @@ Any monitoring study where AET falls between 4.0% and 6.0% — and does not meet
 ### Normal Study Definition
 
 - **AET <4.0% on all days of wireless pH monitoring + negative reflux-symptom association** = GERD excluded
-- **AET <4.0% on all days + positive reflux-symptom association** = meets criteria for **[[reflux-hypersensitivity|reflux hypersensitivity]]** (not GERD; treat with neuromodulators complementing or replacing antisecretory therapy)
+- **AET <4.0% on all days + positive reflux-symptom association** = meets criteria for **[[reflux-hypersensitivity|reflux hypersensitivity]]** (not GERD; neuromodulators may complement antisecretory therapy)
 
 ---
 
@@ -162,7 +164,7 @@ Used to assess whether symptoms are temporally linked to reflux episodes within 
 
 - Positive SAP/SI with normal AET (<4.0%) = **reflux hypersensitivity**
 - Positive SAP/SI with borderline AET (4.0–6.0%) = shifts interpretation toward GERD or hypersensitivity requiring treatment
-- Used in the on-therapy setting: positive symptom association (AET ≥4.2% and/or positive SAP) defined refractory GERD in one randomised controlled trial (RCT) where 67% of 27 patients randomised to [[antireflux-surgery|antireflux surgery]] improved
+- Used in the on-therapy setting: positive symptom association (AET threshold 4.2% and/or positive SAP) defined refractory GERD in one study of 366 patients with persistent heartburn despite twice-daily PPI, where 67% of 27 patients randomised to [[antireflux-surgery|antireflux surgery]] improved
 
 ### Catheter-Based Mucosal Impedance (CAT — endoscopic device)
 
@@ -179,7 +181,7 @@ The original endoscopic mucosal impedance devices (catheter through biopsy chann
 | Off therapy | [[hiatal-hernia\|Hiatus hernia]] | **Supportive adjunctive** evidence |
 | On optimised PPI therapy | LA B, C, D; recurrent peptic stricture | **Refractory GERD** |
 
-**Endoscopy timing:** In unproven GERD, [[upper-endoscopy|endoscopy]] should be performed **2–4 weeks after PPI discontinuation** to maximise diagnostic yield. Mucosal healing occurs in ~80% after 8 weeks of PPI, obscuring the true oesophagitis grade. Even within 2 weeks, oesophagitis can recur significantly (10/12 patients with healed grade C oesophagitis had recurrence within 1 week in one prospective study).
+**Endoscopy timing:** In unproven GERD, [[upper-endoscopy|endoscopy]] should be performed **2–4 weeks after PPI discontinuation** to maximise diagnostic yield. Mucosal healing occurs in ~80% after 8 weeks of PPI, obscuring the true oesophagitis grade. Even within 2 weeks, oesophagitis can recur significantly (after healed grade C oesophagitis, recurrence occurred after just 1 week in 10 patients, and 5 had recurrent grade C after 2 weeks).
 
 ---
 
@@ -197,7 +199,7 @@ The original endoscopic mucosal impedance devices (catheter through biopsy chann
 
 | Modality | Indication | Notes |
 |---|---|---|
-| **pH-Impedance monitoring (24h, catheter-based, on therapy)** | **Only modality** for identifying refractory reflux burden on therapy | On-therapy AET typically very low (median 1.2% on once-daily PPI; 0.3% on twice-daily PPI in healthy volunteers); acidic episodes become weakly acidic/non-acidic but detectable by impedance; MNBI may have diagnostic value |
+| **pH-Impedance monitoring (24h, catheter-based, on therapy)** | **Only modality** for identifying refractory reflux burden on therapy | On-therapy AET typically very low (median 1.2% on once-daily PPI, 0.3% on twice-daily PPI in 131 patients with typical and atypical reflux symptoms; similarly low in healthy volunteers on twice-daily PPI); acidic episodes become weakly acidic/non-acidic but detectable by impedance; MNBI may have diagnostic value |
 
 **Refractory GERD threshold on therapy:** AET >4% AND >80 reflux episodes/day on optimised antisecretory regimen = actionable refractory GERD. In one study, 85% of patients meeting this threshold who underwent antireflux surgery (ARS) or magnetic sphincter augmentation (MSA) improved symptomatically.
 
@@ -217,17 +219,25 @@ The original endoscopic mucosal impedance devices (catheter through biopsy chann
 
 ```mermaid
 flowchart TD
-    A["Symptomatic patient,<br/>GERD suspected"] --> B{"Prior conclusive<br/>GERD evidence?"}
-    B -->|"No — UNPROVEN GERD"| C["Endoscopy off PPI ≥2-4 weeks"]
-    C -->|"LA B/C/D, Barrett's,<br/>peptic stricture"| D["CONCLUSIVE GERD"]
-    C -->|"LA A or normal"| E["Ambulatory monitoring OFF therapy<br/>wireless pH (preferred, 96 h)<br/>or pH-impedance"]
-    E -->|"AET >6% (≥2 days wireless, or catheter)"| D
-    E -->|"AET <4% all days + negative SAP/SI"| F["GERD excluded"]
-    E -->|"AET <4% all days + positive SAP/SI"| G["Reflux hypersensitivity"]
-    E -->|"AET 4-6%"| H["Inconclusive — check reflux<br/>episode count and MNBI"]
-    B -->|"Yes — PROVEN GERD,<br/>symptoms persist on therapy"| I["pH-impedance ON optimised therapy"]
-    I -->|"AET >4% AND >80 episodes/day"| J["Refractory GERD<br/>escalate: max PPI → ARS / MSA evaluation"]
+    A(["Troublesome symptoms,<br/>GERD suspected"]) --> B["Prior conclusive<br/>GERD evidence?"]
+    B -- "No: unproven GERD" --> C["Endoscopy 2–4 weeks<br/>after stopping PPI"]
+    C -- "LA grade B, C or D, biopsy-proven Barrett's,<br/>or peptic stricture" --> D(["Conclusive GERD:<br/>supports treatment"])
+    C -- "Not conclusive" --> E["Monitoring off therapy:<br/>wireless pH preferred (96 h),<br/>or pH-impedance"]
+    E -- "AET >6.0% for ≥2 days (wireless),<br/>or total AET >6% (pH-impedance)" --> D
+    E -- "AET <4.0% on all days,<br/>negative reflux–symptom association" --> F(["GERD excluded"])
+    E -- "AET <4.0% on all days,<br/>positive reflux–symptom association" --> G(["Reflux hypersensitivity"])
+    E -- "Meets none of these" --> H["Inconclusive: use adjuncts<br/>(reflux episodes, baseline impedance)"]
+    B -- "Yes: proven GERD,<br/>symptoms persist on optimal therapy" --> I["pH-impedance<br/>on PPI"]
+    I -- "AET >4% and >80 reflux episodes" --> J(["Actionable refractory GERD"])
+    class A start
+    class B,C,E,H,I test
+    class D,J act
+    class F,G stop
 ```
+*Choosing and reading reflux monitoring by prior GERD evidence*
+*Source: built from the Lyon Consensus 2.0 Table 2 statements (arrow labels quote their thresholds)*
+*[[lyon-2024-gerd-diagnosis|Lyon Consensus 2.0 (2024): Diagnosis of GERD]]*
+*GERD = gastro-oesophageal reflux disease · PPI = proton pump inhibitor · LA = Los Angeles · AET = acid exposure time*
 
 ---
 

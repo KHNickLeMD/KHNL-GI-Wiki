@@ -40,9 +40,16 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
   - Copies fixed: [[acg-2025-eoe]] "Endoscopic goal: EREFS ≤2" → proposed threshold. Card file: ee0109 table (PPI dosing, diet step-up), ee010a (start diet, 69% line removed), ee010f (infant symptoms).
   - Still ~2,750 words, mostly decision tables.
 
+- [[ambulatory-reflux-monitoring]] — reviewed and verified.
+  - Fixed: the recurrence study now states the source's 10 and 5 patients (an unsupported "10/12" denominator removed). The on-therapy AET 4.2% study is described as the source gives it (366 patients, 67% of 27 improved after surgery); "≥" and "RCT" removed.
+  - Old flowchart converted to role-class style with a 4-line caption, built from the Lyon 2.0 Table 2 statements. The refractory-GERD node no longer adds an unsourced escalation path; the wireless and impedance AET thresholds are separated.
+  - *Gate:* 2 NOMATCH, both paraphrases.
+  - *Verify* (fresh agent, ~80 claims): 0 management, 3 minor findings, all fixed. Neuromodulators "complement" (not "replace") antisecretory therapy; on-PPI AET medians come from 131 symptomatic patients, not healthy volunteers; LA B vs C PPI response no longer extended to "higher grades".
+  - No copies elsewhere in `wiki/` or the card file.
+
 **Index:** `hcc-surveillance` row source count 9 → 10; GOO and SUSTENT rows corrected (above).
 
-**Status:** done. 3 pages quality-reviewed and verified; stopped by budget. The next queue pages without NCCN sources are portal-hypertension (2 unverified source pages first) and hereditary-hemorrhagic-telangiectasia.
+**Status:** done. 4 pages quality-reviewed and verified; stopped by budget. The next queue pages without NCCN sources are portal-hypertension (2 unverified source pages first) and hereditary-hemorrhagic-telangiectasia.
 
 ---
 
