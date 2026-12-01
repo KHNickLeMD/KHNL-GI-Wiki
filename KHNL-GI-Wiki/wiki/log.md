@@ -46,10 +46,18 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
   - *Gate:* 2 NOMATCH, both paraphrases.
   - *Verify* (fresh agent, ~80 claims): 0 management, 3 minor findings, all fixed. Neuromodulators "complement" (not "replace") antisecretory therapy; on-PPI AET medians come from 131 symptomatic patients, not healthy volunteers; LA B vs C PPI response no longer extended to "higher grades".
   - No copies elsewhere in `wiki/` or the card file.
+- [[fecal-incontinence]] — reviewed and verified.
+  - The review found structure and visuals already compliant: role-class flowchart with caption, CC BY-NC-ND figure, 2 callouts.
+  - *Verify* (fresh agent, ~105 claims against the raw PDFs): 1 management and 3 minor findings, all fixed:
+    - removed an unsourced CBC/thyroid lab bullet
+    - removed an unsourced "predictors of worse outcome" list
+    - loperamide "most evidence" → "start here (AGA 2017)"
+    - sphincteroplasty "delayed repair is less durable" → ACG's "recognized shortly after injury"
+  - No copies elsewhere in `wiki/`. Page ~2,650 words.
 
 **Index:** `hcc-surveillance` row source count 9 → 10; GOO and SUSTENT rows corrected (above).
 
-**Status:** done. 4 pages quality-reviewed and verified; stopped by budget. The next queue pages without NCCN sources are portal-hypertension (2 unverified source pages first) and hereditary-hemorrhagic-telangiectasia.
+**Status:** done. 5 pages quality-reviewed and verified; stopped by budget. The next queue pages without NCCN sources are portal-hypertension (2 unverified source pages first) and hereditary-hemorrhagic-telangiectasia.
 
 ---
 

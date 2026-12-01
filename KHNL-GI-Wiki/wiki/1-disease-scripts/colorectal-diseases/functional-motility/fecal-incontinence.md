@@ -3,7 +3,9 @@ title: "Fecal Incontinence"
 category: disease-script
 tags: [fecal-incontinence, anorectal, biofeedback, sacral-nerve-stimulation, pelvic-floor, colorectal]
 created: 2026-05-16
-updated: 2026-11-14
+updated: 2026-12-01
+quality_reviewed: 2026-12-01
+verified: 2026-12-01
 sources: [acg-2021-anorectal-disorders, asge-2010-anorectal-disorders, rome-v-2026-dgbi, aga-2017-surgical-device-fecal-incontinence, rome-v-2026-anorectal-disorders]
 ---
 
@@ -63,7 +65,6 @@ sources: [acg-2021-anorectal-disorders, asge-2010-anorectal-disorders, rome-v-20
 Severity is determined by **type** (solid, liquid and/or gas), **quantity**, **frequency**, and **awareness of the urge** before the episode ([[rome-v-2026-anorectal-disorders]]). With QoL impact, response to conservative management, patient age, probable etiology and test availability, these determine which diagnostic tests are done and when to escalate ([[acg-2021-anorectal-disorders]]).
 
 - **Staining** = leakage of small amounts of stool (1–2 tablespoons). **Soiling** = more extensive leakage, specified further as underwear, outer clothing, or furnishings/bedding ([[rome-v-2026-anorectal-disorders]]).
-- Predictors of worse outcome: older age, diarrhea-predominant habits, rectal urgency, severe FI, multiple comorbidities.
 
 > The guidelines name the FI severity instruments (Cleveland Clinic/Wexner score, Fecal Incontinence Severity Index) without printing their items or point values; score from the original instruments.
 
@@ -106,7 +107,6 @@ Phenotype points to the mechanism to test and treat ([[rome-v-2026-anorectal-dis
 
 - **[[bristol-stool-form-scale|Bristol Stool Form Scale]] + 4-week stool diary** — characterizes stool consistency and frequency (soft/liquid stools worsen FI) and documents the Rome V frequency criterion
 - **DRE** — resting and squeeze tone, masses, fecal impaction, pelvic floor motion during simulated defecation
-- **Laboratory** — complete blood count (CBC); thyroid function if diarrhea-prominent or systemic features
 - **Structural endoscopic evaluation** — flexible sigmoidoscopy or [[colonoscopy]] as indicated by age, family history and prior endoscopy, to exclude mucosal disease (IBD, [[colorectal-cancer|neoplasia]], radiation proctopathy) *(American Society for Gastrointestinal Endoscopy (ASGE) 2010)* [[asge-2010-anorectal-disorders]]
 
 ### Anorectal Physiology
@@ -185,7 +185,7 @@ flowchart TD
 
 | Drug | Dose | Notes |
 |---|---|---|
-| [[loperamide\|Loperamide]] | **2 mg tablets — 1 tablet 30 min before breakfast, titrate up to 16 mg/d** ([[aga-2017-surgical-device-fecal-incontinence]]) | First-line, most evidence; reduces stool frequency and urgency, and increases IAS tone |
+| [[loperamide\|Loperamide]] | **2 mg tablets — 1 tablet 30 min before breakfast, titrate up to 16 mg/d** ([[aga-2017-surgical-device-fecal-incontinence]]) | Start here (AGA 2017); reduces stool frequency and urgency, and increases IAS tone |
 | Diphenoxylate-atropine | — | Alternative antidiarrheal; use only without fecal impaction |
 | Cholestyramine or colesevelam | — | For diarrhea with FI, incl. [[bile-acid-diarrhea\|bile acid malabsorption]] (post-cholecystectomy, ileal disease) |
 | Amitriptyline | — | May improve FI via anticholinergic effect |
@@ -238,7 +238,7 @@ Neither guideline gives a dose for the agents marked —.
 
 | Procedure | Indication | Outcome |
 |---|---|---|
-| Overlapping anterior sphincteroplasty | Documented acute EAS injury (e.g. post-obstetric tear); best shortly after the injury is recognized — delayed repair is less durable | **60%–85% improved short-term, failure ~50% at 40–60 months** |
+| Overlapping anterior sphincteroplasty | Documented acute EAS injury (e.g. post-obstetric tear); recommended when the injury is recognized shortly after vaginal delivery or other injury | **60%–85% improved short-term, failure ~50% at 40–60 months** |
 | Magnetic anal sphincter | Last-line (Best Practice Advice 11), after barrier devices, bulking, SNS, sphincteroplasty and colostomy | 57% achieved ≥50% reduction at 36 mo; **20% explanted**; **40% moderate or severe complications**; FDA humanitarian device exemption only |
 | Artificial bowel sphincter | Only after barrier devices, SNS, bulking, sphincteroplasty and colostomy fail or are unsuitable (Best Practice Advice 8) | Full continence seldom achieved; 14% device-related infection, **32% explantation** |
 | Dynamic graciloplasty | Last-line in AGA 2017; **ACG 2021 does not use it** | ≥50% reduction in 62% at 12 mo, 56% at 2 y; infection 28%, stimulator malfunction 15%, leg pain 13% |
