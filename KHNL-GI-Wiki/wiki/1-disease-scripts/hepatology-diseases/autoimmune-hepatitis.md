@@ -3,8 +3,8 @@ title: "Autoimmune Hepatitis"
 category: disease-script
 tags: [aih, autoimmune, hepatitis, liver, hpb, igg, immunosuppression, pregnancy, azathioprine, budesonide, mycophenolate-mofetil, mmf, tacrolimus, overlap-syndrome, pbc, psc, cirrhosis, liver-transplant]
 created: 2026-05-16
-updated: 2026-11-26
-sources: [acg-2017-liver-chemistries, acg-2016-liver-disease-pregnancy, easl-2025-autoimmune-hepatitis, aasld-2020-autoimmune-hepatitis, aasld-2018-pbc, de-martin-2021-surfasa-acute-severe-aih, hennes-2008-simplified-aih-criteria, alvarez-1999-iaihg-revised-criteria, gerussi-2026-pbc-aih-delphi, ecco-2024-eim-ibd]
+updated: 2026-12-01
+sources: [acg-2017-liver-chemistries, acg-2016-liver-disease-pregnancy, easl-2025-autoimmune-hepatitis, aasld-2020-autoimmune-hepatitis, aasld-2018-pbc, de-martin-2021-surfasa-acute-severe-aih, hennes-2008-simplified-aih-criteria, alvarez-1999-iaihg-revised-criteria, gerussi-2026-pbc-aih-delphi, ecco-2024-eim-ibd, aasld-ast-2025-liver-transplant-graft-complications]
 ---
 
 *Where [[easl-2025-autoimmune-hepatitis|EASL 2025]] and [[aasld-2020-autoimmune-hepatitis|AASLD 2020]] differ, this page follows the newer EASL document and flags the difference inline.*
@@ -580,7 +580,8 @@ Requires **2 of the 3 PBC criteria**, plus — on a background of **interface he
 
 **Outcomes after LT for AIH** ([[easl-2025-autoimmune-hepatitis]]): recipient survival **79% / 71% / 60%** and graft survival **73% / 63% / 60%** at 5 / 10 / 15 years; fatal infection and rejection are more frequent than after LT for other indications, and recurrence is a major cause of graft failure. AIH recipients also have more acute and chronic rejection (late acute rejection 9%; chronic rejection 14–17% vs 2% in alcohol-associated cirrhosis) [[aasld-2020-autoimmune-hepatitis]]
 
-**Preventing recurrence:** **low-dose predniso(lo)ne plus a [[calcineurin-inhibitors|calcineurin inhibitor]] (mainly [[tacrolimus|tacrolimus]]) can be used as maintenance immunosuppression** (*LoE 4, weak*) — low immunosuppression levels and stopping corticosteroids after LT both raise recurrence, so weigh the recurrence benefit against long-term corticosteroid harm. Low-dose MMF on a tacrolimus backbone is a proposed alternative but is not validated. Gradual glucocorticoid withdrawal per centre protocol is the AASLD position (*Conditional, Very Low*). [[easl-2025-autoimmune-hepatitis]] [[aasld-2020-autoimmune-hepatitis]]
+**Preventing recurrence:** adult LT recipients **should not be maintained on long-term corticosteroids to prevent recurrent AIH** ([[aasld-ast-2025-liver-transplant-graft-complications]] Rec 67; *Strong, Level 3*) — superseding the 2012 AASLD advice to keep long-term low-dose corticosteroids. Gradual glucocorticoid withdrawal per centre protocol is the AASLD 2020 position (*Conditional, Very Low*) [[aasld-2020-autoimmune-hepatitis]].
+- ⚠ **Conflict (non-US):** [[easl-2025-autoimmune-hepatitis|EASL 2025]] says **low-dose predniso(lo)ne plus a [[calcineurin-inhibitors|calcineurin inhibitor]] (mainly [[tacrolimus|tacrolimus]]) can be used as maintenance immunosuppression** (*LoE 4, weak*), because low immunosuppression levels and stopping corticosteroids after LT both raise recurrence; low-dose MMF on a tacrolimus backbone is a proposed, unvalidated alternative. The US position above governs this page.
 
 **Recurrent AIH:** [[easl-2025-autoimmune-hepatitis]]
 
@@ -631,3 +632,4 @@ See [[liver-transplantation]] for broader post-LT context.
 8. [[alvarez-1999-iaihg-revised-criteria|International Autoimmune Hepatitis Group Report: Review of Criteria for Diagnosis of Autoimmune Hepatitis (1999)]]
 9. [[gerussi-2026-pbc-aih-delphi|Definition, Diagnosis, and Treatment of Primary Biliary Cholangitis–Autoimmune Hepatitis (PBC–AIH) Variant: An International Expert Delphi Consensus (2026)]]
 10. [[ecco-2024-eim-ibd|ECCO Guidelines on Extraintestinal Manifestations in Inflammatory Bowel Disease (2024)]]
+11. [[aasld-ast-2025-liver-transplant-graft-complications|AASLD/AST 2025: Practice Guideline on Adult Liver Transplantation — Diagnosis and Management of Graft-Related Complications]]

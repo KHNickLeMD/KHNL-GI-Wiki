@@ -6,6 +6,36 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-01] update | Card pass — dedup, new cards, card quality review
+
+**Dedup:**
+
+- 1 candidate pair: `esophageal-adenocarcinoma [ea1001]` merged into `endoscopic-eradication-therapy [ee7001]` (`{also:}` added); verdict marked, deck rebuilt.
+
+**New cards (verified pages only):**
+
+- [[nausea-and-vomiting]]: +2 notes (low-grade small-bowel obstruction imaging, drug-induced step); `page_updated` 2026-12-01.
+- [[hereditary-hemorrhagic-telangiectasia]]: +1 note (HHT oral iron dose / inadequate response); corrected bbe001 grade, bbe003 conflict line (US ACG governs), bbe004 front (mesenteric ischemia), bbe00e (PVR <3 Wood units), bbe014 length, re-anchored bbe015/016; `page_updated` + `cards_reviewed` 2026-12-01.
+- Skipped by standing rule: peginterferon-alfa-2a, li-rads-treatment-response. No other verified page eligible.
+- Exporter: `ueg`, `esnm` added to `ACRONYMS` in `build-anki.mjs` (footer read "Ueg/Esnm"); `--test` passes.
+
+**Card quality review (cards_reviewed 2026-12-01):**
+
+- pamoras 3→3 (no change) · sglt2-inhibitors 3→3 (5617a3 recut — "euglycemic" leaked the glucose cloze) · operational-tolerance 3→3 (0f1002 front softened to "count against"; 0f1003 Back Extra re-sourced to the page) · mri-mrcp 3→3 (0e1003 scoped to post-transplant strictures) · rectovaginal-fistula 2→2 (fac002 leak moved to Back Extra) · distal-esophageal-spasm 2→2 · pancreas-divisum 2→2 (c46d02 recast from trial result to the decision) · fever-returning-traveler 2→2 · confocal-laser-endomicroscopy 2→2 · enterotoxigenic-e-coli 1→1 (recut) · artificial-intelligence-endoscopy 1→1 · 7 files with 0 active notes stamped.
+- crohns-disease 64→61: cd253d merged into `ibd-in-pregnancy [1b9007]`; cd253f moved to `ibd-in-pregnancy [1b900a]`; cd254b merged into `nutrition-in-ibd [d1b004]`; 12 Back Extras cut to what the page states.
+- ulcerative-colitis 51→51: 12 Back Extra corrections (c50009 attribution ACG not AGA; facts not on the page removed); duplicate `# Draft` heading removed.
+- liver-transplantation 50→46: 1a300d moved to `t-cell-mediated-rejection-liver-transplant [7c3007]`; 1a3014/1a3015 moved to `chronic-hepatitis-b [b0101d, b0101e]`; 1a3017 merged into `autoimmune-hepatitis [a1103a]`; 1a3010, 1a3019, 1a302f and 8 Back Extras corrected.
+- tips 38→38: a20005 rewritten to the US position (ACG 2025 Rec 3 — preoperative TIPS only with an alternative TIPS indication).
+
+**Fidelity fix — every copy:**
+
+- Post-transplant AIH steroids: AASLD/AST 2025 Rec 67 (strong) says not to keep long-term corticosteroids to prevent recurrence, superseding AASLD 2012 Rec 86. Cards `liver-transplantation [1a3017]` (retired) and `[1a3010]` were still teaching the 2012 advice. `autoimmune-hepatitis [a1103a]` tested the non-US EASL 2025 stance; it is now rewritten to Rec 67.
+- [[autoimmune-hepatitis]] page, *Post-Liver Transplant AIH*: now leads with Rec 67, propagated from the verified source page row. EASL 2025 is kept as a flagged non-US conflict, and `aasld-ast-2025-liver-transplant-graft-complications` is added to `sources:` and `## Sources`. The page had no `verified:`.
+
+**Remaining:** [[tips]] *Before Surgery* still leads with Baveno VIII 3.20 above the US ACG 2025 Rec 3 — needs reordering per US-beats-non-US at its next review. 46 build problems remain, all the "cards stale" backlog.
+
+---
+
 ## [2026-12-01] lint | Quality review — release sweep, third run (manual, $20)
 
 **Skipped:** queue pages citing an unverified NCCN source page (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads) — NCCN EULA hold, Nick's decision pending; [[drug-induced-liver-injury]] ([[aasld-2022-dili]] needs re-extraction).
