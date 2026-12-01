@@ -7,7 +7,6 @@ updated: 2026-11-30
 sources: []
 verified: 2026-11-30
 raw: "GI Guidelines/Other/BSG 2026 Adult Coeliac Disease (Penny).pdf"
-ingest: partial
 ---
 
 ## Bibliographic Info

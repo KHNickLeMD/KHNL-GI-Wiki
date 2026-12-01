@@ -3,8 +3,8 @@ title: "Celiac Disease"
 category: disease-script
 tags: [celiac-disease, gluten, malabsorption, small-bowel, ttg, marsh, foregut]
 created: 2026-05-15
-updated: 2026-11-27
-sources: [acg-2022-celiac, aga-2019-celiac-monitoring, aga-2022-refractory-celiac, lenti-2025-ueg-malabsorption-part-1]
+updated: 2026-12-01
+sources: [acg-2022-celiac, aga-2019-celiac-monitoring, aga-2022-refractory-celiac, lenti-2025-ueg-malabsorption-part-1, bsg-2026-adult-coeliac-disease]
 ---
 
 A permanent immune-mediated enteropathy triggered by gluten (proteins in wheat, barley, and rye) in genetically susceptible individuals (HLA-DQ2/DQ8). Affects ~1% of the US population. Characterized by small bowel villous injury, crypt hyperplasia, and intraepithelial lymphocytosis, with a wide spectrum of gastrointestinal (GI) and extra-intestinal manifestations.
@@ -86,6 +86,7 @@ Quantified risks in at-risk groups:
 - Testing must be performed on a gluten-containing diet; if already on GFD, human leukocyte antigen (HLA) testing is the preferred initial step
 - **Do not reduce or avoid gluten before testing** — it lowers the sensitivity of both serology *and* biopsy ([[aga-2019-celiac-monitoring|AGA 2019]], best practice advice [BPA] 7)
 - **TTG-IgG is not specific in the absence of IgA deficiency** — use IgG isotypes only when total IgA is low (BPA 3–4)
+- **What counts as low IgA:** selective IgA deficiency (sIgAD) = isolated total serum IgA **<0.07 g/L**. With marginally low IgA that is still **>0.2 g/L**, TTG-IgA responses remain detectable → IgG serology not warranted ([[bsg-2026-adult-coeliac-disease|British Society of Gastroenterology (BSG) 2026]], REC 3)
 - **Diagnosed by biopsy first?** Obtain celiac serology as a confirmatory test **before starting the GFD** (BPA 5)
 - **Strong suspicion but negative biopsies?** Still send TTG-IgA; if positive, repeat biopsies either then or later (BPA 6)
 - **EMA sequencing:** EMA is the second-line confirmatory test (high specificity, labor-intensive, judgment-dependent); DGP assays are reasonably accurate but **inferior to TTG-IgA**
@@ -156,6 +157,17 @@ Note: Persistent intraepithelial lymphocytosis (Marsh I) may persist in 56% of t
 - **Responsive CD:** Symptoms and serology improve within weeks to months; mucosal healing typically takes ~3 years in adults
 - **Nonresponsive CD (NRCD):** Persistent or recurrent symptoms/signs/lab abnormalities despite 6–12 months of GFD
 - **Refractory CD (RCD):** Persistent villous atrophy with malabsorptive symptoms despite strict GFD >12 months with no other cause; <1% of CD patients; poor prognosis
+
+**Potential, seronegative and ultra-short CD** ([[bsg-2026-adult-coeliac-disease|BSG 2026]]):
+
+| Category | Criteria | Management |
+|---|---|---|
+| **Potential CD** (GPS 5) | Persistently positive serology (**≥2 independent tests** on a gluten-containing diet) + HLA-DQ2 and/or DQ8 + biopsy **Marsh 0–1** | **Symptomatic:** trial GFD under a specialist dietitian (REC 8, conditional, low certainty); no improvement after **~3–6 months** → reconsider and look for another cause. **Continuing gluten:** counsel on progression to overt CD (EO 2) — about a third develop villous atrophy; repeat serology + biopsies if new symptoms, or **after 1–2 years** if stable (GPS 11). Role of GFD when asymptomatic unclear |
+| **Seronegative CD** (GPS 6) | Negative serology **including IgG-based tests** + villous atrophy (**Marsh 3**) + HLA-DQ2 or DQ8 + **improvement on a GFD** | Exclude other causes of villous atrophy first; follow-up biopsy after **1–2 years** of GFD is part of the diagnosis. sIgAD with positive IgG serology is *seropositive* CD |
+| **Ultra-short CD** | Villous atrophy **only in the bulb (D1)** with positive serology (~8% of adult CD) | Manage as conventional CD. D1-only changes with **negative** serology → not ultra-short CD; consider another diagnosis |
+
+- **Negative serology + isolated IEL increase (>25/100 epithelial cells) is not CD** — explore other causes (GPS 7).
+- ⚠ **Marsh 1 with positive serology:** BSG counts it as potential CD; the [[acg-2022-celiac|ACG 2022]] algorithm (below) maps **Marsh 1–3 → CD** and a normal biopsy → potential CD. ACG governs US practice.
 
 **Refractory CD subtypes:**
 
@@ -295,6 +307,7 @@ flowchart TD
   - Serology-histology discordance
   - Patient already on GFD before evaluation (negative HLA rules out CD; positive HLA justifies gluten challenge)
   - Family members being evaluated for risk stratification
+- **Do not rule out CD on HLA-DQ7.5 alone** (DQA1\*05 without DQB1\*02 may still predispose) → seek expert advice ([[bsg-2026-adult-coeliac-disease|BSG 2026]], GPS 4)
 
 > [[acg-2022-celiac]] endorses offering a **gluten challenge** in an HLA-compatible patient already on a GFD. Its text gives no dose; its diagnostic algorithm (above) uses **3 g gluten daily for 2 weeks**, then **up to 6 additional weeks** if well tolerated, with serology repeated at the end of the challenge and **2–6 weeks after** it.
 
@@ -329,6 +342,8 @@ flowchart TD
 
 - Gluten detection devices (Nima sensor, etc.) for routine monitoring — insufficient evidence of benefit; significant false-positive and false-negative rates
 - [[probiotics|Probiotics]] — insufficient evidence; some marketed probiotics contain detectable gluten
+
+**Acute gluten exposure** ([[bsg-2026-adult-coeliac-disease|BSG 2026]], Box 7): reassure (symptoms settle; long-term damage highly unlikely) · identify the source · hydration · analgesia if needed · **ondansetron for protracted vomiting**.
 
 ### Monitoring After Diagnosis
 
@@ -382,6 +397,21 @@ Performance of persistently positive TTG-IgA/EMA for detecting **persistent vill
 - **If the follow-up biopsy still shows damage equating to at least Marsh 2 → repeat the biopsy after 12 months**
 - Consider repeat biopsy in asymptomatic adults after ~2 years of GFD to assess mucosal healing (conditional recommendation, shared decision-making required)
 - Follow-up biopsy in asymptomatic children not routinely recommended
+- [[bsg-2026-adult-coeliac-disease|BSG 2026]]: follow-up biopsy **not before 1–2 years** of GFD; take **4 D2 + 2 D1** biopsies, as at diagnosis, and compare with the index histology. Weighted score for the risk of persistent villous atrophy (Box 8):
+
+| Factor | Points |
+|---|---|
+| Age at diagnosis ≥45 years | 1 |
+| Classical presentation at diagnosis (weight loss, diarrhea and/or steatorrhea) | 1 |
+| No clinical response to a GFD | 1 |
+| Poor GFD adherence | 2 |
+
+| Score | Risk of persistent villous atrophy |
+|---|---|
+| 0–1 | 5% (low) |
+| 2 | 16% (intermediate) |
+| ≥3 | 73% (high) |
+
 - Persistent villous atrophy (no mucosal healing) associated with:
   - Lymphoproliferative malignancy risk (hazard ratio [HR] 2.81)
   - Hip fracture risk (HR 1.67)
@@ -396,6 +426,15 @@ Performance of persistently positive TTG-IgA/EMA for detecting **persistent vill
 - Follow Centers for Disease Control and Prevention (CDC) vaccination schedule:
   - Adults with functional asplenia: PCV15 → PPSV23 at ≥1 year later, OR PCV20 alone
   - Complex scenarios: consult vaccination clinic or infectious disease specialist
+- **Booster after 5 years** for refractory CD and/or long-term immunosuppression (steroids or azathioprine) ([[bsg-2026-adult-coeliac-disease|BSG 2026]], GPS 17)
+
+**Hepatitis B virus (HBV) vaccine:** previously vaccinated, newly diagnosed patients — check the serological response and consider boosters (lower humoral response in CD) ([[bsg-2026-adult-coeliac-disease|BSG 2026]]).
+
+**Bone density** ([[bsg-2026-adult-coeliac-disease|BSG 2026]]):
+
+- **All newly diagnosed adults: DXA 1 year after starting the GFD** (GPS 15) — may be deferred in younger adults without osteoporosis risk factors until after peak bone mass (20–30 years)
+- **Repeat DXA after 2–3 years** with persisting villous atrophy and/or refractory CD (GPS 16)
+- Low bone mineral density → treat per osteoporosis guidelines
 
 **Nutritional repletion:**
 
@@ -460,6 +499,12 @@ Subtyping is by intraepithelial lymphocyte (IEL) phenotype, **not** by symptoms.
 
 ⚠ **TCR rearrangement alone cannot diagnose RCD2.** Clones occur in newly diagnosed CD, CD on a GFD, and RCD1, and prominent clonal peaks can persist without progression. Conversely **RCD2 can occur without clonal rearrangement** — absence does not exclude it. Interpret alongside immunophenotype, histology, and clinical findings. IHC cannot distinguish sCD3 from cytCD3 — **flow cytometry is required** for that.
 
+**Flow cytometry — handling and thresholds** ([[bsg-2026-adult-coeliac-disease|BSG 2026]], REC 13: reference standard for RCD2, strong, low certainty):
+
+- Process **the same day, or within 24 hours**; panel at least **CD45, CD7, CD103, sCD3, intracytoplasmic CD3**
+- BSG threshold: **≥20% sCD3−cCD3+ cells of the total lymphocyte population**, in the right clinical context. AGA 2022 words its ≥20% threshold as a share of **total IELs** — the denominators differ as written.
+- IHC alternative: **≥40–50% CD3+CD8− IELs** — less sensitive and specific
+
 #### Staging imaging (BPA 5)
 
 - **RCD2 at diagnosis** → **[[capsule-endoscopy|capsule endoscopy]] *and* computed tomography (CT) or magnetic resonance (MR) enterography**, to exclude EATL and ulcerative jejunoileitis
@@ -468,6 +513,7 @@ Subtyping is by intraepithelial lymphocyte (IEL) phenotype, **not** by symptoms.
 - CT/MR enterography may show bowel wall thickening, mesenteric adenopathy, small bowel masses, ulcerative jejunoileitis
 - **Repeat imaging** in RCD2 patients who are clinically worsening (rising lymphoma risk)
 - Strictures, inflammation, erosions, ulcers, or mass lesions → **[[device-assisted-enteroscopy|small bowel enteroscopy]]** for tissue diagnosis
+- **Obstruction suspected → cross-sectional imaging before capsule endoscopy** (retention risk) ([[bsg-2026-adult-coeliac-disease|BSG 2026]], REC 14)
 
 #### Nutritional assessment (BPA 6–7)
 
@@ -498,7 +544,9 @@ Assess malnutrition by nonvolitional weight loss, low body mass index (BMI), los
 
 **Open-capsule budesonide — how it is given:** the **first capsule is opened into applesauce, the second opened and swallowed with water, and the third swallowed intact.**
 
-- **Second-line:** optimal choice unknown. Adding a thiopurine to steroids appears effective **in RCD1**. ⚠ **Immunosuppressants are not advised in RCD2** — concern for accelerated lymphoma development (data scarce, not definitive).
+- **RCD1 steroid course** ([[bsg-2026-adult-coeliac-disease|BSG 2026]]): open-capsule budesonide 9 mg/day usually for **~3–4 months**; the taper BSG describes (not formally assessed) reduces by **3 mg every 3 months**, ending on **3 mg alternate days**. Relapse after stopping steroids **25–86%**.
+- **RCD1 thiopurines** ([[bsg-2026-adult-coeliac-disease|BSG 2026]], GPS 19): consider as steroid-sparing agents when longer-term treatment is needed; **reconsider after 2–3 years**, and use caution with prolonged use in **older adults** (lymphoma risk rises with age).
+- **Second-line** ([[aga-2022-refractory-celiac|AGA 2022]]): optimal choice unknown. Adding a thiopurine to steroids appears effective **in RCD1**. ⚠ **Immunosuppressants are not advised in RCD2** — concern for accelerated lymphoma development (data scarce, not definitive).
 - **Cladribine in RCD2 — read the harms:** in 17 patients, 58% histologic improvement and 35% decrease in aberrant IELs, but **41% were diagnosed with EATL and died**. A later series of 32 patients: **5-year survival 63% among responders, EATL risk 16%**.
 - **Surgery is rarely needed** — reserved for acute abdomen from perforation, or RCD2 with localised ulcerative jejunitis causing obstruction or recurrent GI bleeding.
 
@@ -538,3 +586,4 @@ Assess malnutrition by nonvolitional weight loss, low body mass index (BMI), los
 2. [[aga-2022-refractory-celiac|AGA Clinical Practice Update on Management of Refractory Celiac Disease: Expert Review]]
 3. [[aga-2019-celiac-monitoring|AGA Clinical Practice Update on Diagnosis and Monitoring of Celiac Disease—Changing Utility of Serology and Histologic Measures: Expert Review]]
 4. [[lenti-2025-ueg-malabsorption-part-1|European Consensus on Malabsorption (UEG and partner societies) Part 1: Definitions, Clinical Phenotypes, and Diagnostic Testing (2025)]]
+5. [[bsg-2026-adult-coeliac-disease|BSG 2026: Guidelines on the Diagnosis and Management of Adult Coeliac Disease]]

@@ -6,6 +6,32 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-01] lint | Lint pass + ingest by budget (manual, $15)
+
+**Status:** in progress.
+
+**Git hygiene:** `git pull --rebase` clean; no untracked files under `raw/`.
+
+**Finished `[[bsg-2026-adult-coeliac-disease]]` (was `ingest: partial`; source verified 2026-11-30).** Propagated only gap items from the verified source page; US sources govern everything else.
+- [[celiac-disease]] (unverified page, so there was no stamp to keep or set):
+  - sIgAD cut-offs (<0.07 g/L; >0.2 g/L still interpretable)
+  - potential, seronegative and ultra-short CD table (GPS 5–7, REC 8, EO 2, GPS 11), with the Marsh 1 conflict marked "ACG governs"
+  - HLA-DQ7.5 caveat; Box 7 acute gluten exposure
+  - follow-up biopsy timing and the Box 8 score tables
+  - pneumococcal 5-year booster, HBV vaccine response check, DXA timing (GPS 15–16)
+  - RCD flow cytometry handling and thresholds (REC 13), with the denominator difference against AGA 2022 spelled out
+  - cross-sectional imaging before capsule; OCB duration and taper; GPS 19 thiopurine bullet
+- *Gate:* `fidelity-check.py` found 0 ABSENT/OTHER/NOMATCH on the new lines. The 4 OTHER + 1 NOMATCH that remain are on older lines (ACG Figure 1 gluten-challenge doses; AGA BPA 10): figure-sourced, not new.
+- *Verify* (fresh agent, BSG pp. 4–23 opened as rendered images; every sign-bearing value read off the image): **46 claims, 45 supported, 1 minor.** The AGA 2022 "immunosuppressants not advised in RCD2" sentence sat inside a BSG-cited bullet. Fixed: the second-line bullet is now credited to AGA, and GPS 19 has its own bullet.
+- **Not propagated:**
+  - [[upper-endoscopy]] and [[iron-deficiency-anemia]]: US sources already cover biopsy pots and single-bite technique (ACG 2025 EGD) and IDA serology-first (AGA 2020).
+  - [[capsule-endoscopy]], [[device-assisted-enteroscopy]], [[thiopurines]]: the RCD imaging and thiopurine detail has one home on [[celiac-disease]].
+- `index.md`: celiac row → 5 sources.
+- *Cards:* none. [[celiac-disease]] has no `verified:`.
+- `ingest: partial` removed.
+
+---
+
 ## [2026-11-30] ops | Cron spend cut (credit limit)
 
 The 06:00 full pass hit the 5-hour plan limit ("out of usage credits") partway through the review step. Nick asked for lower cron usage. `lint-cron.sh` changes: lint $25 → $15, quality review $40 → $20, card step stays at $10. Nominal spend goes from ~$250/day to ~$150/day; the 06:00 run drops from $75 to $45. Models and effort are unchanged (Opus, high). Backup: `lint-cron.sh.bak-2026-11-30`. The review sweep now moves about half as fast.
