@@ -54,6 +54,7 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
     - loperamide "most evidence" → "start here (AGA 2017)"
     - sphincteroplasty "delayed repair is less durable" → ACG's "recognized shortly after injury"
   - No copies elsewhere in `wiki/`. Page ~2,650 words.
+  - Card file fixed in place (page_updated left unbumped): f10014 lab cloze removed; f10021 "most evidence" → "start with"; f10038 Back Extra "delayed repair is less durable" removed.
 
 **Index:** `hcc-surveillance` row source count 9 → 10; GOO and SUSTENT rows corrected (above).
 
