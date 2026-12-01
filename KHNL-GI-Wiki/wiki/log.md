@@ -6,6 +6,52 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-01] lint | 06:00 pass — daily fetch, verified ingest of UEG-ESNM 2025 nausea and vomiting
+
+**Git:** pulled (already up to date); no untracked files under `raw/`.
+
+**Daily fetch:** nothing downloaded. No `needed-sources.md` row qualifies: every paper or guideline row is 🔒 or 🌐, the NCCN rows are EULA skips, and the rest are figure-capture rows.
+
+**Partial ingests:** none (no source page carries `ingest: partial`).
+
+**Pick:** `raw/GI Guidelines/Other/UEG-ESNM 2025 Chronic Nausea and Vomiting (Malagelada).pdf`. It is Nick's drop (not in `.fetched-files`), 45 pp., ~37,000 words, CC BY-NC-ND 4.0, and the smallest of the 3 non-US files left (after it: Maastricht VI, IAP 2025).
+
+**Ingested:** [[ueg-esnm-2025-chronic-nausea-vomiting]] — new source page; `index.md` row added (Sources).
+- *Extract* (fresh agent; summary table, Tables 1–3 and Figure 1 read on rendered pages):
+  - all 94 statements, numbered as printed
+  - level of evidence: High 6, Moderate 34, Moderate-low 4, Low 41, Very low 9; the document prints no strength grade
+  - agreement not reached on 5 statements (83, 84, 89–91)
+  - Figure 1 redrawn as two Mermaid flowcharts; Tables 1–3 recreated
+  - internal inconsistencies listed on the page (98 vs 94 statements; Statement 44 cross-reference; "moderate-C" vs "Moderate-low")
+  - US contradictions listed with the US side governing: no routine gastric emptying scan in CVS, AGA prophylaxis doses, CHS exposure and abstinence thresholds, PPI in rumination, breath-test substrate, GES, Rome V CNVS definition
+- *Gate:*
+  - 1 ABSENT: "426", the page-offset locator (not a source claim)
+  - 3 OTHER and 1 NOMATCH, all on the AGA-comparison line; the verifier confirmed the AGA side in the raw AGA 2024 CVS/CHS PDFs
+  - 1 NOMATCH: the note on Statement 44's cross-reference
+  - 15 SIGN lines read on rendered pages by the extractor; <160 mg/dL and >30 mm Hg re-rendered by the verifier
+- *Verify* (fresh agent; ~260 claims, all 94 summary-table rows against the text): **0 management, 1 minor**, fixed. The AGA 2025 GES contrast now says Rec 12 is a conditional, very-low-certainty "suggests against" in gastroparesis refractory to medical therapy; confirmed in the AGA PDF. `verified: 2026-12-01`.
+- *Propagated* (from the verified page only; non-US, gaps only): [[nausea-and-vomiting]] (unverified page)
+  - differential rows added: dysautonomia (St 6), vagal nerve injury (St 5), malignancy-related (St 13, Table 1)
+  - existing rows extended: low-grade small-bowel obstruction with its risk clues (St 3), named drug culprits (St 4), vestibular and intracranial-hypertension clue lists (St 8, St 10), "rule out eating disorders" (St 11–12)
+  - Key Tests: endocrine/metabolic panel and the pregnancy check (St 1); MRI/CT enterography for intermittent obstruction (St 3); pitfall callout on radiologically occult adhesive obstruction
+  - **Not propagated:** CVS / CHS / rumination / gastroparesis content. US guidance governs those pages, and their UEG differences are recorded on the source page.
+- *Gate (topic page):* 0 ABSENT. 1 OTHER and 1 NOMATCH are on pre-existing lines, not today's changes.
+- *Changed-line verify* (fresh agent): 22 claims, 20 supported, 2 minor wrong-attribution. Both fixed: "intracranial masses, inner ear disease" and "autoimmune/infiltrative disorders" are now credited to Rome V, and UEG's Table 1 terms were added.
+- `index.md`: [[nausea-and-vomiting]] row → 7 sources; a maintainer note ("remain unsourced — needs an N&V guideline") removed from that row.
+- *Coverage Gaps:* queued `chronic-nausea-vomiting-syndrome` (Rome V B2a). It is the only B2 sibling without a page; sources are Rome V 2026 and UEG-ESNM 2025.
+- *Cards:* none. [[nausea-and-vomiting]] has no `verified:`, and the additions rest on a non-US consensus.
+- `ingest: partial` removed.
+
+**Paused (backlog mode):** stalest-page review, stub expansion, coverage-gap filling.
+
+**Backlog status:** backlog mode stays **ON**. 2 non-US guideline files remain: Maastricht VI H. pylori and IAP 2025 acute pancreatitis. Also outstanding:
+- NCCN ×3, skipped (EULA)
+- IANS 2024, a saved HTML page rather than a PDF; Nick needs to re-download it
+- 7 co-published USMSTF twins, not backlog
+- 60 gated lectures, untouched; they need Nick's selection by name
+
+---
+
 ## [2026-12-01] lint | Quality review — release sweep, second run (manual, $20)
 
 **Skipped:** queue pages citing an unverified NCCN source page (same NCCN EULA hold as the earlier run; Nick's decision pending). Worked the first queue pages whose source pages are all verified.
