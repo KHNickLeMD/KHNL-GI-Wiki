@@ -6,6 +6,35 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-01] update | Card pass — dedup, portal-hypertension re-card, card quality review (second run)
+
+**Dedup (2 candidates):**
+
+- AMR vs T-cell–mediated rejection treatment notes → distinct (different diseases).
+- Pancreas divisum minor-papilla endotherapy: `ercp [c46b13]` merged into `pancreas-divisum [c46d02]` (disease page owns the treatment decision); keeper absorbed the "pain alone — no role for ERCP" cloze, `{also:ercp}` added.
+
+**New cards — [[portal-hypertension]]** (only verified page eligible; peginterferon and LI-RADS treatment-response are the standing skips). Re-carded against the 2026-12-01 verified page, which now follows AASLD/ASGE over Baveno VIII:
+
+- Rewritten to the US position: Baveno VI EGD-sparing rule (ASGE: LSM <20 kPa + platelets >150,000/µL, reassess annually), cACLD rule-in ≥15 kPa (was Baveno >15), CSPH rule-out <15 kPa (was ≤15), CSPH rule-in = AASLD GS 7 LSM + platelet bands (was Baveno VIII model/SSM), NSBB-ineligible CSPH → ASGE EGD at least every 12 months, cardiofundal GV primary prophylaxis → cyanoacrylate (AASLD GS 41), PHG → AASLD GS 50–51.
+- Merged/retired: Baveno VIII "on NSBB → no screening EGD" (→ `nonselective-beta-blockers [c3d41a]`, ASGE interval), dose-reduce/stop thresholds (→ `nonselective-beta-blockers [3c5b18]`), Baveno VIII any-size varices with ascites (→ AASLD GS 22–23 note b10059), no-CSPH NSBB (→ b10005), pregnancy prophylaxis (→ b10046).
+- Added: HVPG >5 mm Hg portal hypertension threshold (into b10001), statins/anticoagulants not PH therapy (Baveno VIII 3.22, new note b10062). Back Extra lines not on the page removed; high-risk varices table gained the AASLD cardiofundal row. 26 active → 22 active; `page_updated: 2026-12-01`.
+
+**Card quality review:**
+
+- `7-concepts/endoscopy-sedation`: 37 → 36 notes; meperidine dose + renal-avoidance notes merged (5ed01d → 5ed007); deep-sedation Back Extra corrected (capnography in moderate sedation was misstated); hypotension rescue now "if severe, IV ephedrine".
+- `3-general-gi-procedures/polypectomy`: 36 notes kept; referral note [46cd88] re-attributed to AGA 2024 (BPA 9); QI note [ac2401] fixed to ≥90% and no longer re-tests "cold snare"; two Back Extra sentences not on the page removed.
+- `hepatocellular-carcinoma`: 35 notes kept; **fidelity fixes** — BCLC very early stage [e10012] said ablation for raised portal pressure/bilirubin, the page's BCLC 2022 flow sends transplant-eligible patients to transplant (rewritten, all three branches); [e10015] conflated the ≤5 cm curative-ablation limit with thermal ablation (≤3 cm); [e10027] carried a post-LT "every 6–12 months" interval dropped from the page earlier as unsourced (removed; deck and wiki grepped, no other copy).
+- `portal-vein-thrombosis`: 35 → 34 notes; the two off-anticoagulation imaging schedules merged (f10039 → f10005); ACG Back Extra patency figures not on the page removed.
+- `endoscopic-submucosal-dissection`: 33 → 31 notes; tumor-budding criterion folded into the curative-criteria note (a1c0eb → a1c0ea); closure-device note retired as merged into `endoscopic-management-of-perforation [ef7004]` (its OTSC size and study figures now live only there); **fidelity fix** — the "post-ESD T1b" surveillance note mixed the gastric and esophageal rows of the ASGE 2023 table, now the gastric T1b row with the esophageal schedule in Back Extra; Back Extra nodal-risk and RR figures not on the page replaced with the page's numbers.
+- `acute-pancreatitis`: 31 → 30 notes; every note's numbers checked against the page (all present); parenteral-nutrition grounds folded into the feeding-route note (ac3014 → ac3013).
+- `cirrhosis`: 30 notes kept; numbers checked against the page; one Back Extra trial figure not on the page removed. ⚠ The three Child-Pugh notes (d10006–d10008) cite [[nccn-2026-hcc]] — left in place pending Nick's NCCN EULA decision.
+- `barretts-esophagus`: 28 → 27 notes; numbers checked against the page (all present); the ACG and AGA screening-eligibility notes merged into one contrast note (a22001 → 0c4a87).
+- `autoimmune-hepatitis`: **partial, not marked reviewed** (9,000-word page, budget ran short) — only the number check ran; a11015 Back Extra corrected to the page's mycophenolate figures (pooled 82% after intolerance, 32–68% rescue after insufficient response; the "58% overall" and tacrolimus trough figures are not on the page). Full correlation next pass.
+
+**Build:** 46 problems remaining, all "cards stale" on other pages (standing backlog); no problems on any file touched this pass. Deck 5,092 notes exported.
+
+---
+
 ## [2026-12-01] lint | Quality review — release sweep, fourth run (manual, $20)
 
 **Skipped:** queue pages citing an unverified NCCN source page (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, cholangiocarcinoma) — NCCN EULA hold, Nick's decision pending; [[drug-induced-liver-injury]] ([[aasld-2022-dili]] needs re-extraction).
