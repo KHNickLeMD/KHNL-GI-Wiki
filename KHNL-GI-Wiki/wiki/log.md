@@ -6,6 +6,24 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-01] lint | Quality review — release sweep, fourth run (manual, $20)
+
+**Skipped:** queue pages citing an unverified NCCN source page (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, cholangiocarcinoma) — NCCN EULA hold, Nick's decision pending; [[drug-induced-liver-injury]] ([[aasld-2022-dili]] needs re-extraction).
+
+**Status:** stopped by budget. 1 page quality-reviewed and verified, 2 source pages verified, 1 page reviewed but awaiting its Verification check ([[eus-guided-biliary-drainage]]); [[portal-vein-thrombosis]] review stopped before any edit (page unchanged, requeues).
+
+**Source pages verified:**
+
+- [[aga-2025-pvt-cirrhosis]] — fresh verifier, all 10 PDF pages rendered; all 11 BPAs present and verbatim. 0 management, 3 minor, fixed: BPA 5 observation scope (intrahepatic branches *or* <50% main/splenic/mesenteric occlusion, not both); "NSBB … may proceed on AC" → only variceal ligation is supported (p. 401); Guerrero row gains pHTN bleeding 9.3% vs 13.9% (P=.12). Decision inputs added from the text: LMWH in CTP C / high MELD (p. 402), observation → AC escalation triggers (p. 400), chronic partial occlusion without cavernoma → individualize (p. 401). `verified: 2026-12-01`. *Copy:* same NSBB-on-AC claim on [[portal-vein-thrombosis]] L261 — left for that page's review (not yet fixed).
+- [[jges-2026-eus-biliary-drainage-consensus]] — 2 management, 8 minor, all confirmed and fixed: statement 2.2 and the SAA EUS-BD-vs-BE-ERCP findings restricted to **malignant** obstruction (stones: similar efficacy); technical success 90.4%–100% (Chen 2023), meta-analysis = 9 nonrandomized + 2 RCTs, "generally" >90% clinical success, BE-ERCP "tended to" clear more stones, PCMS "or half the stent" uncovered + anchoring caution, invented "1 of 13" count → 7.7%, numbering labelled as the wiki's shorthand. `verified: 2026-12-01`. *Copies fixed:* [[eus-guided-biliary-drainage]] (2 lines), `index.md` row.
+
+**Pages:**
+
+- [[portal-hypertension]] — reviewed last run; this run gate + independent check. Gate: 4 ABSENT (AASLD Figure 3 cells), 7 OTHER (statement numbers beside US citations), 2 NOMATCH — all confirmed by the verifier on rendered pages. Verifier (~150 claims): **2 management, 2 minor**, fixed — NSBB stop rules (Baveno VIII 7.16–7.19) now limited to **recompensated** patients, 7.18 weak; EUS-PPG over HVPG only for suspected presinusoidal causes (MASH was a research item, not an indication); 4.12 "reverses Baveno VII 4.6" removed; PHG/GAVE line re-credited (Baveno VII 7.12, VIII 5.44/5.43). *Fix every copy:* [[spontaneous-bacterial-peritonitis]] "reverses Baveno VII 4.6" line reworded. `quality_reviewed` + `verified: 2026-12-01`.
+- [[eus-guided-biliary-drainage]] — **reviewed, NOT verified** (budget). US-over-non-US applied: both "ESGE 2026 governs the page" passages removed, ASGE 2024 Rec 1 PTBD-preferred list restored in full (incl. suspected malignancy) with the conflict surfaced in a pitfall (ASGE Figure 1, ACG/ASGE 2025, ESGE); ESGE altered-anatomy table relabelled as non-US view; ACG 2023 Rec 11 added. Minor fixes: left-duct imaging advice moved to non-RYGB altered anatomy; PCMS "not used" → plastic/FCMS preferred; CBD ≤15 mm = risk factor, not a "floor"; misdeployment credited to EDGE/EUS-GE; AGA 2021 enteral-stent wording. Both old-style flowcharts redrawn in role-class style with 4-line captions (ASGE 2024 Figures 1–2, checked on rendered p. 971); new JGES Table 3 CDS-vs-HGS table, EDGE outcome table, `## Technique` → All Routes (ACG/ASGE 2025 p. 983). Cost lists and narrative cut; body still ~3,000 words. Gate: 0 ABSENT/OTHER/NOMATCH. **Next pass: Verification check, then stamp.** *Copy fixed:* [[cholangiocarcinoma]] "ESGE 2026 … governs the page" → US governs. Card file: notes relying on ESGE-over-ASGE or "suspected malignancy no longer favours PTBD" and `{at:technique}` anchors need re-checking in the card pass.
+
+---
+
 ## [2026-12-01] update | Card pass — dedup, new cards, card quality review
 
 **Dedup:**

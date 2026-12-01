@@ -3,7 +3,8 @@ title: "AGA Clinical Practice Update on Management of Portal Vein Thrombosis in 
 category: source
 tags: [cirrhosis, portal-vein-thrombosis, pvt, portal-hypertension, anticoagulation, doac, lmwh, vka, tips, liver-transplant]
 created: 2026-07-24
-updated: 2026-07-24
+updated: 2026-12-01
+verified: 2026-12-01
 sources: []
 raw: "GI Guidelines/AGA/AGA 2025 CPU Portal Vein Thrombosis in Cirrhosis.pdf"
 ---
@@ -20,9 +21,9 @@ raw: "GI Guidelines/AGA/AGA 2025 CPU Portal Vein Thrombosis in Cirrhosis.pdf"
 
 American Gastroenterological Association (AGA) Expert Review Clinical Practice Update on the evaluation and management of **nonmalignant portal vein thrombosis (PVT) in cirrhosis**. PVTs are common (5-year incidence ~11%), associated with advanced portal hypertension and mortality, and management is challenging because of competing risks of PVT-associated complications vs bleeding risk of anticoagulation (AC). Noncirrhotic PVT, malignant PVT, and hepatic venous thrombosis are **outside scope**.
 
-The core management framework stratifies by **chronicity (recent = <6 months vs chronic = >6 months), degree of lumen occlusion (<50% vs >50%/complete), vascular bed involvement, and intestinal ischemia**. Recent + >50% occlusive or main portal vein/mesenteric involvement favors AC; recent + minimally occlusive (<50%) intrahepatic-branch thrombi can be observed with 3-monthly imaging; chronic complete occlusion with cavernous transformation is generally not anticoagulated. Intestinal ischemia mandates urgent AC. Spontaneous recanalization occurs in ~40% untreated; recurrent thrombosis after AC withdrawal in up to 38%.
+The core management framework stratifies by **chronicity (recent = <6 months vs chronic = >6 months), degree of lumen occlusion (<50% vs >50%/complete), vascular bed involvement, and intestinal ischemia**. Recent + >50% occlusive or main portal vein/mesenteric involvement favors AC; recent thrombi in the intrahepatic branches, or <50% occlusion of the main portal, splenic or mesenteric veins, can be observed with 3-monthly imaging — symptomatic PVT, clinically worsening portal hypertension, awaiting transplant, or progression on serial imaging favour AC; chronic complete occlusion with cavernous transformation is generally not anticoagulated (chronic partial/minimal occlusion without cavernoma: individualize — e.g. a trial of AC when awaiting transplant, despite low odds of recanalization). Intestinal ischemia mandates urgent AC. Spontaneous recanalization occurs in ~40% untreated; recurrent thrombosis after AC withdrawal in up to 38%.
 
-Vitamin K antagonists (VKA), low-molecular-weight heparin (LMWH), and direct oral anticoagulants (DOACs) are all reasonable; choice is individualized by Child-Turcotte-Pugh (CTP) class. **DOACs may be used in CTP class A and with caution in class B; not advised in class C.** Avoid delays in AC initiation (delay reduces odds of recanalization). Do not defer AC for variceal screening — screen and treat varices per usual, but AC can proceed. Portal vein revascularization with transjugular intrahepatic portosystemic shunt (TIPS), termed PVR-TIPS, is reserved for those with additional TIPS indications (refractory ascites, variceal bleeding) or to enable transplant technical feasibility. Because no systematic review was performed, the 11 Best Practice Advice (BPA) statements are **unrated**.
+Vitamin K antagonists (VKA), low-molecular-weight heparin (LMWH), and direct oral anticoagulants (DOACs) are all reasonable; choice is individualized by Child-Turcotte-Pugh (CTP) class. **DOACs may be used in CTP class A and with caution in class B; not advised in class C — VKA, LMWH or DOAC in class A/B; LMWH in class C and in high-MELD patients nearing transplant.** Avoid delays in AC initiation (delay reduces odds of recanalization). Do not defer AC for variceal screening — screen and treat varices per usual, but AC can proceed. Portal vein revascularization with transjugular intrahepatic portosystemic shunt (TIPS), termed PVR-TIPS, is reserved for those with additional TIPS indications (refractory ascites, variceal bleeding) or to enable transplant technical feasibility. Because no systematic review was performed, the 11 Best Practice Advice (BPA) statements are **unrated**.
 
 ## Key Findings / Claims
 
@@ -47,7 +48,7 @@ Vitamin K antagonists (VKA), low-molecular-weight heparin (LMWH), and direct ora
 - "Recent" PVT pragmatically defined as **<6 months** (PVTs not recanalized within 6 months are unlikely to recanalize with AC).
 - Cavernous transformation can appear as early as 1–3 weeks after acute PVT — collateralization alone cannot date chronicity.
 - Intestinal ischemia complicates a minority (pre-existing collaterals protect); mortality up to 10–20%; features — pain out of proportion, sepsis, elevated lactate, mesenteric fat stranding/dilated loops; timely AC reduces bowel resection and mortality.
-- AC and recanalization: meta-analysis odds ratio (OR) 4.8 (2.7–8.7) for recanalization; LMWH ± VKA 71% vs 42% recanalization vs no treatment; DOAC vs VKA 87% vs 44% (relative risk [RR] 1.67, 1.02–2.74); AC does not increase portal-hypertensive bleeding; nonselective beta-blocker (NSBB)/variceal ligation may proceed on AC.
+- AC and recanalization: meta-analysis odds ratio (OR) 4.8 (2.7–8.7) for recanalization; LMWH ± VKA 71% vs 42% recanalization vs no treatment; DOAC vs VKA 87% vs 44% (relative risk [RR] 1.67, 1.02–2.74); AC does not increase portal-hypertensive bleeding; small retrospective studies support the safety of variceal ligation on AC.
 - Timing: AC within 6 months of diagnosis correlated with recanalization (RR 3.3, 1.2–9.4); within 2 weeks even better.
 - Duration/monitoring: reimage q3 months; discontinue for futility in nonresponders after 6 months; continue after resolution in transplant-listed patients. Platelet count <50 × 10⁹/L associated with bleeding risk (individualize); thromboelastography a promising bleeding-risk tool.
 - DOAC cautions: rivaroxaban small hepatotoxicity risk; avoid in CTP class C; reversal agents available (andexanet alfa / idarucizumab / 4-factor prothrombin complex concentrate [PCC]).
@@ -58,7 +59,7 @@ Vitamin K antagonists (VKA), low-molecular-weight heparin (LMWH), and direct ora
 | Study | n | Intervention | Recanalization | Bleeding | Mortality |
 |---|---|---|---|---|---|
 | Loffredo 2017 (meta, 7 observational [OBS]/1 randomized controlled trial [RCT]) | 353 | LMWH/VKA vs none | 71% vs 42% (P<.0001) | Bleeding 11% vs 11%; variceal OR 0.232 (0.06–0.94) | Not reported (NR) |
-| Guerrero 2023 (IMPORTAL, 5 OBS individual patient data (IPD) meta-analysis) | 500 | LMWH/VKA vs none | adjusted OR (aOR) 3.45 (2.22–5.36) | Bleeding 19% vs 15.6% (P=.315); non-portal hypertension (pHTN) bleeding 9.7% vs 1.7% (P<.001) | Hazard ratio (HR) 0.59 (0.49–0.70) |
+| Guerrero 2023 (IMPORTAL, 5 OBS individual patient data (IPD) meta-analysis) | 500 | LMWH/VKA vs none | adjusted OR (aOR) 3.45 (2.22–5.36) | Bleeding 19% vs 15.6% (P=.315); portal hypertension (pHTN) bleeding 9.3% vs 13.9% (P=.12); non-pHTN bleeding 9.7% vs 1.7% (P<.001) | Hazard ratio (HR) 0.59 (0.49–0.70) |
 | Koh 2022 (meta, 10 OBS/1 RCT) | 552 | DOAC vs VKA | 87% DOAC vs 44% VKA; RR 1.67 (1.02–2.74) | Major bleeding RR 0.29 (0.08–1.01); variceal RR 1.29 (0.64–2.59) | RR 0.31 (0.01–9.58) |
 | Ai 2020 (OBS) | 80 | Rivaroxaban/dabigatran vs none | 28% vs 3% (P=.003) | Bleeding 8% vs 3% (not significant [NS]) | NR |
 

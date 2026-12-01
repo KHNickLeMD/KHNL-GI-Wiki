@@ -3,7 +3,9 @@ title: "Portal Hypertension"
 category: disease-script
 tags: [portal-hypertension, cirrhosis, CSPH, HVPG, cACLD, varices, NSBB, carvedilol, TIPS, liver-stiffness, decompensation, variceal-bleeding, ascites]
 created: 2026-05-28
-updated: 2026-11-16
+updated: 2026-12-01
+quality_reviewed: 2026-12-01
+verified: 2026-12-01
 sources: [easl-2025-autoimmune-hepatitis, asge-2026-esophageal-gastric-varices, baveno-viii-2026-portal-hypertension, aasld-2023-portal-hypertension, baveno-vii-2022-portal-hypertension, acg-2025-perioperative-cirrhosis, wang-2026-eus-ppg-delphi-consensus, aga-2021-bleeding-gastric-varices, puente-2025-cirroxaban-rivaroxaban-cirrhosis]
 ---
 
@@ -55,7 +57,7 @@ sources: [easl-2025-autoimmune-hepatitis, asge-2026-esophageal-gastric-varices, 
 
 **HVPG:** strata, technique and pitfalls on [[hepatic-venous-pressure-gradient]]. Values that change management here: **≥10 mm Hg** (CSPH → NSBB) and **HVPG ≥20 mm Hg**, one Baveno VIII pre-emptive [[tips|transjugular intrahepatic portosystemic shunt (TIPS)]] criterion in acute bleeding (AASLD: measuring HVPG during bleeding is challenging and not recommended) → [[variceal-upper-gi-bleeding]]. 12 mm Hg is the post-TIPS portal pressure gradient target (Baveno VII 1.23), not a bleeding threshold.
 
-**[[interventional-eus-vascular|Endoscopic ultrasound (EUS)-guided portosystemic pressure gradient (EUS-PPG)]]:** direct portal-pressure measurement; favoured **over HVPG when a presinusoidal/noncirrhotic cause is suspected** and in metabolic dysfunction-associated steatohepatitis; pairs with variceal-screening esophagogastroduodenoscopy (EGD) and liver biopsy in one session ([[wang-2026-eus-ppg-delphi-consensus]]).
+**[[interventional-eus-vascular|Endoscopic ultrasound (EUS)-guided portosystemic pressure gradient (EUS-PPG)]]:** direct portal-pressure measurement; to be considered **over HVPG when a presinusoidal cause is suspected**; pairs with variceal-screening esophagogastroduodenoscopy (EGD) and liver biopsy in one session ([[wang-2026-eus-ppg-delphi-consensus]]).
 
 ### Classification / Typing
 
@@ -197,7 +199,7 @@ Noncirrhotic causes by level: [[#Classification / Typing]]. Decision points:
 - **NSBB stopped (persistent systolic blood pressure <90 mm Hg or severe adverse effects) → EGD** for high-risk varices needing EVL (GS 24).
 - **Treat the aetiology** — [[hepatitis-c|HCV]] [[direct-acting-antivirals|direct-acting antivirals]], [[chronic-hepatitis-b|HBV]] nucleos(t)ide analogues, [[autoimmune-hepatitis|autoimmune hepatitis]] immunosuppression; lifestyle modification and treating the underlying disease are prioritized (GS 10). Successful aetiological treatment can improve PH and reduce decompensation (Baveno VIII 3.14a); alcohol-related: **complete abstinence favoured over reduction** (2.2, strong). **CSPH can persist after cure → reassess** (3.14b); manage diabetes and overweight/obesity (3.8).
 - **After HCV cure** (sustained virological response, no co-factors) with **LSM <12 kPa + platelets >150 ×10⁹/L** → discharge from PH surveillance; **continue [[hcc-surveillance|HCC surveillance]]** (Baveno VII 3.7) [[baveno-vii-2022-portal-hypertension]].
-- **Stopping the NSBB:** only on **confirmed CSPH resolution** — HVPG <10 mm Hg *measured off* the NSBB, or LSM <10 kPa, or LSM <15 + SSM <25 kPa (Baveno VIII 7.16–7.19) → [[nonselective-beta-blockers]].
+- **Stopping the NSBB — recompensated patients only** (decompensated, then recompensated after aetiological therapy): only if **CSPH resolution is confirmed** (Baveno VIII 7.18, weak) — HVPG <10 mm Hg *measured off* the NSBB, or noninvasively LSM <10 kPa, or LSM <15 + SSM <25 kPa (7.16–7.19, "may rule out") → [[nonselective-beta-blockers]].
 - HCC + CSPH: decompensation prevention stays relevant at every oncological stage (3.17). Aspirin not discouraged where indicated (Baveno VII 4.3).
 - **TIPS: not for preventing decompensation** or as primary prophylaxis of variceal bleeding (AASLD GS 21; Baveno VIII 3.20a, LoE 5 strong).
 - **Pre-operative TIPS:** CSPH **with another TIPS indication (e.g. refractory ascites)** → suggest pre-operative TIPS to reduce postoperative morbidity and mortality (American College of Gastroenterology [ACG] 2025 Rec 3, conditional, very low) [[acg-2025-perioperative-cirrhosis]]; AASLD GS 58: case by case; Baveno VIII 3.20b: may be considered before major surgery (weak) → [[tips]].
@@ -224,7 +226,7 @@ Acute variceal hemorrhage — resuscitation, vasoactive drugs, antibiotics, endo
 - **Ascites + varices → carvedilol/conventional NSBB (cNSBB), carvedilol preferred** — prevents first bleed (LoE 1 strong) and ascites complications (LoE 3 strong) (Baveno VIII 4.4, no size threshold; Baveno VII split by size). **NSBB-ineligible → endoscopic therapy alone** (4.5). US rule is varix-based: high-risk varices → NSBB (preferred) or EVL (GS 23, [[#Primary Prophylaxis of Variceal Bleeding]]).
 - **Dose-reduce or stop** for persistent systolic blood pressure <90 or mean arterial pressure <65 mm Hg and/or [[aki-in-cirrhosis|hepatorenal syndrome–acute kidney injury]]; **re-titrate once recovered** (4.6–4.7) → [[nonselective-beta-blockers]].
 - Treat the aetiology after the first decompensation (4.2, 6.2).
-- **No long-term primary antibiotic prophylaxis** after a first decompensation (4.12 — reverses Baveno VII 4.6); post-[[spontaneous-bacterial-peritonitis|spontaneous bacterial peritonitis]] secondary prophylaxis unchanged (6.21).
+- **No long-term primary antibiotic prophylaxis** after a first decompensation to prevent further decompensation (4.12, strong); post-[[spontaneous-bacterial-peritonitis|spontaneous bacterial peritonitis]] secondary prophylaxis unchanged (6.21).
 - **HCC does not change the plan** (4.14); TIPS with HCC/frailty: [[tips]]; nutrition/frailty assessment (4.16–4.18): [[nutrition-in-liver-disease]] [[baveno-viii-2026-portal-hypertension]].
 
 ### Gastric and Ectopic Varices
@@ -253,7 +255,7 @@ Acute variceal hemorrhage — resuscitation, vasoactive drugs, antibiotics, endo
 *Grading and full treatment: [[portal-hypertensive-gastropathy|portal hypertensive gastropathy (PHG)]] and [[gastric-antral-vascular-ectasia|gastric antral vascular ectasia (GAVE)]].*
 
 - **Greater-than-mild PHG → presume CSPH → consider NSBB** to prevent decompensation (GS 48). Acute severe PHG bleeding: vasoactive therapy 2–5 d (GS 49); NSBB against rebleeding (GS 50); **TIPS if transfusion-dependent despite NSBB** (GS 51; Baveno VIII 5.44) [[aasld-2023-portal-hypertension]].
-- **Distinguish PHG from GAVE** — PHG responds to portal-pressure reduction; transfusion-dependent **GAVE → band ligation over [[argon-plasma-coagulation|argon plasma coagulation]]** (Baveno VIII 5.43).
+- **Distinguish PHG from GAVE** — treatments differ (Baveno VII 7.12); PHG management centres on reducing portal pressure with NSBB (Baveno VIII 5.44); transfusion-dependent **GAVE → band ligation over [[argon-plasma-coagulation|argon plasma coagulation]]** (Baveno VIII 5.43).
 
 ### Special Situations
 
