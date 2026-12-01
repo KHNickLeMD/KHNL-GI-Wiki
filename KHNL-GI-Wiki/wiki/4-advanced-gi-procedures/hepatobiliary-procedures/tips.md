@@ -3,9 +3,9 @@ title: "TIPS (Transjugular Intrahepatic Portosystemic Shunt)"
 category: advanced-procedure
 tags: [tips, portal-hypertension, variceal-bleeding, refractory-ascites, hepatic-encephalopathy, pspg, ptfe-stent, rto, brto, interventional-radiology]
 created: 2026-07-16
-updated: 2026-11-15
+updated: 2026-12-01
 quality_reviewed: 2026-11-15
-sources: [aasld-2024-tips, baveno-viii-2026-portal-hypertension, aasld-2021-ascites-sbp-hrs, aga-2025-ascites-cirrhosis, aasld-2021-vascular-pvt, wang-2026-eus-ppg-delphi-consensus, baveno-vii-2022-portal-hypertension, aga-2021-bleeding-gastric-varices, ilts-2016-hps-poph]
+sources: [aasld-2024-tips, baveno-viii-2026-portal-hypertension, aasld-2021-ascites-sbp-hrs, aga-2025-ascites-cirrhosis, aasld-2021-vascular-pvt, wang-2026-eus-ppg-delphi-consensus, baveno-vii-2022-portal-hypertension, aga-2021-bleeding-gastric-varices, ilts-2016-hps-poph, acg-2025-perioperative-cirrhosis]
 ---
 
 *Transjugular intrahepatic portosystemic shunt (TIPS): a percutaneously created portosystemic shunt for complications of [[portal-hypertension|portal hypertension]] — [[variceal-upper-gi-bleeding|variceal hemorrhage]], [[ascites|ascites]], and [[hepatic-hydrothorax|hepatic hydrothorax]]. Placed by interventional radiology, not endoscopically; included here because selection, timing, and post-procedure management are hepatology/gastroenterology decisions. Evidence below from the American Association for the Study of Liver Diseases (AASLD) is **Practice Guidance** — consensus guidance statements (GS) from an expert panel, **not Grading of Recommendations Assessment, Development and Evaluation (GRADE)-rated recommendations** ([[aasld-2024-tips]]).*
@@ -89,6 +89,7 @@ sources: [aasld-2024-tips, baveno-viii-2026-portal-hypertension, aasld-2021-asci
 ### Before Surgery
 
 - **Pre-operative TIPS** may be considered before major surgery to reduce postoperative decompensation in compensated cirrhosis/compensated advanced chronic liver disease (cACLD) with clinically significant portal hypertension (CSPH); **TIPS is *not* recommended to prevent decompensation otherwise** (Baveno VIII 3.20)
+  - US position: [[acg-2025-perioperative-cirrhosis|ACG 2025]] Rec 3 *suggests* preoperative TIPS only in cirrhosis + CSPH **with alternative TIPS indications (e.g., refractory ascites)**, to reduce postoperative morbidity and mortality attributable to portal hypertension (conditional, very low)
 - Consider TIPS **before elective hernia repair, or after an emergent hernia operation**, in cirrhosis with uncontrolled ascites ([[aasld-2021-ascites-sbp-hrs]])
 
 ## Contraindications and Futility
@@ -231,4 +232,5 @@ flowchart TD
 7. [[baveno-vii-2022-portal-hypertension|Baveno VII — Renewing Consensus in Portal Hypertension (2022)]]
 8. [[aga-2021-bleeding-gastric-varices|AGA Clinical Practice Update on Management of Bleeding Gastric Varices: Expert Review (2021)]]
 9. [[ilts-2016-hps-poph|International Liver Transplant Society Practice Guidelines: Diagnosis and Management of Hepatopulmonary Syndrome and Portopulmonary Hypertension (2016)]]
+10. [[acg-2025-perioperative-cirrhosis|ACG Clinical Guideline: Perioperative Risk Assessment and Management in Cirrhosis (2025)]]
 

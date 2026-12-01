@@ -7,7 +7,7 @@ updated: 2026-11-16
 sources: [easl-2025-autoimmune-hepatitis, asge-2026-esophageal-gastric-varices, baveno-viii-2026-portal-hypertension, aasld-2023-portal-hypertension, baveno-vii-2022-portal-hypertension, acg-2025-perioperative-cirrhosis, wang-2026-eus-ppg-delphi-consensus, aga-2021-bleeding-gastric-varices, puente-2025-cirroxaban-rivaroxaban-cirrhosis]
 ---
 
-> **[[baveno-viii-2026-portal-hypertension|Baveno VIII (2026)]] supersedes [[baveno-vii-2022-portal-hypertension|Baveno VII (2022)]].** This page states the VIII position and names what changed; the full old → new table is on the Baveno VIII source page.
+> **US guidance governs** — American Association for the Study of Liver Diseases (AASLD) 2023 and American Society for Gastrointestinal Endoscopy (ASGE) 2026. [[baveno-viii-2026-portal-hypertension|Baveno VIII (2026)]], which supersedes [[baveno-vii-2022-portal-hypertension|Baveno VII (2022)]], fills gaps; where it differs, the Baveno position is named beside the US one (full list: [[nonselective-beta-blockers#Where the Guidelines Differ]]).
 
 ## Contents
 - [[#Assessment]]
@@ -33,11 +33,11 @@ sources: [easl-2025-autoimmune-hepatitis, asge-2026-esophageal-gastric-varices, 
 
 ### Establishing the Diagnosis
 
-- **Portal hypertension (PH):** portocaval pressure gradient (portal vein − inferior vena cava) **>5 mm Hg**, measured as the [[hepatic-venous-pressure-gradient|hepatic venous pressure gradient (HVPG)]]. Commonest cause **[[cirrhosis]]**; then [[portal-vein-thrombosis|portal vein thrombosis (PVT)]] and hepatic outflow obstruction — see [[#Classification / Typing]].
-- **Clinically significant portal hypertension (CSPH): HVPG ≥10 mm Hg** — above it, risk of varices, [[ascites]] and [[hepatic-encephalopathy|hepatic encephalopathy (HE)]] rises substantially (Baveno VII 1.10, changed from >10; retained in VIII) [[baveno-vii-2022-portal-hypertension]] [[aasld-2023-portal-hypertension]].
-- **Compensated advanced chronic liver disease (cACLD):** likely cirrhosis on [[liver-stiffness-measurement|liver stiffness measurement (LSM)]] + platelets, no histology needed. **Preferred term when the diagnosis rests on noninvasive tests (NITs)**; not interchangeable with "compensated cirrhosis" (Baveno VIII 1.2). "LSM" = vibration-controlled transient elastography (VCTE) unless stated. Cut-offs: [[#Noninvasive Staging — cACLD and CSPH]] [[baveno-viii-2026-portal-hypertension]].
-- **Decompensation:** clinically evident ascites **or [[hepatic-hydrothorax|hepatic hydrothorax]]** from PH, [[variceal-upper-gi-bleeding|variceal bleeding]], or overt HE (West Haven ≥II) (Baveno VIII 3.3). Median survival falls from **>12 y to <1.5 y**. Further decompensation (4.1, event-specific) and recompensation (7.1–7.19) criteria: [[cirrhosis]].
-- Baveno VIII **favours NITs over routine HVPG** in practice (1.18).
+- **Portal hypertension (PH):** portocaval pressure gradient (portal vein − inferior vena cava) **>5 mm Hg** (normal 1–5) [[aasld-2023-portal-hypertension]]; HVPG >5 mm Hg = sinusoidal PH (Baveno VII 1.9). Measured as the [[hepatic-venous-pressure-gradient|hepatic venous pressure gradient (HVPG)]], the gold standard (AASLD guidance statement [GS] 3). Commonest cause **[[cirrhosis]]**, then [[portal-vein-thrombosis|portal vein thrombosis (PVT)]] — see [[#Classification / Typing]].
+- **Clinically significant portal hypertension (CSPH): HVPG ≥10 mm Hg** (AASLD GS 4; ASGE 2026; Baveno VII 1.10) [[aasld-2023-portal-hypertension]] [[asge-2026-esophageal-gastric-varices]] [[baveno-vii-2022-portal-hypertension]]. Also diagnosed without HVPG by **clinical decompensation, gastroesophageal varices on endoscopy, or portosystemic collaterals / hepatofugal flow on imaging** (GS 6), or by noninvasive tests (NITs) ([[#Noninvasive Staging — cACLD and CSPH]]).
+- **Compensated advanced chronic liver disease (cACLD):** likely cirrhosis on [[liver-stiffness-measurement|liver stiffness measurement (LSM)]] + platelets, no biopsy needed [[aasld-2023-portal-hypertension]]. **Preferred over "compensated cirrhosis" when the diagnosis rests on NITs**; the terms are not interchangeable (Baveno VIII 1.2). "LSM" = vibration-controlled transient elastography (VCTE) unless stated.
+- **Decompensation:** clinically evident [[ascites]] (Baveno VIII: **or [[hepatic-hydrothorax|hepatic hydrothorax]]**) from PH, [[variceal-upper-gi-bleeding|variceal bleeding]], or overt [[hepatic-encephalopathy|hepatic encephalopathy (HE)]] (West Haven ≥II) (AASLD; ASGE 2026; Baveno VIII 3.3). Median survival **>12 y** compensated vs **<1.5 y** once decompensated [[aasld-2023-portal-hypertension]]. Further decompensation and recompensation criteria: [[cirrhosis]].
+- **NITs over routine HVPG in practice:** AASLD subclassifies compensated cirrhosis by CSPH "preferentially using noninvasive tests"; Baveno VIII 1.11 — validated NITs are accurate enough to exclude or identify CSPH and predict decompensation similarly.
 
 ### Severity Assessment
 
@@ -48,11 +48,12 @@ sources: [easl-2025-autoimmune-hepatitis, asge-2026-esophageal-gastric-varices, 
 | Esophageal — [[aasld-2023-portal-hypertension]] | Moderate/large · any size with **red wale marks** · any size in **[[cirrhosis\|Child-Turcotte-Pugh (CTP)]] class C** |
 | Esophageal — [[asge-2026-esophageal-gastric-varices]] | Moderate/large · any size with red wale signs or cherry-red spots |
 | Gastric — [[asge-2026-esophageal-gastric-varices]] | Actively bleeding · previously bled · high-risk stigmata · **>10 mm** |
+| Cardiofundal gastric (gastroesophageal varices type 2 [GOV2] / isolated gastric varices type 1 [IGV1]; [[#Gastric and Ectopic Varices\|Sarin]]) — [[aasld-2023-portal-hypertension]] GS 41 | **≥10 mm** · red wale signs · CTP class B/C |
 
-- Criteria are alternatives — each independently raises first-bleed risk. **Small** high-risk varices → nonselective beta-blocker (NSBB) only; **large** → NSBB or [[endoscopic-band-ligation|endoscopic variceal ligation (EVL)]] [[aasld-2023-portal-hypertension]].
-- Baveno "large" = **≥5 mm** (Baveno VII 7.5); still used for EVL in NSBB-ineligible compensated patients with large esophageal or gastroesophageal varices type 1 (GOV1) (Baveno VIII 3.19).
+- Any one criterion suffices. Decompensated cirrhosis: **small** high-risk varices → nonselective beta-blocker (NSBB) only (the only technically feasible option); **large** → NSBB or [[endoscopic-band-ligation|endoscopic variceal ligation (EVL)]] [[aasld-2023-portal-hypertension]].
+- Baveno sizes varices as small **<5 mm** / large **≥5 mm** (Baveno VII 7.5); Baveno VIII 3.19 uses "large" for EVL in NSBB-ineligible compensated patients.
 
-**HVPG:** strata, technique and pitfalls on [[hepatic-venous-pressure-gradient]]. Values that change management here: **≥10 mm Hg** (CSPH → NSBB) and **≥20 mm Hg at the time of bleeding** (→ pre-emptive [[tips|transjugular intrahepatic portosystemic shunt (TIPS)]], on [[variceal-upper-gi-bleeding]]). 12 mm Hg is only the post-TIPS gradient target, not a bleeding threshold.
+**HVPG:** strata, technique and pitfalls on [[hepatic-venous-pressure-gradient]]. Values that change management here: **≥10 mm Hg** (CSPH → NSBB) and **HVPG ≥20 mm Hg**, one Baveno VIII pre-emptive [[tips|transjugular intrahepatic portosystemic shunt (TIPS)]] criterion in acute bleeding (AASLD: measuring HVPG during bleeding is challenging and not recommended) → [[variceal-upper-gi-bleeding]]. 12 mm Hg is the post-TIPS portal pressure gradient target (Baveno VII 1.23), not a bleeding threshold.
 
 **[[interventional-eus-vascular|Endoscopic ultrasound (EUS)-guided portosystemic pressure gradient (EUS-PPG)]]:** direct portal-pressure measurement; favoured **over HVPG when a presinusoidal/noncirrhotic cause is suspected** and in metabolic dysfunction-associated steatohepatitis; pairs with variceal-screening esophagogastroduodenoscopy (EGD) and liver biopsy in one session ([[wang-2026-eus-ppg-delphi-consensus]]).
 
@@ -60,11 +61,16 @@ sources: [easl-2025-autoimmune-hepatitis, asge-2026-esophageal-gastric-varices, 
 
 | Level | Examples |
 |---|---|
-| Prehepatic | PVT, splenic vein thrombosis |
-| Intrahepatic — presinusoidal | Schistosomiasis, [[primary-biliary-cholangitis\|primary biliary cholangitis]], sarcoidosis |
-| Intrahepatic — sinusoidal | **Cirrhosis** (most common), [[alcohol-associated-liver-disease\|alcohol-associated hepatitis]] |
-| Intrahepatic — postsinusoidal | Sinusoidal obstruction syndrome (veno-occlusive disease) |
-| Posthepatic | [[budd-chiari-syndrome\|Budd-Chiari syndrome]], congestive hepatopathy (heart failure, constrictive pericarditis) |
+| Prehepatic (portal vein and branches) | PVT |
+| Intrahepatic — presinusoidal (portal triads) | Schistosomiasis, [[primary-biliary-cholangitis\|primary biliary cholangitis (PBC)]], sarcoidosis, [[porto-sinusoidal-vascular-disorder\|porto-sinusoidal vascular disorder (PSVD)]] |
+| Intrahepatic — sinusoidal | **Cirrhosis** (all causes; most common), [[alcohol-associated-hepatitis\|alcohol-associated hepatitis]] |
+| Intrahepatic — postsinusoidal (central veins) | Sinusoidal obstruction syndrome |
+| Posthepatic (hepatic veins, inferior vena cava) | [[budd-chiari-syndrome\|Budd-Chiari syndrome]], congestive hepatopathy (e.g. pulmonary hypertension, heart failure, constrictive pericarditis) |
+
+*Portal hypertension by site of increased resistance*
+*Source: table from AASLD 2023 Table 1*
+*[[aasld-2023-portal-hypertension|AASLD 2023 Portal Hypertension Guidance]]*
+*PVT = portal vein thrombosis · PBC = primary biliary cholangitis · PSVD = porto-sinusoidal vascular disorder*
 
 - Clinical stages (compensated ± CSPH → decompensated → further decompensated; recompensation): [[cirrhosis]].
 
@@ -74,12 +80,11 @@ sources: [easl-2025-autoimmune-hepatitis, asge-2026-esophageal-gastric-varices, 
 
 *Workup: see [[ascites]] for the ascites/portal-hypertension arm and [[abnormal-liver-chemistries]] for the aetiologic liver-test evaluation.*
 
-- [[porto-sinusoidal-vascular-disorder|Porto-sinusoidal vascular disorder (PSVD)/non-cirrhotic portal fibrosis (NCPF)]] — noncirrhotic intrahepatic PH; biopsy required. **Suspect when signs of PH coexist with HVPG <10 mm Hg or LSM <10 kPa** (Baveno VII 1.13; Baveno VIII 1.6)
-- PVT — prehepatic; HVPG normal; Doppler ultrasound diagnostic
-- [[budd-chiari-syndrome]] — posthepatic; caudate hypertrophy, hepatic vein outflow obstruction
-- Congestive hepatopathy — raised jugular venous pressure; echo confirms; false-positive HVPG
-- [[primary-sclerosing-cholangitis]] — presinusoidal component; HVPG unreliable with a dominant stricture
-- Schistosomiasis — presinusoidal; periportal ("pipestem") fibrosis; travel history; eosinophilia
+Noncirrhotic causes by level: [[#Classification / Typing]]. Decision points:
+
+- **PSVD / non-cirrhotic portal fibrosis (NCPF)** — rule out when signs of PH (varices, ascites, collaterals) coexist with **HVPG <10 mm Hg** (Baveno VII 1.13) or **LSM <10 kPa** (Baveno VIII 1.6, "vascular liver disease")
+- **HVPG may underestimate portal pressure** — PBC (presinusoidal component; Baveno VII 1.11) and some obesity/nonalcoholic steatohepatitis (NASH)-related cirrhosis (AASLD GS 5)
+- [[budd-chiari-syndrome]], congestive hepatopathy — posthepatic
 
 ---
 
@@ -87,109 +92,99 @@ sources: [easl-2025-autoimmune-hepatitis, asge-2026-esophageal-gastric-varices, 
 
 | Test | Purpose |
 |---|---|
-| **HVPG** | Gold standard; prognostic; treatment response |
-| **LSM (VCTE) + platelet count** | cACLD and CSPH staging (below); annual monitoring |
-| Abdominal ultrasound + Doppler | Portal vein patency, hepatofugal flow, splenomegaly, collaterals, ascites |
-| Computed tomography (CT)/magnetic resonance imaging (MRI) | Varices, collaterals, PVT anatomy, [[hepatocellular-carcinoma\|hepatocellular carcinoma (HCC)]] |
-| [[upper-endoscopy\|EGD]] | Varices and high-risk features — indications below |
+| **HVPG** | Gold standard (GS 3); CSPH at ≥10 mm Hg |
+| **LSM (VCTE) + platelet count** | cACLD and CSPH staging (below) |
+| Ultrasound, computed tomography (CT), magnetic resonance imaging (MRI) | Portosystemic collaterals or hepatofugal flow = CSPH (GS 6); ascites; PVT (GS 40, 54); [[hepatocellular-carcinoma\|hepatocellular carcinoma (HCC)]] |
+| [[upper-endoscopy\|EGD]] | Varices and high-risk features — [[#Screening Endoscopy]] |
 
 ### Noninvasive Staging — cACLD and CSPH
 
-**"Rule of Five" (10-15-20-25 kPa)** — same ladder in American Association for the Study of Liver Diseases (AASLD) 2023 Figure 1B and Baveno VIII 1.3–1.8; risk of decompensation and liver-related death rises up the ladder **independent of aetiology** [[baveno-viii-2026-portal-hypertension]] [[aasld-2023-portal-hypertension]].
+**AASLD 2023 (US; the page follows it)** — "Rule of Five" LSM ladder (10-15-20-25 kPa): relative risk of decompensation and liver-related death rises up the ladder (Baveno VIII 1.8: independent of aetiology) [[aasld-2023-portal-hypertension]]. CSPH is diagnosed at **LSM ≥25 kPa irrespective of platelets, 20–24.9 kPa + platelets <150 K/mm³, or 15–19.9 kPa + platelets <110 K/mm³** (GS 7):
 
-| LSM by VCTE (kPa) | Platelets (×10⁹/L) | Interpretation |
-|---|---|---|
-| <10 | — | Rules out cACLD (≤1% 3-y decompensation/death) — **unless** signs of PH → suspect vascular liver disease (1.6) |
-| 10–15 | — | Suggestive of cACLD |
-| **≤15** | **≥150** | **Rules out CSPH** (negative predictive value >90%) — both required (1.15) |
-| >15 | — | Highly suggestive of cACLD |
-| 15–25 without a rule-in/rule-out criterion | — | **Indeterminate** — re-evaluate at 12 mo, or add spleen stiffness measurement (SSM) (1.17) |
-
-**Ruling CSPH in — Baveno VIII 1.16 (any one; new in VIII):**
-
-| Criterion | Threshold | Applies to |
-|---|---|---|
-| ANTICIPATE / ANTICIPATE-NASH estimated probability | **≥75%** | ANTICIPATE-NASH for metabolic dysfunction-associated steatotic liver disease (MASLD) with **body mass index (BMI) ≥30 kg/m²**; ANTICIPATE otherwise |
-| NICER model estimated probability | **≥75%** | Any aetiology |
-| LSM (VCTE) | **≥25 kPa** | Viral and/or alcohol-related; **non-obese (BMI <30) MASLD** |
-| SSM at 100 Hz | **>55 kPa** | Any aetiology |
-
-- ANTICIPATE/NICER are **model outputs** — use the published calculator.
-- Cut-offs less reliable in [[obesity]]/MASLD, primary sclerosing cholangitis with dominant strictures, transaminases >3× upper limit of normal; not validated for non-VCTE elastography.
-  - **Not validated in [[autoimmune-hepatitis|autoimmune hepatitis (AIH)]]:** up to **52%** of patients with AIH and clear signs of PH had LSM below the Baveno cut-offs, and thiopurines/mycophenolate independently lower platelets ([[easl-2025-autoimmune-hepatitis]]). AIH screening rule: [[#Screening Endoscopy]].
-- **SSM's three cut-offs are not interchangeable:** >55 kPa rules CSPH in (1.16c) · <40 kPa spares screening EGD when NSBB is not possible (1.19) · <25 kPa with LSM <15 kPa rules CSPH out after recompensation (7.19b). Detail: [[liver-stiffness-measurement]].
-- **Monitoring:** repeat NITs **every 12 months**; the **most recent value** guides decisions (1.9–1.10). Fasting, confirmation, meaningful-change thresholds: [[liver-stiffness-measurement]].
-
-> [!pitfall] Don't carry Baveno VII numbers forward
-> The ≥60% ANTICIPATE risk bands (LSM 20–25 + platelets <150, or 15–20 + <110) and SSM <21 / >50 kPa (viral only) are **superseded** by the ≥75% probability and >55 kPa (100 Hz) rules ([[baveno-viii-2026-portal-hypertension]]).
-
-**AASLD 2023 noninvasive staging schema** — the same LSM ladder with the stage-specific role of endoscopy, LSM monitoring and non-TE alternatives; its CSPH rule-in bands with platelets are the Baveno VII ANTICIPATE bands in the pitfall above [[aasld-2023-portal-hypertension]]:
-
-| Stage | LSM by TE | Rule-in / rule-out (TE) | LSM monitoring: indication, frequency |
+| Stage | LSM by transient elastography (TE) | Rule-in / rule-out (TE) | LSM monitoring: indication, frequency |
 |---|---|---|---|
 | **No cACLD, possible liver fibrosis** | 5–9.9 kPa | < 10 kPa rules out cACLD | If suspecting fibrosis progression · every 3–5 years |
-| **Possible cACLD, no CSPH** | 10–14.9 kPa | < 15 kPa and Plt ≥ 150 rules out CSPH | To assess for CSPH and/or Baveno VI endoscopic criteria · annually |
-| **Certain cACLD, probable CSPH** | 15–19.9 kPa | ≥ 15 kPa rules in cACLD · 15–20 kPa and Plt < 110† rules in CSPH · < 20 kPa and Plt ≥ 150‡ rules out VNT | To assess for CSPH and/or Baveno VI endoscopic criteria · annually |
+| **Possible cACLD, no CSPH** | 10–14.9 kPa | < 15 kPa and platelets (Plt) ≥ 150 rules out CSPH | To assess for CSPH and/or Baveno VI endoscopic criteria · annually |
+| **Certain cACLD, probable CSPH** | 15–19.9 kPa | ≥ 15 kPa rules in cACLD · 15–20 kPa and Plt < 110† rules in CSPH · < 20 kPa and Plt ≥ 150‡ rules out varices needing treatment (VNT) | To assess for CSPH and/or Baveno VI endoscopic criteria · annually |
 | **Certain cACLD, highly probable CSPH** | ≥ 20 kPa | 20–25 kPa and Plt < 150† or ≥ 25 kPa† rules in CSPH | If expecting progression or regression§ · annually |
 | **Decompensated stage** | No role for LSM after decompensation | — | LSM only indicated if recompensation |
 
 *Noninvasive staging of advanced chronic liver disease by liver stiffness*
-*Source: table from the AASLD 2023 portal hypertension guidance noninvasive-test staging figure*
+*Source: redrawn as a table from AASLD 2023 Figure 3*
 *[[aasld-2023-portal-hypertension|AASLD 2023 Portal Hypertension Guidance]]*
 *cACLD = compensated advanced chronic liver disease · CSPH = clinically significant portal hypertension · LSM = liver stiffness measurement · TE = transient elastography · Plt = platelet count (×10⁹/L) · VNT = varices needing treatment*
 
 | Alternative to TE¶ | Rule out cACLD | Diagnose cACLD | Predict varices, decompensation |
 |---|---|---|---|
-| MRE | < 3.0 kPa | ≥ 3–4 kPa | ≥ 4–5 kPa |
-| pSWE/ARFI | < 1.3–1.7 m/s | ≥ 1.7–2.1 m/s | ≥ 2.4 m/s |
-| 2D-SWE | < 7–8 kPa | 13–16 kPa | ≥ 17–20 kPa |
-| ELF | < 7.7 | ≥ 9.8 | ≥ 10.5–11.3 |
+| Magnetic resonance elastography (MRE) | < 3.0 kPa | ≥ 3–4 kPa | ≥ 4–5 kPa |
+| Point shear wave elastography / acoustic radiation force impulse (pSWE/ARFI) | < 1.3–1.7 m/s | ≥ 1.7–2.1 m/s | ≥ 2.4 m/s |
+| Two-dimensional shear wave elastography (2D-SWE) | < 7–8 kPa | 13–16 kPa | ≥ 17–20 kPa |
+| Enhanced liver fibrosis (ELF) | < 7.7 | ≥ 9.8 | ≥ 10.5–11.3 |
 
 *Cut-offs for alternatives to transient elastography*
-*Source: table from the AASLD 2023 portal hypertension guidance noninvasive-test staging figure*
+*Source: redrawn as a table from AASLD 2023 Figure 3*
 *[[aasld-2023-portal-hypertension|AASLD 2023 Portal Hypertension Guidance]]*
 *TE = transient elastography · cACLD = compensated advanced chronic liver disease · MRE = magnetic resonance elastography · pSWE = point shear wave elastography · ARFI = acoustic radiation force impulse imaging · 2D-SWE = two-dimensional shear wave elastography · ELF = enhanced liver fibrosis*
 
-† ANTICIPATE model, for hepatitis B virus (HBV), hepatitis C virus (HCV), alcohol-associated liver disease and lean nonalcoholic fatty liver disease (NAFLD; BMI < 30 kg/m²); positive predictive value > 90% for LSM ≥ 25 kPa, > 60% for the LSM + platelet criteria. ‡ Baveno VI criteria for variceal screening. § A ≥ 20% change is accepted as clinically significant. ¶ Cut-offs for non-TE elastography and laboratory-based tests are not solidly validated — interpret with caution; the rule-out column derives from normal-range values and/or F0 vs F1–4 cut-offs.
+† ANTICIPATE model, for hepatitis B virus (HBV), hepatitis C virus (HCV), alcohol-associated liver disease and lean nonalcoholic fatty liver disease (NAFLD; body mass index [BMI] < 30 kg/m²); positive predictive value > 90% for LSM ≥ 25 kPa, > 60% for the LSM + platelet criteria. ‡ Baveno VI criteria for variceal screening. § A ≥ 20% change is accepted as clinically significant. ¶ Cut-offs for non-TE elastography and laboratory-based tests are not solidly validated — interpret with caution; the rule-out column derives from normal-range values and/or F0 vs F1–4 cut-offs.
+
+- **Use with caution** (poorer calibration) in [[obesity]] and NAFLD/NASH, alanine aminotransferase >3× upper limit of normal, and [[primary-sclerosing-cholangitis|primary sclerosing cholangitis]] with dominant stricture(s); LSM >25 kPa has positive predictive value >90% for CSPH in viral, alcohol-associated and lean NAFLD but **only 63% with obesity and NASH** [[aasld-2023-portal-hypertension]].
+- **[[autoimmune-hepatitis|Autoimmune hepatitis (AIH)]]:** the LSM rule-out cut-off needs validation — up to **52%** with clear signs of PH had LSM below the recommended cut-offs, and thiopurines/mycophenolate may further lower platelets; the LSM + platelet criteria were still useful for selecting patients for screening EGD ([[easl-2025-autoimmune-hepatitis]]).
+
+**Baveno VIII — additions and differences** [[baveno-viii-2026-portal-hypertension]]:
+
+| Decision | Baveno VIII | US position |
+|---|---|---|
+| Rule out CSPH (1.15) | **LSM ≤15 kPa and platelets ≥150 ×10⁹/L** (negative predictive value >90%) | AASLD: LSM <15 kPa + platelets >150 K/mm³ (Figure 3 prints ≥150) |
+| Rule in CSPH (1.16, any one) | Estimated probability **≥75%** by ANTICIPATE (ANTICIPATE-NASH for metabolic dysfunction-associated steatotic liver disease [MASLD] with BMI ≥30 kg/m²) or NICER · **LSM ≥25 kPa** in viral/alcohol-related or non-obese (BMI <30) MASLD · spleen stiffness measurement (**SSM, 100 Hz) >55 kPa** | AASLD GS 7 LSM + platelet bands (above) |
+| Indeterminate (1.17) | Neither rule-out nor rule-in met → re-evaluation at 12 mo may be preferred (weak); SSM may improve classification (1.13) | — |
+| LSM <10 kPa with signs of PH (1.6) | Suspect vascular liver disease | — |
+| Monitoring (1.9–1.10) | Repeat NITs every 12 mo in cACLD; the **most recent value** guides decisions | AASLD: annual LSM (figure above) |
+
+*Where Baveno VIII adds to or differs from the AASLD noninvasive CSPH rules*
+*Source: built from Baveno VIII Statements 1.6, 1.9–1.10, 1.13 and 1.15–1.17, beside AASLD GS 7 and its staging figure*
+*[[baveno-viii-2026-portal-hypertension|Baveno VIII (2026)]] · [[aasld-2023-portal-hypertension|AASLD 2023 Portal Hypertension Guidance]]*
+*CSPH = clinically significant portal hypertension · LSM = liver stiffness measurement · MASLD = metabolic dysfunction-associated steatotic liver disease · BMI = body mass index · SSM = spleen stiffness measurement · NIT = noninvasive test · GS = guidance statement*
+
+> [!pitfall] Two CSPH rule-in systems
+> AASLD GS 7 keeps the LSM + platelet bands; Baveno VIII replaced them with model probability ≥75% and SSM >55 kPa, and Baveno VII's SSM <21 / >50 kPa (viral only) is superseded. US practice follows AASLD ([[aasld-2023-portal-hypertension]]; [[baveno-viii-2026-portal-hypertension]]).
+
+- **SSM cut-offs are not interchangeable:** >55 kPa rules CSPH in (1.16c) · <40 kPa spares EGD when NSBB is not possible (1.19) · <25 kPa with LSM <15 kPa supports CSPH resolution after recompensation (7.19). Fasting, confirmation, meaningful-change thresholds: [[liver-stiffness-measurement]].
 
 ### Screening Endoscopy
 
-**Baveno VIII — the NSBB question comes first** [[baveno-viii-2026-portal-hypertension]]:
+**cACLD + CSPH — ASGE 2026 (newest US; the page follows it):** carvedilol, **with surveillance EGD at least every 12 months** (conditional, low quality); cannot receive or tolerate carvedilol → **EGD at least every 12 months, band ligation as needed** [[asge-2026-esophageal-gastric-varices]]. Differs from AASLD GS 14/16 and Baveno VIII 3.18 (on an NSBB → no screening EGD); full comparison and flowchart: [[nonselective-beta-blockers]].
 
-- **On an NSBB → no screening EGD** (3.18); AASLD concordant — CSPH by TE → start NSBB, no screening EGD; TE unavailable → screen all cirrhosis (guidance statements [GS] 14–16) [[aasld-2023-portal-hypertension]].
-- **Cannot take an NSBB → EGD, unless LSM <20 kPa *and* platelets ≥150 ×10⁹/L (Baveno VI), or SSM <40 kPa** (1.19).
-- **No varices on index EGD (NSBB-ineligible) → repeat EGD in 2 y if aetiology active, 3 y if removed/suppressed** (1.20; replaces Baveno VII yearly TE + platelets).
-- **PSVD/NCPF:** LSM criteria **do not apply** (8.48); EGD may be avoided if **SSM <40 kPa and bilirubin <1 mg/dL** (8.47).
-- **With HCC (1.21–1.23):** macrovascular invasion → NITs may not apply; Barcelona Clinic Liver Cancer (BCLC) 0–C → LSM ≤15 + platelets ≥150 rules out CSPH, EGD may be avoided; BCLC 0–A without a >5 cm right-lobe nodule → ANTICIPATE ≥75% suggests CSPH.
+**Skipping EGD — Baveno VI criteria** (ASGE 2026, conditional, low certainty) [[asge-2026-esophageal-gastric-varices]]:
 
-**American Society for Gastrointestinal Endoscopy (ASGE) 2026 on Baveno VI** (conditional, low certainty) [[asge-2026-esophageal-gastric-varices]]:
-
-- LSM <20 kPa **and** platelets >150,000/µL → skip EGD, **reassess annually**. A **rule-out test only** (sensitivity 0.97, specificity 0.32).
-- **Do not apply in:** prior decompensation or variceal bleeding · current NSBB · HCC · splenectomy · liver transplant · **BMI ≥40 kg/m²** · children/adolescents.
-- ASGE **did not endorse the SSM limb** (prospective miss rate for high-risk varices lower with Baveno VI than Baveno VII).
+- **LSM <20 kPa *and* platelets >150,000/µL → screening EGD may be avoided; reassess annually**, scope when LSM ≥20 kPa or platelets ≤150,000/µL. Rule-out test only (sensitivity 0.97, specificity 0.32).
+- **Do not apply in:** prior decompensation or variceal bleeding · current NSBB · HCC · splenectomy · liver transplant · **BMI ≥40 kg/m²** · children/adolescents. Presumes access to transient elastography.
+- ASGE **did not endorse SSM** (Baveno VII's SSM ≤40 kPa limb): a prospective study missed fewer high-risk varices with Baveno VI.
 
 > [!pitfall] Exactly 150 ×10⁹/L splits the guidelines
-> ASGE scopes at platelets **≤150**; Baveno exempts at **≥150** — at exactly 150, ASGE scopes and Baveno does not ([[asge-2026-esophageal-gastric-varices]]; [[baveno-viii-2026-portal-hypertension]]).
+> ASGE scopes at platelets **≤150**; Baveno VIII 1.19 exempts at **≥150** — at exactly 150, ASGE scopes and Baveno does not ([[asge-2026-esophageal-gastric-varices]]; [[baveno-viii-2026-portal-hypertension]]).
 
-**[[autoimmune-hepatitis|Autoimmune hepatitis (AIH)]]-related cirrhosis — its own, lower-bar rule** ([[easl-2025-autoimmune-hepatitis]], both strong, LoE 3):
+**NSBB-ineligible — intervals in AASLD and Baveno VIII** (ASGE 2026: at least every 12 months):
 
-- **Screen with upper endoscopy for varices needing treatment (VNT) at LSM ≥20 kPa *or* platelets ≤150 ×10⁹/L** — either one is enough.
-- **Also screen below that LSM** when indirect signs of PH are present: **splenomegaly, increased portal vein diameter, collateral veins**.
-- Why it differs: the Baveno rule-out pair is not validated in AIH (see [[#Noninvasive Staging — cACLD and CSPH]]), so the AIH guideline scopes on a single criterion rather than requiring both.
+| Finding at EGD | AASLD (GS 17–18) | Baveno VIII |
+|---|---|---|
+| No varices | Every **2 y** if disease uncontrolled, **3 y** if controlled | Every **2 y** if aetiology active, **3 y** if removed/suppressed (1.20) |
+| Varices, not bled | Every **1 y** if uncontrolled, **2 y** if controlled | — |
+| High-risk / large varices | EVL (GS 19) | EVL for large varices, oesophageal varices (OV) or GOV1 (3.19) |
 
-```mermaid
-flowchart TD
-    A["cACLD / compensated cirrhosis<br/>CSPH present by any Baveno VIII criterion<br/>(LSM ≥25 kPa, or ANTICIPATE/NICER ≥75%,<br/>or SSM >55 kPa, or HVPG ≥10 mmHg)"] --> B{"NSBB candidate?"}
-    B -->|"Yes"| C["Start carvedilol<br/>NO screening endoscopy"]
-    B -->|"No — contraindication<br/>or intolerance"| D{"LSM <20 kPa AND platelets ≥150,<br/>OR SSM <40 kPa?"}
-    D -->|"Yes"| E["No endoscopy needed"]
-    D -->|"No"| F["Screening EGD"]
-    F --> G{"Large varices<br/>(OV or GOV1)?"}
-    G -->|"Yes"| H["EVL to prevent<br/>first variceal bleeding"]
-    G -->|"No"| I["Repeat EGD<br/>2 y if aetiology active<br/>3 y if aetiology removed/suppressed"]
-```
+*Surveillance endoscopy intervals when NSBB is contraindicated or not tolerated*
+*Source: built from AASLD 2023 GS 17–19 and Baveno VIII Statements 1.20 and 3.19*
+*[[aasld-2023-portal-hypertension|AASLD 2023 Portal Hypertension Guidance]] · [[baveno-viii-2026-portal-hypertension|Baveno VIII (2026)]]*
+*EGD = esophagogastroduodenoscopy · EVL = endoscopic variceal ligation · OV = oesophageal varices · GOV1 = gastroesophageal varices type 1 · NSBB = nonselective beta-blocker*
 
-*Source: [[baveno-viii-2026-portal-hypertension]] statements 1.19–1.23, 3.18–3.19, 8.47–8.48. OV = oesophageal varices.*
+- Baveno VIII 1.19 also spares EGD at **SSM <40 kPa**.
+- **TE unavailable** and NSBB contraindicated/not considered → endoscopic surveillance of all cirrhosis; no varices → repeat every 2 y (ongoing injury) or 3 y (quiescent); new decompensation → repeat EGD; varices of any size → NSBB (GS 15). On an NSBB, screening not needed (GS 16) [[aasld-2023-portal-hypertension]].
+
+**Special groups:**
+
+- **AIH-related cirrhosis:** screen for varices needing treatment at **LSM ≥20 kPa or platelets ≤150 ×10⁹/L** (level of evidence [LoE] 3, strong); **lower LSM with indirect signs of PH** (splenomegaly, increased portal vein diameter, collateral veins) → screen too (LoE 3, strong) [[easl-2025-autoimmune-hepatitis]].
+- **PSVD/NCPF:** LSM criteria **do not apply** (8.48); EGD may be avoided if **SSM <40 kPa and bilirubin <1 mg/dL** (8.47) [[baveno-viii-2026-portal-hypertension]].
+- **HCC (1.21–1.23):** macrovascular invasion → NITs may not apply; Barcelona Clinic Liver Cancer (BCLC) 0–C → LSM ≤15 + platelets ≥150 rules out CSPH, EGD may be avoided; BCLC 0–A without a >5 cm right-lobe nodule → ANTICIPATE ≥75% may be highly suggestive of CSPH.
 
 ---
 
@@ -197,25 +192,26 @@ flowchart TD
 
 ### Prevention of Decompensation (Compensated CSPH)
 
-- **CSPH → [[nonselective-beta-blockers|NSBB]], carvedilol preferred — *recommended* to prevent decompensation and improve survival** (Baveno VIII 3.15, level of evidence [LoE] 2, strong; Baveno VII 5.14 said "consider"). **No CSPH → no NSBB** (3.16) [[baveno-viii-2026-portal-hypertension]]; AASLD GS 1, 9, 11–12 concordant [[aasld-2023-portal-hypertension]].
-- **Carvedilol:** 6.25 mg once daily → twice daily after 3 days; maintenance **6.25–12.5 mg/day**; keep systolic blood pressure **≥90 mm Hg**, no heart-rate target (GS 2) [[aasld-2023-portal-hypertension]]. Titration, contraindications, dose reduction: [[nonselective-beta-blockers]].
-- **NSBB stopped or not tolerated → EGD** for high-risk varices needing EVL (GS 24).
-- **Treat the aetiology** — [[hepatitis-c|hepatitis C virus (HCV)]] [[direct-acting-antivirals|direct-acting antivirals]], [[chronic-hepatitis-b|hepatitis B virus (HBV)]] nucleos(t)ide analogues, [[autoimmune-hepatitis|autoimmune hepatitis]] immunosuppression, **complete alcohol abstinence (favoured over reduction)** — can lower HVPG (GS 10; Baveno VIII 2.1–2.2). **CSPH can persist after cure → reassess** (3.14b); address obesity, diabetes, alcohol (3.8).
+- **CSPH → [[nonselective-beta-blockers|NSBB]], carvedilol preferred, to prevent decompensation** — AASLD GS 1, 11–12 ("should be considered", preferably carvedilol 12.5 mg/day); ASGE 2026 suggests carvedilol (+ EGD at least every 12 months — [[#Screening Endoscopy]]); Baveno VIII 3.15 *recommends* it, also to improve survival (LoE 2, strong). **No CSPH → no NSBB** (GS 9; Baveno VIII 3.16) [[aasld-2023-portal-hypertension]] [[asge-2026-esophageal-gastric-varices]] [[baveno-viii-2026-portal-hypertension]].
+- **Carvedilol:** 6.25 mg once daily → twice daily after 3 days (AASLD Table 3); maintenance **6.25–12.5 mg/day** (GS 2); keep systolic blood pressure **≥90 mm Hg**, no heart-rate target [[aasld-2023-portal-hypertension]]. Titration, contraindications, dose reduction: [[nonselective-beta-blockers]].
+- **NSBB stopped (persistent systolic blood pressure <90 mm Hg or severe adverse effects) → EGD** for high-risk varices needing EVL (GS 24).
+- **Treat the aetiology** — [[hepatitis-c|HCV]] [[direct-acting-antivirals|direct-acting antivirals]], [[chronic-hepatitis-b|HBV]] nucleos(t)ide analogues, [[autoimmune-hepatitis|autoimmune hepatitis]] immunosuppression; lifestyle modification and treating the underlying disease are prioritized (GS 10). Successful aetiological treatment can improve PH and reduce decompensation (Baveno VIII 3.14a); alcohol-related: **complete abstinence favoured over reduction** (2.2, strong). **CSPH can persist after cure → reassess** (3.14b); manage diabetes and overweight/obesity (3.8).
 - **After HCV cure** (sustained virological response, no co-factors) with **LSM <12 kPa + platelets >150 ×10⁹/L** → discharge from PH surveillance; **continue [[hcc-surveillance|HCC surveillance]]** (Baveno VII 3.7) [[baveno-vii-2022-portal-hypertension]].
 - **Stopping the NSBB:** only on **confirmed CSPH resolution** — HVPG <10 mm Hg *measured off* the NSBB, or LSM <10 kPa, or LSM <15 + SSM <25 kPa (Baveno VIII 7.16–7.19) → [[nonselective-beta-blockers]].
-- HCC + CSPH: decompensation prevention stays relevant at every oncological stage (3.17). Regular periodontal care may lower decompensation risk (3.23). Aspirin not discouraged where indicated (Baveno VII 4.3).
-- **TIPS: not for preventing decompensation** (3.20a, LoE 5 strong; AASLD GS 21). **Pre-operative TIPS may be considered before major surgery** (3.20b; GS 58; [[acg-2025-perioperative-cirrhosis]] Rec 3) → [[tips]].
+- HCC + CSPH: decompensation prevention stays relevant at every oncological stage (3.17). Aspirin not discouraged where indicated (Baveno VII 4.3).
+- **TIPS: not for preventing decompensation** or as primary prophylaxis of variceal bleeding (AASLD GS 21; Baveno VIII 3.20a, LoE 5 strong).
+- **Pre-operative TIPS:** CSPH **with another TIPS indication (e.g. refractory ascites)** → suggest pre-operative TIPS to reduce postoperative morbidity and mortality (American College of Gastroenterology [ACG] 2025 Rec 3, conditional, very low) [[acg-2025-perioperative-cirrhosis]]; AASLD GS 58: case by case; Baveno VIII 3.20b: may be considered before major surgery (weak) → [[tips]].
 
 > [!pitfall] Statins and anticoagulants are not PH therapy
-> Evidence is insufficient to use either to prevent decompensation (Baveno VIII 3.22, 4.11; Baveno VII had "encouraged" statins) — give them **only for their own indications**; statin toxicity is higher in CTP C (simvastatin ≤20 mg/d in CTP B/C, Baveno VII 4.2) ([[baveno-viii-2026-portal-hypertension]]).
+> Insufficient evidence to use either to prevent decompensation (Baveno VIII 3.22); statins not recommended to prevent further decompensation (4.11) — give both **only for their own indications**, minding higher statin toxicity in Child-Pugh C ([[baveno-viii-2026-portal-hypertension]]). Baveno VII had "encouraged" statins with an approved indication (simvastatin max 20 mg/d in Child-Pugh B/C, 4.1–4.2).
 
-- CIRROXABAN (rivaroxaban 10 mg/d, CTP 7–10): primary endpoint **not met** (p = 0.058), more non-PH bleeding ([[puente-2025-cirroxaban-rivaroxaban-cirrhosis]]) → [[cirrhosis-hemostasis]].
+- CIRROXABAN (rivaroxaban 10 mg/d, CTP 7–10): primary endpoint **not met**, more non-PH bleeding ([[puente-2025-cirroxaban-rivaroxaban-cirrhosis]]) → [[cirrhosis-hemostasis]].
 
 ### Primary Prophylaxis of Variceal Bleeding
 
-- **Compensated with CSPH:** NSBB (carvedilol), varices or not (GS 14, 23).
-- **NSBB-ineligible + large varices (OV/GOV1) → EVL** (Baveno VIII 3.19; GS 19). EVL had more complications and mortality than NSBB in one meta-analysis → NSBB preferred if tolerated. Session/surveillance intervals: [[endoscopic-band-ligation]].
-- **Decompensated, never bled, not on NSBB → annual EGD** (GS 22); high-risk varices → NSBB (preferred) or EVL (GS 23) [[aasld-2023-portal-hypertension]].
+- **Compensated with CSPH:** NSBB (carvedilol), varices or not (GS 12, 14); ASGE adds surveillance EGD at least every 12 months.
+- **NSBB-ineligible + high-risk varices → EVL** (GS 19; Baveno VIII 3.19: large OV/GOV1). Intervals: [[#Screening Endoscopy]]; session schedule: [[endoscopic-band-ligation]].
+- **Decompensated, never bled, not on NSBB → annual EGD** (GS 22); high-risk varices → NSBB or EVL, **NSBB (incl. carvedilol) preferred** for benefits beyond bleeding prevention (GS 23) — a network meta-analysis found more complications and higher mortality with EVL [[aasld-2023-portal-hypertension]].
 
 ### Acute Variceal Bleeding and Secondary Prophylaxis
 
@@ -225,7 +221,7 @@ Acute variceal hemorrhage — resuscitation, vasoactive drugs, antibiotics, endo
 
 *Ascites management itself: [[ascites]].*
 
-- **Ascites + varices of any size → carvedilol/conventional NSBB (cNSBB), carvedilol preferred** — prevents first bleed (LoE 1 strong) and ascites complications (LoE 3 strong) (Baveno VIII 4.4; Baveno VII size split dropped). **NSBB-ineligible → endoscopic therapy alone** (4.5).
+- **Ascites + varices → carvedilol/conventional NSBB (cNSBB), carvedilol preferred** — prevents first bleed (LoE 1 strong) and ascites complications (LoE 3 strong) (Baveno VIII 4.4, no size threshold; Baveno VII split by size). **NSBB-ineligible → endoscopic therapy alone** (4.5). US rule is varix-based: high-risk varices → NSBB (preferred) or EVL (GS 23, [[#Primary Prophylaxis of Variceal Bleeding]]).
 - **Dose-reduce or stop** for persistent systolic blood pressure <90 or mean arterial pressure <65 mm Hg and/or [[aki-in-cirrhosis|hepatorenal syndrome–acute kidney injury]]; **re-titrate once recovered** (4.6–4.7) → [[nonselective-beta-blockers]].
 - Treat the aetiology after the first decompensation (4.2, 6.2).
 - **No long-term primary antibiotic prophylaxis** after a first decompensation (4.12 — reverses Baveno VII 4.6); post-[[spontaneous-bacterial-peritonitis|spontaneous bacterial peritonitis]] secondary prophylaxis unchanged (6.21).
@@ -240,18 +236,21 @@ Acute variceal hemorrhage — resuscitation, vasoactive drugs, antibiotics, endo
 | **GOV1** | Along the **lesser curvature** (continuation of esophageal varices) | Lesser curve | Like esophageal varices; treat comparably |
 | **GOV2** | Along the **greater curvature**/fundus | **Cardiofundal** | Higher treatment failure, rebleeding, mortality |
 | **IGV1** | Isolated gastric varix (IGV) in the **fundus** | **Cardiofundal** | Higher treatment failure, rebleeding, mortality |
-| **IGV2** | Isolated, elsewhere in the stomach (or ectopic) | Distal | — |
+| **IGV2** | Isolated, elsewhere in the stomach | Distal | — |
 
-*American Gastroenterological Association (AGA) location scheme mapped onto Sarin; both are in use ([[aga-2021-bleeding-gastric-varices]]).*
+*Sarin classification of gastric varices with the AGA location groups*
+*Source: Sarin types and behaviour from the AASLD 2023 text; location groups from the American Gastroenterological Association (AGA) 2021 Figure 1 mapping (both schemes are in use)*
+*[[aasld-2023-portal-hypertension|AASLD 2023 Portal Hypertension Guidance]] · [[aga-2021-bleeding-gastric-varices|AGA 2021 Bleeding Gastric Varices Update]]*
+*GOV = gastroesophageal varices · IGV = isolated gastric varices · AGA = American Gastroenterological Association*
 
-- **Gastric varices (GV)** ([[aga-2021-bleeding-gastric-varices]]): in **17%–25%** of PH; bleed less often than esophageal but **more severely** (**16%–45% at 3 y**). **Up to 85% of cardiofundal GV drain via a gastrorenal shunt** — basis for transvenous obliteration ([[tips]]). Record Sarin type, **size**, **stigmata** (discolored marks, platelet plugs); evidence weak, advice ungraded.
-- **GV = CSPH** → NSBB, particularly carvedilol, for decompensation prevention (Baveno VIII 3.21a); evaluate for PVT (GS 40). **Isolated splenic vein thrombosis** causing GV → splenectomy, splenic vein stenting or splenic artery embolization (GS 47).
-- **Primary prophylaxis, high-risk GOV2/IGV1, NSBB contraindicated/not tolerated** — in expert centres consider **endoscopic injection** (LoE 2 strong), **EUS-guided therapy** (LoE 4 weak) or **[[variceal-obliteration|transvenous obliteration]]** (LoE 3 weak) (3.21b; new vs Baveno VII; matches AASLD GS 41). **Not on top of an NSBB** (3.21c). No TIPS or balloon-occluded retrograde transvenous obliteration for unbled fundal varices (GS 42).
+- **Gastric varices (GV)** bleed less often than esophageal varices but **more severely**; **up to 85% of cardiofundal GV have a gastrorenal shunt** — basis for transvenous obliteration. Record Sarin type, **size** and **stigmata** (discolored marks, platelet plugs) (ungraded advice) [[aga-2021-bleeding-gastric-varices]].
+- **GV = CSPH** → consider NSBB to prevent rebleeding and decompensation, and investigate for PVT (GS 40); Baveno VIII 3.21a: particularly carvedilol. **Bleeding GV from isolated splenic vein thrombosis** → evaluate for splenectomy, splenic vein stenting or splenic artery embolization (GS 47).
+- **Primary prophylaxis, high-risk GOV2/IGV1 (criteria: [[#Severity Assessment]]), NSBB contraindicated/not tolerated** → **endoscopic cyanoacrylate injection** may be considered (GS 41). Baveno VIII 3.21b also allows **EUS-guided therapy** (LoE 4 weak) or **[[variceal-obliteration|transvenous obliteration]]** (LoE 3 weak) beside endoscopic injection (LoE 2 strong), in expert centres; limited evidence for adding any of these **on top of an NSBB** (3.21c). No TIPS or balloon-occluded retrograde transvenous obliteration for unbled fundal varices (GS 42).
 - **Bleeding GV** (bimodal acute + definitive pathway, technique, follow-up): [[variceal-upper-gi-bleeding]].
 
 ### Portal Hypertensive Gastropathy (PHG) and GAVE
 
-*Grading and full treatment: [[portal-hypertensive-gastropathy]] and [[gastric-antral-vascular-ectasia|gastric antral vascular ectasia (GAVE)]].*
+*Grading and full treatment: [[portal-hypertensive-gastropathy|portal hypertensive gastropathy (PHG)]] and [[gastric-antral-vascular-ectasia|gastric antral vascular ectasia (GAVE)]].*
 
 - **Greater-than-mild PHG → presume CSPH → consider NSBB** to prevent decompensation (GS 48). Acute severe PHG bleeding: vasoactive therapy 2–5 d (GS 49); NSBB against rebleeding (GS 50); **TIPS if transfusion-dependent despite NSBB** (GS 51; Baveno VIII 5.44) [[aasld-2023-portal-hypertension]].
 - **Distinguish PHG from GAVE** — PHG responds to portal-pressure reduction; transfusion-dependent **GAVE → band ligation over [[argon-plasma-coagulation|argon plasma coagulation]]** (Baveno VIII 5.43).
@@ -263,10 +262,10 @@ Acute variceal hemorrhage — resuscitation, vasoactive drugs, antibiotics, endo
 **[[liver-disease-in-pregnancy|Pregnancy]] (GS 55–56)** [[aasld-2023-portal-hypertension]]:
 
 - Cirrhosis or noncirrhotic PH planning pregnancy → **EGD within 1 year of conception**; unscreened pregnant patient → **EGD early in the second trimester**.
-- Medium/large varices → NSBB or EVL (**EVL if red wale marks**); carvedilol may cause more fetal growth retardation than propranolol.
+- Medium/large varices → NSBB or EVL, **EVL preferred with cherry red spots or red wale signs**; weak evidence (cardiac use) that carvedilol causes **less** fetal growth retardation than propranolol.
 - Acute variceal bleeding: **avoid [[terlipressin]]** (uterine stimulation); use somatostatin/octreotide.
 
-**Children (Baveno VIII 1.24–1.27):** leading causes are **extrahepatic portal vein obstruction** and **biliary-atresia advanced chronic liver disease**. LSM/SSM cut-offs unvalidated → combine NITs (e.g. **age-adjusted spleen-length Z-score + platelets + albumin**) to predict high-risk varices and time endoscopy [[baveno-viii-2026-portal-hypertension]]. Paediatric PVT: [[portal-vein-thrombosis]].
+**Children (Baveno VIII 1.24–1.27):** leading causes **extrahepatic portal vein obstruction** and biliary atresia; LSM/SSM cut-offs unvalidated → combine NITs (e.g. **age-adjusted spleen-length Z-score + platelets + albumin**) [[baveno-viii-2026-portal-hypertension]]. Paediatric PVT: [[portal-vein-thrombosis]].
 
 **Transesophageal echocardiography:** routine EGD beforehand is **not** recommended in cirrhosis (GS 57).
 

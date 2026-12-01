@@ -10,6 +10,8 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 **Skipped:** queue pages citing an unverified NCCN source page (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads) — NCCN EULA hold, Nick's decision pending; [[drug-induced-liver-injury]] ([[aasld-2022-dili]] needs re-extraction).
 
+**Status:** stopped by budget. 2 pages verified (1 with full review), 4 source pages verified, 1 page reviewed but awaiting its Verification check ([[portal-hypertension]]).
+
 **Pages:**
 
 - [[nausea-and-vomiting]] — verify-only (already quality-reviewed 2026-11-12). Gate: 1 OTHER ("1 month" — Rome V p. 11 prints "persist ≥1 month", supported), 1 NOMATCH (ACG 2022 gastric-emptying line; verifier confirmed). Fresh verifier, all 7 raw PDFs, ~75 claims: **0 management, 4 minor**, all fixed — Rome V CNVS criterion 2 now includes rumination; ACPO credited with pain/distension (vomiting is volvulus-only in ASGE 2020); brain imaging no longer names "CT or MRI" and reads imaging + neurology referral; "acute hepatic porphyria" → "hepatic porphyria" as AGA 2024 CVS prints it. *Fix every copy:* card `nausea-and-vomiting` Back Extra (CNVS rumination; brain imaging wording) edited in place. `verified: 2026-12-01`.
@@ -20,6 +22,11 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
   - *Gate:* 0 ABSENT/OTHER, 1 NOMATCH (the D1/D2 conflict line — verifier confirmed).
   - *Verify* (fresh agent, ~110 claims, flowchart arrows included): **0 management, 2 minor**, fixed — D1 evidence (Doppler grading, anicteric cholestasis) no longer credited to D4; unsupported "no graded severity score" removed.
   - *Fix every copy:* APC wording also fixed on [[hht-2020-second-international-guidelines]] and card [bbe014] (above); the HHT 2020 source page's Contradictions now says ACG 2020 governs liver screening and points to [[shovlin-2000-curacao-criteria]] (out-of-date "cannot print the criteria" note removed). No other copies.
+
+- [[portal-hypertension]] — **reviewed, NOT verified** (budget ended before the independent check; no `quality_reviewed:`/`verified:` set → requeues as review+verify).
+  - *Review* (subagent): page restructured so US guidance governs (AASLD 2023, ASGE 2026, ACG 2025) with Baveno VIII as the differing view. Management fixes: carvedilol in pregnancy direction reversed to the source (AASLD: weak evidence of *less* fetal growth retardation than propranolol); "on NSBB → no screening EGD" replaced by ASGE 2026 carvedilol + surveillance EGD ≥ every 12 months; AASLD GS 7 CSPH rule-in no longer called "superseded"; ACG 2025 Rec 3 qualifier (another TIPS indication) restored; EASL AIH screening wording. ~10 minor locator/scope fixes; unsourced DDx details removed. Old-style Baveno flowchart removed (it contradicted the US position; NSBB page owns the pathway); tables added (Baveno VIII vs AASLD noninvasive CSPH staging; intervals without NSBB) with 4-line captions. Body still ~3,300 words — the AASLD Figure 3 alternatives table should move to [[liver-stiffness-measurement]] (owner lacks it; not deleted).
+  - *Gate:* 14 flags; the reviewer reports the 4 ABSENT are figure-only cutoffs read on rendered AASLD p. 9, OTHER = Baveno numbers beside US citations, 2 NOMATCH paraphrases. **Next pass: re-run the gate and the Verification check.**
+  - *Fix every copy:* card `portal-hypertension` — 2 Back Extra lines with the reversed carvedilol-in-pregnancy claim corrected (AASLD p. 1201 passage confirmed). [[tips]] — ACG 2025 Rec 3 qualifier added as the US position under the Baveno 3.20 line; source added; `index.md` row → 10 sources. Card file may still test "on NSBB → no screening EGD" — for the card pass.
 
 **Source pages verified (fresh agent each, raw PDF only):**
 
