@@ -6,6 +6,26 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-01] update | Card pass — dedup, re-card 7 verified pages, card quality review (manual, $10)
+
+**Dedup:** 5 candidate pairs judged — 2 merged (EoE food-bolus biopsy `ee010b` → `ingested-foreign-body` [f06014]; GOO covered/uncovered stent `0c1008` → `gastric-outlet-obstruction` [0c1005]), 3 distinct (cirrhosis vs hospitalized nutrition targets; hyperemesis vs Wernicke thiamine; ACLF vs cirrhosis protein).
+
+**Pages re-carded (verified, stale):**
+
+- `gastric-outlet-obstruction` — 5 dead `{at:}` anchors repointed; Back Extra drift fixed (BPA 8 EUS-GJ branch, "may be fixable", i-EUS ascites/carcinomatosis wording); 1 note added then merged.
+- `hcc-surveillance` — +1 (older adults: no age cutoff, AGA 2026).
+- `fecal-incontinence` — +1 (older adults lactulose + weekly enemas, Rome V); dextranomer note recut (delivery-method cloze was on no page); unsourced grade, FDA and low-FODMAP lines removed.
+- `diverticulitis` — +2 (immunocompromised 10–14 d broad-spectrum course; IDSA 2024 US/MRI when CT unavailable or pregnant).
+- `eosinophilic-esophagitis` — +2 (ASGE 2026 five fibrostenosis predictors; scope on PPI if it cannot be stopped); grade attribution on `ee0104` corrected (biopsy-regardless is ASGE 2022/2026, not ACG strong); cap violation on `ee010a` fixed.
+- `ambulatory-reflux-monitoring` — healed grade C relapse figure corrected to the page; ACG Rec 9 added; AET-band table added.
+- Peginterferon and LI-RADS treatment response skipped (standing non-cardable pages).
+
+**Card quality review (cards_reviewed set):** the 5 RE-CHECK files above plus `post-transplant-lymphoproliferative-disorder`, `hereditary-pancreatitis`, `dysphagia`, `jaundice`, `epinephrine`, `endoscopy-ergonomics` (2 retired, low yield), `radiation-proctopathy` (modality table added), `cowden-syndrome`, `mesenteric-artery-aneurysm`, `paracentesis`, `rifaximin`, `vonoprazan` (dual/triple notes merged), `endoscopic-bariatric-therapies` (EndoBarrier trial-result note retired), `cryptosporidiosis`, `entamoeba-histolytica-infection` (orphaned "colonization" answer rewritten to IDSA Rec 14), `shigellosis`, `polymerase-proofreading-associated-polyposis`, `lymphocytic-esophagitis`. `cholangiocarcinoma` skipped (NCCN hold).
+
+**Fidelity fix, every copy:** ASGE 2014 diverticular epinephrine aliquot is "aliquots of 1 mL to 2 mL" (raw PDF), not "1-mL aliquots up to 2 mL" — fixed on [[asge-2014-lgib]], [[acute-lower-gi-bleeding]], `index.md` and card `e3a002` (none carried `verified:`). [[epinephrine]] already had it right.
+
+---
+
 ## [2026-12-01] lint | Quality review — release sweep (manual, $20)
 
 **Skipped:** queue pages citing an unverified NCCN source page (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads). The NCCN EULA bars use of the content with any LLM, so those source pages cannot be verified and the pages cannot be stamped. This needs Nick's decision. Worked the first queue pages whose source pages are all verified instead.

@@ -335,7 +335,7 @@ Footnotes to the algorithm [[acg-2023-lgib]]:
 - Bipolar/multipolar coagulation
 - Initial hemostasis rates 99–100% for all modalities
 - Despite hemostasis, early rebleeding 17.4%, late rebleeding 32.0%
-- ⚠ **The older [[asge-2014-lgib|ASGE 2014]] guideline made dilute [[epinephrine|epinephrine]] injection *combined with* thermal coagulation or clip placement the preferred management (Rec 9, high quality)** — 1:10,000 or 1:20,000 in 1-mL aliquots up to 2 mL. [[acg-2023-lgib|ACG 2023]] is newer and lists clips, band ligation, and bipolar coagulation without epinephrine, so the modalities above are what the page asserts; epinephrine remains an adjunct for visibility and is **never used alone** (dose detail: [[epinephrine]]).
+- ⚠ **The older [[asge-2014-lgib|ASGE 2014]] guideline made dilute [[epinephrine|epinephrine]] injection *combined with* thermal coagulation or clip placement the preferred management (Rec 9, high quality)** — 1:10,000 or 1:20,000 in aliquots of 1–2 mL. [[acg-2023-lgib|ACG 2023]] is newer and lists clips, band ligation, and bipolar coagulation without epinephrine, so the modalities above are what the page asserts; epinephrine remains an adjunct for visibility and is **never used alone** (dose detail: [[epinephrine]]).
 
 **Colonic angioectasias — and radiation proctopathy:**
 

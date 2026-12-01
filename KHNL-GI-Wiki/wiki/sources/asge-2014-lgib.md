@@ -114,7 +114,7 @@ flowchart TD
 ### Endoscopic treatment — technique and device settings
 
 **Bleeding diverticula**
-- **Epinephrine** 1:10,000 or 1:20,000, injected in **1-mL aliquots up to 2 mL** at the site of active bleeding or around a nonbleeding visible vessel — alone or combined with thermal contact therapy.
+- **Epinephrine** 1:10,000 or 1:20,000, injected in **aliquots of 1 mL to 2 mL** at the site of active bleeding or around a nonbleeding visible vessel — alone or combined with thermal contact therapy.
 - **Adherent clot:** guillotine with a polypectomy snare to expose the underlying vessel.
 - **Thermal contact:** heater probe **10–15 J**, or bipolar coagulation **10–16 W** with **2–3-second** pulses and mild contact pressure. Perforation has been reported in the thin-walled right colon in up to **2.5%** — avoid higher settings and repeated applications.
 - **Clips:** deploy over the vessel at the neck of the diverticulum, or appose the walls to close the orifice and tamponade a vessel within the dome; a cap can evert the diverticulum. **No reports of early rebleeding after clip treatment.**
