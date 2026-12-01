@@ -3,8 +3,9 @@ title: "Diagnostic Criteria for Hereditary Hemorrhagic Telangiectasia (Rendu-Osl
 category: source
 tags: [hht, curacao-criteria, telangiectasia, avm, diagnosis, consensus, score-derivation]
 created: 2026-10-27
-updated: 2026-10-27
+updated: 2026-12-01
 sources: []
+verified: 2026-12-01
 raw: "GI Guidelines/Other/Shovlin 2000 Curacao Criteria HHT.pdf"
 ---
 
@@ -19,13 +20,13 @@ raw: "GI Guidelines/Other/Shovlin 2000 Curacao Criteria HHT.pdf"
 
 ## Summary
 
-Two pages, one table, and the instrument by which hereditary hemorrhagic telangiectasia (HHT) is diagnosed worldwide. [[hht-2020-second-international-guidelines]] makes the Curaçao criteria one of its **two routes to diagnosis** (G1) and asks clinicians to consider HHT when **one or more** are present (G2), but prints them only in a supplement — so this short paper is the only document in `raw/` that states what the four criteria are.
+Two pages, one table, and the instrument by which hereditary hemorrhagic telangiectasia (HHT) is diagnosed worldwide. [[hht-2020-second-international-guidelines]] makes the Curaçao criteria one of its **two routes to diagnosis** (G1) and asks clinicians to consider HHT when **one or more** are present (G2), but prints them only in a supplement — so this short paper is where the four criteria are stated.
 
 The criteria exist to solve a two-sided problem the authors describe plainly. HHT is easy to recognise in a patient with the classical triad of epistaxis, telangiectasia and a family history — but that accounts for only a proportion of cases, and **subtle manifestations are often overlooked**, leaving silent pulmonary and cerebral arteriovenous malformations (AVMs) untreated when effective therapy exists. In the other direction, within known HHT families there has been concern about **overdiagnosis** — labelling a relative affected on the basis of **epistaxis alone**, which is common in the general population, or on a misread cutaneous vascular lesion. The four-criterion scheme is explicitly **more stringent** than what was used before.
 
-The scoring is a straightforward count of the four: **3 or more = definite**, **2 = possible or suspected**, **fewer than 2 = unlikely**. The middle band is deliberate — "possible" and "suspected" exist to keep clinical suspicion high rather than to close the question, and the authors warn that **fewer than two criteria makes HHT unlikely in an adult but not in a child**, because the disease is age-dependent in its penetrance.
+The scoring is a straightforward count of the four: **3 criteria = definite**, **2 = possible or suspected**, **fewer than 2 = unlikely**. The middle band is deliberate — "possible" and "suspected" exist to keep clinical suspicion high rather than to close the question, and the authors warn that even with **fewer than two criteria, children of affected individuals should be considered at risk**, because penetrance is age-related.
 
-The footnote carries as much decision content as the table. **Every offspring of an affected individual is at risk**, HHT may not manifest until late in life, **coagulation disorders should be excluded**, visceral abnormalities found in a child should prompt careful checking of other family members, and any doubt about whether a physical sign is present should be resolved by an experienced physician rather than assumed either way.
+The footnote carries as much decision content as the table. **Every offspring of an affected individual is at risk**, HHT may not manifest until late in life, **coagulation disorders should be excluded**, visceral abnormalities found in a child should prompt careful checking of other family members, and if there is any concern about whether a physical sign is present, an experienced physician should be consulted.
 
 ## Key Findings / Claims
 
@@ -64,13 +65,13 @@ The footnote carries as much decision content as the table. **Every offspring of
 
 ## Relevance to Wiki
 
-- **[[hereditary-hemorrhagic-telangiectasia]]** — closes the page's own declared gap. The page stated in its reader-facing text that "the Curaçao criteria are **named but not reproduced** in any ingested source … This page therefore cannot list the individual criteria." It now carries the four criteria, the 3/2/<2 bands, and the qualifiers that stop the criteria being miscounted.
+- **[[hereditary-hemorrhagic-telangiectasia]]** — supplies the four criteria, the 3/2/<2 bands, and the qualifiers that stop the criteria being miscounted.
 - Complements, and does not displace, [[hht-2020-second-international-guidelines]] — the 2020 guideline sets what to *do* once the criteria are met (screening, management, genetic testing); this paper supplies only the criteria themselves.
 - **[[angioectasia]]**, **[[small-bowel-bleeding]]**, **[[portal-hypertension]]** — the visceral criterion includes gastrointestinal telangiectasia and hepatic AVM, which is where a gastroenterologist usually meets this diagnosis.
 
 ## Contradictions / Open Questions
 
-- **No contradiction with [[hht-2020-second-international-guidelines]]**, which adopts these criteria unchanged; the 2020 document is the higher-priority and newer source for everything downstream of diagnosis, and this paper is cited by it.
+- **No contradiction with [[hht-2020-second-international-guidelines]]**, which uses these criteria as one route to diagnosis (G1); the 2020 document is the higher-priority and newer source for everything downstream of diagnosis, and this paper is cited by it.
 - ⚠ **The "unlikely" band does not apply to children.** HHT is age-dependent in penetrance, so fewer than two criteria in a child of an affected parent is **not** reassuring — [[hht-2020-second-international-guidelines]] G3 handles this by treating such a child as **possible HHT unless excluded by genetic testing**.
 - **The criteria are counted, not weighted**, and the paper sets no threshold for how much epistaxis or how many telangiectases count — a deliberate choice, but it leaves the judgement with the clinician.
-- Published in 2000 and explicitly expected to be refined as molecular testing matured; the 2020 guideline retains them unaltered.
+- Published in 2000 and explicitly expected to be refined as molecular testing matured; the 2020 guideline still diagnoses HHT by them or by a causative mutation (G1).

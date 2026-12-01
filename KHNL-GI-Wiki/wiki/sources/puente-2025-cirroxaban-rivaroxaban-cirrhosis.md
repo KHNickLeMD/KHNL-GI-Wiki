@@ -3,7 +3,8 @@ title: "Rivaroxaban to prevent complications of portal hypertension in cirrhosis
 category: source
 tags: [cirrhosis, portal-hypertension, anticoagulation, rivaroxaban, doac, decompensation, rct, liver-stiffness, bleeding]
 created: 2026-09-17
-updated: 2026-09-17
+updated: 2026-12-01
+verified: 2026-12-01
 sources: []
 raw: "GI RCTs/CIRROXABAN study.pdf"
 ---
@@ -18,7 +19,7 @@ raw: "GI RCTs/CIRROXABAN study.pdf"
 
 ## Summary
 
-The first double-blind randomised trial of a direct oral anticoagulant given **to treat the liver disease itself** rather than to treat a thrombus. The rationale is the hypothesis that intrahepatic microthrombi and thrombin/factor Xa-driven stellate-cell activation contribute to parenchymal extinction and fibrosis progression in [[cirrhosis|cirrhosis]]; blocking factor Xa should therefore slow progression of [[portal-hypertension|portal hypertension]] (PHT) and delay decompensation.
+The first double-blind randomised trial of **rivaroxaban in cirrhosis with portal hypertension**, given **to treat the liver disease itself** rather than to treat a thrombus. The rationale is the hypothesis that intrahepatic microthrombi and thrombin/factor Xa-driven stellate-cell activation contribute to parenchymal extinction and fibrosis progression in [[cirrhosis|cirrhosis]]; blocking factor Xa should therefore slow progression of [[portal-hypertension|portal hypertension]] (PHT) and delay decompensation.
 
 Fourteen Spanish hospitals randomised patients with cirrhosis, PHT and **moderate liver dysfunction (Child-Pugh score 7–10)** 1:1 to **rivaroxaban 10 mg once daily** or matched placebo for up to 24 months (enrolment May 2016 – Oct 2020). The planned sample size was 160 (80 per arm); recruitment fell off and the trial was stopped early, leaving **90 patients in the modified intention-to-treat (mITT) analysis (41 rivaroxaban, 49 placebo)** — so the trial is underpowered by design-versus-delivery, and every result below should be read as such. Median Child-Pugh score was 7 in both arms; most patients had alcohol-related liver disease and a history of [[ascites|ascites]].
 
@@ -35,10 +36,10 @@ Safety was the mirror image: **non-PHT-related bleeding was 2.56× more frequent
 | Design | Double-blind, placebo-controlled, multicentre RCT; 14 hospitals, Spain; 1:1 block randomisation, centralised blinding |
 | Inclusion | Age 18–75; cirrhosis of any aetiology with clinically significant PHT; **Child-Pugh score 7–10 (B7 to C10)** |
 | Key exclusions | Ascites requiring large-volume paracentesis; [[hepatic-encephalopathy\|hepatic encephalopathy (HE)]] grade ≥II; portal hypertensive bleeding within 6 months; **any thrombosis of the porto-spleno-mesenteric axis**; any-size [[hepatocellular-carcinoma\|hepatocellular carcinoma (HCC)]]; prior thromboembolic disease; ongoing anticoagulant/antiplatelet therapy; platelets <40 ×10⁹/L; creatinine clearance <15 mL/min; life expectancy <12 months; prior [[tips\|transjugular intrahepatic portosystemic shunt (TIPS)]]; hepatitis C virus (HCV) antiviral therapy within 6 months; active alcohol use (>60 g/d men, >40 g/d women); strong CYP3A4 inhibitors |
-| Intervention | **Rivaroxaban 10 mg once daily** vs matched placebo, up to 24 months (a deliberately "prophylactic", sub-therapeutic dose) |
+| Intervention | **Rivaroxaban 10 mg once daily** vs matched placebo, up to 24 months (a "prophylactic" dose the authors expected to reach therapeutic plasma levels) |
 | Flow | 106 screened → 99 randomised → **90 mITT (41 rivaroxaban, 49 placebo)**; per-protocol 78 (37 vs 41); follow-up 10.1 months |
 | Target not met | Planned 160 patients (80/arm, powered on a 40–15% event-rate reduction); recruitment declined and enrolment was stopped — **the trial is underpowered** |
-| Baseline | Median Child-Pugh 7 (7–8), Model for End-Stage Liver Disease (MELD) 12; ~70% alcohol-related; oesophageal varices 63–65%; prior ascites 71.5–73%; platelets ~77 ×10⁹/L; on NSBB 58% (rivaroxaban) vs 73% (placebo) |
+| Baseline | Median Child-Pugh 7 (7–9 rivaroxaban; 7–8 placebo), Model for End-Stage Liver Disease (MELD) 12; ~70% alcohol-related; oesophageal varices 63–65%; prior ascites 71.5–73%; platelets ~77 ×10⁹/L; on NSBB 58% (rivaroxaban) vs 73% (placebo) |
 
 **Primary endpoint** — time to first PHT-related complication (new ascites, worsening to grade ≥II ascites, ≥2 paracenteses in 6 months or TIPS; first or recurrent portal hypertensive gastrointestinal bleeding; overt HE; [[portal-vein-thrombosis|portal vein thrombosis (PVT)]]; HCC), [[liver-transplantation|liver transplant]], or death, whichever came first:
 
@@ -66,8 +67,8 @@ Safety was the mirror image: **non-PHT-related bleeding was 2.56× more frequent
 - Cumulative incidence of new/worsening ascites at 1 y / 2 y: **15.4% / 22.2%** (rivaroxaban) vs **24.9% / 34.8%** (placebo).
 - Cumulative probability of death/transplant at 1 y / 2 y: **10.3% / 20.0%** vs **18.0% / 34.2%**.
 - Overall: 18 deaths (6 [14.6%] rivaroxaban vs 12 [24.4%] placebo) and 3 transplants; only one death was non-liver-related.
-- **No signal for PVT prevention** — one event in each arm over the whole trial, far below the incidence reported in earlier anticoagulation trials in cirrhosis.
-- **Liver stiffness** decreased at 6 and 12 months on rivaroxaban and increased on placebo, **significant at 12 months** — the first double-blind evidence that anticoagulation may reduce [[liver-stiffness-measurement|liver stiffness]] in cirrhosis. Portal pressure and fibrosis were not measured directly.
+- **No signal for PVT prevention** — one event in each arm over the whole trial, consistent with the authors' earlier prospective cohort and far below the 2-year incidence in Villa et al.
+- **Liver stiffness** decreased at 6 and 12 months on rivaroxaban and increased on placebo, **significant at 12 months** — a double-blind signal that rivaroxaban may reduce [[liver-stiffness-measurement|liver stiffness]] in cirrhosis. Portal pressure and fibrosis were not measured directly.
 
 **Safety**
 
@@ -97,17 +98,17 @@ Safety was the mirror image: **non-PHT-related bleeding was 2.56× more frequent
 ## Relevance to Wiki
 
 - [[portal-hypertension]] → *Therapeutics → Prevention of Decompensation*: supplies the trial-level numbers behind the Baveno VIII position that evidence is insufficient to recommend anticoagulation to prevent decompensation. The guideline stance is unchanged by this trial — the primary endpoint was not met.
-- [[cirrhosis-hemostasis]] → bleeding risk of anticoagulation in cirrhosis: the first double-blind quantification of excess **minor** bleeding (RR 2.56) without excess **major** bleeding, plus the Child-Pugh ≥8 gradient and the anti-Xa 118 ng/mL bleeding threshold.
+- [[cirrhosis-hemostasis]] → bleeding risk of anticoagulation in cirrhosis: a double-blind quantification of excess **minor** bleeding (RR 2.56) without excess **major** bleeding, plus the Child-Pugh ≥8 gradient and the anti-Xa 118 ng/mL bleeding threshold.
 - [[portal-vein-thrombosis]] → cirrhotic PVT: rivaroxaban 10 mg/day did not reduce incident PVT (1 vs 1 over 24 months); the trial is prophylaxis in patients without thrombosis, not treatment, and does not alter the treatment recommendations.
 
 ## Contradictions / Open Questions
 
 - **Versus [[baveno-viii-2026-portal-hypertension|Baveno VIII (2026)]] 3.22 / 4.11 — no contradiction in direction, and the guideline governs.** Baveno VIII found the evidence insufficient to recommend anticoagulation (or statins) to prevent first or further decompensation, and says both should be used only for their own approved indications. CIRROXABAN's primary endpoint was **not** met (p = 0.058), so it does not overturn that position; its adjusted and Child-Pugh B7 analyses are exploratory. The wiki continues to assert the Baveno VIII stance.
 - **Versus [[aga-2025-pvt-cirrhosis|American Gastroenterological Association (AGA) 2025]] agent-selection advice — a real tension over rivaroxaban in Child-Pugh B.** AGA advises **against** rivaroxaban in Child-Pugh B and C when treating PVT. CIRROXABAN gave rivaroxaban 10 mg/day to a Child-Pugh 7–10 population and saw no excess major bleeding or hepatotoxicity — but at a **prophylactic, not therapeutic, dose**, in patients selected against thrombosis and against decompensation severe enough to need paracentesis, and with minor bleeding concentrated exactly in the Child-Pugh ≥8 patients AGA warns about. The guideline stance stands; this trial narrows rather than contradicts it.
-- **Versus the enoxaparin experience (Villa 2012):** that open-label trial reported a 27.7% 2-year PVT incidence in placebo patients, against **2.0%** here — the authors attribute the gap to population differences and note that a PVT-prevention effect could not be tested at this event rate.
+- **Versus the enoxaparin experience (Villa 2012):** Villa et al. reported a 27.7% 2-year PVT incidence, against **2.0%** here; the paper gives no explanation for the gap.
 - **Open: the right dose.** Efficacy was flat across measured drug levels while bleeding rose steeply above ~100 ng/mL, so 10 mg daily may already be above the therapeutic ceiling in cirrhosis. Whether a lower or level-guided dose preserves benefit is untested.
 - **Open: mechanism.** Liver stiffness improved but portal pressure and histological fibrosis were never measured, so the trial cannot say whether benefit came from reduced fibrosis, reduced portal pressure, or neither.
-- **Underpowered.** 90 of a planned 160 patients; all confidence intervals cross or nearly cross 1, and alcohol abstinence was assessed only by questioning (no Alcohol Use Disorders Identification Test [AUDIT], no biochemical markers).
+- **Underpowered.** 90 of a planned 160 patients; the primary endpoint missed significance (p = 0.058) and several intervals are wide, and alcohol abstinence was assessed only by questioning (no Alcohol Use Disorders Identification Test [AUDIT], no biochemical markers).
 
 ---
 

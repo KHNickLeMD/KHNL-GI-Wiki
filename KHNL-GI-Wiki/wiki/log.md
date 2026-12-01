@@ -6,6 +6,30 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-01] lint | Quality review — release sweep, third run (manual, $20)
+
+**Skipped:** queue pages citing an unverified NCCN source page (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads) — NCCN EULA hold, Nick's decision pending; [[drug-induced-liver-injury]] ([[aasld-2022-dili]] needs re-extraction).
+
+**Pages:**
+
+- [[nausea-and-vomiting]] — verify-only (already quality-reviewed 2026-11-12). Gate: 1 OTHER ("1 month" — Rome V p. 11 prints "persist ≥1 month", supported), 1 NOMATCH (ACG 2022 gastric-emptying line; verifier confirmed). Fresh verifier, all 7 raw PDFs, ~75 claims: **0 management, 4 minor**, all fixed — Rome V CNVS criterion 2 now includes rumination; ACPO credited with pain/distension (vomiting is volvulus-only in ASGE 2020); brain imaging no longer names "CT or MRI" and reads imaging + neurology referral; "acute hepatic porphyria" → "hepatic porphyria" as AGA 2024 CVS prints it. *Fix every copy:* card `nausea-and-vomiting` Back Extra (CNVS rumination; brain imaging wording) edited in place. `verified: 2026-12-01`.
+
+- [[hereditary-hemorrhagic-telangiectasia]] — reviewed and verified.
+  - *Review* (subagent): US-over-non-US applied — liver-screening table now ACG 2020 Recs 21–22 only, HHT 2020 D1/D2 as a one-line conflict blockquote (D8 likewise); old escalation flowchart redrawn in role-class style with 4-line caption (built from ACG 2020 Rec 23 + Targeted therapy text); GI-bleeding severity strata merged into one stratum → definition → treatment table; shunt table matched to ACG (ischemic cholangiopathy; portal → hepatic vein may contribute to HOHF). JPS genetics cut (owned by [[juvenile-polyposis-syndrome]]); 5 repeats removed; new `### Anemia and Anticoagulation`.
+  - *Fidelity fixes (10):* APC lesions (B4, bleeding + 1–3 mm nonbleeding); "<3 Woods units" locator D3 → D6; Curaçao "unlikely in an adult only" → offspring stay at risk; coagulation-disorder wording; unsupported ACG 2015 small-bowel-bleeding claim replaced with its Table 2 rare-cause listing; SMAD4/BMPR1A misattributed to AGA 2022 (removed — JPS page owns it); asymptomatic-LVM line re-credited to the Standard therapy text; unsourced angioectasia DDx line and anemia qualifier fixed; invented "JP-HHT" label → "juvenile polyposis–HHT overlap".
+  - *Gate:* 0 ABSENT/OTHER, 1 NOMATCH (the D1/D2 conflict line — verifier confirmed).
+  - *Verify* (fresh agent, ~110 claims, flowchart arrows included): **0 management, 2 minor**, fixed — D1 evidence (Doppler grading, anicteric cholestasis) no longer credited to D4; unsupported "no graded severity score" removed.
+  - *Fix every copy:* APC wording also fixed on [[hht-2020-second-international-guidelines]] and card [bbe014] (above); the HHT 2020 source page's Contradictions now says ACG 2020 governs liver screening and points to [[shovlin-2000-curacao-criteria]] (out-of-date "cannot print the criteria" note removed). No other copies.
+
+**Source pages verified (fresh agent each, raw PDF only):**
+
+- [[shovlin-2000-curacao-criteria]] — ~40 claims, 0 management, 4 minor fixed: "fewer than 2 = unlikely in an adult but not in a child" → children of affected individuals stay at risk (the source's scope); "3 or more" → "3 criteria"; "rather than assumed either way" embellishment removed; "adopts unchanged" → uses them as one route to diagnosis (G1/G2/G3 confirmed in the HHT 2020 PDF). Maintainer notes (`raw/` reference, page-gap history in Relevance) removed.
+- [[hht-2020-second-international-guidelines]] — ~210 claims, all 56 recommendations present with grades and agreement %; 0 management, 3 minor fixed: APC timing covers bleeding lesions as well as significant 1–3 mm nonbleeding lesions (B4); topical saline compared with baseline, not with other therapies (A1); only *some* carried-forward recommendations prioritized for updating. Maintainer note "(queued as coverage gaps)" removed. *Fix every copy:* card `hereditary-hemorrhagic-telangiectasia` [bbe014] c3 → "bleeding lesions and significant 1–3 mm nonbleeding lesions"; the HHT topic page copy is fixed in its review.
+- [[acg-2025-perioperative-cirrhosis]] — no wrong claims, but the page carried no grades and 19 of 26 key concepts were missing. Rebuilt from the rendered Tables 2–3 (pp. 2–3) and p. 6: Recs 1–4 as a table with GRADE as printed (Rec 1 also names cross-sectional imaging; Rec 2 dosed by baseline PLT, strong/moderate); noninvasive CSPH definitions read off the rendered page (LSM ≥25 kPa any PLT; 20–24.9 kPa with PLT <150; 15–19.9 kPa with PLT <110; HVPG ≥10 mm Hg); all 26 key concepts (KC 12 now carries the **90-day** qualifier on the >15% transplant-evaluation trigger). Gate: 0 ABSENT/OTHER, 1 NOMATCH (summary sentence). [[cirrhosis]] already carried the correct versions — no copies to fix.
+- [[puente-2025-cirroxaban-rivaroxaban-cirrhosis]] — ~95 claims, 0 management, 6 minor fixed: rivaroxaban-arm Child-Pugh IQR 7–9; 10 mg called "sub-therapeutic" (authors expected therapeutic plasma levels); "first" claims narrowed to rivaroxaban in cirrhosis with PHT; Villa 2012 comparison no longer invents a placebo arm or an explanation; "all CIs cross 1" removed (adjusted and B7 HRs exclude 1). No copies on other pages.
+
+---
+
 ## [2026-12-01] lint | 06:00 pass — daily fetch, verified ingest of UEG-ESNM 2025 nausea and vomiting
 
 **Git:** pulled (already up to date); no untracked files under `raw/`.

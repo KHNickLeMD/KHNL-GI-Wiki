@@ -3,7 +3,8 @@ title: "Second International Guidelines for the Diagnosis and Management of Here
 category: source
 tags: [hht, osler-weber-rendu, telangiectasia, avm, vascular-malformation, gi-bleeding, epistaxis, iron-deficiency, bevacizumab, smad4, anticoagulation, pregnancy, consensus]
 created: 2026-10-19
-updated: 2026-10-19
+updated: 2026-12-01
+verified: 2026-12-01
 sources: []
 raw: "GI Guidelines/Other/HHT 2020 Second International Guidelines (Faughnan).pdf"
 ---
@@ -59,7 +60,7 @@ The Guidelines Working Group — clinical and genetic experts from 15 countries,
 | **A10** | Treatment of **acute epistaxis requiring intervention** include packing with material or products that have a **low likelihood of causing rebleeding with removal** (e.g., lubricated low-pressure pneumatic packing) (93%) | III | Weak |
 
 **Supporting commentary (condensed):**
-- Topical saline reduced epistaxis severity score vs other topical therapies in one randomized controlled trial (RCT); saline spray or gel typically used twice daily.
+- Topical saline reduced epistaxis severity score compared with baseline in a randomized controlled trial (RCT) of topical therapies; saline spray or gel typically used twice daily.
 - Two RCTs of oral tranexamic acid showed a significant decrease in epistaxis severity with minimal adverse events.
 - One RCT showed reduced epistaxis severity score with sclerotherapy; multiple uncontrolled series showed various ablative therapies **temporarily** reduce epistaxis. Choose the ablative modality by local expertise; ablative therapy is **temporizing**, and **septal perforation is a known complication of all techniques**.
 - Intravenous (IV) bevacizumab in uncontrolled series reduced epistaxis, improved anemia, reduced transfusion requirements, and improved quality of life (QOL).
@@ -91,7 +92,7 @@ The Guidelines Working Group — clinical and genetic experts from 15 countries,
 - **In suspected or proven *SMAD4*-HHT, screening colonoscopy is recommended starting at age 15 years and repeated every 3 years if no polyps are found, or every year along with EGD if colonic polyps are found.** Other patients with HHT (non-*SMAD4*) are screened for colon cancer following general population guidelines.
 - Capsule endoscopy has high diagnostic yield and an excellent safety profile for small-bowel telangiectases; it **remains complementary to EGD** — use when anemia is unexplained by the severity of epistaxis and gastric involvement, or when EGD findings are negative.
 - Case series describe a severity range for HHT-related GI bleeding with secondary anemia, reduced QOL, blood transfusion requirements, hospitalization, morbidity, and mortality.
-- APC is best administered **concurrent with the initial endoscopic evaluation** and for **significant (1- to 3-mm) nonbleeding lesions**. **Repeated sessions are discouraged** to avoid repeated iatrogenic injury to the intestinal mucosa.
+- APC is best administered **concurrent with the initial endoscopic evaluation**, for **bleeding lesions and significant (1- to 3-mm) nonbleeding lesions**. **Repeated sessions are discouraged** to avoid repeated iatrogenic injury to the intestinal mucosa.
 - One case series reported reduced need for endoscopic management with oral tranexamic acid, with a good safety profile.
 - Small uncontrolled series showed systemic antiangiogenic therapies alleviated anemia, reduced transfusion requirements, or improved QOL.
 
@@ -226,7 +227,7 @@ The Guidelines Working Group — clinical and genetic experts from 15 countries,
 - **[[angioectasia]]**, **[[small-bowel-bleeding]]** — HHT-specific endoscopic management of telangiectatic bleeding (APC used sparingly, repeated sessions discouraged); capsule endoscopy as the complementary test after a negative or insufficient EGD.
 - **[[iron-deficiency-anemia]]** — oral iron starting dose, the <10 g/L inadequate-response rule, every-other-day dosing, the 1 g total IV dose, and the transfusion-setting list, specific to HHT.
 - **[[juvenile-polyposis-syndrome]]** — the *SMAD4*-HHT colonoscopy schedule (start age 15 y; every 3 y if no polyps, annually with EGD if polyps found).
-- **[[argon-plasma-coagulation]]** — the HHT caveat: concurrent with the initial endoscopic evaluation, for 1- to 3-mm significant nonbleeding lesions, repeated sessions discouraged. Systemic bevacizumab and oral tranexamic acid have no wiki page yet (queued as coverage gaps).
+- **[[argon-plasma-coagulation]]** — the HHT caveat: concurrent with the initial endoscopic evaluation, for bleeding lesions and 1- to 3-mm significant nonbleeding lesions, repeated sessions discouraged.
 - **[[capsule-endoscopy]]** — HHT as an indication after a non-diagnostic EGD.
 - **[[liver-transplantation]]** — the <3 Woods units pulmonary vascular resistance threshold permitting transplantation in the presence of pulmonary hypertension.
 
@@ -234,8 +235,8 @@ The Guidelines Working Group — clinical and genetic experts from 15 countries,
 
 ## Contradictions / Open Questions
 
-- **Liver VM screening — a live disagreement with [[acg-2020-hepatic-mesenteric-circulation]], and both documents are 2020.** HHT 2020 **D1 offers screening for liver VMs to all adults with definite or suspected HHT** (weak, low quality); ACG 2020 recommends **against** routinely screening asymptomatic patients with HHT for liver VMs, holding that no evidence shows benefit to outcome or mortality (strong, low quality). Both are tier-1; ACG appeared in *Am J Gastroenterol* 2020;115:18–40 and HHT in *Ann Intern Med* 2020;173:989–1001 — **same publication year, so neither supersedes the other by date.** The two are carried side by side on [[hereditary-hemorrhagic-telangiectasia]] rather than collapsed. Note HHT 2020's own hedge: the screen may be **clinical** (history, examination, blood work) where Doppler ultrasonography is not available, and its stated rationale is partly diagnostic confirmation rather than outcome improvement.
+- **Liver VM screening — a live disagreement with [[acg-2020-hepatic-mesenteric-circulation]], and both documents are 2020.** HHT 2020 **D1 offers screening for liver VMs to all adults with definite or suspected HHT** (weak, low quality); ACG 2020 recommends **against** routinely screening asymptomatic patients with HHT for liver VMs, holding that no evidence shows benefit to outcome or mortality (strong, low quality). Both are tier-1; ACG appeared in *Am J Gastroenterol* 2020;115:18–40 and HHT in *Ann Intern Med* 2020;173:989–1001 — same publication year, but **ACG 2020 is the US guideline and governs** [[hereditary-hemorrhagic-telangiectasia]]; HHT 2020 D1 is surfaced there as the conflict. Note HHT 2020's own hedge: the screen may be **clinical** (history, examination, blood work) where Doppler ultrasonography is not available, and its stated rationale is partly diagnostic confirmation rather than outcome improvement.
 - **Hepatic artery embolization.** HHT 2020 **D8 avoids it in any patient with liver VMs**, as only a temporizing procedure with significant morbidity and mortality. ACG 2020 is narrower — it proscribes embolization/ligation specifically in patients with biliary disease or portal hypertension and places it on an escalation ladder before transplantation. HHT 2020 is the broader prohibition; both are stated on the entity page.
-- **The Curaçao criteria are referenced but not reproduced** (G1–G2 rely on them; the criteria sit in Supplement 1 and in Shovlin et al. 2000). The wiki therefore still cannot print the four criteria from an ingested source.
+- **The Curaçao criteria are referenced but not reproduced** here (G1–G2 rely on them; they sit in Supplement 1) — see [[shovlin-2000-curacao-criteria]].
 - **Hemoglobin goals are deliberately unspecified** in the B3 severity framework and in C3 — the document states this is intentional, to reflect the individual patient's physiology, not an omission.
-- Most carried-forward First-Guideline recommendations (A7–A10, D7–D8, G1–G5, H1–H4, I1–I5) rest on **level III evidence**; the panel did not reassess them in this cycle and flags them for updating in the next process.
+- Most carried-forward First-Guideline recommendations (A7–A10, D7–D8, G1–G5, H1–H4, I1–I5) rest on **level III evidence**; the panel did not reassess them in this cycle and notes that some have been prioritized for updating in the next process.

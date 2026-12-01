@@ -6,6 +6,7 @@ created: 2026-06-04
 updated: 2026-12-01
 sources: [rome-v-2026-gastroduodenal-disorders, acg-2022-gastroparesis, aga-2024-cvs, aga-2024-chs, asge-2020-acpo-volvulus, rome-v-2026-dgbi, ueg-esnm-2025-chronic-nausea-vomiting]
 quality_reviewed: 2026-11-12
+verified: 2026-12-01
 ---
 
 ## Contents
@@ -39,13 +40,13 @@ quality_reviewed: 2026-11-12
 | Category | Entities |
 |---|---|
 | Gastroduodenal motility | [[gastroparesis]] |
-| Mechanical obstruction | [[gastric-outlet-obstruction\|Gastric outlet]] or bowel obstruction; [[acute-colonic-pseudo-obstruction\|colonic pseudo-obstruction (Ogilvie's)]] and [[colonic-volvulus\|colonic volvulus]] — distension plus vomiting, diagnosed on imaging ([[asge-2020-acpo-volvulus]]). **Low-grade small-bowel obstruction** — adhesions, radiation enteritis, intestinal strictures; suspect it with [[inflammatory-bowel-disease\|inflammatory bowel disease (IBD)]], prior abdominal or pelvic surgery, or abdominopelvic radiation ([[ueg-esnm-2025-chronic-nausea-vomiting]] Statement 3) |
+| Mechanical obstruction | [[gastric-outlet-obstruction\|Gastric outlet]] or bowel obstruction; [[acute-colonic-pseudo-obstruction\|colonic pseudo-obstruction (Ogilvie's)]] and [[colonic-volvulus\|colonic volvulus]] — pain and distension (volvulus also nausea, vomiting, obstipation), diagnosed on imaging ([[asge-2020-acpo-volvulus]]). **Low-grade small-bowel obstruction** — adhesions, radiation enteritis, intestinal strictures; suspect it with [[inflammatory-bowel-disease\|inflammatory bowel disease (IBD)]], prior abdominal or pelvic surgery, or abdominopelvic radiation ([[ueg-esnm-2025-chronic-nausea-vomiting]] Statement 3) |
 | [[disorders-of-gut-brain-interaction\|DGBI]] | Chronic nausea vomiting syndrome (CNVS) · [[cyclic-vomiting-syndrome\|cyclic vomiting syndrome (CVS)]] · [[cannabinoid-hyperemesis-syndrome\|cannabinoid hyperemesis syndrome (CHS)]] · [[rumination-syndrome\|rumination syndrome]] · [[functional-dyspepsia\|postprandial distress syndrome (PDS)]] |
 | Medications / substances | Drug- or substance-induced nausea and vomiting; chronic cannabis use (role in CNVS is controversial). Named culprits: opioids, [[glp-1-receptor-agonists\|glucagon-like peptide-1 (GLP-1) receptor agonists]], dopaminergics ([[ueg-esnm-2025-chronic-nausea-vomiting]] Statement 4, Table 1) |
 | Dysautonomia | [[postural-orthostatic-tachycardia-syndrome\|Postural orthostatic tachycardia syndrome (POTS)]] · autoimmune dysautonomia · Parkinson's disease, multiple system atrophy; clues: orthostatic hypotension, sweating abnormalities ([[ueg-esnm-2025-chronic-nausea-vomiting]] Statement 6) |
 | Vagal nerve injury | After cardiac, thoracic or abdominal interventions — e.g. fundoplication, oesophageal, gastric or bariatric surgery, pneumonectomy, heart–lung transplantation, cardiac arrhythmia ablation ([[ueg-esnm-2025-chronic-nausea-vomiting]] Statement 5) |
 | Malignancy-related | Chemotherapy · radiotherapy · disease-related complications ([[ueg-esnm-2025-chronic-nausea-vomiting]] Statement 13, Table 1) |
-| Metabolic / endocrine | Metabolic disorders generally; Addison's disease, hypothyroidism and **acute hepatic porphyria** are the mimics the CVS update names ([[aga-2024-cvs]], [[acute-hepatic-porphyria]]) |
+| Metabolic / endocrine | Metabolic disorders generally; Addison's disease, hypothyroidism and **[[acute-hepatic-porphyria\|hepatic porphyria]]** are the mimics the CVS update names ([[aga-2024-cvs]]) |
 | Neurologic / vestibular | Intracranial masses, inner ear disease ([[rome-v-2026-gastroduodenal-disorders]]); intracranial hypertension, migraine, hydrocephalus, labyrinthine lesions, Ménière's disease (Table 1). Vestibular clues: dizziness or vertigo, headache, hearing loss, tinnitus, impaired vision, focal weakness, difficulty walking (Statement 8); intracranial hypertension clues: headache, visual disorders, vertigo, tinnitus, stiff neck, focal neurologic deficits (Statement 10) ([[ueg-esnm-2025-chronic-nausea-vomiting]]) |
 | Other systemic | Autoimmune disease, infiltrative disorders, psychiatric illness ([[rome-v-2026-gastroduodenal-disorders]]) — anxiety, depression, eating disorders (**rule out eating disorders**; [[ueg-esnm-2025-chronic-nausea-vomiting]] Statements 11–12) |
 | Pregnancy | [[nausea-and-vomiting-of-pregnancy\|Nausea and vomiting of pregnancy]]; see [[liver-disease-in-pregnancy]] for the hepatic overlap |
@@ -60,7 +61,7 @@ Rome V places three adult entities under **B2 — nausea and vomiting disorders*
 **B2a — chronic nausea vomiting syndrome, Rome V criteria** ([[rome-v-2026-gastroduodenal-disorders]]). Must include **all**, fulfilled for the last 3 months with onset ≥6 months before diagnosis:
 
 > 1. **Bothersome nausea** (severe enough to affect usual activities) occurring **at least 2 days per week**, with or without **1 or more vomiting episodes per week**
-> 2. Self-induced vomiting, eating disorders and regurgitation are **excluded** as a cause of vomiting
+> 2. Self-induced vomiting, eating disorders, regurgitation or rumination are **excluded** as a cause of vomiting
 > 3. No evidence of structural, systemic or metabolic disease likely to explain the symptoms on routine investigations
 > 4. **Symptoms predominantly due to [[functional-dyspepsia|PDS]] exclude the diagnosis**
 > 5. **Predominant nausea or persistent vomiting associated with delayed gastric emptying should prompt a diagnosis of [[gastroparesis]]**
@@ -108,7 +109,7 @@ Rome V places three adult entities under **B2 — nausea and vomiting disorders*
 > Some low-grade, especially adhesive, obstruction is not detectable radiologically and may need exploratory laparoscopy or laparotomy to diagnose ([[ueg-esnm-2025-chronic-nausea-vomiting]] Statement 3).
 - **Scintigraphic gastric emptying** — the branch point above; cut-point and protocol per [[acg-2022-gastroparesis]]. **Alternatives** ([[acg-2022-gastroparesis]], both Conditional / Low quality): wireless motility capsule (WMC); ¹³C-spirulina breath test.
 - **Impedance manometry** — objective confirmation of rumination when effortless regurgitation is the pattern ([[rome-v-2026-gastroduodenal-disorders]]).
-- **Brain imaging** (CT or MRI) ± neurology referral — when focal or localizing neurologic symptoms and signs are present ([[aga-2024-cvs]], [[aga-2024-chs]]).
+- **Brain imaging** (+ neurology referral per the CVS update) — when focal or localizing neurologic symptoms and signs are present ([[aga-2024-cvs]], [[aga-2024-chs]]).
 - **Urine tetrahydrocannabinol (THC) metabolites** — considered when a patient does not admit to cannabis use; **no metabolite profile is specific for CHS**, and metabolites persist ≥1 month ([[rome-v-2026-gastroduodenal-disorders]]).
 
 > [!pearl] Hot-water bathing is not proof of cannabinoid hyperemesis
