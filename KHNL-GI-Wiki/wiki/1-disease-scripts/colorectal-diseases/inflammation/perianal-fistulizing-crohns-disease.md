@@ -3,11 +3,13 @@ title: "Perianal Fistulizing Crohn's Disease"
 category: disease-script
 tags: [crohns, ibd, perianal-fistula, fistula, perianal-abscess, seton, anti-tnf, infliximab, antibiotics, mesenchymal-stem-cells]
 created: 2026-10-08
-updated: 2026-11-13
+updated: 2026-12-01
 sources: [acg-2025-crohns, aga-2021-crohns-pharm, asge-2015-ibd, ascrs-2022-anorectal-abscess-fistula]
+quality_reviewed: 2026-12-01
+verified: 2026-12-01
 ---
 
-Penetrating Crohn's disease (CD) of the perianal region: a tract from the anorectum to the perineal skin, ± abscess. Fistulas occur in **~1/3 of patients with CD**, and the **perianal location is the most common**; **~25%** develop a perirectal complication (fistula and/or perirectal abscess) ([[acg-2025-crohns|American College of Gastroenterology (ACG) 2025]]). Management is **simultaneously surgical and medical** — drainage of infection comes first, advanced therapy second. Frequency, cumulative-risk and natural-history figures: [[crohns-disease|Crohn's disease → Natural History Key Facts]].
+Penetrating Crohn's disease (CD) of the perianal region: a tract from the anorectum to the perineal skin, ± abscess. Fistulas occur in **~1/3 of patients with CD**, perianal the **most common** location; **~25%** develop a perirectal complication (fistula and/or perirectal abscess) ([[acg-2025-crohns|American College of Gastroenterology (ACG) 2025]]). Management is **surgical and medical together** — drain infection first, then advanced therapy. Natural-history figures: [[crohns-disease|Crohn's disease → Natural History Key Facts]].
 
 ---
 
@@ -41,53 +43,53 @@ Penetrating Crohn's disease (CD) of the perianal region: a tract from the anorec
 
 ### Establishing the Diagnosis
 
-- Clinical: perianal drainage, pain, induration; an actively **draining** tract defines "active" fistula in the trials ([[aga-2021-crohns-pharm|American Gastroenterological Association (AGA) 2021]]).
-- **Before any advanced therapy is started, exclude a pyogenic complication (abscess) with cross-sectional imaging.** Abscess present → treat first with **drainage**, before biologic therapy or immunosuppression. Smaller abscesses may not require surgical drainage. ([[acg-2025-crohns]] key concept (KC) 50)
-- Imaging of the perianal area serves two jobs: identify disease that **requires surgical intervention** to heal, and **classify** all disease present — both before and after medical therapy.
-- Perianal disease can be the **first manifestation of CD**, preceding the luminal diagnosis.
+- Symptoms: intermittent anorectal swelling and drainage ([[ascrs-2022-anorectal-abscess-fistula|American Society of Colon and Rectal Surgeons (ASCRS) 2022]]); rectal pain or defecatory issues ([[acg-2025-crohns]]).
+- **Before any advanced therapy, exclude abscess with cross-sectional imaging.** Abscess → **drainage first**, before biologic therapy or immunosuppression; smaller abscesses may not need surgical drainage ([[acg-2025-crohns]]).
+- Perianal imaging does two jobs: finds disease that **needs surgery** to heal, and **classifies** all disease present — before and after medical therapy.
+- Perianal disease can **precede luminal CD** — 3.8% (95% confidence interval [CI] 1.9%–7.3%) in a meta-analysis ([[acg-2025-crohns]]).
 
 ### Severity Assessment
 
-Perianal fistulizing disease is itself a **severity marker**, not a separate grading scale — no ingested source supplies a numeric perianal severity index.
+Perianal fistulizing disease is itself a **severity marker**; none of these guidelines gives a numeric perianal severity index.
 
 | Framework | Where perianal disease sits |
 |---|---|
-| [[acg-2025-crohns\|ACG 2025]] severity bands | **Mild CD excludes it by definition** — mild means no severe endoscopic lesions, strictures, fistulizing **or perianal** disease. Fistulizing/perianal disease places the patient in **moderate–severe**; an abscess places the patient in **severe/fulminant** |
-| ACG 2025 high-risk features (KC 7) | **Perianal/severe rectal disease** is one of the named predictors of progressive disease burden, alongside young age at diagnosis, extensive bowel involvement, ileal/ileocolonic involvement, extraintestinal manifestations at diagnosis, penetrating or stenosing phenotype |
-| [[aga-2021-crohns-pharm\|AGA 2021]] contributors to severe disease | **Fistula and/or perianal abscess** listed with large/deep mucosal lesions, strictures, prior resections (especially segments >40 cm), stoma, extensive disease, anemia, elevated C-reactive protein, low albumin |
+| ACG 2025 severity bands | **Mild** CD has no fistulizing or perianal disease · stricturing, penetrating or perianal disease → **moderate–severe** · abscess → **severe/fulminant** |
+| ACG 2025 high-risk features (key concept [KC] 7) | **Perianal/severe rectal disease** — beside young age at diagnosis, extensive bowel involvement, ileal/ileocolonic involvement, extraintestinal manifestations at diagnosis, penetrating or stenosing phenotype |
+| [[aga-2021-crohns-pharm\|American Gastroenterological Association (AGA) 2021]] contributors to severe disease | **Fistula and/or perianal abscess** — beside large/deep mucosal lesions, strictures, prior resections (especially segments >40 cm), stoma, extensive disease, anemia, elevated C-reactive protein, low albumin |
 
-- Scoring systems for **disease activity and fibrosis** on perianal imaging exist and predict treatment outcome, but **ACG 2025 names none of them and gives no cut-points** — stratify from the anatomy (simple vs complex) and the presence of sepsis instead.
+- Imaging scores for **disease activity and fibrosis** exist and predict treatment outcome; ACG 2025 names none and gives no cut-points.
 
 ### Classification: Simple vs Complex
 
-**This classification drives the whole pathway — treatments differ between the two categories** ([[acg-2025-crohns]]).
+Treatments differ between the two categories ([[acg-2025-crohns]]):
 
 | | Defining criteria |
 |---|---|
-| **Simple** | **Distal to the dentate line** · located **primarily in the anal sphincter region** · **single tract** |
-| **Complex** | **Transsphincteric, suprasphincteric, or intersphincteric** in location · **may have multiple tracts** · or involves the **anal sphincter or vagina** · or is **accompanied by an abscess** |
+| **Simple** | **Distal to the dentate line** · **primarily in the anal sphincter region** · **single tract** |
+| **Complex** | **Transsphincteric, suprasphincteric, or intersphincteric** · **may have multiple tracts** · involves the **anal sphincter or vagina** |
 
-- **Combination rule:** an otherwise simple-looking fistula **with an abscess**, or one **involving the vagina**, is managed as **complex** — it must be drained of infection.
-- **Asymptomatic simple** perianal fistulas may require **no medical or surgical treatment**.
-- Pelvic sepsis from untreated fistulizing disease leads to **tissue destruction of the perianal area including the anal sphincter**, plus more extensive perineal, gynecologic and genitourinary complications — the reason drainage precedes everything.
+- **Abscess is a separate trigger:** *any* fistula with an abscess, like any complex fistula, is drained of infection ([[#Drainage and Setons]]).
+- **Asymptomatic simple** fistulas may need **no medical or surgical treatment**.
+- Untreated pelvic sepsis destroys perianal tissue **including the anal sphincter**, with wider perineal, gynecologic and genitourinary complications.
 
 ---
 
 ## Differential Diagnosis
 
-*Perianal drainage in a patient with CD is first sorted by **what is draining and from where**, because the answer changes the operation:*
+*Perianal drainage in CD is sorted by **what is draining and from where** — the answer changes the operation:*
 
 | Entity | Distinguishing features |
 |---|---|
-| **Perianal/perirectal abscess** | Pyogenic collection on cross-sectional imaging; must be **drained before immunosuppression**; may coexist with a fistula and makes it complex |
-| **Simple perianal fistula** | Distal to the dentate line, single tract, minimal sphincter involvement — the only group in which antibiotics are primary therapy |
-| **Complex perianal fistula** | Trans-/supra-/intersphincteric, multiple tracts, sphincter or vaginal involvement, or abscess |
-| [[rectovaginal-fistula\|Rectovaginal fistula]] | Vaginal passage of gas/stool; treated medically first, then excision + tissue interposition ± mucosal advancement flap |
-| **Enterovesical / colovesical fistula** | **Recurrent symptomatic urinary tract infection (UTI)** — an indication for surgery, especially with pyelonephritis |
-| **Enteroenteric fistula** | Usually asymptomatic sequela of luminal inflammation; large ones (stomach→ileum, mid/proximal small bowel→colon) cause diarrhea, malnutrition, or [[small-intestinal-bacterial-overgrowth\|small intestinal bacterial overgrowth (SIBO)]] |
-| **Intra-abdominal abscess** | Suspected → cross-sectional imaging of **abdomen and pelvis**; >2 cm → antibiotics + drainage with immunosuppression held ([[acg-2025-crohns]] rec 35) |
+| **Perianal/perirectal abscess** | Collection on cross-sectional imaging; **drain before immunosuppression** |
+| **Simple perianal fistula** | Distal to the dentate line, single tract; imidazole antibiotics can be primary therapy (KC 49) |
+| **Complex perianal fistula** | Trans-/supra-/intersphincteric, multiple tracts, sphincter or vaginal involvement |
+| [[rectovaginal-fistula\|Rectovaginal fistula]] | Internal fistula — [[#Internal (Non-Perianal) Fistulas]] |
+| **Enterovesical / colovesical fistula** | Recurrent symptomatic urinary tract infection (UTI) |
+| **Enteroenteric fistula** | Usually asymptomatic; large ones cause diarrhea, malnutrition, or [[small-intestinal-bacterial-overgrowth\|small intestinal bacterial overgrowth (SIBO)]] |
+| **Intra-abdominal abscess** | Cross-sectional imaging of **abdomen and pelvis** (KC 34) |
 
-- ACG 2025 and AGA 2021 address perianal fistula **as a complication of established CD**; neither supplies a differential for cryptoglandular or other non-Crohn's perianal fistula.
+- ACG 2025 and AGA 2021 address perianal fistula only as a complication of CD; cryptoglandular fistula: [[anal-fistula]].
 
 ---
 
@@ -97,24 +99,22 @@ Perianal fistulizing disease is itself a **severity marker**, not a separate gra
 
 | Modality | Role | Accuracy |
 |---|---|---|
-| [[endoscopic-ultrasound\|Endoscopic ultrasound (EUS)]] | Characterize and classify perianal fistulizing CD; **serial EUS guides therapeutic decisions — when to remove the seton and when to discontinue medical therapy** | **>90%** accuracy for diagnosis of perianal fistulizing disease |
-| Pelvic magnetic resonance imaging (MRI) | Same role — characterize perianal CD and perirectal abscesses | **Comparable** accuracy to EUS |
-| Computed tomography enterography (CTE) and magnetic resonance enterography (MRE) | Detect **abscess** preoperatively | **>90%** |
-| [[intestinal-ultrasound\|Intestinal ultrasound (IUS)]] | Noninvasive, radiation-free assessment of intra-abdominal complications of CD | — |
-| Computed tomography (CT) | **Directs abscess drainage** preoperatively → lower rate of postdrainage complications | — |
+| [[endoscopic-ultrasound\|Endoscopic ultrasound (EUS)]] | Characterize perianal CD and perirectal abscesses; **serial EUS can guide seton removal and stopping medical therapy** | **>90%** for perianal fistulizing disease |
+| Pelvic magnetic resonance imaging (MRI) | Same role | **Comparable** to EUS |
 
-- **ACG 2025 does not rank pelvic MRI above EUS** — it states the two have comparable accuracy and offers either (KC 33). [[asge-2015-ibd|ASGE 2015]] *suggests* EUS for characterizing and managing fistulous perianal CD **in conjunction with other imaging modalities** *(low quality)*.
-- Intra-abdominal abscess suspected → **cross-sectional imaging of the abdomen and pelvis** ([[acg-2025-crohns]] KC 34).
+- ACG 2025 offers either, with no preferred modality (KC 33). [[asge-2015-ibd|American Society for Gastrointestinal Endoscopy (ASGE) 2015]] recommendation (rec) 9 *suggests* EUS **in conjunction with other imaging modalities** *(low quality)*.
+- **Combining modalities:** in 34 patients with anorectal CD, endoanal ultrasound 91%, MRI 87% and examination under anesthesia (EUA) 91% accurate — **100% when any 2 were combined** ([[ascrs-2022-anorectal-abscess-fistula]]).
+- Routine imaging is not typically needed for anorectal abscess or fistula, but **may be considered in anorectal CD** (ASCRS rec 2, *strong, moderate-quality, 1B*).
+- **Suspected intra-abdominal abscess** → cross-sectional imaging of abdomen and pelvis (KC 34): computed tomography enterography (CTE) and magnetic resonance enterography (MRE) **>90%** accurate preoperatively; computed tomography (CT)-directed drainage may lower postdrainage complications; [[intestinal-ultrasound|intestinal ultrasound]] is a noninvasive point-of-care option ([[acg-2025-crohns]]).
 
 ### Examination Under Anesthesia
 
-- **Symptomatic or complex fistulae → surgical consultation for examination under anesthesia (EUA)**, which may be needed for **surgical drainage, fistula surgery, and/or seton placement, before initiation of advanced therapy** ([[acg-2025-crohns]]).
-- EUA classifies the tract, drains sepsis, and establishes drainage with a seton in one setting.
+- **Symptomatic or complex fistula → surgical consultation for EUA** — drainage, fistula surgery and/or seton placement may be needed **before advanced therapy** ([[acg-2025-crohns]]).
 
 ### Assessing the Rectum and Luminal Disease
 
-- **The presence or absence of active mucosal involvement in the rectum decides the operation** (see [[#Fistula Surgery]]) — document rectal mucosal status before referring for fistulotomy or a flap.
-- Luminal disease is assessed and treated concurrently; antibiotic therapy for simple perianal fistula is given **with treatment of concurrent mucosal disease**.
+- **Active rectal mucosal involvement decides the operation** ([[#Fistula Surgery]]).
+- Concurrent mucosal disease is treated alongside; antibiotics for a simple fistula are given with that treatment.
 
 ---
 
@@ -124,33 +124,31 @@ Perianal fistulizing disease is itself a **severity marker**, not a separate gra
 
 ```mermaid
 flowchart TD
-    A["Perianal fistula in CD"] --> B["Cross-sectional imaging<br/>(pelvic MRI or EUS)<br/>exclude abscess"]
-    B --> C{"Abscess, or complex fistula?"}
-    C -- "Yes" --> D["Surgical consult + EUA<br/>drain infection, place seton<br/>BEFORE immunosuppression"]
-    C -- "No, simple + asymptomatic" --> E["May need no medical<br/>or surgical treatment"]
-    C -- "No, simple + symptomatic" --> F["Antibiotics ± treat<br/>concurrent mucosal disease"]
-    D --> G["Advanced therapy<br/>infliximab best evidence"]
-    F --> G
-    G --> H{"Response?"}
-    H -- "Yes" --> I["Maintain; serial EUS to time<br/>seton removal / drug withdrawal"]
-    H -- "No" --> J["Fistula surgery by rectal status<br/>→ proximal diversion<br/>→ proctectomy / proctocolectomy"]
+    A(["Perianal fistula in CD"]) --> B["Cross-sectional imaging:<br/>pelvic MRI and/or EUS (KC 33)"]
+    B -- "Abscess or complex fistula:<br/>drain of infection (ACG text)" --> C["Surgical consultation for EUA"]
+    C -- "Drain abscess, place seton<br/>before advanced therapy (KC 50)" --> D(["Advanced therapy —<br/>infliximab best evidence (Rec 24)"])
+    B -- "Simple (KC 49)" --> E(["Consider imidazole antibiotics<br/>as primary therapy"])
+    B -- "Simple, asymptomatic (ACG text)" --> F(["May need no medical<br/>or surgical treatment"])
+    class A start
+    class B,C test
+    class D,E act
+    class F stop
 ```
+*Initial sorting of a perianal fistula in CD; the operation by rectal status is in [[#Fistula Surgery]]*
+*Source: built from ACG 2025 Key Concepts 33, 49 and 50, Recommendation 24 and its perianal/fistulizing disease text (the guideline has no flowchart)*
+*[[acg-2025-crohns|ACG 2025 Crohn's Disease Guideline]]*
+*CD = Crohn's disease · MRI = magnetic resonance imaging · EUS = endoscopic ultrasound · KC = key concept · EUA = examination under anesthesia · Rec = recommendation*
 
 ### Drainage and Setons
 
-- **Any fistula with an abscess, and any complex fistula (anal sphincter, vagina, or multiple tracts), should be drained of infection.** ([[acg-2025-crohns]])
-- **Setons are the most common method** — they allow continued drainage of infection from the inflammatory fistula tracts, and **should be placed before initiation of immunosuppression** (KC 50: to facilitate drainage and **increase treatment effectiveness**).
-- **Seton + infliximab** demonstrates, versus either alone: better overall **fistula healing response**, **longer duration of fistula closure**, **prevention of repeated abscess**, and **lower overall fistula recurrence rate**.
-- AGA 2021 explicitly **excluded surgical management from its scope**; the drainage/seton guidance is ACG 2025's and [[ascrs-2022-anorectal-abscess-fistula|ASCRS 2022]]'s.
-
-**Setons as long-term therapy, not just a bridge** ([[ascrs-2022-anorectal-abscess-fistula]] rec 21, *strong recommendation, moderate-quality evidence, 1B* — upgraded from 1C in the 2016 ASCRS guideline):
-
-- **Long-term "destination" setons** can resolve inflammation and prevent anorectal sepsis by maintaining the external opening and allowing for drainage — a legitimate endpoint, not a failed bridge.
-- ⚠ **Setons cause persistent seepage** — a chronic and bothersome symptom — and **recurrent sepsis occurs in more than 20%** of patients.
-- **Supporting data:** in 32 consecutive patients treated with infliximab for anorectal fistulizing Crohn's disease, the 9 who also underwent seton placement had a **lower fistula recurrence rate (44% vs 79%, *p* < 0.001)** and **longer time to recurrence (13.5 vs 3.6 months, *p* < 0.001)**. A systematic review/meta-analysis of 10 studies (4 RCTs) concluded anti-TNF with temporary seton placement was likely beneficial for fistula healing; within it, the 4 RCTs comparing anti-TNF with placebo showed no difference in complete or partial healing overall, but in the 2 with >4 weeks of follow-up complete fistula healing was higher with anti-TNF than placebo (**46% vs 13%, *p* = 0.003** and **30% vs 13%, *p* = 0.03**).
-- **Multimodal treatment (biologic + seton drainage) is more cost-effective and uses fewer overall resources than anti-TNF therapy alone.**
-- **Timing of starting infliximab** — within 30 days of seton placement or >30 days after — **has not been shown to influence healing rates**.
-- **Optimal timing of seton removal in patients receiving anti-TNF is not clear.** In the ACCENT II trial (282 patients, 246 anorectal), setons were removed within 2 weeks of starting infliximab induction; at week 14, response (>50% reduction in draining fistulas) was seen in 195 of 282 (69%). Of patients who continued maintenance, 46% had a response at 54 weeks, and 21% who initially showed no response to induction had a response at 54 weeks. A separate study of 21 patients found **85%** had resolution of fistula symptoms at 12 weeks when setons were left in place through the induction phase.
+- **Any fistula with an abscess, and any complex fistula (anal sphincter, vagina, or multiple tracts), should be drained of infection.** Setons are the most common method and go in **before immunosuppression** ([[acg-2025-crohns]]); KC 50 — drain abscesses with setons before advanced therapy **to increase treatment effectiveness**.
+- **Seton + infliximab:** better fistula healing response, longer closure, prevention of repeat abscess, lower recurrence ([[acg-2025-crohns]]).
+- **Long-term ("destination") draining setons** may be used for **long-term disease control** — they keep the external opening draining ([[ascrs-2022-anorectal-abscess-fistula]] rec 21, *strong, moderate-quality, 1B*; 1C in 2016).
+  - Downside: persistent seepage; **recurrent sepsis in >20%**.
+- Seton added to infliximab (32 patients): recurrence **44% vs 79%** at 3 months, time to recurrence 13.5 vs 3.6 months (both *p* < 0.001). Biologic + seton drainage is **more cost-effective** than anti–tumor necrosis factor (anti-TNF) therapy alone ([[ascrs-2022-anorectal-abscess-fistula|ASCRS 2022]]).
+- **Timing:** starting infliximab within 30 days of seton placement vs >30 days after → no difference in healing.
+- **When to remove the seton on anti-TNF is unclear.** In a multicenter infliximab trial that removed setons within 2 weeks of induction, 69% responded (>50% fewer draining fistulas) at week 14; in a 21-patient study leaving setons in through induction, 85% had symptom resolution at 12 weeks.
+- AGA 2021 excluded surgical management from its scope.
 
 ### Antibiotics
 
@@ -160,12 +158,16 @@ flowchart TD
 | Ciprofloxacin | **500 mg PO twice daily** | **4–8 weeks** |
 | Levofloxacin | **500–750 mg PO once daily** | **4–8 weeks** |
 
-- **As primary therapy — simple fistulas only.** Antibiotics may be used for **simple, superficial perianal fistulas with minimal penetration of sphincter musculature**, together with treatment of concurrent mucosal disease. Imidazoles can be considered as primary therapy for simple perianal fistulas ([[acg-2025-crohns]] KC 49).
-- **As an adjunct — add to an anti–tumor necrosis factor (TNF) agent.** ACG 2025 rec 26 *suggests* **antibiotics combined with infliximab or adalimumab to improve clinical response** in perianal fistulizing CD *(conditional, very low)*. Antibiotics also treat the **pelvic sepsis** associated with more complex fistulas.
-- **Antibiotics rarely replace the need for surgical drainage when an abscess is present.**
-- **In patients who do not require drainage,** antibiotic therapy alone has been shown to be effective in fistulizing Crohn's disease: **metronidazole and fluoroquinolones** have demonstrated improvement in symptoms — **at least temporarily** — in **more than 90%** of patients ([[ascrs-2022-anorectal-abscess-fistula|ASCRS 2022]]).
-- **Evidence:** two randomized controlled trials (RCTs) of an anti-TNF agent (infliximab or adalimumab) **plus ciprofloxacin for 12 weeks** were significantly more effective than the anti-TNF alone for fistula closure over 12–18 weeks — **relative risk (RR) 0.42 (95% confidence interval [CI] 0.26–0.68)**. Antibiotic **monotherapy** was tested in a single 3-arm RCT of 25 patients (ciprofloxacin vs metronidazole vs placebo) and did not beat placebo for induction of fistula remission — **RR 0.94 (0.67–1.33)**. ([[aga-2021-crohns-pharm]])
-- ⚠ **The two guidelines differ in force here.** AGA 2021 rec 11 **recommends** biologic + antibiotic over biologic alone *(strong, moderate certainty)* and rec 10C **suggests against antibiotics alone** in fistula without abscess *(conditional, low)*. ACG 2025, newer, downgrades the combination to a **suggestion** *(conditional, very low)* and **permits imidazole monotherapy for simple fistulas**. ACG 2025's positions are the ones stated above.
+*Doses: [[acg-2025-crohns]] (metronidazole and/or ciprofloxacin, or levofloxacin).*
+
+- **Primary therapy — simple fistulas:** simple, superficial fistulas with minimal penetration of sphincter musculature, with treatment of concurrent mucosal disease; imidazoles can be primary therapy for simple fistulas (KC 49).
+- **Adjunct to anti-TNF:** ACG 2025 rec 26 *suggests* antibiotics **combined with infliximab or adalimumab to improve clinical response** *(conditional, very low)*; antibiotics also treat the **pelvic sepsis** of complex fistulas.
+- **Antibiotics rarely replace surgical drainage when an abscess is present.**
+- No drainage needed → metronidazole and fluoroquinolones improve symptoms, **at least temporarily**, in **>90%** ([[ascrs-2022-anorectal-abscess-fistula]]).
+- **Evidence** ([[aga-2021-crohns-pharm]]): anti-TNF (infliximab or adalimumab) **+ ciprofloxacin for 12 weeks** beat the same anti-TNF alone for closure over 12–18 weeks in 2 randomized controlled trials (RCTs) — relative risk (RR) **0.42 (95% CI 0.26–0.68)**. Antibiotics alone (1 RCT, 25 patients) did not beat placebo — RR 0.94 (0.67–1.33).
+
+> [!pitfall] AGA and ACG differ in force on antibiotics
+> AGA 2021 rec 11 **recommends** biologic + antibiotic over biologic alone in fistula without abscess *(strong, moderate certainty)*; rec 10C **suggests against** antibiotics alone *(conditional, low)*. ACG 2025 (newer) only **suggests** the combination *(conditional, very low)* and allows imidazoles as primary therapy for simple fistulas — its positions are the ones stated above.
 
 ### Advanced Therapy
 
@@ -177,33 +179,31 @@ flowchart TD
 | Adalimumab | *Suggest* (rec 25) — conditional, **low** | *Suggest* over no treatment for induction **or** maintenance (rec 10B) — conditional, low |
 | [[vedolizumab]] | *Suggest* (rec 27) — conditional, **very low** | *Suggest* (rec 10B) — conditional, low |
 | Ustekinumab ([[il-23-and-il-12-23-inhibitors\|anti-interleukin (IL)-12/23]]) | *Suggest* (rec 28) — conditional, **very low** | *Suggest* (rec 10B) — conditional, low |
-| Upadacitinib ([[jak-inhibitors\|Janus kinase (JAK) inhibitor]]) | *Suggest* (rec 29) — conditional, **very low** | Not addressed (predates the drug's CD indication) |
-| Certolizumab pegol | **Not recommended for perianal fistula** — ACG 2025 *suggests infliximab over certolizumab pegol*, on systematic review and network meta-analysis showing it is **not as effective as infliximab** | Rec 10B comment: evidence suggests it **may not be effective** for induction of fistula remission |
+| Upadacitinib ([[jak-inhibitors\|Janus kinase (JAK) inhibitor]]) | *Suggest* (rec 29) — conditional, **very low** | Not addressed |
+| Certolizumab pegol | No numbered recommendation; ACG 2025 *suggests infliximab over certolizumab pegol* — a systematic review and network meta-analysis found it **not as effective as infliximab** | Rec 10B comment: evidence suggests it **may not be effective** for induction of fistula remission |
 
 **Infliximab dosing in the fistula trials** ([[acg-2025-crohns]]):
 
-- **Induction: 5 mg/kg at weeks 0, 2, and 6** → complete cessation of drainage from perianal fistulae in most patients in the initial RCT.
-- **Maintenance: 5 mg/kg every 8 weeks** — confirmed in a subsequent large RCT for **maintenance of complete closure and of response**.
-- Infliximab may also maintain response of **rectovaginal** fistula closure.
-- Full dosing/route/biosimilar/immunogenicity parameters: [[anti-tnf-agents]].
+- **Induction: 5 mg/kg at weeks 0, 2, and 6** → complete cessation of drainage in most patients in the initial RCT.
+- **Maintenance: 5 mg/kg every 8 weeks** — confirmed in a later large RCT for **maintenance of complete closure and of response**.
+- May also maintain response of **rectovaginal** fistula closure.
+- Route, biosimilar and immunogenicity detail: [[anti-tnf-agents]].
 
-**What the trial evidence actually shows** ([[aga-2021-crohns-pharm]] — fistula-closure RR, <1 favors drug):
+**Trial evidence** ([[aga-2021-crohns-pharm]] — RR for failure of fistula closure, <1 favors drug):
 
 | Agent | Evidence base | Fistula closure | Certainty |
 |---|---|---|---|
 | Infliximab | **Only drug with a dedicated fistula RCT** — 94 patients with symptomatic draining fistula, closure within 18 wk | **RR 0.52 (0.34–0.78)** | Moderate |
-| Adalimumab | Subgroup of 2 RCTs, 77 patients; complete closure within 4 wk | RR 1.08 (0.93–1.27) — **not effective** | — |
+| Adalimumab | Subgroup of 2 RCTs, 77 patients; complete closure within 4 wk | RR 1.08 (0.93–1.27) — **not effective** | Very low |
 | Certolizumab pegol | Subgroup of 2 RCTs, 165 patients | RR 1.01 (0.80–1.27) — no benefit | Very low |
 | Vedolizumab | Subgroup of a single RCT, 165 patients, within 14 wk | RR 0.81 (0.63–1.04) | Very low |
 | Ustekinumab | Pooled analysis, 4 induction trials, 238 patients | RR 0.85 (0.73–1.99) | Low |
 
-- Adalimumab is nevertheless *suggested* on **indirect** evidence of luminal efficacy; in ACG 2025's reading, a meta-analysis of published studies supports adalimumab for fistulizing CD, and fistula response/remission was met as a **secondary** endpoint in a large adalimumab maintenance trial. **Perianal fistula closure was not a primary endpoint of any adalimumab or certolizumab pegol study.**
-- **Vedolizumab:** the ENTERPRISE phase-4 trial enrolled 32 patients with moderate-to-severe active CD and ≥1 actively draining fistula — **>64% achieved fistula closure and 46% had reduced fistula drainage by week 30**.
-- **Upadacitinib:** post hoc analysis of the CD trials — more upadacitinib-treated patients had **cessation of drainage and fistula closure** during induction and maintenance versus placebo.
-- **Ustekinumab and certolizumab pegol:** efficacy suggested only by post hoc analysis; **no controlled study shows unequivocal benefit** in fistulizing CD.
-- **Maintenance data for the biologics in fistulizing disease are limited**, and **[[thiopurines|thiopurine]] data were too limited for AGA 2021 to make any recommendation** — a genuine evidence gap, not a negative recommendation. [[ascrs-2022-anorectal-abscess-fistula|ASCRS 2022]] likewise describes **limited** data for immunosuppressants (azathioprine, 6-mercaptopurine, cyclosporine, tacrolimus) in anorectal fistula healing.
-- Local **mesenchymal stem cell** therapy is addressed only by [[ascrs-2022-anorectal-abscess-fistula|ASCRS 2022]] — see [[#Mesenchymal Stem Cells]].
-- Where mucosal involvement of the rectum is present, ACG 2025 pairs a seton with **concomitant initiation of an advanced therapy — vedolizumab, anti-ILs, anti-TNF-α agents, or JAK inhibitors, with the best evidence supporting infliximab**.
+- **Adalimumab** is still *suggested*: fistula closure was **not a primary endpoint** of any adalimumab or certolizumab pegol study, but a meta-analysis suggested benefit for fistulizing CD ([[acg-2025-crohns]]); AGA 2021 rests it on indirect luminal-efficacy data ([[aga-2021-crohns-pharm]]).
+- **Vedolizumab:** small phase 4 trial, 32 patients with ≥1 actively draining fistula — **>64% closure, 46% reduced drainage by week 30**.
+- **Upadacitinib:** post hoc — more cessation of drainage and closure than placebo in induction and maintenance.
+- **Ustekinumab, certolizumab pegol:** post hoc signals only; **no controlled study shows unequivocal benefit**.
+- Biologic maintenance data in fistulizing disease are limited; **[[thiopurines|thiopurine]] data too limited for any AGA 2021 recommendation** (an evidence gap, not a recommendation against). ASCRS 2022: limited data for azathioprine, 6-mercaptopurine, cyclosporine, tacrolimus.
 
 ### Ineffective Drugs
 
@@ -216,68 +216,64 @@ flowchart TD
 | Rectal mucosa | Fistula | Approach |
 |---|---|---|
 | **No active mucosal involvement** | **Simple** | May respond well to **fistulotomy or mucosal advancement flap surgery** |
-| **Active mucosal involvement** | Any | **Seton rather than fistulotomy**, with **concomitant initiation of advanced therapy** |
+| **Active mucosal involvement** | Any | **Seton rather than fistulotomy**, with **concomitant advanced therapy** — vedolizumab, anti-ILs, anti-TNF, or JAK inhibitors; best evidence for infliximab |
 
-- **Surgical advancement flaps improve long-term healing rates in combination with an anti-TNF agent.**
+- Advancement flaps improve long-term healing **in combination with an anti-TNF**.
+- **Combined surgical + medical management is typical**, multidisciplinary ([[ascrs-2022-anorectal-abscess-fistula]] rec 19, *strong, moderate-quality, 1B*; new in 2022).
+- **Asymptomatic fistulas typically need no surgery** — without local sepsis they may stay quiescent for long periods; operating risks nonhealing wounds and incontinence (ASCRS rec 20, *strong, low-quality, 1C*).
+- **Localized sepsis → draining seton before repair.** Definitive surgery is individualized: symptoms, infection, tract anatomy, stricture, CD status — **especially proctitis**.
+- CD patients need reintervention for nonhealing wounds or recurrent fistula **more often** than cryptoglandular patients.
 
-**Combined management is the standard** — anorectal fistula associated with CD is typically managed with a **combination of surgical and medical approaches** ([[ascrs-2022-anorectal-abscess-fistula]] rec 19, *strong recommendation, moderate-quality evidence, 1B*; new in 2022). The approach controls infection surgically while optimizing medical management of the underlying CD, and is **multidisciplinary**.
-
-**Asymptomatic fistulas typically do not require surgical treatment** ([[ascrs-2022-anorectal-abscess-fistula]] rec 20, *strong recommendation, low-quality evidence, 1C*) — an asymptomatic fistula secondary to CD or to a cryptoglandular infection **without signs of local sepsis** may remain quiescent for extended periods, and proceeding with surgery risks postoperative morbidity including **nonhealing wounds and incontinence**.
-
-**The operative menu and its selection criteria** ([[ascrs-2022-anorectal-abscess-fistula]]):
+**Operations** ([[ascrs-2022-anorectal-abscess-fistula]]; technique on [[anal-fistula]]):
 
 | Operation | Who | Outcome | Grade |
 |---|---|---|---|
-| **Lay-open fistulotomy** — symptomatic, **simple, low** fistula in carefully selected patients | Uncomplicated low fistula (**<30% involvement of the external anal sphincter**) **in the absence of proctitis** | Healing **62–100%**, mild incontinence **6–12%**; some studies report incontinence **up to 50%**, especially with **active proctitis** | rec 22, *weak, low-quality, **2C*** (was 1C in 2016) |
-| **Endorectal advancement flap** | Fistula isolated to a **single dominant tract** without associated sepsis, anal stenosis, proctitis, or interfering scarring from previous anorectal disease or operations | Systematic review of 91 patients: fistula healing **64%** (range 33–93%) at median 29 months; incontinence **9.4%** (0–29%), associated with previous surgical repairs | rec 23, *strong, moderate-quality, **1B*** (was 2B in 2016) |
-| **LIFT** (ligation of the intersphincteric fistula tract) | Transsphincteric fistula, same selection criteria | 15 patients with transsphincteric fistulas: **67%** remained healed at 12 months, significant quality-of-life improvement. A subsequent retrospective study of 23 patients: **48%** healed at median 23 months; in those who failed, median time to failure **9 months** | rec 23, *strong, moderate-quality, **1B*** |
-
-- **Drain the sepsis first.** Where localized sepsis is present, a **draining seton is typically recommended before surgical intervention** to improve the likelihood of successful fistula repair.
-- **The decision to perform definitive fistula surgery must be individualized** and should consider severity of symptoms, status of infection, fistula tract anatomy, presence of a stricture, and status of CD — **especially the presence of proctitis**.
-- After fistula surgery, patients with CD require **additional interventions for nonhealing wounds or recurrent fistula more commonly** than patients with cryptoglandular fistula.
-- Operative technique detail for each of these procedures lives on [[anal-fistula]].
+| **Lay-open fistulotomy** | Symptomatic, **simple, low** fistula: **<30% of the external anal sphincter**, **no proctitis**, carefully selected | Healing **62–100%**; mild incontinence **6–12%**, up to **50%** in some studies, especially with active proctitis | rec 22, *weak, low-quality, **2C*** (1C in 2016) |
+| **Endorectal advancement flap** | Ideally a **single dominant tract**, without sepsis, anal stenosis, proctitis, or interfering scarring | 91 patients: healing **64%** (33–93%) at median 29 mo; incontinence **9.4%** (0–29%) | rec 23, *strong, moderate-quality, **1B*** (2B in 2016) |
+| **Ligation of the intersphincteric fistula tract (LIFT)** | Same criteria; studied in transsphincteric fistulas | **67%** healed at 12 mo (15 patients); **48%** at median 23 mo (23 patients) | rec 23, *strong, moderate-quality, **1B*** |
 
 ### Mesenchymal Stem Cells
 
-**Local administration of mesenchymal stem cells (MSCs) is a safe and effective treatment for selected patients with refractory anorectal fistulas in the setting of Crohn's disease** ([[ascrs-2022-anorectal-abscess-fistula]] rec 25, *weak recommendation, moderate-quality evidence, 2B*; new in 2022 — **neither [[acg-2025-crohns|ACG 2025]] nor [[aga-2021-crohns-pharm|AGA 2021]] addresses this therapy**).
+**Local mesenchymal stem cells (MSCs) are safe and effective for selected patients with refractory anorectal fistulas in CD** ([[ascrs-2022-anorectal-abscess-fistula]] rec 25, *weak, moderate-quality, 2B*; new in 2022 — not addressed by ACG 2025 or AGA 2021).
 
-- **Population: medically *and* surgically refractory** fistulizing anorectal CD.
-- **Cell source and dose vary across protocols** — allogeneic or autologous MSCs, derived from **bone marrow or adipose tissue**, delivered with or without scaffolding, at doses ranging **20 million to 120 million cells**.
-- **Efficacy 50–83%** at follow-up intervals of 6 months to 1 year.
-- **Largest phase III randomized controlled trial:** 212 patients, placebo vs **120 million allogeneic MSCs** — fistula healing **50% vs 34% at 6 months (*p* = 0.02)**, with **equivalent** rates of anorectal pain and abscess in the 2 arms. A meta-analysis confirmed superior fistula healing with MSC treatment versus controls.
-- **The only reported adverse events have been anorectal pain and abscesses.**
-- Two prospective studies with 1-year (n = 131) and 4-year (n = 13) follow-up reported **no recurrence** of fistulizing anorectal disease after complete healing following a single injection.
-- **Not for cryptoglandular fistula.** Data in cryptoglandular anorectal fistulas suggest MSCs are safe there but **perhaps not quite as effective** as in perianal CD; more trials are needed before a recommendation can be made.
+- **Population:** medically **and** surgically refractory fistulizing anorectal CD.
+- Protocols vary: allogeneic or autologous; bone marrow or adipose; ± scaffold; **20–120 million cells**.
+- Efficacy **50–83%** at 6 months–1 year. Largest phase III RCT (212 patients, placebo vs **120 million MSCs**): healing **50% vs 34% at 6 months** (*p* = 0.02).
+- Only reported adverse events: anorectal pain and abscess (equivalent to placebo in the phase III RCT).
+- **Cryptoglandular fistula:** possibly safe but perhaps less effective; more trials needed before any recommendation.
 
 ### Refractory Disease: Diversion and Proctectomy
 
-**Patients with uncontrolled symptoms from complex anorectal fistulizing CD may require fecal diversion or proctectomy** ([[ascrs-2022-anorectal-abscess-fistula]] rec 24, *strong recommendation, low-quality evidence, 1C*).
+**Uncontrolled symptoms from complex anorectal fistulizing CD may require fecal diversion or proctectomy** ([[ascrs-2022-anorectal-abscess-fistula]] rec 24, *strong, low-quality, 1C*).
 
-- **Significant refractory disease → proximal diversion** may be necessary to include rectal and/or perianal healing. After diversion, **initiating a new therapy such as an anti-TNF ± an immunomodulator may promote healing of the perineal disease** ([[acg-2025-crohns]]).
-- ⚠ **Long-term success of a diverting ostomy for perianal CD is low — counsel accordingly.** Retrospective reviews show **64–81%** have an **initial** response to diversion, but only **26–50%** experience sustained remission; the remainder develop recurring or persistent refractory proctitis and/or symptoms associated with persistent fistula. Overall, **45–68%** of patients initially treated with diversion ultimately require proctectomy.
-- **Meta-analysis of 556 patients** undergoing fecal diversion for severe refractory anorectal CD: early clinical response in **64% (95% CI 54.1–72.5)**; stoma reversal attempted in **34.5%** and successful in only **17% (95% CI 11.8–22.9)**; of those reversed, **26.5% (95% CI 14.1–44.2)** required repeat diversion for severe clinical relapse; overall **42% (95% CI 32.6–51.2)** required proctectomy. **Absence of proctitis was the most consistent factor associated with restoration of bowel continuity.**
-- **Factors associated with need for proctectomy and permanent fecal diversion:** concomitant colonic disease · persistent proctitis or anorectal sepsis · previous temporary fecal diversion · more than 2 previous seton placements · [[fecal-incontinence|fecal incontinence]] · anal canal stenosis.
-- **Very severe scenarios → proctectomy or total proctocolectomy with a permanent stoma** ([[ostomy-management|stoma care]]).
+- **Significant refractory disease → proximal diversion** may be needed to enable rectal and/or perianal healing; a new therapy after diversion (e.g., anti-TNF ± immunomodulator) may promote perineal healing ([[acg-2025-crohns]]).
+
+> [!pitfall] Diversion rarely gives lasting success
+> **64–81%** respond initially, but only **26–50%** stay in remission; **45–68%** ultimately need proctectomy ([[ascrs-2022-anorectal-abscess-fistula]]). ACG 2025: long-term success of a diverting ostomy for perianal CD is very low.
+
+- Meta-analysis, 556 patients: reversal attempted in **34.5%**, successful in **17%**; **42%** needed proctectomy. **Absence of proctitis** was the most consistent factor for restoring continuity.
+- **Predictors of proctectomy/permanent diversion:** concomitant colonic disease · persistent proctitis or anorectal sepsis · previous temporary diversion · **>2 previous setons** · [[fecal-incontinence|fecal incontinence]] · anal canal stenosis.
+- Very severe disease → **proctectomy or total proctocolectomy with permanent stoma** ([[ostomy-management|stoma care]]).
 
 ### Internal (Non-Perianal) Fistulas
 
-*AGA 2021 restricted itself to perianal fistula: drug-therapy data for other fistula types were almost entirely lacking. The guidance below is ACG 2025's.*
+*AGA 2021 covers perianal fistula only (drug data for other types almost entirely lacking); the guidance below is ACG 2025's.*
 
-- **Internal fistulas remain more difficult to treat.** Limited clinical trial data exist; most derive from the early infliximab studies including the ACCENT II trial, which included patients with **rectovaginal** fistulae.
-- **Infliximab with or without an immunomodulator tends to be recommended as the initial treatment approach before surgery.** The goal of medical therapy is to **heal the inflamed bowel mucosa and thereby enable surgical intervention**.
-- **Rectovaginal:** surgical options include excision of the fistula and interposition of healthy tissue between rectum and vagina. **Any active infection must be treated and resolved before attempting repair.** After fistula excision, a mucosal advancement flap can then be performed.
-- **Enterovesical / colovesical:** **recurrent symptomatic UTI is an indication for surgery**, especially if associated with pyelonephritis. Surgery usually involves **resection of involved inflamed bowel and closure of the bladder defect**.
-- **Enteroenteric:** generally asymptomatic, forming as sequelae of luminal inflammatory activity, and typically **do not require surgical management**. Larger symptomatic internal fistulas (e.g., stomach to ileum; mid or proximal small bowel to colon) can cause **diarrhea, malnutrition, or SIBO** and may need nutritional support ([[nutrition-in-ibd]]) plus medical and surgical intervention.
-- **High-output fistula typically mandates surgical intervention** — proximal bowel diversion, bowel segment resection, or surgical fistula closure. Historically these **do not close spontaneously with medical therapy**.
-- **Intra-abdominal abscess >2 cm:** antibiotics **plus** a drainage procedure, with **immunosuppression held until drainage is achieved**, radiographically or surgically *(conditional, low — [[acg-2025-crohns]] rec 35)*. Patients who develop an abdominal abscess should undergo **surgical resection**, although some respond to medical therapy after radiologically guided drainage (KC 59).
+- Harder to treat; trial data limited, mostly early infliximab studies that included **rectovaginal** fistulas.
+- **Infliximab ± immunomodulator before surgery** tends to be the initial approach — heal the mucosa to **enable surgery**.
+- **Rectovaginal:** excision + interposition of healthy tissue; then mucosal advancement flap. **Resolve active infection before repair.**
+- **Enterovesical / colovesical:** **recurrent symptomatic UTI → surgery**, especially with pyelonephritis — resection of inflamed bowel + closure of bladder defect.
+- **Enteroenteric:** usually asymptomatic, typically **no surgery**. Larger symptomatic ones (e.g., stomach→ileum, mid/proximal small bowel→colon) can cause diarrhea, malnutrition or SIBO → nutritional support ([[nutrition-in-ibd]]) plus medical and surgical care.
+- **High-output fistula → surgery** (proximal diversion, segment resection, or fistula closure); historically does not close with medical therapy.
+- **Intra-abdominal abscess >2 cm:** antibiotics **plus** drainage, **immunosuppression held until drainage is achieved**, radiographically or surgically (rec 35, *conditional, low*). Abdominal abscess → surgical resection, though some respond to medical therapy after radiologic drainage (KC 59).
 
 ### Treatment Targets and Monitoring
 
-- **Fistula response = >50% closure on clinical assessment**; the maintenance endpoint in the pivotal infliximab trial was **maintenance of complete closure and of response** ([[acg-2025-crohns]]).
-- **With standard medical therapy there is a high relapse rate of fistulous drainage** — plan for maintenance, not a course.
-- **Serial EUS examinations may be used to guide therapeutic intervention, including seton removal and discontinuation of medical therapy.**
-- **Do not treat to an anti-TNF trough target for fistula healing.** Higher anti-tumor necrosis factor (anti-TNF) drug levels are *suggested* to associate with better fistula-healing rates across numerous trials, but the quality is limited by subjective outcomes and observational design, and **there are no high-quality interventional data** ([[acg-2025-crohns]]). The general loss-of-response trough targets — a separate question — live on [[anti-tnf-agents]].
-- Neither guideline sets a numeric perianal imaging target or a surveillance interval for repeat perianal imaging.
+- **Fistula response = >50% closure on clinical assessment**; infliximab maintenance trial endpoint = maintenance of complete closure and of response ([[acg-2025-crohns]]). AGA 2021 trials defined fistula remission as **complete cessation of drainage**.
+- **High relapse rate of fistulous drainage** on standard medical therapy; AGA 2021 — drugs started for induction are typically continued for maintenance.
+- **Serial EUS** can guide seton removal and stopping medical therapy ([[#Perianal Imaging]]).
+- **No fistula-specific drug-level target:** higher anti-TNF levels are only *suggested* to associate with better fistula healing (subjective outcomes, observational designs); **no high-quality interventional data** ([[acg-2025-crohns]]). Loss-of-response trough targets: [[anti-tnf-agents]].
+- Neither guideline sets a perianal imaging target or repeat-imaging interval.
 
 ---
 

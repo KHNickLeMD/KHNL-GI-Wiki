@@ -6,6 +6,41 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-01] lint | Quality review — release sweep, second run (manual, $20)
+
+**Skipped:** queue pages citing an unverified NCCN source page (same NCCN EULA hold as the earlier run; Nick's decision pending). Worked the first queue pages whose source pages are all verified.
+
+**Pages reviewed:**
+
+- [[intraductal-papillary-mucinous-neoplasm]] — reviewed and verified.
+  - The page set non-US Kyoto 2024 as the standard. ACG 2018 now governs (US beats non-US): a pitfall callout, a captioned "How ACG 2018 Differs" table (ACG Recs 10–11 vs Kyoto HRS/WF), and US-standard lines in imaging, EUS-FNA, fluid markers, surveillance, stopping, resection and post-resection, with Kyoto shown as the contrast.
+  - Fidelity fixes:
+    - surveillance table no longer adds an extra "initial 6-month check" (Kyoto CQ2-2)
+    - repeated pancreatitis "operative indication" → "consider an operation"
+    - MCN "no duct communication" removed (Kyoto Table 2: 20%)
+    - unsourced "fish-mouth", "commonest cyst" and chronic-pancreatitis lines removed
+    - stop/continue are Kyoto's "two options"
+    - abbreviations expanded
+  - *Gate:* 3 ABSENT (ACG Rec 15/16/19 grades credited to nearby sources; confirmed on ACG p.3) and 4 NOMATCH (paraphrases; the verifier checked them).
+  - *Verify* (fresh agent, ~150 claims): 0 management, 3 minor findings, all fixed. Kyoto MPD 5 to <10 mm is WF but ≥10 mm is HRS; the Kyoto "abrupt change in caliber" WF is now in the comparison table; adjuvant chemotherapy "may" → "will benefit" per reports.
+  - CC BY-NC-ND 4.0 figure confirmed.
+  - Copies fixed: [[iap-2024-kyoto-ipmn]] "equally acceptable" → "two options". Card file: 1b2003 pancreatitis wording, 1b2005 Back Extra table header (page_updated left unbumped). Remaining Kyoto-interval cards need the card pass's US-vs-non-US re-check.
+- [[perianal-fistulizing-crohns-disease]] — reviewed and verified.
+  - Fidelity fixes:
+    - abscess is a separate drainage trigger, not a complex-fistula criterion (ACG p.1249)
+    - certolizumab: no numbered recommendation; ACG *suggests infliximab over* it
+    - AGA adalimumab certainty "—" → very low
+    - phase III MSC dose "120 million MSCs" (not "allogeneic")
+    - unsourced directives removed: trough target, MSC "not for cryptoglandular", seton + infliximab "vs either alone"
+    - AGA's active-fistula definition restored
+    - unsourced induration and vaginal gas/stool lines removed
+  - Added ASCRS imaging accuracy (EAUS/MRI/EUA, 100% with any 2) and rec 2. Two pitfall callouts. Old flowchart replaced by a role-class one with a caption; every arrow names its statement. Condensed ~3,800 → ~2,700 words.
+  - *Gate:* clean (0 ABSENT/OTHER/NOMATCH).
+  - *Verify* (fresh agent, ~130 claims): 0 management, 2 minor findings, both fixed. Adalimumab rationale split between ACG's meta-analysis and AGA's indirect luminal data; KC 49 flowchart arrow no longer adds "symptomatic".
+  - Copies fixed: [[ascrs-2022-anorectal-abscess-fistula]] "allogeneic" removed. Card file (page_updated left unbumped): cf000c abscess cloze removed from the complex criteria; cf0002 certolizumab front reworded; cf0014 MSC dose; cf0012 retired (trough "no" overstated a no-data statement).
+
+---
+
 ## [2026-12-01] update | Card pass — dedup, re-card 7 verified pages, card quality review (manual, $10)
 
 **Dedup:** 5 candidate pairs judged — 2 merged (EoE food-bolus biopsy `ee010b` → `ingested-foreign-body` [f06014]; GOO covered/uncovered stent `0c1008` → `gastric-outlet-obstruction` [0c1005]), 3 distinct (cirrhosis vs hospitalized nutrition targets; hyperemesis vs Wernicke thiamine; ACLF vs cirrhosis protein).
