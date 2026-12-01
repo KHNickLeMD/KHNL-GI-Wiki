@@ -3,9 +3,10 @@ title: "ASGE Guideline on the Role of Endoscopy in the Management of Acute Colon
 category: source
 tags: [acpo, ogilvie, colonic-volvulus, sigmoid-volvulus, cecal-volvulus, neostigmine, colonoscopy, large-bowel-obstruction]
 created: 2026-06-22
-updated: 2026-09-29
+updated: 2026-12-01
 sources: []
 raw: "GI Guidelines/ASGE/ASGE 2020 Acute Colonic Pseudo-Obstruction & Colonic Volvulus.pdf"
+verified: 2026-12-01
 ---
 
 ## Bibliographic Info
@@ -22,11 +23,11 @@ A focused American Society for Gastrointestinal Endoscopy (ASGE) update on the e
 
 For **sigmoid volvulus**, endoscopic detorsion (flexible sigmoidoscopy ± decompression-tube placement) is first-line in the uncomplicated patient, but because recurrence after nonoperative decompression is very high (up to ~84–86%), surgical consultation for elective sigmoid colectomy during the index admission is advised. For **cecal volvulus**, surgery is the initial treatment and endoscopy is avoided (high perforation risk). Any colon volvulus with perforation or peritonitis → surgery.
 
-For **ACPO**, uncomplicated cases (no ischemia/peritonitis, cecal diameter <12 cm, no significant pain) are managed conservatively (correct metabolic/infectious/pharmacologic contributors, nil per os (NPO), nasogastric (NG) decompression, ambulation) for up to 48–72 h. Failure, non-candidacy, or perforation risk → **neostigmine 2 mg intravenous (IV) over 3–5 min** with cardiac monitoring (second dose, then alternative routes if refractory), or **endoscopic decompression with decompression-tube placement** when neostigmine is unsuitable. Perforation or peritonitis → surgery.
+For **ACPO**, uncomplicated cases (no ischemia/peritonitis, cecal diameter <12 cm, no significant pain) are managed conservatively (correct metabolic/infectious/pharmacologic contributors, nil per os (NPO), nasogastric (NG) decompression, ambulation) for up to 48–72 h. Failure, non-candidacy, or perforation risk → **neostigmine 2 mg intravenous (IV) over 3–5 min** with cardiac monitoring (second dose, then alternative routes if refractory), or, as an alternative for the same patients, **endoscopic decompression with decompression-tube placement** (Rec 9; Figure 1 places colonoscopic decompression after a partial or no response to neostigmine). Perforation or peritonitis → surgery.
 
 ## Key Findings / Claims
 
-**Recommendations (verbatim, with ASGE evidence-strength symbols + = low, ++ = moderate, +++ = high quality):**
+**Recommendations (verbatim, with the evidence symbols +, ++, +++ as printed; the guideline does not define the symbols):**
 
 1. For patients with **uncomplicated sigmoid volvulus**, we suggest **endoscopy as the initial treatment modality**. After successful detorsion, placement of a decompression tube should be considered to maintain reduction and decrease recurrence risk. (++)
 2. For patients with **sigmoid volvulus**, we suggest **surgical consultation during the index admission** given the high risk of recurrent volvulus and high morbidity/mortality of each episode. (+++)
@@ -54,4 +55,5 @@ For **ACPO**, uncomplicated cases (no ischemia/peritonitis, cecal diameter <12 c
 
 ## Contradictions / Open Questions
 - Whether endoscopic colonic decompression is superior to neostigmine as initial ACPO therapy is unsettled — limited recent data suggest decompression may be superior, but the guideline calls for more study before a definitive recommendation.
+- **Cecal-diameter wording differs within the guideline.** Rec 5 defines uncomplicated ACPO by cecal diameter **<12 cm**; the conservative-therapy text prints "cecal diameter >12 cm" in the same list of absent features. The text elsewhere names perforation risk with cecal diameter greater than 12 cm and refers patients with cecal diameter greater than 12 cm for surgery, consistent with Rec 5.
 - Optimal timing of elective sigmoid colectomy after first volvulus episode not precisely defined (index admission vs shortly thereafter).

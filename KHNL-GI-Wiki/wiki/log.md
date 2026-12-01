@@ -44,6 +44,15 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 **Paused (backlog mode):** stalest-page review, stub expansion, coverage-gap filling.
 
+**Quality review (by budget):** one unit fitted after the ingest — the source-page check that has to come before [[nausea-and-vomiting]] can be verified.
+- [[asge-2020-acpo-volvulus]] — independently verified (fresh agent; full PDF; pp. 2, 3 and 6 rendered). ~40 claims checked: **0 management, 2 minor**, both fixed:
+  - The "+ = low, ++ = moderate, +++ = high" legend was invented; the guideline prints the symbols without defining them.
+  - The Summary limited endoscopic decompression to cases where neostigmine is unsuitable. Rec 9 offers it as an alternative for the same patients as Rec 6, and Figure 1 places it after a partial or no response to neostigmine.
+  - Added to Contradictions: Rec 5 reads cecal diameter <12 cm, but the conservative-therapy text prints ">12 cm" in the same list of absent features.
+  - `verified: 2026-12-01`.
+- *Fix every copy:* grep of `wiki/` and the cards found one related card line. ACPO card Back Extra "option when neostigmine is unsuitable or fails" is supported by the guideline's endoscopic-decompression text ("refractory to medical management, or in whom neostigmine is contraindicated"), so it was left unchanged.
+- [[nausea-and-vomiting]] itself is not yet verified (budget). All 7 of its source pages now carry `verified:`, so the next pass can run its Verification check directly.
+
 **Backlog status:** backlog mode stays **ON**. 2 non-US guideline files remain: Maastricht VI H. pylori and IAP 2025 acute pancreatitis. Also outstanding:
 - NCCN ×3, skipped (EULA)
 - IANS 2024, a saved HTML page rather than a PDF; Nick needs to re-download it
