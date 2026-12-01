@@ -38,6 +38,16 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
   - *Gate:* clean (0 ABSENT/OTHER/NOMATCH).
   - *Verify* (fresh agent, ~130 claims): 0 management, 2 minor findings, both fixed. Adalimumab rationale split between ACG's meta-analysis and AGA's indirect luminal data; KC 49 flowchart arrow no longer adds "symptomatic".
   - Copies fixed: [[ascrs-2022-anorectal-abscess-fistula]] "allogeneic" removed. Card file (page_updated left unbumped): cf000c abscess cloze removed from the complex criteria; cf0002 certolizumab front reworded; cf0014 MSC dose; cf0012 retired (trough "no" overstated a no-data statement).
+- [[corticosteroids-ibd]] — reviewed and verified.
+  - 1 management fix: steroids do not rule out live vaccines. Under ACG 2025 Preventive Care Figure 2, <14 days, <20 mg/day prednisone, alternate-day, replacement and topical/inhaled/injection are low-level; only >20 mg/day is higher-level (read off the rendered page).
+  - Other fixes: steroid-refractory CD anti-TNF re-credited from ECCO to ACG 2018 Rec 24 (US beats non-US; ECCO keeps "discuss surgery early"); AASLD budesonide-in-cirrhosis wording matched to source.
+  - No visuals added: tables already present, and the ASUC pathway belongs on [[ulcerative-colitis]].
+  - *Gate:* 3 NOMATCH (paraphrases; the verifier confirmed them).
+  - *Verify* (fresh agent, ~110 claims): 0 management, 3 minor findings, all fixed:
+    - ACG 2025 Rec 11 does state the 5-ASA doses (oral ≥2.0 g, rectal ≥1 g); the wrong "does not repeat" bullet was removed
+    - Rec 16 is "not responding to **oral** 5-ASA"
+    - ECCO's exclusion example is only an abscess
+  - Copies fixed: [[acg-2025-uc]] Rec 16 (2 places); card c01002 front. Mesalamine card 5a0107 left as is (it tests Rec 11, a different statement).
 
 ---
 

@@ -3,8 +3,10 @@ title: "Corticosteroids in IBD (systemic, budesonide CIR, budesonide MMX)"
 category: med
 tags: [ibd, crohns-disease, ulcerative-colitis, corticosteroids, budesonide, prednisone, methylprednisolone, hydrocortisone, induction, steroid-dependence, autoimmune-hepatitis]
 created: 2026-09-20
-updated: 2026-11-26
+updated: 2026-12-01
 sources: [acg-2025-crohns, acg-2025-uc, acg-2018-crohns, acg-2019-uc, acg-2025-ibd-preventive-care, aasld-2020-autoimmune-hepatitis, aga-2026-inpatient-ibd, ecco-2017-crohns-part-1, global-consensus-2025-pregnancy-ibd]
+quality_reviewed: 2026-12-01
+verified: 2026-12-01
 ---
 
 ## Contents
@@ -83,14 +85,13 @@ Corticosteroids in [[inflammatory-bowel-disease|inflammatory bowel disease (IBD)
 |---|---|---|
 | **Rec 8** — **Topical corticosteroids** (suppository, foam, enema) for **proctitis or left-sided colitis** | Conditional | Very low |
 | **Rec 9** — Rectal [[mesalamine-5-asa\|5-ASA]] enemas **≥1 g/day preferred over rectal steroids** for induction in proctitis/left-sided colitis | Strong | Moderate |
-| **Rec 11** — **Budesonide MMX 9 mg/day** for **left-sided** UC intolerant of or nonresponsive to **oral + rectal 5-ASA** | Strong | Moderate |
+| **Rec 11** — **Budesonide MMX 9 mg/day** for **left-sided** UC intolerant of or nonresponsive to **oral + rectal 5-ASA at appropriate doses (oral ≥2.0 g/day, rectal ≥1 g/day)** | Strong | Moderate |
 | **Rec 13** — **Oral systemic corticosteroids** for UC **failing 5-ASA** | Strong | Low |
-| **Rec 16** — **Add budesonide MMX 9 mg/day** for **mild–moderate UC of any extent** not responding to 5-ASA | Strong | Moderate |
+| **Rec 16** — **Add budesonide MMX 9 mg/day** for **mild–moderate UC of any extent** not responding to **oral** 5-ASA | Strong | Moderate |
 | **Rec 21** — **Oral budesonide MMX** for **moderately active** UC | Strong | Moderate |
 | **Rec 22** — **Oral systemic corticosteroids** for **moderate–severe** UC induction | Strong | Low |
 | **Rec 36** — [[thiopurines\|Thiopurines]] for maintenance **after steroid induction** | Conditional | Low |
 
-- **Adequate 5-ASA trial before budesonide MMX:** [[acg-2019-uc|ACG 2019]] Rec 9 quantifies it — **oral ≥2 g/day and rectal ≥1 g/day**; ACG 2025 Rec 11 does not repeat the doses.
 
 ### Acute Severe UC — intravenous corticosteroids
 
@@ -127,10 +128,10 @@ Corticosteroids in [[inflammatory-bowel-disease|inflammatory bowel disease (IBD)
 | Term | US guideline | [[ecco-2017-crohns-part-1\|European Crohn's and Colitis Organisation (ECCO) 2017]] numeric criterion (CD) | Triggers |
 |---|---|---|---|
 | **Steroid-dependent (CD)** | Requires conventional corticosteroids for clinical well-being; unable to taper without relapse — not remission ([[acg-2025-crohns]]) | **Either** unable to reduce below **prednisolone 10 mg/day (or budesonide 3 mg/day) within 3 months** of starting, without recurrent active disease, **or** relapse **within 3 months of stopping** | Thiopurine or methotrexate **± anti-tumor necrosis factor (TNF)** — [[acg-2018-crohns\|ACG 2018]] Rec 45 *(Strong, Moderate)* |
-| **Steroid-refractory (CD)** | Persistent symptoms despite conventional corticosteroids and/or advanced therapy are classed as **severe/fulminant** CD ([[acg-2025-crohns]]) | **Active disease despite prednisolone up to 1 mg/kg/day for 4 weeks** | Anti-TNF-based strategy; consider surgery early ([[ecco-2017-crohns-part-1]]) |
+| **Steroid-refractory (CD)** | Persistent symptoms despite conventional corticosteroids and/or advanced therapy are classed as **severe/fulminant** CD ([[acg-2025-crohns]]) | **Active disease despite prednisolone up to 1 mg/kg/day for 4 weeks** | Anti-TNF agents — ACG 2018 Rec 24 *(Strong, Moderate)*; ECCO adds: discuss surgery at an early stage ([[ecco-2017-crohns-part-1]]) |
 | **Steroid-refractory (ASUC)** | Failing IV corticosteroids **by day 3** ([[acg-2025-uc]]) | — | Infliximab or cyclosporine rescue |
 
-- **ECCO rules** (used for the numeric criteria the ACG guidelines do not state): either steroid-dependence limb alone qualifies; **exclude disease-specific complications (abscess, stricture, infection) first**; aim for complete withdrawal; avoid the ambiguous term "chronic active disease".
+- **ECCO rules** (used for the numeric criteria the ACG guidelines do not state): either steroid-dependence limb alone qualifies; **exclude disease-specific complications (e.g., an abscess, by imaging) first**; aim for complete withdrawal; avoid the ambiguous term "chronic active disease".
 - **When is a steroid-sparing agent due?** ECCO: **more than one full course of systemic steroids per year**. ACG 2025: no more than **3 continuous months** of steroids without one ([[#Prednisone Course]]).
 
 ---
@@ -163,7 +164,10 @@ Corticosteroids in [[inflammatory-bowel-disease|inflammatory bowel disease (IBD)
 > [!pitfall] A post-taper flare that is really steroid withdrawal
 > Withdrawal pseudo-rheumatism — myalgia, malaise, arthralgia — mimics a Crohn's flare. Confirm objective inflammation before re-escalating ([[ecco-2017-crohns-part-1]]).
 
-- **Infection and vaccination:** corticosteroids are immune-modifying therapy — **no live vaccines** while on it; vaccinate **before** starting when possible. Vaccine list: [[ibd-preventive-care]]. [[acg-2025-ibd-preventive-care]]
+- **Vaccination:** give age-appropriate vaccines **before** starting immune-modifying therapy when possible; vaccine list on [[ibd-preventive-care]]. [[acg-2025-ibd-preventive-care]]
+- **Live vaccines — the steroid dose decides** (ACG 2025 Figure 2, [[acg-2025-ibd-preventive-care]]):
+  - **Low-level immunosuppression** — corticosteroids usually **not** a contraindication: short-term (<14 days); **<20 mg/day prednisone** or equivalent; long-term alternate-day short-acting preparations; physiologic replacement doses; topical (skin, eyes), inhaled, or intra-articular/bursal/tendon injection.
+  - **Higher-level immunosuppression:** high-dose steroids **>20 mg/day prednisone** → live-vaccine pathway on [[ibd-preventive-care#Live Vaccines]].
 - **Surgery:** steroids raise postoperative sepsis (odds ratio **3.7**, 95% confidence interval 1.2–11.0), unlike thiopurines ([[ecco-2017-crohns-part-1]]). Taper to **prednisone 20 mg/day equivalent** preoperatively if possible to cut infectious complications; **perioperative stress-dose steroids** — systematic review suggests no benefit ([[aga-2026-inpatient-ibd]]).
 
 ---
@@ -185,7 +189,7 @@ Corticosteroids in [[inflammatory-bowel-disease|inflammatory bowel disease (IBD)
 Regimens, tapers, response definitions and acute severe disease live on [[autoimmune-hepatitis|autoimmune hepatitis (AIH)]]. The steroid-choice rule that differs from IBD ([[aasld-2020-autoimmune-hepatitis|American Association for the Study of Liver Diseases (AASLD) 2020]]):
 
 - **No [[cirrhosis]] and not acute severe AIH:** budesonide + [[thiopurines|azathioprine]] **or** prednisone/prednisolone + azathioprine first line — Rec 1 *(Conditional, Low)*; trial regimen budesonide **3 mg three times daily**.
-- **Cirrhosis or acute severe AIH:** do **not** use budesonide — Rec 2 *(Conditional, Very low)*; portosystemic shunting lets it bypass the liver, removing the first-pass advantage, and may reduce efficacy.
+- **Cirrhosis or acute severe AIH:** do **not** use budesonide — Rec 2 *(Conditional, Very low)*; portosystemic shunting may let it bypass the liver and reduce its efficacy.
 
 ---
 

@@ -47,7 +47,7 @@ Comprehensive update of ACG ulcerative colitis (UC) guideline. Major additions v
 13. Oral systemic corticosteroids for UC failing 5-ASA therapy — Strong, Low
 14. Against changing to alternate 5-ASA formulation; consider alternative class — Conditional, Low
 15. In mildly active UC, use low-dose 5-ASA (2.0–2.4 g) rather than high dose (4.8 g) — no difference in remission rate — Conditional, Very Low
-16. Add budesonide MMX 9mg/day for mild-moderate UC of any extent not responding to 5-ASA — Strong, Moderate
+16. Add budesonide MMX 9mg/day for mild-moderate UC of any extent not responding to oral 5-ASA — Strong, Moderate
 17. Once-daily or more frequent 5-ASA dosing equivalent (choose based on adherence preference) — Strong, Moderate
 
 **Maintenance (Mild-Moderate)**
@@ -200,7 +200,7 @@ Comprehensive update of ACG ulcerative colitis (UC) guideline. Major additions v
 | Use oral 5-ASA ≥2 g/day for mildly-moderately active extensive colitis induction | Strong | Moderate |
 | Use oral systemic corticosteroids for UC failing 5-ASA therapy | Strong | Low |
 | Do not change to alternate 5-ASA formulation; consider alternative class | Conditional | Low |
-| Add budesonide MMX 9 mg/day for mild-moderate UC not responding to 5-ASA | Strong | Moderate |
+| Add budesonide MMX 9 mg/day for mild-moderate UC not responding to oral 5-ASA | Strong | Moderate |
 | **Mild-Moderate UC — Maintenance** | | |
 | Use rectal 5-ASA 1 g/day for maintenance in mildly active proctitis | Strong | Moderate |
 | Use oral 5-ASA ≥1.5 g/day for maintenance in left-sided or extensive UC | Strong | Moderate |
