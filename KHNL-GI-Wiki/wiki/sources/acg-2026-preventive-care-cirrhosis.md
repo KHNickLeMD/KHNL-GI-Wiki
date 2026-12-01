@@ -64,7 +64,7 @@ A closing **implementation** section proposes a three-pillar framework — educa
 ### Key concepts (ungraded, Table 3 — GRADE not applied)
 
 1. **Ascites/paracentesis** — in cirrhosis with ascites undergoing **large-volume paracentesis (>5 L)**, advise **albumin infusion 6–8 g per L removed** to reduce circulatory dysfunction and acute kidney injury (AKI), consistent with AASLD/EASL guidance. For paracentesis **≤5 L**, albumin may be reserved for limited scenarios such as **hyponatremia or evidence of renal dysfunction**.
-2. **Statins** — patients with cirrhosis **should not be offered statins for HCC chemoprevention** in the absence of conventional cardiovascular risks.
+2. **Statins** — patients with cirrhosis **should not be offered statins solely for HCC chemoprevention** in the absence of conventional cardiovascular risks.
 3. **Hospital readmissions** — intensified outpatient care after hospitalization for cirrhosis, **including early (<14 day) postdischarge follow-up**, may reduce readmission and mortality.
 4. **Vaccines** — patients with cirrhosis **not immune to hepatitis B despite prior vaccination** should undergo **revaccination**, with consideration of the new **Toll-like receptor 9 (TLR9) vaccine**.
 5. **AUD** — patients with cirrhosis may benefit from **screening for AUD with validated instruments such as AUDIT-C**, at **each clinical encounter**, especially at deterioration or decompensation. **Pharmacotherapy for AUD may be beneficial**.

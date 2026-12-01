@@ -185,7 +185,7 @@ Key concepts are statements "not amenable to the GRADE process, either because o
 - Check response at **8–12 weeks** after starting PPI or STC or FED; 12–24 weeks for dupilumab
 - Assess: symptoms + EREFS + esophageal biopsies
 - Histologic goal: <15 eos/hpf
-- Endoscopic goal: EREFS ≤2
+- Endoscopic: complete normalization = EREFS 0; EREFS ≤2 (0–9 scale) proposed and evaluated as an endoscopic response threshold
 - "Deep remission" = all 3 domains (symptoms, endoscopy, histology) — ideal but achieved in <10%
 
 ### Experimental/Future Agents

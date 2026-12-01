@@ -6,6 +6,46 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-01] lint | Quality review — release sweep (manual, $20)
+
+**Skipped:** queue pages citing an unverified NCCN source page (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads). The NCCN EULA bars use of the content with any LLM, so those source pages cannot be verified and the pages cannot be stamped. This needs Nick's decision. Worked the first queue pages whose source pages are all verified instead.
+
+**Pages reviewed:**
+
+- [[gastric-outlet-obstruction]] — reviewed and verified (`quality_reviewed:` + `verified:` set).
+  - 8 fidelity errors fixed: the 2-month rule credited to SUSTENT rather than a claims analysis; Bonferroni survivor is initial hospital costs; BPA 9 contents vs AGA discussion; biopsy "mandatory" → consider / suggested for most gastric ulcers; ENDURO day-5 GOOSS trigger separated from the persistent-vomiting rule; i-EUS 1.5 ascites wording; AGA BPA 10 now governs over i-EUS (US beats non-US); unsourced items removed.
+  - Old flowchart replaced by a role-class flowchart built from AGA BPA 6–10, with caption. Cut from ~3,300 to ~2,400 words.
+  - *Gate:* 1 ABSENT (grade split across a line break, confirmed in the PDF) and 1 OTHER (i-EUS 1.5, credited inline) — both false positives.
+  - *Verify* (fresh agent, ~110 claims): 0 management, 5 minor findings, all fixed. "Short strictures" respond to EBD was unsupported; ASGE 2010 restenosis/surgery 84%/51% figures; covered vs uncovered adverse-event outlier qualifier; FDA/off-label credited to AGA BPA 10 / ASGE 2021; flowchart B→EUS-GJ arrow now names BPA 8.
+  - Copies fixed: [[aga-2021-malignant-alimentary-tract-obstruction]] BPA 9 line; `index.md` GOO row (mandatory biopsy, maintainer phrase, 4→7 sources) and SUSTENT row (Bonferroni). Card file: 0c1001 biopsy wording, 0c1003 BPA 9 attribution (page_updated left unbumped).
+- [[hcc-surveillance]] — reviewed and verified.
+  - Fixed: ACG 2026 key concept 2 statins "solely" restored; underuse figures re-credited to AGA 2026. Removed the EASL 2025 AIH bullet (a non-US restatement of AGA 2026 Table 1, and its incidence figures were not found in the PDF) and the off-subject smoking bullet (owned by [[cirrhosis]]). Duplicate PAGE-B calculator note merged. Still ~2,750 words, mostly decision tables.
+  - *Gate:* 2 OTHER, 1 NOMATCH; all cleared by the verifier.
+  - *Verify* (fresh agent, ~95 claims across 10 raw files): all supported.
+  - Copies fixed: statin "solely" on [[acg-2026-preventive-care-cirrhosis]] and [[cirrhosis]] ("indications" → "risks"). Card 5f1019 statin stance reworded.
+  - Open: `wiki/sources/easl-2025-autoimmune-hepatitis.md:412` carries a 1.44/1,000 patient-years figure that the reviewer did not find in the raw file. Not re-checked this pass.
+- [[eosinophilic-esophagitis]] — reviewed and verified.
+  - 7 management-level errors fixed against ACG 2025:
+    - PPI once daily or divided (was "split twice daily"; once-daily "far worse" removed)
+    - 69% had a single trigger (was "1–2"); step-up is "may consider", not "preferred"
+    - dupilumab population is PPI non-responders ≥12 y / 1–11 y (Recs 10/11); added "moderate-to-severe" and "prior authorization" removed
+    - relapse figures split: 78% (>15 eos/hpf) vs 94% any eosinophilia; maintenance "long term", not "indefinitely"
+    - EREFS ≤2 is a proposed response threshold, not remission
+    - pediatric dilation is "consider" (Statement 8)
+    - vomiting moved from infants to school-age
+  - Endoscopy-sensitivity figures re-credited to ACG 2025. Differential table rebuilt from sourced features only (HES = AEC >1500 cells/µL plus organ damage). Unsourced "Mixed" phenotype dropped. Missing ACG Recs 2, 15, 16, 18, 19 and ASGE 2022 Statements 3–5 added. Within-page repeats removed.
+  - All 3 flowcharts were already role-class and match Figures 1 and 3. No source carries a CC licence, so no image was captured; added pointers to ACG Figure 2 and ASGE 2026 Figure 2.
+  - *Gate:* 1 NOMATCH, a paraphrase checked by hand.
+  - *Verify* (fresh agent, ~85 claims): 0 management, 3 minor citation-scope findings, all fixed. ASGE 2026 Statement 6 marked as children-only; the EGID row now cites AGA 2024's actual screening wording; celiac duodenal biopsy re-credited to ASGE 2022.
+  - Copies fixed: [[acg-2025-eoe]] "Endoscopic goal: EREFS ≤2" → proposed threshold. Card file: ee0109 table (PPI dosing, diet step-up), ee010a (start diet, 69% line removed), ee010f (infant symptoms).
+  - Still ~2,750 words, mostly decision tables.
+
+**Index:** `hcc-surveillance` row source count 9 → 10; GOO and SUSTENT rows corrected (above).
+
+**Status:** done. 3 pages quality-reviewed and verified; stopped by budget. The next queue pages without NCCN sources are portal-hypertension (2 unverified source pages first) and hereditary-hemorrhagic-telangiectasia.
+
+---
+
 ## [2026-12-01] lint | Lint pass + ingest by budget (manual, $15)
 
 **Status:** done. Two files finished:

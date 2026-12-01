@@ -3,7 +3,9 @@ title: "Gastric Outlet Obstruction"
 category: diagnostic-schema
 tags: [gastric-outlet-obstruction, goo, gooss, enteral-stent, gastrojejunostomy, eus-ge, lams, palliation, peptic-ulcer-disease, pancreatic-cancer]
 created: 2026-09-02
-updated: 2026-11-21
+updated: 2026-12-01
+quality_reviewed: 2026-12-01
+verified: 2026-12-01
 sources: [i-eus-2026-eus-gastroenterostomy, aga-2021-malignant-alimentary-tract-obstruction, asge-2021-gastroduodenal-obstruction, jeurnink-2010-sustent-goo, kastelijn-2023-enduro-protocol, asge-2010-pud, aga-2025-endoscopic-enteral-access]
 ---
 
@@ -16,7 +18,9 @@ sources: [i-eus-2026-eus-gastroenterostomy, aga-2021-malignant-alimentary-tract-
 - [[#Red Flags / Alarm Features]]
 - [[#Treatment Selection]]
   - [[#Benign GOO]]
-  - [[#Malignant GOO — the prognosis threshold]]
+  - [[#Malignant GOO]]
+  - [[#Covered vs uncovered enteral stents]]
+  - [[#EUS-guided gastroenterostomy]]
   - [[#Procedural specifications]]
   - [[#After the procedure]]
 - [[#See Also]]
@@ -26,84 +30,62 @@ sources: [i-eus-2026-eus-gastroenterostomy, aga-2021-malignant-alimentary-tract-
 
 ## Definition / Scope
 
-- **Mechanical obstruction of gastric outflow.** Anatomically the two trials bound it as obstruction extending from the **distal one third of the stomach to the distal duodenum** ([[jeurnink-2010-sustent-goo|SUSTENT]]) — equivalently, **pyloric region to the third part of the duodenum** ([[kastelijn-2023-enduro-protocol|ENDURO]]).
-- **Symptoms scale with severity:** early satiety → nausea → vomiting → complete inability to tolerate oral intake.
-- **Why it must be treated, not observed:** poor clinical condition from vomiting, dehydration, and malnutrition develops quickly. The aim of palliation in malignant gastric outlet obstruction (GOO) is to maintain oral intake and stabilize quality of life.
-- **How often it complicates pancreatic cancer — the two sources differ slightly:** [[jeurnink-2010-sustent-goo|SUSTENT]] states **10–20%** of patients with pancreatic cancer develop obstructive symptoms during the disease course; [[kastelijn-2023-enduro-protocol|ENDURO]] states **15–20%** will develop GOO. Same tier, and the newer figure sits inside the older range — treat the answer as "roughly one in six".
-- **Scope note:** this page is the home of the **Gastric Outlet Obstruction Scoring System (GOOSS) score** and the **malignant-GOO treatment-selection rule**. Benign (peptic) GOO dilation outcomes live on [[peptic-ulcer-disease]]; feeding-route selection lives on [[enteral-access]].
+- **Gastric outlet obstruction (GOO):** narrowing of the gastroduodenum → failed or delayed passage of gastric contents from stomach to jejunum ([[asge-2021-gastroduodenal-obstruction]]).
+  - Trial boundaries: distal one third of the stomach to the distal duodenum ([[jeurnink-2010-sustent-goo|SUSTENT]]); pyloric region to the third part of the duodenum ([[kastelijn-2023-enduro-protocol|ENDURO]]).
+- **Presentation:** early satiety, weight loss, nausea, vomiting, abdominal pain ([[asge-2021-gastroduodenal-obstruction]]); severity ranges from early satiety to complete inability to tolerate oral intake (ENDURO).
+- **Treat, don't observe:** vomiting, dehydration and malnutrition quickly worsen clinical condition; palliation aims to maintain oral intake and stabilize quality of life (SUSTENT).
+- **Pancreatic cancer:** GOO in ~20% of advanced pancreatic cancer ([[asge-2021-gastroduodenal-obstruction]]); trial background figures 10–20% (SUSTENT) and 15–20% (ENDURO).
+- Peptic dilation outcomes → [[peptic-ulcer-disease]]; feeding route → [[enteral-access]]; endoscopic ultrasound (EUS)–guided gastroenterostomy (EUS-GE) technique → [[eus-gastroenterostomy]].
 
 ### GOOSS — Gastric Outlet Obstruction Scoring System
 
-The standardized food-intake instrument used to define eligibility, measure response, and time the decision to escalate. **Both trials enrol only GOOSS 0–1 and define treatment success as reaching GOOSS ≥2.**
+The Gastric Outlet Obstruction Scoring System (GOOSS) defines eligibility, response and escalation. **Both trials enrol GOOSS 0–1 and define success as GOOSS ≥2.**
 
 | Score | Oral intake |
 |---|---|
 | **0** | No oral intake |
 | **1** | Liquids only |
-| **2** | **Soft solids** ← threshold for "able to eat"; the primary endpoint in both trials |
+| **2** | **Soft solids** ← threshold for "able to eat"; primary endpoint in both trials |
 | **3** | Almost complete diet |
 | **4** | Full diet |
 
-*Five-level scale as printed in [[jeurnink-2010-sustent-goo|SUSTENT]]. [[kastelijn-2023-enduro-protocol|ENDURO]] prints a four-level version — 0 no oral intake, 1 liquids only, 2 soft solids, **3 low-residue or full diet** (no score 4); the GOOSS 0–1 entry and GOOSS ≥2 success thresholds are the same in both.*
+*Five-level scale as printed in [[jeurnink-2010-sustent-goo|SUSTENT]]. [[kastelijn-2023-enduro-protocol|ENDURO]] prints four levels: 0 no oral intake, 1 liquids only, 2 soft solids, **3 low-residue or full diet**. Entry (0–1) and success (≥2) thresholds are the same.*
 
 ---
 
 ## Differential Diagnosis
 
-*This page is itself the workup schema; the entries below are the causes to distinguish.*
+*Causes per [[asge-2021-gastroduodenal-obstruction]] Table 1, plus [[jeurnink-2010-sustent-goo|SUSTENT]].*
 
-**Malignant** — the dominant cause in both trials:
+**Malignant** — now the leading cause overall; most often pancreatic, gastric and duodenal cancer:
 
-| Cause | Note |
-|---|---|
-| **[[pancreatic-cancer\|Pancreatic adenocarcinoma]]** | **Most common cause.** 28 of 39 SUSTENT patients |
-| **[[gastric-adenocarcinoma\|Distal gastric cancer]]** | |
-| Periampullary / papillary carcinoma | Stent across the ampulla may block later biliary access — see below |
-| Duodenal carcinoma | |
-| [[cholangiocarcinoma\|Bile duct carcinoma]] | |
-| Lymphoma | |
-| **Extrinsic compression from metastases** to duodenum or jejunum | |
-| Gastric and small-intestine **carcinoids**, **pancreatic neuroendocrine tumors** | [[asge-2021-gastroduodenal-obstruction]] Table 1 |
-| **Sarcomas**, **GI stromal tumors** | " |
-| **Ampulla of Vater cancer**, **gallbladder cancer** | " |
+- [[pancreatic-cancer|Pancreatic adenocarcinoma]] — 28 of 39 SUSTENT patients
+- [[gastric-adenocarcinoma|Gastric cancer]] (distal stomach) · duodenal cancer · ampulla of Vater / periampullary cancer · [[cholangiocarcinoma]] · gallbladder cancer
+- Gastric and small-intestine carcinoids · pancreatic neuroendocrine tumors · lymphoma · sarcomas · gastrointestinal (GI) stromal tumors
+- Metastatic cancer, incl. metastases to the duodenum or jejunum
 
 **Benign:**
 
-- **[[peptic-ulcer-disease\|Peptic ulcer disease]]** — the principal benign cause, from nonsteroidal anti-inflammatory drugs (NSAIDs) or [[helicobacter-pylori-infection\|*H. pylori*]]. **Active ulcers are found in up to one third of patients endoscoped for GOO** ([[asge-2010-pud]]). Acid suppression and *H. pylori* eradication are why malignancy, not PUD, is now the leading cause overall ([[asge-2021-gastroduodenal-obstruction]]).
-- Also, per [[asge-2021-gastroduodenal-obstruction]] Table 1: **NSAID-induced strictures** · **caustic ingestion** · **[[chronic-pancreatitis\|chronic pancreatitis]]**, pseudocysts and **walled-off pancreatic necrosis** · **surgical anastomotic strictures** · **radiation-induced strictures** · [[gastric-polyps\|GI polyps]] and lipomas · foreign bodies/bezoars · eosinophilic enteritis · tuberculosis.
+- **[[peptic-ulcer-disease|Peptic ulcer disease (PUD)]]** — most common benign cause, from nonsteroidal anti-inflammatory drugs (NSAIDs) or [[helicobacter-pylori-infection|*H. pylori*]]. Historically the leading cause overall; acid suppression and *H. pylori* treatment made malignancy the leader ([[asge-2021-gastroduodenal-obstruction]]). Active ulcers in up to one third of patients endoscoped for GOO ([[asge-2010-pud]]).
+- NSAID-induced strictures · caustic ingestion · [[chronic-pancreatitis|chronic pancreatitis]], pseudocysts, walled-off pancreatic necrosis · surgical anastomotic strictures · radiation-induced strictures · [[gastric-polyps|GI polyps]], lipomas · foreign bodies · eosinophilic enteritis · tuberculosis.
 
 > [!pitfall] In children, GOO is a surgical diagnosis first
-> **Infantile hypertrophic pyloric stenosis** (nonbilious emesis) is the most common pediatric cause and **surgery is the standard management**; endoscopy is used outside infancy only to exclude other diagnoses. Beyond infancy, **peptic and caustic ulceration** dominate; antral webs, duplication cysts and bezoars occur and malignancy is rare ([[asge-2021-gastroduodenal-obstruction]]).
+> **Infantile hypertrophic pyloric stenosis** (nonbilious emesis) is the most common pediatric cause; **surgery is standard**, and endoscopy outside infancy only excludes other diagnoses. Beyond infancy, peptic and caustic ulceration dominate; antral webs, duplication cysts and bezoars occur; malignancy is rare ([[asge-2021-gastroduodenal-obstruction]]).
 
-**Must be excluded before committing to a bypass — these change the operation, not just the diagnosis:**
+**Exclude before a bypass or stent:**
 
-- **Additional or more distal strictures in the gastrointestinal (GI) tract.** Both trials exclude them; ENDURO specifically excludes obstruction **distal to the ligament of Treitz with small-intestinal dilation/ileus**. A gastrojejunostomy or stent proximal to a second downstream obstruction will not restore intake.
-- **Ileus / dysmotility masquerading as mechanical obstruction** — ENDURO's post-procedure algorithm requires excluding ileus (distended abdomen, absent or high-pitched peristalsis, no passage of flatus or faeces) before attributing failure to the anastomosis.
-- **Prior gastric, periampullary, or duodenal surgery**, or a prior gastrojejunostomy/stent for the same condition — excluded from both trials, so the trial-derived rules below do not transfer to these patients.
+- **Second, more distal obstruction** — both trials excluded other GI strictures; ENDURO: distal to the ligament of Treitz with small-intestinal dilation/ileus. Enteral stents give limited benefit with multiple luminal obstructions ([[aga-2021-malignant-alimentary-tract-obstruction]] Best Practice Advice [BPA] 9).
+- **Ileus** — exclude (distended abdomen, absent or high-pitched peristalsis, no flatus or faeces) before blaming the anastomosis (ENDURO).
+- **Prior gastric, periampullary or duodenal surgery, or prior gastrojejunostomy (GJ)/stent for the same condition** — excluded from both trials; their data do not cover these patients.
 
 ---
 
 ## Diagnostic Algorithm
 
-```mermaid
-flowchart TD
-    A["Nausea, vomiting, early satiety<br/>or inability to tolerate oral intake"] --> B["Score oral intake: GOOSS 0-4"]
-    B --> C["Upper endoscopy<br/>(American Society for Gastrointestinal Endoscopy<br/>[ASGE] Rec 11, High quality)"]
-    C --> D{"Obstructing lesion?"}
-    D -->|"Ulcer / benign stricture"| E["Biopsy to exclude malignancy<br/>Test and treat H. pylori"]
-    D -->|"Mass / stricture suspicious for tumour"| F["Biopsy + cross-sectional imaging<br/>for stage and resectability"]
-    E --> G["Benign GOO<br/>→ endoscopic balloon dilation"]
-    F --> H{"Resectable with curative intent?"}
-    H -->|Yes| I["Curative resection<br/>(not a palliation decision)"]
-    H -->|"Irresectable / metastatic"| J["Confirm no second obstruction<br/>distal to ligament of Treitz"]
-    J --> K{"Estimated survival<br/>and performance status"}
-    K -->|"> 2 months, good functional<br/>status, surgically fit"| M["Surgical gastrojejunostomy<br/>(laparoscopic preferred)<br/>or EUS-GE where expertise exists"]
-    K -->|"not that, i.e. shorter survival<br/>or not surgically fit"| N{"Any stent contraindication?<br/>multiple luminal obstructions ·<br/>survival < a few weeks ·<br/>impaired gastric motility"}
-    N -->|No| L["Enteral (duodenal) stent<br/>faster relief, more reinterventions"]
-    N -->|Yes| O["Venting gastrostomy"]
-```
-
-*Figure 1 — Workup and treatment-selection pathway (wiki-recreated). Endoscopy step from [[asge-2010-pud]]; the selection rule and the stent contraindications from [[aga-2021-malignant-alimentary-tract-obstruction]] Best Practice Advice (BPA) 6–10; the trial behind the 2-month threshold is [[jeurnink-2010-sustent-goo]], restated as current standard of care in [[kastelijn-2023-enduro-protocol]].*
+1. **Score intake** with GOOSS (above).
+2. **[[upper-endoscopy|Upper endoscopy]]** — recommended ([[asge-2010-pud]] Rec 11); confirms the diagnosis and separates benign from malignant obstruction; consider biopsies to exclude malignancy.
+3. **Benign (peptic):** [[proton-pump-inhibitors|proton pump inhibitor (PPI)]] to heal active ulcers, avoid NSAIDs, eradicate *H. pylori* when present ([[asge-2010-pud]]); endoscopic balloon dilation (EBD) → [[#Benign GOO]].
+4. **Malignant, unresectable or metastatic:** exclude a second distal obstruction, then choose the palliative procedure → [[#Malignant GOO]].
 
 ---
 
@@ -111,23 +93,22 @@ flowchart TD
 
 | Test | Role |
 |---|---|
-| **[[upper-endoscopy\|Upper endoscopy]]** | **Recommended for the evaluation of GOO — ASGE 2010 Rec 11, High quality of evidence.** Confirms the obstruction, localizes it, and — critically — **biopsies to separate benign from malignant**, which is the branch point of the whole algorithm. Also the therapeutic access for benign dilation. |
-| **Biopsy of the obstructing lesion** | Malignant gastric lesions can look endoscopically benign; the benign-vs-malignant call cannot be made on appearance alone ([[asge-2010-pud]]). |
-| **Cross-sectional imaging** | Establishes irresectability/metastatic disease — the precondition for treating GOO as a palliative problem at all. Also confirms GOO radiologically (an accepted alternative to endoscopic confirmation in ENDURO) and screens for a second, more distal obstruction. |
-| **World Health Organization (WHO) / Eastern Cooperative Oncology Group (ECOG) performance status** | Not a "test" but a required input: performance status plus estimated survival selects the palliative procedure. **WHO 4 (bedbound 100% of the time) was an exclusion** from SUSTENT — such patients were not studied and the rule below does not cover them. |
-| **GOOSS score** | Baseline severity, treatment response, and the day-5 escalation trigger. |
+| **Upper endoscopy** | **Recommended for evaluation of GOO — [[asge-2010-pud]] Rec 11, high quality of evidence.** Confirms and localizes; benign-vs-malignant branch point; therapeutic access for EBD. |
+| **Biopsy** | Consider to exclude malignancy; malignant gastric ulcers may appear endoscopically benign ([[asge-2010-pud]]). |
+| **Radiologic imaging** | Accepted alternative to endoscopy for confirming GOO; raises suspicion of strictures distal to the ligament of Treitz (ENDURO). |
+| **World Health Organization (WHO) performance status** | With estimated survival, selects the palliative procedure. **WHO 4 (in bed 100% of the time) was excluded from both trials.** |
+| **GOOSS** | Baseline severity, response, day-5 escalation trigger. |
 
 ---
 
 ## Red Flags / Alarm Features
 
-- **GOOSS 0 (no oral intake at all)** — dehydration and malnutrition develop quickly; this is not a watch-and-wait situation.
-- **Vomiting more than twice in 24 h**, or still GOOSS 0–1 **five days after** a bypass or stent — trigger for endoscopic jejunal feeding access.
-- **Endoscopically benign-looking gastric lesion** — appearance does not exclude malignancy; biopsy is mandatory.
-- **New [[jaundice]] or [[acute-cholangitis|cholangitis]] after duodenal stenting** — the stent may have crossed the ampulla and blocked endoscopic retrograde cholangiopancreatography (ERCP) access; anticipate percutaneous drainage.
-- **Suspicion of a second, more distal obstruction** (small-bowel dilation, ileus) — a proximal bypass will not work.
-- **WHO performance status 4** — outside the evidence base for either palliative procedure.
-- **Suspected perforation after balloon dilation or endoscopic ultrasound (EUS)–guided gastroenterostomy (EUS-GE)** — pyloric dilation carries a meaningful perforation rate ([[peptic-ulcer-disease]]); [[lumen-apposing-metal-stents|lumen-apposing metal stent (LAMS)]] misdeployment causes jejunal perforation and peritonitis.
+- **GOOSS 0** — no oral intake; dehydration and malnutrition develop quickly.
+- **Still GOOSS 0–1 on post-procedure day 5** — endoscopic jejunal feeding tube ([[#After the procedure]]).
+- **Benign-looking gastric ulcer** — may still be malignant; biopsy is suggested for most gastric ulcers ([[asge-2010-pud]] Rec 5).
+- **New [[jaundice]] or [[acute-cholangitis|cholangitis]] after duodenal stenting** — a stent across the ampulla may block endoscopic retrograde cholangiopancreatography (ERCP) access.
+- **Small-bowel dilation / ileus** — suspect a second distal obstruction.
+- **Suspected perforation** — pyloric dilation perforation rates are high, 4%–7% ([[asge-2010-pud]]); lumen-apposing metal stent (LAMS) misdeployment during EUS-GE can cause jejunal perforation and peritonitis (ENDURO).
 
 ---
 
@@ -135,112 +116,127 @@ flowchart TD
 
 ### Benign GOO
 
-- **Endoscopic balloon dilation (EBD)** is suggested for benign GOO — [[asge-2010-pud]] Rec 12, **Low** quality of evidence (note the weak grade).
-- **No modality is established.** [[asge-2021-gastroduodenal-obstruction]] found **insufficient evidence to support endoscopic over surgical management** of benign GOO (conditional recommendation, low quality) — no comparative study of the two exists. In practice EBD is attempted first and **surgery is salvage** after insufficient endoscopic response or a severe adverse event (e.g. perforation); modern pyloroplasty and laparoscopic GJ carry low morbidity and mortality.
-- **The three inputs that pick the modality** ([[asge-2021-gastroduodenal-obstruction]] Rec 3 comment): **etiology**, **stricture length**, and **response to initial EBD**.
+- **EBD suggested** for benign GOO — [[asge-2010-pud]] Rec 12, **low** quality of evidence.
+- **[[asge-2021-gastroduodenal-obstruction]] Rec 3:** insufficient evidence to support endoscopic over surgical management (conditional, low quality) — no comparative studies. EBD is usually tried first; **surgery is salvage** after insufficient response or a severe adverse event (e.g. perforation). Modern pyloroplasty and laparoscopic GJ have low morbidity and mortality.
+- **Inputs that pick the modality** (Rec 3 comment): etiology, stricture length, response to initial EBD, and the patient's health and comorbidities.
 
-| EBD likely to work | EBD likely to fail |
+| EBD likely to work | EBD less likely to work |
 |---|---|
-| **PUD with the inflammatory drivers removed** — NSAIDs and smoking stopped, *H. pylori* treated | **Corrosive/caustic** strictures · **chronic pancreatitis** strictures |
-| Short strictures | **Long strictures (>3 cm)** |
-| First or second dilation | **Needing multiple dilations** — predicts treatment failure and the need for surgery |
+| **PUD with drivers removed** — NSAIDs and smoking stopped, *H. pylori* treated | **Caustic** strictures · **chronic pancreatitis** strictures |
+| — | **Long strictures (>3 cm)** |
+| — | **Needing multiple dilations** — predicts failure and need for surgery |
 
-- Short-term relief is good but **restenosis is common and about half ultimately need surgery**; patients requiring **more than 2 dilations** are at high risk of endoscopic failure. Full outcome figures, including the perforation rate, are on [[peptic-ulcer-disease]].
-- Treat the underlying ulcer diathesis in parallel — *H. pylori* eradication, acid suppression ([[proton-pump-inhibitors|proton pump inhibitor (PPI)]]).
+*[[asge-2021-gastroduodenal-obstruction]] Rec 3 discussion.*
 
-> [!pitfall] Do not stent a benign gastric outlet obstruction with an off-the-shelf enteral stent
-> **Every dedicated enteral stent available in the US is uncovered and not removable**, so it should not be used for benign disease. A covered self-expandable metal stent (SEMS) in benign GOO is **off-label**: a 22-patient series showed 81.8% early GOOSS improvement, sustained in 67%, but **migration in 62.5%**. Off-label covered LAMS is described for short, benign peptic strictures ([[asge-2021-gastroduodenal-obstruction]]).
+- Long-term: restenosis in **as many as 84%** and surgery in **51%** (case series); **>2 dilations** → high risk of endoscopic failure ([[asge-2010-pud]]). Full outcome figures: [[peptic-ulcer-disease]].
 
-### Malignant GOO — the prognosis threshold
+> [!pitfall] No off-the-shelf enteral stent for benign GOO
+> **All dedicated enteral stents in the United States (US) are uncovered and not removable** — do not use them for benign disease. Covered self-expandable metal stent (SEMS) for benign GOO is **off-label**: 22-patient series, 81.8% early GOOSS improvement (sustained in 67%), **migration 62.5%**. Off-label covered LAMS described for short benign peptic strictures ([[asge-2021-gastroduodenal-obstruction]]).
 
-**The governing rule is [[aga-2021-malignant-alimentary-tract-obstruction]] BPA 6–10** (tier-1 clinical practice update; it supersedes the trial-level framing below, which is the evidence behind it). The decision is keyed to expected survival, because the two options fail in opposite directions and their outcome curves cross at roughly 30–60 days.
+### Malignant GOO
 
-| Patient | Procedure |
+**Selection rule: [[aga-2021-malignant-alimentary-tract-obstruction]] BPA 6–10** (2021 clinical practice update), keyed to life expectancy.
+
+```mermaid
+flowchart TD
+    A(["Malignant GOO needing palliation"]) --> B["Life expectancy >2 months,<br/>good functional status,<br/>surgically fit?"]
+    B -- "Yes (BPA 6)" --> C(["Surgical GJ,<br/>laparoscopic favored (BPA 7)"])
+    C -- "Acceptable alternative,<br/>by endoscopist experience (BPA 10)" --> D(["EUS-GE"])
+    B -- "No (BPA 8: GJ may be<br/>surgical or EUS-guided)" --> H["Candidate for EUS-guided GJ?"]
+    H -- "Yes: acceptable alternative,<br/>by endoscopist experience (BPA 10)" --> D
+    H -- "No: not a candidate for surgical<br/>or EUS-guided GJ (BPA 8)" --> E["Multiple luminal obstructions or<br/>severely impaired gastric motility?"]
+    E -- "No (BPA 8)" --> F(["Enteral stent"])
+    E -- "Yes (BPA 9)" --> G(["Venting gastrostomy"])
+    class A start
+    class B,H,E test
+    class C,D,F,G act
+```
+*Malignant GOO: choosing the palliative procedure*
+*Source: built from AGA 2021 Best Practice Advice 6, 7, 8, 9 and 10 (the update has no flowchart)*
+*[[aga-2021-malignant-alimentary-tract-obstruction|AGA 2021 Clinical Practice Update: Malignant Alimentary Tract Obstruction]]*
+*GOO = gastric outlet obstruction · GJ = gastrojejunostomy · EUS-GE = endoscopic ultrasound–guided gastroenterostomy · BPA = Best Practice Advice*
+
+> [!pitfall] Three situations where an enteral stent is wrong
+> AGA lists **multiple luminal obstructions** (especially distal to the duodenum), **very short life expectancy (less than a few weeks)** and **impaired gastric motility** (e.g. linitis plastica) as contraindications; consider a venting gastrostomy instead. BPA 9 itself names multiple obstructions and severely impaired motility ([[aga-2021-malignant-alimentary-tract-obstruction]]).
+
+**American Society for Gastrointestinal Endoscopy (ASGE) 2021 puts the cut-point at 6 months, not 2.** [[asge-2021-gastroduodenal-obstruction]] Rec 1: **suggests either SEMS or surgical GJ**, chosen by patient characteristics and preferences, multidisciplinary input and local expertise (conditional, low quality). Comment:
+
+| ASGE Rec 1 comment | Suggested |
 |---|---|
-| Life expectancy **>2 months** + good functional status + **surgically fit** | **Surgical gastrojejunostomy (GJ), laparoscopic preferred** (BPA 6, 7) |
-| Same, where the expertise exists | **EUS-GE** is an acceptable alternative to either surgery or stenting (BPA 10) |
-| Not that — shorter survival, or not surgically fit | **Enteral stent** (BPA 8) |
-| Any stent contraindication below | **Venting gastrostomy** instead of a stent (BPA 9) |
-
-> [!pitfall] Three situations where an enteral stent is the wrong answer
-> **Multiple luminal obstructions** (especially distal to the duodenum), life expectancy **less than a few weeks**, and **impaired gastric motility** (e.g. linitis plastica) are stated contraindications to enteral stenting — vent the stomach instead ([[aga-2021-malignant-alimentary-tract-obstruction]] BPA 9).
-
-**The two 2021 tier-1 documents set the survival threshold differently — both are shown, because neither supersedes the other.** [[asge-2021-gastroduodenal-obstruction]] **suggests either SEMS or surgical GJ** and makes no modality preference (conditional recommendation, low quality of evidence); its qualifying comment places the cut-point at **6 months**, not 2:
-
-| [[asge-2021-gastroduodenal-obstruction]] comment | Procedure |
-|---|---|
-| **Poor surgical candidate with short life expectancy (<6 months)**, or patient who **places high value on resuming oral diet and early discharge** | **SEMS** |
+| **Poor surgical candidate with short life expectancy (<6 months)**, or patient who **values resuming oral diet and early discharge** | **SEMS** |
 | **Life expectancy >6 months and good performance status** | **Surgical GJ** |
 
-- The AGA CPU's **>2 months** comes from a cost-effectiveness claims analysis (incremental cost-effectiveness ratio $192/day at GOOSS ≥2, survival-adjusted); ASGE cites the same analysis as suggestive but anchors its own advice at 6 months and on performance status. **Between 2 and 6 months the two documents point to different operations** — resolve it on performance status, surgical fitness, and what the patient values, which is what both actually instruct.
-- **ASGE's reason for not preferring either:** across 3 RCTs (84 patients, 2 single-centre) there was **no difference in survival, postoperative mortality, re-establishment of oral intake, patency, or serious adverse events**. SEMS gave oral intake **3.07 days sooner** and **6.7 days shorter hospital stay** (moderate certainty), but **serious adverse events requiring reintervention were ~5× more common** (RR 4.71, 95% CI 1.36–16.30) and overall reintervention ~3× (OR 2.95, 1.70–5.14). Observational series favouring surgery for survival are **confounded by selection** — those patients had better albumin and performance status.
+- **Where the 2 months comes from:** AGA bases it on SUSTENT. ASGE cites the cost analysis run alongside that trial (GJ possibly better for life expectancy ≥2 months; incremental cost-effectiveness ratio $192 per day with GOOSS ≥2, survival-adjusted) but anchors its own advice at 6 months and performance status. **Between 2 and 6 months the two US documents point to different operations** — neither supersedes the other; AGA weighs functional status and surgical fitness, ASGE performance status, preference and multidisciplinary input.
+- **ASGE evidence (3 randomized controlled trials [RCTs], 84 patients):** no difference in survival, postoperative mortality, re-establishment of oral intake, patency or serious adverse events. SEMS: oral intake **3.07 days sooner**, stay **6.7 days shorter** (moderate certainty). But adverse events needing reintervention **risk ratio (RR) 4.71** (95% confidence interval [CI] 1.36–16.30) and reintervention **odds ratio (OR) 2.95** (1.70–5.14; mostly observational). Observational survival benefit for surgery is confounded by selection (better albumin and performance status).
+- **Enteral stent outcomes** (AGA): clinical success **89%**; early adverse events **7%**, late **18%** (migration, occlusion by tumour ingrowth or food); mean survival **105 days**. Poor outcome predicted by poor functional status, peritoneal dissemination, no subsequent chemotherapy.
+- **Surgical GJ failure predictors** (AGA): poor nutritional status, ascites, poor functional status.
+- **Delayed gastric emptying in up to 50% after GJ** with no intervention at the obstruction site → gastric partitioning; evidence mixed (retrospective series: as safe, only a trend toward better solid tolerance; meta-analysis: better oral nutrition and emptying) (AGA).
 
-- **Enteral stent outcomes:** clinical success **89%**; early adverse events **7%**, late **18%** (migration, or occlusion from tumour ingrowth or food); mean survival **105 days** after placement. Poor outcome predicted by poor functional status, peritoneal dissemination, and no subsequent chemotherapy.
-- **Predictors of surgical-GJ clinical failure:** **poor nutritional status, ascites, poor functional status** — the same three inputs that argue for a stent.
-- **Delayed gastric emptying follows up to 50% of gastrojejunostomies** when nothing is done at the obstruction site; **gastric partitioning** was developed for this, and its evidence is mixed (one retrospective series as safe as conventional GJ with only a trend toward better solid-diet tolerance; a meta-analysis showed better oral nutrition and emptying).
+**The trial behind the rule** — [[jeurnink-2010-sustent-goo|SUSTENT]] (n = 39):
 
-**Covered vs uncovered enteral stent — a true trade-off, with no winner.** [[asge-2021-gastroduodenal-obstruction]] found **insufficient evidence to preferentially recommend covered over uncovered SEMS** (conditional recommendation, **moderate** quality of evidence); decide on regional stent availability, patient characteristics, and preference. Across 5 RCTs:
+| | **Enteral (duodenal) stent** | **Surgical GJ** |
+|---|---|---|
+| Median days to GOOSS ≥2 | **5** | 8 |
+| Median days alive with GOOSS ≥2 | 50 | **72** |
+| Median hospital stay | **7 days** | 15 days |
+| Recurrent symptoms · reinterventions · late major complications | 8 · 10 · 5 | 1 · 2 · **0** |
+| Median survival | 56 days | 78 days (P = .19) |
+| Mean total cost per patient | **$11,720** | $16,536 |
+
+- Stent intake declined from 30 days; after 60 days intake was significantly better after GJ.
+- **Qualifiers:** small trial — Bonferroni correction would remove every nominal difference except **initial hospital costs**; quality of life did not differ; excluding stent obstruction, complication rates did not differ (P = .4); **16 of 18 GJs were open**, not the laparoscopic approach BPA 7 favours.
+- Late stent failure: food debris and tumour ingrowth/overgrowth (SUSTENT); reinterventions for stent obstruction in up to 30% (ENDURO).
+
+**Biliary access.** A duodenal stent across the ampulla may block later [[ercp|ERCP]]. Consider a common bile duct (CBD) stent early, preferably before duodenal stenting (SUSTENT) — see [[biliary-stricture]]. ERCP after enteral stenting achieved biliary drainage in 85% in a retrospective study; alternatives are percutaneous transhepatic drainage or [[eus-guided-biliary-drainage|EUS-guided biliary drainage]] ([[aga-2021-malignant-alimentary-tract-obstruction]]). In SUSTENT, 1 of 4 stent-arm patients with later biliary obstruction was managed endoscopically (2 of 4 percutaneously).
+
+### Covered vs uncovered enteral stents
+
+[[asge-2021-gastroduodenal-obstruction]] Rec 2: **insufficient evidence to prefer covered over uncovered SEMS** (conditional, **moderate** quality); decide on regional availability, patient characteristics and preference. 5 RCTs:
 
 | Outcome | Covered | Uncovered |
 |---|---|---|
 | Tolerance of oral diet | 92.3% | 90.5% (no difference) |
-| **Occlusion** (tumour ingrowth, food) | **4.1%** | **25.2%** |
+| **Occlusion** | **4.1%** | **25.2%** |
 | **Migration** | **11.8%** | **2.7%** |
 | Reintervention | 17.3% | 19.9% (no difference) |
-| Adverse events | 22.3% | 30.5% (no difference) |
+| Adverse events | 22.3% | 30.5% (no significant difference after excluding one outlier study of uniquely tailored covered stents) |
 
-- **Which failure you would rather manage decides it.** Occlusion of an uncovered stent is usually fixable endoscopically (ablation, stent-in-stent); **migration of a covered stent can be harder to treat and may carry higher perforation risk**. Anchoring covered duodenal SEMS with clips or endoscopic suturing is **not of proven benefit**.
-- **US constraint: there is no covered enteral stent approved and available in the United States for malignant GOO**, so this comparison is not actionable here — and all 5 RCTs were East Asian, 3 enrolling only gastric cancer (55.8% of patients), so they may not generalize to other etiologies.
+- Uncovered occlusion may be fixable endoscopically (ablation, stent-in-stent); covered migration may be harder to treat and carry higher perforation risk. Clip or suture anchoring of covered duodenal SEMS: not of proven benefit.
+- **No covered enteral stent for malignant GOO is available in the US**; all 5 RCTs were East Asian, 3 gastric-cancer-only (55.8% of patients).
 
-**The trial-level comparison the rule rests on** — [[jeurnink-2010-sustent-goo|SUSTENT]] (n = 39):
+### EUS-guided gastroenterostomy
 
-| | **Enteral (duodenal) stent** | **Surgical gastrojejunostomy** |
-|---|---|---|
-| Median days to GOOSS ≥2 | **5** | 8 |
-| Median days alive with GOOSS ≥2 | 50 | **72** (better intake at 60 days) |
-| Median hospital stay | **7 days** | 15 days |
-| Recurrent symptoms · reinterventions · late major complications | 8 · 10 · 5 events | 1 · 2 · **0** events |
-| Median survival | 56 days | 78 days (**not different**, P = .19) |
-| Mean total cost per patient | **$11,720** | $16,536 |
+A LAMS placed endoscopically between the stomach and a jejunal loop beyond the obstruction (ENDURO). **Technique, stent choice, outcomes and misdeployment management: [[eus-gastroenterostomy]].**
 
-**Three qualifiers:** 39 patients, so descriptive only — after Bonferroni correction only the cost difference survives · quality of life did not differ · the major-complication gap is definitional, and **excluding stent obstruction the rates do not differ** (P = .4) · **16 of 18 bypasses were open**, so the 8-day time-to-eating and 15-day stay **overstate the penalty of a modern laparoscopic GJ**, the one BPA 7 prefers.
+- **US guidance:** [[aga-2021-malignant-alimentary-tract-obstruction]] BPA 10 — **acceptable alternative** to surgical GJ and enteral stenting, depending on endoscopist experience. [[asge-2021-gastroduodenal-obstruction]] made no recommendation on it.
+- **International consensus goes further:** [[i-eus-2026-eus-gastroenterostomy|i-EUS 2026]] **recommends EUS-GE over duodenal stenting** (Statement 1.3, strong, low quality) and **suggests it over surgical bypass** (1.4, conditional, low quality). Reintervention vs enteral stenting **RR 0.18 (0.11–0.29)**; vs surgery, comparable efficacy with fewer adverse events. Non-US and stronger than AGA's position — the US "acceptable alternative" stands where they differ.
+- **Resection candidates:** EUS-GE may be considered after careful multidisciplinary evaluation (i-EUS 1.7) — e.g. bridging through neoadjuvant therapy.
 
-**Why stents fail late:** obstruction by **food debris** and by **tumour ingrowth/overgrowth** through uncovered mesh — occurring in **up to 30%** of cases (ENDURO background).
+> [!pitfall] Check four things before EUS-GE
+> ASGE relative contraindications: **tumour or vessels (incl. perigastric varices) at the access site**, **large-volume ascites**, **peritoneal carcinomatosis**, **bowel obstruction distal to the intended site** ([[asge-2021-gastroduodenal-obstruction]]). i-EUS 2026: ascites is **not a technical contraindication** — consider drainage if moderate or severe (1.5); **no consensus on carcinomatosis** (80%) — case by case, weighing disease burden, expected survival and multiple levels of obstruction.
 
-**Biliary access is part of the stent decision.** A duodenal stent **across the ampulla of Vater** may block later [[ercp|ERCP]] access to the bile duct. **Consider placing a common bile duct (CBD) stent up front** if biliary obstruction is anticipated — see [[biliary-stricture]]; the fallbacks are percutaneous transhepatic drainage or [[eus-guided-biliary-drainage|EUS-guided biliary drainage]]. *Sources differ and both are shown:* **85% technical success** for post-stent ERCP drainage in a series cited by the higher-tier [[aga-2021-malignant-alimentary-tract-obstruction]] (governs), vs only 1 of 4 SUSTENT stent-arm patients managed endoscopically ([[jeurnink-2010-sustent-goo]], n = 4).
-
-**[[eus-gastroenterostomy|EUS-guided gastroenterostomy]].** A LAMS placed endoscopically between the stomach and a jejunal loop distal to the obstruction, combining the speed of stenting with the durability of surgery. **Technique, stent choice, outcomes and misdeployment management live on [[eus-gastroenterostomy]].**
-
-> ⚠ **The recommendation has firmed up.** [[aga-2021-malignant-alimentary-tract-obstruction]] (BPA 10) called EUS-GE an **acceptable alternative** to stenting or surgery where expertise exists, and [[asge-2021-gastroduodenal-obstruction]] preferred no modality. The newer, procedure-specific [[i-eus-2026-eus-gastroenterostomy|i-EUS consensus (2026)]] **recommends EUS-GE over duodenal stenting (strong) and suggests it over surgical bypass (conditional)** for palliating malignant GOO. Being newer and more specific, it governs — but all three are low-quality-evidence positions, and the i-EUS statements are explicit that the choice still needs the expertise and the multidisciplinary setting below.
-
-- **Why it wins on durability:** reintervention **RR 0.18 (0.11–0.29)** vs enteral stenting — the anastomosis sits remote from the tumour, out of reach of ingrowth and overgrowth. Versus surgery, comparable efficacy with **fewer total adverse events** ([[i-eus-2026-eus-gastroenterostomy]]).
-- **Planned curative resection no longer bars it** — EUS-GE may be considered in resection candidates after multidisciplinary evaluation, as a bridge through neoadjuvant therapy.
-
-> [!pitfall] Check four things before attempting EUS-guided gastroenterostomy
-> Relative contraindications ([[asge-2021-gastroduodenal-obstruction]]): **tumour or blood vessels — including perigastric varices — at the intended transgastric access site**; **large-volume ascites**; **peritoneal carcinomatosis**; and **bowel obstruction distal to the intended gastroenterostomy site**.
->
-> The two soft ones have since been qualified: i-EUS 2026 holds that **ascites is not a technical contraindication** (drain moderate or severe ascites first), and **could not reach consensus on peritoneal carcinomatosis** (80%) — decide case by case, weighing disease burden and especially **obstruction at more than one level**.
-
-- **Limits:** expertise-limited and not widely available, and there is **no dedicated US Food and Drug Administration (FDA)–approved device** for EUS-GE — LAMS use to create the gastroenterostomy is **off-label**. **LAMS misdeployment can cause jejunal perforation and peritonitis**, and it is the commonest adverse event (4.6%).
+- **Limits:** needs experienced endoscopists; **no dedicated US Food and Drug Administration (FDA)–approved device** ([[aga-2021-malignant-alimentary-tract-obstruction]] BPA 10) — LAMS use is **off-label** ([[asge-2021-gastroduodenal-obstruction]]). Misdeployment is the main adverse event (4.6% of 13.0% overall) ([[i-eus-2026-eus-gastroenterostomy]]).
 
 ### Procedural specifications
 
-*Techniques as protocolized in [[kastelijn-2023-enduro-protocol]]; stent specification from [[jeurnink-2010-sustent-goo]].*
+*As protocolized in [[kastelijn-2023-enduro-protocol]]; stent from [[jeurnink-2010-sustent-goo]].*
 
-- **Enteral stent:** uncovered Enteral Wallflex, **22 mm diameter**, 60 / 90 / 120 mm length; over a guidewire under combined endoscopic and fluoroscopic monitoring.
-- **EUS-GE:** deep [[endoscopy-sedation|sedation]] with propofol, **preferably two advanced endoscopists**. Full technique, stent choice, misdeployment classification and periprocedural care: **[[eus-gastroenterostomy]]**.
-- **Surgical gastrojejunostomy:** laparoscopic, **antecolic side-to-side**, **no Roux-en-Y**; 60-mm stapler; **biliary limb (bile duct to anastomosis) at least 50 cm**; nasogastric tube post-operatively. A feeding jejunostomy is not routinely constructed.
-- **Excessive gastric residual volume** preventing safe sedation → **reschedule after extensive gastric decompression**. This is not a technical failure.
-- **Do not perform biliary intervention in the same session** as EUS-GE or surgical bypass.
+- **Enteral stent:** Enteral Wallflex, **22 mm** diameter, 60 / 90 / 120 mm long; over a guidewire under endoscopic and fluoroscopic monitoring.
+- **EUS-GE:** deep [[endoscopy-sedation|sedation]] with propofol, preferably **two advanced endoscopists** → [[eus-gastroenterostomy]].
+- **Surgical GJ:** laparoscopic, **antecolic side-to-side, no Roux-en-Y**; 60-mm stapler; biliary limb (bile duct to anastomosis) **≥50 cm**; nasogastric tube afterwards; no routine feeding jejunostomy.
+- **Excessive gastric residual volume** precluding safe sedation → reschedule after extensive gastric decompression (not a technical failure).
+- **No biliary intervention in the same session** as EUS-GE or surgical GJ.
 
 ### After the procedure
 
-- **Persistent obstruction** = nausea, **vomiting more than twice in 24 h**, or inability to tolerate at least soft solids. Manage with nil per mouth, nasogastric tube, and prokinetics (metoclopramide, domperidone, or erythromycin).
-- **Day-5 escalation trigger:** if intake is still **GOOSS 0–1 on post-procedure day 5**, place a **jejunal feeding tube endoscopically** — after excluding ileus. Endoscopic placement simultaneously assesses anastomotic/stent patency. Parenteral nutrition only if jejunal feeding is not tolerated.
-- ENDURO trial protocol rule: **no re-endoscopy through the LAMS within the first 6 weeks** of placement — the fistula tract may not be mature.
-- **Recurrent obstructive symptoms → upper endoscopy.** (*Persistent* = within 4 weeks of treatment; *recurrent* = more than 4 weeks after — [[jeurnink-2010-sustent-goo]].)
-- **Stop pre-existing tube feeding** after the procedure to give oral intake a fair trial; restart only if the patient demonstrably cannot maintain adequate intake.
-- **Feeding route:** GOO is a stated indication for **small-bowel rather than gastric** enteral access ([[aga-2025-endoscopic-enteral-access]]) — see [[enteral-access]]. Small-bowel feeds need reduced and cycled rates to prevent dumping.
+*ENDURO protocol rules unless stated.*
+
+- **Persistent obstruction** (nausea, vomiting >2 times in 24 h, or unable to tolerate at least soft solids) → nil by mouth, nasogastric tube, prokinetics (metoclopramide, domperidone or erythromycin).
+- **Still GOOSS 0–1 on day 5** → endoscopic jejunal feeding tube after excluding ileus; the endoscopy also checks anastomotic/stent patency. Parenteral nutrition only if jejunal feeding is not tolerated.
+- **No re-endoscopy through the LAMS for 6 weeks** — the fistula tract may be immature.
+- **Recurrent symptoms → upper endoscopy.** SUSTENT definitions: *persistent* = within 4 weeks of treatment; *recurrent* = more than 4 weeks after.
+- **Stop prior tube feeding** to give oral intake a fair trial; restart only if intake proves inadequate.
+- **Feeding route:** GOO requires **small-bowel rather than gastric** access; small-bowel feeds need reduced, cycled rates to prevent dumping ([[aga-2025-endoscopic-enteral-access]]) → [[enteral-access]].
 
 ---
 
