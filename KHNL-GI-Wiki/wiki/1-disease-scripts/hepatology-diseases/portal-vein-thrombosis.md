@@ -3,7 +3,7 @@ title: "Portal Vein Thrombosis and Mesenteric Vein Thrombosis"
 category: disease-script
 tags: [portal-vein-thrombosis, pvt, mvt, mesenteric-vein, anticoagulation, cirrhosis, thrombophilia, splenomegaly, mpn, liver-transplant]
 created: 2026-05-21
-updated: 2026-11-14
+updated: 2026-12-02
 sources: [baveno-viii-2026-portal-hypertension, acg-2020-hepatic-mesenteric-circulation, aasld-ast-2025-liver-transplant-candidate-evaluation, aasld-2021-vascular-pvt, aga-2025-pvt-cirrhosis, baveno-vii-2022-portal-hypertension, puente-2025-cirroxaban-rivaroxaban-cirrhosis]
 ---
 
@@ -18,6 +18,7 @@ sources: [baveno-viii-2026-portal-hypertension, acg-2020-hepatic-mesenteric-circ
   - [[#Noncirrhotic Recent PVT/MVT]]
   - [[#Noncirrhotic Chronic PVT / Cavernoma]]
   - [[#Cirrhotic PVT]]
+  - [[#Anticoagulant Agents]]
   - [[#Interventional and Surgical Options]]
   - [[#Paediatric PVT]]
 - [[#See Also]]
@@ -29,132 +30,98 @@ sources: [baveno-viii-2026-portal-hypertension, acg-2020-hepatic-mesenteric-circ
 
 ### Establishing the Diagnosis
 
-Portal vein thrombosis (PVT) = partial or complete occlusion of the portal vein (PV) by thrombus. Mesenteric vein thrombosis (MVT) involves the superior mesenteric vein (SMV) and may extend into or from the PV. Either may occur with [[cirrhosis]] or in noncirrhotic patients (thrombophilia, local abdominal pathology).
+Portal vein thrombosis (PVT) = thrombus in the portal vein (PV) trunk or its branches. Mesenteric vein thrombosis (MVT) usually results from PVT extending into the mesenteric veins, but can occur alone. Occurs with or without [[cirrhosis]].
 
-**Presentation:**
+**Presentation** — American College of Gastroenterology (ACG) 2020 [[acg-2020-hepatic-mesenteric-circulation]] unless stated:
 
-- **Recent PVT/MVT, noncirrhotic:** crampy periumbilical pain, nausea, fever; MVT → intestinal ischemia (bloody diarrhea, peritoneal signs) if bowel infarcts
-- **Recent PVT in cirrhosis:** usually incidental on surveillance imaging; may present as new or worsening [[portal-hypertension|portal hypertension]] ([[ascites]], [[variceal-upper-gi-bleeding|variceal bleeding]])
-- **Chronic PVT (cavernous transformation):** portal hypertension with splenomegaly, varices, ascites; biliopathy in ~80% (portal cavernoma cholangiopathy — bile duct compression by the cavernoma)
-- Increasingly found incidentally on abdominal computed tomography (CT) done for other indications
+- **Acute PVT/MVT, noncirrhotic:** abdominal pain (PVT often upper abdomen), fever, nausea/vomiting; [[ascites]], splenomegaly. Fever also suggests an intra-abdominal process ([[diverticulitis]]) or pylephlebitis (septic PVT). **Pain disproportionate to the examination → suspect PVT/MVT** (Key concept 9)
+- **Cirrhosis:** mostly subacute, often asymptomatic; new abdominal pain → look for acute symptomatic PVT. Doppler reasonable for unexplained worsening [[portal-hypertension|portal hypertension (PH)]] — bleeding varices, new or progressive ascites (American Gastroenterological Association [AGA] 2025 [[aga-2025-pvt-cirrhosis]])
+- **Chronic:** portal cavernoma, PH, varices, variceal hemorrhage; portal cavernoma cholangiopathy in ~0.5–1%
 
-**Imaging sequence** — [[baveno-viii-2026-portal-hypertension|Baveno VIII]] 9.2, concordant with [[acg-2020-hepatic-mesenteric-circulation|ACG 2020]]:
+**Imaging:**
 
-1. **Doppler ultrasound — first-line** (Strong, Very Low evidence): solid intraluminal material (PVT) and/or a network of porto-portal collaterals (cavernoma); sensitivity ~90% for main PVT
-2. **Multiphase CT to confirm** — extent, other splanchnic veins, local factors, bowel viability, complications and signs of portal hypertension; required whenever MVT or bowel ischemia is suspected
-3. **Contrast-enhanced magnetic resonance imaging (MRI) — alternative** when CT contrast is contraindicated; equivalent sensitivity
-4. **[[upper-endoscopy|Upper endoscopy]]** once portal hypertension is established → variceal screening (intervals under [[#Therapeutics]])
+1. **Doppler ultrasound first** (ACG Rec 4: strong, very low evidence) — sensitivity 89–93%, specificity 92–99% ([[aga-2025-pvt-cirrhosis]])
+2. **Contrast-enhanced computed tomography (CT) or magnetic resonance imaging (MRI)** — mesenteric extension; exclude tumor thrombus in cirrhosis (ACG Rec 4); confirm and document occlusion, extent, chronicity (AGA Best Practice Advice [BPA] 2). Thickened bowel wall, indistinct margins, ascites → suspect infarction (ACG)
+3. **Document site, extent, degree of luminal obstruction and chronicity** every time, for serial comparison ([[aasld-2021-vascular-pvt|American Association for the Study of Liver Diseases (AASLD) 2021]])
 
-> [!pitfall] An enhancing thrombus is tumour, not clot
-> [[hepatocellular-carcinoma|Hepatocellular carcinoma (HCC)]] tumour thrombus enhances on arterial phase, expands the lumen, and usually has an accompanying mass; anticoagulation gives it no benefit. Conversely, PVT in a patient with HCC is **not** proof of vascular invasion — characterise it on contrast-enhanced imaging using standardised criteria (A-VENA, [[li-rads|Liver Imaging Reporting and Data System (LI-RADS)]]) (Baveno VIII 9.17).
+> [!pitfall] Rule out tumor thrombus before anticoagulating
+> In cirrhosis, excluding malignant venous obstruction from [[hepatocellular-carcinoma|hepatocellular carcinoma (HCC)]] on contrast-enhanced imaging is mandatory ([[aasld-2021-vascular-pvt]]). Tumor thrombus shows arterialization and gains nothing from anticoagulation ([[acg-2020-hepatic-mesenteric-circulation]]). PVT beside HCC is not proof of invasion — use standardized criteria (A-VENA, [[li-rads|Liver Imaging Reporting and Data System (LI-RADS)]]) ([[baveno-viii-2026-portal-hypertension|Baveno VIII]] 9.17).
 
 ### Severity Assessment
 
-| Feature | Significance |
+| Feature | What it changes |
 |---|---|
-| Partial vs. complete main PVT | Complete main PVT + MVT: higher ischemia risk; stronger anticoagulation indication |
-| Cirrhotic vs. noncirrhotic | Noncirrhotic → thrombophilia workup essential; cirrhotic → concurrent portal hypertension management |
-| Bowel viability (MVT) | CT for pneumatosis/bowel-wall thickening; surgical emergency if bowel infarct |
-| Recent vs. chronic | Recent: anticoagulation recanalizes 40–75%; chronic: cavernoma established, recanalization unlikely |
-
-These four axes (cirrhotic vs. not × recent vs. chronic, plus mesenteric extension) define the treatment pathways under [[#Therapeutics]].
+| **Intestinal ischemia** — fever, ascites, rebound tenderness, leukocytosis, rising lactate (ACG Key concept 10); pain out of proportion, sepsis, fat stranding, dilated loops (AGA) | Urgent anticoagulation + multidisciplinary care; mortality up to 10–20% in cirrhosis (AGA) |
+| **Recent vs chronic** (6 months) | Not recanalized by 6 months → rarely recanalizes ([[aasld-2021-vascular-pvt]]) |
+| **Bleeding risk** — prior bleeding, falls, frailty, thrombocytopenia (AGA); platelets <50,000/µL, [[hepatic-encephalopathy\|hepatic encephalopathy (HE)]] with fall risk (ACG Rec 11) | Weigh against anticoagulation benefit |
 
 ### Classification / Typing
 
-**Standardised nomenclature — [[baveno-viii-2026-portal-hypertension|Baveno VIII]] / Vascular Liver Disease Interest Group (VALDIG) criteria.** Use these terms when documenting a PVT so course and treatment response can be compared over time.
+**AASLD 2021 standardized nomenclature** (Table 5; the schema AGA 2025 also uses) [[aasld-2021-vascular-pvt]]:
 
-**Time course and cavernoma (9.1):**
-
-| Term | Definition |
+| Descriptor | Definition |
 |---|---|
-| **Recent PVT** | Thrombus formed **within the last 6 months** |
-| **Acute PVT** | **Symptomatic** recent PVT |
-| **Chronic PVT** | Persistent portal vein obstruction lasting **>6 months**, with or without cavernoma |
-| **Portal cavernoma** | **Multiple dilated peribiliary and/or gallbladder-wall veins (≥2 mm), *irrespective of the patency of the main portal vein***, developing after prior portal vein obstruction |
+| **Recent** | PVT presumed present **<6 months** ("recent" preferred over "acute", which implies symptoms) |
+| **Chronic** | PVT present or persistent **>6 months** |
+| **Completely occlusive** | No persistent lumen |
+| **Partially occlusive** | Clot obstructing **>50%** of original vessel lumen |
+| **Minimally occlusive** | Clot obstructing **<50%** of original vessel lumen |
+| **Cavernous transformation** | Gross portoportal collaterals without original PV seen (preferred over "chronic PVT" when present) |
+| **Progressive / Stable / Regressive** | Thrombus larger or more occlusive / unchanged / smaller or less occlusive |
 
-**Degree of occlusion — VALDIG PVT criteria (9.3).** Measured as the **percentage of *remnant* portal lumen (RL)** relative to the vessel's largest diameter, on **portal-venous-phase CT or MRI**, in a plane **strictly perpendicular to the main portal vein**:
+> [!pearl] Collaterals do not date a clot
+> Cavernous changes appear as early as 1–3 weeks after acute PVT, so collateralization alone cannot establish chronicity ([[aga-2025-pvt-cirrhosis]]).
 
-| Term | Remnant lumen |
-|---|---|
-| **Minimal** | **RL ≥50%** |
-| **Partial** | **RL <50%** |
-| **Complete** | **RL = 0%** |
+- *Baveno VIII (non-US) grades by **remnant lumen (RL)** instead — minimal RL ≥50%, partial RL <50%, complete RL = 0% (9.3) — and defines cavernoma as dilated peribiliary/gallbladder-wall veins ≥2 mm irrespective of main-PV patency (9.1). Write "obstructed" or "remnant lumen" explicitly.*
 
-**Interval change** (Baveno VII, not revised): **Progressive / Stable / Regressive** — thrombus larger or more occlusive / unchanged / smaller or less occlusive.
-
-> [!pitfall] A bare occlusion percentage is now ambiguous
-> Baveno VIII grades **how much lumen remains**; Baveno VII graded **how much lumen the clot obstructed** ("minimally occlusive" = obstructing <50%, "partially occlusive" = >50%, "completely occlusive" = no persistent lumen). The strata map onto each other, so always write "remnant lumen" or "obstructed" explicitly — and note that VIII makes the portal-venous phase and the perpendicular plane part of the definition, so an oblique measurement is not a VALDIG measurement.
-
-Two further definitional changes from Baveno VII: a **cavernoma** is now defined by collateral **calibre and location (≥2 mm, peribiliary/gallbladder wall)** rather than by non-visualisation of the original PV, so it may be reported alongside a patent main PV; and **recent** (time only) is now split from **acute** (recent *and* symptomatic), where VII used "recent" for both.
-
-**Yerdel classification — the transplant-surgical grading behind "Yerdel grade IV" under [[#Interventional and Surgical Options]].** Anatomical + degree of occlusion; the four categories in ascending order, as listed by [[aasld-2021-vascular-pvt]] (Table 6):
-
-| Category (ascending) | Definition |
-|---|---|
-| 1 | **<50% occlusion** of the portal vein |
-| 2 | **>50% occlusion** |
-| 3 | **Complete PV *and* splenic vein occlusion** |
-| 4 | **Complete PV occlusion with superior mesenteric vein (SMV) extension** |
-
-- [[aasld-2021-vascular-pvt]] Table 6 prints the four categories **without numbering them I–IV**; the numbering above is the order the source lists them in. [[aasld-ast-2025-liver-transplant-candidate-evaluation]] glosses **grade IV as "complete splanchnic vein thrombosis,"** matching the most extensive category. For exact grade boundaries, go to the primary source (Yerdel 2000, *Transplantation* 69:1873).
-- Yerdel's limitation (same table): derived **only in patients presenting for liver transplantation (LT)**, so it correlates with post-transplant survival rather than natural history.
+**Yerdel classification** (derived in transplant patients; predicts post-transplant survival) — AASLD 2021 Table 6 lists, unnumbered: <50% occlusion · >50% occlusion · complete PV/splenic vein occlusion · complete PV occlusion with superior mesenteric vein (SMV) extension. [[aasld-ast-2025-liver-transplant-candidate-evaluation|AASLD/American Society of Transplantation (AST) 2025]] calls **grade IV** "complete splanchnic vein thrombosis" (rule under [[#Interventional and Surgical Options]]).
 
 ---
 
 ## Differential Diagnosis
 
-*Workup: see [[ascites]] for the ascites/portal-hypertension arm of the presentation; the vascular diagnosis itself is made on Doppler ultrasound and cross-sectional imaging — see Diagnostics.*
+*Workup: see [[ascites]] for the portal-hypertension presentation.*
 
-- **Extrinsic portal vein compression** — [[pancreatic-cancer|pancreatic cancer]], lymphadenopathy, [[cholangiocarcinoma]]; no intravenous thrombus on CT
-- **[[budd-chiari-syndrome|Budd-Chiari syndrome]]** — hepatic venous outflow obstruction; hepatomegaly, ascites, right upper quadrant pain; caudate lobe hypertrophy
-- **[[acute-mesenteric-ischemia|Acute mesenteric ischemia]]** — SMA occlusion (arterial embolism/thrombosis); small bowel ischemia; no portal vein thrombus
-- **[[colon-ischemia|Colon ischemia]]** — segmental colonic involvement; CT/[[colonoscopy]] distinguishes
-- **Cirrhosis with portal hypertension alone** — no thrombus; variceal bleeding/ascites present; Doppler shows slow or reversed flow without thrombus
-- **[[porto-sinusoidal-vascular-disorder|Porto-sinusoidal vascular disorder (PSVD)]]** — noncirrhotic intrahepatic portal hypertension (PH); PVT and PSVD can **coexist**, so finding PVT does not exclude PSVD (Baveno VII 9.15) [[baveno-vii-2022-portal-hypertension]]
+- **HCC tumor thrombus** — must be excluded in cirrhosis (pitfall above)
+- **[[budd-chiari-syndrome|Budd-Chiari syndrome]]** — hepatic venous outflow obstruction; caudate lobe hypertrophy, hepatic vein/inferior vena cava occlusion on imaging ([[acg-2020-hepatic-mesenteric-circulation]])
+- **[[acute-mesenteric-ischemia|Acute mesenteric ischemia]]** — arterial occlusion, mostly cardiovascular/embolic ([[acg-2020-hepatic-mesenteric-circulation]])
+- **[[porto-sinusoidal-vascular-disorder|Porto-sinusoidal vascular disorder (PSVD)]]** — PVT does not exclude it; the two can coexist (Baveno VII 9.15) [[baveno-vii-2022-portal-hypertension]]
 
 ---
 
 ## Diagnostics
 
-*Imaging sequence: see [[#Establishing the Diagnosis]].*
+**Thrombophilia workup — who:**
 
-**Thrombophilia workup — who gets one** [[aasld-2021-vascular-pvt]]:
+- **No cirrhosis, no clear provoking factor → full investigation for myeloproliferative neoplasm (MPN) or other thrombophilia**, usually with hematology ([[aasld-2021-vascular-pvt]]; ACG Key concept 7)
+- **Cirrhosis → no extensive workup** unless additional thromboemboli, laboratory abnormalities or family history (AASLD; AGA BPA 3), or thrombosis at unusual sites such as hepatic veins (ACG)
 
-- **No cirrhosis + no clear provoking factor → full investigation** for myeloproliferative disorders or another thrombophilic condition is warranted, **usually in consultation with hematology**
-- **Cirrhosis → an extensive thrombophilia evaluation is *not* necessary**, unless family history or routine laboratory testing raises other concerns
-- **Cirrhosis → it is mandatory to rule out malignant venous obstruction attributable to [[hepatocellular-carcinoma|hepatocellular carcinoma (HCC)]]** with appropriate contrast-enhanced imaging
+**What to send** — AASLD 2021 Table 8 (all tests are not necessarily indicated in every patient; arrange with a hematologist) [[aasld-2021-vascular-pvt]]:
 
-**What the noncirrhotic workup contains:**
+| Test | Who | Notes |
+|---|---|---|
+| **JAK2 V617F** | No major provoking factor† | Occult MPN is frequent — test even if complete blood count (CBC) is unremarkable; negative with thrombocytosis or polycythemia concern → further MPN testing |
+| **Calreticulin (CALR)** | No major provoking factor†, JAK2-negative | Positive predictive value with platelets >200,000/µL plus splenomegaly >15 cm in severe PH |
+| **Antiphospholipid antibodies** (anticardiolipin, anti-β2-glycoprotein-1, lupus anticoagulant) | No major provoking factor† | Significant if >40 GPL/MPL units or >99th percentile; antiphospholipid syndrome (APS) needs persistence on repeat testing ≥12 weeks; no lupus anticoagulant in the acute phase or on anticoagulation |
+| **Paroxysmal nocturnal hemoglobinuria (PNH) flow cytometry** | No major provoking factor† | Suspect with hemolytic anemia and/or cytopenias |
+| **Heritable thrombophilia** (factor V Leiden, prothrombin gene, protein C/S, antithrombin) | **Not routinely recommended** | Rarely changes management; protein C/S/antithrombin fall with acute thrombosis or liver disease |
 
-- **JAK2 V617F mutation** — myeloproliferative neoplasm (MPN); JAK2 V617F in ~30% of noncirrhotic PVT
-- Factor V Leiden, prothrombin G20210A mutation
-- Antithrombin III, protein C, protein S (check off anticoagulation)
-- Antiphospholipid antibody panel (lupus anticoagulant, anticardiolipin, anti-β2 glycoprotein I)
-- Complete blood count and peripheral smear (underlying MPN/polycythemia)
-- **JAK2 V617F negative** → somatic **calreticulin (CALR)** and **JAK2 exon 12** mutations, next-generation sequencing (Baveno VII A.1) [[baveno-vii-2022-portal-hypertension]]
-- **No MPN driver mutation in primary splanchnic vein thrombosis** → discuss **bone marrow biopsy with haematology irrespective of blood counts** (B.2), especially when no major risk factor is present. After abdominal surgery or pancreatitis, weigh bone-marrow/liver biopsy individually given low yield (C.2)
+*† Not required after recent major abdominal surgery/trauma or significant intra-abdominal inflammation; generally not required in cirrhosis.*
+
+- JAK2/CALR-negative → bone marrow biopsy (AASLD Table 7); Baveno VII adds JAK2 exon 12 and next-generation sequencing (NGS) (8.4)
 
 > [!pearl] One risk factor does not end the workup
-> Combinations are common in splanchnic vein thrombosis (Baveno VII A.1), and it is the **classification** of each factor — not the workup itself — that sets anticoagulation duration: **permanent vs. reversible**, and each permanent one **major (thrombophilia, MPN) vs. non-major** (Baveno VIII 9.5). The factor-by-factor table is under [[#Therapeutics]].
+> ~30% of patients with a local factor (splenectomy, pancreatitis, inflammatory bowel disease) also have a systemic thrombophilic disorder ([[aasld-2021-vascular-pvt]]).
 
-**Excluding underlying liver disease** — [[baveno-viii-2026-portal-hypertension|Baveno VIII]] 9.4: comprehensive workup for cirrhosis / compensated advanced chronic liver disease (cACLD) **including [[liver-stiffness-measurement|liver stiffness measurement (LSM)]]**; reserve [[liver-biopsy|liver biopsy]] and [[hepatic-venous-pressure-gradient|hepatic venous pressure gradient (HVPG)]] for inconclusive cases or suspected [[porto-sinusoidal-vascular-disorder|porto-sinusoidal vascular disorder (PSVD)]] / non-cirrhotic portal fibrosis (NCPF). *(Baveno VII 8.34 sent every dysmorphic liver or persistently abnormal liver test to biopsy + HVPG and proposed no LSM cut-off.)*
+**Local causes** (ACG Table 3): pancreatitis, [[ulcerative-colitis|ulcerative colitis]], [[crohns-disease|Crohn's disease]], diverticulitis, [[acute-cholecystitis|cholecystitis]], appendicitis; intra-abdominal surgery (cholecystectomy, colectomy, liver transplantation [LT], splenectomy, portosystemic shunt, [[tips|transjugular intrahepatic portosystemic shunt (TIPS)]]); abdominal trauma. Systemic: intra-abdominal malignancy, pregnancy, oral contraceptives.
 
-**Local/secondary causes:**
+**Noncirrhotic PVT — exclude liver disease** (Baveno VIII 9.4): workup for cirrhosis/compensated advanced chronic liver disease including [[liver-stiffness-measurement|liver stiffness measurement]]; [[liver-biopsy|liver biopsy]] and [[hepatic-venous-pressure-gradient|hepatic venous pressure gradient]] if inconclusive or PSVD suspected.
 
-- Intra-abdominal inflammation: [[acute-pancreatitis|pancreatitis]], appendicitis, [[diverticulitis]], [[inflammatory-bowel-disease|inflammatory bowel disease]], [[acute-cholecystitis|cholecystitis]]
-- Surgery: splenectomy (highest PVT risk), liver resection, bowel surgery
-- Pregnancy/postpartum
-- Tumour invasion (HCC tumour thrombus)
-
-**Liver synthetic function (if cirrhosis present):** Child-Turcotte-Pugh (CTP) class and Model for End-Stage Liver Disease (MELD) — point table, MELD 3.0 formula and variant comparison on [[cirrhosis]]; both grade anticoagulation safety below.
+**Cirrhosis:** Child-Turcotte-Pugh (CTP) class and Model for End-Stage Liver Disease (MELD) guide agent choice — tables on [[cirrhosis]].
 
 ---
 
 ## Therapeutics
-
-### Noncirrhotic Recent PVT/MVT
-
-**American College of Gastroenterology (ACG) 2020 algorithm** [[acg-2020-hepatic-mesenteric-circulation]]:
 
 ```mermaid
 flowchart TD
@@ -177,186 +144,131 @@ flowchart TD
     class P,TU stop
 ```
 *Management of portal vein thrombosis with and without cirrhosis*
-*Source: redrawn from the ACG 2020 hepatic and mesenteric circulation guideline approach to management of portal vein thrombosis*
+*Source: redrawn from the ACG 2020 hepatic and mesenteric circulation guideline (Figure 3)*
 *[[acg-2020-hepatic-mesenteric-circulation|ACG 2020 Hepatic and Mesenteric Circulation Guideline]]*
 *MV = mesenteric vein · TP = thrombophilia · EGD = esophagogastroduodenoscopy · NSBB = nonselective beta-blockers · EVL = endoscopic variceal ligation*
 
-**Anticoagulate every noncirrhotic patient with acute (symptomatic recent) PVT or MVT** absent contraindication — anticoagulation, not thrombolysis, first (Strong, Low evidence) [[acg-2020-hepatic-mesenteric-circulation]]. Recent PVT **rarely resolves spontaneously** and recanalisation correlates with early start, so give **therapeutic-dose anticoagulation immediately at diagnosis** ([[baveno-viii-2026-portal-hypertension|Baveno VIII]] 9.6).
+### Noncirrhotic Recent PVT/MVT
 
-**Agents** (Baveno VIII 8.5–8.6 supersedes ACG 2020's "low-molecular-weight heparin [LMWH] or warfarin, DOAC experience limited"):
+- **Anticoagulate every noncirrhotic acute symptomatic PVT/MVT** absent contraindication — anticoagulation, not thrombolysis, first (ACG Rec 5: strong, low evidence). Start **immediately at therapeutic dose** — early start drives recanalization (Baveno VIII 9.6)
+- **Initial agent:** unfractionated heparin (UFH) or low-molecular-weight heparin (LMWH) (ACG Rec 9: conditional, very low). UFH: intravenous, short half-life, activated partial thromboplastin time (aPTT)/anti-Xa monitoring, no renal adjustment, more heparin-induced thrombocytopenia (HIT); LMWH: subcutaneous, no monitoring, contraindicated in renal failure/dialysis (ACG Table 4). *Baveno VIII 8.5 (non-US) prefers LMWH, UFH only for glomerular filtration rate (GFR) <30 mL/min or pending procedures.*
+- **Maintenance:** LMWH, vitamin K antagonist (VKA) or direct oral anticoagulant (DOAC), **individualized** with hematology/expert hepatology input ([[aasld-2021-vascular-pvt|AASLD 2021]]); ACG 2020 Rec 10 (older) suggested LMWH or warfarin given limited DOAC experience, noting DOAC absorption may fall with intestinal edema. Doses: [[#Anticoagulant Agents]]. *Baveno VIII 8.6 (non-US) makes DOACs first oral choice except double/triple-positive APS, pregnancy, Child-Pugh C–equivalent function, or GFR <30 mL/min.*
+- **Duration:** **≥6 months** if no thrombophilia and reversible cause; **indefinite with thrombophilia** (ACG Rec 7: conditional, very low; the ACG figure footnote gives 3–6 months for a discrete precipitant)
+  - Extension into SMV and/or splenic vein not recanalized at 6 months → a further 6 months full dose may be continued (Baveno VIII 9.9)
+  - *Baveno VIII 9.8 (non-US) allows stopping at 3 months after complete recanalization when a reversible factor has fully resolved and no permanent factor exists — shorter than ACG's ≥6 months.*
 
-- **LMWH first**, then transition to an oral anticoagulant. Avoid unfractionated heparin (heparin-induced thrombocytopenia risk) **except glomerular filtration rate (GFR) <30 mL/min or a pending invasive procedure**
-- **Direct oral anticoagulants (DOACs) are now the primary oral choice** — unless **double/triple-positive antiphospholipid syndrome**, **pregnancy**, **severely impaired liver function (Child-Pugh C–equivalent)**, or **GFR <30 mL/min**. *(Baveno VII 8.37 switched to a vitamin K antagonist [VKA] when possible and reserved DOACs for selected cases.)*
-- DOAC absorption may fall with intestinal edema; [[anticoagulation-gi-bleeding|reversal-agent availability]] factors into the choice [[acg-2020-hepatic-mesenteric-circulation]]
+**Long-term anticoagulation by risk factor** — Baveno VIII Supplementary Table S4 (noncirrhotic) + statement 9.10 [[baveno-viii-2026-portal-hypertension]]:
 
-**Duration — Baveno VIII builds the whole framework on the risk factor** (9.6, 9.8–9.10):
+| | Permanent — **major** | Permanent — **not major** | **Reversible** |
+|---|---|---|---|
+| **Factors** | MPN · PNH · APS · Behçet's disease · homozygous or heterozygous composite thrombophilia mutations · congenital antithrombin/protein C/protein S deficiency · active cancer · personal or first-degree family history of deep vein thrombosis | **Isolated heterozygous** factor II G20210A or factor V G1691A · hyperhomocysteinemia · central obesity · high-risk NGS variants | Local (abdominal trauma, surgery, inflammation/infection) · estrogen-containing contraception · pregnancy · cytomegalovirus · SARS-CoV-2 infection or vaccination |
+| **Long-term plan (9.10)** | **Therapeutic-dose** long-term anticoagulation (strong) | Long-term **lower-dose DOAC** can be considered (weak) — also when no permanent major factor | After complete resolution, **stop** can be considered if no permanent factor (weak) |
 
-- **≥6 months in all.** ACG 2020 agrees: ≥6 months with no demonstrable thrombophilia and a reversible etiology; **indefinite with thrombophilia** (Conditional, Very Low evidence)
-- **Stopping at 3 months may be considered** after **complete recanalisation of the portal vein**, provided a **reversible risk factor has completely resolved** and **no permanent risk factor** is present (9.8, new)
-- **Extension into SMV and/or splenic vein with no recanalisation at 6 months → continue full-dose anticoagulation a further 6 months**; delayed recanalisation still occurs (9.9)
+- Baveno VIII does not specify the lower dose; AASLD extended-phase reductions are in [[#Anticoagulant Agents]].
 
-**Which risk factor is which** — Baveno VIII Supplementary Table S4, *in the absence of cirrhosis*. This is the classification the duration rules above and the algorithm below branch on ([[baveno-viii-2026-portal-hypertension]]).
+> [!pitfall] Ischemia that persists on heparin needs a plan by 24–48 h
+> Recent PVT + suspected ischemia → immediate surgery, critical care, interventional radiology and hematology consultation; anticoagulation is essential, surgery for infarction; thrombolysis only in very selected cases with ischemia persisting despite anticoagulation ([[aasld-2021-vascular-pvt]]). Baveno VIII 9.14: reassess at 24–48 h (clinical, lactate, repeat CT) → endovascular treatment at an experienced center if no immediate resection is needed.
 
-| Permanent — **major** | Permanent — **not major** | **Reversible** |
-|---|---|---|
-| Myeloproliferative neoplasm | Isolated heterozygous G20210A factor II **or** G1691A factor V mutation | **Local:** abdominal trauma · abdominal surgery · abdominal inflammation or infection |
-| Nocturnal paroxysmal hemoglobinuria | Hyperhomocysteinemia | Estrogen-containing contraception |
-| Antiphospholipid syndrome | Central obesity | Pregnancy |
-| Behçet's disease | High-risk next-generation sequencing (NGS) variants | Cytomegalovirus (CMV) infection |
-| Homozygous **or** heterozygous composite thrombophilia gene mutations | | SARS-CoV-2 infection |
-| Congenital antithrombin, protein C or protein S deficiency | | SARS-CoV-2 vaccination |
-| Active cancer | | |
-| Personal or first-degree family history of deep vein thrombosis | | |
-
-- **The heterozygous distinction is the one to hold on to:** an **isolated** heterozygous factor II G20210A or factor V G1691A mutation is **not major**, while **homozygous or composite heterozygous** thrombophilia mutations are — and that is the difference between therapeutic-dose long-term anticoagulation and a lower dose.
-
-**Long-term anticoagulation after the initial course (9.10):**
-
-```mermaid
-flowchart TD
-    A["Non-cirrhotic PVT<br/>initial course completed"] --> B{"Permanent risk factor?"}
-    B -->|"Major<br/>thrombophilia, MPN"| C["HIGH recurrence risk<br/>Long-term anticoagulation<br/>at THERAPEUTIC doses"]
-    B -->|"Present, not major"| D["INTERMEDIATE / undetermined risk<br/>Consider long-term DOAC<br/>at LOWER dose"]
-    B -->|"Absent"| E{"Reversible risk factor?"}
-    E -->|"No — unprovoked"| D
-    E -->|"Yes, and completely resolved"| F["LOW recurrence risk<br/>Consider stopping anticoagulation"]
-```
-
-- "Lower dose" is **not quantified** in statement 9.10. The only figure in the document is in the research agenda (RA9.3), which asks about DOACs other than **rivaroxaban 15 mg/day** — implying that is the studied lower dose, but Baveno VIII does not prescribe it.
-- Two Baveno VII rules are gone: 8.39/8.45 gave long-term anticoagulation for a permanent prothrombotic state with **no dose distinction**; and 8.40's **D-dimer <500 ng/mL at 1 month after discontinuation** as a low-recurrence marker has been dropped to the research agenda (RA9.4) — not current guidance.
-
-**Surveillance and complications:**
-
-- **Recent extension into the SMV → assess for clinical and radiological signs of intestinal ischemia** (9.7)
-- **Follow-up contrast-enhanced CT at 6 months**, and continued follow-up whether or not anticoagulation is stopped, given recurrence risk (Baveno VII 8.42–8.43, not revised)
-- **Variceal screening (9.11):** **upper gastrointestinal endoscopy at diagnosis**; if no high-risk varices, **repeat at 12 months, then every 2 years**. **Spleen stiffness measurement (SSM) <40 kPa spares endoscopy** (new in VIII; VII 8.52 gave the same interval without the stiffness escape)
-- **Do not postpone anticoagulation for endoscopic variceal prophylaxis** (8.10) — this reverses Baveno VII 8.47, which sequenced bleeding prophylaxis first in high-risk varices. **[[endoscopic-band-ligation|Band ligation]] is safe without stopping LMWH or VKA; data are lacking for DOACs** (8.11)
-
-> [!pitfall] Reassess the ischemic belly at 24–48 h, don't just continue heparin
-> Bowel ischemia **persisting or worsening after 24–48 h of anticoagulation** — judged on clinical reassessment, **lactate** and repeat CT — in a patient not needing immediate resection is an indication for **endovascular treatment at an experienced centre**, to avoid or limit bowel resection (Baveno VIII 9.14). Baveno VII 8.44's red flags still prompt the look: persistent severe pain despite anticoagulation, bloody diarrhoea, lactic acidosis, bowel-loop distention, occlusion of second-order SMV radicles. Frank infarction or gangrene → surgical resection; thrombolysis may be considered for progression threatening ischemia ([[acg-2020-hepatic-mesenteric-circulation]]).
-
-**Intestinal ischemia** with recent PVT: **immediate** consultation with surgery, critical care, interventional radiology (IR) and hematology; **anticoagulation is essential**, surgery for infarction [[aasld-2021-vascular-pvt]].
-
-**Septic pylephlebitis** (suppurative PVT from intra-abdominal infection) [[aasld-2021-vascular-pvt]]: **prolonged antibiotics** adapted to the isolated organism or to anaerobic digestive flora; limited retrospective data favour **concurrent anticoagulation** (higher complete-resolution rates, fewer long-term portal-hypertensive complications).
+- **SMV extension → actively look for ischemia** (Baveno VIII 9.7); gangrene/infarction → bowel resection (ACG)
+- **Septic pylephlebitis:** prolonged antibiotics tailored to the isolate or anaerobic digestive flora; limited data favor concurrent anticoagulation ([[aasld-2021-vascular-pvt]])
+- **Follow-up:** contrast CT 6 months after recent PVT; keep following whether or not anticoagulation stops (Baveno VII 8.42–8.43)
 
 ### Noncirrhotic Chronic PVT / Cavernoma
 
-- **Anticoagulation reserved for** underlying thrombophilia, thrombus extension/progression, or intestinal ischemia (Conditional, Very Low evidence); duration ≥6 months when no thrombophilia and a reversible etiology [[acg-2020-hepatic-mesenteric-circulation]]. Once a cavernoma is established there is **no recanalization benefit**
-- **Long-term anticoagulation then follows the same risk-factor stratification as recent PVT** (Baveno VIII 9.10, flowchart above) — replacing Baveno VII 8.45's separate rule for past PVT/cavernoma
-- **Portal vein flow restoration should be considered** with **recurrent complications of portal hypertension** or **symptomatic portal cavernoma cholangiopathy** (9.15). Techniques for chronic PVT: **angioplasty ± stenting and/or [[tips|transjugular intrahepatic portosystemic shunt (TIPS)]]** — thrombolysis and thrombectomy are for recent PVT; feasibility depends on thrombus age/extent and local expertise (9.12–9.13, detail on [[tips]])
-- **Portal cavernoma cholangiopathy** with obstructive cholestasis: [[ercp|endoscopic retrograde cholangiopancreatography (ERCP)]], biliary stenting, or hepaticojejunostomy
-- **Variceal management in vascular liver disease:** screening intervals as above (9.11); acute portal-hypertensive bleeding and secondary prophylaxis handled **as in cirrhosis** (8.12). For primary prophylaxis, no evidence favours band ligation over [[nonselective-beta-blockers|nonselective beta-blockers (NSBBs)]], and evidence is insufficient to prefer carvedilol over other conventional NSBBs (8.8–8.9). TIPS for refractory or recurrent portal-hypertensive bleeding (8.13); **no data support pre-emptive TIPS in vascular liver disease** (8.14)
+- **Anticoagulation suggested if** (i) inherited or acquired thrombophilia, (ii) thrombus progression into the mesenteric veins, or (iii) current or previous bowel ischemia (ACG Rec 6: conditional, very low). Chronic complete occlusion or cavernoma with established collaterals → no established benefit of anticoagulant or interventional therapy; treat PH complications ([[aasld-2021-vascular-pvt]])
+- **Varices** (recent or chronic):
+  - Endoscopy in chronic PVT (ACG Key concept 12); Baveno VIII 9.11: **at diagnosis**, then if no high-risk varices **at 12 months and every 2 years**; **spleen stiffness <40 kPa → endoscopy can be spared**
+  - **High-risk varices on anticoagulation → [[nonselective-beta-blockers|NSBB]] first; band ligation if NSBB contraindicated or not tolerated** (ACG Rec 8: strong, low)
+  - **Do not delay anticoagulation for variceal eradication or beta-blockade; [[endoscopic-band-ligation|band ligation]] can be done without stopping therapeutic anticoagulation** ([[aasld-2021-vascular-pvt|AASLD 2021]]). ACG 2020 said anticoagulation may need periprocedural interruption; Baveno VIII 8.11 notes no data for DOACs
+  - Variceal bleeding and secondary prophylaxis as in cirrhosis ([[aasld-2021-vascular-pvt]]); no data for pre-emptive TIPS (Baveno VIII 8.14)
+- **Flow restoration:** portal vein recanalization (PVR) followed by TIPS should be considered for chronic PVT with recurrent bleeding and/or refractory ascites not manageable medically or endoscopically ([[aasld-2021-vascular-pvt]]); Baveno VIII 9.15 adds **symptomatic portal cavernoma cholangiopathy**. Chronic PVT techniques: angioplasty ± stent and/or TIPS; thrombolysis/thrombectomy are for recent PVT (9.12)
+- **Portal cavernoma cholangiopathy** ([[acg-2020-hepatic-mesenteric-circulation]]): cholestatic profile + cavernoma + extrahepatic biliary abnormalities + no other cause, on [[mri-mrcp|magnetic resonance cholangiopancreatography (MRCP)]]. [[ercp|Endoscopic retrograde cholangiopancreatography (ERCP)]] for symptomatic cholangitis, stones or stricture (Key concept 15); surgical shunt if endoscopy fails; rarely hepaticojejunostomy
 
 ### Cirrhotic PVT
 
-**American Gastroenterological Association (AGA) 2025 chronicity/occlusion stratification** (Best Practice Advice [BPA], unrated) [[aga-2025-pvt-cirrhosis]]. "Recent" = **<6 months**, "chronic" = **>6 months** (a PVT not recanalized by 6 months is unlikely to recanalize on anticoagulation) — concordant with the VALDIG nomenclature under [[#Classification / Typing]]:
+```mermaid
+flowchart TD
+    A(["PVT characterized on multiphase<br/>cross-sectional imaging"]) -- "Intestinal ischemia" --> I(["Inpatient care: urgent anticoagulation<br/>+ multidisciplinary evaluation"])
+    A --> P(["Variceal bleeding prophylaxis, including<br/>band ligation if high-risk varices and NSBB intolerant"])
+    P --> R1["Recent (<6 mo): intrahepatic branches, or<br/><50% of main trunk, splenic or mesenteric vein"]
+    P --> R2["Recent (<6 mo): 50%–100% occlusion<br/>of main PV or mesenteric veins"]
+    P --> C3["Complete, chronic (>6 mo)<br/>with collateralization"]
+    R1 --> O(["Consider observation with serial<br/>cross-sectional imaging every 3 months"])
+    R1 -- "Symptomatic or transplant candidate" --> T(["Consider timely anticoagulation"])
+    O -- "Clot progression" --> T
+    R2 --> T
+    C3 --> N(["No anticoagulation,<br/>unlikely to recanalize"])
+    class A start
+    class R1,R2,C3 test
+    class I,P,O,T act
+    class N stop
+```
+*Management of PVT in cirrhosis*
+*Source: redrawn from the AGA 2025 Clinical Practice Update, Figure 2*
+*[[aga-2025-pvt-cirrhosis|AGA 2025 Clinical Practice Update: Portal Vein Thrombosis in Cirrhosis]]*
+*PVT = portal vein thrombosis · PV = portal vein · NSBB = nonselective beta-blockers*
 
-| Scenario | Action |
-|---|---|
-| **Intestinal ischemia** (any) | **Urgent anticoagulation** + multidisciplinary team (GI/hepatology, IR, hematology, surgery); mortality up to 10–20% (BPA 4) |
-| Recent (<6 mo), **<50%** occlusive **or** intrahepatic branches only, no ischemia | **Observe** with cross-sectional imaging **every 3 months** until regression (BPA 5) |
-| Recent (<6 mo), **>50%** occlusive **or** main PV / mesenteric involvement | **Consider anticoagulation** (BPA 6). Greater benefit: >1 vascular bed, thrombus progression, transplant candidate, inherited thrombophilia |
-| Chronic (>6 mo), **complete occlusion + cavernous transformation** | **Anticoagulation not advised** — recanalization futile (BPA 7) |
+AGA 2025 Clinical Practice Update (CPU) Best Practice Advice (unrated) [[aga-2025-pvt-cirrhosis]], with ACG 2020 Recs [[acg-2020-hepatic-mesenteric-circulation]]:
 
-- **Do not delay** — delay lowers the odds of recanalization (start within 6 months, ideally <2 weeks); anticoagulation does **not** increase portal-hypertensive bleeding, and must not be deferred for variceal screening (screen and treat as usual; NSBB or band ligation may proceed on anticoagulation) (BPA 8)
-- **Monitoring (BPA 10):** reimage **every 3 months**. Clot regressing → continue until transplant, or until resolution if not listed; **stop for futility in nonresponders after 6 months**. Recurrence after withdrawal up to 38% at 2–5 months → in transplant-listed patients continue after resolution. Platelets **<50 × 10⁹/L** carry bleeding risk (individualize)
-- **Hemostasis in cirrhosis is rebalanced, not auto-anticoagulated** — no prophylactic fresh frozen plasma, platelets or antifibrinolytics before routine procedures, and the status of viscoelastic testing: [[cirrhosis-hemostasis]]
+- **Screening (BPA 1):** asymptomatic compensated cirrhosis needs **no routine PVT screening**; transplant candidates are evaluated for PVT during transplant evaluation. *Baveno VIII 9.16 (non-US) recommends screening alongside [[hcc-surveillance|HCC surveillance]] imaging.*
+- **Ischemia (BPA 4):** urgent anticoagulation; thrombectomy/thrombolysis if no improvement; transfer if multidisciplinary services are unavailable
+- **Who to anticoagulate (BPA 5–7):** per the flowchart. Greatest benefit (BPA 6): >1 vascular bed, thrombus progression, potential LT candidate, inherited thrombophilia
+  - ACG Rec 11 (strong, low) **recommends** anticoagulation for acute complete main PVT, MVT, or mesenteric extension, weighing bleeding risk; acute partial PVT → none except LT-listed candidates. AGA 2025 frames >50% recent PVT as "consider"
+  - Chronic PVT (ACG Rec 12: conditional, very low): only with inherited thrombophilia, thrombus progression, or prior bowel ischemia from mesenteric extension; may be considered awaiting LT. Chronic partial PVT without cavernoma → individualize (AGA)
+  - Nontumoral PVT with HCC → consider, especially before locoregional therapy (Baveno VIII 9.19)
+- **Timing (BPA 8):** screen varices if not on NSBB, but **don't delay anticoagulation** — start within 6 months correlates with recanalization, within 2 weeks better. High-risk varices → NSBB; band ligation if NSBB contraindicated/not tolerated (ACG Rec 14: strong, low)
+- **Monitoring and duration (BPA 10):** CT/MRI **every 3 months**. Regression → continue **until transplant**, or at least until clot resolution if not listed. **Stop for futility after 6 months** without response (or salvage intravascular procedure). Recurrence after stopping up to 38% within 2–5 months → continue after resolution if LT-listed. Platelets <50 ×10⁹/L → bleeding risk, individualize
+  - ACG Rec 13 (conditional, very low): 6 months for acute PVT/MVT without inherited thrombophilia; longer while waitlisted
+  - *Baveno VIII (non-US) differs: ≥6 months and consider long-term use regardless of recanalization (9.20); untreated PVT reimaged within 6 weeks (9.22).*
+- **Prophylactic anticoagulation:** more data needed before routine use (ACG Key concept 13). CIRROXABAN (Child-Pugh 7–10, no PVT): rivaroxaban 10 mg/day vs placebo × 24 months, incident PVT 1/41 (2.4%) vs 1/49 (2.0%) [[puente-2025-cirroxaban-rivaroxaban-cirrhosis]]; bleeding detail and procedural hemostasis on [[cirrhosis-hemostasis]]
 
-**ACG 2020 indications, where they add detail** [[acg-2020-hepatic-mesenteric-circulation]]:
+### Anticoagulant Agents
 
-- **Acute complete main PVT, MVT, or mesenteric extension** → anticoagulate, weighing bleeding risk (e.g. platelets <50,000/µL, or [[hepatic-encephalopathy|hepatic encephalopathy]] with fall risk) (Strong, Low evidence). **Acute partial PVT:** no anticoagulation except in liver transplant–listed candidates (ACG algorithm under [[#Noncirrhotic Recent PVT/MVT]])
-- **Duration** for acute PVT/MVT without inherited thrombophilia: **6 months**, continuing beyond that while on the waiting list (Conditional, Very Low evidence)
-- **Chronic PVT in cirrhosis:** anticoagulate **only** for inherited thrombophilia, thrombus progression, or prior bowel ischemia from mesenteric extension; also reasonable while awaiting transplant (Conditional, Very Low evidence)
-- **Initial agent:** unfractionated heparin with renal insufficiency, LMWH with thrombocytopenia (Conditional, Very Low evidence)
+Doses: AASLD 2021 Table 9 [[aasld-2021-vascular-pvt]]. Liver, renal and reversal columns: AGA 2025 Supplementary Table 1 [[aga-2025-pvt-cirrhosis]].
 
-**Preferred agents in cirrhosis** — VKA, LMWH and DOACs are all reasonable; individualize by **CTP class** (BPA 9) [[aga-2025-pvt-cirrhosis]]:
+| Agent | Start → standard dose | Dose reduction | CTP A / B / C | Renal | Reversal |
+|---|---|---|---|---|---|
+| **VKA (warfarin)** | Overlap with LMWH until international normalized ratio (INR) >2 | — | No adjustment (INR monitoring cumbersome and unreliable in cirrhosis) | No adjustment | Phytonadione, 4-factor prothrombin complex concentrate (PCC) |
+| **LMWH** | Weight-based, daily or twice daily | Creatinine clearance (CrCl) 15–30 mL/min | No adjustment | Adjust; avoid in hemodialysis; contraindicated CrCl <15 | Protamine sulfate |
+| **Apixaban** | 10 mg twice daily × 7 days → 5 mg twice daily from day 8 | 2.5 mg twice daily from 6 months | A: no adjustment · B: caution · C: not advised | Adjust; not labeled CrCl <30 | Andexanet alfa, 4-factor PCC |
+| **Rivaroxaban** | 15 mg twice daily × 3 weeks → 20 mg daily from day 21 | Consider 10 mg from 6 months | A: no adjustment · B/C: not advised | Adjust; minimal data CrCl <15 | Andexanet alfa, 4-factor PCC |
+| **Dabigatran** | ≥5 days LMWH → 150 mg twice daily | 110 mg twice daily if ≥80 y or on verapamil | A: no adjustment · B: caution · C: not advised; not if liver tests >2× upper limit of normal | Adjust; not labeled CrCl <30 | Idarucizumab |
+| **Edoxaban** | 5 days LMWH → 60 mg daily | 30 mg daily if CrCl <50 mL/min or weight <60 kg | A: no adjustment · B/C: not advised | Adjust; not advised CrCl <15 | 4-factor PCC, andexanet alfa (off-label) |
 
-| Agent | CTP class A | CTP class B | CTP class C |
-|---|---|---|---|
-| VKA (warfarin) | ✔ (international normalized ratio [INR] unreliable in cirrhosis) | ✔ | Avoid (unreliable INR) |
-| LMWH | ✔ | ✔ | ✔ (preferred near transplant / high MELD) |
-| Apixaban | ✔ | Caution | **Not advised** |
-| Rivaroxaban | ✔ | **Not advised** | **Not advised** |
-| Dabigatran / Edoxaban | ✔ | Caution / not advised | **Not advised** |
-
-- DOACs offer convenience (no INR monitoring); apixaban has the most CTP-B data; rivaroxaban carries a small hepatotoxicity risk. [[anticoagulation-gi-bleeding|Reversal]]: andexanet alfa / idarucizumab / 4-factor prothrombin complex concentrate (PCC).
-
-**Anticoagulation treats PVT — it does not prevent it.** In patients with Child-Pugh 7–10 cirrhosis and **no** thrombosis at entry, 24 months of double-blind rivaroxaban 10 mg/day vs placebo produced **1/41 (2.4%) vs 1/49 (2.0%)** incident PVT — no prophylactic effect, at an event rate far below the ~28% two-year incidence reported in earlier open-label anticoagulation trials [[puente-2025-cirroxaban-rivaroxaban-cirrhosis]]. There is no indication to anticoagulate a cirrhotic patient for PVT prophylaxis.
-
-- That trial saw **no excess major bleeding or hepatotoxicity** at Child-Pugh 7–10, but minor non-portal-hypertensive bleeding was 2.56× more frequent and clustered at **Child-Pugh ≥8** (details on [[cirrhosis-hemostasis]]). It used a **prophylactic 10 mg dose in patients without thrombosis**, so it does not license therapeutic-dose rivaroxaban in decompensated disease — the agent table above governs that choice.
-
-**[[baveno-viii-2026-portal-hypertension|Baveno VIII]] cirrhotic-PVT statements** (newest tier-1 source; where it and AGA 2025 differ in emphasis, both are guideline-tier and Baveno VIII is newer):
-
-*Screening and characterisation*
-
-- **Screen for PVT simultaneously with radiological [[hcc-surveillance|HCC surveillance]]** (9.16) — Baveno VII 9.3 restricted this to potential transplant candidates; VIII applies it to patients with cirrhosis generally
-- PVT with [[hepatocellular-carcinoma|HCC]] is **not proof of vascular invasion** — contrast-enhanced imaging is required, using **standardised criteria (A-VENA, [[li-rads|Liver Imaging Reporting and Data System (LI-RADS)]])** (9.17). VII said only to characterise with CT/MRI/contrast-enhanced ultrasound (CEUS); VIII names the criteria sets
-
-*Who to anticoagulate*
-
-- **Any PVT in a potential liver transplant candidate → anticoagulate** (9.18). The goal is to prevent re-thrombosis or progression so a **porto-portal anastomosis** remains feasible and post-transplant morbidity/mortality falls
-- **Consider anticoagulation for** (9.19): (i) **recent partial (<50% remnant lumen) or complete thrombosis of the main portal vein**; (ii) **symptomatic PVT, independently of extension**; (iii) **non-tumoral PVT with HCC, especially where locoregional therapy is indicated** — limb (iii) is new in VIII
-  - ⚠ Read limb (i) against the **VALDIG remnant-lumen** convention under [[#Classification / Typing]], not against Baveno VII's "obstructing >50%" wording. They describe the same patients, from opposite ends of the vessel
-- Baveno VII 9.7's separate rule for minimally occlusive trunk thrombosis that **progresses at 1–3 months** or **compromises the SMV** is not restated; VIII covers progression through the surveillance rule below
-
-*Duration and surveillance*
-
-- **Transplant candidates: continue anticoagulation until surgery.** Everyone else: **at least 6 months**, and **consider long-term use regardless of recanalisation** (9.20)
-- **If anticoagulation is stopped → imaging at 1 month, then every 3 months** to detect recurrence or progression (9.21, new)
-- **If never anticoagulated → repeat imaging within 6 weeks of diagnosis** to check for progression; if stable, **imaging every 3 months**, particularly in transplant-listed patients; **progression during follow-up is itself an indication to anticoagulate** (9.22, new)
-
-*Agent choice and bleeding risk*
-
-- **LMWH, VKA and DOACs are all accepted** for cirrhosis with PVT; individualise on the expected benefit–risk balance and **reassess it routinely** (9.23). Higher-bleeding-risk features named: **age, frailty, GFR <30 mL/min, decompensated liver disease, platelets <50 ×10⁹/L**
-- **DOACs are safe in Child-Pugh A and may carry a lower bleeding risk than VKA**; use with caution in Child-Pugh B; **not recommended in Child-Pugh C outside research protocols** (9.24). The comparative-safety claim over VKA is new in VIII
-- **No recommendation can be made on which DOAC** (9.25)
-
-*Interventional*
-
-- **TIPS for main portal vein thrombosis not improving on anticoagulation**, when there are (i) complications of portal hypertension, or (ii) transplant candidacy where the aim is a physiological anastomosis (9.26)
-- **TIPS may be first-line** in main portal vein thrombosis with complications of portal hypertension **and a contraindication to anticoagulation** (9.27, new)
-- **Routine anticoagulation after TIPS is NOT recommended** in cirrhosis with PVT (9.28, new — level of evidence [LoE] 2, strong)
-
-**PVR-TIPS** (portal vein revascularization with TIPS) for cirrhotic PVT (Conditional; BPA 11) [[aga-2025-pvt-cirrhosis]]:
-
-- Can achieve portal vein recanalization when anticoagulation insufficient
-- Reserved for those with **additional TIPS indications** (refractory [[ascites]], variceal bleeding) or to enable **transplant technical feasibility** (~98% revascularization in complete/near-complete occlusion in expert series; low-MELD, single-center data — limited generalizability)
+- **Cirrhosis (AGA BPA 9):** VKA, LMWH, DOACs all reasonable; individualize by preference and CTP class. DOACs in CTP A and B; **LMWH in CTP C and high MELD nearing transplant** (short action suits transplant or frequent procedures). Apixaban has CTP B data; rivaroxaban a small hepatotoxicity risk
+- **Initial heparin in cirrhosis:** UFH with renal insufficiency, LMWH with thrombocytopenia (ACG Rec 15: conditional, very low)
+- Also listed: fondaparinux (usable in HIT; not advised in CTP C) (AGA); betrixaban is contraindicated in chronic liver disease (AASLD). Bleeding reversal: [[anticoagulation-gi-bleeding]]
 
 ### Interventional and Surgical Options
 
-- **[[tips|TIPS]]**: portal decompression; facilitates PVT resolution; bridges to transplant
-- **Bowel resection**: emergent when MVT causes bowel infarction
-- **[[liver-transplantation|Liver transplantation]]**: PVT is not an absolute contraindication but requires surgical planning; cavernoma may require technical modifications
-  - **Yerdel grade IV PVT** (complete splanchnic vein thrombosis) **without sufficient collateral veins** (left gastric vein, pericholedochal collaterals) is a **relative contraindication to isolated LT** ([[aasld-ast-2025-liver-transplant-candidate-evaluation]], Rec 47, Weak, Level 2) — grade definitions under [[#Classification / Typing]]
-  - Experienced centers may achieve revascularization using interventional radiology techniques; evaluate case-by-case
-  - Multivisceral transplantation may be an alternative for Grade IV PVT at specialized centers (Table 6, [[aasld-ast-2025-liver-transplant-candidate-evaluation]])
-- **Acute variceal bleeding with cirrhosis + PVT** follows the usual [[variceal-upper-gi-bleeding|acute variceal bleeding (AVB)]] pathway; in selected patients **TIPS ± portal vein recanalisation** may be considered when other portal-hypertension factors are present (ascites, documented PVT progression) or the patient is a transplant candidate ([[baveno-viii-2026-portal-hypertension]] 5.45)
+- **PVR-TIPS in cirrhosis** (AGA BPA 11): consider with another TIPS indication (refractory ascites, hydrothorax, variceal bleeding) or when recanalization makes transplant technically feasible; 98% revascularization in complete/near-complete (>95%) occlusion in single-center series (mostly MELD <14). AASLD: consider in LT candidates whose chronic PVT prevents a physiological anastomosis. Details: [[tips]]
+  - TIPS may be first-line for main PVT with PH complications and a contraindication to anticoagulation (Baveno VIII 9.27)
+  - Anticoagulation after PVR-TIPS: insufficient evidence (AGA); *Baveno VIII 9.28 (non-US) recommends against routine anticoagulation after TIPS.*
+- **Bowel resection** for infarction or gangrene (ACG)
+- **[[liver-transplantation|Liver transplantation]]:** PVT at transplant is associated with higher post-transplant mortality, but data are insufficient to recommend pretransplant PVT treatment to improve post-transplant outcomes ([[aasld-2021-vascular-pvt]])
+  - **Yerdel grade IV (complete splanchnic vein thrombosis) without sufficient collaterals** (left gastric, pericholedochal) = **relative contraindication to isolated LT** (Rec 47: Weak, Level 2); experienced centers have revascularized such patients with interventional radiology; multivisceral transplant is an option for grade IV ([[aasld-ast-2025-liver-transplant-candidate-evaluation]], Table 6)
 
 ### Paediatric PVT
 
-*New in [[baveno-viii-2026-portal-hypertension|Baveno VIII]] (Panel 9, statements 9.29–9.39) — the first Baveno paediatric statements. **Extrahepatic portal vein obstruction is one of the two leading causes of portal hypertension in children**, alongside advanced chronic liver disease from biliary atresia (1.24).*
+Baveno VIII Panel 9 (9.29–9.39) [[baveno-viii-2026-portal-hypertension]]:
 
-**Chronic PVT in children (9.29–9.30):** defined as **complete obstruction to normal portal venous flow to the liver**; may be **congenital or acquired**; typically diagnosed on imaging. Work-up includes standard evaluation for underlying chronic liver disease, **thrombophilia investigation**, and liver biopsy where intrinsic liver disease must be excluded.
+- **Chronic PVT in children** = complete obstruction of normal portal flow to the liver; congenital or acquired; workup for chronic liver disease, **thrombophilia testing**, liver biopsy if intrinsic disease must be excluded
 
-**Surgery is first-line prophylaxis, not drugs (9.31–9.35):**
-
-| Setting | Preferred approach |
+| Setting | Approach |
 |---|---|
-| **Preprimary (no varices yet) and primary prophylaxis**, with features of portal hypertension | **Meso-Rex bypass** — established criteria must be met to reach a >90% success rate, including **patency of the intrahepatic portal venous system** and surgical expertise (9.31) |
-| **Secondary prophylaxis** of variceal haemorrhage | **Meso-Rex bypass preferred.** If not feasible: portal vein recanalisation, endoscopic treatment ± NSBB, or **distal splenorenal shunt** (9.34) |
-| **Recurrent variceal haemorrhage** | **Distal splenorenal shunt** — provided there is **no [[hepatopulmonary-syndrome-portopulmonary-hypertension\|hepatopulmonary syndrome or portopulmonary hypertension]] and no [[hepatic-encephalopathy\|hepatic encephalopathy (HE)]]** (9.35) |
-| **Life-threatening, otherwise untreatable** portal hypertensive complications | [[liver-transplantation\|Liver transplantation]] (9.37) |
+| Preprimary (no varices) and primary prophylaxis, with PH features | **Meso-Rex bypass** — criteria include patent intrahepatic portal venous system and surgical expertise (>90% success) (9.31) |
+| Secondary prophylaxis | **Meso-Rex bypass**; if not feasible: PVR, endoscopic therapy ± NSBB, or distal splenorenal shunt (9.34) |
+| Recurrent variceal bleeding | **Distal splenorenal shunt** if no [[hepatopulmonary-syndrome-portopulmonary-hypertension\|hepatopulmonary syndrome or portopulmonary hypertension]] and no HE (9.35) |
+| Life-threatening, otherwise untreatable PH complications | LT (9.37) |
 
-- The role of **pharmacologic, endoscopic, and interventional-radiologic primary prophylaxis is not well established** in children (9.32), and management may need individualising where access to medical care is limited (9.33)
-- **Annual surveillance** for children with portal hypertension and/or portosystemic shunts — spontaneous or created — **especially for portopulmonary hypertension** (9.36)
-- **Neonatal recent PVT** (e.g. after umbilical catheterisation): **spontaneous resolution can occur**, so the role of anticoagulation is uncertain — **monitor for clot extension**, and consider anticoagulation for an extensive thrombus (9.38)
-- **Do not extrapolate the adult cirrhotic-PVT recommendations to children** — PVT with cirrhosis is uncommon in children and the supporting evidence is insufficient (9.39)
+- Drug/endoscopic/radiologic primary prophylaxis not established (9.32); **annual surveillance** for shunt complications, especially portopulmonary hypertension (9.36)
+- Neonatal PVT (umbilical catheters) may resolve → monitor; consider anticoagulation if extensive (9.38). Adult cirrhotic-PVT rules don't transfer (9.39)
 
 ---
 
 ## See Also
 
-[[budd-chiari-syndrome]], [[porto-sinusoidal-vascular-disorder]], [[colon-ischemia]], [[spontaneous-bacterial-peritonitis]], [[aki-in-cirrhosis]], [[hepatocellular-carcinoma]], [[cirrhosis-hemostasis]], [[portal-hypertension]], [[variceal-upper-gi-bleeding]], [[acute-mesenteric-ischemia]], [[cholangiocarcinoma]], [[pancreatic-cancer]], [[inflammatory-bowel-disease]], [[acute-pancreatitis]], [[diverticulitis]], [[acute-cholecystitis]], [[upper-endoscopy]], [[liver-transplantation]], [[ercp]], [[cirrhosis]], [[ascites]], [[tips]], [[liver-biopsy]], [[hepatic-venous-pressure-gradient]], [[liver-stiffness-measurement]], [[hcc-surveillance]], [[li-rads]], [[hepatic-encephalopathy]], [[hepatopulmonary-syndrome-portopulmonary-hypertension]], [[anticoagulation-gi-bleeding]]
+[[budd-chiari-syndrome]], [[porto-sinusoidal-vascular-disorder]], [[acute-mesenteric-ischemia]], [[hepatocellular-carcinoma]], [[cirrhosis]], [[cirrhosis-hemostasis]], [[portal-hypertension]], [[variceal-upper-gi-bleeding]], [[ascites]], [[tips]], [[liver-transplantation]], [[anticoagulation-gi-bleeding]], [[nonselective-beta-blockers]], [[endoscopic-band-ligation]], [[hcc-surveillance]], [[li-rads]], [[liver-stiffness-measurement]], [[liver-biopsy]], [[hepatic-venous-pressure-gradient]], [[mri-mrcp]], [[ercp]], [[hepatic-encephalopathy]], [[hepatopulmonary-syndrome-portopulmonary-hypertension]]
 
 ---
 
