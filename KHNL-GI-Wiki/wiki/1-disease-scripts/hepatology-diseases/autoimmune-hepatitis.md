@@ -3,7 +3,7 @@ title: "Autoimmune Hepatitis"
 category: disease-script
 tags: [aih, autoimmune, hepatitis, liver, hpb, igg, immunosuppression, pregnancy, azathioprine, budesonide, mycophenolate-mofetil, mmf, tacrolimus, overlap-syndrome, pbc, psc, cirrhosis, liver-transplant]
 created: 2026-05-16
-updated: 2026-12-01
+updated: 2026-12-02
 sources: [acg-2017-liver-chemistries, acg-2016-liver-disease-pregnancy, easl-2025-autoimmune-hepatitis, aasld-2020-autoimmune-hepatitis, aasld-2018-pbc, de-martin-2021-surfasa-acute-severe-aih, hennes-2008-simplified-aih-criteria, alvarez-1999-iaihg-revised-criteria, gerussi-2026-pbc-aih-delphi, ecco-2024-eim-ibd, aasld-ast-2025-liver-transplant-graft-complications]
 ---
 
@@ -163,7 +163,7 @@ Both definitions additionally require **no previously recognized liver disease**
 | | Acute severe AIH | AIH-related ALF |
 |---|---|---|
 | [[jaundice\|Jaundice]] | required | — |
-| International normalized ratio (INR) | **≥1.5 and <2.0** | **>2.0** |
+| International normalized ratio (INR) | **≥1.5 and <2.0** | **≥2.0** |
 | [[hepatic-encephalopathy\|Hepatic encephalopathy]] | absent | present |
 | Prior liver disease | none recognized | none recognized |
 | Biopsy | no chronic lesions | — |

@@ -6,6 +6,35 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-02] update | Card pass — dedup, EUS-BD re-card, card quality review
+
+**Dedup:** 3 candidate pairs, all marked distinct (VCTE vs MRE cACLD cut-offs; pancreas divisum papillotomy stenosis vs empiric sphincterotomy; malignant-polyp histology vs curative-ESD criteria).
+
+**New cards:** only eligible verified page was [[eus-guided-biliary-drainage]] (stale after the 12-01/02 rewrite; peginterferon and LI-RADS treatment-response are standing skips). 7 → 16 active notes: 7 existing notes corrected to the verified page (ESGE wording, an unsupported "tubular stent" line, a wrong anchor, the JGES upfront-use list now includes altered anatomy); 9 added (contraindications, rendezvous first in benign disease, future-Whipple caution, expert technique per adverse event, liver impaction, Delphi LAMS duct diameter / insertion and current / aftercare, ESGE double obstruction). `page_updated` 2026-12-02.
+
+**Card quality review** (notes before → after):
+
+- `gastric-malt-lymphoma` (RE-CHECK) 5 → 5 — no change needed
+- `autoimmune-hepatitis` 38 → 36 — 16 notes corrected to the current page: orphaned Back Extra facts removed (AZA count schedule, "AASLD tapers before stopping", 2-week response, cyclosporine-in-diabetes, 20%–100% steroid efficacy, rapamycin rescue, "half of relapses within 12 months" → 3 months, MMF switch wording); response-endpoint note rebuilt on the EASL definitions; recurrence figures updated to 17%–42%; retired a11013 (orphan, covered by a11034) and a11018 (merged into a11007)
+- `hepatic-encephalopathy` 31 → 30 — orphaned "59.4% HE-free" and "AASLD 2021 3–4 h" removed; rifaximin note no longer claims "not monotherapy"; a10010 merged into a10023 (shunt embolization); West Haven table added to a10001 Back Extra
+- `nafld-masld` 27 → 27 — 5 Back Extra/front fixes (NFS, FLI/HSI/NLFS and "nonexclusionary" not on page)
+- `proton-pump-inhibitors` 25 → 25 — EoE response figures corrected (60.8% / 50.5%); refractory-GERD note rebuilt on the twice-daily rule (8–12 weeks applies with extraesophageal symptoms)
+- `celiac-disease` 24 → 24 — no change needed
+- `endoscopic-ultrasound` 24 → 24 — e50004 said FNB-over-FNA was conditional; ASGE 2024 Rec 1 is **strong / moderate** (verified source page). No other copy in deck or wiki
+- `familial-adenomatous-polyposis` 23 → 21 — retired fa9004 and fa9011 as orphans (AFAP/MAP full-colonoscopy rationale and desmoid drug therapy are on no wiki page); pouch-risk, Spigelman-≥7 and small-bowel-imaging lines corrected to the page
+- `lynch-syndrome` 23 → 23 — orphaned CAPP2 rate ratio replaced with the page's aspirin content
+- `hereditary-hemochromatosis` 23 → 23 — **fe7006 was wrong**: it tested the child at 18 when the other parent is normal; page and verified ACG 2019 source say normal other parent → no further testing (obligate heterozygote), age 18 only when the other parent cannot be tested. No other copy in deck or wiki
+
+**Page fixed:** [[autoimmune-hepatitis]] Severity table — AIH-related ALF INR ">2.0" → "≥2.0" (AASLD 2020 verified source page: INR ≥2); `updated:` bumped. Page is unverified, so no stamp affected.
+
+**For triage:**
+
+- [[autoimmune-hepatitis]] still states it follows EASL 2025 over AASLD 2020 wherever they differ — conflicts with the 2026-11-19 US-over-non-US rule; needs a re-sourcing pass before verification
+- `proton-pump-inhibitors` card 1df223 is sourced to NCCN 2026 NET (EULA bars LLM use) — awaiting Nick's decision on NCCN pages
+- Desmoid drug therapy in FAP is on no page; ACG 2015 may support restoring it on [[familial-adenomatous-polyposis]]
+
+---
+
 ## [2026-12-02] lint | Quality review (release sweep) — manual run
 
 **Git:** pulled (already up to date).
