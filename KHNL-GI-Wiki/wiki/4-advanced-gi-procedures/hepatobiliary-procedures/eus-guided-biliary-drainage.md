@@ -3,7 +3,9 @@ title: "EUS-Guided Biliary Drainage (EUS-BD)"
 category: advanced-procedure
 tags: [eus, eus-bd, eus-cds, eus-hgs, edge, biliary-drainage, biliary-obstruction, ercp, ptbd, lams, interventional-eus, asge, esge]
 created: 2026-10-06
-updated: 2026-12-01
+updated: 2026-12-02
+quality_reviewed: 2026-12-02
+verified: 2026-12-02
 sources: [jges-2026-eus-biliary-drainage-consensus, asge-2024-therapeutic-eus-biliary, acg-2025-eus-quality, acg-2023-biliary-strictures, aga-2021-malignant-alimentary-tract-obstruction, esge-2026-biliary-strictures, delphi-2026-eus-cds-lams]
 ---
 
@@ -98,7 +100,7 @@ flowchart TD
 - **Suspected benign disease → rendezvous** over EUS-CDS or EUS-HGS — no transmural tract.
 - **Obstructed papillary access** removes rendezvous; **proximal (hilar) obstruction → EUS-HGS** at either access state.
 - **ACG 2023 agrees on direction** (Rec 11; conditional, very low): biliary stricture with ERCP indicated but unsuccessful or impossible → EUS-guided biliary access/drainage over PTBD, based on fewer AEs, **when performed by an endoscopist with substantial experience** in these procedures ([[acg-2023-biliary-strictures]]).
-- **Non-US data, European Society of Gastrointestinal Endoscopy (ESGE) 2026** ([[esge-2026-biliary-strictures]]): EUS-rendezvous is **not** demonstrably better than percutaneous rendezvous — technical success 89.2% vs 95.8%, AEs 9.8% vs 13.4%, more pancreatitis and bile leak after EUS-rendezvous; EUS-rendezvous technical success 77%–86.1% overall (92% in recent benign-stricture series).
+- **Non-US data, European Society of Gastrointestinal Endoscopy (ESGE) 2026** ([[esge-2026-biliary-strictures]]): EUS-rendezvous is **not** demonstrably better than percutaneous rendezvous — in the benign-stenosis subgroup technical success 89.2% vs 95.8%, AEs 9.8% vs 13.4%, more pancreatitis and bile leak after EUS-rendezvous; EUS-rendezvous technical success 77%–86.1% overall (92% in recent benign-stricture series).
 
 ### EUS-CDS vs EUS-HGS
 
@@ -125,7 +127,7 @@ Feature comparison (Japan Gastroenterological Endoscopy Society [JGES] 2026 inte
 | Common stents | LAMS or tubular covered self-expandable metallic stent | Partially covered self-expandable metallic stent or dedicated plastic stents |
 
 **Non-US additions, ESGE 2026** — situations ASGE 2024 does not name ([[esge-2026-biliary-strictures]]):
-- **Duodenal stricture present → EUS-HGS; none → either route** (part of its Strong, moderate recommendation). EUS-CDS above a duodenal stricture obstructs from food impaction — **5.04-fold relative risk of recurrent biliary obstruction** vs EUS-HGS, similar AEs.
+- **Duodenal stricture present → EUS-HGS; none → either route** (Strong, moderate recommendation for an **inaccessible papilla**; after failed ERCP with an accessible papilla ESGE's statements are conditional). EUS-CDS above a duodenal stricture obstructs from food impaction — **5.04-fold relative risk of recurrent biliary obstruction** vs EUS-HGS, similar AEs.
 - **Double malignant biliary + gastric outlet obstruction → EUS-BD over surgical bypass or percutaneous drainage** where expertise exists, with **EUS-HGS** carrying the lower risk of recurrent obstruction (conditional, very low).
 
 ### Surgically Altered Anatomy
@@ -173,7 +175,7 @@ flowchart TD
 
 - ⚠ **Where ESGE differs from ASGE 2024: malignant strictures.** ASGE 2024 makes E-ERCP the initial approach for all non–gastric-bypass altered anatomy and prefers EDGE across RYGB; ESGE moves malignant strictures to EUS-BD first-line. **ASGE 2024 (US) sets the recommendation on this page.**
 - **Gap ESGE fills:** gastrectomy with a Roux-en-Y jejunojejunal anastomosis is not among the reconstructions ASGE 2024 names.
-- After Roux-en-Y hepaticojejunostomy ESGE prefers endoscopic over percutaneous drainage (PTBD second-line) — consistent with ASGE's E-ERCP-first order. EUS-directed transenteric ERCP needs further evaluation.
+- After Roux-en-Y hepaticojejunostomy ESGE prefers endoscopic over percutaneous drainage (PTBD second-line) — EUS-directed transenteric ERCP may be considered in selected cases; for malignant strictures after hepaticojejunostomy ESGE puts EUS-BD first-line, unlike ASGE's E-ERCP-first order.
 - **ESGE performance data:** E-ERCP success 61.7%–75.8% with single-balloon, up to 93% with double-balloon enteroscopy (AEs 4%–6.6%); **short double-balloon scopes (<200 cm) do better** because standard ERCP accessories fit. EUS-BD in altered anatomy: technical success 97.8%, clinical 94.9%, AEs 12.8%. EDGE: ERCP success 94%–98%, AEs 14%–18%; a **20-mm LAMS dislodges less than a 15-mm one**; ESGE adds that the LAMS must be removed later to avoid weight regain.
 
 ### When PTBD or Surgery Is Preferred
@@ -185,7 +187,7 @@ flowchart TD
 - EUS-BD not available (lack of expertise or training) — radiologically guided percutaneous intervention remains appropriate.
 
 > [!pitfall] Suspected malignancy: the guidance points both ways
-> ASGE 2024 lists suspected malignancy as a reason to prefer PTBD, yet its own Figure 1 sends suspected malignant disease to EUS-BD routes; ACG/ASGE 2025 calls EUS-BD guideline-recommended over PTBD for malignant extrahepatic obstruction after failed ERCP when expertise exists ([[acg-2025-eus-quality]]). Non-US ESGE 2026 makes EUS-BD over PTBD **Strong** for malignant strictures ([[esge-2026-biliary-strictures]]).
+> ASGE 2024 lists suspected malignancy as a reason to prefer PTBD, yet its own Figure 1 sends suspected malignant disease to EUS-BD routes; ACG/ASGE 2025 calls EUS-BD guideline-recommended over PTBD for malignant extrahepatic obstruction after failed ERCP when expertise exists ([[acg-2025-eus-quality]]). Non-US ESGE 2026 makes EUS-BD over PTBD **Strong** only with an inaccessible papilla; after failed ERCP it *suggests* EUS-guided transmural drainage over PTBD (conditional, low) ([[esge-2026-biliary-strictures]]).
 
 - **Surgical biliary bypass:** ASGE 2024 makes no comparison or recommendation. Only the non-US ESGE 2026 double-obstruction statement addresses it ([[#EUS-CDS vs EUS-HGS]]).
 - **Perihilar malignant stricture:** ACG 2023 found insufficient evidence to recommend ERCP vs PTBD — individualize (Rec 8; [[acg-2023-biliary-strictures]]). Non-US ESGE 2026 differs, preferring ERCP or ERCP + EUS-BD over primary PTBD for palliative Bismuth III–IV disease (conditional, very low). Drainage target and stent type: [[biliary-stricture]].
@@ -199,7 +201,7 @@ flowchart TD
 - **Non-US, Delphi 2026** (Statement 6, 80.6%): primary EUS-CDS with LAMS can be considered over ERCP in selected cases where expertise exists ([[delphi-2026-eus-cds-lams]]).
 
 > [!pitfall] Trials favor primary EUS-BD; the JGES panel still says not yet
-> Five randomized trials favored EUS-BD over ERCP on technical success, procedure time and post-ERCP pancreatitis (**0% in every EUS-BD arm vs 0%–14.8%**), yet JGES 2026 holds that **EUS-BD is not a standard drainage method for unresectable malignant distal biliary obstruction (MDBO)** (strongly agree 85.7%): trial endoscopists were expert in both, and **bile peritonitis can be fatal**. Upfront use only with **duodenal obstruction, high post-ERCP pancreatitis risk, or failed ERCP** ([[jges-2026-eus-biliary-drainage-consensus]]).
+> In five randomized trials EUS-BD technical success was equal to or higher than ERCP (significantly higher in some), with shorter procedure time and post-ERCP pancreatitis (**0% in every EUS-BD arm vs 0%–14.8%**), yet JGES 2026 holds that **EUS-BD is not a standard drainage method for unresectable malignant distal biliary obstruction (MDBO)** (strongly agree 85.7%): trial endoscopists were expert in both, and **bile peritonitis can be fatal**. Upfront use in selected situations, such as **duodenal obstruction, high post-ERCP pancreatitis risk, or failed ERCP** (also surgically altered anatomy) ([[jges-2026-eus-biliary-drainage-consensus]]).
 
 ## Technique
 
@@ -216,7 +218,7 @@ Expert techniques believed to raise technical success and cut AEs (ACG/ASGE 2025
 
 ### EUS-CDS With LAMS
 
-Non-US Delphi consensus, 32 international (mainly European) experts, agreement 90.6%–100% per item ([[delphi-2026-eus-cds-lams]]):
+Non-US Delphi consensus, 32 international (mainly European) experts, agreement 83.9%–100% per item ([[delphi-2026-eus-cds-lams]]):
 - **Duct size:** recommended for CBD **≥15 mm** (Statement 13); can be considered at **≥12 and <15 mm** in selected cases when expertise is available (Statement 14). ESGE 2026: CBD ≤15 mm and operator experience ≤10 LAMS placements were risk factors for technical failure; CBD ≤15 mm was associated with misdeployment ([[esge-2026-biliary-strictures]]).
 - **Stent:** small-caliber LAMS tailored to CBD diameter (Statement 15).
 - **Deployment:** free-hand insertion (Statement 16); over-the-wire release only selectively in challenging scenarios (Statement 17); pure cutting current (Statement 18); intra-channel release of the proximal flange (Statement 19).
@@ -329,7 +331,7 @@ Non-US Delphi: 14 experts, six countries, **≥80% agreement required**; agreeme
 
 - **Benign disease needs a removable stent** when antegrade treatment and a long-term strategy are needed (including hepaticojejunostomy after gastrectomy) — plastic stents or fully covered metal stents preferred over partially covered.
 - **Antegrade stone treatment timing:** small stones **immediately** after EUS-HGS; large stones needing cholangioscopy-assisted lithotripsy usually **more than 2 weeks later**, for tract maturation.
-- **Altered anatomy, malignant obstruction:** EUS-BD gave consistently higher technical success than balloon-enteroscopy-assisted ERCP (98.0% vs 65.3%, 95% vs 74%, 100% vs 68.3%), comparable outcomes, shorter procedures. **Bile duct stones:** similar efficacy and safety — balloon-enteroscopy-assisted ERCP tended toward higher complete clearance, EUS-antegrade was more efficient. EUS-BD is **not feasible without left intrahepatic duct dilation**; with separate right and left hepaticojejunostomies a transhepatic route may not drain the right system.
+- **Altered anatomy, malignant obstruction:** EUS-BD gave consistently higher technical success than balloon-enteroscopy-assisted ERCP (98.0% vs 65.3%, 95% vs 74%, 100% vs 68.3%), comparable outcomes, shorter procedures. **Bile duct stones:** similar efficacy and safety — balloon-enteroscopy-assisted ERCP tended toward higher complete clearance, EUS-antegrade was more efficient. EUS-BD **may not be feasible without left intrahepatic duct dilation**; with separate right and left hepaticojejunostomies a transhepatic route may not drain the right system.
 - **Geography:** CDS with LAMS predominates in the US, where few endoscopists are familiar with HGS; HGS predominates in Korea, Taiwan and Japan. **No dedicated US billing code for EUS-BD** — a major barrier to adoption.
 - **Proposed terminology** (not adopted): interventional EUS creates an **anastomosis, not a drainage**, named in the direction of fluid flow; an endosonographically created route (ESCR) hosts **trans-ESCR procedures** — EDGE becomes "ERCP following EUS-guided gastrogastrostomy with LAMS".
 

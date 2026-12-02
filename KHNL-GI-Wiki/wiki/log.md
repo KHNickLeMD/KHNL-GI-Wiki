@@ -6,6 +6,18 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-02] lint | Quality review (release sweep) — manual run
+
+**Git:** pulled (already up to date).
+
+**Skipped:** queue pages citing an unverified NCCN source page (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, cholangiocarcinoma, esophageal-cancer, lynch-syndrome, gastric-adenocarcinoma, cirrhosis, hepatocellular-carcinoma) — NCCN EULA hold, awaiting Nick's decision; [[drug-induced-liver-injury]] ([[aasld-2022-dili]] needs re-extraction). Worked the first queue pages whose source pages are all verified.
+
+**Pages (quality_reviewed + verified):**
+
+- [[eus-guided-biliary-drainage]] — review was done 2026-12-01; this run: gate 0 ABSENT/OTHER/NOMATCH; Verification (fresh agent, ~200 claims, 7 raw files, signs on rendered ASGE pp. 2/5, ACG 2025 Table 1, ESGE p. 1325) → **0 management, 8 minor**, confirmed in the PDFs and fixed: ESGE EUS- vs percutaneous-rendezvous figures limited to the benign-stenosis subgroup; ESGE Strong/moderate EUS-BD-over-PTBD limited to inaccessible papilla (failed ERCP → conditional "suggests", in the rule line and pitfall); ESGE post-hepaticojejunostomy line (transenteric ERCP "may be considered"; EUS-BD first-line for malignant — not consistent with ASGE's order); JGES RCTs "equal to or higher" technical success, upfront-use list = examples (+ altered anatomy); Delphi agreement range 83.9%–100%; left-duct "may not be feasible". No other copies. `quality_reviewed` + `verified: 2026-12-02`.
+
+---
+
 ## [2026-12-02] lint | Manual pass — verified ingest of Maastricht VI/Florence 2022
 
 **Git:** pulled (already up to date); no untracked files under `raw/`.
