@@ -121,7 +121,7 @@ Cancer risks, with standardized incidence ratios (SIRs) and 95% confidence inter
 - Among **92 MAP patients**, 34% had duodenal polyposis at a median age of 50 yr — **84% Spigelman stage I–II, 16% stage III**
 - **Progression is usually slow:** of 34 MAP patients with duodenal polyposis, 18 were followed a median **8.2 yr** — the Spigelman stage advanced in **6 (33%)** and none developed high-grade dysplasia (HGD) or cancer
 - **But a low Spigelman stage is less reassuring than in FAP** — unlike FAP, duodenal cancer in MAP **often arises in non-advanced disease, including in patients with no duodenal adenomas**. Of 394 patients, 18 duodenal adenomas with HGD were detected and **half were <10 mm**; among the 92 patients above, one duodenal and one [[ampullary-adenoma|ampullary]] cancer were found at baseline **in the absence of duodenal polyposis** (ages 83 and 63)
-- **Biopsy the papilla at baseline EGD even if it appears normal** — it carries prognostic information if it harbours adenomatous change — and again on follow-up if its size or morphology changes *(KC 17)*. [[asge-2020-fap|ASGE 2020]] had found no reported ampullary involvement in MAP and left ampullary screening undecided; ACG 2026 settles it by naming MAP in Rec 8 and KC 17
+- **Consider papilla biopsy at baseline EGD even if it appears normal** — it carries prognostic information if it harbours adenomatous change — warranted on follow-up if its size or morphology changes *(KC 17)*. [[asge-2020-fap|ASGE 2020]] had found no reported ampullary involvement in MAP and left ampullary screening undecided; ACG 2026 settles it by naming MAP in Rec 8 and KC 17
 
 ### Monoallelic Carriers
 

@@ -5,6 +5,8 @@ tags: [portal-vein-thrombosis, pvt, mvt, mesenteric-vein, anticoagulation, cirrh
 created: 2026-05-21
 updated: 2026-12-02
 sources: [baveno-viii-2026-portal-hypertension, acg-2020-hepatic-mesenteric-circulation, aasld-ast-2025-liver-transplant-candidate-evaluation, aasld-2021-vascular-pvt, aga-2025-pvt-cirrhosis, baveno-vii-2022-portal-hypertension, puente-2025-cirroxaban-rivaroxaban-cirrhosis]
+quality_reviewed: 2026-12-02
+verified: 2026-12-02
 ---
 
 ## Contents
@@ -72,7 +74,7 @@ Portal vein thrombosis (PVT) = thrombus in the portal vein (PV) trunk or its bra
 > [!pearl] Collaterals do not date a clot
 > Cavernous changes appear as early as 1–3 weeks after acute PVT, so collateralization alone cannot establish chronicity ([[aga-2025-pvt-cirrhosis]]).
 
-- *Baveno VIII (non-US) grades by **remnant lumen (RL)** instead — minimal RL ≥50%, partial RL <50%, complete RL = 0% (9.3) — and defines cavernoma as dilated peribiliary/gallbladder-wall veins ≥2 mm irrespective of main-PV patency (9.1). Write "obstructed" or "remnant lumen" explicitly.*
+- *Baveno VIII (non-US) grades by **remnant lumen (RL)** instead — minimal RL ≥50%, partial RL <50%, complete RL = 0% (9.3) — and defines cavernoma as dilated peribiliary/gallbladder-wall veins ≥2 mm irrespective of main-PV patency (9.1).*
 
 **Yerdel classification** (derived in transplant patients; predicts post-transplant survival) — AASLD 2021 Table 6 lists, unnumbered: <50% occlusion · >50% occlusion · complete PV/splenic vein occlusion · complete PV occlusion with superior mesenteric vein (SMV) extension. [[aasld-ast-2025-liver-transplant-candidate-evaluation|AASLD/American Society of Transplantation (AST) 2025]] calls **grade IV** "complete splanchnic vein thrombosis" (rule under [[#Interventional and Surgical Options]]).
 
@@ -213,7 +215,7 @@ AGA 2025 Clinical Practice Update (CPU) Best Practice Advice (unrated) [[aga-202
 - **Screening (BPA 1):** asymptomatic compensated cirrhosis needs **no routine PVT screening**; transplant candidates are evaluated for PVT during transplant evaluation. *Baveno VIII 9.16 (non-US) recommends screening alongside [[hcc-surveillance|HCC surveillance]] imaging.*
 - **Ischemia (BPA 4):** urgent anticoagulation; thrombectomy/thrombolysis if no improvement; transfer if multidisciplinary services are unavailable
 - **Who to anticoagulate (BPA 5–7):** per the flowchart. Greatest benefit (BPA 6): >1 vascular bed, thrombus progression, potential LT candidate, inherited thrombophilia
-  - ACG Rec 11 (strong, low) **recommends** anticoagulation for acute complete main PVT, MVT, or mesenteric extension, weighing bleeding risk; acute partial PVT → none except LT-listed candidates. AGA 2025 frames >50% recent PVT as "consider"
+  - ACG Rec 11 (strong, low) **recommends** anticoagulation for acute complete main PVT, MVT, or mesenteric extension, weighing bleeding risk; ACG Figure 3 footnote: acute partial PVT → no anticoagulation except LT-listed candidates. AGA 2025 frames >50% recent PVT as "consider"
   - Chronic PVT (ACG Rec 12: conditional, very low): only with inherited thrombophilia, thrombus progression, or prior bowel ischemia from mesenteric extension; may be considered awaiting LT. Chronic partial PVT without cavernoma → individualize (AGA)
   - Nontumoral PVT with HCC → consider, especially before locoregional therapy (Baveno VIII 9.19)
 - **Timing (BPA 8):** screen varices if not on NSBB, but **don't delay anticoagulation** — start within 6 months correlates with recanalization, within 2 weeks better. High-risk varices → NSBB; band ligation if NSBB contraindicated/not tolerated (ACG Rec 14: strong, low)

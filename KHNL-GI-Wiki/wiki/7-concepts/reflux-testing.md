@@ -5,6 +5,8 @@ tags: [gerd, reflux, ph-monitoring, impedance, manometry, endoscopy, diagnostics
 created: 2026-05-15
 updated: 2026-12-02
 sources: [acg-2021-gerd, asge-2024-gerd, acg-2020-esophageal-physiologic-testing, aga-2024-upper-endoscopy-quality, acg-2025-egd-quality, afs-2022-egj-integrity-classification]
+quality_reviewed: 2026-12-02
+verified: 2026-12-02
 ---
 
 *Which objective test to order for suspected or refractory [[gerd|gastroesophageal reflux disease (GERD)]], when, and whether on or off acid suppression — plus endoscopic grading of the antireflux barrier.*
@@ -114,7 +116,7 @@ flowchart TD
 
 | Modality | What it measures | Duration | Order it when |
 |---|---|---|---|
-| Catheter pH (transnasal) | AET; symptom correlation | 24 h | pH-impedance unavailable — pH alone misses weakly acidic/nonacid reflux, bolus clearance and proximal extent |
+| Catheter pH (transnasal) | AET; symptom correlation | 24 h | Off-PPI testing — listed beside wireless and pH-impedance ([[acg-2021-gerd]]); pH alone misses weakly acidic/nonacid reflux, bolus clearance and proximal extent |
 | Wireless pH capsule | AET across consecutive days | 48–96 h | Off-therapy testing; infrequent or day-to-day variable symptoms; catheter not tolerated |
 | Catheter pH-impedance | Acid, weakly acidic and nonacid reflux; bolus clearance; proximal extent; baseline impedance; symptom association | 24 h | On-therapy testing (required); belching or rumination suspected; extraesophageal evaluation |
 
@@ -137,7 +139,7 @@ Careful endoscopic evaluation, reporting and **photo-documentation** of the foll
 | GEJ landmarks | Top of gastric folds, Z-line, diaphragmatic impression | — |
 | Prior fundoplication | Describe if present | — |
 
-- **Hiatal hernia ≤2 cm + Hill I/II vs >2 cm + Hill III/IV** selects [[transoral-incisionless-fundoplication|transoral incisionless fundoplication (TIF)]] vs combined TIF + hiatal hernia repair (cTIF) ([[asge-2024-gerd]]) — pathway on [[antireflux-surgery]].
+- **Confirmed GERD, hiatal hernia ≤2 cm + Hill I/II, meeting specific criteria** → evaluation for [[transoral-incisionless-fundoplication|transoral incisionless fundoplication (TIF)]]; **>2 cm + Hill III/IV** → evaluation for combined TIF + hiatal hernia repair (cTIF) in a multidisciplinary review ([[asge-2024-gerd]]) — criteria and pathway on [[antireflux-surgery]].
 
 ### Erosive Esophagitis: Los Angeles (LA) Grade
 
@@ -231,7 +233,7 @@ The AFS revision grades the **whole esophagogastric junction (EGJ)**, not the va
 - **Not a diagnostic test for GERD** (above) — it rules out mimics and checks peristalsis.
 - **Before antireflux surgery or endoscopic therapy:** [[high-resolution-manometry|HRM]] to exclude [[achalasia]] and absent contractility; in [[ineffective-esophageal-motility|ineffective esophageal motility]], add provocative testing (e.g., multiple rapid swallows) for contractile reserve ([[acg-2021-gerd]]). 3% of patients having HRM before planned fundoplication had achalasia-spectrum disorders ([[acg-2020-esophageal-physiologic-testing]]). Pre-operative framework: [[hrm-antireflux-surgery]].
 - **Hiatal hernia detection** (100 patients, surgical reference): HRM 94.3% sensitive / 91.5% specific vs endoscopy 96.2% / 74.5% and barium 69.8% / 97.9% — the tests are complementary ([[acg-2020-esophageal-physiologic-testing]]).
-- [[flip-panometry|Functional lumen imaging probe (FLIP)]] complements HRM when findings are borderline (Conditional / Low); it does not replace HRM.
+- [[flip-panometry|Functional lumen imaging probe (FLIP)]] complements HRM for esophageal motility disorders with obstructive symptoms and borderline HRM findings (Conditional / Low); it does not replace HRM. In GERD, FLIP use is in its infancy ([[acg-2020-esophageal-physiologic-testing]]).
 
 ---
 
@@ -256,7 +258,7 @@ Not a GERD diagnostic test — it explains a poor PPI response.
 
 - **Suboptimal clinical response to PPI → test CYP2C19 polymorphism and adjust PPI dose and selection** — Conditional / Very low ([[asge-2024-gerd]]).
 - Phenotypes: poor, intermediate, normal (wild-type), rapid, ultrarapid.
-- Reflux esophagitis, rapid vs poor metabolizers: **odds ratio 1.6** for PPI refractoriness; GERD resolution 52.2% vs 61.3%.
+- Rapid vs poor metabolizers: **odds ratio 1.6** for PPI refractoriness in reflux esophagitis; GERD resolution (reflux esophagitis + nonerosive reflux disease) 52.2% vs 61.3%.
 - Which agent to switch to: [[proton-pump-inhibitors]], [[potassium-competitive-acid-blockers]].
 
 ---

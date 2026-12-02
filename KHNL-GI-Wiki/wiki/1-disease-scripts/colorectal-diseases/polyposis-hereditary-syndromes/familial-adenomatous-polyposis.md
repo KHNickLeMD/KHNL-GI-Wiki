@@ -5,6 +5,8 @@ tags: [fap, apc, afap, hereditary-crc, polyposis, duodenal-adenoma, desmoid, spi
 created: 2026-05-19
 updated: 2026-12-02
 sources: [acg-2026-adenomatous-polyposis, acg-2015-hereditary-gi-cancer, asge-2020-fap]
+quality_reviewed: 2026-12-02
+verified: 2026-12-02
 ---
 
 ## Contents
@@ -29,7 +31,7 @@ sources: [acg-2026-adenomatous-polyposis, acg-2015-hereditary-gi-cancer, asge-20
 
 ### Establishing the Diagnosis
 
-Familial adenomatous polyposis (FAP) = a germline pathogenic variant (GPV) in the *APC* tumor suppressor gene; with [[mutyh-associated-polyposis|MUTYH-associated polyposis (MAP)]], one of the two commonest hereditary adenomatous colorectal polyposis syndromes. Prevalence **1:2,800 to 1:18,000**; **<1% of all [[colorectal-cancer|colorectal cancer (CRC)]]**, but a systemic benign and malignant tumor predisposition ([[acg-2026-adenomatous-polyposis]]).
+Familial adenomatous polyposis (FAP) = a germline pathogenic variant (GPV) in the *APC* tumor suppressor gene; with [[mutyh-associated-polyposis|MUTYH-associated polyposis (MAP)]], one of the two commonest hereditary adenomatous colorectal polyposis syndromes. Prevalence **1:2,800 to 1:18,000** (Background; the Clinical Features section gives 1 in 2,800 to 1 in 31,250); **<1% of all [[colorectal-cancer|colorectal cancer (CRC)]]**, but a systemic benign and malignant tumor predisposition ([[acg-2026-adenomatous-polyposis]]).
 
 - Autosomal dominant; **near-complete penetrance for colonic polyposis**, variable for extracolonic features
 - **De novo in up to 25%** — no family history does not exclude FAP
@@ -139,7 +141,7 @@ In 582 *APC* GPV carriers, cancer caused **59%** of deaths — CRC 42%, duodenal
 > Up to 50% of FAP patients who develop duodenal cancer never reached SS IV. HGD (RR 7.6) and polyp size >10 mm (RR 1.9) predicted cancer; >20 polyps and villous histology did not ([[acg-2026-adenomatous-polyposis]]).
 
 - **ACG 2026 changed the intervals:** [[asge-2020-fap]] used 5 yr for SS 0–I, 3 yr for SS II, 6–12 mo for SS III, 3–6 mo + surgical evaluation for SS IV; [[acg-2015-hereditary-gi-cancer]] used 4 yr (SS 0), 2–3 yr (I), 1–3 yr (II)
-- **Papilla biopsy at baseline even if it looks normal**; repeat if size or morphology changes (KC 17). **Changed from ASGE 2020** (Rec 16: biopsy only an identifiable mucosal abnormality). Post-biopsy pancreatitis 3 of 792 procedures (0.38%)
+- **Consider papilla biopsy at baseline even if it looks normal**; warranted on follow-up if size or morphology changes (KC 17). **Changed from ASGE 2020** (Rec 16: biopsy only an identifiable mucosal abnormality). Post-biopsy pancreatitis 3 of 792 procedures (0.38%)
 - **Viewing:** side-viewing duodenoscope only if the papilla cannot be fully assessed with forward-viewing or cap-assisted endoscopy (cap: complete view in 93.2%; better than forward-viewing, inferior to side-viewing)
 - **[[nonampullary-duodenal-adenoma|Duodenal adenomas]] >10 mm or any HGD → therapeutic intervention over surveillance alone** (Rec 10). Endoscopic vs surgical: individualized on duodenal and ampullary burden, patient preference, and access to an experienced therapeutic endoscopy team
 - Endoscopic eradication of polyps ≥10 mm and with HGD downstages advanced disease (71% at 1 yr in a mostly SS III/IV cohort); complications up to 19% (bleeding, type II mural injury, rarely perforation)
@@ -180,7 +182,7 @@ In 582 *APC* GPV carriers, cancer caused **59%** of deaths — CRC 42%, duodenal
 
 | Target | What to do ([[acg-2026-adenomatous-polyposis]]) |
 |---|---|
-| **Thyroid** | **Baseline ultrasound by age 18 yr** in FAP and AFAP. **Normal → repeat in 5 yr.** Prevalent or incident **nodules → shorter interval**, by nodule growth and imaging features (KC 26–27) |
+| **Thyroid** | **Consider baseline ultrasound by age 18 yr** in FAP and AFAP. **Normal → consider repeat in 5 yr.** Prevalent or incident **nodules → shorter interval**, by nodule growth and imaging features (KC 26–27) |
 | **Desmoid** | **Abdominopelvic cross-sectional imaging only for a palpable abdominal mass**; consider preoperatively with a family history of desmoid. **No screening imaging** for desmoids or adrenal adenomas (KC 25) |
 | **Hepatoblastoma** | Counsel parents of a child with an *APC* GPV on the risk and the **lack of evidence for screening**; screening (alpha-fetoprotein + liver ultrasound) case-by-case after discussion (KC 28) |
 

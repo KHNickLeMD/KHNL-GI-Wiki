@@ -6,6 +6,22 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-02] lint | Quality review (release sweep) — manual run 2
+
+**Git:** pulled (already up to date).
+
+**Plan:** finish the three pages reviewed last run and awaiting their Verification check ([[portal-vein-thrombosis]], [[familial-adenomatous-polyposis]], [[reflux-testing]]) — all their source pages already carry `verified:`. Queue pages above them remain on the NCCN hold / DILI re-extraction skip noted in the previous entry.
+
+**Copies checked (flagged last run):** [[colorectal-polyposis]] line 170 "negative single-site test rules the syndrome out" — verbatim in ACG 2015 (Genetic testing section); [[acg-2015-hereditary-gi-cancer]] "annual thyroid ultrasound from late teenage years" — ACG 2015 FAP surveillance table (start "Late teenage years", annual exam + ultrasound), grade from Rec 11. Both supported, no change.
+
+**Pages (quality_reviewed + verified):**
+
+- [[familial-adenomatous-polyposis]] — gate: 2 ABSENT (codon 2843, >9 mm) + 1 OTHER (>1,000) all confirmed by the verifier on rendered ACG 2026 pages. Verification (fresh agent, ~140 claims, 3 raw files) → **0 management, 2 minor + 1 note**, confirmed in the PDF and fixed: KC 17 papilla biopsy at baseline and KC 26–27 thyroid ultrasound (baseline by 18, repeat in 5 yr) are "should be considered", not firm instructions; prevalence now notes ACG 2026's internal discrepancy (Background 1:2,800–1:18,000 vs Clinical Features 1 in 2,800–1 in 31,250). **Copies fixed:** [[mutyh-associated-polyposis]] KC 17 papilla line (same overstatement; page quality-reviewed, not verified); FAP card file fa9017 (front + Back Extra) and fa9012 (front) reworded to "consider", ids unchanged. `quality_reviewed` + `verified: 2026-12-02`.
+- [[reflux-testing]] — gate: 7 ABSENT / 5 NOMATCH on the LA/AFS tables → verifier read the rendered AGA 2024 / ACG 2025 Fig 2 and AFS Figure 5: all values and signs supported (LA "5 mm" claims credited only to AGA 2024 / ACG 2025). ACG 2020 Figure 1 redraw confirmed. Verification (~95 claims, 6 raw files) → **0 management, 4 minor**, confirmed and fixed: ASGE TIF/cTIF line now carries "confirmed GERD + specific criteria" and "multidisciplinary review" (hernia size + Hill grade alone did not select the procedure); catheter pH no longer "when pH-impedance unavailable" (ACG 2021 lists it beside wireless and pH-impedance for off-PPI testing); FLIP-complements-HRM scoped to obstructive symptoms with borderline HRM + "in GERD, FLIP is in its infancy" (ACG 2020); CYP2C19 52.2% vs 61.3% scoped to GERD overall (reflux esophagitis + NERD), OR 1.6 to reflux esophagitis. Copies checked: [[gerd]] CYP2C19 line correct; [[dysphagia]] / [[high-resolution-manometry]] FLIP lines are obstructive-symptom context (correct); [[ambulatory-reflux-monitoring]] "catheter pH when pH-impedance unavailable" is a verified Lyon 2024 claim — left. `quality_reviewed` + `verified: 2026-12-02`.
+- [[portal-vein-thrombosis]] — gate: 2 ABSENT / 6 OTHER / 4 NOMATCH all false alarms per verifier (grades belong to ACG Recs 4/6; Baveno VIII statement numbers correct; CIRROXABAN 1/41 vs 1/49 and AGA BPAs supported). Both flowcharts (AGA Figure 2, ACG Figure 3) and the DOAC table (AASLD Table 9 + AGA Suppl. Table 1) confirmed. Verification (~120 claims, 7 sources / 9 raw files) → **0 management, 2 minor**, confirmed and fixed: "acute partial PVT → no anticoagulation except LT-listed candidates" re-credited from ACG Rec 11 to the ACG Figure 3 footnote (read on rendered p. 13); unsupported "write 'obstructed' or 'remnant lumen' explicitly" removed (not in Baveno VIII Panel 9 or AASLD 2021). No other copies. `quality_reviewed` + `verified: 2026-12-02`.
+
+---
+
 ## [2026-12-02] update | Card pass — dedup, EUS-BD re-card, card quality review
 
 **Dedup:** 3 candidate pairs, all marked distinct (VCTE vs MRE cACLD cut-offs; pancreas divisum papillotomy stenosis vs empiric sphincterotomy; malignant-polyp histology vs curative-ESD criteria).
