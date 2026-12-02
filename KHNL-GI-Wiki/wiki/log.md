@@ -6,6 +6,42 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-02] lint | Manual pass — verified ingest of Maastricht VI/Florence 2022
+
+**Git:** pulled (already up to date); no untracked files under `raw/`.
+
+**Partial ingests:** none.
+
+**Backlog audit:** non-lecture `raw/` files named in no source page `raw:` line — 7 co-published USMSTF twins (not backlog), NCCN ×3 (EULA skip), IANS 2024 (no text layer), 2 Aloysius DDW PNGs (already ingested), and 2 non-US guideline/consensus files (Maastricht VI 2022, IAP 2025). Both are Nick's drops (not in `.fetched-files`).
+
+**Pick:** `raw/GI Guidelines/Other/Maastricht VI Florence 2022 H pylori Consensus (Malfertheiner).pdf` (45 pp., ~47,000 words; no Creative Commons line in the text → no figure capture).
+
+**Ingested:** [[maastricht-vi-2022-h-pylori]] — new source page; `index.md` row added (Sources).
+
+- *Extract* (fresh agent; Table 1 and Figure 1 read on rendered pp. 3–5, 13, plus pp. 14, 16–18, 21–25):
+  - all 87 statements, numbered as printed per working group (WG1 16 · WG2 18 · WG3 17 · WG4 27 · WG5 9); the document prints no total
+  - combined grade as printed (A–D evidence quality + 1–2 strength) and agreement % for every statement; ≥80% consensus rule
+  - Figure 1 treatment algorithm redrawn as two Mermaid flowcharts (panels A and B); regimen-component table from the figure legend; gastric cancer incidence-band table
+  - internal inconsistencies listed on the page ("EMR or SBD" vs "EMR or ESD"; stage II gastritis handled two ways; 91.9% with a CI of 79.5–88.4%; MAPS vs MAPPS II; 8 vs 9 August 2022)
+  - 16 US contradictions recorded with the US side governing (clarithromycin triple first line, concomitant therapy, empirical levofloxacin rescue, rifabutin line, high-dose dual therapy, routine susceptibility testing, 90% vs 85% benchmark, probiotics, vonoprazan doses, aspirin users, dyspepsia endoscopy age, IM subtyping, pepsinogen serology, AIG interval, family-history screening age, population test-and-treat)
+- *Gate:* 1 ABSENT (75.2% — the ACG 2024 MALT remission figure quoted on the US side of Contradictions; present on the verified [[acg-2024-hp-treatment]] page); 4 NOMATCH (paraphrased summary/contradiction lines; checked by the verifier); 37 FAR (page locators); 33 SIGN lines read on rendered pages by the extractor and the verifier (15% clarithromycin-resistance cutoffs, age 50 thresholds, pepsinogen I/II <3 and/or pepsinogen I <30 µg/L).
+- *Verify* (fresh agent; ~400 claims; all five statement tables against rendered Table 1; every Mermaid arrow against rendered Figure 1; US-side lines against the verified US source pages): **0 management, 1 minor**, confirmed on PDF p. 21 and fixed on 3 lines — the WG4 Statement 11 box prints "Grade C2", not "2C"; only Statements 13–15 print the grade number-first. `verified: 2026-12-02`.
+- *Propagated* (from the verified page only; non-US → gaps only):
+  - [[gastric-malt-lymphoma]] (verified page) — the page stated that neither ACG 2024 nor ASGE 2015 covers H. pylori-negative or non-regressing disease; added WG1 Statement 14 (A1, 100%): eradication first-line for localised low-grade disease and also without evidence of infection, t(11;18) unlikely to respond, 3–6-month endoscopic follow-up, mandatory test of eradication, remission may take ≥1 year, 30% complete response in apparently H. pylori-negative cases, and the ESMO-cited 3–6-month wait before radiation/chemotherapy. Source added to `sources:` and `## Sources`; `index.md` row → 3 sources.
+  - **Not propagated:** the other topics in the page's *Relevance to Wiki* (H. pylori diagnosis/treatment, dyspepsia, peptic ulcer, atrophy/IM, gastric cancer screening, P-CABs, probiotics). US guidelines (ACG 2024, ACG 2017, ACG/CAG 2017, ACG 2025, AGA 2020/2021/2024/2025) already cover them and govern; the Maastricht differences are recorded on the source page.
+- *Gate (topic page):* 0 ABSENT / OTHER; 1 NOMATCH (the paraphrased lead sentence; verifier confirmed); 2 SIGN lines are unchanged ASGE 2015 callout lines.
+- *Changed-line verify* (fresh agent; 13 claims, incl. confirming in the ACG 2024 and ASGE 2015 PDFs that neither covers H. pylori-negative disease): 12 supported, 1 minor wrong_attribution, confirmed and fixed (the 30% complete response comes from a meta-analysis the consensus cites, not ESMO; split into its own bullet). Page re-stamped `verified: 2026-12-02`.
+- *Cards:* `gastric-malt-lymphoma` +1 note [cb5006] (t(11;18) → unlikely to respond; no evidence of infection → still recommended); `page_updated: 2026-12-02`. Exporter: `vi: 'VI'` added to `ACRONYMS` in `build-anki.mjs` (footer). **Deck not rebuilt** — `node` is not approvable in this session; the 05:00 card pass builds.
+- `ingest: partial` removed.
+
+**Paused (backlog mode):** stalest-page review, stub expansion, coverage-gap filling, slim long pages.
+
+**Quality review:** nothing started. The remaining budget after the ingest was too small to finish a review plus its independent check; [[eus-guided-biliary-drainage]] still awaits its Verification check.
+
+**Backlog status:** backlog mode stays **ON** — 1 non-US guideline file remains (IAP 2025 acute pancreatitis); NCCN ×3 skipped (EULA); IANS 2024 has no text layer; 7 co-published USMSTF twins are not backlog; gated lectures untouched (need Nick's names).
+
+---
+
 ## [2026-12-01] update | Card pass — dedup, portal-hypertension re-card, card quality review (second run)
 
 **Dedup (2 candidates):**

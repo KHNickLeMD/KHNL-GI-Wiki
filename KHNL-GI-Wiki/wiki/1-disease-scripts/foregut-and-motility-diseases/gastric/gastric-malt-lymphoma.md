@@ -3,10 +3,10 @@ title: "Gastric MALT Lymphoma"
 category: disease-script
 tags: [stomach, lymphoma, marginal-zone, helicobacter-pylori, malt, eradication]
 created: 2026-08-14
-updated: 2026-11-20
-sources: [acg-2024-hp-treatment, asge-2015-gastric-premalignant]
+updated: 2026-12-02
+sources: [acg-2024-hp-treatment, asge-2015-gastric-premalignant, maastricht-vi-2022-h-pylori]
 quality_reviewed: 2026-11-20
-verified: 2026-11-20
+verified: 2026-12-02
 ---
 
 ## Contents
@@ -66,7 +66,13 @@ verified: 2026-11-20
 
 - Regimen choice and retreatment of persistent infection follow the general pathway — see [[helicobacter-pylori-infection]] and [[bismuth-quadruple-therapy]].
 - **Without a test of cure, persistent infection leaves the patient at risk** of peptic ulcer, gastric adenocarcinoma, and gastric MALT lymphoma. [[acg-2024-hp-treatment]]
-- Neither ACG 2024 nor ASGE 2015 gives management for H. pylori-negative, high-grade, or non-regressing gastric MALT lymphoma.
+- Neither ACG 2024 nor ASGE 2015 gives management for H. pylori-negative, high-grade, or non-regressing gastric MALT lymphoma. The international Maastricht VI/Florence 2022 consensus (non-US) fills part of this gap — Working Group 1 Statement 14 (Grade A1, 100% agreement) [[maastricht-vi-2022-h-pylori]]:
+  - Eradication = **first-line for localised low-grade** gastric MALT lymphoma; **also recommended without evidence of H. pylori infection**; may benefit even more advanced stages
+  - **t(11;18) translocation** → unlikely to respond to eradication
+  - **Close endoscopic follow-up at 3–6 months** to assess regression and survey for other premalignant lesions (gastric adenocarcinoma risk is also raised)
+  - Post-treatment testing for eradication is **mandatory**; second-line treatment if infection persists; endoscopic remission may take **a year or more**
+  - **Apparently H. pylori-negative:** eradication still achieved **30% complete response** in a meta-analysis cited by the consensus
+  - Per European Society for Medical Oncology (ESMO) guidelines as cited by the consensus: seek H. pylori thoroughly (serology, stool and breath tests if tissue is negative); in H. pylori-negative patients wait **3–6 months** after eradication to assess regression before other treatment (usually radiation for localised, chemotherapy for advanced disease)
 
 ### Post-Eradication Surveillance
 
@@ -90,3 +96,4 @@ verified: 2026-11-20
 
 1. [[acg-2024-hp-treatment|ACG Clinical Guideline: Treatment of Helicobacter pylori Infection (2024)]]
 2. [[asge-2015-gastric-premalignant|ASGE Guideline: The Role of Endoscopy in the Management of Premalignant and Malignant Conditions of the Stomach (2015)]]
+3. [[maastricht-vi-2022-h-pylori|Management of Helicobacter pylori infection: the Maastricht VI/Florence consensus report (2022)]]
