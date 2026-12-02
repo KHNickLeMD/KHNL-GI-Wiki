@@ -6,6 +6,34 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-02] update | Card pass — dedup, re-card of 4 newly verified pages, card quality review (third run)
+
+**Dedup:** 2 candidate pairs, both marked distinct (malignant GOO EUS-GE stance vs combined biliary + GOO drainage route; Paris AIH–PBC cholestatic vs hepatitic side).
+
+**Re-card of verified pages** (all `page_updated: 2026-12-02`; peginterferon and LI-RADS treatment-response remain standing skips):
+
+- `portal-vein-thrombosis` 34 → 31 active — re-sourced to the US guidelines the verified page now follows: f10001/f10007 moved to the AASLD 2021 nomenclature (Baveno remnant-lumen grading → Back Extra); f10003 (ACG duration ≥6 mo / indefinite), f10018 (AASLD: ligate without stopping anticoagulation), f10028 (ACG Doppler → CT/MRI), f10029 (ACG UFH or LMWH), f10032 (AASLD PVR-TIPS), f10036 (AASLD JAK2 → CALR → marrow) rewritten; f10025 rebuilt on the AGA 2025 extent algorithm (f10005, f10014 merged in); retired non-US stances f10004, f10008, f10015, f10030 and f10023 (merged into cirrhosis-hemostasis c17005); added f1003d (collaterals in 1–3 weeks), f1003e (ACG chronic-PVT anticoagulation settings), f10040 (ACG Rec 15 heparin), f10041 (cavernoma cholangiopathy ERCP). **f1003a Back Extra table was wrong** — it said warfarin "Avoid" in CTP C; page/AGA table says VKA needs no adjustment — rebuilt from the page. Several Back Extra lines not on the page removed
+- `acute-on-chronic-liver-failure` 27 → 28 — f40004 mortality figures replaced with the page's CANONIC 28/90-day values (old 3/10/37/76% not on page); f40013 rebuilt on 2026 Statements 45–46 (echo, balanced crystalloids, albumin only for LVP/SBP/HRS-AKI — the "don't target albumin/ATTIRE" claim is not on the page); f40009 split avoid (benzodiazepines) vs minimise (gabapentin, opioids); f40015 second cloze now "first dose immediately in the ER"; f40020 "≤3 organ failures" (not on page) replaced with the Figure 5 course; added f4002a (AASLD likely absolute LT contraindications); orphaned Back Extra lines removed (adrenal insufficiency 49%, fungal 30% mortality, viral-kinetics Statement 35, TPE trial data)
+- `familial-adenomatous-polyposis` 21 → 21 — already corrected during today's verification (fa9012, fa9017); numbers spot-checked, stamped
+- `reflux-testing` 14 → 14 — af1003 rebuilt on ACG/ASGE 2025 (LA B, C or D establishes GERD; LA A insufficient); af1007 now "not solely" diagnostic; af1008 "Hill or AFS grade"; Back Extra fixes on af1006, af1009, af100a, af100b (cost figures not on page), af100d
+
+**Card quality review** (notes before → after):
+
+- `gastroparesis` 22 → 22 — 9a0002 Back Extra misattributed the severity bands ("some investigators") → AGA 2022 CPU table added; 9a0013 now tests the decision (retained food ≠ diagnosis), PPV numbers to Back Extra; 9a0008/9a0009/9a000b Back Extra matched to page; antiemetic dose table added to 9a000d
+- `enteral-access` 25 → 25 — ea2007 anticoagulant answer now the page's "multidisciplinary discussion with the patient"; ea2023 "distal GI stricture" (not on page) removed; ea2001 and ea2016 Back Extra matched (ASGE 2025 accepts pull or direct for malignant dysphagia)
+- `drug-induced-liver-injury` 21 → 21 — R-value pattern table added to dba001; dba002 Back Extra trimmed
+- `flip-panometry` 21 → 21 — no change needed
+- `abdominal-bloating-and-distention` 19 → 18 — c4a004 merged into c4a003; c4a012 Back Extra matched to page
+- `anal-fissure` 17 → 17 — no change needed
+- `pancreatic-fluid-collection-drainage` 17 → 17 — da4011 Back Extra interpretive sentence removed
+- `hepatocellular-adenoma` 16 → 16 — no change needed
+
+**Not stamped:** `eus-guided-gallbladder-drainage` — cards match the page, but the page (unverified, 2026-11-11) lets i-EUS 2025 override AGA 2023 on ET-GBD vs EUS-GBD, contrary to the 2026-11-19 US-over-non-US rule; needs a page re-sourcing pass before its cards are reviewed. `porto-sinusoidal-vascular-disorder` and `autoimmune-pancreatitis` skipped (likely Baveno re-sourcing; AIP awaits Nick's source decision).
+
+**Build:** clean apart from the standing "cards stale" backlog.
+
+---
+
 ## [2026-12-02] lint | Quality review (release sweep) — manual run 2
 
 **Git:** pulled (already up to date).
