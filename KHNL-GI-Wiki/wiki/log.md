@@ -6,6 +6,32 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-04] update | Card pass — dedup, re-card 2 verified pages, card quality review ($6 cap)
+
+**Dedup (anki-dupes.mjs, 8 pairs):**
+
+- Merged 2: `acute-mesenteric-ischemia` [a3e004] → `portal-vein-thrombosis` [f1003e]; [a3e003] → [f10003] (keepers gained `{also:acute-mesenteric-ischemia}`)
+- Distinct 6: PVT initial heparin no-cirrhosis vs cirrhosis; PVT imaging vs variceal-bleed imaging; PVT imaging sequence vs 6-month follow-up CT; thrombolysis (no cirrhosis) vs anticoagulate PVT in cirrhosis; MVT in cirrhosis vs thrombolysis; HRM swallow protocol vs tests not for GERD diagnosis
+
+**Cards written (verified pages only):**
+
+- `abnormal-liver-chemistries` (stale; page rewritten + verified 12-04): 10 → 16 notes. Added tiered AST/ALT workup (Recs 16–18, Back Extra tier table), Rec 19 referral triggers, cholangiography despite normal ultrasound, Rec 1 repeat/confirm, Figure 1 observation intervals, celiac testing. Fixed MASLD → NAFLD (page wording), AST:ALT ">3" wording, GGT alcohol qualifier. `page_updated` + `cards_reviewed` 2026-12-04
+- `transoral-incisionless-fundoplication` (stale; page rewritten + verified 12-04): 11 → 12 notes. Added antibiotic prophylaxis note; dilation now marked optional (page), fastener-overlap risk, cTIF length hard stop re-worded to the page (no invented "<2–3 cm" cutoff), spinal osteophytes, unsupported Back Extra clauses removed. `page_updated` + `cards_reviewed` 2026-12-04
+- Skipped by standing rule: `peginterferon-alfa-2a` (label-sourced), `li-rads-treatment-response` (non-guideline source)
+
+**Card quality review:**
+
+- `focal-nodular-hyperplasia` (RE-CHECK): 10 → 10, all match the verified page, no change
+- `post-transplant-lymphoproliferative-disorder` (RE-CHECK): 6 → 7. Split [d7c006]: monomorphic → chemotherapy is now AASLD/AST 2025 on the verified page → new [d7c007]; [d7c003] "not recommended" → "not supported" (page wording)
+- `pancreas-divisum` (RE-CHECK): 2 → 2. **Fixed [c46d02]**: it credited Rome V with "empiric sphincterotomy not supported" and "no role for pain alone"; per the verified page neither 2026 document makes a recommendation, and BPA 2 is AGA 2022's → re-sourced to AGA 2022 with SHARP as Back Extra context. No other copy in the deck or wiki
+- `eus-guided-gallbladder-drainage`: 18 → 16 active. Over-the-wire indications and coaxial pigtail now live on the LAMS page → moved to `lumen-apposing-metal-stents` [1a500b], [1a500c] (retired here as "moved to"); [9b0004] Back Extra trimmed to page facts
+- `porto-sinusoidal-vascular-disorder`: 18 → 18, all fronts match the page. Back Extra fixes: [e10007] specific-sign list gained HVPG/portocaval gradient ≥10 mm Hg (page Table); [e10018] dropped "Baveno VII named CT" (not on page); [e10003] Baveno VII history re-worded to the page
+- Queue next: `autoimmune-pancreatitis` (needs Nick's call on its non-CPU source, see memory), `fmt`, `colorectal-cancer-screening`
+
+**For triage:** `eus-guided-gallbladder-drainage` (unverified) still says i-EUS 2025 (non-US consensus) "governs the general case" over AGA 2023 on transpapillary-vs-EUS route choice. That conflicts with the US-beats-non-US rule (2026-11-19). Fix it in the page's quality review, then RE-CHECK cards [9b0004]/[9b0006].
+
+---
+
 ## [2026-12-04] lint | Quality review (release sweep) — manual run ($10 cap)
 
 **Git:** pulled (already up to date).
