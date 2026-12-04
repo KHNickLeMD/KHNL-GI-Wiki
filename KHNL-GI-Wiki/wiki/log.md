@@ -6,6 +6,18 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-04] lint | Quality review (release sweep) — manual run ($10 cap)
+
+**Git:** pulled (already up to date).
+
+**Skipped (NCCN source pages, unverifiable pending Nick's EULA call):** [[gallbladder-cancer]], [[somatostatin-analogs]], [[igg4-related-cholangitis]], [[gastroenteropancreatic-neuroendocrine-tumors]], [[colorectal-cancer]], [[hereditary-diffuse-gastric-cancer]], [[li-rads]], [[gastric-adenocarcinoma]], [[cholangiocarcinoma]].
+
+**Pages:**
+
+- [[abnormal-liver-chemistries]] — finished the review of 2026-11-25 with its independent check. Gate: 0 ABSENT/OTHER/NOMATCH, SIGN lines read off the rendered pages by the verifier. Verification (fresh agent, ~150 claims across all 5 flowcharts, the Figure 5 table and the cause tables; ACG 2017 read in full, ACG 2016 and AATD 2026 at the cited passages) → **0 management, 1 minor**, confirmed in ACG 2017 and fixed: the ALT-ULN pitfall said the labs' spread was *caused by* NAFLD, hepatitis and alcohol in their reference populations; the source attributes it to differing definitions of the healthy population, with those conditions to be factored in. *Copy fixed:* card a10001 Back Extra (same wording; `page_updated:` not bumped). Not slimmed this run (review-queue counts ~3,340 body words, over the 2,500 ceiling → slim-pass candidate). `quality_reviewed` + `verified: 2026-12-04`.
+
+---
+
 ## [2026-12-04] lint | 06:00 pass — IAP 2025 acute pancreatitis ingest
 
 **Git:** pulled (already up to date); no untracked files under `raw/`.

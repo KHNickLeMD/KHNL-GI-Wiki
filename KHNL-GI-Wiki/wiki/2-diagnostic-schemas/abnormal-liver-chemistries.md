@@ -3,7 +3,9 @@ title: "Abnormal Liver Chemistries"
 category: diagnostic-schema
 tags: [liver-chemistries, liver-tests, alt, ast, alkaline-phosphatase, bilirubin, hepatocellular, cholestatic, r-value, hpb, liver, workup]
 created: 2026-05-19
-updated: 2026-11-25
+updated: 2026-12-04
+quality_reviewed: 2026-12-04
+verified: 2026-12-04
 sources: [acg-2017-liver-chemistries, acg-2016-liver-disease-pregnancy, aga-aasld-easl-2026-aatd-liver-disease]
 ---
 
@@ -60,7 +62,7 @@ sources: [acg-2017-liver-chemistries, acg-2016-liver-disease-pregnancy, aga-aasl
 - Alk Phos and bilirubin: local lab ULN can be relied on (Summary statement 7)
 
 > [!pitfall] Lab "normal" ALT is not healthy normal
-> Lab ALT ULNs vary widely (35–79 IU/l in men, 31–55 IU/l in women in one research network) because reference populations include [[nafld-masld|nonalcoholic fatty liver disease (NAFLD)]], viral hepatitis and alcohol use ([[acg-2017-liver-chemistries]]).
+> Lab ALT ULNs vary widely (35–79 IU/l in men, 31–55 IU/l in women in one research network) because labs define their healthy reference populations differently; [[nafld-masld|nonalcoholic fatty liver disease (NAFLD)]], viral hepatitis and alcohol use need to be factored into defining a normal population ([[acg-2017-liver-chemistries]]).
 
 ---
 
