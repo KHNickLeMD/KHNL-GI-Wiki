@@ -3,7 +3,7 @@ title: "Subepithelial Lesion (SEL)"
 category: diagnostic-schema
 tags: [subepithelial-lesion, gist, leiomyoma, carcinoid, net, lipoma, eus, endoscopy]
 created: 2026-05-15
-updated: 2026-09-28
+updated: 2026-12-04
 sources: [acg-2023-subepithelial-lesions, asge-2017-subepithelial-lesions, aga-2022-subepithelial-lesions]
 ---
 
@@ -113,7 +113,7 @@ Numbered from the lumen outward ([[aga-2022-subepithelial-lesions]]). Layer of o
 | Metastasis | Any/all | Hypoechoic, heterogeneous | Stomach body/fundus, central depression; **endoscopic biopsy diagnostic >90%** (breast, lung, esophagus, renal cell carcinoma [RCC], melanoma) |
 | Lymphoma | 2nd, 3rd, or 4th | Hypoechoic | — |
 
-**Pillow sign caveat:** see [[#Definition / Scope]] — 99% specific / 40% sensitive ([[acg-2023-subepithelial-lesions]]); [[asge-2017-subepithelial-lesions]] quotes 98% specific, "not very sensitive." **Duplication cyst:** anechoic, 3–5 layer wall ("duplication" of gut wall), submucosal or extrinsic — **avoid FNA when clearly anechoic** (infection risk); EUS-FNA of a mediastinal cyst can be considered if the diagnosis is unclear (solid component, hypoechoic), and [[antibiotic-prophylaxis-endoscopy|prophylactic antibiotics]] should be considered.
+**Pillow sign:** 99% specific / 40% sensitive ([[acg-2023-subepithelial-lesions]], see [[#Definition / Scope]]); [[asge-2017-subepithelial-lesions]] quotes 98% specific, "not very sensitive."
 
 ---
 
@@ -204,8 +204,7 @@ Stylet, suction, fanning, and ROSE have **unproven** incremental yield. Jumbo/pa
 
 - Required unless there is high confidence the lesion has zero malignant potential
 - No evidence-based surveillance intervals are established
-- Features suggesting lower risk: size <2 cm, homogeneous, no irregular borders, no echogenic foci, no cystic spaces
-- High-risk features warranting more aggressive management: see Red Flags below
+- Lower-risk features: size <2 cm, homogeneous, no irregular borders, no echogenic foci, no cystic spaces; high-risk features: [[#Red Flags / Alarm Features]]
 
 **What triggers surveillance vs discharge ([[aga-2022-subepithelial-lesions]]):**
 
@@ -225,11 +224,11 @@ AGA's BPA-8 statement box is written for all MP-derived SEL; the body text of th
 |---|---|---|
 | [[endoscopic-ultrasound\|EUS]] | First-line for nonlipomatous SEL | Determines layer of origin, echogenicity, size, margins; superior to CT for small lesions |
 | EUS-FNB | Preferred tissue acquisition | Higher histologic yield, fewer passes vs. FNA alone; 73–84% diagnostic accuracy |
-| EUS-FNA + ROSE | Preferred if FNB unavailable | Approaches FNB accuracy when ROSE is used |
-| Unroofing (MIAB / submucosal tunnel biopsy) | Rescue after nondiagnostic FNA/FNB | 89–100% yield; may complicate future endoscopic resection |
-| CT/MRI with contrast | Large lesions, staging, surgical planning | Inferior to EUS for small lesions; useful for GIST >2 cm or neoadjuvant decisions |
+| EUS-FNA + ROSE | Preferred if FNB unavailable | See Step 3 |
+| Unroofing (MIAB / submucosal tunnel biopsy) | Rescue after nondiagnostic FNA/FNB | See Step 3 |
+| CT/MRI with contrast | Large lesions, staging, surgical planning | See Step 4 |
 | High-frequency miniprobe EUS | Small SEL precluding standard tissue acquisition | 80–93% accuracy; limited depth and no Doppler/biopsy capability |
-| Endoscopy alone | Lipoma identification (pillow sign) | 99% specificity, 40% sensitivity for lipoma; not reliable for other SEL |
+| Endoscopy alone | Lipoma identification (pillow sign) | Not reliable for other SEL |
 
 ---
 
@@ -239,8 +238,7 @@ AGA's BPA-8 statement box is written for all MP-derived SEL; the body text of th
 
 - SEL causing **GI bleeding** or **obstructive symptoms** → resect regardless of size or confirmed diagnosis
   - Exception: very large GIST → obtain tissue first to enable neoadjuvant imatinib
-- **All nongastric GIST** → resect given malignant potential
-- **Gastric GIST >2 cm** → resect (metastatic risk increases significantly above this threshold; up to 86% for >10 cm with high mitotic rate)
+- **GIST** (all nongastric; gastric >2 cm) → resect; metastatic risk rises significantly above 2 cm, up to 86% for >10 cm with high mitotic rate. Full action table: [[gastrointestinal-stromal-tumor|GIST]]
 
 ### EUS Features Associated with Malignancy (especially GIST)
 
@@ -263,23 +261,7 @@ Presence of ≥2 of: irregular border, echogenic foci, cystic spaces → maligna
 
 ### GIST
 
-*Full disease script: [[gastrointestinal-stromal-tumor|GIST]] — KIT/PDGFRA/SDH mutational testing, risk stratification, and tyrosine kinase inhibitor (TKI) therapy.*
-
-| Size | Location | Action |
-|---|---|---|
-| ≤2 cm | Gastric | Insufficient evidence; surveillance or resection both acceptable. If high-risk EUS features → resect. If endoscopic resection chosen, any endoscopic method is acceptable. If surveilled: EUS, **interval not established and practice varies by region — annual surveillance is what is commonly done, not what is proven** ([[aga-2022-subepithelial-lesions]]) |
-| **2–4 cm** | Gastric, **no high-risk EUS features** | Advanced endoscopic resection is an option. Three conditions before choosing it: **multidisciplinary decision**, **confirmed low mitotic index (or Ki-67)**, and **no metastatic disease on cross-sectional imaging**. Unfavorable location or expertise unavailable → **surgery is the modality of choice** |
-| >2 cm | Gastric | Resect (endoscopic or surgical) |
-| Any size | Gastric, **symptomatic** or with **high-risk EUS features** (irregular border, cystic spaces, ulceration, echogenic foci) | **Surgical evaluation** |
-| Any size | Nongastric (esophageal, small bowel, colorectal) | Resect |
-| Large (especially >5 cm) | Any | Consider neoadjuvant imatinib after tissue confirmation before surgical resection |
-
-**Malignant potential by size × mitotic rate × site — one home: [[gastrointestinal-stromal-tumor]].** That page carries the current National Comprehensive Cancer Network (NCCN) version of the Armed Forces Institute of Pathology (AFIP)/Miettinen table with its College of American Pathologists (CAP) risk strata, and records where the older [[asge-2017-subepithelial-lesions|ASGE 2017]] bands differ. Not reproduced here — the stratum drives adjuvant TKI therapy, which is a disease-script decision.
-
-What the SEL workup needs from it:
-
-- **Site changes the stratum at identical size and mitotic rate.** Small-intestine GISTs are **more aggressive — 40–50% malignant vs 20–25% gastric**; non-gastric/non-small-bowel GISTs are treated like small-intestine lesions ([[asge-2017-subepithelial-lesions]]). This is why *all* nongastric GISTs are resected regardless of size (table above).
-- **EUS-FNA cannot assess mitotic rate** — final risk is set by surgical pathology.
+*Size/location/EUS-feature action table (≤2 cm, 2–4 cm, >2 cm, symptomatic, nongastric, neoadjuvant imatinib), risk strata and site effect: see [[gastrointestinal-stromal-tumor|GIST]].*
 
 ### Esophageal / GEJ MP-Layer SEL (GIST or Leiomyoma)
 
@@ -331,20 +313,18 @@ What the SEL workup needs from it:
 
 ### Granular Cell Tumor
 
-- Nerve-sheath (Schwann cell) tumor, mostly esophageal; **S-100+**; hypoechoic/homogeneous from mucosa/submucosa.
-- Generally benign; malignant transformation rare (>4 cm); only consensus malignancy criterion is metastasis.
+- Generally benign; malignant transformation rare (>4 cm); only consensus malignancy criterion is metastasis (features: [[#Entity-Specific EUS / IHC Features (ASGE 2017)]]).
 - Subcentimeter lesions safe to surveil (endoscopy and/or EUS); endoscopic resection (snare/[[endoscopic-mucosal-resection|EMR]]/[[endoscopic-submucosal-dissection|ESD]]) may obviate surveillance — EMR and ESD have been used safely **up to 2.6 cm** ([[aga-2022-subepithelial-lesions]]).
 
 ### Duplication Cyst
 
-- Congenital, GI-epithelium-lined; anechoic, 3–5 layer wall, submucosal or extrinsic.
-- **Avoid FNA when clearly anechoic** (infection risk); mediastinal cyst FNA only if the diagnosis is unclear, with prophylactic antibiotics considered.
+- Congenital, GI-epithelium-lined; anechoic, 3–5 layer wall ("duplication" of gut wall), submucosal or extrinsic.
+- **Avoid FNA when clearly anechoic** (infection risk); EUS-FNA of a mediastinal cyst can be considered if the diagnosis is unclear (solid component, hypoechoic), with [[antibiotic-prophylaxis-endoscopy|prophylactic antibiotics]] considered.
 - No surveillance data; esophageal duplication cysts rarely resected unless symptomatic; small-bowel duplication cyst management is controversial (possible increased risk of malignant transformation).
 
 ### Lipoma
 
-- No malignant potential
-- No resection or surveillance required
+- No malignant potential; no resection or surveillance required (diagnosis: [[#Definition / Scope]])
 - Symptomatic lipomas (bleeding, obstruction) may warrant endoscopic or surgical removal
 
 ### Endoscopic Resection / Ligation Techniques (MP-layer and small SEL)

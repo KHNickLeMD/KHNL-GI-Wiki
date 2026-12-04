@@ -31,6 +31,10 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 - **For Nick:** the PDF's copyright line reads "All rights are reserved, including those for text and data mining, AI training, and similar technologies" (Elsevier's standard reservation; it also appears on already-ingested Elsevier-published AGA/ASGE guidelines). This is not a licence agreement like NCCN's EULA, so the ingest went ahead. Your call if you want such files handled differently.
 - `ingest: partial` removed.
 
+**Stalest-page review (1 of 2–3, budget):** [[subepithelial-lesion]] (oldest `updated:`, 2026-09-28; unverified). Body 4,119 → ~3,700 words: GIST size/location/risk action table replaced by a pointer to [[gastrointestinal-stromal-tumor]] (owner page already has it); repeated pillow-sign figures, duplication-cyst FNA wording, granular-cell S-100 line and EUS-FNA mitotic-rate line kept once each; Key Tests rows point to the algorithm steps. No numbers, grades or citations changed; no headings renamed. Still over the ceiling — the rest is decision-critical with no other home. Owner-page gaps noted for a later pass: [[gastroenteropancreatic-neuroendocrine-tumors]] lacks the AGA 2022 gastric/rectal/duodenal NET size cut-points and nodal-risk figures; ESD / full-thickness resection pages lack the SEL technique-table performance figures. SEL siblings (granular cell tumor, lipoma, duplication cyst, leiomyoma) queued as *Coverage Gaps* row 10. Remaining stalest pages (gastric-adenocarcinoma, GEP-NET) left for the next pass.
+
+**Stub expansion:** nothing qualified (0 stubs in the wiki). **Coverage gaps / slim long pages:** not run (budget spent on the ingest).
+
 **Backlog status:** raw/ fully ingested — backlog mode off. What is left is not backlog: NCCN ×3 (EULA skip, awaiting Nick), IANS 2024 anal cancer screening (no text layer; needs an OCR'd or text copy), 7 co-published USMSTF twins, and the gated lectures (need Nick's names).
 
 ---
