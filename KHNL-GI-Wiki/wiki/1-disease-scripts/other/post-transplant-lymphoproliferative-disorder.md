@@ -5,6 +5,7 @@ tags: [ptld, lymphoma, ebv, transplant, liver-transplant, de-novo-malignancy, im
 created: 2026-05-19
 updated: 2026-11-11
 quality_reviewed: 2026-11-11
+verified: 2026-12-04
 sources: [aasld-2012-liver-transplant-long-term, aasld-ast-2025-liver-transplant-non-graft-complications]
 ---
 
@@ -47,7 +48,7 @@ Post-transplant lymphoproliferative disorder (PTLD): spectrum of lymphoid prolif
 
 ## Differential Diagnosis
 
-*The presenting syndrome (fever, lymphadenopathy, cytopenias) overlaps with infection and rejection — tissue histopathology is what distinguishes PTLD ([[aasld-2012-liver-transplant-long-term]] Rec 59).*
+*Consider PTLD with unexplained fever, lymphadenopathy or cytopenias; diagnosis requires tissue histopathology ([[aasld-2012-liver-transplant-long-term]] Recs 58–59).*
 
 - Other **de novo post-transplant malignancy**, including lymphoma — overall post-LT cancer risk is **2.45-fold** that of the general population, with the largest relative risk for non-Hodgkin lymphoma and the greatest absolute risk increase for non-melanoma skin cancer ([[aasld-ast-2025-liver-transplant-non-graft-complications]]); full post-LT surveillance schedule on [[liver-transplantation]].
 - **Opportunistic infection** driving fever or cytopenias — CMV disease, EBV infection, fungal infection.
@@ -60,7 +61,7 @@ Post-transplant lymphoproliferative disorder (PTLD): spectrum of lymphoid prolif
 - **EBV nucleic acid testing (viral load)** — a diagnostic adjunct in a symptomatic patient; **not diagnostic** of EBV-associated PTLD and **not a surveillance test**.
 
 > [!pitfall] EBV viral load neither screens for nor diagnoses PTLD
-> Screening for PTLD with **serial EBV polymerase chain reaction (PCR) is not supported** in adult LT recipients ([[aasld-ast-2025-liver-transplant-non-graft-complications]], Statement 52, *weak, level 3*) — a markedly elevated viral load does identify patients at increased risk, but the role of EBV screening for PTLD is not well established. Many centers still monitor.
+> Screening for PTLD with **serial EBV polymerase chain reaction (PCR) is not supported** in adult LT recipients ([[aasld-ast-2025-liver-transplant-non-graft-complications]], Statement 52, *weak, level 3*) — a markedly elevated viral load does identify patients at increased risk, but the role of EBV screening for PTLD is not well established.
 
 ## Therapeutics
 
@@ -68,7 +69,7 @@ Post-transplant lymphoproliferative disorder (PTLD): spectrum of lymphoid prolif
 |---|---|---|
 | PTLD confirmed on histopathology — all subtypes | **Reduce immunosuppression** (initial treatment) | [[aasld-2012-liver-transplant-long-term]] |
 | No clinical response within **2–4 weeks** of reduction | Add **anti-CD20 monoclonal antibody (rituximab)**, surgical therapy, radiation therapy, and/or cytotoxic chemotherapy | [[aasld-2012-liver-transplant-long-term]] |
-| **Monomorphic** PTLD | Chemotherapy, as for other lymphomas | [[aasld-2012-liver-transplant-long-term]] |
+| **Monomorphic** PTLD | Chemotherapy, as for other lymphomas | [[aasld-ast-2025-liver-transplant-non-graft-complications]] |
 
 - Neither guideline specifies which immunosuppressant to reduce, or by how much.
 - **Antiviral therapy** — addition has **not** been proven to affect outcomes ([[aasld-2012-liver-transplant-long-term]]).
