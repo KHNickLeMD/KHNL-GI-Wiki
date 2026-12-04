@@ -6,6 +6,35 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-04] lint | 06:00 pass — IAP 2025 acute pancreatitis ingest
+
+**Git:** pulled (already up to date); no untracked files under `raw/`.
+
+**Partial ingests:** none.
+
+**Daily fetch:** nothing qualified. The `needed-sources.md` rows without 🔒 or 🌐 are figures, supplements or Nick's NCCN files already in `raw/`, not papers to download. Nothing downloaded.
+
+**Backlog audit:** non-lecture `raw/` files named in no source page `raw:` line: 7 co-published USMSTF twins (not backlog), NCCN ×3 (EULA skip), IANS 2024 (no text layer), and 1 non-US guideline (IAP 2025 acute pancreatitis, Nick's drop).
+
+**Pick:** `raw/GI Guidelines/Other/IAP 2025 Revised Guidelines Acute Pancreatitis.pdf` (45 pp., Pancreatology 25:770–814; no Creative Commons line in the text → no figure capture).
+
+**Ingested:** [[iap-2025-acute-pancreatitis]] — new source page; `index.md` row added (Sources).
+
+- *Extract* (fresh agent; Table 1 read on rendered pp. 3–7, signs on rendered text pages): all 96 questions (Q 1–96) — 63 graded recommendations and 33 Good Practice Statements, each with its Q number, grade as printed and PDF page; per-part grades kept for multi-part items; Table 1 rebuilt as 18 per-domain tables (I–XVIII); no figures in the document. Internal inconsistencies listed on the page: intra-abdominal hypertension threshold (Table 1 >12 vs text ≥12 mm Hg), 18 vs 19 domains, Q 37 "3–4 weeks" vs "around 4 weeks", Q 42 "should" vs "may" (added after verification). 14 differences from ACG 2024 / AGA 2018 recorded with the US side governing (fluid type and rate, goal-directed therapy, antibiotic prophylaxis strength, FNA, early ERCP, feeding timing and route, cholecystectomy timing, rectal NSAIDs in average-risk ERCP, idiopathic AP work-up, CT timing, severity prediction).
+- *Gate:* 5 ABSENT (the 14.9% / 11.3% / 3.6% / 0.6–6.6 / p = 0.18 stent-trial numbers; present on PDF p. 25, the text layer prints the decimal point as `$`); 1 ABSENT on the ACG Rec 6 grade (Strong; Moderate — matches the verified ACG page row); 1 OTHER (0.5 mL/kg/h urine output, correctly credited to IAP Q 12); 11 NOMATCH (summary and contradiction lines, checked by the verifier); 23 SIGN lines read on rendered pages by the extractor and the verifier.
+- *Verify* (fresh agent; ~230 claims, Table 1 on rendered pp. 4–7, signs on rendered pp. 12, 20, 30; US-side claims spot-checked in the ACG 2024 and AGA 2018 PDFs): **0 management, 3 minor**, confirmed and fixed — Q 42 Table 1 says LAMS "should be preferred" (page said "may"; text/table difference now noted); multi-part grade list missed Q 3 and Q 36; the 90% durable response after disconnected-duct surgery was wrongly called "a case series". `verified: 2026-12-04`.
+- *Propagated* (from the verified page only; non-US → gaps only) to [[acute-pancreatitis]]: intra-abdominal hypertension / abdominal compartment syndrome thresholds and IAH management (Q 45–47) as a sub-bullet under fluid resuscitation; new `### 9. Hypertriglyceridemia-Associated AP` table (Q 64–67: insulin, short-term LMWH, plasmapheresis, 48-h fast, no IV fat emulsion if TG ≥400 mg/dL, TG <500 mg/dL after discharge). `## Contents` also gained the missing `8. Alcohol Intervention` entry. Source added to `sources:` / `## Sources`; `index.md` row → 17 sources.
+  - **Not propagated:** everything ACG 2024, AGA 2018, AGA 2020 necrosis CPU, SAGES 2026 WON or ASGE 2023 PEP already covers (fluids, antibiotics, nutrition, ERCP, necrosis step-up, cholecystectomy, PEP prophylaxis); the differences stay on the source page.
+- *Gate (topic page):* 0 ABSENT / OTHER / NOMATCH on the changed lines; 4 SIGN lines (>12, >20, <60 mm Hg; <3 days; ≥400 and <500 mg/dL).
+- *Changed-line verify* (fresh agent; ~22 claims, signs and grades read on rendered Table 1 p. 6, US PDFs searched to confirm neither gives IAH thresholds or HTG treatment): 22 supported, no findings. The page has no `verified:` stamp, so none was set.
+- *Cards:* none. [[acute-pancreatitis]] has no `verified:` line, so no new cards may be written; its card file is now stale and will requeue once the page is verified.
+- **For Nick:** the PDF's copyright line reads "All rights are reserved, including those for text and data mining, AI training, and similar technologies" (Elsevier's standard reservation; it also appears on already-ingested Elsevier-published AGA/ASGE guidelines). This is not a licence agreement like NCCN's EULA, so the ingest went ahead. Your call if you want such files handled differently.
+- `ingest: partial` removed.
+
+**Backlog status:** raw/ fully ingested — backlog mode off. What is left is not backlog: NCCN ×3 (EULA skip, awaiting Nick), IANS 2024 anal cancer screening (no text layer; needs an OCR'd or text copy), 7 co-published USMSTF twins, and the gated lectures (need Nick's names).
+
+---
+
 ## [2026-12-03] update | Cron resumed at a slow start
 
 The 2026-12-02 pause (weekly usage at 90%) has been lifted after the weekly reset. `lint-cron.sh` now has a `SLOW=1` switch. Only the 06:00 and 18:00 full passes run, with lint $10, review $10 and cards $6, about $52/day nominal. The 00:00 and 12:00 cards-mode runs are skipped. Before the pause the sizes were lint $15, review $20 and cards $10, about $150/day. Raise the budgets in steps once weekly usage looks safe. Backup: `lint-cron.sh.bak-2026-12-03`.

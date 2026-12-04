@@ -3,8 +3,8 @@ title: "Acute Pancreatitis"
 category: disease-script
 tags: [pancreatitis, acute-pancreatitis, hpb, gallstone-pancreatitis, necrotizing-pancreatitis, ercp, bisap, fluid-resuscitation, nutrition]
 created: 2026-05-07
-updated: 2026-11-28
-sources: [ueg-epc-2026-acute-pancreatitis-pain, acg-2024-acute-pancreatitis, asge-2016-pancreatic-fluid-collections, asge-2015-benign-pancreatic-disease, demadaria-2022-waterfall, aga-2024-pregnancy-gi-liver, aga-2022-recurrent-pancreatitis-endoscopy, asge-2023-post-ercp-pancreatitis, aga-2020-cpu-pancreatic-necrosis, aga-2018-initial-management-acute-pancreatitis, bsg-2017-common-bile-duct-stones, idsa-2016-candidiasis, banks-2013-revised-atlanta-classification, wu-2008-bisap-score, sages-2026-walled-off-pancreatic-necrosis, aspen-sccm-2016-critical-care-nutrition]
+updated: 2026-12-04
+sources: [ueg-epc-2026-acute-pancreatitis-pain, acg-2024-acute-pancreatitis, asge-2016-pancreatic-fluid-collections, asge-2015-benign-pancreatic-disease, demadaria-2022-waterfall, aga-2024-pregnancy-gi-liver, aga-2022-recurrent-pancreatitis-endoscopy, asge-2023-post-ercp-pancreatitis, aga-2020-cpu-pancreatic-necrosis, aga-2018-initial-management-acute-pancreatitis, bsg-2017-common-bile-duct-stones, idsa-2016-candidiasis, banks-2013-revised-atlanta-classification, wu-2008-bisap-score, sages-2026-walled-off-pancreatic-necrosis, aspen-sccm-2016-critical-care-nutrition, iap-2025-acute-pancreatitis]
 ---
 
 # Acute Pancreatitis
@@ -25,6 +25,8 @@ sources: [ueg-epc-2026-acute-pancreatitis-pain, acg-2024-acute-pancreatitis, asg
   - [[#5. ERCP]]
   - [[#6. Necrotizing Pancreatitis (Step-Up Approach)]]
   - [[#7. Gallstone Pancreatitis — Definitive Management]]
+  - [[#8. Alcohol Intervention]]
+  - [[#9. Hypertriglyceridemia-Associated AP]]
 - [[#See Also]]
 - [[#Sources]]
 
@@ -191,6 +193,7 @@ sources: [ueg-epc-2026-acute-pancreatitis-pain, acg-2024-acute-pancreatitis, asg
 
 - **Monitor** heart rate, blood pressure, urine output, and above all a **falling HCT and falling BUN**; ACG 2024 gives no target number or timing for either. **Reassess within 6 hours and again over 24–48 hours**, aiming to bring the BUN down (Key concept 12). Hydration matters most in the **first 24 hours** (Key concept 11).
 - **Caution with cardiac or renal comorbidity** (Key concept 10) — over-resuscitation causes abdominal compartment syndrome and pulmonary edema.
+  - **Thresholds** (no US guideline defines them; International Association of Pancreatology [IAP] 2025 Q 45–47, [[iap-2025-acute-pancreatitis]]): intra-abdominal hypertension (IAH) = sustained or repeated intra-abdominal pressure **>12 mm Hg**; abdominal compartment syndrome = sustained pressure **>20 mm Hg** (with or without abdominal perfusion pressure <60 mm Hg) **plus new or worsening organ dysfunction**. Measure intra-abdominal pressure in **severe** AP and recheck periodically if >12 mm Hg (Good Practice Statements). IAH → drain ascites/collections percutaneously, relieve pain, decompress with nasogastric or rectal tubes, avoid a positive cumulative fluid balance (Conditional; low quality).
 
 > [!pearl] "Do not miss the goal", not goal-directed therapy
 > The target is negative: **do not let the BUN or HCT rise in the first 24–48 h, and do not let SIRS or renal insufficiency appear.** Once either has happened the window is gone, and mild disease can progress ([[acg-2024-acute-pancreatitis]]).
@@ -391,6 +394,19 @@ flowchart TD
 - **[[ercp|ERCP]]** for urgent indications — cholangitis or acute biliary pancreatitis with a retained CBD stone; ideally 2nd trimester, with fetal-radiation minimization (see [[ercp]]). BPA 8.
 - **Laparoscopic cholecystectomy is safe in any trimester (ideally 2nd)** and preferred over conservative management; in biliary pancreatitis in pregnancy, **skipping index cholecystectomy carried a 30-day readmission rate of 33.7% vs 5.3%** (P < .01), with no significant difference in premature delivery or abortion (BPA 9; see [[acute-cholecystitis]]).
 
+### 9. Hypertriglyceridemia-Associated AP
+
+US guidelines cover TG only as a cause (above), not its treatment; these are IAP 2025 recommendations ([[iap-2025-acute-pancreatitis]] Q 64–67):
+
+| Step | IAP 2025 | Strength; quality |
+|---|---|---|
+| Lower TG | **Insulin** first-line in diabetics; may be considered in non-diabetics (Q 64) | Strong; moderate |
+| Add-on | Short-term (**<3 days**) low molecular weight heparin may be considered (Q 64) | Conditional; moderate |
+| Persistent organ failure + high TG | **Plasmapheresis** may be considered, particularly with acute renal failure (Q 65) | Conditional; low |
+| Feeding | **Fast for the first 48 h**, then oral low-fat soft diet; not tolerated → nasogastric or nasojejunal enteral nutrition (Q 66) | Strong; low |
+| Parenteral nutrition | **No intravenous fat emulsion if TG ≥400 mg/dL** (Q 66) | Strong; low |
+| After discharge | Keep TG **<500 mg/dL** to prevent relapse (Q 67) | Conditional; low |
+
 ---
 
 ## See Also
@@ -417,3 +433,4 @@ flowchart TD
 14. [[sages-2026-walled-off-pancreatic-necrosis|SAGES Clinical Practice Guidelines for the Management of Symptomatic Walled-Off Pancreatic Necrosis (2026)]]
 15. [[aspen-sccm-2016-critical-care-nutrition|Guidelines for the Provision and Assessment of Nutrition Support Therapy in the Adult Critically Ill Patient: SCCM and ASPEN (2016)]]
 16. [[ueg-epc-2026-acute-pancreatitis-pain|European Interdisciplinary Guidelines on Pain Management in Acute Pancreatitis: UEG, EPC, EDS, ESDO, EAGEN, ESPGHAN, ESGAR, and ESPCG Evidence-Based Recommendations (2026)]]
+17. [[iap-2025-acute-pancreatitis|International Association of Pancreatology Revised Guidelines on Acute Pancreatitis 2025]]
