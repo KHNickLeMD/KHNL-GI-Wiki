@@ -6,6 +6,10 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-03] update | Cron resumed at a slow start
+
+The 2026-12-02 pause (weekly usage at 90%) has been lifted after the weekly reset. `lint-cron.sh` now has a `SLOW=1` switch. Only the 06:00 and 18:00 full passes run, with lint $10, review $10 and cards $6, about $52/day nominal. The 00:00 and 12:00 cards-mode runs are skipped. Before the pause the sizes were lint $15, review $20 and cards $10, about $150/day. Raise the budgets in steps once weekly usage looks safe. Backup: `lint-cron.sh.bak-2026-12-03`.
+
 ## [2026-12-02] update | Card pass — dedup, re-card of 4 newly verified pages, card quality review (third run)
 
 **Dedup:** 2 candidate pairs, both marked distinct (malignant GOO EUS-GE stance vs combined biliary + GOO drainage route; Paris AIH–PBC cholestatic vs hepatitic side).

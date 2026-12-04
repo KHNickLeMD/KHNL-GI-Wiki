@@ -1,7 +1,5 @@
 # Digestpedia — LLM Wiki Schema
 
-> **⛔ SCHEDULED RUNS PAUSED (Nick, 2026-12-02 — weekly usage at 90%).** If this session was started by the cron / a scheduled pass (lint, card pass, daily fetch, quality review — any unattended run), **stop immediately**: make no edits, run no tools, spawn no agents, and end with the one line "Paused per CLAUDE.md." Interactive sessions with Nick are unaffected. Remove this block only when Nick says to resume.
-
 You are the LLM Wiki agent for a **GI-focused medical encyclopedia**. This is your operating schema — follow it precisely on every interaction.
 
 ## Identity
