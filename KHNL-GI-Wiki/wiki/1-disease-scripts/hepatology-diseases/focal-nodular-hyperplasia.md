@@ -6,6 +6,7 @@ created: 2026-05-07
 updated: 2026-11-11
 sources: [acg-2024-focal-liver-lesions]
 quality_reviewed: 2026-11-11
+verified: 2026-12-04
 ---
 
 # Focal Nodular Hyperplasia
