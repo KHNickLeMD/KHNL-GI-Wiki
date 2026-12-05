@@ -54,7 +54,7 @@ The label carries a **boxed warning with three parts**: severe acute exacerbatio
 | **10 to <30** | **0.15 mg once daily** *or* 0.5 mg every 72 h | **0.3 mg once daily** *or* 1 mg every 72 h |
 | **<10**, or **hemodialysis / CAPD** | **0.05 mg once daily** *or* 0.5 mg every 7 days | **0.1 mg once daily** *or* 1 mg every 7 days |
 
-- **For any dose below 0.5 mg, the oral solution is required** (0.05 mg/mL; 10 mL = 0.5 mg, 20 mL = 1 mg).
+- **For any dose below 0.5 mg, the oral solution is recommended** (0.05 mg/mL; 10 mL = 0.5 mg, 20 mL = 1 mg).
 - **On a hemodialysis day, give entecavir after the session.**
 - **Pediatric renal impairment:** data are insufficient for a specific recommendation; the label advises considering a dose reduction or interval increase **similar to the adult adjustments**.
 

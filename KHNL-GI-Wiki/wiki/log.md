@@ -6,6 +6,38 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-05] lint | Manual lint pass ($10 cap)
+
+**Git:** pulled (already up to date); no untracked files under `raw/`.
+
+**Partial ingests:** none.
+
+**Ingest:** nothing qualified. Non-lecture `raw/` files named in no source page `raw:` line: ASGE 2025 Bowel Preparation Quality and 6 other co-published USMSTF twins (covered by their twin pages), 2 Aloysius DDW PNGs (already [[aloysius-2026-ercp-timing-septic-shock-cholangitis]]), NCCN ×3 (EULA skip), IANS 2024 (no text layer). Lectures gated, untouched.
+
+**Stalest-page review** (oldest `updated:` first). Skipped [[gastroenteropancreatic-neuroendocrine-tumors]] (2026-10-13) and [[somatostatin-analogs]] (2026-10-22): both rest on NCCN source pages that cannot be re-read pending Nick's EULA call. They will stay at the head of the queue until he decides.
+
+- [[lean-nafld]] (2026-10-30; unverified). Body ~3,400 → ~2,200 words. The epidemiology, the cohort-by-cohort natural history (now one pearl), the non-US society screening positions, the gene-effect and mechanism detail, the PIVENS narrative and a duplicate cut-point table were cut; all of it stays on [[aga-2022-lean-nafld]]. The test-performance list is now a table. The flowchart was converted to role classes with the 4-line caption. **Fixed** (AGA 2022 Figure 1 read on the rendered PDF p. 7): **management error**, "Low risk" after hepatology assessment was drawn into the vitamin E/pioglitazone box with 6–12-month reassessment; the source sends it to weight loss 3%–5% + exercise with reassessment in 1–2 years. Also restored the source's dashed FIB-4 1.3–2.66 → hepatology arrow. Vitamin E caution now reads "hemorrhagic shock" as printed (PDF p. 8); "AASLD and most guidelines" HCC line cut (source: "AASLD Guidelines, along with most experts"); unsourced ">99% overlap → applies to lean MASLD" line removed (it belongs to [[aasld-2023-masld-nomenclature]], not cited here). BPA 7 (incl. tamoxifen) and the BPA 11 second-test rule added; the 7-fold detection gain is now scoped to type 2 diabetes; BPA 13/14 "may be considered" restored. No headings renamed. Gate: 5 ABSENT (FIB-4 2.66 and VCTE 8.6 kPa exist only inside the Figure 1 image; confirmed there), 1 NOMATCH (AGA 2021 BMI cut-points, confirmed on p. 3), 16 SIGN lines read off the rendered pages by the reviewer. *Copy fixed:* [[aga-2022-lean-nafld]] vitamin E line ("hemorrhagic stroke" → "hemorrhagic shock (as printed)"). Card file `lean-nafld`: no note carries the wrong branch or wording.
+- [[hbv-nucleoside-analogs]] (2026-10-31; unverified). Body ~3,400 → ~2,000 words. Treatment targets, functional cure, stop criteria, suboptimal-response first steps and MTCT timing were already on [[chronic-hepatitis-b]], so they are now one-line links. The choice section became one avoid-rules table. Adverse effects are shared bullets plus sibling `###` per drug, and each dose section runs dose/food → renal → hepatic. Telbivudine and emtricitabine trial detail was cut. Headings renamed to "Avoid Rules" and "Non-Preferred Agents"; the only inbound anchor (`#Suboptimal Virologic Response — Switch and Add-On`) is unchanged. All entecavir, TDF and TAF doses and renal tables were checked on the rendered labels: correct. **Fixed:**
+  - "TAF used instead of TDF / ETV preferred if TAF unavailable" removed: AASLD/IDSA 2025 (PDF p. 5) gives avoid rules only.
+  - Unsourced items removed: lamivudine "cross-resistance" as the reason to avoid ETV; "lamivudine, adefovir no longer first-line (AASLD/AST Rec 58)"; NAs have "no activity against HDV"; immune-tolerant resistance claim.
+  - "Entecavir or tenofovir if HBsAg-positive" was credited to AASLD 2020 AIH, but G22 names no agent. Removed, and `aasld-2020-autoimmune-hepatitis` dropped from `sources:`.
+  - ALF from reactivation: "start immediately" → ACG 2023 Rec 8 wording.
+  - Boxed warnings: TDF/TAF boxes cover only the post-stop flare, not ETV's three parts.
+  - ETV oral solution for doses <0.5 mg is "recommended", not "required" (label p. 5 footnote a).
+  - Lactic acidosis is "may be at higher risk"; TDF phosphorus monitoring is scoped to at-risk patients.
+  - Main thread: the Rec 5 "do not stop until HBsAg loss" line gained its population (HBeAg-negative, no cirrhosis, sustained undetectable HBV DNA on NA; source page PICO 5).
+  - Off-label flags added: TAF for HBsAg-positive grafts (AASLD/AST 2025 Rec 61, "off-label use" p. 474); TAF in decompensated cirrhosis is outside the label.
+  - Gate: 0 ABSENT/OTHER, 1 NOMATCH (Rec 5 line, checked against the verified source page row), 20 SIGN lines read off the rendered label pages by the reviewer.
+  - *Copies fixed:* [[baraclude-2019-entecavir-label]] ("oral solution is required" → "recommended", checked in the label text); [[autoimmune-hepatitis]] HBV screening line ("entecavir or tenofovir required if HBsAg positive", uncited and in neither AIH source page) → AASLD 2020 G22 wording; card `hbv-nucleoside-analogs` [bd1002] (cross-resistance cloze and Back Extra) and [bd1003] ("TAF instead of TDF" → avoid TDF; unsourced entecavir-alternative Back Extra removed); card `acute-liver-failure` [a1f014] ("started immediately" → page wording). Card files edited in place, `page_updated:` not bumped.
+
+**Hygiene:** 0 broken wiki links, 0 unescaped table pipes, 0 stubs, no `.DS_Store`.
+
+**Not run (budget):** coverage gaps (queue top: per-oral cholecystoscopy, plasma cell–rich rejection), slim long pages. Stub expansion: nothing qualified (0 stubs).
+
+**For triage:** [[autoimmune-hepatitis]] (unverified) opens with "where EASL 2025 and AASLD 2020 differ, this page follows the newer EASL doc". That conflicts with the US-beats-non-US rule (2026-11-19), and its cards cite EASL 2025 for stances that reverse AASLD 2020 (e.g. budesonide [a11038]). Re-source it in the page's quality review, then RE-CHECK the card file. Next stalest after the NCCN pair: [[autoimmune-pancreatitis]], [[colorectal-cancer]] (NCCN), [[cirrhosis]].
+
+---
+
 ## [2026-12-04] update | Card pass — dedup, re-card 2 verified pages, card quality review ($6 cap)
 
 **Dedup (anki-dupes.mjs, 8 pairs):**

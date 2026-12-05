@@ -249,7 +249,7 @@ Both definitions additionally require **no previously recognized liver disease**
 ### Pretreatment Evaluation
 
 - **TPMT genotype or phenotype** — screen before AZA initiation; poor metabolizers at risk for severe myelosuppression [[aasld-2020-autoimmune-hepatitis]]
-- **HBsAg and anti-HBc total** — prophylactic antiviral (entecavir or tenofovir) required if HBsAg positive before initiating immunosuppression; the reactivation risk tiers, agent choice, and prophylaxis duration are on [[chronic-hepatitis-b|chronic hepatitis B → HBV Reactivation on Immunosuppression]]
+- **HBsAg and anti-HBc total** — prior HBV infection + high-dose glucocorticoids or other immune modulators (especially B cell–depleting agents) → moderate reactivation risk; consider preemptive antiviral therapy (AASLD 2020 G22, [[aasld-2020-autoimmune-hepatitis]]); the reactivation risk tiers, agent choice, and prophylaxis duration are on [[chronic-hepatitis-b|chronic hepatitis B → HBV Reactivation on Immunosuppression]]
 - **Dual-energy X-ray absorptiometry (DEXA) scan** — **recommended in all adults at treatment initiation** (EASL *LoE 3, strong*) and during follow-up; repeat q2–3 years on glucocorticoids [[easl-2025-autoimmune-hepatitis]] [[aasld-2020-autoimmune-hepatitis]]
 - **Baseline intraocular pressure + periodic ophthalmic review** on corticosteroids — two-thirds of children on long-term oral steroids had (mostly asymptomatic) raised pressure, reversible with treatment and taper [[easl-2025-autoimmune-hepatitis]]
 - **Vaccinations** (HAV, HBV, influenza, pneumococcal, tetanus-diphtheria-acellular pertussis (Tdap), coronavirus disease 2019 (COVID-19)) — before immunosuppression initiation

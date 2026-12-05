@@ -3,26 +3,26 @@ title: "HBV Nucleos(t)ide Analogs (Entecavir, TDF, TAF)"
 category: med
 tags: [hepatitis-b, hbv, antiviral, nucleoside-analogues, entecavir, tenofovir, tdf, taf, hepatology, pregnancy, hbv-reactivation, resistance]
 created: 2026-10-03
-updated: 2026-10-31
-sources: [aasld-idsa-2025-chb-treatment, baraclude-2019-entecavir-label, viread-2018-tenofovir-df-label, vemlidy-2024-tenofovir-alafenamide-label, aga-2024-pregnancy-gi-liver, acg-2016-liver-disease-pregnancy, aga-2025-hbv-reactivation, aasld-ast-2025-liver-transplant-graft-complications, acg-2023-alf, aasld-2020-autoimmune-hepatitis]
+updated: 2026-12-05
+sources: [aasld-idsa-2025-chb-treatment, baraclude-2019-entecavir-label, viread-2018-tenofovir-df-label, vemlidy-2024-tenofovir-alafenamide-label, aga-2024-pregnancy-gi-liver, acg-2016-liver-disease-pregnancy, aga-2025-hbv-reactivation, aasld-ast-2025-liver-transplant-graft-complications, acg-2023-alf]
 ---
 
 ## Contents
 - [[#The Class]]
 - [[#Choosing an Agent]]
-  - [[#Preferred Agents — Avoid Rules]]
-  - [[#Renal Function and Dialysis]]
-  - [[#Non-Preferred and Legacy Agents]]
+  - [[#Avoid Rules]]
+  - [[#Non-Preferred Agents]]
 - [[#Dosing and Administration]]
   - [[#Entecavir — Dose]]
   - [[#Tenofovir Disoproxil Fumarate (TDF) — Dose]]
   - [[#Tenofovir Alafenamide (TAF) — Dose]]
-- [[#Treatment Targets]]
 - [[#Suboptimal Virologic Response — Switch and Add-On]]
 - [[#Where These Drugs Are Used]]
 - [[#Pregnancy and Breastfeeding]]
-- [[#Stopping Therapy]]
 - [[#Adverse Effects and Safety]]
+  - [[#Entecavir]]
+  - [[#Tenofovir Disoproxil Fumarate (TDF)]]
+  - [[#Tenofovir Alafenamide (TAF)]]
 - [[#Monitoring on Therapy]]
 - [[#See Also]]
 - [[#Sources]]
@@ -31,67 +31,53 @@ sources: [aasld-idsa-2025-chb-treatment, baraclude-2019-entecavir-label, viread-
 
 ## The Class
 
-- Two drug classes are approved for [[chronic-hepatitis-b|chronic hepatitis B (CHB)]]: pegylated interferon (peg-IFN) and **nucleos(t)ide analogues (NAs)**. ([[aasld-idsa-2025-chb-treatment]])
-- **Three preferred NAs:** entecavir (ETV), tenofovir disoproxil fumarate (TDF), tenofovir alafenamide (TAF).
-  - All three give high efficacy for hepatitis B virus (HBV) DNA suppression, **low rates of antiviral resistance**, are well tolerated, and are broadly applicable — including decompensated [[cirrhosis]] and immunocompromised persons.
-- **Peg-IFN is rarely used** — limited applicability, safety and tolerability compared with NA therapy. Functional cure is infrequent with all current therapies, though higher with peg-IFN than with NAs. Dose, modifications and contraindications: [[peginterferon-alfa-2a]].
-- **ETV and TDF are generic**; cost/availability is an explicit selection factor and a factor in shared decision-making about starting therapy.
-- NAs suppress replication but **do not eradicate** HBV — therapy is long-term and in most cases lifelong (see [[#Stopping Therapy]]).
+- Two classes approved for [[chronic-hepatitis-b|chronic hepatitis B (CHB)]]: [[peginterferon-alfa-2a|peginterferon]] (rarely used — applicability, safety, tolerability) and **nucleos(t)ide analogues (NAs)** ([[aasld-idsa-2025-chb-treatment]]).
+- **Three preferred NAs:** entecavir (ETV), tenofovir disoproxil fumarate (TDF), tenofovir alafenamide (TAF) — high hepatitis B virus (HBV) DNA suppression, **low resistance**, well tolerated, usable in decompensated [[cirrhosis]] and immunocompromise.
+- **ETV and TDF are generic** — cost/availability is a selection factor.
+- Goals, surrogate endpoints and functional cure: [[chronic-hepatitis-b]]. Duration in adults who are hepatitis B e antigen (HBeAg)-negative without cirrhosis and have sustained undetectable HBV DNA on NA: **do not stop until hepatitis B surface antigen (HBsAg) loss** (American Association for the Study of Liver Diseases/Infectious Diseases Society of America [AASLD/IDSA] 2025 Rec 5 — Conditional, Very Low); stop criteria, post-stop monitoring and restart triggers live on [[chronic-hepatitis-b#NA Discontinuation|chronic hepatitis B]].
+- **Counsel everyone starting an NA about the risks of stopping**, including severe liver flares.
 
 ---
 
 ## Choosing an Agent
 
-Selection among the three preferred NAs is driven by: availability/cost · age · renal or bone disease · pregnancy · human immunodeficiency virus (HIV) co-infection · prior treatment history. ([[aasld-idsa-2025-chb-treatment]])
+Selection factors: availability/cost · age · renal or bone disease · pregnancy · human immunodeficiency virus (HIV) co-infection · prior treatment history ([[aasld-idsa-2025-chb-treatment]]).
 
-### Preferred Agents — Avoid Rules
+### Avoid Rules
 
-| Agent | Avoid / do not use when | Prefer when |
-|---|---|---|
-| **Entecavir (ETV)** | Pregnancy (insufficient safety data) · prior **lamivudine** exposure (resistance risk) · HIV co-infection **unless** HIV RNA is suppressed on an antiretroviral regimen | Renal or bone disease makes TDF unattractive and TAF is unavailable or contraindicated; generic cost |
-| **Tenofovir disoproxil fumarate (TDF)** | Renal or bone disease | Pregnancy — **most extensive safety record** of the three; generic cost; prior lamivudine exposure |
-| **Tenofovir alafenamide (TAF)** | Creatinine clearance (CrCl) **<15 mL/min and not yet on dialysis** | Renal or bone disease (used **instead of** TDF); pregnancy (co-recommended with TDF); prior lamivudine exposure |
-
-- The lamivudine rule is about **cross-resistance** — prior lamivudine exposure disqualifies ETV, not the tenofovirs.
-- In the **immune-tolerant phase**, resistance rates remain low with ETV/TDF/TAF but **may be increased** by the very high replication levels; HBV DNA may never become undetectable even on long-term therapy. Adding emtricitabine to TDF improves DNA suppression but **not** hepatitis B e antigen (HBeAg) or hepatitis B surface antigen (HBsAg) loss.
-
-### Renal Function and Dialysis
-
-- **All three agents require consideration of renal function and/or dialysis**, but only **ETV and TDF need dose adjustment** — TAF needs none above CrCl 15 mL/min or on hemodialysis. Thresholds and tables: [[#Dosing and Administration]].
-- For a person **on TDF with declining renal function, changing the NA is preferred** to dose-adjusting TDF.
-- **TAF is not recommended at CrCl <15 mL/min when not yet on dialysis.**
-
-### Non-Preferred and Legacy Agents
-
-| Agent | Status |
+| Agent | Avoid when (AASLD/IDSA 2025) |
 |---|---|
-| **Lamivudine**, **telbivudine** | Non-preferred — higher resistance; in pregnancy TDF/TAF are preferred over both ([[aasld-idsa-2025-chb-treatment]]). Telbivudine remained an American College of Gastroenterology (ACG) 2016 third-trimester option ([[acg-2016-liver-disease-pregnancy]]) |
-| **Adefovir** | Non-preferred; switch to ETV, TDF or TAF if virologic response is suboptimal |
-| **Lamivudine, adefovir after [[liver-transplantation\|liver transplantation]]** | **No longer first-line** for post-transplant prophylaxis ([[aasld-ast-2025-liver-transplant-graft-complications]] Rec 58) |
+| **ETV** | Pregnancy (insufficient safety data) · prior **lamivudine** exposure · HIV co-infection **unless** HIV RNA suppressed on an antiretroviral regimen |
+| **TDF** | Renal or bone disease |
+| **TAF** | Creatinine clearance (CrCl) **<15 mL/min and not yet on dialysis** |
+
+- **Renal:** all three need attention to renal function and/or dialysis; **ETV and TDF need dose adjustment** (tables below). **On TDF with declining renal function → change the NA** rather than adjust the TDF dose.
+- **Pregnancy:** TDF or TAF — [[#Pregnancy and Breastfeeding]].
+
+### Non-Preferred Agents
+
+- **Lamivudine, telbivudine, adefovir** — not among the preferred NAs. On one with a suboptimal response → switch (table below). In pregnancy TDF/TAF are preferred over lamivudine and telbivudine (lower resistance) ([[aasld-idsa-2025-chb-treatment]]).
 
 ---
 
 ## Dosing and Administration
 
-- **Administration:** tenofovir (TDF, TAF) is taken **with food**; ETV is taken **on an empty stomach — at least 2 h after a meal and 2 h before the next meal** ([[baraclude-2019-entecavir-label]]). Confirming that the drug is being taken correctly is the first step in any suboptimal virologic response. ([[aasld-idsa-2025-chb-treatment]])
-- **AASLD/IDSA 2025 prints no adult milligram doses or renal dose-adjustment cut-points for entecavir, TDF or TAF** — it states only that ETV and TDF require adjustment for renal dysfunction or dialysis. All three doses below come from the product labels. The one NA dose the guidelines themselves give is **telbivudine 600 mg daily**, from the pregnancy trial ACG 2016 cites (gestational weeks 20–32, HBeAg-positive, HBV DNA >7 log₁₀ copies/mL). ([[acg-2016-liver-disease-pregnancy]])
-- **Food rules differ across the three agents and are easy to confuse:** ETV on an **empty stomach**, TAF **with food**, TDF **with or without food**.
-- Pill burden and long-term adherence are explicit considerations: therapy is anticipated to last **many years**, and a switch is generally preferred over add-on therapy because of lower pill burden.
+- Doses are from the U.S. Food and Drug Administration (FDA) labels; AASLD/IDSA 2025 gives none, only that ETV and TDF need renal adjustment.
+- **Food rules differ and are easy to confuse:** ETV empty stomach · TDF with or without food · TAF with food. Wrong intake is the first thing to check in a suboptimal response ([[aasld-idsa-2025-chb-treatment]]).
 
 ### Entecavir — Dose
 
-**Two adult doses, and the 1 mg dose has two separate triggers** ([[baraclude-2019-entecavir-label]], adults and adolescents ≥16 y):
+Adults and adolescents ≥16 y, **on an empty stomach (≥2 h after a meal and ≥2 h before the next)** ([[baraclude-2019-entecavir-label]]):
 
 | Situation | Dose |
 |---|---|
-| **Nucleoside-naïve**, compensated liver disease | **0.5 mg once daily** |
-| Prior **viremia on lamivudine**, or known **lamivudine/telbivudine resistance** substitutions (rtM204I/V ± rtL180M, rtL80I/V, rtV173L) | **1 mg once daily** |
+| **Nucleoside-inhibitor-naïve**, compensated liver disease | **0.5 mg once daily** |
+| History of **viremia on lamivudine**, or known **lamivudine/telbivudine resistance** substitutions (rtM204I/V ± rtL180M, rtL80I/V, rtV173L) | **1 mg once daily** |
 | **Decompensated liver disease** | **1 mg once daily** |
 
-- **No dosage adjustment for hepatic impairment** — the decompensated-disease dose increase is about virologic risk, not clearance.
-- Tablets are 0.5 mg and 1 mg; the **oral solution (0.05 mg/mL) is required for any dose below 0.5 mg**.
+- The label doses ETV for lamivudine-refractory disease; AASLD/IDSA 2025 advises **avoiding ETV after prior lamivudine exposure** — the guideline governs.
 
-**Renal adjustment — start at CrCl <50 mL/min**, including hemodialysis and continuous ambulatory peritoneal dialysis (CAPD). The table runs on **both** dose tracks; **once-daily regimens are preferred** over the interval-extension alternatives.
+**Renal adjustment — CrCl <50 mL/min**, including hemodialysis and continuous ambulatory peritoneal dialysis (CAPD); **once-daily regimens preferred**.
 
 | CrCl (mL/min) | Usual dose (0.5 mg track) | Lamivudine-refractory **or** decompensated (1 mg track) |
 |---|---|---|
@@ -101,12 +87,15 @@ Selection among the three preferred NAs is driven by: availability/cost · age �
 | **<10**, or **hemodialysis / CAPD** | **0.05 mg** once daily *or* 0.5 mg every 7 days | **0.1 mg** once daily *or* 1 mg every 7 days |
 
 - **On a hemodialysis day, dose after the session.**
-- Pediatric renal impairment has **no specific recommendation** — consider a dose reduction or interval increase mirroring the adult table.
+- Pediatric renal impairment: insufficient data — consider a reduction or interval increase similar to the adult table.
+- **Hepatic impairment:** no dose adjustment.
+- Tablets 0.5 mg and 1 mg; **oral solution (0.05 mg/mL) recommended for doses <0.5 mg**.
+
 ### Tenofovir Disoproxil Fumarate (TDF) — Dose
 
-**300 mg once daily, with or without food** ([[viread-2018-tenofovir-df-label]], adults and adolescents ≥12 y and ≥35 kg).
+Adults and adolescents ≥12 y and ≥35 kg: **300 mg once daily, with or without food** ([[viread-2018-tenofovir-df-label]]).
 
-**Renal adjustment extends the interval rather than cutting the dose — start at CrCl <50 mL/min.** CrCl is calculated with **ideal (lean) body weight**.
+**Renal adjustment — CrCl <50 mL/min: extend the interval, not the dose.** CrCl calculated with **ideal (lean) body weight**.
 
 | CrCl (mL/min) | 300 mg dosing interval |
 |---|---|
@@ -116,56 +105,36 @@ Selection among the three preferred NAs is driven by: availability/cost · age �
 | **Hemodialysis** | every **7 days**, or after ~12 h of cumulative dialysis (≈ once weekly on three ~4-h sessions/week) — **give after the session** |
 | **<10 and not on dialysis** | **no dosing recommendation exists** — pharmacokinetics never studied |
 
-> [!pitfall] The TDF renal intervals were never tested in kidney disease
-> They are modelled from single-dose pharmacokinetics in people without HBV or HIV, and the label says so. Monitor both virologic response and renal function if you use them — and this is why the guideline prefers **changing the agent** over dose-adjusting TDF ([[viread-2018-tenofovir-df-label]], [[aasld-idsa-2025-chb-treatment]]).
+> [!pitfall] TDF renal intervals were never tested in kidney disease
+> Modelled from single-dose pharmacokinetics in people without HBV or HIV; monitor virologic response and renal function closely if used ([[viread-2018-tenofovir-df-label]]). AASLD/IDSA 2025 prefers **changing the NA** over dose-adjusting TDF.
 
-- **No adjustment at CrCl 50–80 mL/min**, but estimated CrCl, serum phosphorus, urine glucose and urine protein should still be monitored routinely even in mild impairment.
-- **Do not combine** TDF with any other tenofovir-containing product (including TAF products) or with adefovir.
+- **CrCl 50–80 mL/min:** no adjustment, but routinely monitor estimated CrCl, serum phosphorus, urine glucose and urine protein.
+- Pediatric renal impairment: no data.
+- **Do not combine** with any other tenofovir-containing product (including TAF products) or with adefovir.
 
 ### Tenofovir Alafenamide (TAF) — Dose
 
-**25 mg once daily, with food** ([[vemlidy-2024-tenofovir-alafenamide-label]], adults and children ≥6 y and ≥25 kg).
+Adults and children ≥6 y and ≥25 kg: **25 mg once daily, with food** ([[vemlidy-2024-tenofovir-alafenamide-label]]).
 
-**No renal dose adjustment at any level — one prohibition instead:**
+**Renal — no dose adjustment; one prohibition:**
 
 | Renal status | Action |
 |---|---|
 | CrCl **≥15 mL/min** | **No adjustment** |
-| **ESRD (CrCl <15 mL/min) on chronic hemodialysis** | **No adjustment**; give **after** the dialysis session |
+| **End-stage renal disease (ESRD; CrCl <15 mL/min) on chronic hemodialysis** | **No adjustment**; on dialysis days give **after** the session |
 | **ESRD not on chronic hemodialysis** | **Not recommended** |
 
-- **Hepatic impairment:** no adjustment in Child-Pugh A; **not recommended in Child-Pugh B or C** — the label indicates TAF for **compensated** liver disease only. AASLD/IDSA 2025 nonetheless lists TAF among the three agents for decompensated cirrhosis; the guideline governs (see [[#Where These Drugs Are Used]] and [[vemlidy-2024-tenofovir-alafenamide-label]]).
-- The flat renal profile is the labelled reason TAF replaces TDF in renal disease: TDF needs interval extension from CrCl <50 mL/min and has **no recommendation at all** below 10 mL/min off dialysis.
-
----
-
-## Treatment Targets
-
-- **Clinical goals:** prevent progression to cirrhosis, [[hepatocellular-carcinoma|hepatocellular carcinoma (HCC)]] and liver-related death. These endpoints take years to decades, so surrogate endpoints are used. ([[aasld-idsa-2025-chb-treatment]])
-
-| Endpoint type | Target |
-|---|---|
-| Virologic | HBV DNA undetectable by a polymerase chain reaction (PCR)-based assay |
-| Serologic | HBeAg loss and seroconversion; HBsAg loss and seroconversion |
-| Biochemical | Serum alanine aminotransferase (ALT) normal |
-| Histologic | Necroinflammation improved by ≥2 points with no worsening of fibrosis |
-
-- **Functional cure (HBsAg loss) is the desired endpoint** — better clinical outcomes and long-term durability. Definitions of functional and partial cure: [[chronic-hepatitis-b]].
-- **When the indication is preventing onward transmission**, the target is HBV DNA **below the lower limit of quantification**. For healthcare workers performing Society for Healthcare Epidemiology of America (SHEA) category III exposure-prone procedures, SHEA guidance is **HBV DNA <1000 IU/mL**; SHEA and other committees worldwide allow variable thresholds (American Association for the Study of Liver Diseases (AASLD)/Infectious Diseases Society of America (IDSA) 2025).
+- Pediatric renal impairment: no data.
+- **Hepatic impairment:** no adjustment in Child-Pugh A; **not recommended in Child-Pugh B or C** — the label indicates TAF for **compensated** liver disease only.
+  - ⚠ AASLD/IDSA 2025 lists TAF among the agents for **decompensated** cirrhosis — use there is **outside the label**; the guideline governs, but expect a pharmacy query.
 
 ---
 
 ## Suboptimal Virologic Response — Switch and Add-On
 
-*Response patterns — plateau, virologic breakthrough, slow decline — are defined on [[chronic-hepatitis-b]].*
+*Response patterns (plateau, breakthrough, slow decline) and first steps — adherence and correct intake, more frequent HBV DNA, consider resistance testing — are on [[chronic-hepatitis-b#Suboptimal Virologic Response to NA|chronic hepatitis B]].*
 
-**Initial steps in every case** ([[aasld-idsa-2025-chb-treatment]]):
-
-- Evaluate and reinforce **adherence**, including correct administration (food vs empty stomach, above).
-- **More frequent HBV DNA testing** to establish the pattern.
-- **Consider resistance testing**, particularly if criteria for virologic breakthrough are met. Resistance testing may not be possible at **HBV DNA <1000 IU/mL**, and **no current resistance test for tenofovir is available**.
-
-**Antiviral options if response is suboptimal:**
+**Plateau or breakthrough after adherence is confirmed → change antiviral** ([[aasld-idsa-2025-chb-treatment]]):
 
 | Current drug | Switch to | Add on |
 |---|---|---|
@@ -175,99 +144,85 @@ Selection among the three preferred NAs is driven by: availability/cost · age �
 | Lamivudine or telbivudine | TDF or TAF | — |
 | Adefovir | ETV, TDF or TAF | — |
 
-- **Switching is preferred to adding on** in most cases (lower pill burden).
-- **Slow decline alone** → continue monitoring, no change in therapy.
-- **After any change of antiviral:** HBV DNA **every 3 months until undetectable, then every 6 months**.
+- **Switch preferred over add-on** (lower pill burden). **Slow decline alone** → keep monitoring, no change.
+- **After any change:** HBV DNA **every 3 months until undetectable, then every 6 months**.
 
 ---
 
 ## Where These Drugs Are Used
 
-| Setting | Agent-level rule |
+*Who to treat (phase thresholds, cirrhosis, transmission prevention) is decided on [[chronic-hepatitis-b]]; agent-level rules below.*
+
+| Setting | Agent rule |
 |---|---|
-| CHB by phase (immune-active, immune-tolerant, indeterminate, inactive) | Phase definitions, ALT/HBV DNA thresholds and the treat-vs-monitor decision: [[chronic-hepatitis-b]] |
-| **Compensated cirrhosis**, HBsAg-positive, any HBV DNA level | Treat with ETV, TDF or TAF **until HBsAg loss** |
-| **Decompensated cirrhosis** (variceal hemorrhage, [[ascites]], [[hepatic-encephalopathy\|hepatic encephalopathy]], hepatorenal syndrome) | Treat with ETV, TDF or TAF **indefinitely**; monitor for **lactic acidosis** (rare, but likely more common with NA therapy when decompensated); refer for [[liver-transplantation\|transplant]] consideration. ⚠ The **TAF label restricts TAF to compensated disease and does not recommend it in Child-Pugh B or C** — the guideline recommendation stands, but expect the question ([[vemlidy-2024-tenofovir-alafenamide-label]]) |
-| **[[acute-liver-failure\|Acute liver failure]] from HBV reactivation** | Start **entecavir or tenofovir** immediately (ACG 2023 — strong recommendation) ([[acg-2023-alf]]) |
-| **Prophylaxis before immunosuppression** | Use an NA with a **high barrier to resistance**; entecavir or tenofovir if HBsAg-positive ([[aasld-2020-autoimmune-hepatitis]]). Risk tiers, prophylaxis-vs-monitoring and duration: [[chronic-hepatitis-b]] ([[aga-2025-hbv-reactivation]]) |
-| **Liver transplantation** | Entecavir, tenofovir disoproxil or TAF, started **before transplant** in candidates with CHB and continued **indefinitely**; also indefinite prophylaxis for an HBsAg-negative recipient of an anti-hepatitis B core-positive graft. Hepatitis B immune globulin (HBIG) rules: [[chronic-hepatitis-b#Post–Liver Transplant Prophylaxis\|chronic hepatitis B]] |
-| **[[hepatitis-d\|Hepatitis D virus (HDV)]] co-infection** | NAs control HBV only — **no activity against HDV**; the HBV DNA threshold for adding an NA is on [[hepatitis-d]] |
-| **Prevention of horizontal transmission** in viremic persons who do not meet disease-specific treatment indications | Shared decision-making; see [[#Treatment Targets]] for the suppression target and [[chronic-hepatitis-b]] for the high-risk scenarios |
+| **Cirrhosis**, HBsAg-positive, any HBV DNA | ETV, TDF or TAF — compensated **until HBsAg loss**, decompensated **indefinitely** + monitor for **lactic acidosis** (rare; likelier with NA therapy in decompensation) ([[aasld-idsa-2025-chb-treatment]]). TAF label caveat: [[#Tenofovir Alafenamide (TAF) — Dose]] |
+| **[[acute-liver-failure\|Acute liver failure]] due to HBV reactivation** | **Entecavir- or tenofovir-based** regimen (American College of Gastroenterology [ACG] 2023 Rec 8 — Strong, Low) ([[acg-2023-alf]]) |
+| **Prophylaxis before immunosuppression** | NA with a **high barrier to resistance** (assumed by American Gastroenterological Association [AGA] 2025 Recs 1–2) ([[aga-2025-hbv-reactivation]]); risk tiers and duration: [[chronic-hepatitis-b#HBV Reactivation on Immunosuppression\|chronic hepatitis B]] |
+| **[[liver-transplantation\|Liver transplantation]]**, recipient with HBV | First-line NA (Rec 58 — Strong, Level 3): ETV, TDF or TAF, started **before transplant** and continued **indefinitely** ([[aasld-ast-2025-liver-transplant-graft-complications]]); hepatitis B immune globulin (HBIG) rules: [[chronic-hepatitis-b#Post–Liver Transplant Prophylaxis\|chronic hepatitis B]] |
+| HBsAg-negative recipient of an **anti-hepatitis B core-positive graft** | ETV, TDF or TAF **indefinitely** (Rec 57 — Strong, Level 3) |
+| HBV-negative recipient of an **HBsAg-positive graft** | First-line NA with a high barrier to resistance — ETV, TDF, or **TAF (off-label use)** — ± HBIG (Rec 61 — Weak, Level 4); monitor renal function on TDF ([[aasld-ast-2025-liver-transplant-graft-complications]]) |
+| [[hepatitis-d\|Hepatitis D]] co-infection | Managed on its own page |
 
 ---
 
 ## Pregnancy and Breastfeeding
 
-*Thresholds and timing of antiviral prophylaxis for mother-to-child transmission are on [[chronic-hepatitis-b]]; broader obstetric context on [[liver-disease-in-pregnancy]].*
+*Who to treat, HBV DNA threshold and timing: [[chronic-hepatitis-b#Prevention of Mother-to-Child Transmission (MTCT)|chronic hepatitis B]]; obstetric context: [[liver-disease-in-pregnancy]].*
 
-- **TDF or TAF** — the agents to use. **TDF has the more extensive safety record in pregnancy**; TAF is co-recommended, with growing supporting data. ([[aasld-idsa-2025-chb-treatment]], [[aga-2024-pregnancy-gi-liver]])
-- **Already on TDF or TAF at conception → continue.** **On ETV or another antiviral → switch to TDF or TAF**; safety data are insufficient to recommend ETV during pregnancy.
-- **TDF/TAF are preferred over lamivudine and telbivudine** — lower risk of antiviral resistance and established long-term safety data in infants of HBV- and/or HIV-infected mothers.
-- **Duration when the sole indication is preventing transmission:** may be stopped **at delivery**; the American Gastroenterological Association (AGA) 2024 update allows continuation until childbirth or **up to 12 weeks postpartum**. ALT flare risk is the same whether TDF is stopped at delivery or at postpartum weeks 4–12.
-- **Breastfeeding is safe on TDF or TAF.** Nucleos(t)ides are excreted in breast milk at low levels; ACG 2016 advises avoiding breastfeeding with cracked or bleeding nipples. ([[acg-2016-liver-disease-pregnancy]])
-
----
-
-## Stopping Therapy
-
-- **Default: do not withdraw NA therapy until HBsAg loss** (AASLD/IDSA 2025 Rec 5 — conditional, very low certainty). The full stop criteria, post-stop monitoring schedule and restart triggers live on [[chronic-hepatitis-b]].
-- **Exception — prophylaxis indications are finite:** therapy given solely to prevent mother-to-child transmission may stop at delivery (above); therapy given solely to prevent horizontal transmission may be revisited once transmission risk is no longer high (e.g., a healthcare worker no longer performing category III procedures, or susceptible contacts now immunized or harm reduction in place).
-- **Counsel every patient started on an NA about the risks of cessation**, including severe liver flares, before starting.
+- **TDF or TAF.** TDF has the more extensive pregnancy safety record; TAF co-recommended (AASLD/IDSA 2025) / supported by growing data (AGA 2024) ([[aasld-idsa-2025-chb-treatment]], [[aga-2024-pregnancy-gi-liver]]).
+- **On TDF or TAF at conception → continue. On ETV or another antiviral → switch to TDF or TAF** (insufficient ETV safety data).
+- TDF/TAF preferred over lamivudine and telbivudine (lower resistance). ACG 2016 Rec 23 also allowed telbivudine ([[acg-2016-liver-disease-pregnancy]]).
+- **Prevention is the only indication → may stop at delivery** (AASLD/IDSA 2025); AGA 2024 allows continuing up to **12 weeks postpartum**. Flare risk is the same stopping at delivery or at postpartum weeks 4–12.
+- **Breastfeeding safe on TDF or TAF**; avoid with cracked or bleeding nipples (ACG 2016).
 
 ---
 
 ## Adverse Effects and Safety
 
-- Adverse events with NA therapy are **overall low**, which is part of why long-term treatment is acceptable. ([[aasld-idsa-2025-chb-treatment]])
-- **TDF** — renal and bone toxicity concerns drive the avoid rule in renal or bone disease, and a change of NA (rather than dose reduction) when renal function declines on TDF.
-- **TAF** — not used at CrCl <15 mL/min when not yet on dialysis.
-- **Decompensated cirrhosis** — monitor for **lactic acidosis**, a rare adverse effect that is likely more common with NA therapy in decompensation.
-- **Stopping therapy** is itself the major safety event: ALT flares, hepatic decompensation and death have been reported after NA withdrawal.
-- AASLD/IDSA 2025 does not give the renal and bone monitoring intervals on TDF; the labels do, and they are below.
+**All three labels:** ([[baraclude-2019-entecavir-label]], [[viread-2018-tenofovir-df-label]], [[vemlidy-2024-tenofovir-alafenamide-label]])
+- **Boxed warning — severe acute exacerbation of hepatitis B after stopping:** clinical **and** laboratory follow-up for **at least several months** after discontinuation; restart anti-HBV therapy if warranted.
+- **HIV first:** offer HIV antibody testing to every HBV-infected patient before starting (TAF label: test for HIV-1). In HIV co-infection use only with a full antiretroviral regimen — HIV resistance risk.
+- **Lactic acidosis / severe hepatomegaly with steatosis** (fatal cases reported) → **suspend** for clinical or laboratory findings suggesting it or pronounced hepatotoxicity.
+- **No contraindications** listed on any of the three.
 
-**TDF — the renal and bone toxicity behind the avoid rule, in actionable form** ([[viread-2018-tenofovir-df-label]]):
+### Entecavir
 
-| Concern | What the label says to do |
+- Boxed warning has **three parts**: post-stop exacerbation, HIV resistance (not recommended in HIV/HBV co-infection without highly active antiretroviral therapy [HAART]), and lactic acidosis/hepatomegaly.
+- Lactic acidosis: **majority of cases in women**; **obesity** and **prolonged nucleoside exposure** may be risk factors; **decompensated liver disease may carry higher risk**; cases also with no known risk factor.
+
+### Tenofovir Disoproxil Fumarate (TDF)
+
+Renal and bone toxicity — the reason to avoid TDF in renal or bone disease ([[viread-2018-tenofovir-df-label]]):
+
+| Concern | Label action |
 |---|---|
-| **Renal** — acute renal failure, **proximal renal tubulopathy**, **Fanconi syndrome** (tubular injury with severe hypophosphatemia) | Assess estimated CrCl in **everyone** before starting and as clinically appropriate on therapy. **In anyone at risk** — including a prior renal event on adefovir — also check **serum phosphorus, urine glucose and urine protein** before starting and periodically |
-| **Nephrotoxic co-medication** | **Avoid TDF with concurrent or recent nephrotoxic agents**, high-dose or multiple non-steroidal anti-inflammatory drugs (NSAIDs) named specifically — acute renal failure (some needing dialysis) has followed NSAID initiation in patients who looked stable. **Offer an NSAID alternative** to at-risk patients |
-| **Bone** — small bone mineral density (BMD) losses, raised bone-turnover markers, parathyroid hormone and 1,25-vitamin D | **Consider BMD assessment** in anyone with a **prior pathologic fracture or other osteoporosis risk factor**. **Calcium and vitamin D** were not studied but may benefit all patients |
-| **Osteomalacia** from proximal renal tubulopathy | Consider it, with hypophosphatemia, in at-risk patients with persistent or worsening bone or muscle symptoms |
+| **Renal** — acute renal failure, **Fanconi syndrome** (renal tubular injury with severe hypophosphatemia) | Estimated CrCl in **everyone** before starting and as clinically appropriate. **At risk** (incl. prior renal events on adefovir): also **serum phosphorus, urine glucose, urine protein** before starting and periodically |
+| **Nephrotoxic drugs** | **Avoid with concurrent or recent nephrotoxic agents** (e.g., high-dose or multiple non-steroidal anti-inflammatory drugs [NSAIDs]); consider NSAID alternatives in at-risk patients |
+| **Bone** — bone mineral density (BMD) decreases, increased bone turnover | **Consider BMD assessment** with prior pathologic fracture or other osteoporosis/bone-loss risk factors; calcium + vitamin D not studied but may benefit all |
+| **Osteomalacia** from proximal renal tubulopathy | Consider it (with hypophosphatemia) in at-risk patients with persistent or worsening bone or muscle symptoms |
 
-> [!pitfall] Bone pain on TDF is a kidney sign until proven otherwise
-> Persistent or worsening bone pain, limb pain, fractures, arthralgia or muscle pain/weakness may be the presenting face of **proximal renal tubulopathy** — evaluate renal function rather than treating it as a primary bone problem ([[viread-2018-tenofovir-df-label]]).
+> [!pitfall] Bone or muscle pain on TDF — check the kidneys
+> Persistent or worsening bone pain, extremity pain, fractures, or muscle pain/weakness may be **proximal renal tubulopathy** → evaluate renal function in at-risk patients ([[viread-2018-tenofovir-df-label]]).
 
-- **TAF has no BMD warning and no bone-monitoring instruction** on its label — the labelled counterpart of preferring TAF in bone disease. Its renal warning is the same family (acute renal failure, proximal renal tubulopathy, Fanconi syndrome, worse with nephrotoxic agents/NSAIDs), with the instruction to **discontinue TAF** for a clinically significant fall in renal function or evidence of Fanconi syndrome. ([[vemlidy-2024-tenofovir-alafenamide-label]])
-- **Most common adverse reaction on TAF** (≥10%, all grades): **headache**.
-- **Both tenofovir labels carry the same boxed warning as entecavir** — posttreatment severe acute exacerbation of hepatitis B, with clinical **and** laboratory follow-up for **at least several months** after stopping. Neither TDF nor TAF has any listed contraindication.
-- **HIV before starting, on every agent:** offer HIV antibody testing to every HBV-infected patient before any of the three NAs; TDF and TAF must be used in co-infection only as part of a full antiretroviral regimen, and the TDF label adds that every patient with HIV-1 should be tested for CHB before starting. ([[viread-2018-tenofovir-df-label]], [[vemlidy-2024-tenofovir-alafenamide-label]])
+### Tenofovir Alafenamide (TAF)
 
-**Entecavir boxed warning — three parts, each with an action** ([[baraclude-2019-entecavir-label]]):
-
-| Warning | What to do |
-|---|---|
-| **Severe acute exacerbation of hepatitis B after discontinuation** | Monitor hepatic function — clinical **and** laboratory follow-up — for **at least several months** after stopping; restart anti-HBV therapy if warranted |
-| **Resistance to HIV nucleoside reverse transcriptase inhibitors** if used for CHB in **untreated HIV** | **Offer HIV antibody testing to every patient before starting.** Not recommended in HIV/HBV co-infection unless the patient is also on antiretroviral therapy |
-| **Lactic acidosis and severe hepatomegaly with steatosis**, including fatal cases | **Suspend** entecavir for clinical or laboratory findings suggesting lactic acidosis or pronounced hepatotoxicity |
-
-- Lactic acidosis risk factors named on the label: **a majority of cases have been in women**; **obesity** and **prolonged nucleoside exposure**; **decompensated liver disease** confers higher risk. Cases have also occurred with no known risk factor.
-- **Entecavir has no listed contraindications.**
+- **Renal:** acute renal failure, proximal renal tubulopathy, Fanconi syndrome reported; higher risk with impaired renal function or nephrotoxic agents incl. NSAIDs. **Discontinue** for clinically significant decline in renal function or Fanconi syndrome ([[vemlidy-2024-tenofovir-alafenamide-label]]).
+- **Bone:** no BMD warning or bone-monitoring instruction on the label.
+- Most common adverse reaction (≥10%, all grades): **headache**.
 
 ---
 
 ## Monitoring on Therapy
 
-| Situation | Interval |
+| Situation | What and when |
 |---|---|
-| After a change of antiviral for suboptimal response | HBV DNA every **3 months until undetectable**, then every **6 months** |
-| Suspected plateau or breakthrough | More frequent HBV DNA testing to define the pattern; resistance testing if breakthrough |
-| On treatment, compensated or decompensated cirrhosis | HCC surveillance every 6 months — criteria on [[hcc-surveillance]] |
-| After stopping therapy (any indication) | Schedules are on [[chronic-hepatitis-b]] |
-| **On TDF or TAF — renal labs** | Serum creatinine and estimated CrCl in **all** patients before starting and "as clinically appropriate" / "on a clinically appropriate schedule" on therapy; **urine glucose and urine protein** too (all patients on TAF; at-risk patients on TDF), plus **serum phosphorus** in chronic kidney disease ([[viread-2018-tenofovir-df-label]], [[vemlidy-2024-tenofovir-alafenamide-label]]) |
-| **On TDF — bone** | No interval given; **consider BMD assessment** if prior pathologic fracture or other osteoporosis risk factors ([[viread-2018-tenofovir-df-label]]) |
-| After stopping any NA (boxed warning, all three labels) | Clinical **and** laboratory follow-up for **at least several months** |
+| **Before and on TDF** | Renal labs and BMD: [[#Tenofovir Disoproxil Fumarate (TDF)]] table |
+| **Before and on TAF** | Serum creatinine, estimated CrCl, urine glucose, urine protein in **all**, before and on a clinically appropriate schedule; serum phosphorus in chronic kidney disease ([[vemlidy-2024-tenofovir-alafenamide-label]]) |
+| After a change of antiviral | [[#Suboptimal Virologic Response — Switch and Add-On]] |
+| Cirrhosis on treatment | [[hepatocellular-carcinoma\|Hepatocellular carcinoma (HCC)]] surveillance every 6 months — [[hcc-surveillance]] ([[aasld-idsa-2025-chb-treatment]]) |
+| After stopping | [[chronic-hepatitis-b#NA Discontinuation\|Chronic hepatitis B]] schedule; labels: [[#Adverse Effects and Safety]] |
 
-AASLD/IDSA 2025 is a focused update: it gives the intervals above and for untreated persons, but no routine on-treatment laboratory interval for the stable, suppressed patient. **Neither tenofovir label names a numeric interval either** — both say "as clinically appropriate".
+- No numeric on-treatment lab interval for the stable, suppressed patient in AASLD/IDSA 2025 or either tenofovir label ("as clinically appropriate").
 
 ---
 
@@ -285,7 +240,6 @@ AASLD/IDSA 2025 is a focused update: it gives the intervals above and for untrea
 4. [[aga-2024-pregnancy-gi-liver|AGA Clinical Practice Update on Pregnancy-Related Gastrointestinal and Liver Disease: Expert Review]]
 5. [[acg-2023-alf|ACG 2023: Acute Liver Failure]]
 6. [[acg-2016-liver-disease-pregnancy|ACG Clinical Guideline: Liver Disease and Pregnancy (2016)]]
-7. [[aasld-2020-autoimmune-hepatitis|AASLD Practice Guidance on Autoimmune Hepatitis (2020)]]
-8. [[baraclude-2019-entecavir-label|BARACLUDE (Entecavir) Tablets and Oral Solution — FDA Prescribing Information]]
-9. [[viread-2018-tenofovir-df-label|VIREAD (Tenofovir Disoproxil Fumarate) Tablets — FDA Prescribing Information]]
-10. [[vemlidy-2024-tenofovir-alafenamide-label|VEMLIDY (Tenofovir Alafenamide) Tablets — FDA Prescribing Information]]
+7. [[baraclude-2019-entecavir-label|BARACLUDE (Entecavir) Tablets and Oral Solution — FDA Prescribing Information]]
+8. [[viread-2018-tenofovir-df-label|VIREAD (Tenofovir Disoproxil Fumarate) Tablets — FDA Prescribing Information]]
+9. [[vemlidy-2024-tenofovir-alafenamide-label|VEMLIDY (Tenofovir Alafenamide) Tablets — FDA Prescribing Information]]
