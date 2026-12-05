@@ -3,7 +3,7 @@ title: "Liver Transplantation — Candidacy and Post-Transplant Management"
 category: disease-script
 tags: [liver-transplant, liver-transplantation, immunosuppression, tacrolimus, calcineurin-inhibitor, ckd, metabolic-syndrome, rejection, tcmr, pcr, amr, biliary-stricture, vascular-complications, machine-perfusion, dcd, ldlt, ead, hbv, hcv, pbc, psc, autoimmune-hepatitis, hcc, masld, ald, de-novo-malignancy, post-transplant, bone-health, vaccination, cmv, cancer-surveillance, glp-1, bariatric-surgery, aasld]
 created: 2026-05-19
-updated: 2026-11-29
+updated: 2026-12-05
 sources: [aasld-2012-liver-transplant-long-term, aasld-ast-2025-liver-transplant-graft-complications, aasld-ast-2025-liver-transplant-candidate-evaluation, aasld-ast-2025-liver-transplant-non-graft-complications, asge-2023-post-transplant-biliary-strictures, aasld-easl-2026-aclf-global-consensus, esge-2026-biliary-strictures, easl-2025-autoimmune-hepatitis]
 ---
 
@@ -210,30 +210,9 @@ Doses, troughs, adverse effects and interactions (2025 Table 4): [[tacrolimus]],
 | Rejection | Treatment |
 |---|---|
 | [[t-cell-mediated-rejection-liver-transplant\|T-cell–mediated rejection (TCMR)]] — mild, moderate/severe, refractory | Ladder by Banff RAI on [[t-cell-mediated-rejection-liver-transplant#Acute and Late TCMR]] |
-| Plasma cell–rich rejection | Corticosteroids + augment IS, then consider an antimetabolite and/or low-dose maintenance corticosteroid (e.g., prednisone **5–10 mg daily**) (Rec 40, strong) — flowchart below |
+| [[plasma-cell-rich-rejection\|Plasma cell–rich rejection]] (formerly "de novo AIH") | Corticosteroids + augment IS, then consider an antimetabolite and/or low-dose maintenance corticosteroid (e.g., prednisone **5–10 mg daily**) (Rec 40, strong) — Banff criteria and algorithm on its page |
 | [[antibody-mediated-rejection-liver-transplant\|Antibody-mediated rejection (AMR)]] | Acute and chronic ladders on [[antibody-mediated-rejection-liver-transplant]] |
 | Chronic ductopenic rejection | Treat early (**<50%** bile duct loss) by augmenting IS (Rec 43) — ladder on [[t-cell-mediated-rejection-liver-transplant#Chronic Ductopenic Rejection]] |
-
-**Plasma cell–rich rejection** (formerly "de novo AIH"; [[aasld-ast-2025-liver-transplant-graft-complications]]):
-- **3–5%** of recipients transplanted for non-AIH indications; in one study it occurred later than TCMR (median 56 vs 15 months). Suspect in late graft dysfunction with AIH-like histology, with or without immunoglobulin G (IgG) elevation or autoantibodies ([[easl-2025-autoimmune-hepatitis]], strong).
-- **Banff (Table 6):** prominent plasma cells (**>30%**) in portal or perivenular infiltrates, with periportal/interface and/or perivenular necroinflammatory activity, usually in a majority of portal tracts and/or central veins; IgG4-positive plasma cells and C4d deposition more common than in TCMR.
-- Check donor-specific antibodies (DSA) (Rec 54) and C4d for a coexisting AMR component.
-
-```mermaid
-flowchart TD
-    A(["Plasma cell–rich rejection"]) --> B(["Corticosteroids + augment existing IS*"])
-    A --> C["Consider DSA and C4d staining for possible AMR; treat accordingly"]
-    B --> D(["Long-term low-dose corticosteroids ± antimetabolite"])
-    D -- "No improvement; consider repeat biopsy" --> E["Evaluate for concomitant TCMR or chronic ductopenic rejection; treat accordingly"]
-    E -- "No improvement and graft failure" --> F(["Consider retransplantation"])
-    class A start
-    class C,E test
-    class B,D,F act
-```
-*Management of plasma cell–rich rejection after liver transplantation*
-*Source: redrawn from Figure 3B of the AASLD/AST 2025 graft-complications guideline*
-*[[aasld-ast-2025-liver-transplant-graft-complications|AASLD/AST 2025: Graft-Related Complications]]*
-*\*Includes changing cyclosporine to tacrolimus, with or without another class of IS · IS = immunosuppression · DSA = donor-specific antibody · AMR = antibody-mediated rejection · TCMR = T-cell–mediated rejection*
 
 ### Recurrent Disease
 

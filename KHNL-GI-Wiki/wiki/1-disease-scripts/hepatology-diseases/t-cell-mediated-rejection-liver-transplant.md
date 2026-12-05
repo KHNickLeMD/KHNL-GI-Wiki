@@ -90,7 +90,7 @@ Cellular rejection of a [[liver-transplantation|liver allograft]]. **Acute T-cel
 *Workup: see [[abnormal-liver-tests-after-liver-transplant]].*
 
 - **AMR** — acute and chronic criteria on its own page. Assess DSA in severe or steroid-resistant rejection (Rec 54, Strong, Level 3; [[aasld-ast-2025-liver-transplant-graft-complications]]).
-- **PCR** (formerly de novo AIH) — compared with acute TCMR: significantly greater plasma cell infiltrate, more common enrichment by immunoglobulin G4 (IgG4)-positive plasma cells, more prevalent central perivenulitis, increased incidence of DSA, and higher incidence of portal microvascular endothelial complement 4d deposition ([[aasld-ast-2025-liver-transplant-graft-complications]]). Criteria and treatment: [[liver-transplantation#Graft Rejection]].
+- **[[plasma-cell-rich-rejection|PCR]]** (formerly de novo AIH) — compared with acute TCMR: significantly greater plasma cell infiltrate, more common enrichment by immunoglobulin G4 (IgG4)-positive plasma cells, more prevalent central perivenulitis, increased incidence of DSA, and higher incidence of portal microvascular endothelial complement 4d deposition ([[aasld-ast-2025-liver-transplant-graft-complications]]). Criteria and treatment: [[liver-transplantation#Graft Rejection]].
 - **Late cellular rejection** — infection, recurrent and de novo autoimmune disease, and drug toxicity. It can be hard to tell from [[hepatitis-c|hepatitis C virus]] infection, and the two often coexist ([[aasld-2012-liver-transplant-long-term]]).
 - **Ductopenic rejection** — recurrent PBC or PSC, and drug toxicity ([[aasld-2012-liver-transplant-long-term]]).
 

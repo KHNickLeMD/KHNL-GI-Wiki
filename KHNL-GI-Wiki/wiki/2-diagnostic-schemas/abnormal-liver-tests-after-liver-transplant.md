@@ -47,7 +47,7 @@ Causes of liver test abnormalities in the asymptomatic recipient ([[aasld-2012-l
 | Nonhepatic disease mimicking liver disease | Hemolysis raising indirect bilirubin · bone disease raising alkaline phosphatase |
 | Nonhepatic disease causing liver abnormalities | Celiac disease · diabetes |
 
-- "De novo AIH" is now called plasma cell-rich rejection ([[aasld-ast-2025-liver-transplant-graft-complications]]).
+- "De novo AIH" is now called [[plasma-cell-rich-rejection|plasma cell-rich rejection]] ([[aasld-ast-2025-liver-transplant-graft-complications]]).
 
 ### Clues by Cause
 

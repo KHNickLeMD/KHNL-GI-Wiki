@@ -592,7 +592,7 @@ Requires **2 of the 3 PBC criteria**, plus — on a background of **interface he
 - **Treat with predniso(lo)ne at the doses recommended for non-transplant AIH** (*LoE 4, strong*) — start it or increase the existing dose. AASLD's empiric schedule: predniso(lo)ne **30 mg daily** + AZA 1–2 mg/kg daily, reducing predniso(lo)ne to 5–10 mg daily over 4–8 weeks, then predniso(lo)ne + AZA maintenance; continue the calcineurin inhibitor [[aasld-2020-autoimmune-hepatitis]]
 - Outcomes: 5-y patient survival 86–100%; graft failure 8–50%; retransplantation 33–60%; AIH recurs in the retransplanted liver in 33–100% [[aasld-2020-autoimmune-hepatitis]]
 
-**Plasma cell-rich rejection hepatitis** — the Banff Working Group's 2016 name for what was called **"de novo AIH"**: AIH-like graft dysfunction in a patient transplanted for a liver disease **other than** AIH. [[easl-2025-autoimmune-hepatitis]]
+**[[plasma-cell-rich-rejection|Plasma cell-rich rejection hepatitis]]** — the Banff Working Group's 2016 name for what was called **"de novo AIH"**: AIH-like graft dysfunction in a patient transplanted for a liver disease **other than** AIH. [[easl-2025-autoimmune-hepatitis]]
 
 - **Consider it in late graft dysfunction** with liver enzyme abnormalities and AIH-like histology, **with or without IgG elevation and/or autoantibodies** (*LoE 3, strong*) — those serological features are not required for the diagnosis, which is what distinguishes it from the original paediatric "de novo AIH" descriptions
 - Occurs in **5–10% of children and 1–2% of adults** transplanted for other aetiologies, usually **>6 months after LT**

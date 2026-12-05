@@ -5,6 +5,8 @@ tags: [dili, drug-induced-liver-injury, hepatotoxicity, hds, ici, immune-checkpo
 created: 2026-05-16
 updated: 2026-12-05
 sources: [acg-2021-dili, acg-2017-liver-chemistries, aasld-2022-dili, aasld-easl-2026-aclf-global-consensus, easl-2025-autoimmune-hepatitis]
+quality_reviewed: 2026-12-05
+verified: 2026-12-05
 ---
 
 ## Assessment
@@ -45,8 +47,8 @@ sources: [acg-2021-dili, acg-2017-liver-chemistries, aasld-2022-dili, aasld-easl
 | Ghabril model — serum **albumin + MELD + Charlson comorbidity index** → 6-month mortality (Rec 4, Conditional / Low) | nomogram; calculator at gihep.com/calculators/hepatology/dili-cam/ | 0.89 discovery (n=306) / 0.91 validation (n=254) |
 
 - **Higher-risk features** (AASLD GS 38): higher bilirubin and INR, lower serum albumin at presentation; severe necrosis and fibrosis on biopsy; medical comorbidities; pre-existing liver disease.
-- **Outcome benchmarks** ([[acg-2021-dili]] Key Concepts [KC] 1–2): ~10% reach the ALF threshold (coagulopathy + encephalopathy); <20% develop chronic liver injury. DILI-ALF: **40% require liver transplant, 42% die**; advanced coma grade and high MELD predict poor outcome. In the US ALF Study Group, 11% of ALF was adjudicated DILI, with 3-week transplant-free survival of only 27%.
-- Neither [[acg-2021-dili]] nor [[aasld-2022-dili]] prints the Drug-Induced Liver Injury Network (DILIN) 1–5 severity grade definitions. Grade severity from Hy's law, jaundice, coagulopathy plus encephalopathy (the ALF threshold), MELD, and the models above.
+- **Outcome benchmarks** ([[acg-2021-dili]] Key Concepts [KC] 1–2): ~10% reach the ALF threshold (coagulopathy + encephalopathy); <20% develop chronic liver injury. DILI-ALF: **40% require liver transplant, 42% die**; advanced coma grade and high MELD predict poor outcome.
+- Neither [[acg-2021-dili]] nor [[aasld-2022-dili]] prints the Drug-Induced Liver Injury Network (DILIN) 1–5 severity grade definitions.
 
 ### Classification / Typing
 
@@ -64,7 +66,7 @@ sources: [acg-2021-dili, acg-2017-liver-chemistries, aasld-2022-dili, aasld-easl
 *AIH = autoimmune hepatitis · HCV = hepatitis C virus · HEV = hepatitis E virus · CMV = cytomegalovirus · EBV = Epstein-Barr virus · TPN = total parenteral nutrition · PBC = primary biliary cholangitis · MR = magnetic resonance*
 
 - Cutoffs: American College of Gastroenterology (ACG) text gives R >5 hepatocellular, R <2 cholestatic, 2 < R < 5 mixed; its Figure 1 and AASLD GS 15 use ≥5 and ≤2. The cutoffs "serve only as a guideline"; the R-value may change as DILI evolves (biliary obstruction can start hepatocellular, then turn cholestatic), and one drug can give different profiles in different patients ([[acg-2021-dili]]).
-- AASLD Figure 1 widens the hepatocellular/mixed list (alcohol-associated hepatitis, drug/toxin incl. mushroom and APAP, alpha-1-antitrypsin deficiency, hemochromatosis, fatty liver disease, celiac disease, rhabdomyolysis, thyroid disease) and the cholestatic list (TPN cholestasis, bone disease, infiltrating malignancy) ([[aasld-2022-dili]]).
+- AASLD Figure 1 gives a longer differential for each pattern ([[aasld-2022-dili]]).
 
 ### Drug-Induced Autoimmune-Like Hepatitis (DI-ALH)
 
@@ -76,7 +78,7 @@ sources: [acg-2021-dili, acg-2017-liver-chemistries, aasld-2022-dili, aasld-easl
 - "Highly probable" culprits: minocycline, nitrofurantoin, hydralazine, methyldopa, interferon, imatinib, adalimumab, infliximab, statins, dietary supplements.
 - **Clinical, biochemical, serological and histological features are otherwise indistinguishable from AIH** — the one exception is advanced fibrosis/cirrhosis, which is *less* common in DI-ALH. No single serological biomarker establishes the diagnosis.
 
-**Björnsson criteria — five items; four or five = probable DI-ALH, three = possible** (not yet externally validated; [[easl-2025-autoimmune-hepatitis]]):
+**Björnsson criteria — five items; the first four define probable DI-ALH, three suggest possible** (not yet externally validated; [[easl-2025-autoimmune-hepatitis]]):
 
 1. A substance triggered the liver injury, with indicators of autoimmunity (elevation of **any** of antinuclear antibody [ANA], anti-smooth muscle antibody [ASMA] or IgG) **and** a liver biopsy compatible with AIH by the simplified criteria
 2. **Incomplete or no recovery, or worsening, of aminotransferases after the drug is stopped**
@@ -110,12 +112,10 @@ sources: [acg-2021-dili, acg-2017-liver-chemistries, aasld-2022-dili, aasld-easl
 
 ### Minimum Diagnostic Evaluation (ACG 2021)
 
-**History** ([[acg-2021-dili]] Table 5):
+**Minimum elements** ([[acg-2021-dili]] Table 5):
 
-- All medications, including over-the-counter, and HDS products — start/stop dates or duration; particular attention to those started in the previous 6 mo
-- Concomitant diseases (sepsis, heart failure, hypotension episodes, recent general anesthesia, parenteral nutrition, cancer); other liver disorders; prior drug reactions (cross-reactivity, e.g., antiepileptics); alcohol use; any rechallenge and its timing
-
-**Laboratory and imaging** (Table 5): first abnormal liver biochemistry date, eosinophil count at presentation; IgM anti-HAV, HBsAg, IgM anti-HBc, anti-HCV, HCV RNA; ANA, ASMA, IgG; ultrasound ± Doppler, CT, or MRI ± magnetic resonance cholangiopancreatography (MRCP).
+- History: all medications incl. over-the-counter and HDS (start/stop dates); concomitant diseases (sepsis, heart failure, hypotension, recent general anesthesia, parenteral nutrition, cancer); other liver disorders; prior drug reactions; alcohol; any rechallenge
+- Laboratory and imaging: first abnormal liver biochemistry date, eosinophil count; IgM anti-HAV, HBsAg, IgM anti-HBc, anti-HCV, HCV RNA; ANA, ASMA, IgG; ultrasound ± Doppler, CT, or MRI ± magnetic resonance cholangiopancreatography (MRCP)
 
 **Recommendations** ([[acg-2021-dili]]):
 
@@ -169,8 +169,7 @@ Roussel Uclaf Causality Assessment Method (RUCAM), also known as the Council for
 | **≤0** | Excluded |
 
 - Scored domains: time to onset, course after stopping, risk factors, concomitant drugs, competing causes, prior hepatotoxicity reports for the drug/HDS, rechallenge.
-- **Suboptimal retest reliability (reliability coefficient 0.51, upper 95% confidence limit 0.76)** — not a sole diagnostic tool; use as a framework to organize history and exclude competing etiologies ([[acg-2021-dili]] KC 1).
-- Consensus **expert opinion** after thorough evaluation is the gold standard but not widely available, so not recommended for clinical practice (KC 2); seek expert consultation if uncertainty persists (KC 3).
+- **Suboptimal retest reliability** — not a sole diagnostic tool; use as a framework to organize history and exclude competing etiologies ([[acg-2021-dili]] KC 1); seek expert consultation if uncertainty persists (KC 3).
 - Revised Electronic Causality Assessment Method (RECAM) — computerized; may prove more reproducible than RUCAM, needs validation (AASLD GS 28).
 
 ### Liver Biopsy Indications
@@ -206,26 +205,24 @@ Roussel Uclaf Causality Assessment Method (RUCAM), also known as the Council for
 |---|---|---|---|
 | APAP analgesia | Mild to moderate pain | ≤2 g/day in divided doses | Short-acting opiates if moderate to severe pain |
 | Antiemetics | Moderate nausea/vomiting | Per package insert | |
-| Ursodeoxycholic acid | Severe pruritus | 10–15 mg/kg/day in divided doses | Efficacy data lacking; likely safe (GS 42) |
+| Ursodeoxycholic acid | Severe pruritus | 10–15 mg/kg in divided doses | Efficacy data lacking; likely safe (GS 42) |
 | N-acetylcysteine (NAC) | Hospitalized with ALF | AASLD Table 10 regimen; 72-h duration in studies | Cardiac monitoring; greatest benefit in early-stage ALF |
 | Corticosteroids | See [[#Corticosteroids]] | 40–60 mg prednisone; 1 mg/kg/day methylprednisolone equivalents for ICI | Optimal dose/duration not established; often tapered in 1–3 months |
-| L-carnitine | Valproate with hyperammonemia (hospitalized children) | 100 mg/kg load, then 50 mg/kg every 8 h | Short-term |
-| Cholestyramine | Leflunomide with persistent cholestasis | 1 packet every 6–8 h for 14 days | Taper once cholestasis/pruritus resolves; separate from other drugs |
-| Penicillin (intravenous [IV]) / silymarin and dialysis | Amanita mushroom toxicity | Hospitalized or ALF | Short-term, to remove enterohepatic toxin |
-| Defibrotide (IV) | Hematopoietic cell transplant recipients with severe sinusoidal obstruction syndrome | 6.25 mg/kg every 6 h for >21 days, up to 60 days | Improved survival vs historical controls |
+| L-carnitine | Valproate with hyperammonemia (hospitalized children) | 100 mg/kg load, then 50 mg/kg every 8 h | Short-term use |
+| Cholestyramine | Leflunomide cases with persistent cholestasis | 1 packet every 6–8 h for 14 days | Taper once cholestasis/pruritus resolves; give separately from other medications |
 
 *Recommended interventions for idiosyncratic DILI*
-*Source: AASLD 2022 Table 9, recreated*
+*Source: AASLD 2022 Table 9, recreated (Hospitalization row under Immediate Management; Amanita and defibrotide rows on [[aasld-2022-dili]])*
 *[[aasld-2022-dili|AASLD 2022 Practice Guidance: Drug, Herbal, and Dietary Supplement-Induced Liver Injury]]*
-*APAP = acetaminophen · NAC = N-acetylcysteine · ALF = acute liver failure · ICI = immune checkpoint inhibitor · IV = intravenous*
+*APAP = acetaminophen · NAC = N-acetylcysteine · ALF = acute liver failure · ICI = immune checkpoint inhibitor*
 
 - ACG adds antihistamines (diphenhydramine, hydroxyzine) for symptomatic pruritus; ursodeoxycholic acid efficacy in acute and chronic DILI not established ([[acg-2021-dili]]).
 
 ### Treatment of DILI-Associated ALF
 
-- **NAC** — consider in **adults with early-stage ALF**, given its good safety profile and some evidence of efficacy in early coma stage (Rec 7, Conditional / Low); AASLD: a short IV course may benefit hospitalized adults with DILI-related ALF (GS 40)
+- **NAC** — consider in **adults with early-stage ALF**, given its good safety profile and some evidence of efficacy in early coma stage (Rec 7, Conditional / Low); AASLD: a short intravenous (IV) course may benefit hospitalized adults with DILI-related ALF (GS 40)
   - IV regimen referenced by AASLD Table 9 (Table 10): 150 mg/kg over 15–60 min, then 12.5 mg/kg/h over 4 h, then 6.25 mg/kg/h over 16 h
-  - Non-APAP ALF randomized controlled trial: overall survival endpoint **not met**; in **early coma grade (I–II)** transplant-free survival **52% NAC vs 30% placebo**; DILI subgroup (n=42) **58% vs 27%**
+  - Non-APAP ALF trial: overall survival endpoint not met; transplant-free survival better with NAC in **early coma grade (I–II)**
 - **Against NAC for children with severe DILI-ALF** (Rec 8, Conditional / Low; AASLD GS 40) — IV NAC in children with non-APAP ALF gave *lower* 1-year survival
 - Transplant referral: [[#Immediate Management]] item 5
 
@@ -244,8 +241,7 @@ Roussel Uclaf Causality Assessment Method (RUCAM), also known as the Council for
 2. **Add a short corticosteroid course** for severe hepatitis, impaired liver function, or **no improvement in liver tests within 30 days** of stopping the agent
 
 - Dose: the US dose is AASLD's (40–60 mg prednisone, often tapered in 1–3 months — [[#Supportive and Drug-Specific Therapy]]). The 2025 European AIH guideline instead advises predniso(lo)ne 0.5 mg/kg/day with rapid taper to withdrawal within 1–2 months ([[easl-2025-autoimmune-hepatitis]]).
-- Corticosteroid benefit was clearest in severe cases meeting **nR-based Hy's law — ALT >3× ULN and total bilirubin >2× ULN** — without biochemical resolution within 30 days. These parameters differ from the ACG prognostic "nr Hy's law" under [[#Severity Assessment]].
-- **When the diagnosis is still open, biopsy settles it** — confirming AIH-like lesions histologically and excluding other entities. Timing is a judgement call driven by the severity of the ALT elevation.
+- Corticosteroid benefit was clearest in severe cases meeting **nR-based Hy's law — ALT >3× ULN and total bilirubin >2× ULN** — without biochemical resolution within 30 days (not the ACG prognostic "nr Hy's law" above).
 
 ```mermaid
 flowchart TD
@@ -279,20 +275,15 @@ flowchart TD
 - High index of suspicion; exclude more common causes of acute liver injury, including a flare of the underlying disease ([[acg-2021-dili]] Rec 14, Strong / Low)
 - Decide on potentially hepatotoxic drugs case by case by risk vs benefit (Rec 15, Conditional / Low)
 - No data support a specific monitoring plan; patients should promptly report new symptoms (scleral icterus, abdominal pain/discomfort, nausea/vomiting, itching, dark urine); reasonable to check liver biochemistries every **4–6 weeks**, especially during the **first 6 months** (Rec 16, Conditional / Very low)
-- DILI with underlying chronic liver disease (CLD) carried higher mortality in DILIN (16% vs 5.2%); pre-existing liver disease raises risk with selected drugs (methotrexate, antituberculosis therapy) and of poor outcomes (AASLD GS 11)
+- DILI with underlying chronic liver disease (CLD) carried higher mortality in DILIN (16% vs 5.2%) ([[acg-2021-dili]]); pre-existing liver disease raises risk with selected drugs (methotrexate, antituberculosis therapy) and of poor outcomes (AASLD GS 11)
 - Decompensated cirrhosis with chronic hepatitis C → avoid protease inhibitors; obeticholic acid above the recommended dose has been associated with decompensation in PBC with Child-Pugh B/C cirrhosis ([[acg-2021-dili]] KC 3)
 
 ### DILI as an ACLF Precipitant
 
-*[[aasld-easl-2026-aclf-global-consensus|2026 global multisociety acute-on-chronic liver failure (ACLF) consensus]], Statements 23–30. ACLF definition, organ failures and grading: [[acute-on-chronic-liver-failure]].*
+*Stop-the-agent, prognosis and transplant-referral statements live on [[acute-on-chronic-liver-failure|acute-on-chronic liver failure (ACLF)]] → Precipitant-Specific Treatment. DILI-specific points from the [[aasld-easl-2026-aclf-global-consensus|2026 global multisociety ACLF consensus]]:*
 
-- **DILI and herb-induced liver injury (HILI) cause up to 10% of ACLF** in some series
-- **Structured diagnosis** — exposure history, injury pattern, exclusion of competing causes, causality tools (CIOMS/RUCAM/RECAM support but never replace multidisciplinary judgment) (Statement 23, C1); separate from spontaneous progression by timing, pattern, trajectory after withdrawal (Statement 24, C1)
-- **Biopsy not routine** — consider if immune-mediated DILI/HILI, ICI hepatotoxicity, rejection, or infiltrative disease is suspected; **transjugular route with coagulopathy, thrombocytopenia, or ascites** (Statement 25, C2)
-- **Risk** (Statement 27, C2): hepatocellular → rapid deterioration · cholestatic/mixed → protracted course; worse with HDS and antituberculosis drugs; conventional ACLF scores may underestimate risk — **total bilirubin and serum lactate are independent prognostic factors**
-- **Stop the offending agent immediately — mandatory**; withdrawal alone may not reverse established ACLF (Statement 28, C1)
-- **Aetiology-specific therapy or antidotes where available** (Statement 29, A2) — agents as in the table above; consensus Table 4 adds extracorporeal support (molecular adsorbent recirculating system [MARS]) or plasma exchange in selected severe cases
-- **Early transplant-centre referral, especially with progressive disease or high-risk features** (Statement 30, A1) — ACLF grade 2–3 not improving after withdrawal carries high short-term mortality
+- Causality tools (CIOMS/RUCAM/RECAM) support but never replace multidisciplinary judgment (Statement 23, C1); separate DILI from spontaneous progression by timing, pattern and trajectory after withdrawal (Statement 24, C1)
+- **Biopsy not routine** — consider if immune-mediated DILI or immune-mediated herb-induced liver injury, ICI hepatotoxicity, rejection, or infiltrative disease is suspected; **transjugular route with coagulopathy, thrombocytopenia, or ascites** (Statement 25, C2)
 
 ### Monitoring on Hepatotoxic Drugs
 
@@ -302,17 +293,13 @@ flowchart TD
 
 - Accelerated-injury risk factors: **active alcohol use, pre-existing liver disease, diabetes, hyperlipidemia, [[obesity]]**
 - **Annual liver elastography** to monitor drugs like methotrexate that cause *silent fibrosis* — not likely applicable to most other DILI drugs (GS 57)
-- American College of Rheumatology (ACR) 2008 (rheumatoid arthritis): laboratory tests at baseline → every 2–4 weeks for the first 3 months → every 8–12 weeks for 3–6 months → every 12 weeks beyond 6 months. Updated 2021 guidance restricts methotrexate in suspected [[nafld-masld|nonalcoholic fatty liver disease (NAFLD)]] to normal liver tests and no advanced fibrosis (stage 3 or 4) on noninvasive testing
-- 2020 dermatology (psoriasis) guidance: fibrosis-4 index and [[liver-stiffness-measurement|transient elastography]] at baseline and annually with hepatotoxicity risk factors; laboratory tests at baseline and every 3–6 months; [[liver-biopsy|liver biopsy]] for abnormal elastography or persistent liver test elevations; after **3.5–4.0 g cumulative dose**, elastography and/or biopsy for all recipients
-- Roenigk Classification System = recognized histologic grading for methotrexate fibrosis and fatty change; ACG 2021 does not print its grades ([[acg-2021-dili]])
+- Suspected [[nafld-masld|nonalcoholic fatty liver disease (NAFLD)]]: updated 2021 rheumatology guidelines restrict methotrexate to those with normal liver tests without advanced hepatic fibrosis (stage 3 or 4) on noninvasive testing ([[aasld-2022-dili]])
+- Rheumatology (2008) and dermatology (2020 psoriasis) lab and [[liver-stiffness-measurement|transient elastography]] schedules: [[aasld-2022-dili]]. Dermatology: [[liver-biopsy|liver biopsy]] for abnormal elastography or persistent liver test elevations; after **3.5–4.0 g cumulative dose**, elastography and/or biopsy for all recipients
 
 #### Isoniazid
 
-- Baseline liver tests for all have not proved better than assessing for symptoms of hepatitis
 - **Monthly** liver tests generally reserved for baseline abnormalities, viral hepatitis, heavy alcohol use, other hepatotoxic drugs, underlying liver disease, human immunodeficiency virus (HIV) infection, or current/recent pregnancy; periodic tests can be done if **>35 years** (details left to local and state programs)
-- GS 56: educate patients to report hepatitis symptoms; monthly testing has not been shown to reduce clinically significant injury and can cause premature discontinuation, though many specialty societies advise baseline and on-treatment monitoring in high-risk patients
-- Still a leading cause of DILI-related ALF; latent tuberculosis (TB) treatment has shifted from 6–9 months of isoniazid to 3–4-month combination regimens with lower hepatotoxicity risk
-- Reintroduction after DILI → recurrent injury in only 10%, but only for active, drug-resistant TB
+- GS 56: educate patients to report hepatitis symptoms; monthly testing has not been shown to reduce clinically significant injury and can cause premature discontinuation
 
 #### Statins
 

@@ -6,6 +6,55 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-05] lint | 06:00 pass ($10 cap)
+
+**Git:** pulled (already up to date); no untracked files under `raw/`.
+
+**Partial ingests:** none.
+
+**Daily fetch:** nothing downloaded. Every remaining `needed-sources.md` download row is 🔒 (Eckardt 1992, WHO 5th ed.) or 🌐 (CDC, NIH OI guidelines), and none is eligible for the cron.
+
+**Ingest:** nothing qualified. Of the 11 non-lecture `raw/` files with no source page `raw:` line, 7 are USMSTF/ASGE co-published twins covered by their twin pages, 3 are NCCN (EULA skip), and 1 is IANS 2024 (no text layer). Lectures are gated and were left untouched.
+
+**Quality review / slim — [[drug-induced-liver-injury]]: `verified:` + `quality_reviewed:` set** (carried over from the previous pass, which reviewed the page but could not check it):
+
+- Slimmed from ~4,400 to ~3,950 body words (word count is inflated by the tables). Still over the ceiling, but the rest is decision content: ADDT tables, DI-ALH criteria, and the Table 9 doses.
+  - ACLF section cut to the 2 DILI-specific statements (23–25); stop-agent, prognosis and referral now link to [[acute-on-chronic-liver-failure]], which already owns them.
+  - Cut: methotrexate rheumatology/dermatology lab schedules (now a link), isoniazid background, NAC trial percentages, US ALFSG figures, RUCAM reliability coefficient and gold-standard line, AASLD Figure 1 extended differential list, Amanita and defibrotide rows (on [[aasld-2022-dili]]).
+- Gate: 0 ABSENT, 0 OTHER; 1 NOMATCH (the ICI row, supported by the verifier).
+- A fresh verifier checked ~180 claims and found 4 minor issues, all confirmed in the PDF text and fixed:
+  - Björnsson criteria: "four or five = probable" → "the first four define probable" (EASL p. 464).
+  - 16% vs 5.2% CLD mortality re-attributed to ACG 2021 (p. 893).
+  - Statement 25: "immune-mediated" now applies to herb-induced injury as well.
+  - UDCA "mg/kg/day" → "mg/kg" as printed in AASLD Table 9.
+- Restored 2 carded facts the slim had removed: methotrexate in suspected NAFLD (normal liver tests, no stage 3–4 fibrosis), and the L-carnitine and cholestyramine rows of Table 9. A second fresh check on those lines found all supported.
+- *Fix every copy:* the [[easl-2025-autoimmune-hepatitis]] source page already gives the Björnsson rule correctly; no wiki or card copies of the other 3 errors.
+
+**Card edits (`drug-induced-liver-injury`, `page_updated:` not bumped):**
+
+- [dba005] Back Extra trimmed to what is on the page.
+- [dba014] re-sourced from the ACLF consensus to the AASLD Table 9 rows.
+- [dba015] moved to `acute-on-chronic-liver-failure` [f4002b] (its fact lives there); its Back Extra was trimmed to that page.
+- [dba00d] and [dba010] Back Extras trimmed.
+- 5 broken `{at:}` anchors re-pointed.
+- Not built: the 05:00 pass rebuilds.
+
+**Coverage gap filled — [[plasma-cell-rich-rejection]] (new, `verified:`):**
+
+- Built from AASLD/AST 2025 (Q15 text, Rec 40, Rec 54, Table 6 Banff criteria, Table 9, Figure 3B) and EASL 2025 (p. 485), with the PDF passages open.
+- Contents: recurrent AIH vs PCR pearl, differential table, and the Figure 3B flowchart, moved off [[liver-transplantation]]. That page keeps the table row plus a link, and `updated:` was bumped.
+- Contradiction surfaced: frequency is 3%–5% in AASLD/AST vs 1%–2% in adults (EASL); the US figure is used.
+- Gate: 0 ABSENT/OTHER/NOMATCH. A fresh verifier checked ~38 claims and rendered Table 6 and Figure 3B. It found 1 minor issue: Rec 40 is limited to adults, now added.
+- Index row added; queue item removed and renumbered.
+- Inline links added on [[antibody-mediated-rejection-liver-transplant]], [[t-cell-mediated-rejection-liver-transplant]], [[autoimmune-hepatitis]] and [[abnormal-liver-tests-after-liver-transplant]] (link-only edits).
+- Cards: new file `plasma-cell-rich-rejection` with [c4c001] (Rec 40) and [c4c002] (Banff >30%, non-AIH indication). LT [1a300f] retired as merged into [c4c001]. It had credited the EASL "AIH doses" statement to AASLD/AST; it is now attributed correctly in the Back Extra.
+
+**Hygiene:** 0 unescaped table pipes, 0 stubs, no `.DS_Store`; the only broken wiki links are historical ones inside `log.md`.
+
+**Not run (budget):** stalest-page review (the NCCN pair still heads the queue pending Nick's EULA call; next are [[autoimmune-pancreatitis]] and [[cirrhosis]]); slim long pages beyond DILI. Stub expansion: nothing qualified (0 stubs).
+
+---
+
 ## [2026-12-05] lint | Quality review — release sweep ($10 cap)
 
 **Skipped (NCCN EULA, pending Nick's call):** [[gallbladder-cancer]], [[somatostatin-analogs]], [[igg4-related-cholangitis]], [[gastroenteropancreatic-neuroendocrine-tumors]] — each cites an unverified NCCN source page that cannot be re-read.

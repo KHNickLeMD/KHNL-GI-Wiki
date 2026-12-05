@@ -64,7 +64,7 @@ Signature features ([[aasld-ast-2025-liver-transplant-graft-complications]], Tab
 *Workup: see [[abnormal-liver-tests-after-liver-transplant]] — post-transplant AMR presents as otherwise unexplained graft dysfunction.*
 
 - **TCMR**, early and late — the main alternative; late TCMR shows fewer blastic lymphocytes, more interface/perivenular necroinflammation, less venous endotheliitis.
-- **Plasma cell-rich rejection (PCR)** — >30% plasma cells in portal/perivenular infiltrates, prevalent central perivenulitis, higher incidence of portal microvascular C4d deposition. Whether PCR is a presentation of AMR or a separate entity is unresolved.
+- **[[plasma-cell-rich-rejection|Plasma cell-rich rejection (PCR)]]** — >30% plasma cells in portal/perivenular infiltrates, prevalent central perivenulitis, higher incidence of portal microvascular C4d deposition. Whether PCR is a presentation of AMR or a separate entity is unresolved.
 - **Chronic ductopenic rejection (CDR)** — bile duct atrophy/pyknosis in the majority of ducts, foam-cell obliterative arteriopathy or duct loss in >50% of portal tracts, perivenular fibrosis.
 - **Recurrent disease**, [[biliary-stricture|biliary]] and vascular complications (e.g. hepatic artery thrombosis) — must be excluded, particularly for chronic AMR.
 
