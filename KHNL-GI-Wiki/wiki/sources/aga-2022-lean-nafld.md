@@ -3,7 +3,8 @@ title: "AGA Clinical Practice Update: Diagnosis and Management of Nonalcoholic F
 category: source
 tags: [nafld, masld, lean-nafld, nash, steatosis, fibrosis, fib-4, elf, vcte, mre, liver, aga, clinical-practice-update]
 created: 2026-09-15
-updated: 2026-09-15
+updated: 2026-12-05
+verified: 2026-12-05
 sources: []
 raw: "GI Guidelines/AGA/AGA 2022 CPU NAFLD in Lean Individuals.pdf"
 ---
@@ -16,7 +17,7 @@ raw: "GI Guidelines/AGA/AGA 2022 CPU NAFLD in Lean Individuals.pdf"
 - **DOI:** [10.1053/j.gastro.2022.06.023](https://doi.org/10.1053/j.gastro.2022.06.023)
 - **Type:** guideline (American Gastroenterological Association [AGA] Institute Clinical Practice Update — expert review)
 
-**Grading:** Ungraded — the source attaches no evidence grade or strength of recommendation to any statement. It issues **15 numbered Best Practice Advice (BPA) statements**, numbered 1–15 by the document itself. The update was commissioned and approved by the AGA Institute Clinical Practice Updates Committee and the AGA Governing Board, underwent internal peer review by the Clinical Practice Updates Committee, and external peer review through the standard procedures of *Gastroenterology*; it did not undergo formal systematic review or Grading of Recommendations Assessment, Development and Evaluation (GRADE) rating.
+**Grading:** Ungraded — the source attaches no evidence grade or strength of recommendation to any statement. It issues **15 numbered Best Practice Advice (BPA) statements**, numbered 1–15 by the document itself. The update was commissioned and approved by the AGA Institute Clinical Practice Updates Committee and the AGA Governing Board, underwent internal peer review by the Clinical Practice Updates Committee, and external peer review through the standard procedures of *Gastroenterology*.
 
 ---
 
@@ -146,7 +147,7 @@ For risk stratification, the update endorses noninvasive tests (NITs) over routi
 
 ### HCC surveillance (BPA 15)
 - Cirrhosis, whether secondary to NAFLD or other causes, is a well-established risk factor for incident HCC.
-- AASLD and most guidelines recommend considering HCC screening in **all patients with cirrhosis**.
+- AASLD guidelines, along with most experts, recommend considering HCC screening in **all patients with cirrhosis**.
 - **Abdominal ultrasound with or without serum α-fetoprotein, twice per year**, should be offered to all patients with cirrhosis including lean patients with NAFLD-related cirrhosis.
 - Consider patient age, overall health status and comorbidities, functional status, and personal preferences for screening and willingness to undergo treatment should HCC be diagnosed.
 

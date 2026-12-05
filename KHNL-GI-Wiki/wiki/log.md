@@ -6,6 +6,19 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-05] lint | Quality review sweep ($10 cap)
+
+**Git:** pulled (already up to date).
+
+**Skipped:** `gallbladder-cancer` (queue #1) — primary source is NCCN 2026 Biliary Tract Cancers, whose EULA bars LLM use; needs Nick's decision on NCCN-sourced pages.
+
+**Pages reviewed:**
+
+- [[plasma-cell-rich-rejection]] — review: already meets both guides (Rec 40/54, Banff Table 6, Figure 3B role-class flowchart with 4-line caption, EASL used only for gaps with the frequency contradiction surfaced). Edits: LoE expanded on first use; blank line before See Also. Gate: 0 ABSENT/OTHER/NOMATCH (2 FAR = EASL figures, correct file). Independent verification of this same content ran earlier today (06:00 pass, ~38 claims) and no clinical line changed, so `verified: 2026-12-05` stands; `quality_reviewed` set.
+- [[lean-nafld]] — review + verify. *Source pages first:* [[aga-2022-lean-nafld]] (fresh verifier, ~150 claims, all 15 BPAs captured): 2 minor fixed (unsourced "no systematic review/GRADE" clause removed; BPA 15 discussion "most experts", not "most guidelines") → `verified`. [[aga-2021-lifestyle-modification-nafld]] (~110 claims, all 10 BPAs captured): 8 minor fixed (ILI vs standard structured education comparator; Framingham "odds", not risk; ACC/AHA CVD stratification is a "suggest"; abstract-box BPA 7 omits "not a replacement"; abstract/body divergence also in BPAs 8 and 10; Table 1 prevalence scope; vitamin C also discussed; unsourced "no systematic review" removed) → `verified`. *Page review* (subagent): **management fix** — pitfall said AASLD 2023 refers at ELF 9.8 with VCTE ≥12; AASLD Figure 2 bands VCTE <8.0 / 8–12 / >12 kPa and ELF <7.7 / 7.7–9.8 / >9.8 and refers intermediate **and** high. Pearl corrected (8.4-y cohort's lean patients had *more* advanced baseline fibrosis); outdated AASLD-2018 "no screening" contrast replaced with AASLD 2023 GS 4/9/11; ELF meta-analysis row re-scoped; alcohol hedge restored; AASLD 2023 lean section added (same BMI cut-points, no genetic testing). Contradiction surfaced: AASLD 2023 narrative says weight loss "may not be appropriate" in lean patients vs AGA 2022 BPA 12's 3%–5% target — AGA's numbered BPA leads (AASLD's is not a guidance statement); Nick may prefer otherwise. Monitoring rows that repeated the flowchart removed. Figure 1 flowchart already role-class with caption. Gate: 6 ABSENT (AGA Figure 1 / AASLD Figure 2 values, confirmed on rendered pages by both verifiers), 1 NOMATCH (AGA 2021 BPA 5, confirmed). *Independent check* (~110 claims): 0 management, 1 minor — dashed line leaves the FIB-4 1.3–2.66 branch, not the FIB-4 box → removed from Mermaid, described in caption. `quality_reviewed` + `verified` set. *Copies:* no other copies of the fixed claims in `wiki/` or cards; card [1a5003] consistent. Not added: AGA 2021 "up to 40% normal weight" vs AGA 2022 "7%–20% lean" disagreement isn't recorded on either source page yet.
+
+---
+
 ## [2026-12-05] lint | 06:00 pass ($10 cap)
 
 **Git:** pulled (already up to date); no untracked files under `raw/`.

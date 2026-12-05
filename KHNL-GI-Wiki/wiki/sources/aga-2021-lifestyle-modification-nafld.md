@@ -3,7 +3,8 @@ title: "AGA Clinical Practice Update on Lifestyle Modification Using Diet and Ex
 category: source
 tags: [nafld, masld, nash, mash, lifestyle, diet, exercise, weight-loss, mediterranean-diet, alcohol, sarcopenia, obesity, cirrhosis, liver, aga, cpu]
 created: 2026-09-14
-updated: 2026-09-14
+updated: 2026-12-05
+verified: 2026-12-05
 sources: []
 raw: "GI Guidelines/AGA/AGA 2021 CPU Lifestyle Modification in NAFLD.pdf"
 ---
@@ -17,7 +18,7 @@ raw: "GI Guidelines/AGA/AGA 2021 CPU Lifestyle Modification in NAFLD.pdf"
 - **DOI:** [10.1053/j.gastro.2020.11.051](https://doi.org/10.1053/j.gastro.2020.11.051)
 - **Type:** guideline (American Gastroenterological Association [AGA] Institute Clinical Practice Update — Expert Review)
 
-**Grading:** This Expert Review is **ungraded**. It carries **10 Best Practice Advice (BPA) statements** and states no Grading of Recommendations Assessment, Development and Evaluation (GRADE) certainty ratings, no strength-of-recommendation labels, and no evidence levels. Commissioned and approved by the AGA Institute Clinical Practice Updates (CPU) Committee and the AGA Governing Board; internal peer review by the CPU Committee plus external peer review through standard *Gastroenterology* procedures. Not based on a formal systematic review.
+**Grading:** This Expert Review is **ungraded**. It carries **10 Best Practice Advice (BPA) statements** and states no Grading of Recommendations Assessment, Development and Evaluation (GRADE) certainty ratings, no strength-of-recommendation labels, and no evidence levels. Commissioned and approved by the AGA Institute Clinical Practice Updates (CPU) Committee and the AGA Governing Board; internal peer review by the CPU Committee plus external peer review through standard *Gastroenterology* procedures.
 
 ---
 
@@ -29,7 +30,7 @@ The central quantitative message is a **dose–response ladder between percent t
 
 Three qualifying situations get their own advice. **Normal-weight ("lean") NAFLD** — which accounts for up to 40% of the NAFLD population — benefits from the same intervention at a lower weight-loss threshold. **Alcohol** is restricted or eliminated, on the strength of prospective data showing harm at intake levels previously considered low. **Sarcopenia in NASH cirrhosis** inverts the usual advice: these patients need protein and calories, not a deficit, and a caloric deficit is explicitly to be avoided.
 
-Co-existing metabolic disease is the other half of management. Obesity, type 2 diabetes, hypertension, dyslipidemia, cardiovascular disease (CVD), and obstructive sleep apnea (OSA) are all highly prevalent in NAFLD and NASH (Table 1), and cardiovascular disease remains a leading cause of death in this population — so the update directs that these comorbidities be sought actively and managed aggressively, with CVD risk stratification and treatment per American College of Cardiology (ACC)/American Heart Association (AHA) guidelines.
+Co-existing metabolic disease is the other half of management. Obesity, type 2 diabetes, hypertension, dyslipidemia, cardiovascular disease (CVD), and obstructive sleep apnea (OSA) are common in NAFLD and NASH (Table 1 gives pooled prevalence for obesity, diabetes, hyperlipidemia, hypertriglyceridemia, hypertension and metabolic syndrome), and cardiovascular disease remains a leading cause of death in this population — so the update directs that these comorbidities be sought actively and managed aggressively, and suggests CVD risk stratification and treatment per American College of Cardiology (ACC)/American Heart Association (AHA) guidelines.
 
 ---
 
@@ -51,7 +52,7 @@ Co-existing metabolic disease is the other half of management. Obesity, type 2 d
 **Best Practice Advice 6:** The effect of specific hypocaloric diets, such as low-carbohydrate/high-protein diets, meal-replacement protocols, intermittent fasting, and vitamin supplementation, on histologic NAFLD/NASH end points have not been adequately studied; however, there are potential benefits of certain hypocaloric diets to treat patients with NAFLD, which require an individual approach before prescribing.
 
 **Best Practice Advice 7:** Regular physical activity should be considered to patients with NAFLD with a target of 150–300 minutes of moderate-intensity or 75–150 minutes of vigorous-intensity aerobic exercise per week. Resistance training can be complementary to aerobic exercise but not a replacement.
-> The abstract summary box adds two sentences to this statement: "Resistance training exercise can be complementary to aerobic exercise and can have independent effects on NAFLD. The impact of exercise on NAFLD can enhance the positive effect of hypocaloric diet."
+> The abstract summary box words this differently: "Resistance training exercise can be complementary to aerobic exercise and can have independent effects on NAFLD. The impact of exercise on NAFLD can enhance the positive effect of hypocaloric diet." — it omits the body text's "not a replacement" qualifier.
 
 **Best Practice Advice 8:** Patients with NAFLD should be evaluated for co-existing metabolic conditions, such as obesity, diabetes mellitus, hypertension, dyslipidemia, CVD, and obstructive sleep apnea. These comorbidities should be managed aggressively.
 
@@ -74,7 +75,7 @@ Co-existing metabolic disease is the other half of management. Obesity, type 2 d
 
 Supporting data as printed in the update:
 
-- **Randomized controlled trial (RCT) of 48 weeks of intensive lifestyle intervention (ILI)** — caloric reduction + physical activity + structured education. Control group had no significant change in weight; the ILI group lost **9.3% TBW on average**. Participants with **≥7% TBW loss** had significant improvement in steatosis, lobular inflammation, hepatocyte ballooning, and NAFLD activity score — **although no change in fibrosis was seen**.
+- **Randomized controlled trial (RCT) of 48 weeks of intensive lifestyle intervention (ILI)** (caloric reduction + physical activity) vs standard structured education. Control group had no significant change in weight; the ILI group lost **9.3% TBW on average**. Participants with **≥7% TBW loss** had significant improvement in steatosis, lobular inflammation, hepatocyte ballooning, and NAFLD activity score — **although no change in fibrosis was seen**.
 - **Prospective cohort, 1 year of ILI** — the stratified histologic yield:
   - **5%–6.99% TBW loss** → 65% had improvement in steatosis
   - **7%–8.99% TBW loss** → 64% had NASH resolution
@@ -95,7 +96,7 @@ Supporting data as printed in the update:
 - **Composition of the Med diet:** daily consumption of fresh vegetables, fruit, legumes, minimally processed whole grains, and fish, along with omega-3 fatty acids such as olive oil, nuts, and seeds as the primary fat sources, with **minimal to low consumption of dairy and red and processed meat**.
 - The Med diet is the most studied diet for NAFLD/NASH; its effect is attributed to bioactive compounds and phytochemicals with antioxidant/anti-inflammatory capacity (fibers, monounsaturated and omega-3 fatty acids, phytosterols).
 - Among adults with NAFLD, the Med diet — **even in the absence of weight loss** — leads to a reduction in hepatic steatosis with an increase in insulin sensitivity compared with a low-fat, high-carbohydrate diet.
-- **Framingham Heart Study:** for every standard-deviation increase in the Mediterranean Diet Score, risk for **incident fatty liver decreased by 26%**. Higher score also associated with reduced liver fat accumulation and severity.
+- **Framingham Heart Study:** for every standard-deviation increase in the Mediterranean Diet Score, the odds of **incident fatty liver decreased by 26%**. Higher score also associated with reduced liver fat accumulation and severity.
 - **Meat thresholds associated with NAFLD (limit these):**
 
 | Meat category | Intake associated with NAFLD |
@@ -150,7 +151,7 @@ Supporting data as printed in the update:
 | Metabolic syndrome | 42.5 | 70.7 |
 
 - **Obstructive sleep apnea** is a common comorbidity associated with higher morbidity and mortality — **investigation for OSA may be warranted**.
-- **CVD remains one of the major causes of death** among those with NAFLD/NASH. All patients with NAFLD and co-existing metabolic conditions (obesity, diabetes mellitus, hypertension, hyperlipidemia) should be **risk-stratified for CVD and treated per ACC/AHA guidelines**, in addition to weight-management strategies as described in the AGA POWER program.
+- **CVD remains one of the major causes of death** among those with NAFLD/NASH. All patients with NAFLD and co-existing metabolic conditions (obesity, diabetes mellitus, hypertension, hyperlipidemia): the update **suggests** they be **risk-stratified for CVD and treated per ACC/AHA guidelines**, in addition to weight-management strategies as described in the AGA POWER program.
 - Among those with NAFLD, it is estimated that **1 in 4 might have NASH**.
 
 ### Alcohol (BPA 9)
@@ -185,12 +186,12 @@ Supporting data as printed in the update:
 
 ## Contradictions / Open Questions
 
-- **Internal inconsistency in the source.** The abstract summary box and the bolded in-text statements are not word-identical for BPAs 4, 5, 6, 7, and 9. The substantive divergence is **BPA 5**: the body text defines the group as *normal-weight* NAFLD at **BMI ≤25 (non-Asian) / ≤23 (Asian) kg/m²**, while the abstract box calls it *lean* NAFLD at **26 / 24 kg/m²**. The weight-loss target (3%–5%) is the same in both.
+- **Internal inconsistency in the source.** The abstract summary box and the bolded in-text statements are not word-identical for BPAs 4, 5, 6, 7, 8, 9, and 10 (the abstract-box BPA 8 omits obstructive sleep apnea; BPA 10 reads "might require" where the body says "can require"). The substantive divergence is **BPA 5**: the body text defines the group as *normal-weight* NAFLD at **BMI ≤25 (non-Asian) / ≤23 (Asian) kg/m²**, while the abstract box calls it *lean* NAFLD at **26 / 24 kg/m²**. The weight-loss target (3%–5%) is the same in both.
 - **Weight-loss ladder vs [[aasld-2023-nafld]].** American Association for the Study of Liver Diseases (AASLD) 2023 guidance (weight-loss text beside guidance statement [GS] 20) says **3–5%** improves steatosis and **>10%** is generally required to improve NASH and fibrosis; this update gives **≥5%** / **≥7%** / **≥10%**. AASLD allows steatosis benefit from 3% and gives no separate NASH rung below 10%; this update sets ≥5% and ≥7% in NASH. Both are guideline-tier; AASLD 2023 is newer, so [[nafld-masld]] continues to assert the AASLD ladder, with this update's numbers alongside. Note the populations differ: BPA 2 is stated **among patients with NASH**, and this update's own 3%–5% figure appears in **normal-weight NAFLD** (BPA 5).
 - **Alcohol.** This update (2021) restricts alcohol in all adults with NAFLD without a fibrosis-stage threshold; [[aasld-2023-nafld]] (GS 7) specifies **complete abstinence at ≥F2 fibrosis**. Not a contradiction in direction — AASLD is more specific about where abstinence becomes mandatory. The newer AASLD framing governs on [[nafld-masld]].
 - **Vitamin E.** This update describes vitamin E as "currently recommended" for biopsy-proven NASH in adults without diabetes but stresses no fibrosis benefit and the prostate-cancer/all-cause-mortality signal; [[aasld-2023-nafld]] GS 26 gives a dose (rrr-α 800 IU/day) that this update does not print.
 - **No fibrosis benefit from exercise alone.** The update reports a nonsignificant trend for alanine aminotransferase with exercise alone and no fibrosis end point — the antifibrotic claim for lifestyle rests on weight loss (≥10% TBW), not on exercise dose.
-- **Not addressed:** this 2021 update predates the MASLD/metabolic dysfunction-associated steatohepatitis (MASH) nomenclature change, [[resmetirom]], and [[semaglutide]]'s MASH indication; it says nothing about pharmacotherapy for MASH beyond vitamin E, and nothing about noninvasive-test-guided monitoring of the lifestyle response.
+- **Not addressed:** this 2021 update predates the MASLD/metabolic dysfunction-associated steatohepatitis (MASH) nomenclature change, [[resmetirom]], and [[semaglutide]]'s MASH indication; on pharmacotherapy it discusses only vitamin E and high-dose vitamin C (conflicting fibrosis data; not ready for routine use), and nothing about noninvasive-test-guided monitoring of the lifestyle response.
 
 ---
 

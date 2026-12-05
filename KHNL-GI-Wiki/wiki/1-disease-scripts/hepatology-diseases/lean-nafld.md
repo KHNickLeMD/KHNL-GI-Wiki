@@ -4,6 +4,8 @@ category: disease-script
 tags: [nafld, masld, lean-nafld, nash, steatosis, fibrosis, fib-4, elf, vcte, mre, liver, hpb, aga, clinical-practice-update]
 created: 2026-09-20
 updated: 2026-12-05
+quality_reviewed: 2026-12-05
+verified: 2026-12-05
 sources: [aga-2022-lean-nafld, aasld-2023-nafld, aga-2021-lifestyle-modification-nafld]
 ---
 
@@ -49,18 +51,19 @@ sources: [aga-2022-lean-nafld, aasld-2023-nafld, aga-2021-lifestyle-modification
 
 - Basis: Centers for Disease Control and Prevention and World Health Organization (WHO) normal BMI **18.5–24.9 kg/m²**; WHO lower cutoffs for Asian ancestry (overweight **23–27.5**, obesity **>27.5 kg/m²**).
 - "Lean NAFLD" preferred over "nonobese NAFLD."
+- [[aasld-2023-nafld]] uses the same cut-points (<25 kg/m², or <23 kg/m² in Asian individuals).
 - Earlier American Gastroenterological Association (AGA) update ([[aga-2021-lifestyle-modification-nafld]]) defined *normal-weight* NAFLD as **≤25 / ≤23 kg/m²** (its abstract box prints 26 / 24); the 2022 definition above is newer and wins.
 - **7%–20%** of NAFLD patients are lean.
 
 > [!pearl] Lean NAFLD is not benign
-> Less advanced fibrosis at baseline than nonlean NAFLD, yet higher liver-related death (8.4-y cohort) and severe liver disease (~20-y registry), independent of weight gain — stratify every lean patient with noninvasive tests ([[aga-2022-lean-nafld]]).
+> Mostly milder fibrosis at baseline, yet vs overweight/obese NAFLD: higher liver-related death (small biopsy cohort, median 8.4 y) and higher risk of severe liver disease (Swedish registry, nearly 20 y); risk is independent of weight gain — stratify every lean patient with noninvasive tests ([[aga-2022-lean-nafld]]).
 
 **Who to screen (BPA 4, 5):**
 
 - **Lean general population — do not screen** (low prevalence).
 - **Lean, age >40 y, with type 2 diabetes mellitus (T2DM) — consider screening**, then risk-stratify for advanced fibrosis.
 - **Consider NAFLD at any BMI** with metabolic disease (T2DM, dyslipidemia, hypertension), elevated liver biochemical tests, or incidental hepatic steatosis. Initial workup is the same as nonlean; abnormal liver tests get the standard evaluation ([[abnormal-liver-chemistries]]).
-- Contrast: the American Association for the Study of Liver Diseases (AASLD; 2018 guidance, as cited by AGA 2022) does not endorse NAFLD screening.
+- American Association for the Study of Liver Diseases (AASLD) 2023 (not lean-specific) agrees: no general population-based screening (Guidance Statement [GS] 9); screen patients with diabetes for advanced fibrosis (GS 4), as well as other high-risk groups — medically complicated obesity, family history of cirrhosis, more than mild alcohol use (GS 11). AGA 2022 cites the older AASLD 2018 guidance as not endorsing NAFLD screening.
 
 ### Severity Assessment
 
@@ -76,7 +79,6 @@ flowchart TD
     F --> I["Assess for high-risk NAFLD:<br/>FIB-4"]
     I -- "≥2.67" --> M(["Referral to hepatology"])
     I -- "1.3–2.66" --> N["2nd NIT: ELF or VCTE"]
-    I -.-> M
     I -- "&lt;1.3" --> U(["Weight loss 3%–5% + exercise;<br/>reassess in 1–2 years"])
     N -- "ELF ≥9.8 or VCTE ≥8.6 kPa" --> M
     N -- "ELF &lt;9.8 or VCTE &lt;8.6 kPa" --> U
@@ -87,13 +89,13 @@ flowchart TD
     class D,E,F,I,N,Q test
     class H,M,T,U act
 ```
-*Staging and management of suspected lean NAFLD (dashed arrow = optional direct referral at FIB-4 1.3–2.66, as drawn in the source)*
+*Staging and management of suspected lean NAFLD (the source also draws an unlabeled dashed line from the FIB-4 1.3–2.66 branch to hepatology referral)*
 *Source: redrawn from Figure 1 of AGA 2022 lean NAFLD update*
 *[[aga-2022-lean-nafld|AGA 2022 Lean NAFLD Clinical Practice Update]]*
-*AST = aspartate aminotransferase · ALT = alanine aminotransferase · DILI = drug-induced liver injury · FIB-4 = fibrosis-4 index · NIT = noninvasive test · ELF = Enhanced Liver Fibrosis · VCTE = vibration-controlled transient elastography · NASH = nonalcoholic steatohepatitis · MRE = magnetic resonance elastography · FAST = FibroScan–AST · MAST = MR imaging–AST · MEFIB-4 = MRE + FIB-4*
+*NAFLD = nonalcoholic fatty liver disease · AST = aspartate aminotransferase · ALT = alanine aminotransferase · DILI = drug-induced liver injury · FIB-4 = fibrosis-4 index · NIT = noninvasive test · ELF = Enhanced Liver Fibrosis · VCTE = vibration-controlled transient elastography · NASH = nonalcoholic steatohepatitis · MRE = magnetic resonance elastography · FAST = FibroScan–AST · MAST = MR imaging–AST · MEFIB-4 = MRE + FIB-4*
 
 > [!pitfall] 8.6 kPa is the lean pathway only
-> This sequential pathway refers at **VCTE ≥8.6 kPa / ELF ≥9.8**. [[aasld-2023-nafld]] (newer, used on [[nafld-masld]]) bands VCTE **<8 / 8–12 / ≥12 kPa** for advanced fibrosis; its ELF rule-in is also 9.8.
+> This lean pathway refers at **VCTE ≥8.6 kPa or ELF ≥9.8**. The newer, not lean-specific [[aasld-2023-nafld]] pathway (Figure 2, used on [[nafld-masld]]) bands VCTE **<8.0 / 8–12 / >12 kPa** and ELF **<7.7 / 7.7–9.8 / >9.8**, and refers both intermediate and high bands to gastroenterology/hepatology.
 
 **Sequential testing (BPA 11):** if NITs (e.g., FIB-4, NAFLD fibrosis score [NFS]) are indeterminate, do a second NIT (e.g., transient elastography [TE] or MRE) to confirm stage and prognosis.
 - Rationale: 2 serologic tests, or serologic + imaging, cut indeterminate results; FIB-4 → TE raised the advanced-fibrosis detection rate nearly 7-fold in patients with T2DM in English primary care. Lean-specific data limited.
@@ -128,7 +130,7 @@ Abnormal aminotransferases also prompt exclusion of viral hepatitis, [[hereditar
 |---|---|---|
 | Covert [[alcohol-associated-liver-disease\|alcohol use]] | Alcohol Use Disorders Identification Test; carbohydrate-deficient transferrin; phosphatidylethanol | Alcohol cessation counseling |
 | [[hepatitis-c\|Hepatitis C]] | Hepatitis C antibody / RNA | [[direct-acting-antivirals\|Direct-acting antiviral]] therapy |
-| [[celiac-disease\|Celiac disease]] | Tissue transglutaminase/IgA level | Gluten-free diet |
+| [[celiac-disease\|Celiac disease]] | Tissue transglutaminase/immunoglobulin A (IgA) level | Gluten-free diet |
 | Hypothyroidism | Thyroid-stimulating hormone level | Levothyroxine |
 | [[drug-induced-liver-injury\|Drug-induced liver injury]] | Review medications: methotrexate, amiodarone, corticosteroids, valproic acid, tetracycline, amphetamines; HIV medications (combination antiretroviral therapy [cART]: didanosine, stavudine, zidovudine) | Consider alternative medications, if possible |
 
@@ -153,7 +155,7 @@ Abnormal aminotransferases also prompt exclusion of viral hepatitis, [[hereditar
 **Query alcohol consumption patterns routinely in all patients with lean NAFLD (BPA 6)** — underreported alcohol likely causes misdiagnosis of lean NAFLD.
 
 - Usual cutoff for alcohol-related liver disease rather than NAFLD: average **>14 drinks/week (women) or >21 drinks/week (men)**.
-- Intake below that still adds liver fat: drinking days/week, maximum drinks in 24 h and binge drinking each raise the odds of NAFLD → ask about pattern, not just total.
+- Intake below that likely still contributes to liver fat: drinking days/week, maximum drinks in 24 h and binge drinking each raise the odds of NAFLD → ask about pattern, not just total.
 - Biomarkers to exclude alcohol overuse: urine ethyl glucuronide (detects within **3–5 days**), blood phosphatidylethanol (within **1–2 weeks**).
 
 ### Noninvasive Tests
@@ -167,7 +169,7 @@ Abnormal aminotransferases also prompt exclusion of viral hepatitis, [[hereditar
 | FIB-4, NFS | Similar in lean and obese (despite BMI being an NFS input); high negative predictive value → good for **ruling out** advanced fibrosis |
 | VCTE | Similar in lean and obese |
 | MRE | Thought less affected by BMI/body habitus; **consider as confirmatory fibrosis test when available**; not studied in lean NAFLD |
-| ELF | Not tested in lean NAFLD; may be used as a confirmatory prognostic test until more data. General NAFLD: **7.7** → sensitivity 0.93 to exclude fibrosis; **9.80** → specificity 0.86 to diagnose fibrosis |
+| ELF | Not tested in lean NAFLD; may be used as a confirmatory prognostic test until more data. Meta-analysis (not lean-specific): low cutoff **7.7** → sensitivity 0.93 for excluding fibrosis; high cutoff **9.80** → specificity 0.86 for diagnosing fibrosis |
 
 **At-risk NASH tests** (NASH with ≥F2 fibrosis — the trial and drug-target population); **none evaluated in lean NAFLD**:
 
@@ -176,7 +178,7 @@ Abnormal aminotransferases also prompt exclusion of viral hepatitis, [[hereditar
 | **FAST** (FibroScan–AST) | Controlled attenuation parameter + TE liver stiffness + AST | 0.80–0.85 |
 | **MAST** (magnetic resonance [MR] imaging–AST) | Magnetic resonance imaging-proton density fat fraction + MRE stiffness + AST | 0.93 derivation / 0.86 validation |
 | **NIS-4** | miR-34a-5p, α-2 macroglobulin, YKL-40, glycated hemoglobin | 0.80 (discovery cohort) |
-| **MEFIB** | MRE + FIB-4 | High accuracy, excellent positive predictive value for ≥F2 |
+| **MEFIB-4** | MRE + FIB-4 | High accuracy, excellent positive predictive value for ≥F2 |
 
 ### Liver Biopsy
 
@@ -192,6 +194,7 @@ Abnormal aminotransferases also prompt exclusion of viral hepatitis, [[hereditar
 
 - Main variants: *PNPLA3* I148M, *TM6SF2* E167K, *MBOAT7*, *GCKR*, *HSD17B13* (*HSD17B13* protective).
 - Polygenic risk scores: investigational, not for clinical use; routine genotyping not advised.
+- [[aasld-2023-nafld]] agrees for lean NAFLD: genetic testing not currently recommended (does not alter management); uncommon genetic conditions (lipodystrophy, lysosomal acid lipase deficiency, hypobetalipoproteinemia) considered in selected patients.
 
 ---
 
@@ -206,6 +209,7 @@ Abnormal aminotransferases also prompt exclusion of viral hepatitis, [[hereditar
 - Exercise reduces liver fat independent of weight loss.
 - Fructose: juice/soft-drink intake was the single independent factor for NAFLD in young nonobese people without metabolic risk factors (up to **4-fold** risk) → limit fructose, especially in younger lean patients.
 - Best diet type in lean NAFLD not established.
+- **Differs from [[aasld-2023-nafld]] (newer):** recommending weight loss *may not be appropriate* for lean patients, but dietary modification and exercise may be beneficial (narrative text, not a numbered guidance statement). Both endorse diet and exercise; only AGA 2022 sets a 3%–5% weight-loss target.
 
 ### Pharmacotherapy
 
@@ -237,8 +241,8 @@ Many NASH drug trials exclude lean patients → evidence in lean NASH is inadequ
 |---|---|
 | **F2 or greater** | every **6 months to 1 year** |
 | **F0 or F1** | every **1–2 years** |
-| Low risk in the flowchart (FIB-4 <1.3, low second NIT, or low risk after hepatology assessment) | reassess in **1–2 years** |
-| Confirmed or high-risk NASH after hepatology assessment | every **6–12 months** |
+
+Flowchart-specific reassessment intervals (low risk vs confirmed/high-risk NASH): see the flowchart under [[#Severity Assessment]].
 
 ---
 

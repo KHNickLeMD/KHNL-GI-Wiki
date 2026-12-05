@@ -4,6 +4,7 @@ category: disease-script
 tags: [plasma-cell-rich-rejection, de-novo-aih, liver-transplant, rejection, dsa, c4d, immunosuppression]
 created: 2026-12-05
 updated: 2026-12-05
+quality_reviewed: 2026-12-05
 sources: [aasld-ast-2025-liver-transplant-graft-complications, easl-2025-autoimmune-hepatitis]
 verified: 2026-12-05
 ---
@@ -21,7 +22,7 @@ Late rejection of a [[liver-transplantation|liver allograft]] that looks like au
 
 ### Establishing the Diagnosis
 
-- **When to suspect:** late graft dysfunction in a recipient transplanted for a liver disease other than AIH, with liver enzyme abnormalities and AIH-like histology, with or without immunoglobulin G (IgG) elevation and/or positive autoantibodies ([[easl-2025-autoimmune-hepatitis]], LoE 3, strong recommendation)
+- **When to suspect:** late graft dysfunction in a recipient transplanted for a liver disease other than AIH, with liver enzyme abnormalities and AIH-like histology, with or without immunoglobulin G (IgG) elevation and/or positive autoantibodies ([[easl-2025-autoimmune-hepatitis]], level of evidence (LoE) 3, strong recommendation)
 - **Frequency:** 3%–5% of recipients transplanted for indications other than AIH ([[aasld-ast-2025-liver-transplant-graft-complications]]). EASL 2025 gives about 5%–10% of children and 1%–2% of adults; the US figure is used here
 - **Timing:** in 1 study, PCR occurred later than TCMR (median 56 vs 15 months) and had more advanced fibrosis (47% vs 2%); EASL: usually >6 months after transplant
 - It is not clear whether PCR is an atypical presentation of acute or chronic AMR or a separate entity (AASLD/AST)
@@ -81,6 +82,7 @@ flowchart TD
 *Source: redrawn from Figure 3B of the AASLD/AST 2025 graft-complications guideline*
 *[[aasld-ast-2025-liver-transplant-graft-complications|AASLD/AST 2025: Graft-Related Complications]]*
 *\*Includes changing cyclosporine to tacrolimus, with or without another class of IS · IS = immunosuppression · DSA = donor-specific antibody · AMR = antibody-mediated rejection · TCMR = T-cell–mediated rejection*
+
 ## See Also
 
 [[liver-transplantation]], [[t-cell-mediated-rejection-liver-transplant]], [[antibody-mediated-rejection-liver-transplant]], [[autoimmune-hepatitis]], [[liver-biopsy]], [[tacrolimus]], [[abnormal-liver-chemistries]]
