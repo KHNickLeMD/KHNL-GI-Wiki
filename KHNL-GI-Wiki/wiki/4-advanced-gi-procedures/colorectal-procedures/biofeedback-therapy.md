@@ -114,7 +114,7 @@ Suggested treatment protocol for anorectal biofeedback — American College of G
 - **Predictors of a favorable outcome** in dyssynergic defecation ([[rome-v-2026-anorectal-disorders]]): **anal digitation**, **hard stools**, **greater patient motivation**, **undergoing ≥5 sessions**, and a **prolonged balloon expulsion time**. **Psychological distress adversely affects outcomes.**
 
 > [!pitfall] How many abnormal tests it takes is version-dependent
-> ACG 2021 requires **both** ARM and BET to be abnormal; **[[rome-v-2026-dgbi|Rome V]] (2026) requires difficult-evacuation symptoms plus only 1 of 3 abnormal tests** (balloon expulsion, manometry, **or** imaging) and has dropped anal EMG. Rome V is the newer publication, so this page follows the 1-of-3 bar. Version table: [[defecation-disorders]]; test detail: [[anorectal-manometry]].
+> ACG 2021 requires **both** ARM and BET to be abnormal; **[[rome-v-2026-dgbi|Rome V]] (2026) requires difficult-evacuation symptoms plus only 1 of 3 abnormal tests** (balloon expulsion, manometry, **or** imaging) and has dropped anal EMG. ACG (a US guideline) governs here; Rome V's 1-of-3 bar is the conflicting international view. Version table: [[defecation-disorders]]; test detail: [[anorectal-manometry]].
 
 ---
 
