@@ -6,6 +6,36 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-05] lint | Quality review — release sweep ($10 cap)
+
+**Skipped (NCCN EULA, pending Nick's call):** [[gallbladder-cancer]], [[somatostatin-analogs]], [[igg4-related-cholangitis]], [[gastroenteropancreatic-neuroendocrine-tumors]] — each cites an unverified NCCN source page that cannot be re-read.
+
+**Source pages verified:**
+
+- [[acg-2021-dili]]: all 25 graded recs and 23 KCs were present and the grades were correct. **Fixed** (PDF read as rendered pages): **management error**, the rechallenge quote said "where there is a suitable alternative"; the source (p. 890) says "where a suitable alternative is unavailable". Also fixed: the SOS line (only pyrrolizidine alkaloids, not anabolic steroids, p. 892); ALF drug list scoped to "ALF resulting in liver transplantation" (p. 889); 30-day vs 60-day ALT cutoffs re-attributed (p. 885). `verified:` set.
+- [[aasld-2022-dili]] **rebuilt**. The old page had none of the 64 guidance statements, and 3 Key Points changed their scope: ischemia testing for "all" patients, NAC for early ALF with no age limit, and steroids as a flat indication. The rebuild lists all 64 statements with locators, recreates Tables 5, 6, 8, 9 and 10 and the ICI grade table, and redraws Figure 1 (CC BY-NC 4.0) as a Mermaid flowchart. Gate: 1 ABSENT (Wilson AST:ALT >2.2, confirmed on Figure 1) and 3 NOMATCH, all confirmed. A fresh verifier found 2 minor issues, both fixed: the baseline qualifier restored in the Figure 1 start box, and the ACG cross-reference linked. `verified:` set. No copies of the old errors on other pages or cards.
+
+**Pages:**
+
+- [[drug-induced-liver-injury]] — **reviewed, NOT verified** (budget ran out before the independent check; `quality_reviewed:`/`verified:` unset, page requeues). Fixes:
+  - Culprits table rebuilt from ACG Table 6, with four unsourced notes removed.
+  - Differential Diagnosis table corrected against ACG 2017/2021 and AASLD: HAV exposure, HEV 3% scope, ANA titre, Wilson ATP7B, Budd-Chiari, ICI.
+  - Workup table rebuilt from ACG Figure 1, first-line vs second-line tests.
+  - RUCAM ≥9 label differs: ACG "highly probable" vs AASLD "Definite".
+  - Biopsy "despite stopping" qualifier scoped to Rec 3b/3c.
+  - HDS stop scoped to suspected HDS hepatotoxicity (Rec 12).
+  - "Hospitalize if Hy's law" replaced by the AASLD Table 9 criteria.
+  - Transplant Rec 13 "or" → "and".
+  - Corticosteroid "no sourced dose" claim corrected (AASLD Table 9/GS 41). The EASL DI-ALH dose is now shown as a contradiction (US beats non-US).
+  - Rechallenge examples removed as unsourced.
+  - Rec 16 wording restored.
+  - AASLD GS and ACG recs added with locators. Abbreviations fixed.
+  - Gate: 0 ABSENT/OTHER, 1 NOMATCH (confirmed on ACG p. 892).
+  - No copies of these errors on other pages or cards.
+  - **Next pass:** the page is now ~4,200 body words, over the ceiling. Before its verification, slim it: move the DILI-as-ACLF section to [[acute-on-chronic-liver-failure]] and condense.
+
+---
+
 ## [2026-12-05] lint | Manual lint pass ($10 cap)
 
 **Git:** pulled (already up to date); no untracked files under `raw/`.
