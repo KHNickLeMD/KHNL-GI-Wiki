@@ -6,6 +6,32 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-05] update | Card pass — dedup, re-card, card quality review ($6 cap)
+
+**Dedup:** 3 candidate pairs (hbv-nucleoside-analogs ×2, chronic-hepatitis-b ×1) — all judged distinct and marked.
+
+**Re-carded (verified pages, page_updated → 2026-12-05):**
+- `drug-induced-liver-injury` — 20 → 22 active notes: dba003 rewritten to the AASLD hospitalization rule (old admission trigger no longer on page); dba017 drops the EASL dose answer (US dose = AASLD 40–60 mg prednisone); new dba019 (steroid dose/course), dba01a (statin liver-test monitoring); Back Extras realigned to the slimmed differential table, ERCP/PSC wording, NAFLD naming
+- `lean-nafld` — 7 → 9: screening front "consider", AASLD 2023 weight-loss caveat; new 1a5008 (biopsy-confirmed NASH before vitamin E/pioglitazone), 1a5009 (no routine genetic testing)
+- Eligible but skipped by standing rule: `peginterferon-alfa-2a`, `li-rads-treatment-response` (not cardable)
+
+**Card quality review (cards_reviewed → 2026-12-05):**
+- `plasma-cell-rich-rejection` (RE-CHECK) — 2 → 3: Banff Table 6 in Back Extra; new c4c003 (DSA testing, Rec 54)
+- `esophageal-dysfunction-systemic-disease` — 14 → 14: lichen-planus front recut (cloze mismatched its front); pertinent-history table added
+- `hrm-antireflux-surgery` — 14 → 15: rapid-drink-challenge wording; new 9ad211 (PFOO cutoffs >48 / >19 mmHg)
+- `ibd-endoscopic-scoring` — 14 → 11: retired 0b5003 (undefined UCEIS bands), 0b5004 (CDEIS arithmetic), 0b500e (PICaSSO); MES and SES-CD tables added; MM-SES-CD Back Extra updated
+- `hepatic-venous-pressure-gradient` — 14 → 14: AASLD ">20 already obtained" stance added to c10003 (page asserts Baveno VIII ≥20; non-US source — flagged for page review)
+- `rumination-syndrome` — 13 → 13: no change needed
+- `chronic-pancreatitis` — 13 → 12: c9100d (MPD stone ESWL rule, now on ercp page) moved to `ercp` [ec7d01]; Back Extras corrected
+- `helicobacter-pylori-infection` — 14 → 14: removed resistance percentages no longer on page; salvage table added to b92008
+- `esophageal-cancer` — 13 → 13: m3 nodal figure corrected to page (WEO 8–18%); NCCN-sourced notes ec1001/ec1003/ec1016 left untouched pending Nick's NCCN decision
+- `colonoscopy` — 7 → 5: b4c1d8 moved to `ulcerative-colitis` [c50120]; b4c1f6 retired (complication incidence)
+- Skipped: `gastroenteropancreatic-neuroendocrine-tumors` (NCCN-sourced, standing skip)
+
+**Build:** clean for every touched file; remaining problems are the known cards-stale backlog plus anorectal-manometry [a71007] `at:patient-position`.
+
+---
+
 ## [2026-12-05] lint | Quality review sweep ($10 cap)
 
 **Git:** pulled (already up to date).
