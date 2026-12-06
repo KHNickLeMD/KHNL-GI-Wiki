@@ -46,7 +46,7 @@ sources: [aga-aasld-acg-2012-nafld, aasld-2023-nafld, aasld-2023-masld-nomenclat
 | **[[metald\|MetALD]]** | MASLD + increased alcohol (thresholds below); staging and management on its page | — |
 | Other SLD | [[alcohol-associated-liver-disease\|Alcohol-associated liver disease (ALD)]]; specific etiology (e.g., [[drug-induced-liver-injury\|drug-induced liver injury (DILI)]], [[wilson-disease\|Wilson]], [[hepatitis-c\|hepatitis C virus (HCV)]] genotype 3, [[celiac-disease\|celiac]], human immunodeficiency virus [HIV]); cryptogenic | — |
 
-- **Dual pathology** allowed (MASLD + [[autoimmune-hepatitis|autoimmune]] or viral hepatitis). **>99% overlap** with NAFLD populations → NAFLD/NASH guidance applies.
+- **Dual pathology** allowed (MASLD + [[autoimmune-hepatitis|autoimmune]] or viral hepatitis). **Near-complete (99%) overlap** with NAFLD populations → NAFLD/NASH guidance applies.
 
 **CMRFs (adult; ≥1 of 5, ethnicity-adjusted)** ([[aasld-2023-masld-nomenclature]]):
 
@@ -186,7 +186,7 @@ Distinguishing tests per [[acg-2017-liver-chemistries]] unless noted:
 | Candidacy (F2–F3) | VCTE **8–15** kPa · MRE **3.1–4.4** kPa · ELF **9.2–10.5**; individualize at 15–20 / 4.4–5.0 / 10.5–11.3 after excluding cirrhosis; or biopsy F2–F3 | VCTE **8–15** kPa or MRE **3.1–4.4** kPa (imaging preferred; ELF **9.2–10.4** — trial interquartile range, specialist decision); or historical biopsy F2–F3 |
 | Not for | Cirrhosis (VCTE >20 kPa, MRE >5.0 kPa, ELF >11.3 and/or portal hypertension); concomitant active liver disease; personal/family medullary thyroid carcinoma (MTC) or multiple endocrine neoplasia type 2 (MEN2); pregnancy; active suicidal ideation | Cirrhosis (VCTE >20 kPa or MRE >5 kPa); uncontrolled active liver disease (e.g., autoimmune hepatitis, [[primary-biliary-cholangitis\|primary biliary cholangitis (PBC)]]); alcohol >20 g/d ♀ / >30 g/d ♂; untreated hyper- or hypothyroidism; symptomatic gallstone disease (e.g., [[acute-cholecystitis\|acute cholecystitis]]) |
 
-- **Semaglutide individualized band** (VCTE 15–20 kPa / MRE 4.4–5 kPa / ELF 10.5–11.3): first exclude cirrhosis with another confirmatory NIT, or cross-sectional imaging without nodular contour or portal hypertension signs, or a platelet count <150,000/mm³ ([[aasld-2025-semaglutide-mash]]).
+- **Semaglutide individualized band** (VCTE 15–20 kPa / MRE 4.4–5 kPa / ELF 10.5–11.3): individualized decision based on "exclusion of cirrhosis with another confirmatory NIT, or cross-sectional imaging excluding nodular-appearing liver contour and signs of portal hypertension, or a platelet count of <150,000/mm³" (verbatim) ([[aasld-2025-semaglutide-mash]]).
 - **Choosing the drug** — US guidance does not rank them; Global NASH/MASH Council consensus ([[younossi-2026-global-masld-consensus]]):
   - Shared decision-making, with lifestyle optimization.
   - Treatment-naïve + T2DM or obesity → **semaglutide generally preferred**.
