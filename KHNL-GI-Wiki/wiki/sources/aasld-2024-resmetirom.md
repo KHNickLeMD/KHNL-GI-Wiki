@@ -3,8 +3,9 @@ title: "Resmetirom Therapy for Metabolic Dysfunction-Associated Steatotic Liver 
 category: source
 tags: [resmetirom, rezdiffra, masld, mash, nash, thr-beta, fibrosis, nilda, vcte, mre, maestro-nash, pharmacotherapy, hpb, liver]
 created: 2026-05-31
-updated: 2026-10-05
+updated: 2026-12-06
 sources: []
+verified: 2026-12-06
 raw: "GI Guidelines/AASLD/AASLD 2024 Resmetirom MASLD Update.pdf"
 ---
 
@@ -23,7 +24,7 @@ raw: "GI Guidelines/AASLD/AASLD 2024 Resmetirom MASLD Update.pdf"
 
 **Efficacy (MAESTRO-NASH, 52 wk):** MASH resolution without worsening fibrosis 26%–30% (vs 10% placebo); ≥1-stage fibrosis improvement without worsening MASH 24%–26% (vs 14% placebo). >70% of participants did not reach a primary endpoint at week 52. Accelerated approval is contingent on verification of long-term clinical benefit.
 
-**Whom to treat:** adults with MASH and F2–F3 identified preferentially by **imaging-based NILDA** (vibration-controlled transient elastography [VCTE] liver stiffness measurement [LSM] 8–15 kPa, magnetic resonance elastography [MRE] 3.1–4.4 kPa) or historical biopsy. Enhanced Liver Fibrosis (ELF) 9.2–10.4 (MAESTRO interquartile range [IQR]) may be used where imaging unavailable. NOT recommended in cirrhosis (VCTE >20 kPa or MRE >5 kPa), concomitant active liver disease, excess alcohol (>20 g/d ♀ / >30 g/d ♂), or active thyroid disease.
+**Whom to treat:** adults with MASH and F2–F3 identified preferentially by **imaging-based NILDA** (vibration-controlled transient elastography [VCTE] liver stiffness measurement [LSM] 8–15 kPa, magnetic resonance elastography [MRE] 3.1–4.4 kPa) or historical biopsy (obtained reasonably recently, e.g., within 3 years); NILDA data should be current (e.g., within 6–12 months). "May be used" (Figure 1): individualized decisions by a specialist experienced in liver fibrosis for LSM outside the recommended ranges or other NILDA consistent with F2–F3 — imaging-based NILDA preferred over Enhanced Liver Fibrosis (ELF) score (9.2–10.4 = MAESTRO interquartile range [IQR]; no AASLD NILDA recommendation for this range). NOT recommended in cirrhosis (VCTE >20 kPa or MRE >5 kPa), concomitant active liver disease, excess alcohol (>20 g/d ♀ / >30 g/d ♂), or active thyroid disease.
 
 ## Practice Recommendations (verbatim)
 
@@ -60,22 +61,51 @@ raw: "GI Guidelines/AASLD/AASLD 2024 Resmetirom MASLD Update.pdf"
 
 - **Dosing:** 100 mg/d (≥100 kg) or 80 mg/d (<100 kg); reduce to 80/60 mg with moderate CYP2C8 inhibitor (e.g., clopidogrel). Substrate of CYP2C8 + OATP1B1/1B3; weak CYP2C8 inhibitor.
 - **Statin drug–drug interactions (DDI) (max doses with resmetirom):** rosuvastatin 20, simvastatin 20, atorvastatin 40, pravastatin 40 mg/d. Resmetirom lowers low-density lipoprotein cholesterol (LDL-C).
-- **Adverse events:** diarrhea (24–34%) and nausea (12–22%), onset usually <12 wk (often <4 wk); increased symptomatic gallstone disease; one severe hepatotoxicity case (interface hepatitis / drug-induced liver injury [DILI]–autoimmune hepatitis [AIH], baseline antimitochondrial antibody [AMA]+/antinuclear antibody [ANA]+ primary biliary cholangitis [PBC]). Discontinue for hepatotoxicity per [[drug-induced-liver-injury]] thresholds (aspartate aminotransferase [AST]/ALT >5× upper limit of normal [ULN], or alkaline phosphatase [ALP] >2× ULN ×2; or total bilirubin >2.5 mg/dL + elevated AST/ALT/ALP; or international normalized ratio [INR] >1.5 + elevated enzymes).
-- **Thyroid:** mild reductions in free T4 (~16–21%, up to 24% on levothyroxine) and TSH, usually within normal range; new hypothyroidism requiring levothyroxine in 1.8%. Baseline TSH required; routine thyroid monitoring NOT needed if baseline normal; standard monitoring if known thyroid disease.
+- **Adverse events:** diarrhea (24–34%) and nausea (12–22%), onset usually <12 wk (often <4 wk); increased symptomatic gallstone disease; one severe hepatotoxicity case (interface hepatitis / drug-induced liver injury [DILI]–autoimmune hepatitis [AIH], baseline antimitochondrial antibody [AMA]+/antinuclear antibody [ANA]+ primary biliary cholangitis [PBC]). Discontinue for hepatotoxicity per [[drug-induced-liver-injury]] thresholds (aspartate aminotransferase [AST] or ALT >5× upper limit of normal [ULN] or alkaline phosphatase [ALP] >2× ULN [or pretreatment baseline if baseline is abnormal] on 2 occasions; or total bilirubin >2.5 mg/dL + elevated AST/ALT/ALP; or international normalized ratio [INR] >1.5 + elevated enzymes).
+- **Thyroid:** mild reductions in free T4 (~16–21%, up to 24% on levothyroxine) and TSH, usually within normal range; new hypothyroidism requiring levothyroxine in 1.8%. At least a TSH at baseline or up to 6 months prior; routine thyroid monitoring NOT needed if baseline normal; standard monitoring if known thyroid disease.
 - **Sex hormones:** ↑ sex hormone–binding globulin (SHBG); total testosterone ↑50–100% in men (free unchanged); ↑ total estradiol in women — clinical significance unknown.
-- **Response biomarkers (52-wk):** MRE ≥20% reduction ≈ true fibrosis improvement (Radiological Society of North America [RSNA] Quantitative Imaging Biomarkers Alliance [QIBA] 19%); VCTE 25% threshold proposed (overestimates histologic response — 49% had ≥25% drop vs 24–30% histologic); controlled attenuation parameter (CAP) NOT useful for response; <30% magnetic resonance imaging–proton density fat fraction (MRI-PDFF) reduction at 52 wk → histologic response rate no different from placebo (~10%, marker of futility); ELF/blood-based NILDA worsening = futility signal. Stabilization of fibrosis may still be beneficial — lack of improvement should not mandate discontinuation in advanced fibrosis.
+- **Response biomarkers (52-wk):** MRE ≥20% reduction ≈ true fibrosis improvement (Radiological Society of North America [RSNA] Quantitative Imaging Biomarkers Alliance [QIBA] 19%); VCTE 25% threshold proposed (overestimates histologic response — 49% had ≥25% drop vs 24–30% histologic); controlled attenuation parameter (CAP) NOT useful for response; <30% magnetic resonance imaging–proton density fat fraction (MRI-PDFF) reduction at 52 wk → histologic response rate no different from placebo (~10%) — clinicians should take this into account in judging the utility of ongoing therapy (Figure 2: "benefit uncertain → re-evaluate strategy", not a stop criterion; Table 1 footnote e: may be used to assess futility); ELF/blood-based NILDA worsening may be construed as evidence of futility. ALT: normalization or significant improvement = favorable response (patients with elevated baseline ALT); consistently elevated ALT → may be judged nonresponders. Stabilization of fibrosis may still be beneficial — lack of improvement should not mandate discontinuation in advanced fibrosis.
+- **Monitoring schedule (Table 1, first 12 months):**
+
+| Timeframe | Hepatic function panel | Thyroid function | Lipid profile | Liver stiffness (NILDA) | MRI-PDFF |
+|---|---|---|---|---|---|
+| Before treatment | All patients | All patients | All patients | All patients | Consider (optional) |
+| 3 months | All patients | — | — | — | — |
+| 6 months | All patients | Subset | Subset | — | — |
+| 12 months | All patients | Subset | Subset | Repeat if imaging NILDA used at baseline (optional) | Consider repeating if baseline available (optional) |
+
+*Safety and efficacy assessments during the first 12 months of resmetirom*
+*Source: redrawn from Table 1 of AASLD 2024 resmetirom guidance (green = all treated patients, blue = subset for whom testing is appropriate, yellow = optional based on availability)*
+*[[aasld-2024-resmetirom|AASLD 2024 Resmetirom Practice Guidance Update]]*
+*NILDA = noninvasive liver disease assessment · MRI-PDFF = magnetic resonance imaging proton density fat fraction*
+
+  - Hepatic function panel = total protein, albumin, ALP, bilirubin (total and direct), ALT, AST. Thyroid monitoring with TSH and free T4 for patients on thyroid hormone replacement. Liver stiffness: image-based preferred at baseline; repeat the same modality at 12 months.
+- **Response assessment at 12 months (Figure 2):**
+
+| Category | Findings | Action |
+|---|---|---|
+| No response | Worsening of NILDA (same imaging- or blood-based markers used for eligibility); consistent increase in ALT | Stop resmetirom |
+| Beneficial response | LSM improvement: VCTE ≥25% or MRE ≥20% from baseline; normalization or significant improvement in ALT | Continue resmetirom |
+| Benefit uncertain | Minor LSM reduction (VCTE <25% or MRE <20%); no significant ALT improvement; <30% reduction in MRI-PDFF | Re-evaluate strategy (e.g., re-optimize lifestyle, consider other therapy, with or without stopping) |
+
+*Assessment of treatment outcome after 12 months of resmetirom*
+*Source: redrawn from Figure 2 of AASLD 2024 resmetirom guidance*
+*[[aasld-2024-resmetirom|AASLD 2024 Resmetirom Practice Guidance Update]]*
+*NILDA = noninvasive liver disease assessment · ALT = alanine aminotransferase · LSM = liver stiffness measurement · VCTE = vibration-controlled transient elastography · MRE = magnetic resonance elastography · MRI-PDFF = magnetic resonance imaging proton density fat fraction*
+
+  - ALT criteria apply only to patients with elevated baseline ALT; no specific ALT cutoffs from MAESTRO. LSM thresholds rest on assay characteristics, not validated for resmetirom decisions; no comparable data for blood-based NILDA. MRI-PDFF reduction >30% does not necessarily correlate with histologic response.
 - **Concomitant glucagon-like peptide-1/glucose-dependent insulinotropic polypeptide receptor agonists (GLP-1/GIP-RA) + resmetirom:** not formally studied (MAESTRO-NASH excluded recent initiators/dose-changers of GLP-1 RA, thiazolidinediones (TZD), vitamin E within 6 mo); insufficient data — individualize.
 
 ## Relevance to Wiki
 
-- **[[nafld-masld]]** — replaces the page's vague "refer to AASLD Oct 2024 update" placeholder with full resmetirom candidacy (VCTE 8–15 / MRE 3.1–4.4 kPa), dosing, statin DDI, thyroid/gallstone pretreatment rules, and efficacy/futility framework (VCTE ≥25% / MRE ≥20% at 12 mo; MRI-PDFF <30% = futility).
+- **[[nafld-masld]]** — replaces the page's vague "refer to AASLD Oct 2024 update" placeholder with full resmetirom candidacy (VCTE 8–15 / MRE 3.1–4.4 kPa), dosing, statin DDI, thyroid/gallstone pretreatment rules, and efficacy/futility framework (VCTE ≥25% / MRE ≥20% at 12 mo; MRI-PDFF <30% reduction = benefit uncertain).
 - Candidate **[[resmetirom]]** med page (currently none) — this is the primary source for it.
 - **[[drug-induced-liver-injury]]** — hepatotoxicity discontinuation thresholds referenced. **[[semaglutide]]** — GLP-1 RA combination uncertainty.
 
 ## Contradictions / Open Questions
 
 - Accelerated approval → long-term clinical-benefit (decompensation/mortality) data from ongoing MAESTRO-NASH not yet available; recommendations may change.
-- No validated NILDA threshold for monitoring resmetirom response (AASLD NILDA guideline ([[aasld-2024-nilda-blood]]) generally advises against standalone imaging NILDA for tracking fibrosis change).
+- No validated NILDA threshold for monitoring resmetirom response (AASLD imaging-based NILDA guideline ([[aasld-2024-nilda-imaging]]) suggests against standalone imaging NILDA to assess regression or progression of fibrosis).
 - Relative/combination efficacy vs GLP-1 RAs (e.g., semaglutide, tirzepatide) unestablished.
 
 ## See Also

@@ -6,6 +6,24 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-06] lint | Quality review sweep ($10 cap, second run)
+
+**Skipped:** queue rows 1–9 (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, gastric-adenocarcinoma, cholangiocarcinoma) cite an NCCN source page that cannot be verified (EULA bars LLM use) — still awaiting Nick's call. First eligible queue page: [[nafld-masld]].
+
+**Source pages verified:**
+- [[aga-aasld-acg-2012-nafld]] — independent check, no findings (~95 claims: all 45 recommendations with the guideline's own numbering and GRADE ratings, tables and signs read off rendered pp. 2–9). `verified` 2026-12-06.
+- [[aasld-2024-resmetirom]] — independent check (~70 claims, all 9 pages rendered): 13 practice recommendations present and correct; 3 **management** + 4 minor fixed, each confirmed on the rendered page: DILI stop rule now carries "on 2 occasions" for both limbs + the abnormal-baseline ALP qualifier (p.315); candidacy time windows added (historical biopsy within ~3 y, NILDA within 6–12 mo, p.313); Table 1 monitoring schedule and Figure 2 response algorithm recreated as tables with captions (pp.315–316); MRI-PDFF <30% reframed as "benefit uncertain → re-evaluate", not a futility stop (Fig 2, p.317); ELF 9.2–10.4 now carries the specialist-individualized "may be used" qualifier (Fig 1, p.314); TSH "at baseline or up to 6 months prior" (p.315); standalone-imaging-NILDA caveat re-attributed to [[aasld-2024-nilda-imaging]] (p.317). `verified` 2026-12-06.
+- **Copies fixed:** `index.md` resmetirom row ("MRI-PDFF <30% = futility" → benefit uncertain); [[younossi-2026-global-masld-consensus]] L219 ELF qualifier ("where imaging unavailable" → specialist-individualized). [[resmetirom]] (verified page) and card file already correct — no change.
+
+**Reviewed, NOT verified (independent check pending):**
+- [[nafld-masld]] — review subagent (~2,550 words, down from 2,816): lifestyle numbers (meat portions, exercise minutes/METs, 9–20 g/d alcohol, smokers) re-credited from AASLD 2023 to AGA 2021; post-LT section rebuilt from AASLD/AST graft Recs 72–74 (wrong "30–40%" recurrence replaced by the meta-analysis 59/57/82% MASLD, 53/57/38% MASH at 1/3/5 y, p.478; unsourced "leading re-LT indication", "mTOR drives recurrence" cut); semaglutide individualized-band cirrhosis exclusion rewritten to AASLD 2025 wording and each drug's own cirrhosis cutoffs moved to its "Not for" row; resmetirom ELF qualifier fixed; non-US lines that set US-covered claims removed (consensus "no upfront combination", Baveno meaningful-change thresholds and bariatric line); differential re-sourced to ACG 2017; FIB-4 >2.67 referral + 2–3-y repeat, GS 10/11, bariatric BMI criteria added from AASLD 2023. Main thread: endoscopic bariatric line reworded to AASLD 2023's "promising less-invasive options; long-term data needed" (refs 424–426). `fidelity-check.py`: 0 ABSENT; 3 OTHER + 3 NOMATCH at L164–167 are AGA 2021 values under the section's "AGA 2021 unless noted" header — false alarms. No visual added (NILDA algorithm lives on [[noninvasive-liver-disease-assessment]]; semaglutide statements unnumbered).
+- **Copies fixed:** card `nafld-masld` [b1e370] front + Back Extra "screen at every visit" → "screen for and manage aggressively" (AGA 2021 p.915 has no visit frequency). No other copies of the "30–40%" recurrence, "exclude both drugs" or "GGT ↑" wording in `wiki/` or cards.
+
+**Pages verified (verify-only — reviewed earlier):**
+- [[alosetron]] — `fidelity-check.py` 0 ABSENT / OTHER / NOMATCH, 4 SIGN lines read off rendered pages (ACG ">6 months" prints as ".6"); independent check ~32 claims across ACG 2021 IBS, AGA 2022 IBS-D Statement 3, Rome V — no findings. `verified` 2026-12-06.
+
+---
+
 ## [2026-12-06] lint | Lint pass ($10 cap)
 
 **Ingest:** nothing qualified. No untracked or new `raw/` files; 0 source pages at `ingest: partial`. The 11 non-lecture `raw/` files named in no source page `raw:` line are the known set: 7 co-published USMSTF twins (covered by their twin pages), NCCN ×3 (EULA skip), IANS 2024 (still no text layer). 60 lectures gated, untouched.

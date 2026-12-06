@@ -6,6 +6,7 @@ created: 2026-07-26
 updated: 2026-11-15
 sources: [acg-2020-ibs, aga-2022-ibs-d, rome-v-2026-bowel-disorders]
 quality_reviewed: 2026-11-15
+verified: 2026-12-06
 ---
 
 ## Contents
