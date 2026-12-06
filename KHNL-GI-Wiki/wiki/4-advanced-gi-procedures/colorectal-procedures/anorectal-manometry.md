@@ -3,7 +3,9 @@ title: "Anorectal Manometry (ARM)"
 category: advanced-procedure
 tags: [arm, anorectal-manometry, defecation, biofeedback, dyssynergia, fecal-incontinence, balloon-expulsion-test, rectoanal-gradient, rectal-sensory-testing, rome-v]
 created: 2026-05-19
-updated: 2026-12-05
+updated: 2026-12-06
+quality_reviewed: 2026-12-06
+verified: 2026-12-06
 sources: [acg-2021-anorectal-disorders, acg-2020-ibs, asge-2014-constipation, aga-2026-refractory-constipation, rome-v-2026-dgbi, rome-v-2026-anorectal-disorders, london-2020-anorectal-classification]
 ---
 
@@ -203,7 +205,7 @@ xychart-beta
 
 ### Historical Dyssynergia Types I–IV
 
-*Early study of 35 constipated patients — descriptive, **not diagnostic criteria**: Rome V does not subclassify DD and the London Classification does not use the types ([[rome-v-2026-anorectal-disorders]]).*
+*Early study of 35 constipated patients — descriptive, **not diagnostic criteria**: Rome V does not subclassify DD ([[rome-v-2026-anorectal-disorders]]).*
 
 | Type | Propulsion (rectal pressure on push) | Anal response |
 |---|---|---|

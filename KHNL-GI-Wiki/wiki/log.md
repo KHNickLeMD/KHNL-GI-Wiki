@@ -6,6 +6,36 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-06] lint | Lint pass ($10 cap)
+
+**Ingest:** nothing qualified. No untracked or new `raw/` files; 0 source pages at `ingest: partial`. The 11 non-lecture `raw/` files named in no source page `raw:` line are the known set: 7 co-published USMSTF twins (covered by their twin pages), NCCN ×3 (EULA skip), IANS 2024 (still no text layer). 60 lectures gated, untouched.
+
+**Stalest pages / quality-review queue:** the top queue pages (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, gastric-adenocarcinoma, cholangiocarcinoma) and the two stalest pages (GEP-NETs, somatostatin-analogs) cite an NCCN source page that cannot be verified (EULA bars LLM use) — skipped, still awaiting Nick's call. Budget went to verify-only pages (reviewed, all sources verified) instead: 83 such pages remain.
+
+**Source pages verified:**
+- [[aga-2019-mild-moderate-uc]] — independent check, all 13 recommendations present with correct strength/certainty; 3 minor fixes: diazo-bonded 5-ASA maintenance RR 0.69 row now says low-dose mesalamine comparator only (p751); rectal corticosteroid trial drugs split into the two trial sets (p755); Summary no longer says rectal mesalamine "replaces" oral in distal disease (Rec 6 is conditional; convenience comment). No copies elsewhere in `wiki/` or cards. `verified` 2026-12-06. Unlocks [[mesalamine-5-asa]] for review.
+
+**Pages verified (verify-only — reviewed earlier):**
+- [[anorectal-manometry]] — independent check of the 2026-12-05 review (~120 claims, signs/figure branches read off rendered pages): 1 minor — "the London Classification does not use the types" was credited to Rome V and is not in either source (London §5.2 calls the Rao description longstanding); clause removed. No copies elsewhere. `quality_reviewed` + `verified` 2026-12-06.
+- [[lymphocytic-esophagitis]] — 3 minor: GERD / doxycycline ulceration differential removed (not named as an LyE differential in either source; AGA Table 1 lists doxycycline under recent antibiotics); invented "PPI masks EoE-like disease" rationale replaced by the source's rule (LyE diagnosed only after EoE-like disease and Crohn's are ruled out on off-PPI biopsies); "read as EoE in 1/3" moved out of the n=81 series (it is from the large pathology review). Card Back Extra ("unmasked biopsy") fixed. `verified` 2026-12-06.
+- [[sglt2-inhibitors]] — 2 minor: hyperglycemia/endocrine-coordination line re-scoped to holding before surgery (ASGE introduction); Table 1 column renamed "Hold before EGD (Table 1)". Card Back Extra re-scoped. `verified` 2026-12-06.
+- [[mesenteric-artery-aneurysm]] — 3 minor: unsourced differentials (venous thrombosis, AMI "when an aneurysm thromboses", HHT) replaced by "the guideline gives no differential diagnosis" (links kept in See Also); CTA line cut to the source's "characterizes the aneurysm and informs management". Card Back Extra fixed. `verified` 2026-12-06.
+- [[functional-diarrhea]] — 1 **management** + 4 minor (Rome V Bowel Disorders pp.1268–1272): pitfall callout said "do not start a neuromodulator" — source rules them out only as **initial** therapy (p.1272), fixed; bile acid diarrhea "the most common" → "appears to be among the most common" (×2); "chronic, relapsing rather than self-limited" → "often follows a chronic course"; post-infectious "often" → "may"; neuromodulators "a mainstay in IBS" removed (source: TCAs best-studied). Card [functional-diarrhea] Back Extra lines fixed the same way (2 notes). No other wiki copies. `verified` 2026-12-06.
+- [[small-bowel-motility]] — no findings (~30 claims). `verified` 2026-12-06.
+
+**Gate:** `fidelity-check.py` on all 6 touched pages — 0 ABSENT; 1 OTHER (ARM L125 BET 1-minute cutoff: Rome V prints "1minute", p.18) and 3 NOMATCH (prose/commentary lines the verifiers passed) resolved as false alarms.
+
+**Not done this pass (budget):** slim long pages, expand stubs, fill coverage gaps — nothing attempted; [[mesalamine-5-asa]] (now unlocked) is next for review. Verify-only queue: 77 reviewed pages with all sources verified still lack `verified`.
+
+**Progress:** pages verified 205 → 211; source pages verified 398 → 399.
+
+**Copies fixed (owed from the 2026-12-05 ARM review):**
+- [[defecation-disorders]] — "Rome V is the newest, so the diagnosis follows the any-1 rule" → US guidelines govern (ACG 2021 ARM and BET; AGA 2026 typically 2 of 3), Rome V conflicts; table label "current" → "international". Source priority only — no sourced fact changed, so `verified` kept.
+- Card `defecation-disorders` [dd0001] Back Extra table label + caption fixed the same way. Front still tests Rome V's own criteria (labelled Rome V) — card pass to decide whether to rewrite it to the US rule.
+- [[proctalgia-syndromes]] L78 ("act on the Rome V figures" for duration cut-points over ACG 2021) — same US-over-non-US question; left for Nick's triage (Rome V criteria are the diagnostic definition).
+
+---
+
 ## [2026-12-05] update | Card pass — dedup, re-card, card quality review ($6 cap)
 
 **Dedup:** 3 candidate pairs (hbv-nucleoside-analogs ×2, chronic-hepatitis-b ×1) — all judged distinct and marked.

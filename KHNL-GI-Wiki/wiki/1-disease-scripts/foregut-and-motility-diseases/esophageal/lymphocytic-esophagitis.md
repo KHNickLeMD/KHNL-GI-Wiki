@@ -3,9 +3,10 @@ title: "Lymphocytic Esophagitis"
 category: disease-script
 tags: [esophagus, lymphocytic-esophagitis, dysphagia, esophageal-rings, histology]
 created: 2026-07-28
-updated: 2026-11-12
+updated: 2026-12-06
 sources: [aga-2024-esophageal-immunity-infection, asge-2026-eoe-endoscopic-management-part-2]
 quality_reviewed: 2026-11-12
+verified: 2026-12-06
 ---
 
 Lymphocytic esophagitis (LyE) is a histologically defined esophageal disorder: a **dense peripapillary lymphocytic infiltrate with peripapillary spongiosis of the esophageal epithelium, without significant eosinophilic or neutrophilic infiltrates**. Etiology is unknown and its status as a distinct clinical entity is unclear — lymphocytic recruitment seems to occur in response to a variety of scenarios of esophageal injury ([[aga-2024-esophageal-immunity-infection]]).
@@ -36,7 +37,7 @@ Lymphocytic esophagitis (LyE) is a histologically defined esophageal disorder: a
 | Prevalence on esophageal biopsy | **0.1%** | **2.8%** |
 | Typical patient | Mostly **women above age 60**; Table 1 clinical clue is **female >50 y with dysphagia** | Atopic dermatitis, asthma, or significant food allergy/atopy; children and adults |
 | Dysphagia as primary symptom | ~**2/3** | Similar frequency |
-| Endoscopy | Abnormal in ~**70–75%** (single-centre series, n=81): **rings, esophagitis, stricture**, in that order of frequency; can be normal; read as EoE in **1/3** of LyE cases | Edema, rings, exudates, linear furrows, strictures; can appear normal |
+| Endoscopy | Endoscopically suspected as EoE in **1/3** of LyE cases (large pathology review); abnormal in ~**70–75%** in a single-centre series (n=81): **rings, esophagitis, stricture**, in that order of frequency; can be normal | Edema, rings, exudates, linear furrows, strictures; can appear normal |
 | Histology | Dense peripapillary lymphocytic infiltrate + spongiosis, no significant eosinophils/neutrophils | Excess esophageal eosinophils without another cause |
 
 ### Severity Assessment
@@ -50,12 +51,11 @@ Lymphocytic esophagitis (LyE) is a histologically defined esophageal disorder: a
 - [[eosinophilic-esophagitis]] — the chief mimic, and must be excluded before LyE is diagnosed
 - [[crohns-disease|Esophageal Crohn's disease]]
 - [[infectious-esophagitis]]
-- [[gerd|Gastroesophageal reflux disease (GERD)]] / medication-induced ulceration (e.g. doxycycline)
 - [[esophageal-dysfunction-systemic-disease|Immune-mediated/dermatologic esophageal disease]] (lichen planus)
 
 ## Diagnostics
 
-- **EGD with esophageal biopsies for routine hematoxylin and eosin (H&E) staining**, obtained **off [[proton-pump-inhibitors|proton pump inhibitor (PPI)]] therapy for at least 2–4 weeks** — otherwise EoE-like disease is masked and LyE cannot be diagnosed.
+- **EGD with esophageal biopsies for routine hematoxylin and eosin (H&E) staining**, obtained **off [[proton-pump-inhibitors|proton pump inhibitor (PPI)]] therapy for at least 2–4 weeks** — LyE is diagnosed only after EoE-like disease (and Crohn's disease) is ruled out on these biopsies.
 - Histopathology confirms the peripapillary lymphocytic pattern.
 
 *See Figure 2, panel H in [[asge-2026-eoe-endoscopic-management-part-2]] for an endoscopic example.*

@@ -3,7 +3,8 @@ title: "AGA Clinical Practice Guidelines on the Management of Mild-to-Moderate U
 category: source
 tags: [ibd, ulcerative-colitis, 5-asa, mesalamine, sulfasalazine, budesonide, aga, guideline, grade]
 created: 2026-09-24
-updated: 2026-09-24
+updated: 2026-12-06
+verified: 2026-12-06
 sources: []
 raw: "GI Guidelines/AGA/AGA 2019 Mild-Moderate UC.pdf"
 ---
@@ -24,7 +25,7 @@ The guideline is built on three definitional axes that must be applied before an
 
 Thirteen numbered recommendations are issued. Ten are actionable; **three are explicit "No recommendation — knowledge gap" statements** (probiotics, curcumin, and FMT outside a clinical trial). Two are Strong recommendations (standard-dose oral 5-ASA for extensive disease; mesalamine suppositories for proctitis); the remaining eight are Conditional. Effect estimates throughout are expressed as **relative risk (RR) of *failure* to induce or maintain remission, so RR <1 favours the agent under evaluation** — the inverse of the usual reading direction.
 
-A recurring theme is that **topical therapy is under-used and outperforms oral therapy in distal disease**: rectal mesalamine is added to oral 5-ASA in extensive and left-sided disease, and replaces it outright in proctosigmoiditis and proctitis. Rectal 5-ASA is preferred over rectal corticosteroids for induction. Budesonide preparations are positioned *below* 5-ASA, not above it.
+A recurring theme is that **topical therapy is under-used and outperforms oral therapy in distal disease**: rectal mesalamine is added to oral 5-ASA in extensive and left-sided disease, and is suggested in place of oral mesalamine in proctosigmoiditis and proctitis (conditional; patients who value the convenience of oral therapy may reasonably choose it). Rectal 5-ASA is preferred over rectal corticosteroids for induction. Budesonide preparations are positioned *below* 5-ASA, not above it.
 
 ## Key Findings / Claims
 
@@ -114,7 +115,7 @@ Clinicians should **avoid repeated courses of corticosteroids**, even in mild–
 **Topical 5-ASA dosing used in the trials**
 - **Mesalamine enemas 4 g nightly** for induction; 4 g **2–3 times per week or 1 week per month** in the maintenance trials.
 - **Mesalamine suppositories 1–1.5 g/d** for induction; **0.5–1 g administered once per day to 3 times per week** for maintenance.
-- Rectal corticosteroid trials used budesonide (all trials), hydrocortisone, prednisolone, or beclomethasone; rectal 5-ASA was superior to topical corticosteroids for induction (RR 0.74; 95% CI 0.61–0.90).
+- Rectal corticosteroid vs placebo trials all used rectal budesonide; the rectal 5-ASA vs corticosteroid trials used hydrocortisone, prednisolone or budesonide enemas, or hydrocortisone or beclomethasone foam. Rectal 5-ASA was superior to topical corticosteroids for induction (RR 0.74; 95% CI 0.61–0.90).
 
 **Budesonide**
 - **Budesonide MMX 9 mg daily** — designed for release throughout the colon, approved by the US Food and Drug Administration (FDA) for UC.
@@ -137,7 +138,7 @@ Clinicians should **avoid repeated courses of corticosteroids**, even in mild–
 | Standard-dose vs low-dose mesalamine | Maintenance | 0.63 (0.55–0.78) |
 | High-dose vs standard-dose mesalamine | Maintenance | 0.93 (0.71–1.17) — no benefit |
 | Diazo-bonded 5-ASA vs placebo | Induction | 0.86 (0.76–0.98) |
-| Diazo-bonded 5-ASA vs mesalamine | Maintenance | 0.69 (0.51–0.98) |
+| Diazo-bonded 5-ASA vs mesalamine (low-dose mesalamine comparator only) | Maintenance | 0.69 (0.51–0.98) |
 | Oral + rectal 5-ASA vs oral alone | Induction | 0.68 (0.49–0.94) |
 | Oral + rectal 5-ASA vs oral alone | Maintenance | 0.45 (0.20–0.97) |
 | Once-daily vs multiple daily dosing | Induction | 0.96 (0.85–1.08) |

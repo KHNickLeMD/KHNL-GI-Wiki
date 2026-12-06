@@ -6,6 +6,7 @@ created: 2026-05-19
 updated: 2026-11-14
 sources: [acg-2020-sibo, aga-2020-sibo]
 quality_reviewed: 2026-11-14
+verified: 2026-12-06
 ---
 
 Small bowel motility is one of several mechanisms that keep the small intestine relatively sterile. Its failure produces stasis, and stasis is the common final pathway to [[small-intestinal-bacterial-overgrowth|small intestinal bacterial overgrowth (SIBO)]] — which [[acg-2020-sibo|American College of Gastroenterology (ACG) 2020]] frames as "in almost all instances an epiphenomenon related to something else."

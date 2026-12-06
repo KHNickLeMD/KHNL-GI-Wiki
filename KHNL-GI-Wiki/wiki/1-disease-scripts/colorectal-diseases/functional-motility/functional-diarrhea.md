@@ -3,9 +3,10 @@ title: "Functional Diarrhea"
 category: disease-script
 tags: [functional-diarrhea, dgbi, rome-v, diarrhea, colorectal, loperamide, bile-acid-sequestrant]
 created: 2026-11-05
-updated: 2026-11-13
+updated: 2026-12-06
 sources: [rome-v-2026-bowel-disorders, rome-v-2026-dgbi]
 quality_reviewed: 2026-11-13
+verified: 2026-12-06
 ---
 
 ## Contents
@@ -36,11 +37,11 @@ Functional diarrhea (FDr) is a [[disorders-of-gut-brain-interaction|disorder of 
 - Abdominal pain, discomfort and/or bloating **may be present but must not be predominant** — predominance makes it IBS-D, which is the single most important distinction on this page.
 
 > [!pitfall] FDr and IBS-D are the same illness minus the pain
-> Pathophysiology overlaps IBS-D substantially — secretory, osmotic and motor disturbances, with bile acid diarrhea the most common identified mechanism. The clinical consequence: evaluate and treat FDr **as if it were IBS-D**, but do not start a neuromodulator, because the pain that neuromodulators treat is by definition not the problem ([[rome-v-2026-bowel-disorders]]).
+> Pathophysiology overlaps IBS-D substantially — secretory, osmotic and motor disturbances, with bile acid diarrhea apparently among the most common. The clinical consequence: evaluate and treat FDr **as if it were IBS-D**, but **not with a neuromodulator as initial therapy**, because abdominal pain is not predominant ([[rome-v-2026-bowel-disorders]]).
 
 ### Severity Assessment
 
-[[rome-v-2026-bowel-disorders|Rome V]] prints no severity instrument for FDr. Natural history: **94% of patients remain symptomatic at 12 to 20 months** and 29% at 12 years, so this is a chronic, relapsing condition rather than a self-limited one.
+[[rome-v-2026-bowel-disorders|Rome V]] prints no severity instrument for FDr. Natural history: **94% of patients remain symptomatic at 12 to 20 months** and 29% at 12 years — FDr often follows a chronic course.
 
 ---
 
@@ -49,14 +50,14 @@ Functional diarrhea (FDr) is a [[disorders-of-gut-brain-interaction|disorder of 
 *Workup: see [[chronic-diarrhea]].*
 
 - [[irritable-bowel-syndrome|IBS-D]] — the formal exclusion; separated only by whether abdominal pain/discomfort predominates
-- [[bile-acid-diarrhea|Bile acid diarrhea]] — the most common identified pathophysiologic disturbance in FDr
+- [[bile-acid-diarrhea|Bile acid diarrhea]] — appears to be among the most common pathophysiologic disturbances in FDr
 - [[microscopic-colitis|Microscopic colitis]]
 - [[celiac-disease]]
 - [[inflammatory-bowel-disease|Inflammatory bowel disease (IBD)]]
 - [[giardiasis|Giardiasis]] and other enteric infection
 - Carbohydrate maldigestion (lactose, fructose, sorbitol, sucrose, starch)
 - Medication-induced diarrhea — [[rome-v-2026-bowel-disorders|Rome V]] names **magnesium** and [[proton-pump-inhibitors|proton pump inhibitors (PPIs)]] specifically, plus over-the-counter agents, supplements and alternative therapies
-- Post-infectious diarrhea — FDr, like IBS, often follows acute gastroenteritis ([[postinfectious-ibs]])
+- Post-infectious diarrhea — FDr, like IBS, may develop after acute infectious gastroenteritis ([[postinfectious-ibs]])
 
 ---
 
@@ -84,7 +85,7 @@ Few studies have evaluated treatment in FDr specifically; most recommendations a
 Rome V prints a dose only for loperamide; it names the bile acid sequestrants and ondansetron without doses.
 
 > [!pitfall] Do not lead with a neuromodulator
-> Because abdominal pain is not predominant in FDr, **central neuromodulators should not be used as initial therapy** — unlike in IBS, where they are a mainstay and tricyclic antidepressants are the best-studied class ([[rome-v-2026-bowel-disorders]]).
+> Because abdominal pain is not predominant in FDr, **central neuromodulators should not be used as initial therapy** — in IBS, tricyclic antidepressants are the best-studied class ([[rome-v-2026-bowel-disorders]]).
 
 ---
 

@@ -3,9 +3,10 @@ title: "SGLT-2 Inhibitors"
 category: med
 tags: [sglt2, diabetes, euglycemic-dka, endoscopy, periprocedural, bowel-preparation]
 created: 2026-11-08
-updated: 2026-11-14
+updated: 2026-12-06
 sources: [asge-2025-glp1-sglt2-periendoscopic]
 quality_reviewed: 2026-11-14
+verified: 2026-12-06
 ---
 
 **Sodium-glucose cotransporter-2 (SGLT-2) inhibitors** are oral agents increasingly used to treat diabetes mellitus, for glycemic control and cardiovascular risk reduction. They are not gastrointestinal (GI) drugs, but they carry one decision that belongs to the endoscopist: **when to stop them before a procedure, and what to do if they were not stopped** ([[asge-2025-glp1-sglt2-periendoscopic]]).
@@ -31,7 +32,7 @@ quality_reviewed: 2026-11-14
 
 The American Society for Gastrointestinal Endoscopy (ASGE) **suggests holding SGLT-2 inhibitors 3 to 4 days before elective endoscopy** — **at least 72 hours** before a scheduled endoscopic procedure ([[asge-2025-glp1-sglt2-periendoscopic]], Statement 11; 12/12 panel agreement, no evidence grading applied).
 
-| Drug | Route | Half-life | Hold before endoscopy |
+| Drug | Route | Half-life | Hold before EGD (Table 1) |
 |---|---|---|---|
 | Empagliflozin | Oral | 12.4 h | **3 days** |
 | Dapagliflozin | Oral | 12.9 h | **3 days** |
@@ -43,7 +44,7 @@ The American Society for Gastrointestinal Endoscopy (ASGE) **suggests holding SG
 > 1. **Reschedule** the procedure, **or**
 > 2. **Send a basic metabolic panel** and check for an **anion-gap acidosis** — before the procedure per the statement, before *and* after it per the statement's discussion.
 
-- Holding these agents for a few days may cause **hyperglycemia**; the position statement emphasizes that **coordination with endocrine specialists is imperative**.
+- Holding these agents for a few days **before surgery** may cause **hyperglycemia**; the position statement's introduction emphasizes that **coordination with endocrine specialists is imperative**.
 - Statements 4–10 of the position statement cover GLP-1 RAs only; it sets **no SGLT-2–specific rule for urgent, emergent, or time-sensitive procedures**. There, management is individualized by shared decision-making weighing the risk of euDKA against the risk of delaying the endoscopy.
 
 ## Euglycemic Diabetic Ketoacidosis

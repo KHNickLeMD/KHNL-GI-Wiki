@@ -3,9 +3,10 @@ title: "Mesenteric Artery Aneurysm"
 category: disease-script
 tags: [mesenteric-artery-aneurysm, splanchnic-aneurysm, pseudoaneurysm, sma, vascular-lesion, rupture]
 created: 2026-06-01
-updated: 2026-11-13
+updated: 2026-12-06
 sources: [acg-2020-hepatic-mesenteric-circulation]
 quality_reviewed: 2026-11-13
+verified: 2026-12-06
 ---
 
 ## Contents
@@ -65,13 +66,11 @@ quality_reviewed: 2026-11-13
 
 *Workup: the incidental aneurysm is imaging-led — CTA, as above. Presenting as bleeding → see [[upper-gi-bleeding]] or [[acute-lower-gi-bleeding]]; the guideline says only "GI bleeding" and does not specify the tract.*
 
-- Mesenteric vein thrombosis and [[portal-vein-thrombosis|portal vein thrombosis]] — the other mesenteric vascular disorders covered by the same guideline; venous rather than arterial.
-- [[acute-mesenteric-ischemia|Acute mesenteric ischemia]] — overlapping presentation when an aneurysm thromboses or ruptures.
-- [[hereditary-hemorrhagic-telangiectasia|Hereditary hemorrhagic telangiectasia]] — hepatic/visceral vascular malformations.
+- The guideline gives no differential diagnosis for mesenteric artery aneurysm.
 
 ## Diagnostics
 
-- **CTA** — site, true vs. pseudoaneurysm, diameter.
+- **CTA** — characterizes the aneurysm and informs management decisions.
 - **Surveillance of the observed (untreated) aneurysm:** schedule is in the treat-vs-observe table under [[#Therapeutics]].
 - **After endovascular repair:** follow-up CTA considered at **3-yearly** intervals.
 - **After embolization of a pseudoaneurysm:** **no follow-up imaging**.

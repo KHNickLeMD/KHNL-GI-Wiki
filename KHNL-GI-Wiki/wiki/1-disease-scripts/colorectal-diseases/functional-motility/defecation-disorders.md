@@ -54,11 +54,11 @@ sources: [rome-v-2026-anorectal-disorders, acg-2021-anorectal-disorders, aga-acg
 
 | Source | Test requirement | Context |
 |---|---|---|
-| [[rome-v-2026-anorectal-disorders\|Rome V]] (2026, current) | **Any 1 of 3** (above) | Diagnostic criteria |
+| [[rome-v-2026-anorectal-disorders\|Rome V]] (2026, international) | **Any 1 of 3** (above) | Diagnostic criteria |
 | [[acg-2021-anorectal-disorders\|American College of Gastroenterology (ACG) 2021]] | ARM **and** BET both required to diagnose (text cites the Rome IV proposal of **≥2** abnormal tests) | Key Concept 4 |
 | [[aga-2026-refractory-constipation\|American Gastroenterological Association (AGA) 2026]] | **2 of 3** typically — reduced gradient, BET ≥1 minute, inadequate evacuation on defecography | Diagnosing DD in the refractory-constipation workup, where DD is diagnosed and treated **before** the refractory label (Best Practice Advice 2) and colectomy (Best Practice Advice 10) |
 
-- **The sources disagree.** Rome V is the newest, so **the diagnosis follows the any-1 rule**; ACG 2021 and AGA 2026 set stricter bars.
+- **The sources disagree.** The US guidelines govern: **ARM and BET both abnormal** (ACG 2021), typically **2 of 3** (AGA 2026); Rome V's looser any-1 rule conflicts with both.
 - **ARM with BET is generally sufficient**, and predicts who benefits from [[biofeedback-therapy|biofeedback therapy (BT)]] ([[aga-2026-refractory-constipation]]).
 
 **What changed from Rome IV, and why** ([[rome-v-2026-anorectal-disorders]]):
