@@ -6,6 +6,36 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-06] update | Card pass — dedup, re-card 5 verified pages, card quality review ($6 cap)
+
+**Dedup (anki-dupes, 4 pairs):**
+- merged: plasma-cell-rich-rejection [c4c003] → antibody-mediated-rejection-liver-transplant [a3d008] (`{also:plasma-cell-rich-rejection}` added)
+- distinct: AMR vs PCR rejection treatment; PPI LA C/D maintenance vs reflux-testing LA grades; PVT recent thrombosis vs cirrhosis with ischemia
+
+**Re-carded (stale, verified pages; page_updated → 2026-12-06):**
+- functional-diarrhea, sglt2-inhibitors, mesenteric-artery-aneurysm — wording-only page changes, notes already matched; no new high-yield facts (SGLT-2 urgent-procedure non-rule and extended-prep question fail the high-yield test)
+- lymphocytic-esophagitis — [0b3002] Back Extra re-attributed (1/3 read as EoE = pathology review; 70–75% abnormal = single-centre n=81)
+- anorectal-manometry — [a71007] broken `at:patient-position` → `preparation-and-position`, Back Extra fixed; [a71009] rewritten to AGA 2026 "2 of 3 typically required" for DD (old front tied it to refractory/surgery); [a71003] negative-gradient item dropped (owned by [a7100d]); Back Extras of [a71001], [a71002], [a71005] corrected to the verified page
+- peginterferon-alfa-2a and li-rads-treatment-response skipped (standing not-cardable)
+
+**Card quality review (cards_reviewed → 2026-12-06):**
+- anorectal-manometry 14 → 14; mesenteric-artery-aneurysm 5 → 5, treat-vs-observe Back Extra table added; lymphocytic-esophagitis 4 → 4; functional-diarrhea 3 → 3; sglt2-inhibitors 3 → 3
+- alosetron 4 → 4, dose-step Back Extra table added; small-bowel-motility 0 → 0 (all decisions owned by SIBO cards)
+- hepatic-cysts 24 → 23 active ([e4c015] choledochal risk percentages merged into [e4c018] Back Extra)
+- primary-sclerosing-cholangitis 28 → 28: [5c0013] ERCP prophylaxis now carries the page's "unless already on therapy covering biliary flora"; [5c001b] "every 5 years" → "consider at 5-year intervals"
+- hepatitis-c 22 → 22: [b51018] Back Extra claim (NHL remission after SVR) not on the page, removed
+- ibd-preventive-care 21 → 21, inflammatory-bowel-disease 20 → 20 — no change needed
+- budd-chiari-syndrome 19 → 19: [041e08], [7d16f2], [b30013] re-sourced from Baveno VIII to AASLD 2021 (US governs); [b30013] now tests ACG/AASLD "transplant may be first step; TIPS/DIPS while waiting"; [8a4b85] "approximately" → "periodically, e.g."
+- lactulose 19 → 19 — no change needed; Bristol ≥5 wording differs across lactulose/rifaximin/hepatic-encephalopathy pages but both versions are in ACG 2026 (text vs Figure 10), checked against the raw PDF
+- nonampullary-duodenal-adenoma 18 → 17: [da3012] retired as orphaned (">⅓ circumference → consider surgery" is on no page; restoring it from ASGE 2015 needs a verified page edit)
+- No other copies found for the fixed facts (deck grep)
+
+**Skipped:** GEP-NET card file (NCCN-sourced, page unverified — standing skip).
+
+**Build:** clean apart from the standing "cards stale" backlog.
+
+---
+
 ## [2026-12-06] lint | Quality review sweep ($10 cap, second run)
 
 **Skipped:** queue rows 1–9 (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, gastric-adenocarcinoma, cholangiocarcinoma) cite an NCCN source page that cannot be verified (EULA bars LLM use) — still awaiting Nick's call. First eligible queue page: [[nafld-masld]].
