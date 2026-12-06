@@ -3,9 +3,10 @@ title: "Nausea and Vomiting of Pregnancy (& Hyperemesis Gravidarum)"
 category: disease-script
 tags: [pregnancy, nausea, vomiting, nvp, hyperemesis-gravidarum, puqe, doxylamine, pyridoxine, ondansetron, antiemetics]
 created: 2026-07-26
-updated: 2026-11-13
+updated: 2026-12-06
 sources: [aga-2024-pregnancy-gi-liver]
 quality_reviewed: 2026-11-13
+verified: 2026-12-06
 ---
 
 ## Contents
@@ -28,10 +29,9 @@ quality_reviewed: 2026-11-13
 
 ### Establishing the Diagnosis
 
-- Clinical diagnosis: nausea ± vomiting in early pregnancy without an alternative cause.
-- **Hyperemesis gravidarum (HG)** = intractable NVP with **dehydration, >5% prepregnancy weight loss, and electrolyte imbalances**; affects 0.3%–2%; usually starts before week 22.
-- Course of HG: resolves in >50% by week 16 and 80% by week 20; persists throughout pregnancy in ~10%. ([[aga-2024-pregnancy-gi-liver]])
-- HG is accompanied by **[[abnormal-liver-chemistries|elevated liver enzymes]] in 40%–50%** — expected, not itself a reason to look elsewhere, but the pregnancy-specific liver diseases still have to be excluded (see [[liver-disease-in-pregnancy]]).
+- **Hyperemesis gravidarum (HG)** = an intractable form of NVP that **can lead to dehydration, >5% prepregnancy weight loss, and electrolyte imbalances**; affects 0.3%–2%; usually starts before week 22.
+- Course of HG: resolves in >50% by week 16; 80% improve by week 20; persists throughout pregnancy in ~10%. ([[aga-2024-pregnancy-gi-liver]])
+- **[[abnormal-liver-chemistries|Elevated liver enzymes]] in 40%–50%** of patients with HG.
 
 ### Severity Assessment
 
@@ -47,14 +47,12 @@ quality_reviewed: 2026-11-13
 *Source: recreated from AGA 2024 Table 1 (adapted there from Koren et al. 2002)*
 *[[aga-2024-pregnancy-gi-liver|AGA Clinical Practice Update on Pregnancy-Related Gastrointestinal and Liver Disease]]*
 
-- AGA grades severity with the PUQE score but does not tie the bands to specific drug steps: **ondansetron, metoclopramide, promethazine, and intravenous (IV) glucocorticoids** are reserved for **moderate-to-severe** cases. ([[aga-2024-pregnancy-gi-liver]] best practice advice [BPA] 4)
+- AGA grades severity with the PUQE score but does not tie the bands to specific drug steps: **ondansetron, metoclopramide, promethazine, and intravenous (IV) glucocorticoids** may be required in **moderate-to-severe** cases. ([[aga-2024-pregnancy-gi-liver]] best practice advice [BPA] 4)
 
 ## Differential Diagnosis
 
 *Workup: see [[nausea-and-vomiting]].*
 
-- [[gastroparesis|Gastroparesis]] and other primary GI dysmotility
-- [[cyclic-vomiting-syndrome|Cyclic vomiting syndrome]] / [[cannabinoid-hyperemesis-syndrome|cannabinoid hyperemesis]]
 - Molar/multiple pregnancy, thyroid disease (hyperthyroidism) — associated with/mimic HG
 - Hepatobiliary, vascular ([[portal-vein-thrombosis|portal vein thrombosis]]), or renal causes — ultrasound helps exclude gallstones, molar pregnancy, and assess fetal growth
 - Pregnancy-specific liver disease — [[intrahepatic-cholestasis-of-pregnancy|intrahepatic cholestasis of pregnancy (ICP)]], [[acute-fatty-liver-of-pregnancy|acute fatty liver of pregnancy (AFLP)]], hemolysis, elevated liver enzymes, and low platelets (HELLP) syndrome (see [[liver-disease-in-pregnancy]])
@@ -77,13 +75,13 @@ quality_reviewed: 2026-11-13
 | 1 | Diet and lifestyle | Small, frequent, bland meals — bananas, rice, applesauce, and toast (BRAT) diet; high-protein/low-fat; avoid strong-odor triggers | Cutting spicy, fatty, acidic, and fried foods also helps coexisting heartburn |
 | 2 | Ginger | 250-mg capsule 4 times daily | For persistent or severe symptoms |
 | 3 | Vitamin B6 (pyridoxine) | 10–25 mg every 8 h | American College of Obstetricians and Gynecologists (ACOG) option; also first-line for mild HG |
-| 4 | Doxylamine + pyridoxine | 10 mg/10 mg or 20 mg/20 mg combinations | US Food and Drug Administration (FDA)–approved; ACOG-recommended for persistent NVP refractory to nonpharmacologic therapy; safe, well tolerated |
+| 4 | Doxylamine + pyridoxine | 10 mg/10 mg or 20 mg/20 mg combinations | Doxylamine is US Food and Drug Administration (FDA)–approved and ACOG-recommended for persistent NVP refractory to nonpharmacologic therapy; combination safe, well tolerated |
 | 4 | Other histamine-1 (H1) antagonists — promethazine, dimenhydrinate | Not stated | Safe first-line antiemetics |
 | 5 | Metoclopramide | Not stated | ACOG step-up for non-responders; efficacy similar to promethazine but less drowsiness, dizziness, dystonia, and discontinuation for adverse events; no increased congenital defects |
-| 6 | Ondansetron | Not stated | Second-line — mainly severe NVP requiring hospitalization; case-by-case before 10 weeks of pregnancy (some reports of congenital heart defects with 1st-trimester use; no increase in stillbirth, spontaneous abortion, or major birth defects) |
+| 5 | Ondansetron | Not stated | Second-line — mainly severe NVP requiring hospitalization; case-by-case before 10 weeks of pregnancy (some reports of congenital heart defects with 1st-trimester use; no increase in stillbirth, spontaneous abortion, or major birth defects) |
 
 *Stepwise treatment of nausea and vomiting of pregnancy*
-*Source: assembled from the AGA 2024 best practice advice 4 ladder and its supporting text*
+*Source: assembled from the AGA 2024 supporting text to best practice advice 4 (ACOG step-up after first-line therapy; metoclopramide and ondansetron not ranked against each other)*
 *[[aga-2024-pregnancy-gi-liver|AGA Clinical Practice Update on Pregnancy-Related Gastrointestinal and Liver Disease]]*
 *BRAT = bananas, rice, applesauce, toast · ACOG = American College of Obstetricians and Gynecologists · FDA = US Food and Drug Administration · H1 = histamine-1 · HG = hyperemesis gravidarum · NVP = nausea and vomiting of pregnancy*
 

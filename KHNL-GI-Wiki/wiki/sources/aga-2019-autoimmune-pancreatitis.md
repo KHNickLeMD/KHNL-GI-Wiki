@@ -6,6 +6,7 @@ created: 2026-09-04
 updated: 2026-11-02
 sources: []
 raw: "GI Guidelines/AGA/AGA 2019 Management of Autoimmune Pancreatitis.pdf"
+verified: 2026-12-06
 ---
 
 ## Bibliographic Info

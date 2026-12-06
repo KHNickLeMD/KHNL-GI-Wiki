@@ -3,9 +3,10 @@ title: "Colonic Volvulus"
 category: disease-script
 tags: [colonic-volvulus, sigmoid-volvulus, cecal-volvulus, large-bowel-obstruction, detorsion, colonoscopy]
 created: 2026-06-22
-updated: 2026-11-13
+updated: 2026-12-06
 sources: [asge-2020-acpo-volvulus]
 quality_reviewed: 2026-11-13
+verified: 2026-12-06
 ---
 
 # Colonic Volvulus
@@ -42,7 +43,7 @@ Mechanical **twisting (torsion) of a redundant colon segment along its mesenteri
 
 **What follows from that split:**
 
-- **Uncomplicated sigmoid volvulus** = none of the three above. "In the absence of these aforementioned adverse events," endoscopic detorsion ± decompression tube is **first-line** *(ASGE Rec 1)*.
+- **Uncomplicated sigmoid volvulus** = none of the three above. "In the absence of these aforementioned adverse events," flexible sigmoidoscopic detorsion ± decompression tube is considered **first-line** therapy (ASGE text, citing a surgical guideline); ASGE Rec 1 only **suggests** ("we suggest") endoscopy as the initial treatment modality (++).
 - **Cecal volvulus never enters this pathway** — surgery is the **initial** treatment modality whatever the severity, with avoidance of endoscopic intervention *(ASGE Rec 3)*.
 - There is no further severity grading: no staging system, no degree-of-torsion cutoff, and no colonic-diameter threshold for volvulus (unlike the cecal-diameter rule in [[acute-colonic-pseudo-obstruction|acute colonic pseudo-obstruction (ACPO)]]).
 
@@ -70,9 +71,9 @@ flowchart TD
     B -- "Yes" --> C(["Immediate surgical management"])
     B -- "No" --> D["Which segment?"]
     D -- "Cecum" --> E(["Surgery as initial treatment;<br/>avoid endoscopic intervention"])
-    D -- "Sigmoid" --> F["Flexible sigmoidoscopic detorsion,<br/>then decompression tube"]
+    D -- "Sigmoid" --> F["Flexible sigmoidoscopic detorsion;<br/>consider decompression tube"]
     F -- "Unsuccessful" --> C
-    F -- "Successful" --> G(["Surgical consultation during index admission:<br/>elective sigmoid colectomy"])
+    F -- "Successful" --> G(["Surgical consultation during index admission:<br/>elective sigmoid colectomy in candidates,<br/>during that admission or shortly after"])
     class A start
     class B,D,F test
     class C,E,G act
@@ -83,7 +84,7 @@ flowchart TD
 *CT = computed tomography*
 
 ### Sigmoid Volvulus
-- **Indication for endoscopic detorsion:** uncomplicated disease (none of the three surgical triggers above) — first-line therapy *(ASGE Rec 1)*
+- **Indication for endoscopic detorsion:** uncomplicated disease (none of the three surgical triggers above) — endoscopy suggested as the initial treatment modality *(ASGE Rec 1, "we suggest", ++)*; after successful detorsion, a decompression tube should be considered
 - **Success rate 55–94%** across series. In one single-centre series of 21 patients, detorsion succeeded in **61.9%** and the remainder needed emergency surgery
 - **Predictors of successful detorsion:** absence of abdominal tenderness, laxative use, history of open abdominal surgery
 - **Decompression tube** after successful detorsion — maintains the reduction, allows continued colonic decompression, and lowers recurrence risk; advocated despite the absence of randomized data

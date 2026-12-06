@@ -3,7 +3,7 @@ title: "Early-Onset (Young Adult–Onset) Colorectal Cancer"
 category: disease-script
 tags: [crc, colorectal-cancer, early-onset-crc, young-onset-crc, germline-testing, lynch-syndrome, msi, mmr, fertility-preservation, survivorship]
 created: 2026-09-07
-updated: 2026-11-10
+updated: 2026-12-06
 sources: [aga-2020-young-adult-onset-crc, acs-2018-crc-screening]
 ---
 
@@ -152,22 +152,23 @@ Staging itself is TNM — see [[colorectal-cancer]]. What differs in young onset
 
 ```mermaid
 flowchart TD
-    A["Symptoms possibly consistent with CRC<br/>at any age (BPA 1)"] --> B["Diagnostic colonoscopy"]
-    B --> C["Young adult-onset CRC<br/>18 to <50 y"]
-    C --> D["Tumor MSI or IHC<br/>MLH1 / MSH2 / MSH6 / PMS2"]
-    C --> E["Family history: 1st + 2nd degree,<br/>colorectal and other cancers (BPA 2)"]
-    C --> F["Germline / multiplex panel testing<br/>regardless of family history (BPA 2)"]
-    F --> G["Result needed PRE-surgery (BPA 4)"]
-    C --> H["Discuss fertility preservation<br/>BEFORE surgery, pelvic radiation therapy (RT) or chemo (BPA 3)"]
-    G --> I{"Hereditary syndrome<br/>genetically or clinically diagnosed?"}
-    D --> J["Informs chemotherapy strategy (BPA 5)"]
-    I -->|Yes| K["Syndrome-specific surgery +<br/>syndrome-specific CRC and<br/>extracolonic screening (BPA 6)"]
-    I -->|No — sporadic| L["Standard oncologic surgery;<br/>extracolonic screening and CRC<br/>surveillance intervals SAME as<br/>older adult-onset CRC (BPA 6)"]
+    A(["Young adult-onset CRC: full history, colonic evaluation,<br/>staging or oncology referral, fertility preservation,<br/>psychosocial support, discuss genetic testing,<br/>family members' cancer risks, family history and age at onset"]) --> B["Personal or family history suspicious<br/>for a hereditary CRC syndrome?"]
+    B -- "Yes" --> C["Consider gene testing for known mutations"]
+    B -- "No" --> D["Genetic testing: targeted by phenotype,<br/>or multigene CRC / multicancer panel"]
+    C -- "No mutation" --> D
+    C -- "Mutation detected" --> E(["Surgery recommended by consensus guidelines<br/>for the syndrome (CRC or prophylactic);<br/>discuss extracolonic cancer risks;<br/>screening + genetic testing for at-risk relatives"])
+    D -- "Mutation detected" --> E
+    D -- "No mutation" --> F(["Oncologic surgery ± neoadjuvant chemoradiotherapy<br/>by stage and location; more extensive resection<br/>not typically recommended; discuss relatives' screening<br/>colonoscopy from age 40 or 10 y before youngest CRC,<br/>then every 5 y"])
+    class A start
+    class B,C,D test
+    class E,F act
 ```
+*Management after a young adult–onset CRC diagnosis*
+*Source: redrawn from Figure 1 of AGA 2020 (journal p. 2418)*
+*[[aga-2020-young-adult-onset-crc|AGA 2020 CPU Young Adult–Onset CRC]]*
+*CRC = colorectal cancer*
 
-*Pathway assembled from the text of Best Practice Advice 1–6 of [[aga-2020-young-adult-onset-crc]].*
-
-> ⚠ **This pathway is assembled from the advice-statement text, not reproduced from the CPU's own figure.** The CPU's **Figure 1, "Management of young adult–onset colorectal cancer patients"** (p. 2419), is not shown here; any branch or ordering that exists only inside Figure 1 is missing from this page.
+- Extracolonic cancer risk and future screening may be introduced at diagnosis but addressed more completely, with testing planned, **after** cancer treatment (Figure 1 footnote).
 
 ### Surgical Management
 

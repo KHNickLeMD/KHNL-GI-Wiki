@@ -3,9 +3,10 @@ title: "AGA 2020 Clinical Practice Update: Young Adult–Onset Colorectal Cancer
 category: source
 tags: [colorectal-cancer, young-onset-crc, early-onset-crc, lynch-syndrome, fap, germline-testing, fertility-preservation, msi, mmr, aga]
 created: 2026-09-07
-updated: 2026-09-08
+updated: 2026-12-06
 sources: []
 raw: "GI Guidelines/AGA/AGA 2020 CPU Young Adult-Onset CRC.pdf"
+verified: 2026-12-06
 ---
 
 ## Bibliographic Info
@@ -57,7 +58,19 @@ The treatment section is largely a set of things *not* to do. There are **no con
 
 ### Figure 1 — management algorithm
 
-The CPU carries one decision figure — **Figure 1, *"Management of young adult–onset colorectal cancer patients"*** (page 2419) — which is not reproduced here. The management pathway on [[early-onset-colorectal-cancer]] is built from the text of BPA 1–6; consult Figure 1 in the original for any branch or ordering that appears only in the figure.
+The CPU carries one decision figure — **Figure 1, *"Management of young adult–onset colorectal cancer patients"*** (page 2418). Transcribed below (not open access, so not embedded); several branches appear only in the figure.
+
+**For every young adult–onset CRC patient (top box):** complete medical and surgical history · complete colonic evaluation · cancer staging or referral to oncology · discuss childbearing and fertility preservation · offer psychosocial support · discuss genetic testing · address cancer risks for family members · obtain family history of cancer and age of onset.
+
+| Step | Branch | Action |
+|---|---|---|
+| Personal or family history suspicious for a hereditary CRC syndrome?ᶜ | **Yes** | Consider gene testing for known mutations → mutation detected? |
+| | **No** | Offer genetic testing: targeted by clinical phenotype, **or** multigene CRC / multicancer panel → mutation detected? |
+| Mutation detected? | **Yes** | Pursue CRC surgery or other prophylactic surgery recommended by consensus guidelines for the identified syndrome · discuss additional extracolonic cancer risksᵈ · discuss cancer screening and genetic testing for at-risk family members |
+| | **No** (after known-mutation testing → go to panel testing; after panel → this row) | Oncologic surgery ± neoadjuvant chemoradiotherapy as indicated by tumor stage and location; more extensive resection is not typically recommended · discuss family-member screening colonoscopy **starting at age 40 or 10 years younger than the youngest CRC, then every 5 years** |
+
+ᶜ Hereditary syndromes listed in the figure footnote: Lynch, FAP (classic and attenuated), *MUTYH*-associated polyposis, *NTHL1*-associated polyposis, Peutz–Jeghers, juvenile polyposis, PTEN hamartoma tumor syndrome, polymerase proofreading–associated polyposis.
+ᵈ At initial cancer diagnosis and treatment, discussion of extracolonic cancer risk and future screening may be introduced but may be more completely addressed, and future testing planned, after cancer treatment.
 
 ### Epidemiology — the numbers that justify BPA 1
 
@@ -128,7 +141,7 @@ The CPU carries one decision figure — **Figure 1, *"Management of young adult�
 |---|---|---|---|---|
 | **Lynch — *MSH2* / *EPCAM*** | AD | Colorectal **49 (29–85)**; endometrial **57 (22–82)**; ovary **20 (1–66)**; stomach 11–19; hepatobiliary 2–7; upper urinary tract 4–5; pancreas 3–4; small bowel 1–4; central nervous system (CNS; glioblastoma) 1–3 | Age **20–25 y**: colonoscopy q**1–2 y**; flexible sigmoidoscopy q1–2 y post-IRA; consider **annual endometrial biopsy** (premenopausal) and **annual endometrial ultrasound** (postmenopausal); age **30–35 y**: consider **upper endoscopy q3–5 y**; **annual urinalysis** | Consider **IRA** for CRC; consider **prophylactic hysterectomy** once childbearing complete |
 | **Lynch — *MLH1*** | AD | Colorectal **52 (31–90)**; endometrial **21 (9–82)**; ovary **38 (3–81)**; stomach 11–19; hepatobiliary 2–7; upper urinary tract 4–5; pancreas 3–4; small bowel 1–4; CNS 1–3 | Same as *MSH2* row | Same as *MSH2* row |
-| **Lynch — *MSH6*** | AD | Colorectal **18 (13–30)**; endometrial **17 (8–47)**; ovary **1 (0–3)**; stomach **3**ᵃ; urinary tract <1 | Age **20–25 y**: colonoscopy q1–2 y; flex sig q1–2 y post-IRA; endometrial biopsy/ultrasound as above; age **30–35 y**: consider upper endoscopy q3–5 y | Consider IRA for CRC; consider prophylactic hysterectomy once childbearing complete |
+| **Lynch — *MSH6*** | AD | Colorectal **18 (13–30)**; endometrial **17 (8–47)**; ovary **1 (0–3)**; stomach **≤3**; urinary tract <1 | Age **20–25 y**: colonoscopy q1–2 y; flex sig q1–2 y post-IRA; endometrial biopsy/ultrasound as above; age **30–35 y**: consider upper endoscopy q3–5 y | Consider IRA for CRC; consider prophylactic hysterectomy once childbearing complete |
 | **Lynch — *PMS2*** | AD | Colorectal **15–20**; endometrial **15** | Age **20–25 y**: colonoscopy q1–2 y; flex sig q1–2 y post-IRA; endometrial biopsy/ultrasound as above | Consider IRA for CRC; consider prophylactic hysterectomy once childbearing complete |
 | **FAP, classic — *APC*** | AD | Colorectal **100**; duodenum/periampullary 4–12; stomach <1; pancreas 2; thyroid 1–2; liver (hepatoblastoma) 1–2; CNS (medulloblastoma) <1 | Age **10–12 y**: colonoscopy q1–2 y; **annual pouchoscopy post-IPAA**; **flex sig q6 mo post-IRA**; age **18–25 y**: upper endoscopy q**1–3 y**; symptom-based evaluation; consider thyroid ultrasound | **IPAA colectomy** when polyp burden too great for endoscopic control; **IRA for women in childbearing years**, converting to IPAA after childbearing complete |
 | **FAP, attenuated — *APC*** | AD | Colorectal **70**; duodenum/periampullary 4–12; thyroid 1–2 | Age **20–25 y**: colonoscopy q1–2 y; flex sig q6 mo post-IRA; age **20–25 y**: upper endoscopy q1–3 y; consider annual thyroid ultrasound | Consider **IRA** for CRC or when polyp burden too great for endoscopic control |
@@ -136,9 +149,9 @@ The CPU carries one decision figure — **Figure 1, *"Management of young adult�
 | **[[peutz-jeghers-syndrome\|Peutz–Jeghers]] — *STK11*** | AD | Breast **54**; colorectal **39**; pancreas 11–36; stomach 29; ovary 21; uterine/cervix 13; lung 15; small bowel 9–10; testicular <1 | Age **25 y**: yearly mammogram + breast magnetic resonance imaging (MRI); **late teens**: colonoscopy q2–?ᵇ y and upper endoscopy q**2–3 y**; age **25–30 y**: magnetic resonance cholangiopancreatography (MRCP) or endoscopic ultrasound (EUS) q1–2 y; age **18 y**: annual transvaginal ultrasound; age **20 y**: annual chest computed tomography (CT); age **8–10 y**: small bowel screening (CT/MR enterography, small bowel follow-through, capsule endoscopy) q**1–3 y**; age **10 y**: yearly testicular exam and ultrasound | — |
 | **[[juvenile-polyposis-syndrome\|Juvenile polyposis]] — *SMAD4*, *BMPR1A*** | AD | Colorectal **39**; stomach, pancreas and small bowel **21** | Age **15 y**: colonoscopy q**1–3 y**; age **15 y**: upper endoscopy q1–3 y | — |
 | **[[serrated-polyposis-syndrome\|Serrated polyposis]] — unknown** | — | Colorectal **16–42** | Colonoscopy q**1–3 y** | Consider **colectomy** for CRC or when polyp burden too great for endoscopic control |
-| **PTEN hamartoma tumor syndrome — *PTEN*** | AD | Colorectal 16–20; breast **30–50 (female)**; thyroid 5–10; endometrial 5–20; lung 12; renal 2–8 | Colonoscopy q1–3 y; age **18 y**: annual breast self-exam; age **25 y**: clinical exam q6 mo; age **30 y**: annual mammogram + breast MRI; age 18 y: baseline then annual (thyroid); annual endometrial biopsy (premenopausal) / ultrasound (postmenopausal); annual urinalysis; annual urine cytology + renal ultrasound if family history of renal cancer | Consider **bilateral mastectomy**; **total thyroidectomy** for benign lesions and cancer; consider **prophylactic hysterectomy** once childbearing complete |
+| **PTEN hamartoma tumor syndrome — *PTEN*** | AD | Colorectal 16–20; breast **30–50 (female)**; thyroid 5–10; endometrial 5–20; lung 12; renal 2–8 | Colonoscopy q1–3 y; age **18 y**: annual breast self-exam; age **25 y**: clinical exam q6 mo; age **30 y**: annual mammogram + breast MRI; age 18 y: baseline then annually (organ not named in the cell); annual endometrial biopsy (premenopausal) / ultrasound (postmenopausal); annual urinalysis; annual urine cytology + renal ultrasound if family history of renal cancer | Consider **bilateral mastectomy**; **total thyroidectomy** for benign lesions and cancer; consider **prophylactic hysterectomy** once childbearing complete |
 
-ᵃ ᵇ **Two Table 1 cells are uncertain:** the *MSH6* **stomach** risk (ᵃ) may carry a qualifier or range that is not shown, and the Peutz–Jeghers **colonoscopy interval** (ᵇ) has an unreadable upper bound. Verify both against the published Table 1 before acting on them.
+ᵇ The Peutz–Jeghers colonoscopy cell is printed truncated in the published Table 1 ("every 2– y"); the upper bound of the interval is not given.
 
 ### Treatment (BPA 5) — mostly what *not* to escalate
 

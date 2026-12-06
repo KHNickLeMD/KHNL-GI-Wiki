@@ -6,6 +6,38 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-06] lint | Lint pass — 06:00 ($10 cap)
+
+**Daily source fetch:** nothing qualified — every unmarked `needed-sources.md` row is a figure/image request or a 🔒/🌐 item; no open-access paper to fetch. Downloaded nothing.
+
+**Ingest:** nothing qualified. No untracked `raw/` files; 0 source pages at `ingest: partial`. Unmatched non-lecture `raw/` files are the known set (7 USMSTF twins, NCCN ×3 EULA skip, IANS 2024 no text layer); the 2 Aloysius 2026 PNGs are already on [[aloysius-2026-ercp-timing-septic-shock-cholangitis]]. Lectures gated, untouched.
+
+**Hygiene:** 0 unescaped table alias pipes, 0 broken wiki links, no `.DS_Store`. Stubs / coverage gaps / slim long pages: not attempted (budget went to verification).
+
+**Stalest pages:** GEP-NETs and somatostatin-analogs skipped (NCCN source, unverifiable — awaiting Nick). Next stalest: [[autoimmune-pancreatitis]] (2026-11-04) and [[early-onset-colorectal-cancer]] (2026-11-10) — their unverified source pages checked first (CLAUDE.md *Source pages first*).
+
+**Source pages verified:**
+- [[aga-2019-autoimmune-pancreatitis]] — independent check (~110 claims, all 3 pages rendered incl. Figure 1 doses and Table 1): no findings. 3 cross-source lines in *Contradictions* (Okazaki 2017 mild-jaundice statement level B, CQ-7 persistently high IgG4 relapse predictor; ICDC Table 2 ">2× upper limit") confirmed by the main thread against the Okazaki and Shimosegawa raw files (ICDC p.354 rendered). `fidelity-check` 5 ABSENT = Figure 1 doses (image-only, read off the rendered figure). `verified` 2026-12-06.
+- [[aga-2020-young-adult-onset-crc]] — independent check (~125 claims): all 6 BPAs verbatim. 1 **management** + 3 minor fixed, each confirmed on the rendered page: Figure 1 (journal p.2418, not 2419) was "not reproduced" and its figure-only branches were missing — now transcribed (mutation-negative → oncologic surgery ± neoadjuvant chemoradiotherapy, no extended resection; relatives' colonoscopy from age 40 or 10 y before the youngest CRC, every 5 y; extracolonic discussion may wait until after treatment); Table 1 *MSH6* stomach "3" → "≤3"; PTEN "baseline then annual (thyroid)" — organ not named in the cell; "uncertain cells" footnote replaced (PJS cell is printed truncated "every 2– y"). `verified` 2026-12-06.
+
+**Propagated (from the verified source page):**
+- [[early-onset-colorectal-cancer]] — old text-assembled flowchart + "Figure 1 not shown" warning replaced by a Mermaid **redrawn from Figure 1** (new-style classes, 4-line caption) + footnote bullet. `fidelity-check` 0 ABSENT/OTHER. Changed-lines check by a fresh verifier: 3 minor (node A dropped 2 top-box items; "Consider" gene testing; relatives' colonoscopy is a "discuss" item) — fixed. Page not stamped `verified` (full check pending; [[acs-2018-crc-screening]] source page unverified).
+- `needed-sources.md` row "AGA 2020 young-adult-onset CRC Figure 1 and Table 1" deleted — both now read off the rendered pages.
+- `index.md`: maintainer notes removed from the [[early-onset-colorectal-cancer]], [[aga-2020-young-adult-onset-crc]] and [[aga-2018-esd-united-states]] rows; "fertility before chemoradiation" corrected to BPA 3's "surgery, pelvic radiation or chemotherapy"; unsupported "BRAF/methylation reflex" dropped; source count 1 → 2. Other index rows still mention crons/backfills — next pass.
+- Card file `early-onset-colorectal-cancer`: no note touches the changed facts.
+
+**Pages verified (verify-only — reviewed earlier, all sources verified):**
+- [[colonic-volvulus]] — independent check (~45 claims, ASGE 2020 rendered pp.229, 233): 3 minor, each confirmed on the PDF: "first-line *(ASGE Rec 1)*" blended the body text (citing a surgical guideline) with Rec 1, which only **suggests** endoscopy as the initial modality (++) — both now stated separately (L46, L87); flowchart decompression tube "then" → "consider" (Rec 1 "should be considered"); colectomy node regained "in candidates … or shortly after". `fidelity-check` 0 ABSENT/OTHER/NOMATCH. `verified` 2026-12-06.
+- **Copies fixed:** card `colonic-volvulus` [0b0001] "leave a decompression tube" → "after successful detorsion: consider a decompression tube"; [0b0004] front now names "surgical candidate". [[asge-2020-acpo-volvulus]] summary "first-line" is the body text's own wording — left.
+- [[nausea-and-vomiting-of-pregnancy]] — independent check (~45 claims; PUQE Table 1 read off rendered p.1035): 8 minor, each confirmed in the AGA 2024 text: unsourced "clinical diagnosis" line cut; HG "with" dehydration/weight loss/electrolytes → "can lead to" (consequences, not criteria); "resolves in 80% by week 20" → "80% improve"; unsourced "expected, not a reason to look elsewhere" on HG liver enzymes cut; BPA 4 drugs "reserved for" → "may be required in" moderate-to-severe; gastroparesis / cyclic vomiting / cannabinoid hyperemesis differentials removed (not in source; kept in See Also); FDA approval + ACOG recommendation credited to doxylamine, not the combination; metoclopramide and ondansetron no longer ranked step 5 vs 6 (source ranks neither; caption says so). `fidelity-check` 1 ABSENT (L96 methylprednisolone "2 weeks" — split across a page break in the text layer, confirmed). `verified` 2026-12-06.
+- **Copies fixed:** card `nausea-and-vomiting-of-pregnancy` [e4b001] front "features that separate it" → "things it can lead to", Back Extra "80% improve"; [e4b004] Back Extra FDA/ACOG credited to doxylamine; [e4b002] retired (its c2 answer was the unsourced "expected" claim; the 40%–50% frequency left fails the high-yield test). No other wiki copies.
+
+**Not done this pass (budget):** slim long pages, expand stubs, fill coverage gaps; [[autoimmune-pancreatitis]] still needs its review (its 2 consensus source pages, [[shimosegawa-2011-icdc-autoimmune-pancreatitis]] and [[okazaki-2017-aip-treatment-consensus]], are unverified); [[early-onset-colorectal-cancer]] needs [[acs-2018-crc-screening]] verified, then a full check. Card files for the 3 changed pages requeue via the build's staleness check.
+
+**Progress:** source pages verified +2; pages verified +2 ([[colonic-volvulus]], [[nausea-and-vomiting-of-pregnancy]]).
+
+---
+
 ## [2026-12-06] update | Card pass — dedup, re-card 5 verified pages, card quality review ($6 cap)
 
 **Dedup (anki-dupes, 4 pairs):**

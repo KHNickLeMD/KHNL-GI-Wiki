@@ -58,7 +58,6 @@ FDA prescribing information from [DailyMed](https://dailymed.nlm.nih.gov/dailyme
 | AGA 2019 T1b esophageal ESD Figures 1–4 | endoscopic/EUS appearances — Fig 1 early squamous cell carcinoma as a Lugol voiding lesion, Fig 2 Paris 0-IIa+c adenocarcinoma, Fig 3 radial EUS showing submucosal (T1b) invasion, Fig 4 post-ESD defect with central fibrosis and exposed muscularis propria fibers. Depth is judged by looking, so the pictures are required | [[esophageal-cancer]], [[esophageal-adenocarcinoma]] |
 | AGA 2022 refractory gastroparesis Figure 2 | management algorithm | [[aga-2021-medically-refractory-gastroparesis]] |
 | AGA 2022 refractory celiac Figure 1 | diagnostic / management algorithm | [[aga-2022-refractory-celiac]] |
-| AGA 2020 young-adult-onset CRC Figure 1 (p. 2419) and Table 1 | management pathway; two unreadable cells; exact ≤/≥ operators | [[early-onset-colorectal-cancer]], [[aga-2020-young-adult-onset-crc]] |
 | AGA 2021 gastric polyps Figure 1 | endoscopic / histology images per polyp type | [[gastric-polyps]] |
 | AGA 2021 ICI colitis/hepatitis Figures 1–4 | management algorithms; endoscopic and histologic images | [[aga-2021-ici-colitis-hepatitis]] |
 | AGA 2021 bleeding gastric varices Supplementary Figure 1 | cyanoacrylate injection technique | [[aga-2021-bleeding-gastric-varices]] |
