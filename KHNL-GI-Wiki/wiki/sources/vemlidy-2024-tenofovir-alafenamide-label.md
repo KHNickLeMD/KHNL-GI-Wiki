@@ -3,7 +3,8 @@ title: "VEMLIDY (Tenofovir Alafenamide) Tablets — FDA Prescribing Information"
 category: source
 tags: [tenofovir, taf, hepatitis-b, nucleotide-analog, antiviral, dosing, renal-dosing, child-pugh, drug-label, fda]
 created: 2026-10-24
-updated: 2026-10-24
+updated: 2026-12-06
+verified: 2026-12-06
 sources: []
 raw: "Drug Labels/Vemlidy Tenofovir Alafenamide Label.pdf"
 ---
@@ -40,6 +41,15 @@ Pre-treatment and on-treatment testing are specified and are more prescriptive t
 | Dose (adults and pediatric ≥6 y, ≥25 kg) | **25 mg once daily**, one tablet |
 | Food | **With food** |
 | Tablet strength | 25 mg tenofovir alafenamide (= 28 mg tenofovir alafenamide fumarate) |
+
+**Drug interactions that change the dose** (section 7.3, Table 4 — P-glycoprotein inducers lower TAF levels):
+
+| Co-medication | Action |
+|---|---|
+| **Carbamazepine** | **Increase TAF to two tablets once daily** |
+| Oxcarbazepine, phenobarbital, phenytoin | **Not recommended** |
+| Rifabutin, rifampin, rifapentine | **Not recommended** |
+| St. John's wort | **Not recommended** |
 
 **Renal impairment — no dose adjustment, one prohibition:**
 

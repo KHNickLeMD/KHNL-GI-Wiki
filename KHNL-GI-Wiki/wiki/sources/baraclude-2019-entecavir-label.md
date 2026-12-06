@@ -3,7 +3,8 @@ title: "BARACLUDE (Entecavir) Tablets and Oral Solution — FDA Prescribing Info
 category: source
 tags: [entecavir, hepatitis-b, nucleoside-analog, antiviral, dosing, renal-dosing, drug-label, fda]
 created: 2026-10-20
-updated: 2026-10-20
+updated: 2026-12-06
+verified: 2026-12-06
 sources: []
 raw: "Drug Labels/Baraclude Entecavir Label.pdf"
 ---
@@ -39,7 +40,7 @@ The label carries a **boxed warning with three parts**: severe acute exacerbatio
 |---|---|
 | **Nucleoside-naïve**, compensated liver disease | **0.5 mg once daily** |
 | History of **viremia on lamivudine**, or known **lamivudine/telbivudine resistance substitutions** (rtM204I/V ± rtL180M, rtL80I/V, rtV173L) | **1 mg once daily** |
-| **Decompensated liver disease** | **1 mg once daily** |
+| **Decompensated liver disease** (adults; the ≥16 y extension covers only the two rows above) | **1 mg once daily** |
 
 - **Administration: on an empty stomach — ≥2 h after a meal and ≥2 h before the next meal.**
 - **Hepatic impairment: no dosage adjustment necessary.**

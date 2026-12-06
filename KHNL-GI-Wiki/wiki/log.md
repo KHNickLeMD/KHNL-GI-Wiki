@@ -6,6 +6,27 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-06] lint | Quality review sweep ($10 cap, third run)
+
+**Skipped:** queue rows 1–9 cite an NCCN source page that cannot be verified (EULA bars LLM use) — still awaiting Nick's call.
+
+**Source pages verified:**
+- [[baraclude-2019-entecavir-label]] — independent check (~45 claims, pp.1–7 rendered): 1 minor — dosing table headed "Adult and adolescent (≥16 y)" put the decompensated 1 mg row under adolescents; label states it for adults only (§2.2, p.4), row now says so. No copies in `wiki/` or cards. `verified` 2026-12-06.
+- [[vemlidy-2024-tenofovir-alafenamide-label]] — independent check (36 claims, rendered pp.1–15): 1 **management** omission fixed — §7.3 Table 4 dose-changing interactions added (carbamazepine → two tablets once daily; oxcarbazepine, phenobarbital, phenytoin, rifabutin, rifampin, rifapentine, St. John's wort not recommended), confirmed in the label text. `verified` 2026-12-06.
+- [[viread-2018-tenofovir-df-label]] — independent check (~50 claims; Table 1 renal cells matched on rendered p.5): 7 minor fixed — invented "same PI as the powder listing" note replaced by the listing's own export-only marketing line + DailyMed 2/2026 revision; indication by age only (≥35 kg belongs to dose §2.1); bone-symptom → renal evaluation limited to at-risk patients (×2); NSAID acute renal failure reports scoped to HIV-infected patients with renal risk factors; BMD/PTH findings scoped to HIV-1 adult trials; adolescent bone trends compared with pediatric HIV trials, not adults; do-not-combine list no longer calls every brand a TAF product. [[hbv-nucleoside-analogs]] already carried the at-risk qualifier — no other copies. `verified` 2026-12-06.
+
+**Pages verified (review done earlier today, check completed):**
+- [[nafld-masld]] — independent check of the claims the earlier partial check left open (~62 claims: ACG 2017, AGA 2023 biomarkers, AGA 2022 lean, AASLD 2024 NILDA blood, AASLD/AST non-graft Statements 59/64, 2012 Recs 5/6/21–22, AASLD 2023 incl. Figure 2 FIB-4 bands): 5 minor fixed — prevalence 25–30% is general-population, not "US adults"; "F2–F3 = target for FDA-approved drugs" removed from the AASLD 2023 line (that guideline says no approved drugs; the drug sections carry their own bands); weight-loss table locator "GS 20" dropped (3–5% / >10% are in the biopsy-section text); vitamin E row restored to "can be considered in select individuals … some patients without diabetes"; Brunt-Kleiner F1 subgrade written "1°" as printed in Table 3a (rendered p.325); bariatric 80% moved outside the GS 22 locator. FDA expanded at its new first body use. `fidelity-check.py`: 0 ABSENT; 3 OTHER + 3 NOMATCH at L164–167 = the known AGA 2021 false alarms. No copies elsewhere in `wiki/`; card `nafld-masld` [0af96c] vitamin E cloze re-scoped to "select patients without diabetes" (`page_updated` unbumped). `quality_reviewed` + `verified` 2026-12-06.
+
+**Pages reviewed + verified:**
+- [[hbv-nucleoside-analogs]] — review subagent (~2,290 words, held): TAF dose-changing interaction table added from Vemlidy §7.3 Table 4; AASLD/IDSA Rec 5 force fixed ("do not stop" → "suggest not stopping until HBsAg loss", Conditional); entecavir decompensated 1 mg row marked adults only; food rules re-credited to the labels; duplicate TDF/TAF-over-lamivudine and boxed-warning lines cut. Main thread restored two supported lines the reviewer cut without Bash: ACG 2016 text "avoid breastfeeding with cracked or bleeding nipples" (pdftotext p. near Rec 25) and the decompensated-cirrhosis lactic acidosis qualifier "rare but likely more common with NA therapy" (AASLD/IDSA figure, rendered PDF p.39). `fidelity-check.py`: 0 ABSENT / OTHER / NOMATCH, 22 SIGN lines covered by the verifier's rendered reads. Independent check (~110 claims, all 9 raw files; switch table read off the p.40 figure): no findings. Card file unaffected. `quality_reviewed` + `verified` 2026-12-06.
+
+**Not done (budget):** next eligible queue page is [[mesalamine-5-asa]] (all sources verified, ~3,900 words — needs slimming); [[esophageal-cancer]] skipped (NCCN source). Copies checked: [[chronic-hepatitis-b]] lactic acidosis qualifier and Rec 5 wording already correct.
+
+**Progress:** pages quality-reviewed + verified +2 (nafld-masld, hbv-nucleoside-analogs); source pages verified +3.
+
+---
+
 ## [2026-12-06] lint | Lint pass — 06:00 ($10 cap)
 
 **Daily source fetch:** nothing qualified — every unmarked `needed-sources.md` row is a figure/image request or a 🔒/🌐 item; no open-access paper to fetch. Downloaded nothing.

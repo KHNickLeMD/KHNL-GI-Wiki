@@ -3,7 +3,9 @@ title: "HBV Nucleos(t)ide Analogs (Entecavir, TDF, TAF)"
 category: med
 tags: [hepatitis-b, hbv, antiviral, nucleoside-analogues, entecavir, tenofovir, tdf, taf, hepatology, pregnancy, hbv-reactivation, resistance]
 created: 2026-10-03
-updated: 2026-12-05
+updated: 2026-12-06
+quality_reviewed: 2026-12-06
+verified: 2026-12-06
 sources: [aasld-idsa-2025-chb-treatment, baraclude-2019-entecavir-label, viread-2018-tenofovir-df-label, vemlidy-2024-tenofovir-alafenamide-label, aga-2024-pregnancy-gi-liver, acg-2016-liver-disease-pregnancy, aga-2025-hbv-reactivation, aasld-ast-2025-liver-transplant-graft-complications, acg-2023-alf]
 ---
 
@@ -34,7 +36,7 @@ sources: [aasld-idsa-2025-chb-treatment, baraclude-2019-entecavir-label, viread-
 - Two classes approved for [[chronic-hepatitis-b|chronic hepatitis B (CHB)]]: [[peginterferon-alfa-2a|peginterferon]] (rarely used — applicability, safety, tolerability) and **nucleos(t)ide analogues (NAs)** ([[aasld-idsa-2025-chb-treatment]]).
 - **Three preferred NAs:** entecavir (ETV), tenofovir disoproxil fumarate (TDF), tenofovir alafenamide (TAF) — high hepatitis B virus (HBV) DNA suppression, **low resistance**, well tolerated, usable in decompensated [[cirrhosis]] and immunocompromise.
 - **ETV and TDF are generic** — cost/availability is a selection factor.
-- Goals, surrogate endpoints and functional cure: [[chronic-hepatitis-b]]. Duration in adults who are hepatitis B e antigen (HBeAg)-negative without cirrhosis and have sustained undetectable HBV DNA on NA: **do not stop until hepatitis B surface antigen (HBsAg) loss** (American Association for the Study of Liver Diseases/Infectious Diseases Society of America [AASLD/IDSA] 2025 Rec 5 — Conditional, Very Low); stop criteria, post-stop monitoring and restart triggers live on [[chronic-hepatitis-b#NA Discontinuation|chronic hepatitis B]].
+- Goals, surrogate endpoints and functional cure: [[chronic-hepatitis-b]]. Duration in adults who are hepatitis B e antigen (HBeAg)-negative without cirrhosis and have sustained undetectable HBV DNA on NA: **suggest not stopping until hepatitis B surface antigen (HBsAg) loss** (American Association for the Study of Liver Diseases/Infectious Diseases Society of America [AASLD/IDSA] 2025 Rec 5 — Conditional, Very Low); stop criteria, post-stop monitoring and restart triggers live on [[chronic-hepatitis-b#NA Discontinuation|chronic hepatitis B]].
 - **Counsel everyone starting an NA about the risks of stopping**, including severe liver flares.
 
 ---
@@ -56,24 +58,24 @@ Selection factors: availability/cost · age · renal or bone disease · pregnanc
 
 ### Non-Preferred Agents
 
-- **Lamivudine, telbivudine, adefovir** — not among the preferred NAs. On one with a suboptimal response → switch (table below). In pregnancy TDF/TAF are preferred over lamivudine and telbivudine (lower resistance) ([[aasld-idsa-2025-chb-treatment]]).
+- **Lamivudine, telbivudine, adefovir** — not among the preferred NAs. On one with a suboptimal response → switch ([[#Suboptimal Virologic Response — Switch and Add-On|table below]]) ([[aasld-idsa-2025-chb-treatment]]).
 
 ---
 
 ## Dosing and Administration
 
 - Doses are from the U.S. Food and Drug Administration (FDA) labels; AASLD/IDSA 2025 gives none, only that ETV and TDF need renal adjustment.
-- **Food rules differ and are easy to confuse:** ETV empty stomach · TDF with or without food · TAF with food. Wrong intake is the first thing to check in a suboptimal response ([[aasld-idsa-2025-chb-treatment]]).
+- **Food rules differ:** ETV empty stomach · TDF with or without food · TAF with food (labels). In a suboptimal response, confirm adherence and correct intake first ([[aasld-idsa-2025-chb-treatment]]).
 
 ### Entecavir — Dose
 
-Adults and adolescents ≥16 y, **on an empty stomach (≥2 h after a meal and ≥2 h before the next)** ([[baraclude-2019-entecavir-label]]):
+**On an empty stomach (≥2 h after a meal and ≥2 h before the next)** ([[baraclude-2019-entecavir-label]]):
 
 | Situation | Dose |
 |---|---|
-| **Nucleoside-inhibitor-naïve**, compensated liver disease | **0.5 mg once daily** |
-| History of **viremia on lamivudine**, or known **lamivudine/telbivudine resistance** substitutions (rtM204I/V ± rtL180M, rtL80I/V, rtV173L) | **1 mg once daily** |
-| **Decompensated liver disease** | **1 mg once daily** |
+| **Nucleoside-inhibitor-naïve**, compensated liver disease (adults, adolescents ≥16 y) | **0.5 mg once daily** |
+| History of **viremia on lamivudine**, or known **lamivudine/telbivudine resistance** substitutions (rtM204I/V ± rtL180M, rtL80I/V, rtV173L) (adults, adolescents ≥16 y) | **1 mg once daily** |
+| **Decompensated liver disease** (adults) | **1 mg once daily** |
 
 - The label doses ETV for lamivudine-refractory disease; AASLD/IDSA 2025 advises **avoiding ETV after prior lamivudine exposure** — the guideline governs.
 
@@ -126,7 +128,16 @@ Adults and children ≥6 y and ≥25 kg: **25 mg once daily, with food** ([[veml
 
 - Pediatric renal impairment: no data.
 - **Hepatic impairment:** no adjustment in Child-Pugh A; **not recommended in Child-Pugh B or C** — the label indicates TAF for **compensated** liver disease only.
-  - ⚠ AASLD/IDSA 2025 lists TAF among the agents for **decompensated** cirrhosis — use there is **outside the label**; the guideline governs, but expect a pharmacy query.
+  - ⚠ AASLD/IDSA 2025 lists TAF for **decompensated** cirrhosis — use there is **outside the label**; the guideline governs.
+
+**Drug interactions that change the dose** — P-glycoprotein (P-gp) inducers lower TAF levels (label Table 4):
+
+| Co-medication | Co-administration with TAF |
+|---|---|
+| **Carbamazepine** | **Increase TAF to two tablets once daily** |
+| Oxcarbazepine, phenobarbital, phenytoin | **Not recommended** |
+| Rifabutin, rifampin, rifapentine | **Not recommended** |
+| St. John's wort | **Not recommended** |
 
 ---
 
@@ -155,10 +166,10 @@ Adults and children ≥6 y and ≥25 kg: **25 mg once daily, with food** ([[veml
 
 | Setting | Agent rule |
 |---|---|
-| **Cirrhosis**, HBsAg-positive, any HBV DNA | ETV, TDF or TAF — compensated **until HBsAg loss**, decompensated **indefinitely** + monitor for **lactic acidosis** (rare; likelier with NA therapy in decompensation) ([[aasld-idsa-2025-chb-treatment]]). TAF label caveat: [[#Tenofovir Alafenamide (TAF) — Dose]] |
+| **Cirrhosis**, HBsAg-positive, any HBV DNA | ETV, TDF or TAF — compensated **until HBsAg loss**, decompensated **indefinitely** + monitor for **lactic acidosis** (rare, but likely more common with NA therapy in decompensation) ([[aasld-idsa-2025-chb-treatment]]). TAF label caveat: [[#Tenofovir Alafenamide (TAF) — Dose]] |
 | **[[acute-liver-failure\|Acute liver failure]] due to HBV reactivation** | **Entecavir- or tenofovir-based** regimen (American College of Gastroenterology [ACG] 2023 Rec 8 — Strong, Low) ([[acg-2023-alf]]) |
 | **Prophylaxis before immunosuppression** | NA with a **high barrier to resistance** (assumed by American Gastroenterological Association [AGA] 2025 Recs 1–2) ([[aga-2025-hbv-reactivation]]); risk tiers and duration: [[chronic-hepatitis-b#HBV Reactivation on Immunosuppression\|chronic hepatitis B]] |
-| **[[liver-transplantation\|Liver transplantation]]**, recipient with HBV | First-line NA (Rec 58 — Strong, Level 3): ETV, TDF or TAF, started **before transplant** and continued **indefinitely** ([[aasld-ast-2025-liver-transplant-graft-complications]]); hepatitis B immune globulin (HBIG) rules: [[chronic-hepatitis-b#Post–Liver Transplant Prophylaxis\|chronic hepatitis B]] |
+| **[[liver-transplantation\|Liver transplantation]]**, recipient with HBV | First-line NA (Rec 58 — Strong, Level 3): ETV, TDF or TAF, continued **indefinitely** ([[aasld-ast-2025-liver-transplant-graft-complications]]); hepatitis B immune globulin (HBIG) rules: [[chronic-hepatitis-b#Post–Liver Transplant Prophylaxis\|chronic hepatitis B]] |
 | HBsAg-negative recipient of an **anti-hepatitis B core-positive graft** | ETV, TDF or TAF **indefinitely** (Rec 57 — Strong, Level 3) |
 | HBV-negative recipient of an **HBsAg-positive graft** | First-line NA with a high barrier to resistance — ETV, TDF, or **TAF (off-label use)** — ± HBIG (Rec 61 — Weak, Level 4); monitor renal function on TDF ([[aasld-ast-2025-liver-transplant-graft-complications]]) |
 | [[hepatitis-d\|Hepatitis D]] co-infection | Managed on its own page |
@@ -173,7 +184,7 @@ Adults and children ≥6 y and ≥25 kg: **25 mg once daily, with food** ([[veml
 - **On TDF or TAF at conception → continue. On ETV or another antiviral → switch to TDF or TAF** (insufficient ETV safety data).
 - TDF/TAF preferred over lamivudine and telbivudine (lower resistance). ACG 2016 Rec 23 also allowed telbivudine ([[acg-2016-liver-disease-pregnancy]]).
 - **Prevention is the only indication → may stop at delivery** (AASLD/IDSA 2025); AGA 2024 allows continuing up to **12 weeks postpartum**. Flare risk is the same stopping at delivery or at postpartum weeks 4–12.
-- **Breastfeeding safe on TDF or TAF**; avoid with cracked or bleeding nipples (ACG 2016).
+- **Breastfeeding safe on TDF or TAF** (AASLD/IDSA 2025); ACG 2016 Rec 25 allows breastfeeding in chronic HBV (Strong, very low); its text advises avoiding it with breast pathology such as cracked or bleeding nipples.
 
 ---
 
@@ -187,7 +198,7 @@ Adults and children ≥6 y and ≥25 kg: **25 mg once daily, with food** ([[veml
 
 ### Entecavir
 
-- Boxed warning has **three parts**: post-stop exacerbation, HIV resistance (not recommended in HIV/HBV co-infection without highly active antiretroviral therapy [HAART]), and lactic acidosis/hepatomegaly.
+- Boxed warning covers all three items above; ETV is **not recommended in HIV/HBV co-infection without highly active antiretroviral therapy (HAART)**.
 - Lactic acidosis: **majority of cases in women**; **obesity** and **prolonged nucleoside exposure** may be risk factors; **decompensated liver disease may carry higher risk**; cases also with no known risk factor.
 
 ### Tenofovir Disoproxil Fumarate (TDF)

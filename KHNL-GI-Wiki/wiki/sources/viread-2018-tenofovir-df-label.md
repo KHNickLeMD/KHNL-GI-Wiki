@@ -3,7 +3,8 @@ title: "VIREAD (Tenofovir Disoproxil Fumarate) Tablets — FDA Prescribing Infor
 category: source
 tags: [tenofovir, tdf, hepatitis-b, nucleotide-analog, antiviral, dosing, renal-dosing, bone, drug-label, fda]
 created: 2026-10-24
-updated: 2026-10-24
+updated: 2026-12-06
+verified: 2026-12-06
 sources: []
 raw: "Drug Labels/Viread Tenofovir Disoproxil Fumarate Label.pdf"
 ---
@@ -17,7 +18,7 @@ raw: "Drug Labels/Viread Tenofovir Disoproxil Fumarate Label.pdf"
 - **DOI:** none — FDA labels carry no digital object identifier. DailyMed Set ID `1fdae465-2c01-4030-a73c-fd2f13368453`
 - **Type:** other (FDA product label)
 
-The retrieved listing is the **VIREAD ACCESS** presentation (Gilead Access Program) of the VIREAD tablet. It is the same full prescribing information for the same product, revised 7/2018; the tablet-plus-oral-powder listing is a separate DailyMed entry with the same PI text and additional pediatric powder dosing, which is not used in adult hepatology.
+The retrieved listing is the **VIREAD ACCESS** presentation (Gilead Access Program) of the VIREAD tablet, marketed **export only**; its prescribing information is revised 7/2018 and the DailyMed listing itself is revised 2/2026.
 
 ## Summary
 
@@ -27,11 +28,11 @@ The adult dose is simple — **one 300 mg tablet once daily, with or without foo
 
 The renal and bone toxicity concerns that drive the avoid rule are specified here in actionable form. **Renal:** acute renal failure and Fanconi syndrome (proximal renal tubulopathy with severe hypophosphatemia); assess estimated CrCl in everyone before starting and as clinically appropriate on therapy, and in those at risk add **serum phosphorus, urine glucose and urine protein**; **avoid concurrent or recent nephrotoxic agents**, with high-dose or multiple non-steroidal anti-inflammatory drugs (NSAIDs) named specifically. **Bone:** small decreases in bone mineral density (BMD) with increased bone-turnover markers, osteomalacia from proximal renal tubulopathy, and a named trigger for imaging — **consider BMD assessment in anyone with a prior pathologic fracture or other osteoporosis risk factors**.
 
-One symptom rule ties the two together and is easy to miss: **persistent or worsening bone pain, limb pain, fractures, arthralgia or muscle pain/weakness on TDF should prompt an evaluation of renal function**, because they may be the presenting manifestation of proximal renal tubulopathy rather than a primary bone problem.
+One symptom rule ties the two together and is easy to miss: **persistent or worsening bone pain, limb pain, fractures, arthralgia or muscle pain/weakness on TDF should prompt an evaluation of renal function in at-risk patients**, because they may be the presenting manifestation of proximal renal tubulopathy rather than a primary bone problem.
 
 ## Key Findings / Claims
 
-**Indications.** HIV-1 infection (in combination) and **chronic hepatitis B** in adults and pediatric patients **≥12 years of age weighing ≥35 kg**. Safety and efficacy below 12 years or 35 kg are not established for this tablet presentation. In CHB, **the optimal duration of treatment is unknown.**
+**Indications.** HIV-1 infection (in combination) and **chronic hepatitis B** in adults and pediatric patients **≥12 years of age** (section 1.2). Dose section 2.1 applies to patients ≥12 y weighing ≥35 kg; safety and efficacy below 12 years or 35 kg are not established. In CHB, **the optimal duration of treatment is unknown.**
 
 **Contraindications: none listed.**
 
@@ -64,22 +65,22 @@ One symptom rule ties the two together and is easy to miss: **persistent or wors
 - Tenofovir is **principally eliminated by the kidney**. Reported: acute renal failure and **Fanconi syndrome** (renal tubular injury with severe hypophosphatemia).
 - **Assess estimated CrCl in all patients before starting** and as clinically appropriate during therapy.
 - **In patients at risk of renal dysfunction** — including anyone who had renal events on adefovir dipivoxil (HEPSERA) — also assess **serum phosphorus, urine glucose and urine protein** before starting and periodically on therapy.
-- **Avoid TDF with concurrent or recent nephrotoxic agents**, e.g. high-dose or multiple NSAIDs. Acute renal failure after starting high-dose/multiple NSAIDs has been reported in patients who appeared stable on TDF; some required hospitalization and renal replacement therapy. **Consider alternatives to NSAIDs** in patients at risk.
-- **Persistent or worsening bone pain, pain in extremities, fractures, arthralgia or muscle pain/weakness may be manifestations of proximal renal tubulopathy → evaluate renal function.**
+- **Avoid TDF with concurrent or recent nephrotoxic agents**, e.g. high-dose or multiple NSAIDs. Acute renal failure after starting high-dose/multiple NSAIDs has been reported in HIV-infected patients with risk factors for renal dysfunction who appeared stable on TDF; some required hospitalization and renal replacement therapy. **Consider alternatives to NSAIDs** in patients at risk.
+- **Persistent or worsening bone pain, pain in extremities, fractures, arthralgia or muscle pain/weakness may be manifestations of proximal renal tubulopathy → evaluate renal function in at-risk patients.**
 
 **Bone effects** (warning 5.6):
 
-- Slightly greater decreases in **BMD** and increases in bone-metabolism markers than comparators, suggesting increased bone turnover; higher serum parathyroid hormone and 1,25-vitamin D levels.
+- In HIV-1-infected adult trials: slightly greater decreases in **BMD** and increases in bone-metabolism markers than comparators, suggesting increased bone turnover; higher serum parathyroid hormone and 1,25-vitamin D levels.
 - **Consider BMD assessment** in adults and patients ≥12 y with a **history of pathologic fracture or other risk factors for osteoporosis or bone loss**. The long-term fracture consequences of the BMD changes are **unknown**.
 - **Calcium and vitamin D supplementation** was not studied but **may be beneficial for all patients**.
 - **Osteomalacia secondary to proximal renal tubulopathy** has been reported; consider it, with hypophosphatemia, in at-risk patients with persistent or worsening bone or muscle symptoms.
-- In adolescents (12 to <18 y) with CHB, bone effects resembled those in adults; **skeletal growth (height) appeared unaffected** in all pediatric trials.
+- In adolescents (12 to <18 y) with CHB, similar bone trends were seen as in pediatric HIV-1 trials; **skeletal growth (height) appeared unaffected** in all pediatric trials.
 
 **Lactic acidosis / severe hepatomegaly with steatosis** (warning 5.3): reported with nucleoside analogues including TDF, **including fatal cases**. **Suspend TDF** in any patient developing clinical or laboratory findings suggestive of lactic acidosis or pronounced hepatotoxicity — which may include hepatomegaly and steatosis **even without marked transaminase elevation**.
 
 **HIV-1 / HBV co-infection** (warning 5.5): because of the risk of selecting HIV-1 resistance, TDF should be used in co-infection **only as part of an appropriate antiretroviral combination regimen**. **Offer HIV-1 antibody testing to every HBV-infected patient before starting**, and test every patient with HIV-1 for chronic hepatitis B before starting.
 
-**Do not combine** (warning 5.4): TDF must not be used with other tenofovir-containing products (including tenofovir alafenamide products such as VEMLIDY, DESCOVY, BIKTARVY, GENVOYA, ODEFSEY, TRUVADA, ATRIPLA, COMPLERA, STRIBILD), nor with **adefovir dipivoxil (HEPSERA)**.
+**Do not combine** (warning 5.4): TDF must not be used with other drugs containing tenofovir DF or tenofovir alafenamide (ATRIPLA, BIKTARVY, COMPLERA, DESCOVY, GENVOYA, ODEFSEY, STRIBILD, TRUVADA, VEMLIDY), nor with **adefovir dipivoxil (HEPSERA)**.
 
 ## Relevance to Wiki
 

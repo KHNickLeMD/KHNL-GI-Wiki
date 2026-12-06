@@ -4,6 +4,8 @@ category: disease-script
 tags: [nafld, masld, nash, mash, steatosis, metabolic-syndrome, fibrosis, fibroscan, hpb, liver, obesity, diabetes, semaglutide, resmetirom, glp-1, nit, essence-trial, liver-transplant, post-transplant, recurrence]
 created: 2026-05-19
 updated: 2026-12-06
+quality_reviewed: 2026-12-06
+verified: 2026-12-06
 sources: [aga-aasld-acg-2012-nafld, aasld-2023-nafld, aasld-2023-masld-nomenclature, aasld-2024-resmetirom, aasld-2024-nilda-blood, aasld-2025-semaglutide-mash, baveno-viii-2026-portal-hypertension, acg-2017-liver-chemistries, aasld-ast-2025-liver-transplant-graft-complications, aasld-ast-2025-liver-transplant-non-graft-complications, aga-2023-nafld-noninvasive-biomarkers, aga-2021-lifestyle-modification-nafld, aga-2022-lean-nafld, aga-2017-elastography-liver-fibrosis, younossi-2026-global-masld-consensus]
 ---
 
@@ -34,7 +36,7 @@ sources: [aga-aasld-acg-2012-nafld, aasld-2023-nafld, aasld-2023-masld-nomenclat
 
 ### Establishing the Diagnosis
 
-- **Metabolic dysfunction-associated steatotic liver disease (MASLD)**, formerly nonalcoholic fatty liver disease (NAFLD): ≈25–30% of US adults; clusters with [[obesity]], diabetes, dyslipidemia, hypertension. Nonalcoholic steatohepatitis (NASH) [[cirrhosis]] = leading [[liver-transplantation|liver transplant]] indication in women and >65 y ([[aasld-2023-nafld]]).
+- **Metabolic dysfunction-associated steatotic liver disease (MASLD)**, formerly nonalcoholic fatty liver disease (NAFLD): ≈25–30% of adults in the general population; clusters with [[obesity]], diabetes, dyslipidemia, hypertension. Nonalcoholic steatohepatitis (NASH) [[cirrhosis]] = leading [[liver-transplantation|liver transplant]] indication in women and >65 y ([[aasld-2023-nafld]]).
 
 **Nomenclature** — 2023 multi-society Delphi consensus, adopted by the American Association for the Study of Liver Diseases (AASLD); umbrella term **steatotic liver disease (SLD)** ([[aasld-2023-masld-nomenclature]]):
 
@@ -81,13 +83,13 @@ sources: [aga-aasld-acg-2012-nafld, aasld-2023-nafld, aasld-2023-masld-nomenclat
 | Stage | Brunt-Kleiner (NAFLD) definition |
 |---|---|
 | **F0** | No fibrosis |
-| **F1** | 1A: delicate perisinusoidal · 1B: dense perisinusoidal · 1C: portal-only fibrosis |
+| **F1** | 1° (as printed): delicate perisinusoidal · 1B: dense perisinusoidal · 1C: portal-only fibrosis |
 | **F2** | Perisinusoidal **and** portal/periportal fibrosis |
 | **F3** | Bridging fibrosis |
 | **F4** | Cirrhosis |
 
 - Scores from other systems are not interchangeable (e.g., Ishak 5 is not cirrhosis) ([[aasld-2024-nilda-blood]]).
-- **"At-risk" MASH = ≥F2**; **F2–F3 = target for US Food and Drug Administration (FDA)-approved drugs**. All-cause mortality/100 person-years: 0.32 (F0–2) → 0.89 (F3) → 1.76 (F4) ([[aasld-2023-nafld]]).
+- **"At-risk" MASH = ≥F2**. All-cause mortality/100 person-years: 0.32 (F0–2) → 0.89 (F3) → 1.76 (F4) ([[aasld-2023-nafld]]).
 
 #### Two-tier noninvasive pathway (AASLD)
 
@@ -150,7 +152,7 @@ Distinguishing tests per [[acg-2017-liver-chemistries]] unless noted:
 
 ### Lifestyle Modification (First-Line for All Stages)
 
-**Weight-loss dose–response** (% total body weight [TBW]; AASLD GS 20 [[aasld-2023-nafld]] / AGA [[aga-2021-lifestyle-modification-nafld]]):
+**Weight-loss dose–response** (% total body weight [TBW]; AASLD [[aasld-2023-nafld]] / AGA [[aga-2021-lifestyle-modification-nafld]]):
 
 | Loss | Effect |
 |---|---|
@@ -182,7 +184,7 @@ Distinguishing tests per [[acg-2017-liver-chemistries]] unless noted:
 | | [[semaglutide\|Semaglutide (Wegovy)]] ([[aasld-2025-semaglutide-mash]]) | [[resmetirom\|Resmetirom (Rezdiffra)]] ([[aasld-2024-resmetirom]]) |
 |---|---|---|
 | Class | [[glp-1-receptor-agonists\|Glucagon-like peptide-1 receptor agonist (GLP-1 RA)]], 2.4 mg subcutaneous weekly | Oral thyroid hormone receptor-β (THR-β) agonist |
-| FDA approval | August 2025 | March 2024 (accelerated) |
+| US Food and Drug Administration (FDA) approval | August 2025 | March 2024 (accelerated) |
 | Candidacy (F2–F3) | VCTE **8–15** kPa · MRE **3.1–4.4** kPa · ELF **9.2–10.5**; individualize at 15–20 / 4.4–5.0 / 10.5–11.3 after excluding cirrhosis; or biopsy F2–F3 | VCTE **8–15** kPa or MRE **3.1–4.4** kPa (imaging preferred; ELF **9.2–10.4** — trial interquartile range, specialist decision); or historical biopsy F2–F3 |
 | Not for | Cirrhosis (VCTE >20 kPa, MRE >5.0 kPa, ELF >11.3 and/or portal hypertension); concomitant active liver disease; personal/family medullary thyroid carcinoma (MTC) or multiple endocrine neoplasia type 2 (MEN2); pregnancy; active suicidal ideation | Cirrhosis (VCTE >20 kPa or MRE >5 kPa); uncontrolled active liver disease (e.g., autoimmune hepatitis, [[primary-biliary-cholangitis\|primary biliary cholangitis (PBC)]]); alcohol >20 g/d ♀ / >30 g/d ♂; untreated hyper- or hypothyroidism; symptomatic gallstone disease (e.g., [[acute-cholecystitis\|acute cholecystitis]]) |
 
@@ -200,7 +202,7 @@ All [[aasld-2023-nafld]]:
 | Agent | Position |
 |---|---|
 | **Pioglitazone 30–45 mg** | Improves NASH ± fibrosis; consider in NASH **with T2DM** (GS 25). Adverse effects: weight gain, heart failure, bone loss |
-| **Vitamin E (rrr-α) 800 IU/d** | Improves NASH in **non-diabetics** (GS 26); possible hemorrhagic stroke / prostate cancer concern |
+| **Vitamin E (rrr-α) 800 IU/d** | Can be considered in select individuals — improves NASH in some patients **without diabetes** (GS 26); possible hemorrhagic stroke / prostate cancer concern |
 | Metformin, [[ursodeoxycholic-acid\|ursodeoxycholic acid (UDCA)]], dipeptidyl peptidase-4 (DPP-4) inhibitors, statins (as NASH therapy), silymarin | **Do not use** to treat NASH — no meaningful histologic benefit (GS 28) |
 
 - No antifibrotic benefit shown for semaglutide, pioglitazone, or vitamin E; none carefully studied in cirrhosis (GS 27).
@@ -217,7 +219,7 @@ All [[aasld-2023-nafld]]:
 
 All [[aasld-2023-nafld]]:
 
-- [[bariatric-surgery|Bariatric surgery]] — consider if metabolic-surgery criteria are met (BMI ≥40 kg/m², or ≥35 kg/m² with comorbidities); resolves NASH without worsening fibrosis in ~80% at 1 y (GS 22).
+- [[bariatric-surgery|Bariatric surgery]] — consider if metabolic-surgery criteria are met (BMI ≥40 kg/m², or ≥35 kg/m² with comorbidities); (GS 22); resolves NASH without worsening fibrosis in ~80% at 1 y.
 - **Compensated NASH cirrhosis:** not a primary therapy; seems safe in carefully selected patients after multidisciplinary benefit–risk assessment incl. a hepatologist.
 - **Clinically significant portal hypertension (CSPH) or decompensation:** only at high-volume centers (with liver transplant [LT] or in a research protocol); **decompensated cirrhosis = absolute contraindication** unless performed with LT at experienced centers.
 - [[endoscopic-sleeve-gastroplasty|Endoscopic sleeve gastroplasty]], [[intragastric-balloon|intragastric balloon]] (endoscopic bariatric and metabolic procedures) — promising less-invasive options; long-term safety and efficacy data needed.
