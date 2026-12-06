@@ -6,6 +6,37 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-06] update | Card pass — dedup, re-card 4 verified pages, card quality review ($6 cap, second run)
+
+**Dedup (anki-dupes, 1 pair):**
+- distinct: chronic-constipation [cc0042] (defecography for discordant ARM/BET) vs anorectal-manometry [a71009] (2 of 3 tests for DD)
+
+**Re-carded (stale, verified pages; page_updated → 2026-12-06):**
+- nafld-masld 26 → 26 active: [c9e133] retired, merged into noninvasive-liver-disease-assessment [9f3a03] — its ">65 y → raise the rule-in cut-off to >2.0" was wrong (2.0 replaces the 1.3 rule-out cut-off; NILDA owns the FIB-4 bands); [7d2b05] rewritten to the page (FIB-4 <1.3 → repeat 1–2 y with risk factors, else 2–3 y; "manage in primary care" not on the page); [e15c34] now tests the semaglutide cirrhosis cut-offs only (platelet/nodular-contour clozes were an over-read of the verbatim individualized-band text); Back Extra lines no longer on the page removed from [43d2aa], [6e2df4], [9c8e55], [13bd82], [0af96c], [81ef44], [6bd905]; [c23f18] "most accurate" → "most sensitive"; new [7f3a21] Younossi 2026 drug choice (semaglutide vs resmetirom) and [7f3a22] T2DM screening (GS 5)
+- hbv-nucleoside-analogs 12 → 12: [bd1004], [bd1007] Back Extras corrected to the verified page; new page content is label-sourced or owned by chronic-hepatitis-b / acute-liver-failure
+- nausea-and-vomiting-of-pregnancy 9 → 9: [e4b008] methylprednisolone caution "before 10 weeks" → "first trimester" (cleft palate before 10 weeks moved to Back Extra)
+- colonic-volvulus 8 → 8: Back Extra wording only ([0b0001], [0b0002])
+- peginterferon-alfa-2a and li-rads-treatment-response skipped (standing not-cardable)
+
+**Card quality review (cards_reviewed → 2026-12-06):**
+- The 4 files above (RE-CHECK rows); Back Extra tables added: NVP stepwise ladder [e4b004], HBV switch/add-on [bd100a]
+- primary-biliary-cholangitis 25 → 25: [bc100c] "strong enzyme inducer" (not on page) replaced with the page's risks; monitoring table added to [bc1012]
+- ampullary-adenoma 25 → 24: [ab4005] (size) merged into [ab4022] — BPA 4 list was tested piecemeal; BPA 6 contraindication table added to [ab4023]
+- diverticulitis 23 → 23: [dc0019] workup now "imaging and colonoscopy" per AGA 2021 BPA 4; [dc0011] uncited line removed; regimen table [dc0007] and high-risk-feature table [dc0025] added
+- short-bowel-syndrome 23 → 23: diet-by-anatomy table added to [d47a80]
+- anticoagulation-gi-bleeding 18 → 18: [ac2003] front "the only patient who gets one" → "when selective use may be considered"
+- colorectal-esd 17 → 17: [0c93b5] recurrence percentages no longer clozed (data); now tests the next step by result
+- achalasia 14 → 14: [d5a00a] "30% need definitive therapy anyway" → "30% needed additional treatment"; Eckardt and PD-vs-botulinum tables added
+- esophageal-stricture 14 → 14: [e5a001] front now names EoE (rule 1)
+- hepatitis-a 13 → 13 — no change needed
+- No other copies of the fixed errors in `wiki/` or the deck (grep)
+
+**Skipped:** GEP-NET card file (NCCN-sourced, page unverified — standing skip).
+
+**Build:** clean apart from the standing "cards stale" backlog (44).
+
+---
+
 ## [2026-12-06] lint | Quality review sweep ($10 cap, third run)
 
 **Skipped:** queue rows 1–9 cite an NCCN source page that cannot be verified (EULA bars LLM use) — still awaiting Nick's call.
