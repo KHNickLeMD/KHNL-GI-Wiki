@@ -3,9 +3,10 @@ title: "MUTYH-Associated Polyposis"
 category: disease-script
 tags: [map, mutyh, polyposis, hereditary-crc, colorectal-cancer, recessive-polyposis, afap]
 created: 2026-05-19
-updated: 2026-11-12
+updated: 2026-12-07
 sources: [acg-2026-adenomatous-polyposis, acg-2015-hereditary-gi-cancer, asge-2020-fap]
 quality_reviewed: 2026-11-12
+verified: 2026-12-07
 ---
 
 *MUTYH-associated polyposis (MAP) is an autosomal recessive attenuated polyposis syndrome, surveilled and operated on like attenuated familial adenomatous polyposis (AFAP). The shared Spigelman staging, gastric-polyposis and colectomy tables live on [[familial-adenomatous-polyposis|familial adenomatous polyposis (FAP)]].*
@@ -29,9 +30,9 @@ quality_reviewed: 2026-11-12
 
 - **Genetics:** biallelic ***MUTYH*** germline pathogenic variants (GPVs); autosomal **recessive** — unique among the polyposis syndromes ([[acg-2015-hereditary-gi-cancer]]). ***MUTYH*** is a **base-excision repair** gene that excises mispaired adenine residues from oxidised DNA; loss produces a signature **G:C → T:A transversion** burden ([[acg-2026-adenomatous-polyposis]])
 - **Prevalence:** population **1:20,000 to 1:60,000**; single-*MUTYH*-GPV carrier frequency **1%–2%** in US, European and Australian populations
-- **Y179C and G396D** (formerly Y165C / G382D) are the two most prevalent variants — present in **>80%** of individuals of European ancestry with MAP, and ~90% of "western" MAP patients carry at least one. **Full gene sequencing** is offered, since other variants cause MAP in non-European populations ([[asge-2020-fap]])
-- **Colorectal phenotype:** usually **10–100 adenomas**, typically fewer than 100, although **100–1,000 has been reported** ([[acg-2026-adenomatous-polyposis]] Table 5). [[acg-2015-hereditary-gi-cancer|ACG 2015]] described **20–99 adenomas** most commonly, rarely >500
-- Adenoma predominates, but **hyperplastic polyps and sessile serrated lesions** occur — 47% of a 17-patient series had at least one, and ~18% met [[serrated-polyposis-syndrome|serrated polyposis syndrome (SPS)]] criteria
+- **Y179C and G396D** (formerly Y165C / G382D) are the two most prevalent variants — present in **>80%** of individuals of European ancestry with MAP, and ~90% of "western" MAP patients carry at least one ([[acg-2015-hereditary-gi-cancer]]). **Full gene sequencing** is offered, since other variants cause MAP in non-European populations ([[asge-2020-fap]])
+- **Colorectal phenotype:** usually **10–100 adenomas**, typically fewer than 100, although **100–1,000 has been reported** ([[acg-2026-adenomatous-polyposis]] Table 5 and text). [[acg-2015-hereditary-gi-cancer|ACG 2015]] described **20–99 adenomas** most commonly, rarely >500
+- Adenoma predominates, but **hyperplastic polyps and sessile serrated lesions** occur — 47% of a 17-patient series had at least one, and ~18% met [[serrated-polyposis-syndrome|serrated polyposis syndrome (SPS)]] criteria ([[acg-2015-hereditary-gi-cancer]])
 - **Take a complete family history including consanguinity** — recessive inheritance is easy to miss ([[asge-2020-fap]])
 
 > [!pearl] A normal-looking colon does not exclude MAP
@@ -51,7 +52,7 @@ quality_reviewed: 2026-11-12
 
 **Who to test**
 
-- **Send *MUTYH* testing** ([[asge-2020-fap]]) for any one of: **≥20 colorectal adenomas over multiple colonoscopies**; a **known family history of MAP**; **≥10 adenomas on a single colonoscopy**; or **SPS criteria met with at least some adenomas** present.
+- ***MUTYH* testing should be considered** ([[asge-2020-fap]]) for any one of: **≥20 colorectal adenomas over multiple colonoscopies**; a **known family history of MAP**; **≥10 adenomas on a single colonoscopy**; or **SPS criteria met with at least some adenomas** present.
 - [[acg-2026-adenomatous-polyposis|ACG 2026]] instead triggers **multigene panel testing (MGPT)** — which includes *MUTYH* — on cumulative lifetime adenoma count: **≥20 (strong), 10–19 (conditional)**. See [[colorectal-polyposis]].
 - Testing for suspected adenomatous polyposis includes **both *APC* and *MUTYH*** ([[acg-2015-hereditary-gi-cancer]]) — a negative *APC* test alone does not exclude polyposis.
 - **Test at-risk relatives at 18–20 years** *([[asge-2020-fap|ASGE 2020]] Rec 2)* — deliberately deferred out of childhood so the individual can make their own informed decision, since MAP's onset and its screening both begin in adulthood (contrast **FAP, tested at 10–12**). Once a proband is confirmed, screen their relatives for *MUTYH* variants.
@@ -125,9 +126,9 @@ Cancer risks, with standardized incidence ratios (SIRs) and 95% confidence inter
 
 ### Monoallelic Carriers
 
-- **Monoallelic *MUTYH* carriers** make up **1%–2%** of the general population. Neither older guideline reached consensus on intensified screening; both offer the same option — manage as someone with a **first-degree relative (FDR) with CRC**:
-  - [[acg-2015-hereditary-gi-cancer|ACG 2015]] — [[colonoscopy]] **every 5 yr, beginning 10 yr before the earliest CRC diagnosis in the family**; it put the carrier CRC risk at **1.5–2×** the general population
-  - [[asge-2020-fap|ASGE 2020]] Table 3 — start at **age 40, or 10 yr before the FDR's age at CRC diagnosis**, then **every 5 yr** *(very low quality)*
+- **Monoallelic *MUTYH* carriers** make up **1%–2%** of the general population. Older guidance:
+  - [[acg-2015-hereditary-gi-cancer|ACG 2015]] — no consensus on intensified screening; one option is to manage as someone with a **first-degree relative (FDR) with CRC**: [[colonoscopy]] **every 5 yr, beginning 10 yr before the earliest CRC diagnosis in the family**; it put the carrier CRC risk at **1.5–2×** the general population
+  - [[asge-2020-fap|ASGE 2020]] Table 3 — carrier **with an FDR with CRC**: start at **age 40, or 10 yr before the FDR's age at CRC diagnosis**, then **every 5 yr** *(very low quality)*
   - With **no** family history of CRC, ASGE lists the examination, start age and interval all as **unknown**
 
 > [!pitfall] A single *MUTYH* variant is not a reason to intensify surveillance

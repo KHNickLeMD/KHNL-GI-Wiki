@@ -3,9 +3,10 @@ title: "Hepatic Venous Pressure Gradient (HVPG)"
 category: diagnostic-test
 tags: [hvpg, portal-hypertension, cirrhosis, CSPH, wedged-hepatic-vein-pressure, variceal-bleeding, hemodynamics, endo-hepatology]
 created: 2026-08-05
-updated: 2026-11-12
+updated: 2026-12-07
 sources: [baveno-viii-2026-portal-hypertension, baveno-vii-2022-portal-hypertension, aasld-2023-portal-hypertension, wang-2026-eus-ppg-delphi-consensus]
 quality_reviewed: 2026-11-12
+verified: 2026-12-07
 ---
 
 The hepatic venous pressure gradient (HVPG) is the reference (gold-standard) method for measuring **sinusoidal portal pressure** and diagnosing/staging [[portal-hypertension|portal hypertension (PH)]] in cirrhosis. Obtained transjugularly (or transfemorally) at experienced centers.
@@ -25,8 +26,8 @@ The hepatic venous pressure gradient (HVPG) is the reference (gold-standard) met
 
 ## Definition
 
-- **HVPG = WHVP − FHVP** (wedged/occluded hepatic vein pressure − free hepatic vein pressure), reported in mmHg — an *indirect* estimate of the portocaval gradient (portal vein pressure − inferior vena cava [IVC] pressure) ([[baveno-vii-2022-portal-hypertension]]).
-- WHVP (balloon-occluded) reflects sinusoidal pressure, which in sinusoidal cirrhosis equals portal pressure; FHVP serves as the internal zero.
+- **HVPG = WHVP − FHVP** (wedged/occluded hepatic vein pressure − free hepatic vein pressure), reported in mmHg — an *indirect* estimate of the portocaval gradient (portal vein pressure − inferior vena cava [IVC] pressure) ([[aasld-2023-portal-hypertension]]).
+- WHVP (balloon-occluded) reflects sinusoidal pressure, which in sinusoidal cirrhosis equals portal pressure.
 - Because it relies on the *wedged* pressure as a proxy, HVPG accurately reflects portal pressure only when the block is **sinusoidal** (i.e. [[cirrhosis]]) — see [[#Limitations — when HVPG misleads]].
 
 ## Technique
@@ -63,15 +64,15 @@ Methodology — Baveno VII statements 1.1–1.8 ([[baveno-vii-2022-portal-hypert
 | 6–9 | **Mild PH** — compensated cirrhosis without CSPH; managed as its own stage ([[aasld-2023-portal-hypertension]]) |
 | **≥10** | **CSPH** — Baveno VII 1.10 (marked *Changed*; the document does not say what changed). **Qualifier: the gold-standard definition is stated for viral- and alcohol-related cirrhosis**; in metabolic dysfunction-associated steatohepatitis (MASH)/primary biliary cholangitis (PBC)/porto-sinusoidal vascular disorder (PSVD) the gradient can miss CSPH (see [[#Limitations — when HVPG misleads]]). Threshold above which varices, [[ascites]], and decompensation risk rise; predicts decompensation/death after liver resection for [[hepatocellular-carcinoma\|hepatocellular carcinoma (HCC)]] (1.18) |
 | ≥16 | Increased **short-term mortality after non-hepatic abdominal surgery** (1.19) |
-| **≥20** | Measured **at the time of acute hemorrhage** → predicts treatment failure in acute variceal bleeding; a criterion for **pre-emptive [[tips\|transjugular intrahepatic portosystemic shunt (TIPS)]]**. ⚠ **[[baveno-viii-2026-portal-hypertension\|Baveno VIII]] 5.31 changed this from Baveno VII's ">20 mmHg" to "≥20 mmHg"** — the boundary value itself now qualifies |
-| **<10, measured off [[nonselective-beta-blockers\|carvedilol/conventional nonselective beta-blocker (cNSBB)]]** | **Confirms resolution of CSPH in a recompensated patient** — the trigger to stop the beta-blocker (Baveno VIII 7.16, new). The "off the drug" qualifier is the decision; a gradient measured on a nonselective beta-blocker (NSBB) does not answer the question |
+| **>20** | Measured **at the time of acute hemorrhage**: when already obtained, supports **pre-emptive [[tips\|transjugular intrahepatic portosystemic shunt (TIPS)]]** — but AASLD does not recommend measuring it in this setting (see pitfall below) ([[aasld-2023-portal-hypertension]]). ⚠ Non-US [[baveno-viii-2026-portal-hypertension\|Baveno VIII]] 5.31 uses "≥20 mmHg" (Baveno VII: ">20"); AASLD's ">20" governs |
+| **<10, measured off [[nonselective-beta-blockers\|carvedilol/conventional nonselective beta-blocker (cNSBB)]]** | **Confirms resolution of CSPH in a recompensated patient** (Baveno VIII 7.16, new); the beta-blocker **may be discontinued only if** resolution is confirmed (7.18, weak). The "off the drug" qualifier is the decision; a gradient measured on a nonselective beta-blocker (NSBB) does not answer the question |
 
 *Full noninvasive CSPH staging ([[liver-stiffness-measurement|liver stiffness measurement (LSM)]] "rule of 5", spleen stiffness), and management by stratum, live on [[portal-hypertension]].*
 
 > [!pitfall] Don't chase the gradient during a bleed
 > [[aasld-2023-portal-hypertension|AASLD 2023]] endorses pre-emptive TIPS when an HVPG >20 mmHg *has already been* obtained, but calls measuring the pressure during acute bleeding challenging and does not recommend doing it — its own pre-emptive TIPS criteria are the Child-Pugh ones.
 
-> ⚠ **The "HVPG ≥12 mmHg = variceal bleeding threshold" is not stated by the guidelines.** [[baveno-vii-2022-portal-hypertension|Baveno VII]], [[aasld-2023-portal-hypertension|AASLD 2023]] and [[wang-2026-eus-ppg-delphi-consensus|the endoscopic ultrasound (EUS)-guided portosystemic pressure gradient (EUS-PPG) consensus]] give **12 mmHg only as the post-TIPS portal pressure gradient (PPG) target** (Baveno 1.23; AASLD: NSBB not required after TIPS if the gradient is under 12 mm Hg) — see [[#HVPG response to therapy]]. The bleeding-threshold figure comes from the primary hemodynamic literature (Groszmann/Garcia-Tsao portal-pressure threshold studies).
+> ⚠ **No guideline here states an "HVPG ≥12 mmHg = variceal bleeding threshold."** [[baveno-vii-2022-portal-hypertension|Baveno VII]] and [[aasld-2023-portal-hypertension|AASLD 2023]] use **12 mmHg as the post-TIPS portal pressure gradient (PPG) target** (Baveno 1.23; AASLD: NSBB not required after TIPS if the gradient is under 12 mm Hg); the Baveno VIII still-valid box also uses ≤12 mmHg as an NSBB-response criterion — see [[#HVPG response to therapy]].
 
 ## HVPG response to therapy
 
@@ -79,7 +80,7 @@ Methodology — Baveno VII statements 1.1–1.8 ([[baveno-vii-2022-portal-hypert
 - **What counts as an HVPG response to an NSBB — the numbers** (Baveno V/VI, reprinted in the [[baveno-viii-2026-portal-hypertension|Baveno VIII]] still-valid box). In the setting of **primary prophylaxis**:
   - **Chronic NSBB treatment:** a decrease in HVPG of **at least 10% from baseline, or to ≤12 mmHg**, is clinically relevant.
   - **Acute response to intravenous propranolol** may be used to identify NSBB responders — again **a decrease of 10%, or to ≤12 mmHg**.
-  - ⚠ These are **response criteria for beta-blockade**, not a bleeding-risk threshold. The 12 mmHg figure appears in three unrelated roles across this literature — NSBB response target, post-TIPS PPG target, and (removed) bleeding threshold — so always state which one is meant.
+  - ⚠ These are **response criteria for beta-blockade**, not a bleeding-risk threshold. The 12 mmHg figure has two unrelated roles — NSBB response target and post-TIPS PPG target — so always state which one is meant.
 - The **optimal percent/absolute HVPG decrease** associated with reduced decompensation **after removal/suppression of the aetiology** **has not been established** (Baveno VII 3.6, retained in the Baveno VIII still-valid box) — do not carry the NSBB-response numbers over to the aetiological-cure setting.
 - Treat with NSBBs **when clinically indicated, independent of the ability to measure HVPG** (Baveno VI/VII, retained) — NITs have largely displaced HVPG for routine treatment decisions.
 - **Post-[[tips|TIPS]] PPG** — measure **before and after** insertion (1.20, A.1):
@@ -110,8 +111,8 @@ HVPG measures the **sinusoidal** gradient, so it **underestimates presinusoidal 
 
 - **[[primary-biliary-cholangitis|Primary biliary cholangitis]]:** a presinusoidal component cannot be assessed by HVPG → HVPG may underestimate PH prevalence/severity (Baveno VII 1.11).
 - **Granulomatous diseases:** also named as presinusoidal, where HVPG does not accurately estimate portal pressure ([[aasld-2023-portal-hypertension]]).
-- **[[nafld-masld|metabolic dysfunction-associated steatotic liver disease (MASLD)]]-related cACLD:** **HVPG may underestimate the true portal pressure gradient** ([[baveno-viii-2026-portal-hypertension]] 2.5, new). An HVPG ≥10 mmHg still marks a significantly increased decompensation risk, but the risk below 10 mmHg is **lower, not absent** — clinical signs of PH can occur at HVPG <10 mmHg in this population (Baveno VII 1.12, retained).
-- **[[porto-sinusoidal-vascular-disorder|PSVD/NCPF]]:** clinical signs of PH with HVPG <10 mmHg should prompt this diagnosis (Baveno VII 1.13). Baveno VIII 1.6 adds the elastographic version of the same trigger — **LSM <10 kPa with clinical or imaging signs of PH** should raise suspicion of vascular liver disease. The size of the miss is large: in PSVD with CSPH, mean EUS-PPG was 16.7 vs HVPG 5.5 mmHg, and only EUS-PPG separated those who decompensated ([[wang-2026-eus-ppg-delphi-consensus]]).
+- **[[nafld-masld|metabolic dysfunction-associated steatotic liver disease (MASLD)]]-related cACLD:** **HVPG may underestimate the true portal pressure gradient** ([[baveno-viii-2026-portal-hypertension]] 2.5, new). An HVPG ≥10 mmHg still marks a significantly increased decompensation risk, but the risk below 10 mmHg is **lower, not absent** (2.5). Clinical signs of PH can occur in a small proportion at HVPG <10 mmHg in this population (Baveno VII 1.12, retained).
+- **[[porto-sinusoidal-vascular-disorder|PSVD/NCPF]]:** clinical signs of PH with HVPG <10 mmHg should prompt this diagnosis (Baveno VII 1.13). Baveno VIII 1.6 adds the elastographic version of the same trigger — **LSM <10 kPa with clinical or imaging signs of PH** should raise suspicion of vascular liver disease. The size of the miss is large: in PSVD with CSPH, mean endoscopic ultrasound (EUS)-guided portosystemic pressure gradient (EUS-PPG) was 16.7 vs HVPG 5.5 mmHg, and only EUS-PPG separated those who decompensated ([[wang-2026-eus-ppg-delphi-consensus]]).
 - **Veno-venous communications** and outflow obstruction cause measurement error if not identified (Baveno VII 1.3, 1.8).
 
 Where a **presinusoidal** cause is suspected, expert consensus favors **[[interventional-eus-vascular|EUS-PPG]]** over HVPG, because it measures hepatic *and* portal vein pressures **directly** by needle puncture rather than via the wedged proxy. Whether it is also the better measurement in MASH is an open research question, not yet a recommendation ([[wang-2026-eus-ppg-delphi-consensus]]).

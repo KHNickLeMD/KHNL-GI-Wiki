@@ -3,9 +3,10 @@ title: "Peptic Ulcer Disease"
 category: disease-script
 tags: [pud, peptic-ulcer, h-pylori, nsaid, upper-gi-bleeding, gastric-ulcer, duodenal-ulcer]
 created: 2026-05-19
-updated: 2026-11-11
+updated: 2026-12-07
 sources: [acg-2021-ugib, asge-2010-pud, asge-2021-gastroduodenal-obstruction, aga-2024-pcab, acg-2024-hp-treatment]
 quality_reviewed: 2026-11-11
+verified: 2026-12-07
 ---
 
 ## Contents
@@ -69,7 +70,7 @@ Biopsy, surveillance, and healing all split by site ([[asge-2010-pud]], Recommen
 | **Ulcer seen on imaging only** | → EGD. Radiologic criteria for benignity (concurrent duodenal ulceration or deformity) are **not reliable**; if the ulcer looks benign, is responding, and there are no alarm features, treat medically for the 8–12 weeks expected to heal it, then biopsy if unhealed | Benign-appearing and uncomplicated → **no EGD needed** |
 
 > [!pitfall] A benign biopsy does not clear a suspicious ulcer
-> **False-negative biopsies occur in 2%–5%** of malignant gastric ulcers, so an endoscopically suspicious GU gets surveillance EGD and repeat biopsy **even when the index biopsy was benign** ([[asge-2010-pud]]).
+> **False-negative biopsies occur in 2%–5%** of malignant gastric ulcers, so surveillance EGD **should be considered** for an endoscopically suspicious GU **even when the index biopsy was benign**; any ulcer unhealed after 8–12 weeks gets repeat biopsy ([[asge-2010-pud]]).
 
 - **Test for [[helicobacter-pylori-infection|H. pylori]] in all PUD** (Recommendation 1) — endoscopic options are biopsy for histology, culture, or rapid urease test [[asge-2010-pud]]. **[[acg-2024-hp-treatment|ACG 2024]] Table 4 makes the indication "peptic ulcer disease: prior history *or* active disease"** — a healed or historical ulcer still warrants testing, and treatment is offered to anyone positive by a **non-serological** test. PUD is also the worked example of a **high pre-test probability** in which serology remains acceptable
 
@@ -77,9 +78,9 @@ Biopsy, surveillance, and healing all split by site ([[asge-2010-pud]], Recommen
 
 ### Uncomplicated Disease
 
-- **Acid suppression:** PPI. ASGE frames non-healing as an ulcer persisting after **8–12 weeks** of antisecretory therapy, and specifies no agent, dose, or healing duration beyond that mark; standard dosing is on [[proton-pump-inhibitors]] [[asge-2010-pud]]
+- **Acid suppression:** PPI to heal active ulcers; expected healing times are in the table above (DU 4 weeks, GU 8–12 weeks). ASGE gives no PPI dose; standard dosing is on [[proton-pump-inhibitors]] [[asge-2010-pud]]
 - **Remove the cause:** stop NSAIDs if possible; eradicate [[helicobacter-pylori-infection|H. pylori]] if positive — regimens, and the test of cure every treated patient needs, are on [[helicobacter-pylori-infection]]
-- **Maintain antisecretory therapy** when aspirin must be continued, or when the ulcer is deemed **idiopathic** [[asge-2010-pud]]. Gastroprotection for patients who must keep taking an NSAID or aspirin: [[proton-pump-inhibitors]]
+- Gastroprotection for patients who must keep taking an NSAID or aspirin: [[proton-pump-inhibitors]]
 
 ### Bleeding Ulcer
 
@@ -101,10 +102,10 @@ Biopsy, surveillance, and healing all split by site ([[asge-2010-pud]], Recommen
   - Hydrostatic or pneumatic balloons, inflations **30 seconds to 3 minutes**, **incremental sequential** dilation typically to **at least 15 mm** and up to **20 mm**
   - **Perforation 4%–7%**; long-term results poor — **restenosis in up to 84%**, **51% ultimately need surgery**; **>2 dilations** predicts endoscopic failure and usually surgery
 
-> [!pitfall] Stop short of 20 mm at the pylorus
-> Pyloric dilation perforates in **4%–7%** of cases, and in one series **dilation to 20 mm perforated 2 of 3 patients** — dilate incrementally and stop at the smallest diameter that relieves the obstruction ([[asge-2010-pud]]).
+> [!pitfall] 20-mm pyloric dilation carries real perforation risk
+> Pyloric dilation perforates in **4%–7%** of cases, and in one series **dilation to 20 mm perforated 2 of 3 patients** ([[asge-2010-pud]]).
 
-- **PUD is the benign cause most likely to respond to EBD — but only once the drivers are removed:** stop NSAIDs and smoking and treat H. pylori. Strictures that are **>3 cm long**, **corrosive/caustic**, or from **[[chronic-pancreatitis|chronic pancreatitis]]** respond poorly, as do those needing **multiple dilations** [[asge-2021-gastroduodenal-obstruction]]. Modality selection is on [[gastric-outlet-obstruction]]
+- **Benign GOO from PUD has a high rate of response to EBD — once the drivers are removed:** stop NSAIDs and smoking and treat H. pylori. Strictures that are **>3 cm long**, **corrosive/caustic**, or from **[[chronic-pancreatitis|chronic pancreatitis]]** respond poorly, as do those needing **multiple dilations** [[asge-2021-gastroduodenal-obstruction]]. Modality selection is on [[gastric-outlet-obstruction]]
 
 ### Perforation and Penetration
 
@@ -115,7 +116,7 @@ Biopsy, surveillance, and healing all split by site ([[asge-2010-pud]], Recommen
 
 - **Refractory = fails to heal despite 8–12 weeks of antisecretory therapy** [[asge-2010-pud]]
 - **Surveillance endoscopy until the ulcer heals or the etiology is defined** (Recommendation 7) — look for **surreptitious NSAID use, high gastrin states, ischemia**. **Surgical consultation may be considered** for persistent non-healing PUD [[asge-2010-pud]]
-- **P-CABs are generally not first-line** for PUD treatment or prophylaxis (AGA 2024 CPU, BPA 8) — noninferior rather than superior to PPIs, and higher cost. Reserve [[vonoprazan|a P-CAB such as vonoprazan]] for **PPI failures** (after excluding non-acid causes of the ulcer) and for **secondary prophylaxis after PPI failure** [[aga-2024-pcab]]
+- **P-CABs are generally not first-line** for PUD treatment or prophylaxis (AGA 2024 CPU, BPA 8) — noninferior to PPIs, with higher costs and more limited availability. [[vonoprazan|A P-CAB such as vonoprazan]] may be useful in **PPI treatment failures** (after excluding non-acid causes of the ulcer). Noninferior to PPIs for secondary ulcer prophylaxis, but not for routine first-line prophylactic use [[aga-2024-pcab]]
 
 ---
 

@@ -6,6 +6,31 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-07] lint | Quality review — release sweep, second run ($10 cap)
+
+**Queue:** skipped the top never-reviewed pages again because all of them cite NCCN source pages (gallbladder-cancer, somatostatin-analogs, IgG4-SC, GEP-NET, CRC, HDGC, LI-RADS, gastric adenocarcinoma, cholangiocarcinoma, esophageal cancer). Under the NCCN EULA they can't be verified and wait for Nick's call. Took verify-only pages whose source pages are all verified.
+
+**Verification (fidelity-check → fresh subagent → main thread confirmed each finding against the raw file → changed lines re-checked by a second fresh subagent → `verified: 2026-12-07`):**
+- [[peptic-ulcer-disease]]: 6 minor fixes. The suspicious-GU callout now says surveillance EGD "should be considered", not that it is mandatory, with repeat biopsy tied to an ulcer unhealed at 8–12 weeks (ASGE 2010). Removed the false "ASGE specifies no agent or healing duration". Removed "maintain antisecretory therapy for aspirin / idiopathic ulcer": in ASGE this is only what one study's authors did, not guidance. The pyloric-dilation callout lost its invented "stop at the smallest diameter" rule. "PUD is the benign cause most likely to respond" now reads "high rate of response" (ASGE 2021). The P-CAB line no longer ties secondary prophylaxis to PPI failure: AGA BPA 8 calls P-CABs noninferior for prophylaxis but not routine first-line, and the stated reasons are cost and availability.
+- [[mutyh-associated-polyposis]]: 4 minor fixes. The >80%/~90% allele figures and the 17-patient serrated-polyp series are now credited to ACG 2015, not ASGE or ACG 2026. ASGE testing criteria changed from "send" to "should be considered". The monoallelic-carrier section no longer says both older guidelines offer the FDR-with-CRC option: that is ACG 2015's option, and ASGE Table 3 covers only carriers who have an FDR with CRC. The Table 5 locator now also points to the guideline text.
+- [[hepatic-venous-pressure-gradient]]: 7 findings, 2 management-level.
+  - **Bleeding row (management):** the ladder row put non-US Baveno VIII ≥20 mmHg as the threshold. It now leads with AASLD's ">20 when already obtained, measuring during bleeding not recommended", with Baveno VIII's ≥20 shown as the difference. Removed "predicts treatment failure", which is in none of the three sources.
+  - **Beta-blocker row (management):** "<10 off NSBB = the trigger to stop the beta-blocker" softened to Baveno VIII 7.18's weak "may be discontinued only if confirmed".
+  - The HVPG definition is now credited to AASLD (Baveno VII never defines it). Removed the unsourced "FHVP serves as the internal zero".
+  - Removed the unsourced Groszmann/Garcia-Tsao "bleeding threshold" sentence. The callout no longer credits the EUS-PPG consensus with a post-TIPS 12 mmHg target, and the ≤12 NSBB-response criterion is now credited to the Baveno VIII still-valid box only.
+  - MASLD decompensation-risk sentence re-credited to Baveno VIII 2.5, and "small proportion" restored on the Baveno VII 1.12 clause.
+
+**Fix every copy:**
+- Cards edited in place, ids and `page_updated:` unchanged (the 05:00 pass rebuilds):
+  - PUD: [0b2002] front now says "consider surveillance endoscopy (repeat biopsy if unhealed at 8–12 weeks)". [0b2007] cloze now reads "may be useful in PPI treatment failures", and the prophylaxis-after-failure clause is removed. [0b200a] Back Extra loses the invented "stop at the smallest diameter" rule.
+  - MAP: [0d0001] front changed from "send" to "should be considered".
+  - HVPG: [c10003] re-sourced to AASLD 2023 with a >20 mmHg answer; Baveno VIII ≥20 moved to Back Extra as the non-US difference. [c10009] Back Extra and the Back Extra table on the ladder note now use 7.18's "may be stopped" and AASLD's >20 row.
+- No other wiki copies: [[variceal-upper-gi-bleeding]], [[tips]] and [[portal-hypertension]] already credit HVPG ≥20 to Baveno VIII with AASLD's caveat. One unchecked copy remains: the [[tips]] card (line 26) tests "HVPG ≥20 at time of bleeding" and cites a different source; it was not checked this pass.
+
+**Remaining for triage:** every never-reviewed page at the top of the quality queue cites an NCCN source page (gallbladder-cancer is almost entirely NCCN; IgG4-SC has a single NCCN-cited row). They stay unverifiable until Nick decides on the NCCN source pages. The next verify-only pages whose sources are all verified are [[fever-returning-traveler]] and [[endoscopic-bariatric-therapies]].
+
+---
+
 ## [2026-12-07] lint | Lint pass — verification sweep ($10 cap)
 
 **Ingest:** nothing qualified. No untracked `raw/` files; 0 source pages at `ingest: partial`. The 13 non-lecture `raw/` files named in no source page `raw:` line are the known set: 7 co-published USMSTF twins (covered by their twin pages), NCCN ×3 (EULA skip), IANS 2024 (still no text layer: 0 words on pp. 1–2), and the 2 Aloysius DDW PNGs (already [[aloysius-2026-ercp-timing-septic-shock-cholangitis]]). Lectures gated, untouched.
