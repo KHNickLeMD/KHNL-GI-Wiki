@@ -3,9 +3,10 @@ title: "Narcotic Bowel Syndrome"
 category: disease-script
 tags: [narcotic-bowel-syndrome, opioids, chronic-pain, abdominal-pain, dgbi, opioid-induced-gi-dysfunction]
 created: 2026-09-28
-updated: 2026-11-14
+updated: 2026-12-07
 sources: [rome-v-2026-centrally-mediated-gi-pain, aga-2017-opioids-in-gastroenterology, aga-2021-chronic-gi-pain-dgbi, aga-2018-psychogastroenterology, rome-v-2026-dgbi]
 quality_reviewed: 2026-11-12
+verified: 2026-12-07
 ---
 
 ## Contents
@@ -74,7 +75,7 @@ quality_reviewed: 2026-11-12
 *Workup: see [[disorders-of-gut-brain-interaction|disorders of gut–brain interaction]] for the painful-DGBI frame this overlaps.*
 
 - [[irritable-bowel-syndrome|irritable bowel syndrome (IBS)]] — symptom overlap is the reason the syndrome is hard to diagnose.
-- [[centrally-mediated-abdominal-pain-syndrome|CAPS]] — same overlap; IBS itself **can progress into severely disabling CAPS** ([[aga-2018-psychogastroenterology]]). CAPS is also a common reason the opioid was started in the first place.
+- [[centrally-mediated-abdominal-pain-syndrome|CAPS]] — same overlap; IBS itself **can progress into severely disabling CAPS** ([[aga-2018-psychogastroenterology]]). CAPS is also among the intra-abdominal conditions for which the opioid may have been prescribed ([[rome-v-2026-centrally-mediated-gi-pain]]).
 - **Opioid use disorder** — a subset of patients reporting abdominal pain while on opioids have a substance use disorder instead. **Refer them to a substance abuse program; do not treat them for narcotic bowel syndrome** ([[rome-v-2026-centrally-mediated-gi-pain]]).
 - Narcotic bowel syndrome may **co-exist with, and complicate the management of**, painful DGBI rather than replace those diagnoses.
 - [[opioid-induced-constipation]] — the other opioid-related bowel disorder. Narcotic bowel syndrome is a **disorder of nociception, independent of the opioid's effects on gut motility and secretion** ([[aga-2017-opioids-in-gastroenterology]]); it is defined by pain, not by stool frequency or consistency.
@@ -127,7 +128,7 @@ The only published protocol, as Rome V prints it ([[rome-v-2026-centrally-mediat
 - The clinician may refer to a **pain management program** for further treatment including detoxification.
 - Build an **open, collaborative patient–provider relationship** and use **patient-friendly language about the pathogenesis** of the disorder; this is what gains the patient's acceptance of the diagnosis and collaboration in management.
 - If a patient is referred already on opioids, prescribe responsibly in a **multidisciplinary setting with monitoring for efficacy, side effects, and potential for abuse**, until other forms of pain management can be implemented.
-- **No response to these measures → involve a pain management specialist** ([[aga-2021-chronic-gi-pain-dgbi]]).
+- **No response to these measures → involvement of a pain management specialist may be required** ([[aga-2021-chronic-gi-pain-dgbi]]).
 - Prevention is the wider rule: opioids **should not be prescribed for chronic GI pain caused by a DGBI** at all.
 - Pain management for the underlying painful DGBI — brain–gut psychotherapies and gut–brain neuromodulators — is on [[disorders-of-gut-brain-interaction]]; the therapies themselves, their candidacy rules and the referral pathway are on [[brain-gut-behavioral-therapy]]; pain in IBD specifically is on [[ibd-pain-management]].
 
