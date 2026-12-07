@@ -3,9 +3,10 @@ title: "Dysfunctional Gallbladder Disorder"
 category: disease-script
 tags: [gallbladder, biliary-pain, dgbd, biliary-dyskinesia, cholecystectomy, rome-v, dgbi]
 created: 2026-11-08
-updated: 2026-11-12
+updated: 2026-12-07
 sources: [rome-v-2026-gallbladder-sphincter-of-oddi]
 quality_reviewed: 2026-11-12
+verified: 2026-12-07
 ---
 
 ## Contents
@@ -74,21 +75,22 @@ The cardinal symptom, and **by far the strongest predictor of response to cholec
 
 *Workup: see [[dyspepsia]] for the epigastric-pain algorithm; exclude gallstones and structural pathology on imaging before invoking DGBD.*
 
-- **Gallstones, microlithiasis and biliary sludge** — including stones missed on a first ultrasound. The commonest thing found when DGBD pain persists.
-- [[acute-cholecystitis|Cholecystitis]], acute or chronic.
-- [[sphincter-of-oddi-dysfunction|Biliary sphincter of Oddi disorder (SOD)]] — distinguished by **elevated liver tests and/or biliary dilation**, which DGBD lacks.
-- [[peptic-ulcer-disease|Peptic ulcer disease]] and [[gerd|gastroesophageal reflux disease]].
-- [[gastroparesis|Gastroparesis]] and other gastroduodenal [[disorders-of-gut-brain-interaction|DGBI]].
-- [[chronic-pancreatitis|Minimal-change chronic pancreatitis]].
-- [[nafld-masld|Steatotic liver disease]].
-- Small bowel pathology; musculoskeletal syndromes of the abdominal wall.
+- **Gallstones or sludge** — absent by definition (Box 2); if pain persists, consider repeat RUQ ultrasound or EUS (Figure 3).
+- [[sphincter-of-oddi-dysfunction|Biliary sphincter of Oddi disorder (SOD)]] — its criteria require **elevated liver tests and/or biliary dilation** (Box 3); normal enzymes during pain support DGBD.
+- Listed in the Rome V differential:
+  - [[peptic-ulcer-disease|Peptic ulcer disease]]
+  - Small bowel pathology
+  - [[gastroparesis|Gastroparesis]]
+  - [[chronic-pancreatitis|Minimal-change chronic pancreatitis]]
+  - [[nafld-masld|Steatotic liver disease]]
+  - Musculoskeletal syndromes
 
 > In principle none of these needs specific exclusion in a patient without suggestive symptoms who meets the definition of typical biliary pain — but whether more intense testing improves cholecystectomy outcomes is unclear ([[rome-v-2026-gallbladder-sphincter-of-oddi]]).
 
 ## Diagnostics
 
-- **Right upper quadrant (RUQ) ultrasound (US)** — the first test, to exclude stones and structural pathology. **Repeat it (or add [[endoscopic-ultrasound|endoscopic ultrasound (EUS)]]) if pain persists**, since occult stones and sludge are the commonest thing missed.
-- **Liver enzymes, conjugated bilirubin, amylase and lipase during the pain episode** — normal values are supportive. Abnormal liver tests or a dilated duct move the patient to [[sphincter-of-oddi-dysfunction|biliary SOD]] instead.
+- **Right upper quadrant (RUQ) ultrasound (US)** — the first test, to exclude stones and structural pathology. **Repeat it (or add [[endoscopic-ultrasound|endoscopic ultrasound (EUS)]]) if pain persists** (Figure 3).
+- **Liver enzymes, conjugated bilirubin and pancreatic enzymes during the pain episode** — normal values are a supportive criterion; they strengthen confidence by making an alternative pancreaticobiliary cause less likely.
 - **Additional testing as symptoms direct** — physical examination, laboratory evaluation, cross-sectional imaging (US, computed tomography, magnetic resonance imaging), [[upper-endoscopy|upper endoscopy]]/EUS, gastric-emptying study, and reassessment of medications.
 - **Cholescintigraphy (CS) with GBEF — no longer a diagnostic criterion.** CS after pharmacologic stimulation is the most popular way of measuring gallbladder emptying. Rome V removed GBEF because the evidence that it predicts response to cholecystectomy is very limited, and **typical biliary pain consistently and strongly outperforms it**. Existing CS data are described as highly inconsistent and subject to bias and confounding.
   - **Reproducibility is poor:** of cholecystectomy candidates with a low ejection fraction who had two studies, **more than half** improved into the normal range on the second.
@@ -122,9 +124,9 @@ flowchart TD
 *[[rome-v-2026-gallbladder-sphincter-of-oddi|Rome V (2026): Gallbladder and Sphincter of Oddi Disorders]]*
 *DGBD = dysfunctional gallbladder disorder · RUQ = right upper quadrant · US = ultrasound · EUS = endoscopic ultrasound*
 
-**Nonoperative trial first — 3 to 6 months** ([[rome-v-2026-gallbladder-sphincter-of-oddi]]):
+**Nonoperative trial first — 3 to 6 months**; Figure 3 says it **may include** ([[rome-v-2026-gallbladder-sphincter-of-oddi]]):
 
-- Counseling about the **lack of progression to complicated disease** — this is the therapeutic lever, since the fear of "something being missed" drives much of the demand for surgery.
+- Counseling about the **lack of progression to complicated disease**.
 - Lifestyle modification.
 - Pharmacologic treatment, **e.g. neuromodulators**, as for other DGBI.
 

@@ -6,6 +6,20 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-07] lint | Quality review — release sweep, third run ($10 cap)
+
+**Queue:** the top 10 never-reviewed pages all cite NCCN source pages (EULA bars LLM use, so they wait for Nick's call), and were skipped. The run took verify-only pages whose source pages are all verified, shortest and fewest raw files first.
+
+**Verification (fidelity-check → fresh subagent → main thread confirmed each finding against the raw file → `verified: 2026-12-07`):**
+- [[aga-2025-flip-esophageal]] (source page, ~85 claims; all 11 BPAs present with the CPU's own numbering): no fixes. The verifier's one finding (CARS 0–8, PPV 93%, NPV 94% "not in source") was a **false alarm**: those values sit in Supplementary Table 1's footnote on the PDF's last page, which the verifier did not read. Unlocks [[distal-esophageal-spasm]] and [[esophagogastric-junction-outflow-obstruction]].
+- [[endoscopy-ergonomics]] (~85 claims): 1 minor fix. "3 strong recommendations because the interventions are low-cost and easy" now gives ASGE's per-recommendation reasons (monitor recommendation was made *despite* a potential cost). `fidelity-check` ABSENT "2 minute" = the PDF hyphenates "2 mi-nutes" (supported).
+- [[dysfunctional-gallbladder-disorder]] (~60 claims; figure licence CC BY-NC-ND 4.0 confirmed): 5 minor fixes. Differential trimmed to Rome V's own list (removed cholecystitis, GERD, "other gastroduodenal DGBI", "abdominal wall"); dropped "occult stones/sludge are the commonest thing found/missed" (not in source); SOD line now cites Box 3's criterion instead of "moves the patient to SOD"; enzyme bullet now matches Box 2's supportive criterion; nonoperative items marked as Figure 3's "may include", invented "fear of something being missed" rationale removed.
+- [[colonic-polyposis-of-unknown-etiology]] (~60 claims): 4 minor fixes. Ampullary adenomas "only above 100" → "only with ≥100" colorectal adenomas; rare-recessive-syndrome line now says the KC 1 minimum panel lacks *MLH3*/*MBD4*; Lynch line no longer says "few polyps"; chemoprevention line now gives Recs 6–7 (stated for polyposis, not FAP-only) instead of "trial evidence is in FAP". `fidelity-check` NOMATCH L100 (10–19-adenoma FDR row) confirmed verbatim in ACG 2026 p. 2112 (page uses "yr").
+- [[shigellosis]] (~60 claims): 5 minor fixes. STEC antimicrobial avoidance scoped to IDSA Rec 35 (O157 / Stx2 / unknown genotype; debatable otherwise). *E. histolytica* species-specific test re-credited to IDSA Table 5 with ACG's *E. dispar* caveat. Rec 30 grade: only the travel exception carries weak/low. Rec 47 regains its toxic-megacolon qualifier and per-clause grades. ACG loperamide line no longer says ACG "does not give" it in bacterial colitis — ACG calls the association rare and Table 4 allows loperamide with antibiotics.
+- **Copies fixed:** [[asge-2023-ergonomics]] (verified source page) — same "low-cost" rationale reworded per recommendation. Card dysfunctional-gallbladder-disorder [9b0107] Back Extra "commonest thing found" → Rome V Figure 3 branches (edited in place, `page_updated:` unbumped). Not changed (unverified pages, same Rec 47 paraphrase without the toxic-megacolon qualifier): [[campylobacter-infection]] L115, [[salmonella-infection]] L85 — fix at their verification.
+
+---
+
 ## [2026-12-07] lint | Lint pass — 06:00 ($10 cap, third run)
 
 **Daily source fetch:** nothing qualified — remaining unmarked `needed-sources.md` rows are NCCN files already in `raw/` (EULA skip), supplements, figure/technique requests with no specific citable article. Downloaded nothing.

@@ -3,9 +3,10 @@ title: "Endoscopy Ergonomics & Endoscopy-Related Injury (ERI)"
 category: concept
 tags: [ergonomics, endoscopy-related-injury, eri, occupational-health, musculoskeletal, endoscopy]
 created: 2026-06-05
-updated: 2026-11-12
+updated: 2026-12-07
 sources: [asge-2023-ergonomics]
 quality_reviewed: 2026-11-12
+verified: 2026-12-07
 ---
 
 Endoscopy-related injury (ERI) is musculoskeletal injury caused by repetitive microtrauma to connective tissues during endoscopy. ERIs affect the majority of endoscopists. The [[asge-2023-ergonomics|American Society for Gastrointestinal Endoscopy (ASGE) 2023 ergonomics guideline]] frames risk reduction as an occupational-health priority for endoscopists performing [[colonoscopy]], [[upper-endoscopy|esophagogastroduodenoscopy (EGD)]], [[ercp|endoscopic retrograde cholangiopancreatography (ERCP)]], and [[endoscopic-ultrasound|endoscopic ultrasound (EUS)]], and addresses it through ergonomics education, work-rest scheduling, neutral-posture room setup, and antifatigue mats.
@@ -80,7 +81,10 @@ Risk factors named by the guideline: higher procedure volume, time spent perform
 
 - **Grading vocabulary** (Grading of Recommendations Assessment, Development and Evaluation [GRADE]): *"recommend"* = **strong**; *"suggest"* = **conditional**.
 - All 5 recommendations rest on **very low quality evidence**. No gastroenterology studies informed the monitor, bed-height, or antifatigue-mat questions — the panel extrapolated from the laparoscopic surgical literature and down-rated for indirectness and imprecision.
-- The 3 strong recommendations were made *despite* that, because the panel placed high emphasis on preventing harm to endoscopists and the interventions are low-cost and easy to implement.
+- The 3 strong recommendations were made *despite* that, each for its own reason:
+  - Education — high emphasis on preventing harm to endoscopists + relatively low cost of most forms.
+  - Monitor — worth it even with a potential cost of making monitors adjustable, given the high prevalence of upper-body and neck injury.
+  - Bed height — easy to achieve with widespread adjustable stretchers/beds, in most settings without added cost.
 
 ### 1. Ergonomics Education
 

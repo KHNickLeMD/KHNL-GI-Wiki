@@ -3,9 +3,10 @@ title: "Shigellosis"
 category: disease-script
 tags: [shigella, bacterial-gastroenteritis, dysentery, diarrhea, travelers-diarrhea, azithromycin]
 created: 2026-05-19
-updated: 2026-11-13
+updated: 2026-12-07
 sources: [acg-2016-acute-diarrhea, idsa-2017-infectious-diarrhea]
 quality_reviewed: 2026-11-13
+verified: 2026-12-07
 ---
 
 *Shigella* species (*S. sonnei*, *S. flexneri*, *S. dysenteriae*, *S. boydii*) cause classic bacillary dysentery, and are a common invasive traveler's-diarrhea pathogen. With [[norovirus|noroviruses]], *Shigella* strains are the **most contagious enteric pathogens** — low inoculum requirement plus stability in the environment. [[acg-2016-acute-diarrhea]]
@@ -35,8 +36,8 @@ quality_reviewed: 2026-11-13
 *Workup: see [[acute-diarrhea]].*
 
 - Other inflammatory bacterial enteritides — [[campylobacter-infection]], [[salmonella-infection]], *Yersinia enterocolitica*
-- **[[shiga-toxin-producing-e-coli|Shiga toxin–producing *E. coli* (STEC)]]** — the critical look-alike: also bloody diarrhea, but **antimicrobials must be avoided**, whereas shigellosis is one of the few dysenteries you *do* treat empirically. Note *S. dysenteriae* type 1 makes Shiga toxin itself. Distinct from [[enterotoxigenic-e-coli|enterotoxigenic *E. coli* (ETEC)]] (watery, noninvasive).
-- Amebic dysentery — [[entamoeba-histolytica-infection|*Entamoeba histolytica*]] (species-level enzyme immunoassay (EIA)/PCR required; *E. dispar* is non-pathogenic). [[acg-2016-acute-diarrhea]]
+- **[[shiga-toxin-producing-e-coli|Shiga toxin–producing *E. coli* (STEC)]]** — the critical look-alike: also bloody diarrhea, but **antimicrobials are avoided** in STEC O157, other Shiga toxin 2–producing STEC, or when the toxin genotype is unknown (IDSA Rec 35, strong/moderate; debatable for non–Shiga toxin 2 STEC), whereas shigellosis is one of the few dysenteries you *do* treat empirically. Note *S. dysenteriae* type 1 makes Shiga toxin itself. Distinct from [[enterotoxigenic-e-coli|enterotoxigenic *E. coli* (ETEC)]] (watery, noninvasive).
+- Amebic dysentery — [[entamoeba-histolytica-infection|*Entamoeba histolytica*]] (the listed test is an *E. histolytica* species-specific immunoassay or nucleic acid amplification test, IDSA Table 5 [[idsa-2017-infectious-diarrhea]]; some assays cannot distinguish non-pathogenic *E. dispar*, and PCR is more sensitive [[acg-2016-acute-diarrhea]])
 - [[clostridioides-difficile|*C. difficile*]] colitis (antibiotic/healthcare exposure)
 - [[inflammatory-bowel-disease|Inflammatory bowel disease]] flare
 
@@ -59,7 +60,7 @@ quality_reviewed: 2026-11-13
 | Situation | Treat? | Notes |
 |---|---|---|
 | **Confirmed *Shigella*** (culture or panel) | **Yes** — directed therapy | Dysenteric diarrhea gets an antimicrobial agent directed to the cause **for everything except STEC** (ACG algorithm, see [[acute-diarrhea]]) |
-| **Empiric, organism unknown** — ill **immunocompetent** person with **all of**: fever documented in a medical setting, abdominal pain, bloody diarrhea, and bacillary dysentery presumptively due to *Shigella* | **Yes** | A conjunction, not a menu. It is one of only three carve-outs from "no empiric antibiotics for bloody diarrhea" *(Rec 30; the rule strong/low, the exceptions weak/low)* |
+| **Empiric, organism unknown** — ill **immunocompetent** person with **all of**: fever documented in a medical setting, abdominal pain, bloody diarrhea, and bacillary dysentery presumptively due to *Shigella* | **Yes** | A conjunction, not a menu. It is one of only three carve-outs from "no empiric antibiotics for bloody diarrhea" *(Rec 30; the rule strong/low; only the travel exception carries its own grade, weak/low)* |
 | Other carve-outs from the same rule | — | Infants **<3 months** with suspected bacterial etiology; recent international travel with temperature **≥38.5 °C** and/or signs of sepsis — see [[fever-returning-traveler]] |
 | **Immunocompromised** with severe illness and bloody diarrhea | **Consider** empiric therapy | *(Rec 32, strong/low)* |
 | **Asymptomatic contacts** of a person with bloody diarrhea | **No** | No empiric treatment; infection prevention and control measures instead *(Rec 33, strong/moderate)* |
@@ -96,7 +97,7 @@ Azithromycin is the treatment of choice — ampicillin and TMP-SMX resistance is
 
 ### Supportive care
 
-- **Avoid antimotility agents.** [[loperamide|Loperamide]] and other antimotility drugs are to be avoided **at any age with fever or inflammatory diarrhea**, and are not given to anyone **<18 years** *(Rec 47)*; clinical conditions have **worsened** after antimotility agents in shigellosis. ACG likewise does not give loperamide in proven bacterial inflammatory colitis ([[toxic-megacolon|toxic megacolon]] risk, though rare in properly treated patients).
+- **Avoid antimotility agents.** [[loperamide|Loperamide]] and other antimotility drugs are to be avoided **at any age in suspected or proven cases where toxic megacolon may result in inflammatory diarrhea or diarrhea with fever** (strong/low), and are not given to anyone **<18 years** with acute diarrhea (strong/moderate) *(Rec 47)*; clinical conditions have **worsened** after antimotility agents in shigellosis. ACG notes antimotility drugs have been associated with [[toxic-megacolon|toxic dilatation of the colon]] or prolonged illness in bacterial inflammatory diarrhea — rare, and seen with otherwise untreated diarrhea; ACG Table 4 (acute diarrhea antibiotic regimens) notes they may be combined with loperamide.
 - Rehydration and ancillary care per [[acute-diarrhea]].
 
 ### Infection control, carriage, and return to work

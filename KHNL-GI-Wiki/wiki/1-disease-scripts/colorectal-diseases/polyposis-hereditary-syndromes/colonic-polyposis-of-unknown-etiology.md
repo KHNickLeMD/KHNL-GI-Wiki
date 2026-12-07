@@ -3,9 +3,10 @@ title: "Colonic Polyposis of Unknown Etiology (CPUE)"
 category: disease-script
 tags: [cpue, polyposis, adenoma, colorectal-cancer, germline-testing, apc-mosaicism, surveillance]
 created: 2026-11-06
-updated: 2026-11-13
+updated: 2026-12-07
 sources: [acg-2026-adenomatous-polyposis]
 quality_reviewed: 2026-11-13
+verified: 2026-12-07
 ---
 
 *The patient with a polyposis phenotype and a negative gene panel — colonic polyposis of unknown etiology (CPUE) is named and given its own surveillance scheme by [[acg-2026-adenomatous-polyposis]].*
@@ -63,11 +64,11 @@ Polyposis **progression should be expected, and colorectal surgery is commonly n
 *Workup: see [[colorectal-polyposis]].*
 
 - **[[familial-adenomatous-polyposis|Familial adenomatous polyposis (FAP)]] / attenuated FAP (AFAP) from *APC* mosaicism** — the commonest explanation for a CPUE phenotype; mosaicism accounts for up to **63%** of unexplained FAP with >20 colorectal adenomas. In a systematic review of mosaic patients, **65% had an attenuated (20–100 adenoma) phenotype**, 30% a classic polyposis phenotype and 5% no adenomas
-- **[[mutyh-associated-polyposis|MUTYH-associated polyposis]]** and the rarer recessive syndromes — excluded only if the panel included *MUTYH*, *NTHL1*, *MSH3*, *MLH3*, *MBD4*
+- **[[mutyh-associated-polyposis|MUTYH-associated polyposis]]** and the rarer recessive syndromes (*NTHL1*, *MSH3*, *MLH3*, *MBD4*) — panel-dependent; the KC 1 minimum panel includes *MUTYH*, *NTHL1* and *MSH3* but not *MLH3* or *MBD4*
 - **[[polymerase-proofreading-associated-polyposis|Polymerase proofreading-associated polyposis (PPAP)]] (*POLE*/*POLD1*)** and ***AXIN2*-associated polyposis** — likewise panel-dependent
 - **Therapy-associated polyposis (TAP)** — survivors of childhood and young-adult cancer exposed to chemotherapy (particularly alkylating agents) and/or radiotherapy. In one multi-institutional study, **53% of 34 patients with TAP and negative MGPT had ≥10 cumulative adenomas**
 - **[[serrated-polyposis-syndrome|Serrated polyposis syndrome (SPS)]]** — adenomas, including advanced adenomas, are detected in up to **80%** of SPS patients, and in one observational study of 115 SPS cases **10% had >10 cumulative lifetime adenomas**
-- **[[lynch-syndrome]]** — few polyps; excluded by the mismatch repair genes on the panel
+- **[[lynch-syndrome]]** — its genes (*MLH1*, *MSH2*, *MSH6*, *PMS2*, *EPCAM*) are on the KC 1 minimum panel
 
 Germline MGPT for an adenomatous polyposis syndrome is warranted in TAP and SPS patients who meet established testing criteria (≥10–20 cumulative adenomas).
 
@@ -117,7 +118,7 @@ Germline MGPT for an adenomatous polyposis syndrome is warranted in TAP and SPS 
 *[[acg-2026-adenomatous-polyposis|ACG Clinical Guideline: Diagnosis and Management of Adenomatous Colorectal Polyposis Syndromes (2026)]]*
 *CPUE = colonic polyposis of unknown etiology · EGD = esophagogastroduodenoscopy · MGPT = multigene panel testing · GPV = germline pathogenic variant*
 
-- **Yield tracks the colorectal adenoma count** — ampullary adenomas appeared only above 100 colorectal adenomas, and in the Italian registry every duodenal adenoma and both duodenal cancers occurred at ≥50
+- **Yield tracks the colorectal adenoma count** — ampullary adenomas appeared only in patients with ≥100 colorectal adenomas, and in the Italian registry every duodenal adenoma and both duodenal cancers occurred at ≥50
 - EGD was omitted in a large share of patients in each series (65% in the Italian registry), so the **utility of EGD in CPUE with fewer than 50 adenomas has not been established**
 - Thyroid ultrasound in 75 patients with CPUE detected **no thyroid cancer**
 
@@ -128,7 +129,7 @@ Germline MGPT for an adenomatous polyposis syndrome is warranted in TAP and SPS 
 - **Endoscopic management is the default** — in adenomatous colorectal polyposis, perform [[polypectomy|endoscopic resection]] of colorectal polyps **≥10 mm** that have no features of submucosal invasion, and excise polyps **≥4 mm** where feasible (KC 10)
 - **Colectomy is indicated for CRC or for endoscopically unmanageable polyposis** (KC 29). In the cohorts above, 10%–67% eventually required colorectal surgery
 - **Choice and timing of operation are individualised** — CRC risk, rectal involvement, symptoms, desmoid risk, surgical morbidity including functional outcomes, and psychosocial impact; involve a multidisciplinary team with polyposis expertise early (KC 12)
-- **Chemoprevention:** no CPUE-specific recommendation is made, and the sulindac and celecoxib trial evidence is in FAP ([[familial-adenomatous-polyposis]])
+- **Chemoprevention:** never a replacement for colectomy in polyposis with an indication for surgery (Rec 6, strong); sulindac/celecoxib as an adjunct to surveillance (Rec 7) — doses on [[familial-adenomatous-polyposis]]
 
 > [!pitfall] Record the polyp burden at every examination
 > Document the **estimated polyp number and range of sizes, colon and rectum reported separately**, at baseline and at each follow-up colonoscopy ([[acg-2026-adenomatous-polyposis]] KC 9). Serial counts are what make the timing of surgery decidable — and in CPUE the count is expected to rise.
