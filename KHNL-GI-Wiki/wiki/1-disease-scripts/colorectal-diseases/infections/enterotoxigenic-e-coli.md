@@ -3,9 +3,10 @@ title: "Enterotoxigenic Escherichia coli (ETEC)"
 category: disease-script
 tags: [etec, e-coli, bacterial-gastroenteritis, travelers-diarrhea, diarrhea, rifaximin, azithromycin]
 created: 2026-05-19
-updated: 2026-11-12
+updated: 2026-12-07
 sources: [acg-2016-acute-diarrhea, idsa-2017-infectious-diarrhea]
 quality_reviewed: 2026-11-12
+verified: 2026-12-07
 ---
 
 Enterotoxigenic *Escherichia coli* (ETEC) is one of the diarrheagenic *E. coli* pathotypes, alongside enteroaggregative, enteroinvasive, and enteropathogenic *E. coli*. [[idsa-2017-infectious-diarrhea]] Diarrheagenic *E. coli* are the **most common causes of traveler's diarrhea (TD)** and the **most common bacterial pathogens in the Western Hemisphere**. [[acg-2016-acute-diarrhea]]
@@ -30,7 +31,7 @@ Enterotoxigenic *Escherichia coli* (ETEC) is one of the diarrheagenic *E. coli* 
 
 ### Establishing the Diagnosis
 
-- Clinical diagnosis in the traveler: **watery, non-bloody diarrhea**. ETEC is not among the pathogens that cause visible blood in the stool. [[idsa-2017-infectious-diarrhea]] (Table 3)
+- ETEC is not among the pathogens that cause visible blood in the stool. [[idsa-2017-infectious-diarrhea]] (Table 3)
 - Exposures that put ETEC in the differential: **travel to a resource-challenged country**, and **foodborne outbreaks in hotels, cruise ships, resorts, restaurants, and catered events**. [[idsa-2017-infectious-diarrhea]] (Table 2)
 - **Testing is not needed in most uncomplicated TD** unless treatment is indicated. A traveler with diarrhea ≥14 days is evaluated for intestinal parasites, and tested for [[clostridioides-difficile|*Clostridioides difficile*]] if antimicrobials were given in the preceding 8–12 weeks. [[idsa-2017-infectious-diarrhea]] (Rec 13)
 - Stool studies are indicated for dysentery, moderate-to-severe disease, or symptoms lasting >7 days — American College of Gastroenterology (ACG) indications in full on [[acute-diarrhea]]. [[acg-2016-acute-diarrhea]] (Rec 2)
@@ -87,16 +88,16 @@ ACG grading decides whether antibiotics are given; the full severity table is on
 ### Adjunctive and Supportive Care
 
 - **Loperamide alongside the antibiotic** decreases duration of diarrhea and increases chance of cure *(strong recommendation, moderate level of evidence)*. [[acg-2016-acute-diarrhea]] (Rec 8)
-  - **4 mg first dose, then 2 mg after each loose stool.** Ceiling **16 mg in 24 h only when combined with an antibiotic**; unaccompanied self-treatment is capped at **8 mg/day for no more than 48 h**. [[acg-2016-acute-diarrhea]] (Table 4 footnote a)
+  - **4 mg first dose, then 2 mg after each loose stool.** Ceiling **16 mg in 24 h only when combined with an antibiotic** (Table 4 footnote a); the general adult dose in the text is not to exceed **8 mg/day**, and loperamide is not given for **more than 48 h**. [[acg-2016-acute-diarrhea]]
   - IDSA restricts it further: never under 18 years of age, and avoided at any age with fever, inflammatory diarrhea, or risk of toxic megacolon — so for febrile illness the two guidelines diverge. [[idsa-2017-infectious-diarrhea]] (Rec 47)
 - **Oral rehydration** is the foundation of supportive care; a balanced solution is preferred for the elderly with severe diarrhea and for any traveler with cholera-like watery diarrhea *(strong recommendation, moderate level of evidence)*. Formulations on [[acute-diarrhea]]. [[acg-2016-acute-diarrhea]] (Rec 5)
 - **Bismuth subsalicylate** controls the rate of stool passage and may help travelers function better during mild-to-moderate illness *(strong recommendation, high level of evidence)*; dosing on [[acute-diarrhea]]. [[acg-2016-acute-diarrhea]] (Rec 7)
 
 ### Prevention
 
-- Pretravel counseling on avoiding high-risk food and beverages *(conditional, very low)*; bismuth subsalicylate or antibiotic chemoprophylaxis may be considered for high-risk travelers on short trips. Regimens and efficacy on [[acute-diarrhea]]. [[acg-2016-acute-diarrhea]] (Rec 14, 16, 18)
+- Pretravel counseling on avoiding high-risk food and beverages *(conditional, very low)*; bismuth subsalicylate may be considered for travelers without contraindications who can adhere to its frequent dosing; antibiotic chemoprophylaxis may be considered for short-term use in high-risk groups. Regimens and efficacy on [[acute-diarrhea]]. [[acg-2016-acute-diarrhea]] (Rec 14, 16, 18)
 
-> [!pearl] Hand sanitizer does not prevent ETEC
+> [!pearl] Hand sanitizer does little against ETEC
 > Diarrheagenic *E. coli* need a high infective dose — on the order of a million organisms or more, nearly always from improperly handled food — so hand washing and alcohol-based sanitizers are of limited value against TD, unlike for the low-inoculum pathogens [[norovirus|norovirus]] and *Shigella* ([[acg-2016-acute-diarrhea]], Rec 15).
 
 ### Postinfectious Sequelae

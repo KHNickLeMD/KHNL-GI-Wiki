@@ -3,12 +3,13 @@ title: "Cryptosporidiosis"
 category: disease-script
 tags: [cryptosporidium, parasitic-diarrhea, diarrhea, travelers-diarrhea, immunocompromised, nitazoxanide]
 created: 2026-05-19
-updated: 2026-11-12
+updated: 2026-12-07
 sources: [acg-2016-acute-diarrhea, idsa-2017-infectious-diarrhea, acg-2020-ibs]
 quality_reviewed: 2026-11-12
+verified: 2026-12-07
 ---
 
-*Cryptosporidium* is a protozoan cause of watery diarrhea. Treatment is **pathogen-directed** — the trigger is a microbiologic diagnosis, not a syndrome ([[acg-2016-acute-diarrhea]]). People with human immunodeficiency virus (HIV)/acquired immunodeficiency syndrome (AIDS) and persistent diarrhea require testing for it specifically ([[idsa-2017-infectious-diarrhea]]).
+*Cryptosporidium* is a protozoan cause of watery diarrhea. Treatment is **pathogen-directed** — the trigger is a microbiologic diagnosis, not a syndrome ([[acg-2016-acute-diarrhea]]). People with acquired immunodeficiency syndrome (AIDS) and persistent diarrhea require testing for it specifically ([[idsa-2017-infectious-diarrhea]]).
 
 ## Contents
 - [[#Assessment]]
@@ -27,7 +28,7 @@ quality_reviewed: 2026-11-12
 ### Establishing the Diagnosis
 
 - **Watery diarrhea** puts *Cryptosporidium* on the differential; confirmation is microbiologic, not clinical.
-- **Persistent (14–29 day) or chronic (≥30 day) diarrhea** — *Cryptosporidium* is one of the protozoa that head this differential, and infectious persistent diarrhea is **best managed with pathogen-specific therapy rather than empiric antimicrobials before the organism is known**; empiric treatment should be avoided in persistent watery diarrhea ≥14 days (strong recommendation, low quality). [[idsa-2017-infectious-diarrhea]]
+- **Persistent (14–29 day) or chronic (≥30 day) diarrhea** — *Cryptosporidium* is one of the protozoa that head this differential, and infectious persistent diarrhea is **best managed with pathogen-specific therapy rather than empiric antimicrobials before the organism is known**; empiric treatment should be avoided in persistent watery diarrhea ≥14 days (strong recommendation, low quality). **Exception:** persistent diarrhea in severely immunocompromised patients (including AIDS), where conventional pathogens may persist and an empiric antimicrobial trial may be considered. [[idsa-2017-infectious-diarrhea]]
 - In **[[hiv-aids-related-diarrhea|AIDS with persistent diarrhea]]**, test specifically for *Cryptosporidium* (alongside *Cyclospora*, *Cystoisospora*, microsporidia, *Mycobacterium avium* complex (MAC), cytomegalovirus (CMV)). [[idsa-2017-infectious-diarrhea]]
 
 **Exposures that raise suspicion** ([[idsa-2017-infectious-diarrhea]]):
@@ -44,7 +45,7 @@ quality_reviewed: 2026-11-12
 ### Severity Assessment
 
 - **Immunocompromised hosts** — moderate-to-severe primary or secondary immune deficiency warrants a **broad** differential, evaluated by culture, viral studies, and parasite examination (strong recommendation, moderate quality). [[idsa-2017-infectious-diarrhea]]
-- Protozoal diarrhea is **more likely to be severe, chronic, or relapsing** in immunocompromised people, **particularly those with impaired cell-mediated immunity, including advanced HIV infection** — in [[hiv-aids-related-diarrhea|AIDS]], [[chronic-diarrhea|chronic diarrhea]] is the expected course. [[idsa-2017-infectious-diarrhea]]
+- Protozoal diarrhea is **more likely to be severe, chronic, or relapsing** in immunocompromised people, **particularly those with impaired cell-mediated immunity, including advanced HIV infection** (see [[hiv-aids-related-diarrhea]], [[chronic-diarrhea]]). [[idsa-2017-infectious-diarrhea]]
 - Neither guideline sets a CD4 threshold for severe or chronic disease; the **<100 cells/mm³** cutoff on [[hiv-aids-related-diarrhea]] governs endoscopic biopsy yield, not severity.
 
 ---
@@ -81,7 +82,6 @@ Stool is the optimal specimen for every option below. [[idsa-2017-infectious-dia
   - **HIV-uninfected:** nitazoxanide is first choice.
   - **HIV-infected:** nitazoxanide **only in combination with effective combination antiretroviral therapy (cART)** — it is not given alone in this setting. The listed alternative is **effective cART by itself**, since immune reconstitution may produce the microbiologic and clinical response.
   - Neither guideline states a dose, interval, or duration — see [[nitazoxanide]].
-- **Immunocompromised:** restore immunity — effective cART is the key intervention; nitazoxanide has limited efficacy as monotherapy in advanced immunosuppression. [[idsa-2017-infectious-diarrhea]]
 - **Supportive:** rehydration — see [[acute-diarrhea]].
 
 ### Prevention and public health

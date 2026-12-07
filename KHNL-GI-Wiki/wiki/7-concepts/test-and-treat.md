@@ -3,9 +3,10 @@ title: "Test-and-Treat Strategy (H. pylori)"
 category: concept
 tags: [h-pylori, dyspepsia, test-and-treat, non-invasive-testing, urea-breath-test]
 created: 2026-05-07
-updated: 2026-11-16
+updated: 2026-12-07
 sources: [acg-cag-2017-dyspepsia, acg-2024-hp-treatment]
 quality_reviewed: 2026-11-11
+verified: 2026-12-07
 ---
 
 ## Contents
@@ -49,7 +50,6 @@ A management strategy for **uninvestigated [[dyspepsia]]**: test non-invasively 
 
 - **Any non-invasive test.** [[acg-cag-2017-dyspepsia]] Statement 3 specifies only "non-invasive" and defers the choice of test to the *H. pylori* guideline.
 - In practice a **urea breath test (UBT)** or a **stool/fecal antigen test**. **Not serology** — it cannot distinguish active from past infection, and ACG 2024 does not recommend it in low-prevalence populations absent a high pre-test probability (e.g. peptic ulcer).
-- **Hold PPIs ≥2 weeks** before testing (they cause false negatives). Standard-dose **histamine-2 receptor antagonists (H2RAs) and antacids do not affect accuracy**. Whether the PPI rule extends to [[potassium-competitive-acid-blockers|potassium-competitive acid blockers (P-CABs)]] has **not been adequately studied** ([[acg-2024-hp-treatment]]).
 - Test-by-test comparison and the endoscopy-based alternatives: [[helicobacter-pylori-infection]].
 
 ---
@@ -58,6 +58,7 @@ A management strategy for **uninvestigated [[dyspepsia]]**: test non-invasively 
 
 - **Positive → eradicate.** Regimen selection is on [[helicobacter-pylori-infection]] (first line: optimized [[bismuth-quadruple-therapy|bismuth quadruple therapy]]; [[vonoprazan]]-based options).
 - **Confirm cure in every treated patient** — UBT, fecal antigen test, or a biopsy-based test **at least 4 weeks after completing therapy** ([[acg-2024-hp-treatment]], Key Concept 4). Hold bismuth and antibiotics ≥4 weeks beforehand; serology is never appropriate for a test of cure.
+  - **Stop PPIs 2 weeks before a breath or fecal antigen test of cure** (they cause false negatives). Standard-dose **histamine-2 receptor antagonists (H2RAs) and antacids do not affect accuracy**. Whether the PPI rule extends to [[potassium-competitive-acid-blockers|potassium-competitive acid blockers (P-CABs)]] has **not been adequately studied** ([[acg-2024-hp-treatment]]).
 - **Allow at least 4 weeks after eradication therapy before judging symptom response** ([[acg-cag-2017-dyspepsia]], Statement 3).
 - **Negative, or eradicated and still symptomatic → empirical PPI** ([[acg-cag-2017-dyspepsia]], Statement 4 — *Strong recommendation, high quality evidence*), **standard dose once daily**; higher doses are unlikely to add benefit in dyspepsia.
 - **PPI failure →** prokinetic or tricyclic antidepressant, no preferred order; the full ladder is on [[dyspepsia]].

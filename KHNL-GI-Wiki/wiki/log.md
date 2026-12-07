@@ -6,6 +6,31 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-07] lint | Lint pass — verification sweep ($10 cap)
+
+**Ingest:** nothing qualified. No untracked `raw/` files; 0 source pages at `ingest: partial`. The 13 non-lecture `raw/` files named in no source page `raw:` line are the known set: 7 co-published USMSTF twins (covered by their twin pages), NCCN ×3 (EULA skip), IANS 2024 (still no text layer: 0 words on pp. 1–2), and the 2 Aloysius DDW PNGs (already [[aloysius-2026-ercp-timing-septic-shock-cholangitis]]). Lectures gated, untouched.
+
+**Health check:** 0 unescaped alias pipes in tables; 0 `.DS_Store`.
+
+**Quality review queue:** skipped the top never-reviewed pages that rest on NCCN source pages (gallbladder-cancer, somatostatin-analogs, GEP-NET, etc.). Verifying them would mean reading NCCN PDFs, and the NCCN EULA forbids LLM use. They wait for Nick's call. Took verify-only pages whose source pages are all verified, per the budget-sizing rule.
+
+**Verification (fresh subagent per page → main thread confirmed every finding against the raw file → changed lines re-checked by a second fresh subagent → `verified: 2026-12-07`):**
+- [[cryptosporidiosis]]: removed the unsourced claim "nitazoxanide has limited efficacy as monotherapy" and the extension of cART to all immunocompromised patients (IDSA Table 6 covers HIV only; management-level). "Chronic diarrhea is the expected course in AIDS" corrected to "more likely" (IDSA). The intro line is now limited to AIDS rather than HIV/AIDS (Rec 12). Added the IDSA exception allowing an empiric antimicrobial trial for persistent diarrhea in severely immunocompromised patients.
+- [[segmental-colitis-associated-with-diverticulosis]]: older-adults line corrected to ">60 y more likely than younger patients to have mimics", not "more likely than IBD" (AGA 2021). The SUDD row now says "no overt diverticulitis", not "colitis", and is marked controversial (ACG 2026 Table 1). The rectal-biopsy pitfall now uses ASGE's actual wording ("important for the diagnosis"), with Fiesole as the source of "required". The conflict on inflammation location is now on the page: ACG says on and around the diverticula, Fiesole says interdiverticular mucosa. ACG (US) governs.
+- [[test-and-treat]]: the 2-week PPI hold had been applied to the initial test. ACG 2024 states it only for the test of cure, so the hold was moved under test of cure (management-level).
+- [[eluxadoline]]: removed "counsel every patient to stop the drug and report severe abdominal pain", which is in no source (management-level). Added the [[aga-2022-ibs-d]] citation to the abdominal-pain RR 0.92 after fidelity-check flagged it as OTHER; the L56 ABSENT flag was a PDF line-break artifact, and the claim is supported.
+- [[enterotoxigenic-e-coli]]: loperamide 8 mg/day and 48 h now credited to the ACG body text (only the 16 mg ceiling is in Table 4 footnote a). Prevention line split: bismuth for travelers without contraindications who can adhere to dosing (Rec 16), antibiotic prophylaxis for short-term use in high-risk groups (Rec 18). Callout title softened ("does little", per Rec 15). Removed the unsourced "watery, non-bloody" clinical-diagnosis claim.
+
+**Fix every copy:**
+- [[helicobacter-pylori-infection]]: "stop PPIs ≥2 weeks before any test" was credited to no US source. Now: ACG 2024 sets holds only for the test of cure; neither US guideline sets holds before initial testing; Taipei II 2025 (non-US, Clinical question 8 comments) gives PPI/PCAB ≥2 wk and antibiotic/bismuth ≥4 wk before UBT or stool antigen. Changed line checked by the verifier. The page has no `verified:` stamp yet (still in the queue).
+- Cards edited in place, ids and `page_updated:` unchanged (the 05:00 pass rebuilds, since `node` is blocked here): cryptosporidiosis [c7d001] Back Extra ("expected course" removed), [c7d002] front changed from "immunocompetent" to "HIV-uninfected" and Back Extra had the unsourced monotherapy claim removed. SCAD [d5b004]: front loses "in every case", and Back Extra uses ASGE's wording. eluxadoline: removed the "counsel patients to report severe abdominal pain" Back Extra line.
+
+**Paused by budget, nothing done:** stalest-page validation, slim long pages, stub expansion, coverage-gap fill. The $10 cap went to verification.
+
+**Remaining for triage:** most never-reviewed pages at the top of the quality queue rest on NCCN source pages. Under the EULA they can't be verified by an LLM, so they need Nick's decision on those NCCN source pages.
+
+---
+
 ## [2026-12-06] update | Card pass — dedup, re-card 4 verified pages, card quality review ($6 cap, second run)
 
 **Dedup (anki-dupes, 1 pair):**

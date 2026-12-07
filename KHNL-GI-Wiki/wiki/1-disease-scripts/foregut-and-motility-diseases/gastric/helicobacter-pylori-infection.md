@@ -3,7 +3,7 @@ title: "Helicobacter pylori Infection"
 category: disease-script
 tags: [h-pylori, peptic-ulcer, gastric-cancer, malt-lymphoma, eradication, dyspepsia, gastric, foregut]
 created: 2026-05-07
-updated: 2026-11-29
+updated: 2026-12-07
 sources: [acg-2024-hp-treatment, aga-2024-pcab, aga-2021-refractory-h-pylori, taipei-ii-2025-h-pylori-screening]
 ---
 
@@ -111,7 +111,7 @@ sources: [acg-2024-hp-treatment, aga-2024-pcab, aga-2021-refractory-h-pylori, ta
 
 ## Diagnostics
 
-**Pre-test requirement:** Stop [[proton-pump-inhibitors|proton pump inhibitors (PPIs)]] ≥2 weeks and antibiotics ≥4 weeks before any test to avoid false negatives. Taipei II 2025 (non-US, Statement 8) adds **[[potassium-competitive-acid-blockers|potassium-competitive acid blockers (PCABs)]] ≥2 weeks** and **bismuth ≥4 weeks** before UBT or stool antigen.
+**Drug holds before testing:** ACG 2024 sets holds only for the **test of cure**: stop [[proton-pump-inhibitors|proton pump inhibitors (PPIs)]] 2 weeks and bismuth/antibiotics ≥4 weeks (they cause false negatives; details under *Post-Treatment Confirmation*). Neither US guideline sets holds before **initial** diagnostic testing. Taipei II 2025 (non-US, Clinical question 8 comments) holds PPIs and **[[potassium-competitive-acid-blockers|potassium-competitive acid blockers (PCABs)]] ≥2 weeks** and antibiotics and **bismuth ≥4 weeks** before UBT or stool antigen testing.
 
 ### Non-Invasive Tests
 

@@ -3,9 +3,10 @@ title: "Eluxadoline"
 category: med
 tags: [ibs, ibs-d, mu-opioid-agonist, delta-opioid-antagonist, viberzi]
 created: 2026-07-26
-updated: 2026-11-11
+updated: 2026-12-07
 sources: [aga-2022-ibs-d, acg-2020-ibs, aga-2017-opioids-in-gastroenterology]
 quality_reviewed: 2026-11-11
+verified: 2026-12-07
 ---
 
 Minimally absorbed, **peripherally acting mixed μ-/κ-opioid receptor agonist and δ-opioid receptor antagonist** — the δ-antagonism is designed to reduce constipation and increase analgesic potency vs a pure μ-agonist. US Food and Drug Administration (FDA)-approved for men and women with [[irritable-bowel-syndrome|diarrhea-predominant irritable bowel syndrome (IBS-D)]].
@@ -73,7 +74,7 @@ At 100 mg BID over the first 12 weeks, [[aga-2022-ibs-d|AGA 2022]] also reports 
 
 - Adequate relief of IBS-D symptoms for ≥6 of the first 12 weeks: **38.4% vs 29.2%** (RR 0.87, 0.81–0.93).
 - Stool consistency responder RR **0.84** (0.80–0.88); ≥50% urgency-free days RR **0.84** (0.78–0.90); clinically meaningful improvement in IBS quality of life (IBS-QOL) RR **0.84** (0.74–0.95).
-- Abdominal pain RR **0.92** (0.84–1.00) — the weakest outcome; [[aga-2017-opioids-in-gastroenterology|AGA 2017]] notes abdominal pain scores were **not significant for either the 75 or the 100 mg dose** in the pivotal trials.
+- Abdominal pain RR **0.92** (0.84–1.00) — the weakest outcome ([[aga-2022-ibs-d]]); [[aga-2017-opioids-in-gastroenterology|AGA 2017]] notes abdominal pain scores were **not significant for either the 75 or the 100 mg dose** in the pivotal trials.
 - Similar results for all outcomes at week 26. Overall certainty **moderate**, rated down for imprecision.
 
 > [!pearl] Pick it for diarrhea and urgency, not for pain
@@ -97,7 +98,7 @@ At 100 mg BID over the first 12 weeks, [[aga-2022-ibs-d|AGA 2022]] also reports 
 
 - Constipation tends to occur **within the first 3 months**; cardiac events were few and no different from placebo ([[acg-2020-ibs]]).
 - Number needed to harm (NNH), based on AEs prompting discontinuation: **25 for 75 mg and 23 for 100 mg** ([[acg-2020-ibs]]).
-- **Pancreatitis and SOS are the signal events** — counsel every patient to stop the drug and report severe abdominal pain. Lipase normalizes within days of stopping ([[acg-2020-ibs]]).
+- **Pancreatitis and SOS are the signal events**. Lipase normalizes within days of stopping ([[acg-2020-ibs]]).
 - Risk is dose-related: in a study of nearly 2,000 patients with IBS-D, 10 developed sphincter of Oddi spasm, **most on the higher 100 mg dose**; in the 10 months after US release the FDA Adverse Event Reporting System received **99 reports of pancreatitis and 39 of sphincter of Oddi spasm** ([[aga-2017-opioids-in-gastroenterology]]).
 
 ## See Also
