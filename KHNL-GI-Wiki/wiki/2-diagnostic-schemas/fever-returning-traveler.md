@@ -3,9 +3,10 @@ title: "Fever in a Returning Traveler"
 category: diagnostic-schema
 tags: [travel-medicine, fever, tropical-infections, travelers-diarrhea, enteric-fever, viral-hepatitis, parasites, malaria, viral-hemorrhagic-fever, infection-control]
 created: 2026-05-15
-updated: 2026-11-16
+updated: 2026-12-07
 sources: [idsa-2017-infectious-diarrhea, acg-2016-acute-diarrhea, acg-2016-liver-disease-pregnancy, nejm-2017-fever-returning-traveler]
 quality_reviewed: 2026-11-12
+verified: 2026-12-07
 ---
 
 ## Contents
@@ -42,7 +43,7 @@ A narrative review (no graded recommendations) advises a **risk-based approach**
 
 - Bacterial: [[enterotoxigenic-e-coli|*Escherichia coli*]] (enteroaggregative, enterotoxigenic, enteroinvasive), [[shigellosis|*Shigella*]], Typhi and nontyphoidal [[salmonella-infection|*Salmonella*]], [[campylobacter-infection|*Campylobacter*]], *Vibrio cholerae*
 - Parasitic: [[entamoeba-histolytica-infection|*Entamoeba histolytica*]], [[giardiasis|*Giardia*]], *Blastocystis*, *Cyclospora*, *Cystoisospora*, [[cryptosporidiosis|*Cryptosporidium*]]
-- Separate exposure, not travel *per se*: [[clostridioides-difficile|*Clostridioides difficile*]] — IDSA's listed trigger is recent antimicrobial therapy, and *C. difficile* is described as an increasing concern among travelers
+- Separate exposure, not travel *per se*: [[clostridioides-difficile|*Clostridioides difficile*]] — IDSA's listed trigger is recent antimicrobial therapy, and *C. difficile* is described as an increasing concern among travelers with persistent diarrhea, especially after recent antimicrobials
 - Viral: [[norovirus]], [[rotavirus]] — IDSA lists these under other exposures, **not** under the travel row
 - **Higher fever favours an invasive etiology:** IDSA notes higher temperatures are suggestive of a bacterial etiology or *E. histolytica*
 - **Recent malaria** is among IDSA's risk factors for *invasive* nontyphoidal *Salmonella* (with young/advanced age, human immunodeficiency virus (HIV) infection, cytotoxic chemotherapy, malnutrition, hemoglobinopathies, cirrhosis)
@@ -55,10 +56,10 @@ A narrative review (no graded recommendations) advises a **risk-based approach**
 
 **Fever + abdominal pain ± hepatosplenomegaly:**
 
-- **Enteric fever (typhoid/paratyphoid)** — incidence is high in parts of South and Southeast Asia, moderate in Central/South America, Africa, Central/East Asia and Oceania; travel was reported in **68%** of US *S.* Typhi and **50%** of *S.* Paratyphi cases (FoodNet 2004–2009). IDSA notes it may be hard to distinguish from other febrile conditions in returned travelers ([[idsa-2017-infectious-diarrhea]])
-- [[entamoeba-histolytica-infection|Amoebiasis]] — distinguished from morphologically identical non-pathogenic species only by species-specific immunoassay or nucleic acid amplification test (NAAT) ([[idsa-2017-infectious-diarrhea]])
+- **Enteric fever (typhoid/paratyphoid)** — typhoid fever incidence is high in parts of South and Southeast Asia, moderate in Central/South America, Africa, Central/East Asia and Oceania; travel was reported in **68%** of US *S.* Typhi and **50%** of *S.* Paratyphi cases (FoodNet 2004–2009). IDSA notes it may be hard to distinguish from other febrile conditions in returned travelers ([[idsa-2017-infectious-diarrhea]])
+- [[entamoeba-histolytica-infection|Amoebiasis]] — IDSA's stool test is an *E. histolytica* species-specific immunoassay or nucleic acid amplification test (NAAT) ([[idsa-2017-infectious-diarrhea]]). Some enzyme-linked immunoassays may not distinguish *E. histolytica* from the microscopically indistinguishable non-pathogenic *E. dispar*; polymerase chain reaction (PCR) assays are more sensitive than culture, microscopy or antigen detection ([[acg-2016-acute-diarrhea]])
 - **Enteric fever in the review:** multidrug resistance is common. In **undifferentiated nonmalarial fever, prolonged fever (>7 days)** → consider enteric fever (empirical intravenous ceftriaxone) alongside endocarditis, tuberculosis, brucellosis, visceral leishmaniasis, Q fever, abscess and noninfective causes ([[nejm-2017-fever-returning-traveler]])
-- **Review (Figure 1), abdominal pain or tenderness without diarrhea:** cosmopolitan causes (e.g., appendicitis, urinary tract infection, [[acute-cholecystitis|cholecystitis]], [[acute-pancreatitis|pancreatitis]]); enteric fever (blood culture); giardiasis (stool microscopy, antigen (Ag) detection, polymerase chain reaction (PCR)); acute cholangitis (as above); **liver abscess — pyogenic or amebic** (blood cultures, ultrasound, serologic tests) ([[nejm-2017-fever-returning-traveler]])
+- **Review (Figure 1), abdominal pain or tenderness without diarrhea:** cosmopolitan causes (e.g., appendicitis, urinary tract infection, [[acute-cholecystitis|cholecystitis]], [[acute-pancreatitis|pancreatitis]]); enteric fever (blood culture); giardiasis (stool microscopy, antigen (Ag) detection, PCR); acute cholangitis (as above); **liver abscess — pyogenic or amebic** (blood cultures, ultrasound, serologic tests) ([[nejm-2017-fever-returning-traveler]])
 
 > [!pearl] Enteric fever usually comes without diarrhea
 > Fever ± headache, lethargy, malaise and abdominal pain, **followed by hepatosplenomegaly and stupor**; the portal of entry is the GI tract but **diarrhea is an uncommon feature**. Consider it in any febrile person — with or without diarrhea — returning from an endemic area (Rec 4, strong/moderate) ([[idsa-2017-infectious-diarrhea]]).
@@ -128,10 +129,10 @@ Decision points in order. Recommendation numbers and grades *(strength, quality 
 | 2 | Febrile person **with or without diarrhea** + travel to an endemic area, food prepared by someone with recent endemic exposure, or laboratory exposure to *Salmonella* Typhi/Paratyphi | Consider **enteric fever** (Rec 4, strong/moderate) |
 | 3 | Febrile illness of unknown etiology after travel to — or contact with a traveler from — an enteric-fever-endemic area. Also: signs of septicemia, systemic manifestations of infection, immunocompromise, hemolytic anemia | **Blood cultures** (Rec 9, strong/moderate) — volume and yield in [[#Key Tests]] |
 | 4 | Diarrhea + fever, bloody or mucoid stools, severe abdominal cramping/tenderness, or signs of sepsis | **Stool testing** for *Salmonella*, *Shigella*, *Campylobacter*, *Yersinia*, *C. difficile* and [[shiga-toxin-producing-e-coli\|Shiga toxin–producing *E. coli* (STEC)]] (Rec 8, strong/moderate). ACG is permissive and keyed to severity: stool studies **may be used** in **dysentery, moderate-to-severe disease, or symptoms >7 days** ([[acg-2016-acute-diarrhea]] Rec 2, Strong/very low — full threshold on [[acute-diarrhea]]) |
-| 5 | **Uncomplicated** traveler's diarrhea | **No diagnostic testing** unless treatment is indicated (Rec 13, strong/moderate) |
+| 5 | **Uncomplicated** traveler's diarrhea | Diagnostic testing **not recommended in most cases** unless treatment is indicated (Rec 13, strong/moderate) |
 | 6 | Suspected enteric fever, or diarrhea with bacteremia | Culture-independent (panel-based multiplex molecular) testing from **stool and blood**, plus culture-dependent testing when indicated (Rec 17, strong/moderate). Bone marrow, stool, duodenal fluid and urine cultures may add yield (weak/moderate) |
 | 7 | Diarrhea lasting **≥14 days** | Evaluate for **intestinal parasites**; also consider [[inflammatory-bowel-disease\|inflammatory bowel disease (IBD)]] and [[postinfectious-ibs\|postinfectious irritable bowel syndrome (IBS)]] (Rec 13, strong/moderate). Do **not** treat persistent watery diarrhea ≥14 days empirically (Rec 36, strong/low) |
-| 8 | Antimicrobials within the preceding **8–12 weeks** | Test for ***C. difficile*** (Rec 13; ungraded clause) |
+| 8 | Traveler treated with antimicrobials within the preceding **8–12 weeks** | Test for ***C. difficile*** (Rec 13, strong/moderate) |
 | 9 | **Bloody** diarrhea + recent international travel with temperature **≥38.5°C** and/or signs of sepsis | The one travel exception to withholding empiric antibiotics in bloody diarrhea — **treat empirically** (Rec 30c, weak/low). Adults: a fluoroquinolone (eg, ciprofloxacin) **or** azithromycin, by local susceptibility and travel history (Rec 31, strong/moderate); doses on [[acute-diarrhea]] |
 | 10 | **Clinical features of sepsis** + suspected enteric fever | Blood, stool and urine cultures **first**, then **broad-spectrum** empiric antimicrobials (Rec 34, strong/low); narrow when susceptibilities return (strong/high). No isolate available → tailor to susceptibility patterns of the **setting where the infection was acquired** (weak/low). IDSA names a class, not an agent |
 | 11 | A clinically plausible organism is identified | **Modify or discontinue** antimicrobial therapy (Rec 38, strong/high) |
@@ -159,7 +160,7 @@ Decision points in order. Recommendation numbers and grades *(strength, quality 
 | Culture-independent multiplex molecular panel (stool + blood) | Perform when enteric fever or bacteremic diarrhea is suspected, with culture-dependent testing when indicated (strong, moderate) | [[idsa-2017-infectious-diarrhea]] |
 | **Widal / any serologic test** | **Should NOT be used to diagnose enteric fever (strong, moderate)** — poor performance characteristics. Serology is likewise not recommended to establish an etiology of infectious diarrhea (strong, low) | [[idsa-2017-infectious-diarrhea]] |
 | Ova and parasite exam with permanent stained smear, or NAAT | *E. histolytica*, *Blastocystis*, *Dientamoeba fragilis*, *Balantidium coli*, *Giardia*, nematodes, cestodes, trematodes | [[idsa-2017-infectious-diarrhea]] |
-| ***E. histolytica* species-specific immunoassay or NAAT** | Amoebiasis — this is the test that distinguishes *E. histolytica* from morphologically identical non-pathogenic species | [[idsa-2017-infectious-diarrhea]] |
+| ***E. histolytica* species-specific immunoassay or NAAT** | Amoebiasis (IDSA Table 5) — limits of immunoassays in [[#Differential Diagnosis]] | [[idsa-2017-infectious-diarrhea]] |
 | *Giardia* stool **enzyme immunoassay (EIA) or NAAT** | Giardiasis | [[idsa-2017-infectious-diarrhea]] |
 | Duodenal aspirate | *Giardia*, *Strongyloides*, *Cystoisospora*, microsporidia — consider in **select** people with recurring diarrhea when stool testing was non-diagnostic (weak, low) | [[idsa-2017-infectious-diarrhea]] |
 | Complete blood count (CBC) with differential | A peripheral white blood cell count and differential should **not** be performed to establish an etiology of diarrhea (strong, low), but may be useful clinically (weak, low) — differential clues in [[#Red Flags / Alarm Features]] | [[idsa-2017-infectious-diarrhea]] |
@@ -175,7 +176,7 @@ Disease-specific tests for dengue, leptospirosis and schistosomiasis are not cov
 ## Red Flags / Alarm Features
 
 - **Possible severe disease or a possible highly transmissible infection** → urgent admission and isolation as appropriate — criteria in [[#Initial risk assessment]] and [[#Viral hemorrhagic fever and isolation]] ([[nejm-2017-fever-returning-traveler]])
-- **Signs of sepsis, or stupor, in a febrile traveler** → cultures first, then broad-spectrum empiric antimicrobials (step 10). Stupor is part of IDSA's own description of the enteric fever syndrome ([[idsa-2017-infectious-diarrhea]])
+- **Signs of sepsis in a traveler with suspected enteric fever** → blood, stool and urine cultures first, then broad-spectrum empiric antimicrobials (step 10) ([[idsa-2017-infectious-diarrhea]])
 - **Temperature ≥38.5°C after recent international travel, with bloody diarrhea** → treat empirically (step 9) ([[idsa-2017-infectious-diarrhea]])
 - **Suspected STEC O157, or a Shiga-toxin-2 / unknown-toxin-genotype producer** → antimicrobial therapy should be **avoided** (Rec 35, strong/moderate) ([[idsa-2017-infectious-diarrhea]])
 - **Hemolytic uremic syndrome (HUS) after travel, or after contact with a traveler** → besides STEC, consider *Shigella dysenteriae* type 1 and, rarely, other Shiga-toxin producers (Rec 6, strong/moderate) ([[idsa-2017-infectious-diarrhea]])

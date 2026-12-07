@@ -63,7 +63,7 @@ Stool is the optimal specimen for every option below. [[idsa-2017-infectious-dia
 
 | Test | Role |
 |---|---|
-| ***E. histolytica* species-specific immunoassay, or nucleic acid amplification test (NAAT)** | The species-level test — the only listed way to establish *E. histolytica* rather than a morphologically identical non-pathogen. [[idsa-2017-infectious-diarrhea]] (Table 5) |
+| ***E. histolytica* species-specific immunoassay, or nucleic acid amplification test (NAAT)** | The species-specific stool test IDSA lists for *E. histolytica*. [[idsa-2017-infectious-diarrhea]] (Table 5) |
 | Multiplex gastrointestinal (GI) polymerase chain reaction (PCR) panel | Singleplex and multiplex PCR for enteric pathogens are **more sensitive than culture, microscopy or antigen detection**; culture-independent methods are recommended at least as an adjunct to traditional methods *(strong, low)*. [[acg-2016-acute-diarrhea]] (Rec 3) |
 | Ova-and-parasite examination, including permanent stained smear | Detects *Entamoeba* but does not speciate it — see pitfall. [[idsa-2017-infectious-diarrhea]] (Table 5) |
 | Serology | Not recommended to establish the etiology of infectious diarrhea *(strong, low)*. [[idsa-2017-infectious-diarrhea]] (Rec 21) |

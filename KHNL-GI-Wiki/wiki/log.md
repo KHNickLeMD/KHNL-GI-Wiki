@@ -6,6 +6,27 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-07] lint | Lint pass — 06:00 ($10 cap, third run)
+
+**Daily source fetch:** nothing qualified — remaining unmarked `needed-sources.md` rows are NCCN files already in `raw/` (EULA skip), supplements, figure/technique requests with no specific citable article. Downloaded nothing.
+
+**Ingest:** nothing qualified. No untracked `raw/` files; 0 source pages at `ingest: partial`. The 11 non-lecture `raw/` files named in no source page `raw:` line are the known set (7 USMSTF/co-published twins, NCCN ×3 EULA skip, IANS 2024 no text layer). Lectures gated, untouched.
+
+**Health check:** 0 unescaped alias pipes in tables; 0 `.DS_Store`.
+
+**Quality review queue:** top 10 never-reviewed pages still all rest on NCCN source pages (EULA — awaiting Nick). Took verify-only pages whose source pages are all verified.
+
+**Verification (fidelity-check → fresh subagent → main thread confirmed every finding against the raw file → changed lines re-checked by a second fresh subagent → `verified: 2026-12-07`):**
+- [[fever-returning-traveler]] (~110 claims): 1 management + 5 minor fixed. **Red flag (management):** "signs of sepsis, or stupor, in a febrile traveler → broad-spectrum empirics" widened IDSA Rec 34, which covers sepsis *with suspected enteric fever* only — now scoped to that. Rec 13 step 5 regains "not recommended in most cases"; step 8 *C. difficile* clause graded strong/moderate (it sits under Rec 13's trailing grade, not ungraded) and scoped to travelers. Amoebiasis: "species-specific immunoassay/NAAT is the test that distinguishes *E. histolytica* from non-pathogens" was credited to IDSA, which only lists the test — now IDSA Table 5 for the test plus ACG 2016's caveat (some immunoassays may not distinguish *E. dispar*; PCR more sensitive). Typhoid incidence sentence scoped to typhoid; *C. difficile* concern scoped to travelers with persistent diarrhea. `fidelity-check` 0 ABSENT/OTHER; L130 NOMATCH = ACG Rec 2 ">7 days", read off the rendered page by the verifier.
+- **Copies fixed:** [[entamoeba-histolytica-infection]] Table row dropped "the only listed way to establish *E. histolytica* rather than a morphologically identical non-pathogen" (not in IDSA; the page's own ACG callout already carries the caveat). Cards edited in place, `page_updated:` unbumped: fever-returning-traveler [f70001] Back Extra incidence → "Typhoid fever incidence"; acute-diarrhea [ad9021] Back Extra → "testing is not recommended in most cases … unless treatment is indicated".
+- [[endoscopic-bariatric-therapies]] (~95 claims, 5 raw files; all 15 SIGN lines read off rendered pages by the verifier): no management findings. Verifier's one finding (3% TWL "because LM gave 3.2%") was a **false alarm** — the ASGE–ESGE 2024 Methods set the MCID a priori from the 3.2% LM-alone meta-analysis and require "an MD of at least 3% TWL" to clear 5% TWL; line reworded to the Methods' wording. Classes I–II row now notes the guideline's internal inconsistency: Results 7.1% vs evidence table and Discussion 6.3% (95% CI 5.3–7.3). Changed lines re-checked by a second fresh subagent: supported. `fidelity-check` 0 ABSENT/OTHER/NOMATCH. No copies elsewhere ([[asge-esge-2024-primary-ebmt]] and its `index.md` row already state the Methods rationale).
+
+**Paused by budget, nothing done:** stalest-page validation, slim long pages, stub expansion, coverage-gap fill, figure capture.
+
+**Remaining for triage:** NCCN-sourced pages still top the quality queue (Nick's call). Next verify-only page: [[distal-esophageal-spasm]] — its source [[aga-2025-flip-esophageal]] needs source-page verification first; then [[eus-guided-gallbladder-drainage]].
+
+---
+
 ## [2026-12-07] lint | Quality review — release sweep, second run ($10 cap)
 
 **Queue:** skipped the top never-reviewed pages again because all of them cite NCCN source pages (gallbladder-cancer, somatostatin-analogs, IgG4-SC, GEP-NET, CRC, HDGC, LI-RADS, gastric adenocarcinoma, cholangiocarcinoma, esophageal cancer). Under the NCCN EULA they can't be verified and wait for Nick's call. Took verify-only pages whose source pages are all verified.

@@ -3,9 +3,10 @@ title: "Endoscopic Bariatric Therapies (EBTs)"
 category: concept
 tags: [obesity, endoscopic-bariatric-therapy, bariatric, weight-management, endoscopic-sleeve-gastroplasty, aspiration-therapy, duodenojejunal-bypass-sleeve]
 created: 2026-10-01
-updated: 2026-11-16
+updated: 2026-12-07
 sources: [asge-esge-2024-primary-ebmt, aga-2017-endoscopic-bariatric-therapies, aga-2021-early-complications-bariatric-surgery, aga-2021-intragastric-balloons, jirapinyo-2025-esg-delphi-standards]
 quality_reviewed: 2026-11-12
+verified: 2026-12-07
 ---
 
 # Endoscopic Bariatric Therapies (EBTs)
@@ -61,12 +62,12 @@ quality_reviewed: 2026-11-12
 **Who qualifies — [[asge-esge-2024-primary-ebmt|ASGE–ESGE 2024]] Rec 1 (conditional, very low certainty):** EBMT **plus lifestyle modification (LM) over LM alone** for BMI **≥30 kg/m²** with or without an obesity-related comorbidity, **or BMI 27.0–29.9 kg/m² with ≥1 obesity-related comorbidity**.
 - **No upper BMI limit:** EBMTs serve as primary therapy or as a bridge to bariatric surgery.
 - Device data by band: **BMI 27–29.9** → IGB, EGR, duodenal-jejunal bypass liner (DJBL); **class III** → IGB, EGR, aspiration therapy, DJBL.
-- **Target:** ≥5% total weight loss (TWL), where comorbidity endpoints start to improve. The guideline counted a device as effective only if it beat LM by **≥3% TWL**, because LM alone gave 3.2%.
+- **Target:** ≥5% total weight loss (TWL), where comorbidity endpoints start to improve. Minimal clinically important difference set a priori at **≥3% TWL** over LM, derived from the pooled LM-alone control arms (3.2% TWL), so the device arm clears 5% TWL.
 
 | BMI group | Evidence | Weight loss | Serious adverse events (SAEs) |
 |---|---|---|---|
 | 27.0–29.9 + comorbidity | 6 observational studies | **11.9% TWL** at 6–12 mo | **2.7%** |
-| 30–39.9 (classes I–II) | 14 randomized controlled trials (RCTs), n = 2787 | **7.1% TWL more than LM** at 12 mo (or at balloon removal) | Risk ratio 4.4 vs LM = **14 extra per 1000** |
+| 30–39.9 (classes I–II) | 14 randomized controlled trials (RCTs), n = 2787 | **7.1% TWL more than LM** at 12 mo (or at balloon removal); the guideline's evidence table and Discussion give 6.3% (95% CI 5.3–7.3) | Risk ratio 4.4 vs LM = **14 extra per 1000** |
 | ≥40 (class III) | 20 observational studies | **13.1% TWL** at 6–12 mo | **6.9%** |
 
 *AGA 2017 Best Practice Advice (BPA) 1–5, ungraded:*
