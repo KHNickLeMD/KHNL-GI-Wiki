@@ -3,9 +3,10 @@ title: "Acute Colonic Pseudo-Obstruction (Ogilvie's Syndrome)"
 category: disease-script
 tags: [acpo, ogilvie, colonic-dysmotility, large-bowel-obstruction, neostigmine, colonoscopy]
 created: 2026-06-22
-updated: 2026-11-19
+updated: 2026-12-07
 sources: [asge-2020-acpo-volvulus, asge-2014-constipation, esge-2020-gi-motility-part-2]
 quality_reviewed: 2026-11-13
+verified: 2026-12-07
 ---
 
 # Acute Colonic Pseudo-Obstruction (Ogilvie's Syndrome)
@@ -155,7 +156,7 @@ Short-acting anticholinesterase parasympathomimetic — the **pharmacologic agen
 ### Percutaneous Cecostomy and Colostomy
 - **PEC of the cecum (PEC-cecum)** — alternative decompression route, placed endoscopically or radiographically, reported success up to **100%**
 - Invasive, with serious adverse events: wound infection, bleeding/hematoma, perforation, granuloma, buried bumper. Comparative studies against other decompression methods are lacking
-- [[asge-2014-constipation|ASGE 2014]] likewise recommends colonoscopy to allow **creation of a percutaneous cecostomy** when clinically appropriate and feasible *(⊕⊕⊕○ moderate quality)* — in adults it may be effective in ACPO when conservative treatment fails
+- [[asge-2014-constipation|ASGE 2014]] likewise recommends colonoscopy to allow **creation of a percutaneous cecostomy** when clinically appropriate and feasible *(⊕⊕⊕○ moderate quality)* — in adults with ACPO **and neurogenic bowel**, percutaneous endoscopic cecostomy may be effective when conservative treatment fails
 - **ESGE:** recommends considering **percutaneous endoscopic colostomy/cecostomy** for Ogilvie's **refractory to pharmacologic and endoscopic treatment**, especially when **not amenable to surgery** because of increased perioperative risk — *Strong recommendation, very low quality evidence; agreement 80.0%* (R27). Avoids general anesthesia; reversible after improvement. Small series: symptom resolution 74% (33 patients); symptom improvement 81% (31 patients); deaths from fecal peritonitis reported [[esge-2020-gi-motility-part-2]]
 - ESGE rules for any percutaneous endoscopic cecostomy (antibiotic cover, three-point cecal fixation, cecum-only site): see [[chronic-idiopathic-constipation#Percutaneous Endoscopic Cecostomy]]
 

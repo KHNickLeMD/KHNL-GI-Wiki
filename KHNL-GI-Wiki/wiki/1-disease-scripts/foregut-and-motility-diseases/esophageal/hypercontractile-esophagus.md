@@ -3,7 +3,7 @@ title: "Hypercontractile Esophagus (Jackhammer Esophagus)"
 category: disease-script
 tags: [hypercontractile, jackhammer, esophageal, motility, dysphagia, chest-pain, chicago-classification]
 created: 2026-05-16
-updated: 2026-11-13
+updated: 2026-12-07
 sources: [chicago-v4-2021-esophageal-dysmotility, aga-2025-flip-esophageal, acg-2020-achalasia, aga-2024-poem-advances, padova-2025-hrm-antireflux]
 quality_reviewed: 2026-11-13
 ---
@@ -117,7 +117,7 @@ Full pre- and post-ARS manometric framework on [[hrm-antireflux-surgery]].
 
 - **Nonachalasia spastic disorders are case-by-case only.** Hypercontractile esophagus and DES on manometry require a comprehensive evaluation with **correlation of symptoms**; evidence for [[poem|per-oral endoscopic myotomy (POEM)]] in these manometric findings is limited, so it should be considered only case-by-case after less invasive approaches — medical therapy, [[botulinum-toxin|botulinum toxin]] injection, and [[esophageal-dilation|endoscopic dilation]] — have been exhausted (American Gastroenterological Association [AGA] 2024 clinical practice update, best practice advice 3; [[aga-2024-poem-advances]]).
 - **Mandatory first:** confirmatory compliance testing (impedance planimetry, TBE, pH study) to exclude GERD and document symptomatic delayed esophageal emptying, with careful consideration of false positives ([[aga-2024-poem-advances]]).
-- **Why myotomy length is raised in spastic disease:** for **type III achalasia** — not hypercontractile esophagus — the American College of Gastroenterology prefers POEM over laparoscopic Heller myotomy (success 93% vs 71%) because the myotomy can be tailored to the spastic segment ([[acg-2020-achalasia]]); AGA 2024 adds that POEM allows unlimited proximal extension, though long-term data on long myotomies are limited.
+- **Why myotomy length is raised in spastic disease:** for **type III achalasia** — not hypercontractile esophagus — the American College of Gastroenterology recommends tailored POEM *or* laparoscopic Heller myotomy (Rec 9), notes type III needs a more extensive myotomy, and cites a meta-analysis in which POEM succeeded more often than Heller (93% vs 71%) ([[acg-2020-achalasia]]); AGA 2024 says POEM should be considered the preferred treatment for type III, and that POEM allows unlimited proximal extension, though long-term data on long myotomies are limited.
 
 *The cited guidelines name medical therapy, botulinum toxin, and endoscopic dilation as the less invasive options but give no specific agents, doses, or durations for hypercontractile esophagus.*
 
