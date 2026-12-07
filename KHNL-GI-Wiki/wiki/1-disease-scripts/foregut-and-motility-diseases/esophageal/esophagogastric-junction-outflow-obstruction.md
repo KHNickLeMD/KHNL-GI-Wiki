@@ -3,9 +3,10 @@ title: "Esophagogastric Junction Outflow Obstruction (EGJOO)"
 category: disease-script
 tags: [egjoo, esophageal-motility, dysphagia, hrm, chicago-classification, foregut]
 created: 2026-07-29
-updated: 2026-11-13
+updated: 2026-12-07
 sources: [aga-2024-poem-advances, chicago-v4-2021-esophageal-dysmotility, aga-2025-flip-esophageal, padova-2025-hrm-antireflux, bredenoord-2021-egjoo-technical-review]
 quality_reviewed: 2026-11-13
+verified: 2026-12-07
 ---
 A **manometric finding, not a diagnosis** — impaired esophagogastric junction (EGJ) relaxation with preserved (or only partially disordered) peristalsis, distinguishing it from [[achalasia]]. In isolation it should **not** justify any permanent intervention; it has many mimics and requires correlation with symptoms and confirmatory testing.
 
@@ -117,7 +118,7 @@ Nearly 10% of patients undergoing HRM show an EGJOO pattern and **more than one-
 > Myotomy and pneumatic dilation **alter the IRP**, so after either one it becomes much harder to prove that achalasia has developed. Save irreversible treatment for cases that have actually progressed ([[bredenoord-2021-egjoo-technical-review]]).
 
 - **First, exhaust less invasive options** — many cases are self-limited, artifactual, or explained by a mimic.
-- **Medical therapy, [[botulinum-toxin|botulinum toxin]] injection, endoscopic dilation** — try before any myotomy (AGA 2024 BPA 3).
+- **Medical therapy, [[botulinum-toxin|botulinum toxin]] injection, endoscopic dilation** — exhaust these less invasive approaches before considering POEM (AGA 2024 BPA 3).
 - **When severe symptoms and patient preference force an intervention, botulinum toxin is the preferred first move** — safe, reversible, and it buys **6–12 months** before HRM and radiography are repeated and the case re-analysed. Relief from a single injection lasted **1 year in 55%** and **1.5 years in 50%**, more durable than in achalasia when repeat injections were given on demand.
 - **[[pneumatic-dilation|Pneumatic dilation]] only with objective obstruction** — stasis on TBE, impaired LES distensibility on FLIP, or progression of the manometric abnormalities. Reported symptomatic response ~**67%** in selected retrospective series (against the 40% sham rate).
 
