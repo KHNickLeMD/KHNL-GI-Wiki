@@ -3,12 +3,13 @@ title: "Alpha-Gal Syndrome"
 category: disease-script
 tags: [alpha-gal-syndrome, food-allergy, mammalian-meat-allergy, ige, tick-bite, abdominal-pain, diarrhea, anaphylaxis]
 created: 2026-07-20
-updated: 2026-11-13
+updated: 2026-12-08
 sources: [aga-2023-alpha-gal-syndrome]
 quality_reviewed: 2026-11-13
+verified: 2026-12-08
 ---
 
-Immunoglobulin E (IgE)-mediated allergy to **galactose-alpha-1,3-galactose (alpha-gal)**, an oligosaccharide on the cells of all nonprimate mammals. Reactions occur **1 to several hours after** ingesting mammalian meat or mammalian-derived products. Sensitization follows a **tick bite** (US: Lone Star tick, *Amblyomma americanum*, whose principal host is deer) or parasitic infection. An increasingly recognized **gastrointestinal (GI) phenotype** presents with abdominal pain, diarrhea, [[nausea-and-vomiting|nausea and vomiting]] **without** predominant skin, respiratory, or circulatory symptoms — and is frequently mislabeled as [[irritable-bowel-syndrome]].
+Immunoglobulin E (IgE)-mediated allergy to **galactose-alpha-1,3-galactose (alpha-gal)**, an oligosaccharide on the cells of all nonprimate mammals. Reactions occur **1 to several hours after** ingesting mammalian meat or mammalian-derived products. Sensitization follows a **tick bite** (US: Lone Star tick, *Amblyomma americanum*, whose principal host is deer) or parasitic infection. An increasingly recognized **gastrointestinal (GI) phenotype** presents with abdominal pain, diarrhea, [[nausea-and-vomiting|nausea and vomiting]] **without** predominant skin, respiratory, or circulatory symptoms — and may otherwise be diagnosed as [[irritable-bowel-syndrome]].
 
 **Why the reaction is delayed:** ingested alpha-gal binds fat in a glycolipid → absorbed and incorporated into chylomicrons → enters the circulation in ~2 h → binds IgE on the mast cells that richly populate the GI tract → degranulation releases histamine and other mediators acting on sensory nerves (pain), smooth muscle (contraction), and mucous glands (secretion).
 
@@ -50,7 +51,7 @@ flowchart TD
 
 ### Establishing the Diagnosis
 
-**Clinical diagnosis with supporting labs.** Requires all three:
+**Clinical diagnosis with supporting labs.** May be made when all three are present:
 
 1. **Consistent symptoms** — unexplained GI symptoms (abdominal pain, diarrhea, nausea, vomiting), typically hours after eating mammalian meat/products.
 2. **Increased serum alpha-gal IgE titer.** The update gives no numeric cutoff — "increased" plus symptom response is the standard.
@@ -69,7 +70,7 @@ flowchart TD
 
 | Phenotype | Features | Timing after mammalian meat | Implication |
 |---|---|---|---|
-| Asymptomatic sensitization | alpha-gal IgE positive, tolerates mammalian meat; the majority of sensitized people | — | Not a diagnosis. Continued mammalian-meat intake associated with coronary artery disease (CAD): noncalcified plaque and obstructive CAD |
+| Asymptomatic sensitization | alpha-gal IgE positive, tolerates mammalian meat; the majority of sensitized people | — | Not a diagnosis. Consequences of continued mammalian-meat intake are unclear; sensitization has been associated with coronary artery disease (CAD) burden — noncalcified plaque and obstructive CAD |
 | GI only | Abdominal pain, diarrhea, nausea, vomiting without predominant skin, respiratory, or circulatory symptoms | 1 to several hours | Focus of this update; avoidance-diet trial |
 | Delayed urticaria / anaphylaxis | Hives, many with a fall in blood pressure; abdominal pain often also present | Hives 3–5 h | Allergist referral, epinephrine-autoinjector counseling |
 
@@ -81,8 +82,7 @@ flowchart TD
 
 *Workup of unexplained diarrhea: see [[chronic-diarrhea]].*
 
-- [[irritable-bowel-syndrome]] and other functional GI illness — the most common misdiagnosis; recognizing alpha-gal as an IgE-mediated cause of GI illness is a departure from functional-GI paradigms.
-- Other food allergies and intolerances.
+- [[irritable-bowel-syndrome]] and other functional GI illness — patients may otherwise be diagnosed with these; recognizing alpha-gal as an IgE-mediated cause of GI illness is a departure from functional-GI paradigms.
 - Organic disease suggested by red flags — anemia, GI bleeding, or weight loss (see [[#Diagnostics]]).
 
 ## Diagnostics
@@ -122,7 +122,7 @@ flowchart TD
 
 - **Avoid further tick bites** — additional bites drive alpha-gal IgE titers higher and worsen the allergy: perform tick checks and shower soon after wooded areas, pull tight mesh socks over pant cuffs, treat clothes/boots with **permethrin**.
 - **Alpha-gal–containing medical products** (can react in sensitized patients):
-  - **Cetuximab** — the original signal: severe infusion reactions in 1 of every 5 patients treated in North Carolina and Tennessee for metastatic [[colorectal-cancer]] (2007), none with a known prior mammalian-product allergy.
+  - **Cetuximab** — the original signal: severe infusion reactions in 1 of every 5 patients in North Carolina and Tennessee (2007), although pre-approval trials for metastatic [[colorectal-cancer]] reported few reactions; none with a known prior mammalian-product allergy.
   - Porcine **[[exocrine-pancreatic-insufficiency|pancreatic enzymes]]**.
   - Bioprosthetic (bovine/porcine) **cardiac valves, patches, veins** — strong in-vitro IgE affinity, ≥2 reports of anaphylaxis after valve placement; early device failure not demonstrated.
   - Alpha-gal–free medical devices and alpha-gal–free pork (Revivicor) exist; the pork is approved for human consumption but not yet widely available.
