@@ -6,6 +6,7 @@ created: 2026-05-16
 updated: 2026-11-13
 sources: [acg-2024-hp-treatment, aga-2024-pcab]
 quality_reviewed: 2026-11-13
+verified: 2026-12-08
 ---
 
 Potassium-competitive acid blocker ([[potassium-competitive-acid-blockers|P-CAB]]) — the only agent of the class available in the US. Blocks the gastric H⁺/K⁺-ATPase competitively at the potassium-binding site. Antisecretory effect is **more rapid, more robust and more prolonged than standard-dose [[proton-pump-inhibitors|proton pump inhibitors (PPIs)]]**, holding intragastric pH above 6 for longer; taken fed or fasted, and not dependent on CYP2C19 metabolism ([[acg-2024-hp-treatment]]). For class-level indications and the American Gastroenterological Association (AGA) 2024 Best Practice Advice (BPA) on when to use a P-CAB, see [[potassium-competitive-acid-blockers]].
@@ -40,7 +41,7 @@ All first-line regimens run **14 days** ([[acg-2024-hp-treatment]] Table 5).
 > Dual therapy is amoxicillin **t.i.d.**; triple therapy is amoxicillin **b.i.d.** Vonoprazan is 20 mg b.i.d. in both, and both run 14 days ([[acg-2024-hp-treatment]]).
 
 - **Where vonoprazan sits:** only optimized [[bismuth-quadruple-therapy|bismuth quadruple therapy (BQT)]] carries a *strong* first-line recommendation (Rec 1, moderate quality) and is the preferred empiric regimen when susceptibility is unknown. P-CAB dual (and rifabutin triple) are suitable empiric alternatives **in patients without penicillin allergy** — of all first-line options only BQT is suitable in true penicillin allergy.
-- **Dual therapy avoids clarithromycin entirely**, so it needs no pretreatment susceptibility testing — the only vonoprazan regimen usable without susceptibility data. In the US/European registration trial it was noninferior to lansoprazole-clarithromycin triple in clarithromycin-sensitive strains (modified intention-to-treat 79% vs 79%) and superior in **clarithromycin-resistant** strains (**70% vs 32%**); overall 77% vs 69%.
+- **Dual therapy avoids clarithromycin entirely**, so it needs no pretreatment susceptibility testing. In the US/European registration trial it was noninferior to lansoprazole-clarithromycin triple in clarithromycin-sensitive strains (modified intention-to-treat 79% vs 79%) and superior in **clarithromycin-resistant** strains (**70% vs 32%**); overall 77% vs 69%.
 - **Triple therapy is not truly empiric.** Although FDA-approved for first-line use independent of resistance testing, ACG states clarithromycin-containing regimens should be reserved for **demonstrated clarithromycin-sensitive strains**; where susceptibility is unknown, ACG positions it only for patients with **no history of macrolide exposure and no penicillin allergy, when no other obvious first-line option is available**.
 - **Societies diverge on how strongly to prefer vonoprazan here** — [[aga-2024-pcab|AGA 2024]] BPA 7 says use a P-CAB *in place of* a PPI in eradication regimens for most patients, while ACG keeps both vonoprazan regimens conditional; the contradiction is worked through on [[potassium-competitive-acid-blockers#Helicobacter pylori|the class page]].
 
@@ -70,7 +71,7 @@ Salvage regimens also run 14 days; there are **no FDA-approved regimens for pers
 
 *Class-level cost, prior-authorization, and long-term-safety caveats are on [[potassium-competitive-acid-blockers#Value / Safety Caveats|the class page]].* Agent-specific:
 
-- Generally well tolerated in randomized controlled trials (RCTs); **diarrhea (4%) and dysgeusia (4%)** were the most common adverse events in the vonoprazan-clarithromycin triple trial, with low discontinuation rates ([[acg-2024-hp-treatment]]).
+- Generally well tolerated in randomized controlled trials (RCTs); **diarrhea (4%) and dysgeusia (4%)** were the most common adverse events in the vonoprazan-clarithromycin triple trial, at rates comparable with PPI-clarithromycin triple; the dual regimen had low discontinuation rates for adverse effects ([[acg-2024-hp-treatment]]).
 - Same enteric-infection risk as PPIs, including [[clostridioides-difficile|*C. difficile*]]; absorption-related drug interactions similar to PPIs, but **no effect on CYP450-metabolized drugs** ([[acg-2024-hp-treatment]] Supplementary Table 1).
 
 ---

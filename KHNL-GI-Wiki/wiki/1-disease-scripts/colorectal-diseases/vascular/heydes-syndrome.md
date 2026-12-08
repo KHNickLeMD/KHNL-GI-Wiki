@@ -6,6 +6,7 @@ created: 2026-05-19
 updated: 2026-11-12
 sources: [acg-2015-small-bowel-bleeding, asge-2014-lgib]
 quality_reviewed: 2026-11-12
+verified: 2026-12-08
 ---
 
 ## Contents

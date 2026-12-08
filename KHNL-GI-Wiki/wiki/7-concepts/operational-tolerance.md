@@ -6,6 +6,7 @@ created: 2026-05-19
 updated: 2026-11-15
 sources: [aasld-2012-liver-transplant-long-term, aasld-ast-2025-liver-transplant-graft-complications]
 quality_reviewed: 2026-11-15
+verified: 2026-12-08
 ---
 
 ## Contents

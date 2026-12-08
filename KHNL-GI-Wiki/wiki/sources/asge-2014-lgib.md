@@ -3,7 +3,8 @@ title: "ASGE 2014: Role of Endoscopy in the Patient with Lower GI Bleeding"
 category: source
 tags: [lower-gi-bleeding, lgib, hematochezia, occult-gi-bleeding, colonoscopy, diverticular-bleeding, angioectasia, asge]
 created: 2026-06-22
-updated: 2026-10-13
+updated: 2026-12-08
+verified: 2026-12-08
 sources: []
 raw: "GI Guidelines/ASGE/ASGE 2014 Endoscopy in Lower GI Bleeding.pdf"
 ---
@@ -11,7 +12,7 @@ raw: "GI Guidelines/ASGE/ASGE 2014 Endoscopy in Lower GI Bleeding.pdf"
 ## Bibliographic Info
 
 - **Article:** [ASGE Standards of Practice Committee. The role of endoscopy in the patient with lower GI bleeding. *Gastrointest Endosc* 2014;79:875-85.](https://doi.org/10.1016/j.gie.2013.10.039)
-- **Authors:** ASGE Standards of Practice Committee
+- **Authors:** ASGE Standards of Practice Committee — Shabana F. Pasha, Amandeep Shergill, Ruben D. Acosta, et al.; Brooks D. Cash, Committee Chair
 - **Year:** 2014
 - **Journal/Publisher:** Gastrointestinal Endoscopy (ASGE)
 - **DOI:** [10.1016/j.gie.2013.10.039](https://doi.org/10.1016/j.gie.2013.10.039)
@@ -48,7 +49,7 @@ It corroborates the newer [[acg-2023-lgib|American College of Gastroenterology (
 | Infectious colitis | listed etiology |
 | [[nsaid-enteropathy\|NSAID colopathy]] | ulcerations + diaphragm-like strictures, terminal ileum and right colon; may be misdiagnosed as inflammatory bowel disease |
 | [[radiation-proctopathy\|Radiation proctopathy]] | 4%–13% |
-| Stercoral ulcer | rectal ulcers in 8% of severe hematochezia; 32% of LGIB arising after intensive care unit admission |
+| Stercoral ulcer | Listed in Table 2; the text gives figures for rectal ulcers generally: 8% of severe hematochezia, 32% of LGIB arising after intensive care unit admission |
 | Rectal varices | listed etiology |
 | Dieulafoy lesion | listed etiology |
 
@@ -77,7 +78,7 @@ It corroborates the newer [[acg-2023-lgib|American College of Gastroenterology (
 
 - Colonoscopy is first-line for occult GI bleeding and chronic scant hematochezia in higher-risk patients.
 - EGD complements colonoscopy when the colon is non-diagnostic, especially with upper GI symptoms, IDA, or NSAID use. Overall EGD yield in this setting **13%–41%** (mostly peptic ulcer and esophagitis).
-- **Occult bleeding:** colonoscopy to look for colorectal neoplasia. Computed tomography (CT) colonography is an alternative when colonoscopy carries high adverse-event risk, or for proximal lesions after an incomplete colonoscopy. Persistent anemia after negative EGD + colonoscopy → small-bowel evaluation ([[capsule-endoscopy]], [[device-assisted-enteroscopy|deep enteroscopy]] are covered in a separate ASGE document).
+- **Occult bleeding:** colonoscopy to look for colorectal neoplasia. Computed tomography (CT) colonography is an alternative when colonoscopy carries high adverse-event risk, or for proximal lesions after an incomplete colonoscopy. Persistent anemia after negative EGD + colonoscopy → small-bowel evaluation (obscure GI bleeding is discussed in a separate ASGE guideline).
 - **Melena:** EGD first (most are UGIB); colonoscopy if EGD negative. Melena carries an increased likelihood of colorectal cancer vs average-risk screening (odds ratio 2.87). Melena persisting after negative bidirectional endoscopy → small-bowel endoscopy.
 - **Chronic intermittent scant hematochezia:** usually an anorectal or distal colon source. Digital rectal examination (DRE) + flexible sigmoidoscopy ± anoscopy may be sufficient **in healthy patients aged <40 y**; flexible sigmoidoscopy yield is **9%–58%**. Pursue colonoscopy if no definitive source on flexible sigmoidoscopy, age >50 y, IDA, colorectal neoplasia risk factors, or alarm symptoms of weight loss or bowel habit change.
 - **Severe hematochezia + hemodynamic instability:** emergent EGD first to find/treat a high-risk upper lesion; colonoscopy after the upper source is excluded. In the **hemodynamically stable** patient with severe hematochezia, colonoscopy comes first and EGD follows if colonoscopy is negative.
@@ -108,7 +109,7 @@ flowchart TD
 ### Timing and bowel preparation
 
 - Urgent colonoscopy in severe hematochezia: different studies support **8 to 24 hours** of admission; Recommendation 8 suggests **within 24 hours**.
-- Earlier colonoscopy raises diagnostic yield and the chance of a therapeutic intervention. Endoscopic therapy was delivered in **29%** of colonoscopies done within 12 h, **13%** at 12–24 h, **4%** at 24–48 h, and **0%** after 48 h. Early colonoscopy also shortened hospital stay and reduced cost.
+- Earlier colonoscopy raises diagnostic yield and the chance of a therapeutic intervention. Endoscopic therapy was successful in **29%** of colonoscopies done within 12 h, **13%** at 12–24 h, **4%** at 24–48 h, and **0%** after 48 h. Early colonoscopy also shortened hospital stay and reduced cost.
 - **Preparation:** polyethylene glycol (PEG)-based solution orally, or by nasogastric tube in patients at aspiration risk or unable to drink, at ~**1 L every 30–45 minutes until the effluent is free of fecal material**; colonoscopy **within 1–2 hours** of finishing the prep. Re-accumulated blood after preparation can help localize the source.
 
 ### Endoscopic treatment — technique and device settings
@@ -160,7 +161,7 @@ flowchart TD
 
 ## Contradictions / Open Questions
 
-- **Timing of colonoscopy — superseded.** This document *suggests* colonoscopy within 24 hours of admission for severe hematochezia, and its own data show endoscopic therapy applied in 29% of colonoscopies done within 12 h vs 0% after 48 h. The newer ACG 2023 guideline recommends **against** urgent colonoscopy within 24 hours for most hospitalized patients, citing randomized trials showing no benefit and one showing harm versus elective (24–96 h) colonoscopy. **Follow ACG 2023 on timing.** This document itself notes 2 studies that found no improvement in rebleeding or surgery after urgent colonoscopy.
+- **Timing of colonoscopy — superseded.** This document *suggests* colonoscopy within 24 hours of admission for severe hematochezia, and its own data show endoscopic therapy successful in 29% of colonoscopies done within 12 h vs 0% after 48 h. The newer ACG 2023 guideline recommends **against** urgent colonoscopy within 24 hours for most hospitalized patients, citing randomized trials showing no benefit and one showing harm versus elective (24–96 h) colonoscopy. **Follow ACG 2023 on timing.** This document itself notes 2 studies that found no improvement in rebleeding or surgery after urgent colonoscopy.
 - **The Strate strata overlap.** Exactly three risk factors falls into both the high-risk (≥3 factors, 80%) and moderate-risk (1–3 factors, 45%) band as the document states them; it does not say which applies.
 - **Age cut-point for scant hematochezia is given twice, differently.** The text and algorithm allow digital rectal examination + flexible sigmoidoscopy for healthy patients aged **<40 y**, while colonoscopy is recommended from **>50 y**. Patients aged 40–50 y without alarm features are not addressed.
 - **LGIB has two active definitions** — distal to the ligament of Treitz (historical) vs distal to the ileocecal valve (proposed after deep enteroscopy). The document presents both and does not choose, which changes whether small-bowel sources count as LGIB.

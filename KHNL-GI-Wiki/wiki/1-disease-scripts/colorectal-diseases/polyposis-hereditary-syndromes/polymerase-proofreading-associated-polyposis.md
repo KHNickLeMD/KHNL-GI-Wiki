@@ -6,6 +6,7 @@ created: 2026-11-06
 updated: 2026-11-15
 sources: [acg-2026-adenomatous-polyposis, acg-2015-hereditary-gi-cancer]
 quality_reviewed: 2026-11-15
+verified: 2026-12-08
 ---
 
 *Polymerase proofreading-associated polyposis (PPAP) is one of the rare adenomatous polyposis syndromes outside familial adenomatous polyposis (FAP) and MUTYH-associated polyposis (MAP). Colonoscopy technique, polyp-resection thresholds and Spigelman staging are shared with FAP; this page carries what is specific to PPAP.*
@@ -45,8 +46,8 @@ quality_reviewed: 2026-11-15
 | **Duodenal adenomas** | **15.2%**, median age 51 yr | **7.4%**, median age 55 yr |
 | **Duodenal cancer** | **9.5%** | Not reported |
 
-> [!pitfall] The reported duodenal rates understate the risk
-> Duodenal adenomas were found in **more than 50%** of patients who actually underwent upper gastrointestinal (GI) endoscopy — the 15.2% / 7.4% figures reflect how few were scoped ([[acg-2026-adenomatous-polyposis]]).
+> [!pitfall] Scoped patients had far more duodenal adenomas
+> The 15.2% / 7.4% figures are across all cases; duodenal adenomas were reported in **more than 50%** of patients who underwent upper gastrointestinal (GI) endoscopy ([[acg-2026-adenomatous-polyposis]]).
 
 **Extraintestinal cancers** — from further studies cited in [[acg-2026-adenomatous-polyposis]]:
 
@@ -61,9 +62,9 @@ quality_reviewed: 2026-11-15
 
 *Workup: see [[colorectal-polyposis]].*
 
-- **[[familial-adenomatous-polyposis|FAP]] and attenuated FAP (AFAP)** — *APC*; the commonest explanation for an oligo-adenomatous phenotype
+- **[[familial-adenomatous-polyposis|FAP]] and attenuated FAP (AFAP)** — *APC*; with *MUTYH*, accounts for most findings on multigene panel testing
 - **[[mutyh-associated-polyposis|MAP]]** — biallelic *MUTYH*, autosomal recessive
-- **[[lynch-syndrome]]** — the endometrial-plus-colorectal pattern overlaps; distinguished by the mismatch repair genes on panel testing and by tumour mismatch-repair immunohistochemistry
+- **[[lynch-syndrome]]** — the endometrial-plus-colorectal pattern overlaps; distinguished by the mismatch repair genes on panel testing
 - **[[colonic-polyposis-of-unknown-etiology]]** — the label for ≥10 cumulative adenomas when the whole panel, including *POLE* and *POLD1*, is negative
 - Other rare adenomatous syndromes — ***NTHL1*** tumor syndrome, ***AXIN2***-, ***MLH3***- and ***MSH3***-associated polyposis, ***MBD4***-associated neoplasia syndrome
 
@@ -90,7 +91,7 @@ Surveillance proposed by [[acg-2026-adenomatous-polyposis]] (Figure 6) for *POLE
 ## Therapeutics
 
 - Colorectal polyps are managed by the guideline's general adenomatous-polyposis statements: **endoscopically resect polyps ≥10 mm** that have no features of submucosal invasion, and **excise polyps ≥4 mm where feasible** (KC 10)
-- Polyp burden not amenable to endoscopic management, with or without chemoprevention → consider **secondary surgery** (KC 14)
+- After colorectal surgery, polyp burden not amenable to endoscopic management, with or without chemoprevention → consider **secondary surgery** (KC 14)
 - Duodenal disease is staged and managed by **Spigelman stage**, as in FAP
 - [[acg-2015-hereditary-gi-cancer]] made **no treatment or surveillance recommendations** for PPAP — the frequency of polyps and cancer and the extracolonic phenotype had yet to be determined — while noting that close endoscopic surveillance and colectomy seemed reasonable options. ACG 2026 supplies the surveillance scheme above and states that larger cohorts are needed before management recommendations for these disorders evolve
 
