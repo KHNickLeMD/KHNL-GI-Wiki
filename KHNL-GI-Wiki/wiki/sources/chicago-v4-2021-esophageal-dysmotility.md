@@ -140,13 +140,13 @@ raw: "GI Guidelines/Other/Chicago Classification 2021 v4.0 Esophageal Motility D
 | **Absent contractility** | Conclusive = normal median IRP supine **and** upright + 100% failed peristalsis (DCI <100) — criteria unchanged from v3.0 | Accepted Clinical Observation |
 | **DES** | Clinically relevant = clinically relevant symptoms + conclusive manometric DES | Low, Conditional |
 | | Conclusive manometric DES = **≥20% premature contractions** (DL <4.5 s, DCI ≥450) | Low, Strong |
-| | Clinically relevant symptoms: dysphagia and non-cardiac chest pain | Accepted Clinical Observation |
+| | Clinically relevant symptoms include dysphagia and non-cardiac chest pain (either suffices — Conclusions: "dysphagia and/or non-cardiac chest pain") | Accepted Clinical Observation |
 | | **≥20%** contractions with DL <4.5 s but **DCI <450** → inconclusive for DES | Low, Conditional |
 | | If the CDP is hard to identify, use alternative methods | Strong (no GRADE level) |
 | **Hypercontractile esophagus** | Excess peristaltic vigor (may include excessive LES after-contraction), not associated with mechanical obstruction | Very Low, Conditional |
 | | Clinically relevant = clinically relevant symptoms + conclusive manometric diagnosis | Very Low, Strong |
 | | Conclusive manometric = **≥20% hypercontractile supine swallows** | Very Low, Conditional |
-| | Clinically relevant symptoms: dysphagia and non-cardiac chest pain | Very Low, Strong |
+| | Clinically relevant symptoms include dysphagia and non-cardiac chest pain (either suffices — Conclusions: "dysphagia and/or non-cardiac chest pain") | Very Low, Strong |
 | | Diagnose only when achalasia and DES criteria are not met and mechanical obstruction is carefully excluded | Very Low, Strong |
 | **IEM** | Conclusive = **>70% ineffective swallows or ≥50% failed peristalsis** (ineffective = weak DCI ≥100 to <450, failed DCI <100, or fragmented) | Very Low, Strong |
 | | **50–70%** ineffective swallows → inconclusive; supportive testing strengthens confidence | Very Low, Conditional |

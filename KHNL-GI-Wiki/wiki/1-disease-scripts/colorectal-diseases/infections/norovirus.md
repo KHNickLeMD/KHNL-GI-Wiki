@@ -3,12 +3,13 @@ title: "Norovirus Gastroenteritis"
 category: disease-script
 tags: [norovirus, viral-gastroenteritis, diarrhea, infectious-diarrhea, outbreak]
 created: 2026-05-19
-updated: 2026-11-13
+updated: 2026-12-08
 sources: [acg-2016-acute-diarrhea, idsa-2017-infectious-diarrhea]
 quality_reviewed: 2026-11-13
+verified: 2026-12-08
 ---
 
-Most common cause of diarrheal-disease outbreaks in the United States, and the agent accounting for most deaths and healthcare visits associated with acute gastroenteritis outbreaks (2009–2013). [[idsa-2017-infectious-diarrhea]] Very low infectious inoculum plus environmental stability → explosive foodborne and person-to-person spread; classic agent of cruise-ship, institutional, and endemic outbreaks. [[acg-2016-acute-diarrhea]]
+Most common cause of diarrheal-disease outbreaks in the United States, and the agent accounting for most deaths and healthcare visits associated with acute gastroenteritis outbreaks (2009–2013). [[idsa-2017-infectious-diarrhea]] Very low infectious inoculum plus environmental stability → explosive foodborne and person-to-person spread; cruise-ship outbreaks are the guideline's example. [[acg-2016-acute-diarrhea]]
 
 ## Contents
 - [[#Assessment]]
@@ -30,9 +31,9 @@ Most common cause of diarrheal-disease outbreaks in the United States, and the a
 
 ### Establishing the Diagnosis
 
-- Abrupt onset of **[[nausea-and-vomiting|vomiting]]** (often prominent) + watery, **non-bloody** diarrhea and cramps, lasting **2–3 days or less** and self-limited; low-grade fever is present during the **first 24 h in 40%** of infections. [[idsa-2017-infectious-diarrhea]]
-- Usually a **clinical and epidemiologic diagnosis in an outbreak** — recognized norovirus infection has largely been limited to outbreak investigations, and endemic rates remain under study. [[idsa-2017-infectious-diarrhea]]
-- Norovirus was implicated in **84% of the 2,430 reported person-to-person acute gastroenteritis outbreaks** with a suspected or confirmed etiology (United States, 2009–2013); where a setting was reported, **70%** of these person-to-person outbreaks occurred in long-term care facilities. [[idsa-2017-infectious-diarrhea]]
+- **[[nausea-and-vomiting|Vomiting]]** + **non-bloody** diarrhea, lasting **2–3 days or less** and self-limited; low-grade fever is present during the **first 24 h in 40%** of infections. [[idsa-2017-infectious-diarrhea]]
+- Diagnosis of norovirus infection has **largely been limited to outbreaks**; endemic rates remain under study. [[idsa-2017-infectious-diarrhea]]
+- Of United States acute gastroenteritis outbreaks spread person-to-person, by environmental contamination, or by unknown mode (2009–2013): norovirus was implicated in **84% of the 2,430** with a suspected or confirmed etiology; of all such outbreaks with a reported setting, **70%** occurred in long-term care facilities. [[idsa-2017-infectious-diarrhea]]
 - **Very low infectious inoculum** — noroviruses and *Shigella* are the most contagious enteric pathogens, from low inoculum requirements plus stability in the environment. [[acg-2016-acute-diarrhea]]
 
 **Exposure clues that raise suspicion** [[idsa-2017-infectious-diarrhea]]
@@ -47,7 +48,7 @@ Most common cause of diarrheal-disease outbreaks in the United States, and the a
 ### Severity Assessment
 
 - Illness severity is graded **functionally** (mild = no change in activities · moderate = forced change in activities · severe = total disability) — the grade is what decides whether stool testing is indicated and whether antimotility therapy is offered; criteria table on [[acute-diarrhea#Severity Classification (ACG 2016)|the American College of Gastroenterology (ACG) 2016 severity classification]]. [[acg-2016-acute-diarrhea]]
-- What makes the illness dangerous is **dehydration**, not the organism — assess dehydration grade, oral intake, and host (infant, elderly, immunocompromised). [[idsa-2017-infectious-diarrhea]]
+- Evaluate every patient for **dehydration** — it increases the risk of life-threatening illness and death, especially in the young and older adults *(strong, high)*. [[idsa-2017-infectious-diarrhea]]
 - **Immunocompromised host:** chronic and severe norovirus infection is reported with immunosuppression after organ transplantation. [[idsa-2017-infectious-diarrhea]]
 - **Hospital-acquired infection:** patients who acquire norovirus while hospitalized — especially those with immunocompromising conditions and those of advanced age — may be more likely to die. [[idsa-2017-infectious-diarrhea]]
 - **Residents >90 y of long-term care facilities:** 20%–30% increased risk of death and of hospitalization during norovirus outbreaks. [[idsa-2017-infectious-diarrhea]]
@@ -58,7 +59,7 @@ Most common cause of diarrheal-disease outbreaks in the United States, and the a
 
 *Workup: see [[acute-diarrhea]].*
 
-- Other viral gastroenteritis — [[rotavirus]], adenovirus (prominent vomiting favors viral over bacterial).
+- Other viral gastroenteritis — [[rotavirus]], adenovirus.
 - Inflammatory bacterial enteritides — [[campylobacter-infection]], [[salmonella-infection]], [[shigellosis]] (bloody/febrile favors these).
 - [[clostridioides-difficile|*C. difficile*]] colitis (antibiotic/healthcare exposure).
 - Preformed-toxin food poisoning — *S. aureus* enterotoxin or *Bacillus cereus* short-incubation emetic syndrome gives nausea and vomiting lasting **≤24 h**; *Clostridium perfringens* or *B. cereus* long-incubation emetic syndrome gives diarrhea and cramping lasting **1–2 days**. [[idsa-2017-infectious-diarrhea]]
@@ -90,12 +91,12 @@ Most common cause of diarrheal-disease outbreaks in the United States, and the a
 
 ### Antibiotics — no role
 
-- Antibiotics for community-acquired diarrhea **should be discouraged** — most is viral (norovirus, [[rotavirus|rotavirus]], adenovirus) and is **not shortened** by antibiotics *(Rec 10, strong/very low)*. This includes [[rifaximin|rifaximin]], whose role in the guideline is confined to noninvasive bacterial traveler's diarrhea. [[acg-2016-acute-diarrhea]]
+- Antibiotics for community-acquired diarrhea **should be discouraged** — most is viral (norovirus, [[rotavirus|rotavirus]], adenovirus) and is **not shortened** by antibiotics *(Rec 10, strong/very low)*. This includes [[rifaximin|rifaximin]], which ACG 2016 addresses only for traveler's diarrhea (treatment and chemoprophylaxis). [[acg-2016-acute-diarrhea]]
 - Empiric antimicrobial therapy is **not recommended** for acute watery diarrhea without recent international travel *(Rec 36, strong/low)* — exception: the immunocompromised or an ill-appearing young infant. Avoid empiric treatment once watery diarrhea has persisted **≥14 days**. [[idsa-2017-infectious-diarrhea]]
 
 ### Supportive care — the treatment
 
-- **Rehydration by dehydration grade:** reduced-osmolarity oral rehydration solution (ORS) for mild–moderate; nasogastric ORS if moderate dehydration with intolerance of oral intake; isotonic intravenous (IV) crystalloid (lactated Ringer's, normal saline) for severe dehydration, shock, altered mental status, or ORS failure *(Recs 39–43)*. Age- and weight-banded volumes are on [[acute-diarrhea]]. [[idsa-2017-infectious-diarrhea]]
+- **Rehydration by dehydration grade:** reduced-osmolarity oral rehydration solution (ORS) for mild–moderate; nasogastric ORS if moderate dehydration with intolerance of oral intake; isotonic intravenous (IV) crystalloid (lactated Ringer's, normal saline) for severe dehydration, shock, or altered mental status and failure of ORS therapy, or ileus *(Recs 39–43)*. Age- and weight-banded volumes are on [[acute-diarrhea]]. [[idsa-2017-infectious-diarrhea]]
 - **Ancillary agents only once the patient is adequately hydrated** — never a substitute for fluid and electrolyte therapy *(Rec 46, weak/low)*. [[idsa-2017-infectious-diarrhea]]
 - **Antimotility ([[loperamide]]):** may be given to immunocompetent **adults** with acute watery diarrhea *(Rec 47, weak/moderate)*; **never <18 y** *(strong/moderate)*; avoid at any age with fever, inflammatory diarrhea, or where [[toxic-megacolon|toxic megacolon]] may result *(strong/low)*. [[idsa-2017-infectious-diarrhea]] For mild illness, hydration alone ± loperamide to control stooling. [[acg-2016-acute-diarrhea]]
 

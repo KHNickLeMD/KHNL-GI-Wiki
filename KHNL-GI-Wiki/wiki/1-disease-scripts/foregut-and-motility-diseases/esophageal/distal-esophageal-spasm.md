@@ -37,7 +37,7 @@ Grades below are as CCv4.0 prints them — Grading of Recommendations Assessment
 |---|---|---|
 | **Conclusive manometric DES** | Normal median integrated relaxation pressure (IRP) **and ≥20%** of swallows with a premature/spastic contraction | Low GRADE, strong |
 | **Clinically relevant DES** | Conclusive manometric DES **plus** clinically relevant symptoms | Low GRADE, conditional |
-| *Clinically relevant symptoms* | Dysphagia **and** non-cardiac chest pain | Accepted Clinical Observation |
+| *Clinically relevant symptoms* | Dysphagia **and/or** non-cardiac chest pain | Accepted Clinical Observation |
 | **Inconclusive for DES** | ≥20% of swallows with DL <4.5 s but **DCI <450 mmHg·s·cm** | Low GRADE, conditional |
 
 Manufacturer- and position-specific IRP cutoffs are on [[chicago-classification-v4]].

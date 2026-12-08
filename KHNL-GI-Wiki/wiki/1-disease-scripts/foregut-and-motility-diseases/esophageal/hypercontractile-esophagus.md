@@ -3,9 +3,10 @@ title: "Hypercontractile Esophagus (Jackhammer Esophagus)"
 category: disease-script
 tags: [hypercontractile, jackhammer, esophageal, motility, dysphagia, chest-pain, chicago-classification]
 created: 2026-05-16
-updated: 2026-12-07
+updated: 2026-12-08
 sources: [chicago-v4-2021-esophageal-dysmotility, aga-2025-flip-esophageal, acg-2020-achalasia, aga-2024-poem-advances, padova-2025-hrm-antireflux]
 quality_reviewed: 2026-11-13
+verified: 2026-12-08
 ---
 
 *Classified under [[chicago-classification-v4|Chicago Classification v4.0 (CCv4.0)]]. Related: [[distal-esophageal-spasm]], [[ineffective-esophageal-motility]].*
@@ -37,7 +38,7 @@ Grades below are as CCv4.0 prints them — Grading of Recommendations Assessment
 |---|---|---|
 | **Conclusive manometric hypercontractile esophagus** | Normal median integrated relaxation pressure (IRP) **and ≥20%** hypercontractile **supine** swallows | Very Low GRADE, conditional |
 | **Clinically relevant hypercontractile esophagus** | Conclusive manometric diagnosis **plus** clinically relevant symptoms | Very Low GRADE, strong |
-| *Clinically relevant symptoms* | Dysphagia **and** non-cardiac chest pain | Very Low GRADE, strong |
+| *Clinically relevant symptoms* | Dysphagia **and/or** non-cardiac chest pain | Very Low GRADE, strong |
 | **Exclusions — the label cannot be applied otherwise** | Criteria for [[achalasia]] **not** met, criteria for [[distal-esophageal-spasm\|distal esophageal spasm (DES)]] **not** met, **and** mechanical obstruction carefully ruled out | Very Low GRADE, strong |
 
 Manufacturer- and position-specific IRP cutoffs are on [[chicago-classification-v4]].
@@ -54,7 +55,7 @@ Manufacturer- and position-specific IRP cutoffs are on [[chicago-classification-
 ### Severity Assessment
 
 - **CCv4.0 defines no graded severity scale** — the framework is conclusive vs inconclusive vs clinically relevant, not mild/moderate/severe, and it sets no DCI bands above the 8,000 mmHg·s·cm cutoff.
-- The nearest thing to a severity gradient is the **sub-group** (see [[#Classification / Typing]]), so name the sub-group rather than only the DCI.
+- The **jackhammer sub-group** is typically associated with higher DCI values and worse symptom severity (see [[#Classification / Typing]]).
 
 ### Classification / Typing
 

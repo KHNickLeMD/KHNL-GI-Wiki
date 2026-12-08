@@ -198,7 +198,7 @@ Abnormal median IRP (CC v4.0 Table 1):
 | **[[hypercontractile-esophagus\|Hypercontractile esophagus]]** \* | Normal median IRP & **≥20% hypercontractile supine swallows** (DCI >8,000); only when achalasia and DES criteria are not met and mechanical obstruction is excluded. Subgroups: single-peaked, **jackhammer** (repetitive prolonged contractions), vigorous LES after-contraction | — |
 | **IEM** | Normal median IRP & **>70% ineffective swallows** *or* **≥50% failed peristalsis** | **50–70% ineffective swallows → inconclusive** for IEM |
 
-\* Denotes a manometric pattern of **unclear clinical relevance** — a conclusive diagnosis requires clinically relevant symptoms and/or supportive testing. For DES and hypercontractile esophagus, clinically relevant symptoms = dysphagia and non-cardiac chest pain.
+\* Denotes a manometric pattern of **unclear clinical relevance** — a conclusive diagnosis requires clinically relevant symptoms and/or supportive testing. For DES and hypercontractile esophagus, clinically relevant symptoms = dysphagia and/or non-cardiac chest pain.
 
 - Disorders of peristalsis are considered only once an EGJ outflow disorder is excluded. **Overlapping features → classify DES first, then hypercontractile esophagus, then IEM**, noting the overlap.
 - **IEM** (Very Low GRADE, Strong; inconclusive band Very Low GRADE, Conditional): supportive but not required — poor bolus transit on impedance or barium esophagram; lack of contraction reserve on MRS (each Very Low GRADE, Conditional).

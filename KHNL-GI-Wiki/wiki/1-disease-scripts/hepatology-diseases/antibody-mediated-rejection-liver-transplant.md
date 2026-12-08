@@ -3,12 +3,13 @@ title: "Antibody-Mediated Rejection — Liver Transplant"
 category: disease-script
 tags: [antibody-mediated-rejection, amr, liver-transplant, rejection, dsa, c4d, immunosuppression]
 created: 2026-05-25
-updated: 2026-11-13
+updated: 2026-12-08
 sources: [aasld-ast-2025-liver-transplant-graft-complications]
 quality_reviewed: 2026-11-13
+verified: 2026-12-08
 ---
 
-Rejection of a [[liver-transplantation|liver allograft]] mediated by **donor-specific antibodies (DSA)** against human leukocyte antigen (HLA) (or non-HLA) antigens on graft endothelium. The liver is relatively resistant to antibody-mediated injury — its regenerative capacity, large sinusoidal network, secreted soluble class I HLA that binds DSA, and variable class II microvascular expression all blunt the attack — so **acute antibody-mediated rejection (AMR) is rare in ABO-compatible recipients** and is seen mainly in ABO-incompatible grafts and highly sensitized recipients.
+Rejection of a [[liver-transplantation|liver allograft]] mediated by **donor-specific antibodies (DSA)** — recipient antibodies against human leukocyte antigen (HLA) classes 1 and 2 of the donor liver or other donor antigens. The liver is relatively resistant to antibody-mediated injury — its regenerative capacity, large sinusoidal network, secreted soluble class I HLA that binds DSA, and variable class II microvascular expression all blunt the attack — so **acute antibody-mediated rejection (AMR) is rare in ABO-compatible recipients** and is seen mainly in ABO-incompatible grafts and highly sensitized recipients.
 
 ## Contents
 - [[#Assessment]]
@@ -38,7 +39,7 @@ Rejection of a [[liver-transplantation|liver allograft]] mediated by **donor-spe
 
 ### Severity Assessment
 
-- **Acute AMR** — graded clinically by depth of unexplained graft dysfunction, thrombocytopenia and hypocomplementemia; AASLD/AST 2025 gives no numeric severity scale.
+- **Acute AMR** — AASLD/AST 2025 gives no severity grading or numeric scale.
 - **Chronic AMR** — occurs in **<10%** of liver transplant recipients; most episodes are **mixed chronic AMR + [[t-cell-mediated-rejection-liver-transplant|T-cell–mediated rejection (TCMR)]]**, which is why the features are hard to characterize. Endpoint is graft fibrosis and graft loss.
 - **Chronic AMR score** — histologic findings + presence of DSA + exclusion of other etiologies that cause a similar injury pattern; associated with graft loss, **area under the curve (AUC) 0.70–0.81**. AASLD/AST 2025 does not publish the score's point values or a cut-off, so it cannot be calculated from the guideline.
 - **DSA titre — what counts as "elevated":** preformed DSA of potential clinical significance was **tentatively defined as mean fluorescence intensity (MFI) ≥5,000** at the 2015 Banff Conference on Allograft Pathology. No agreed-upon MFI cut-off correlates with chronic AMR, though most studies show correlation at **MFI >5,000**.
@@ -66,16 +67,16 @@ Signature features ([[aasld-ast-2025-liver-transplant-graft-complications]], Tab
 - **TCMR**, early and late — the main alternative; late TCMR shows fewer blastic lymphocytes, more interface/perivenular necroinflammation, less venous endotheliitis.
 - **[[plasma-cell-rich-rejection|Plasma cell-rich rejection (PCR)]]** — >30% plasma cells in portal/perivenular infiltrates, prevalent central perivenulitis, higher incidence of portal microvascular C4d deposition. Whether PCR is a presentation of AMR or a separate entity is unresolved.
 - **Chronic ductopenic rejection (CDR)** — bile duct atrophy/pyknosis in the majority of ducts, foam-cell obliterative arteriopathy or duct loss in >50% of portal tracts, perivenular fibrosis.
-- **Recurrent disease**, [[biliary-stricture|biliary]] and vascular complications (e.g. hepatic artery thrombosis) — must be excluded, particularly for chronic AMR.
+- **Other liver diseases causing a similar pattern of injury** — must be excluded before diagnosing chronic AMR (Rec 50).
 
 > [!pearl] Plasma cell-rich rejection can hide an AMR component
-> In one series DSA was positive in 6/19 and C4d in 9/10 — send DSA and C4d staining whenever PCR is diagnosed ([[aasld-ast-2025-liver-transplant-graft-complications]]).
+> In one series DSA was positive in 6/19 and C4d in 9/10 — assess DSA in PCR (Rec 54) and consider C4d staining to detect a coexistent AMR component ([[aasld-ast-2025-liver-transplant-graft-complications]]).
 
 ## Diagnostics
 
 ### Liver Biopsy and C4d Staining
 
-- [[liver-biopsy|Liver biopsy]] with C4d immunostaining is the diagnostic test; C4d alone is not diagnostic — interpret it with the DSA result and the histologic pattern.
+- [[liver-biopsy|Liver biopsy]] with C4d immunostaining (Rec 47); histologic and C4d criteria per type in the [[#Classification / Typing]] table.
 - Staining of **portal vein and portal capillaries plus sinusoidal endothelial cells** is the most specific pattern for acute AMR.
 
 ### Donor-Specific Antibody Testing

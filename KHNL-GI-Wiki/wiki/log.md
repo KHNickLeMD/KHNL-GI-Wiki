@@ -6,6 +6,18 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-08] lint | Quality review — release sweep (manual, $10 cap)
+
+**Queue:** `review-queue.py --pages 10` top 10 all cite an NCCN source page (EULA bars LLM use; awaiting Nick) → skipped. Took verify-only pages whose source pages are all verified (budget sizing: verify-only first).
+
+**Pages verified (fidelity-check → fresh verifier against raw PDFs, rendered pages for signs/tables → main thread confirmed each finding in the raw text → `verified: 2026-12-08`):**
+- [[hypercontractile-esophagus]] (~40 claims; both fidelity-check NOMATCH lines judged supported): 1 management — clinically relevant symptoms are dysphagia **and/or** non-cardiac chest pain (CCv4.0 Conclusions), not both. 1 minor — "name the sub-group as severity" instruction → CCv4.0's own statement (jackhammer = higher DCI, worse symptoms).
+- [[norovirus]] (~55 claims): 7 minor — unsourced "abrupt onset / often prominent / cramps", "clinical and epidemiologic diagnosis", and "prominent vomiting favors viral" removed; 84%/2,430 and 70% re-scoped to person-to-person + environmental + unknown-mode outbreaks; dehydration line → IDSA wording (young and older adults); rifaximin's ACG scope includes traveler's-diarrhea chemoprophylaxis; IV-fluid indication restored to Rec 41 ("…and failure of ORS therapy, or ileus"); "classic agent of institutional and endemic outbreaks" → cruise-ship example only.
+- [[antibody-mediated-rejection-liver-transplant]] (46 claims; Table 6, Figure 3D, MFI signs on rendered pages): 5 minor — PCR pearl: assess DSA (Rec 54), *consider* C4d; unsourced acute-AMR "graded clinically" removed; DDx exclusions → Rec 50's generic wording (recurrent disease/biliary/HAT list not in source); "C4d alone is not diagnostic" → pointer to the criteria table; DSA definition → source wording (HLA classes 1 and 2 or other donor antigens).
+- **Copies fixed ("and" → "and/or" symptoms):** [[distal-esophageal-spasm]] (verified; same CCv4.0 Conclusions passage covers DES), [[chicago-classification-v4]] legend, [[chicago-v4-2021-esophageal-dysmotility]] (DES + hypercontractile rows). Cards edited in place, `page_updated:` unbumped: hypercontractile-esophagus [cb1001] Back Extra, [cb1003] c2; distal-esophageal-spasm [de5003] c2 + Back Extra table; antibody-mediated-rejection [a3d002] Back Extra.
+
+---
+
 ## [2026-12-08] lint | Lint pass — 06:00 ($10 cap)
 
 **Ingest:** nothing qualified. No untracked `raw/` files; 0 source pages at `ingest: partial`. The 11 non-lecture `raw/` files without a source-page `raw:` line are the known set (7 USMSTF/ASGE co-published twins, NCCN ×3 EULA skip, IANS 2024 no text layer). Lectures gated, untouched.
