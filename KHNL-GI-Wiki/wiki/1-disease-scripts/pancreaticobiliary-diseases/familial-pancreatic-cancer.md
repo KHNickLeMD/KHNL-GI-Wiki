@@ -3,9 +3,10 @@ title: "Familial Pancreatic Cancer (FPC)"
 category: disease-script
 tags: [genetics, hereditary-cancer, pancreatic-cancer]
 created: 2026-06-04
-updated: 2026-11-13
+updated: 2026-12-08
 sources: [asge-2022-pancreatic-cancer-screening, caps-2020-pancreatic-surveillance, acg-2015-hereditary-gi-cancer]
 quality_reviewed: 2026-11-13
+verified: 2026-12-08
 ---
 
 ## Contents
@@ -26,7 +27,7 @@ quality_reviewed: 2026-11-13
 
 - **Familial pancreatic cancer (FPC) kindred** = a family with **≥2 first-degree relatives (FDRs)** with [[pancreatic-cancer|pancreatic cancer]] who do **not** meet criteria for a known pancreatic-cancer–associated hereditary syndrome ([[asge-2022-pancreatic-cancer-screening|American Society for Gastrointestinal Endoscopy (ASGE) 2022]]; [[acg-2015-hereditary-gi-cancer|American College of Gastroenterology (ACG) 2015]] states the same consensus definition).
 - **Diagnosis of exclusion** — a recognized syndrome that accounts for the cluster means it is not FPC, and a positive germline result reclassifies the kindred out of FPC (see [[#Differential Diagnosis]]).
-- **Inheritance:** segregation analysis of multi-case families shows an **autosomal-dominant** pattern; modeling studies suggest a rare allele as the likely etiology. **No causative gene has been identified** — that is what separates FPC from the named syndromes (ACG 2015).
+- **Inheritance:** segregation analysis of multi-case families shows an **autosomal-dominant** pattern; modeling studies strongly suggest a rare allele as the likely etiology (ASGE 2022). In the **majority** of kindreds the responsible inherited factor has **not been identified** — that is what separates FPC from the named syndromes (ACG 2015).
 - Known susceptibility-gene variants explain only **~10%–20%** of the familial clustering of pancreatic cancer (ACG 2015: ~20%; [[caps-2020-pancreatic-surveillance|International Cancer of the Pancreas Screening (CAPS) Consortium 2020]]: ~10%–20%).
 - Up to **10%** of patients with pancreatic cancer have a first- or second-degree relative with pancreatic cancer (ACG 2015).
 
@@ -40,7 +41,6 @@ quality_reviewed: 2026-11-13
 3. **≥3 relatives** with pancreatic cancer; **OR**
 4. a history of hereditary pancreatitis.
 
-Criteria 2 and 3 take in families that the ≥2-FDR definition of an FPC kindred excludes.
 
 ### Severity Assessment
 
@@ -81,7 +81,7 @@ Hereditary syndromes that must be excluded before a kindred is called FPC — ea
 ## Diagnostics
 
 - **Pedigree, not a gene test, makes the diagnosis** — FPC is defined by family structure plus the absence of a syndromic explanation.
-- **Offer germline testing to anyone eligible for pancreatic surveillance** (CAPS 2020).
+- **Germline testing should be considered for anyone eligible for pancreatic surveillance** (CAPS 2020).
 - **Panel for suspected FPC:** **BRCA1/2, CDKN2A, PALB2, and ATM**; add PJS-, Lynch- and hereditary-pancreatitis–associated genes when the personal or family history meets those criteria (ACG 2015).
 - **Yield of germline testing in FPC kindreds without criteria for a known syndrome** (ACG 2015 Table 13):
 
@@ -124,7 +124,7 @@ CAPS 2020 family-history patterns, regardless of gene mutation status ("relative
 
 ### Start Age, Interval, and Findings
 
-- **Start:** age **50**, or **10 years earlier than the youngest relative with pancreatic cancer** (ASGE 2022 Rec 6d; ACG 2015 Rec 23, conditional/very low). CAPS 2020 statement 1 agrees (grade 2); **age 55** was an accepted alternative (grade 2) and **age 45** was voted down (grade 4 — probably don't).
+- **Start:** age **50**, or **10 years earlier than the youngest relative with pancreatic cancer** (ASGE 2022 Rec 6d; ACG 2015 Rec 23, conditional/very low). CAPS 2020 reached **no consensus** on start age — experts split between **50** (67.6% agreement) and **55** (22.1%), below its 75% threshold; **age 45** got 10.3%.
 - **Interval:** **annual** (ASGE 2022 Rec 4, conditional/very low; ACG 2015 Rec 23). CAPS 2020 sets **12 months** when surveillance finds no pancreatic abnormality (statement 9, 90.4%, grade 2).
 - **A pancreatic cystic lesion found on surveillance** in a hereditary-pancreatic-cancer–prone family member carries a higher cancer risk than a sporadic cyst and requires evaluation at a centre experienced with these patients; the decision to operate is difficult and is best individualized after multidisciplinary assessment (ACG 2015 Rec 24, conditional/low). Lesion strata, intervals after an abnormal finding, and the operative thresholds are on [[pancreatic-cancer-screening]].
 - **Stopping age:** CAPS 2020 reached no consensus on when to stop surveillance; see [[pancreatic-cancer-screening]].

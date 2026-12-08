@@ -48,7 +48,7 @@ quality_reviewed: 2026-11-15
 
 - Other inflammatory bacterial enteritides — [[salmonella-infection]], [[shigellosis]], *Yersinia enterocolitica*
 - **[[shiga-toxin-producing-e-coli|Shiga toxin–producing *E. coli* (STEC)]]** — bloody diarrhea ± hemolytic uremic syndrome (HUS); **antimicrobials are to be avoided**, unlike *Campylobacter*. Not the same organism as [[enterotoxigenic-e-coli|enterotoxigenic *E. coli* (ETEC)]] (watery, noninvasive).
-- Amebic dysentery — *E. histolytica*; species-level enzyme immunoassay (EIA)/polymerase chain reaction (PCR) required, since microscopy cannot separate it from non-pathogenic *E. dispar*. [[acg-2016-acute-diarrhea]]
+- Amebic dysentery — *E. histolytica*; microscopy — and some enzyme immunoassays (EIA) and immunofluorescence stains — may not distinguish it from non-pathogenic *E. dispar*. [[acg-2016-acute-diarrhea]]
 - [[clostridioides-difficile|*C. difficile*]] colitis
 - Viral gastroenteritis — [[norovirus]], [[rotavirus]], adenovirus; watery and non-bloody, and the reason antibiotics are discouraged for community-acquired diarrhea *(ACG Rec 10, strong/very low)*. [[acg-2016-acute-diarrhea]]
 - [[inflammatory-bowel-disease|Inflammatory bowel disease]] flare

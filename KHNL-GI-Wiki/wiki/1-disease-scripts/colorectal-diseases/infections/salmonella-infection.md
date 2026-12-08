@@ -3,12 +3,13 @@ title: "Salmonella Infection (Non-typhoidal)"
 category: disease-script
 tags: [salmonella, bacterial-gastroenteritis, diarrhea, foodborne, travelers-diarrhea, bacteremia]
 created: 2026-05-19
-updated: 2026-11-13
+updated: 2026-12-08
 sources: [acg-2016-acute-diarrhea, idsa-2017-infectious-diarrhea]
 quality_reviewed: 2026-11-13
+verified: 2026-12-08
 ---
 
-Non-typhoidal *Salmonella* species are a major cause of foodborne diarrheal illness in the US and a common cause of traveler's diarrhea. Typically febrile, sometimes bloody diarrhea. Invasive potential (bacteremia, endovascular seeding) distinguishes it from noninvasive enteric pathogens. [[acg-2016-acute-diarrhea]]
+Non-typhoidal *Salmonella* species are, with norovirus, the leading foodborne gastroenteritis pathogens in the US and a cause of traveler's diarrhea. Typically febrile, sometimes bloody diarrhea. Invasive potential (bacteremia, endovascular seeding) distinguishes it from noninvasive enteric pathogens. [[idsa-2017-infectious-diarrhea]]
 
 ## Assessment
 
@@ -26,7 +27,7 @@ Non-typhoidal *Salmonella* species are a major cause of foodborne diarrheal illn
 - **Severe / invasive** — high fever, bacteremia, sepsis, or immunocompromise; risk of endovascular seeding (aortitis, mycotic aneurysm) in older/atherosclerotic hosts.
 - Grade illness activity with the American College of Gastroenterology (ACG) mild / moderate / severe definitions — see [[acute-diarrhea]].
 
-**Host features that define "increased risk for invasive infection"** — the list that decides whether to give antibiotics at all (see Therapeutics) [[idsa-2017-infectious-diarrhea]] (Table 6):
+**Host features that define "increased risk for invasive infection"** — the groups in whom antibiotics should be considered (see Therapeutics) [[idsa-2017-infectious-diarrhea]] (Table 6):
 
 - Neonates / infants **up to 3 months** of age
 - Persons **>50 years** with **suspected atherosclerosis**
@@ -43,8 +44,8 @@ Separately named as risk factors for **invasive** non-typhoidal infection: young
 *Workup: see [[acute-diarrhea]].*
 
 - Other inflammatory bacterial enteritides — [[campylobacter-infection]], [[shigellosis]], *Yersinia enterocolitica*
-- **[[shiga-toxin-producing-e-coli|Shiga toxin–producing *E. coli* (STEC)]]** — bloody diarrhea ± hemolytic uremic syndrome (HUS). **The one bloody-diarrhea pathogen you must NOT treat** — the opposite of the rule for *Salmonella*. *(Distinct again from [[enterotoxigenic-e-coli|enterotoxigenic *E. coli* (ETEC)]], which is watery and noninvasive.)*
-- Amebic dysentery — [[entamoeba-histolytica-infection|*Entamoeba histolytica*]]; needs species-level enzyme immunoassay (EIA)/PCR (microscopy cannot separate it from non-pathogenic *E. dispar*). [[acg-2016-acute-diarrhea]]
+- **[[shiga-toxin-producing-e-coli|Shiga toxin–producing *E. coli* (STEC)]]** — bloody diarrhea ± hemolytic uremic syndrome (HUS). **Avoid antibiotics** for STEC O157 and other Shiga toxin 2–producing STEC (or toxin genotype unknown) *(IDSA Rec 35, strong/moderate)* [[idsa-2017-infectious-diarrhea]]. *(Distinct again from [[enterotoxigenic-e-coli|enterotoxigenic *E. coli* (ETEC)]], which is watery and noninvasive.)*
+- Amebic dysentery — [[entamoeba-histolytica-infection|*Entamoeba histolytica*]]; microscopy — and some enzyme immunoassays (EIA) and immunofluorescence stains — may not distinguish it from non-pathogenic *E. dispar*; PCR assays are more sensitive than culture, microscopy or antigen testing. [[acg-2016-acute-diarrhea]]
 - [[clostridioides-difficile|*C. difficile*]] colitis (antibiotic/healthcare exposure)
 - [[inflammatory-bowel-disease|Inflammatory bowel disease]] flare
 - Typhoid/enteric fever (*S.* Typhi/Paratyphi) — see [[fever-returning-traveler]]
@@ -70,7 +71,7 @@ Separately named as risk factors for **invasive** non-typhoidal infection: young
 | Situation | Treat? | Agent |
 |---|---|---|
 | Uncomplicated gastroenteritis, immunocompetent | **No** | — |
-| Any host at **increased risk for invasive infection** (list under *Severity Assessment*) | **Yes**, if susceptible | **Ceftriaxone**, **ciprofloxacin**, **trimethoprim-sulfamethoxazole (TMP-SMX)**, or **amoxicillin** |
+| Any host at **increased risk for invasive infection** (list under *Severity Assessment*) | **Consider** (if susceptible: drug options →) | **Ceftriaxone**, **ciprofloxacin**, **trimethoprim-sulfamethoxazole (TMP-SMX)**, or **amoxicillin** |
 | **Invasive disease suspected or confirmed** | **Yes** | **Ceftriaxone preferred over ciprofloxacin** — increasing ciprofloxacin resistance |
 | **Enteric (typhoid/paratyphoid) fever** — *S.* Typhi / Paratyphi | **Yes** | First: **ceftriaxone or ciprofloxacin**; alternatives: **ampicillin, TMP-SMX, or azithromycin** |
 | Sepsis with suspected enteric fever | **Yes — empiric** | Broad-spectrum, started **after** blood + stool + urine cultures; **narrow** when susceptibilities return *(Rec 34)* |

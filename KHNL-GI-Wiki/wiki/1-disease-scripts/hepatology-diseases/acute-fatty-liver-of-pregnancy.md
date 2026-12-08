@@ -3,9 +3,10 @@ title: "Acute Fatty Liver of Pregnancy"
 category: disease-script
 tags: [pregnancy, acute-fatty-liver, aflp, swansea-criteria, acute-liver-failure, liver-transplant, hpb, liver, dic]
 created: 2026-07-26
-updated: 2026-11-13
+updated: 2026-12-08
 sources: [aga-2024-pregnancy-gi-liver, aasld-2021-reproductive-liver, acg-2016-liver-disease-pregnancy]
 quality_reviewed: 2026-11-13
+verified: 2026-12-08
 ---
 
 ## Contents
@@ -51,8 +52,8 @@ quality_reviewed: 2026-11-13
 | Coagulopathy | prothrombin time (PT) >14 s **or** activated partial thromboplastin time >34 s | PT >14 s **or** partial thromboplastin time >34 s |
 | Microvesicular steatosis on biopsy | — | — |
 
-- **Both documents print leucocytosis as >11×10⁶ cells/L** — three orders of magnitude below the >11×10⁹/L (11,000/µL) laboratories report. Read the row as a white cell count above the normal upper limit.
-- The two differ on two rows: ACG names **urea**, AASLD names **uric acid**; and AASLD prints the ammonia threshold in the same value and unit as its transaminase row (>42 IU/L). Use the criterion, not the misprinted unit.
+- **Both documents print leucocytosis as >11×10⁶ cells/L**, as printed.
+- The two differ on two rows: ACG names **urea**, AASLD names **uric acid**; and AASLD prints the ammonia threshold in the same value and unit as its transaminase row (>42 IU/L).
 - Applied to women with suspected pregnancy-related liver disease who underwent liver biopsy, the criteria gave **85% positive predictive value and 100% negative predictive value** for hepatic microvesicular steatosis — enough, in the ACG authors' judgement, to obviate biopsy in clinical management. ([[acg-2016-liver-disease-pregnancy]])
 
 > [!pitfall] A Swansea score does not settle the diagnosis
@@ -60,9 +61,8 @@ quality_reviewed: 2026-11-13
 
 ### Severity Assessment
 
-- Severity tracks the degree of hepatic failure — hypoglycemia, coagulopathy/DIC, acute renal failure, and encephalopathy mark severe disease (values under [[#Diagnostics]]).
 - **Maternal mortality 7%–18%; fetal mortality 9%–23%**, with acute renal failure the dominant maternal morbidity ([[aga-2024-pregnancy-gi-liver]] Table 3). [[aasld-2021-reproductive-liver|AASLD 2021]] puts recent maternal mortality at **<10%**.
-- **Level of care:** in the United Kingdom cohort **65% were admitted to an intensive care or specialty liver unit** (1 death in the series) — plan for critical-care and transplant-centre level of care from diagnosis. ([[acg-2016-liver-disease-pregnancy]])
+- **Level of care:** in the United Kingdom cohort **65% were admitted to an intensive care or specialty liver unit** (1 death in the series). ([[acg-2016-liver-disease-pregnancy]]) Hepatic rupture or acute liver failure should prompt transfer to a transplant center ([[aasld-2021-reproductive-liver]]); consider transplant evaluation if acute liver failure develops ([[aga-2024-pregnancy-gi-liver]]).
 
 ## Differential Diagnosis
 
@@ -70,17 +70,17 @@ quality_reviewed: 2026-11-13
 
 - Hemolysis, elevated liver enzymes, and low platelets (HELLP) syndrome — shares abdominal pain, vomiting, and thrombocytopenia. HELLP carries hemolysis, platelets <100×10⁹/L, elevated uric acid, and ↑lactate dehydrogenase (LDH); **hypoglycemia, prolonged PT/DIC, elevated ammonia, and rising creatinine point to AFLP** ([[aga-2024-pregnancy-gi-liver]] Table 3)
 - Pre-eclampsia with hepatic involvement — coexists with AFLP rather than excluding it
-- [[intrahepatic-cholestasis-of-pregnancy|Intrahepatic cholestasis of pregnancy]] — pruritus, ↑bile acids, normal imaging, no coagulopathy or hypoglycemia
+- [[intrahepatic-cholestasis-of-pregnancy|Intrahepatic cholestasis of pregnancy]] — pruritus, ↑bile acids, normal imaging
 - Viral hepatitis — [[chronic-hepatitis-b|hepatitis B]], [[hepatitis-c-in-pregnancy|hepatitis C]], hepatitis A, [[hepatitis-e|hepatitis E]], herpes simplex virus (HSV) hepatitis; HSV in particular mimics the AFLP/HELLP picture with high transaminases, leukopenia, thrombocytopenia, and acute renal failure ([[aasld-2021-reproductive-liver]])
 - [[drug-induced-liver-injury|Drug-induced liver injury]]
 
 ## Diagnostics
 
 - **Laboratory pattern:** total bilirubin **<5 mg/dL**, **hypoglycemia**, **elevated creatinine**, ±proteinuria and thrombocytopenia, **elevated ammonia**, **ALT <500 U/L**, **prolonged PT**, **DIC in >75%**. ([[aga-2024-pregnancy-gi-liver]] Table 3)
-- Also described: **low antithrombin III, low fibrinogen, elevated LDH**, elevated bilirubin, platelets <100×10⁹/L. ([[aasld-2021-reproductive-liver]])
+- Also described: **low antithrombin III, low fibrinogen, elevated LDH**, elevated bilirubin, platelets <100,000 × 10⁹/L (as printed). ([[aasld-2021-reproductive-liver]])
 - **Transaminase range differs by source** — [[aga-2024-pregnancy-gi-liver|AGA 2024]] (newest, and what this page asserts) gives **ALT <500 U/L**; [[aasld-2021-reproductive-liver|AASLD 2021]] gives **AST and ALT 300–1,000 U/L**; [[acg-2016-liver-disease-pregnancy|ACG 2016]] describes "striking aminotransferase elevations" without numbers. A transaminase in the hundreds fits AFLP.
 - **DIC frequency differs by source** — AGA 2024 prints **>75%**, AASLD 2021 **10%**.
-- **Imaging:** fatty infiltration, sometimes [[ascites]]. **Perform abdominal imaging in AFLP to exclude hepatic hemorrhage, infarct, or rupture** — these occur in <2%, and hepatic rupture mandates transfer to a transplant centre. ([[aasld-2021-reproductive-liver]])
+- **Imaging:** fatty infiltration, sometimes [[ascites]] ([[aga-2024-pregnancy-gi-liver]]). **Perform abdominal imaging in AFLP to exclude hepatic hemorrhage, infarct, or rupture** — intrahepatic hemorrhage or rupture occurs in <2%. ([[aasld-2021-reproductive-liver]])
 
 > [!pearl] Encephalopathy late in pregnancy means AFLP until proven otherwise
 > "If hepatic encephalopathy occurs, there should be a high suspicion for AFLP" ([[aasld-2021-reproductive-liver]]). The transaminases will not make the call — they overlap with the mimics. The **failure** features do: hypoglycemia, prolonged PT/DIC, encephalopathy, rising creatinine.
@@ -90,10 +90,10 @@ quality_reviewed: 2026-11-13
 | Action | Detail | Grade |
 |---|---|---|
 | **Deliver promptly** | **Expectant management is not appropriate**; expedite delivery once the mother is stabilized. No ingested guideline sets a gestational-age threshold for AFLP — unlike HELLP (especially after 34 weeks) and severe pre-eclampsia (after 36 weeks), delivery is prompt at whatever gestation AFLP is recognised. The postpartum course depends on the interval between symptom onset and termination of the pregnancy | Strong, very low ([[acg-2016-liver-disease-pregnancy]] Rec 17); ungraded guidance statement ([[aasld-2021-reproductive-liver]]) |
-| Supportive care | Early recognition plus supportive care optimizes maternal and fetal prognosis: correct **hypoglycemia** and coagulopathy/DIC, manage acute renal failure, and treat concomitant hypertension, seizures, and other symptoms while preparing the patient for childbirth. Watch for infection and for bleeding from the vagina or a cesarean wound | — ([[aga-2024-pregnancy-gi-liver]] BPA 11; [[acg-2016-liver-disease-pregnancy]]; [[aasld-2021-reproductive-liver]]) |
+| Supportive care | Early recognition plus supportive care optimizes maternal and fetal prognosis: supportive care and management of concomitant comorbidities — hypertension, coagulopathy, seizures, and other symptoms — while preparing the patient for childbirth. Watch for infection and for bleeding from the vagina or a cesarean wound | — ([[aga-2024-pregnancy-gi-liver]] BPA 11; [[acg-2016-liver-disease-pregnancy]]; [[aasld-2021-reproductive-liver]]) |
 | **[[liver-transplantation\|Liver transplant]] evaluation** | AFLP usually resolves on delivery; progression to [[acute-liver-failure\|acute liver failure]] — or hepatic rupture — should prompt **transfer to a transplant centre**, **especially suspected AFLP already delivered who do not improve clinically**. Transplant outcomes in AFLP are comparable to other indications. Listing criteria live on [[acute-liver-failure]] | — ([[aga-2024-pregnancy-gi-liver]] BPA 11; [[aasld-2021-reproductive-liver]]; [[acg-2016-liver-disease-pregnancy]]) |
 | **Long-chain 3-hydroxyacyl-CoA dehydrogenase (LCHAD) molecular testing** | **All women with AFLP and their children**; newborns screened **at birth** for LCHAD deficiency or other fatty acid oxidation defects, with **genetic counseling** for affected families. Mechanism: a LCHAD-deficient fetus spills hepatotoxic long-chain 3-hydroxy-fatty acyl metabolites into the maternal circulation. Some mothers with AFLP are themselves LCHAD heterozygotes, and not all defects causing LCHAD deficiency confer AFLP risk | Conditional, moderate ([[acg-2016-liver-disease-pregnancy]] Rec 18); ungraded guidance statement ([[aasld-2021-reproductive-liver]]) |
-| **Monitor the offspring** | Watch for manifestations of LCHAD deficiency — **hypoketotic hypoglycemia** and **fatty liver**, also infantile cholestasis and hypocalcemia; heart, liver, and skeletal muscle are frequently involved, with no clear genotype–phenotype correlation. Untreated, metabolic crises and death can occur in the first year; **dietary modification reduces morbidity and mortality**, and most symptoms are reversible with adequate energy supply | Conditional, very low ([[acg-2016-liver-disease-pregnancy]] Rec 19) |
+| **Monitor the offspring** | Watch for manifestations of LCHAD deficiency — **hypoketotic hypoglycemia** and **fatty liver**, also infantile cholestasis and hypocalcemia; heart, liver, and skeletal muscle are frequently involved, with no clear genotype–phenotype correlation. Most symptoms are reversible with adequate energy supply ([[acg-2016-liver-disease-pregnancy]]); in newborns with LCHAD deficiency, **dietary modification reduces morbidity and mortality** ([[aasld-2021-reproductive-liver]]) | Conditional, very low ([[acg-2016-liver-disease-pregnancy]] Rec 19) |
 
 ## See Also
 
