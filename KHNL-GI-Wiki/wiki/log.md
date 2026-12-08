@@ -6,6 +6,33 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-08] lint | Lint pass — 06:00 ($10 cap)
+
+**Ingest:** nothing qualified. No untracked `raw/` files; 0 source pages at `ingest: partial`. The 11 non-lecture `raw/` files without a source-page `raw:` line are the known set (7 USMSTF/ASGE co-published twins, NCCN ×3 EULA skip, IANS 2024 no text layer). Lectures gated, untouched.
+
+**Daily fetch:** nothing qualified — the only `needed-sources.md` rows not marked 🔒/🌐 are the two NCCN files already in `raw/` (EULA skip); the rest are figure/image requests, not downloads.
+
+**Health check:** 0 unescaped alias pipes in tables; 0 `.DS_Store`; 0 stubs.
+
+**Stalest pages:** GEP-NETs and somatostatin-analogs skipped (NCCN source, awaiting Nick). Next stalest, [[autoimmune-pancreatitis]] (2026-11-04), taken; its two unverified source pages checked first.
+
+**Source pages verified (fidelity-check → fresh subagent → main thread confirmed each finding in the raw text → `verified: 2026-12-08`):**
+- [[shimosegawa-2011-icdc-autoimmune-pancreatitis]] (~90 claims; every cell of Tables 1–5 and all signs read off rendered pages): 4 minor. Prior-criteria list now includes Mannheim (2009), "vocabulary used everywhere since" removed; "neither imaging nor steroid response distinguishes the types; only serology, OOI and histology do" → ICDC's hedge ("does not seem", second sentence not in source); Western ERP avoidance is in **obstructive jaundice**, and a pancreatogram still serves as collateral evidence; AGA 2019's cardinal features re-described (it counts steroid response as one) and the AGA file identified as a "Here and Now" column.
+- [[okazaki-2017-aip-treatment-consensus]] (~95 claims; all 20 CQ statements present with their own A/B/C levels): 2 management + 2 minor. **Management:** the page let AGA 2019 ("newer tier-1") override this consensus on post-treatment IgG4 — AGA 2019 is a *CGH* practice column, not a guideline/CPU/consensus, so the consensus's level-B statements (persistently high IgG4 as relapse predictor; >2× ULN after treatment as maintenance indication) now stand, with AGA's view and the 32.7% vs 31.4% within-document result surfaced. **Management:** CQ-3 regains "**in some cases of** mild jaundice without signs of infection" (steroids without stenting). 56.1% vs 25.7% relapse is for **any** IgG4-related SC (proximal type only "may be" a risk factor; "strongest/dominant marker" removed ×2). The 86% sustained remission applies to all immunomodulator recipients, not azathioprine alone.
+- **Copies fixed:** [[autoimmune-pancreatitis]] (all five claims); [[igg4-related-cholangitis]] ("after treatment serum IgG4 has no role" ×3 → surfaced disagreement, consensus added to sources; page unverified, NCCN-cited). Cards edited in place, `page_updated:` unbumped: autoimmune-pancreatitis "type whose definitive diagnosis requires histology" note, Back Extra ICDC hedge; igg4-related-cholangitis stenting Back Extra "in some cases of mild jaundice".
+
+**Stalest page reviewed + verified — [[autoimmune-pancreatitis]]** (fidelity-check → fresh verifier, ~150 claims; AGA 2019 Table 1 and Figure 1, ICDC Tables 1–5 and Figure 1 read off rendered pages → fixes → changed lines re-checked by a second fresh subagent, 15/15 supported → `quality_reviewed:` + `verified: 2026-12-08`):
+- **Visuals:** both Mermaid flowcharts converted to the current style (role classes, conditions on arrows, 4-line captions with abbreviation keys).
+- **Dedup within page:** IgG4 1%/280 mg/dL, IDCP focal-mass ~35%, "no IDCP serologic marker", "do not re-biopsy", relapse 60%/<10% each now stated once.
+- **Fixes:** 1 management (borderline) — ICDC flowchart arrow implied an IgG4/CA 19-9 "improvement" confirms type 1; Figure 1 branches on *response to steroids* after reassessing them (IgG4 response cannot diagnose AIP). Minor: Rt applies with typical **or** indeterminate imaging for type 2 / AIP–NOS (type 1 indeterminate only); thiopurines "poorly effective" (not "cannot") as single-agent induction [C]; 6–8-week steroid overlap is for thiopurines and mycophenolate (not methotrexate); "acute pancreatitis" removed from Okazaki CQ-1A's indications; "1% … gives the cutoff its 99% specificity" causal link removed; "failure to respond is not a dosing event" → AGA Figure 1 "consider alternative diagnosis" plus the mini-pulse for refractory induction; IBD in IDCP conflict surfaced (AGA 10%–20% vs ICDC ~30%; also added to the ICDC source page).
+- **Copies fixed:** [[igg4-related-cholangitis]] — invented "ACG 2015 says not fully standardized" removed; "converts an indeterminate stricture into a confident IgG4 diagnosis" removed (not in AGA); "no source prints a bile-duct cell count" replaced by ICDC level 2 OOI (bile-duct biopsy, >10 IgG4+ cells/HPF; ICDC added to sources); "do not escalate the dose / more steroid" → AGA "consider alternative diagnosis"; mild-jaundice statement re-credited from "the ICDC" to Okazaki CQ-3 with "in some cases". Page stays unverified (NCCN-cited). Card autoimmune-pancreatitis [a19015] cloze drops "acute pancreatitis" (edited in place). [[index]] Okazaki row: overlap scoped to thiopurine/mycophenolate.
+
+**Paused by budget, nothing done:** slim long pages, stub expansion (0 stubs), coverage-gap fill, card pass.
+
+**Remaining for triage:** [[aga-2019-autoimmune-pancreatitis]] is a practice column, so the 7 AIP cards citing it are not guideline-sourced (standing item, needs Nick). [[igg4-related-cholangitis]] lines credited to ASGE 2023 / ESGE 2026 not re-checked this pass. Next stalest non-NCCN page: [[cirrhosis]] (2026-11-08; 5,000 words, slim candidate). [[acute-lower-gi-bleeding]] still waits for its full review + check.
+
+---
+
 ## [2026-12-08] update | Card pass — dedup, stale verified pages, card quality review ($6 cap)
 
 **Dedup:** `anki-dupes.mjs` → 0 unjudged candidate pairs; nothing to merge.

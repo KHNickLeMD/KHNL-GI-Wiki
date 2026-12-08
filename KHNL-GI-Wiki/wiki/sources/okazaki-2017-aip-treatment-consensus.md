@@ -3,7 +3,8 @@ title: "International Consensus for the Treatment of Autoimmune Pancreatitis (20
 category: source
 tags: [autoimmune-pancreatitis, aip, igg4, corticosteroids, rituximab, immunomodulators, treatment, consensus]
 created: 2026-10-27
-updated: 2026-11-02
+updated: 2026-12-08
+verified: 2026-12-08
 sources: []
 raw: "GI Guidelines/Other/Okazaki 2017 International Consensus Treatment Autoimmune Pancreatitis.pdf"
 ---
@@ -45,7 +46,7 @@ The panel states the recommendations are based on available evidence plus easter
 
 ### CQ-3. Biliary drainage before treatment in obstructive jaundice
 - **Biliary drainage is useful to prevent biliary infection**, and **brushing/cytology can differentiate IgG4-SC from biliary malignancy** (level B).
-- **In mild jaundice without signs of infection, steroid treatment alone can be performed safely without biliary stenting** (level B).
+- **In some cases of mild jaundice without signs of infection, steroid treatment alone can be performed safely without biliary stenting** (level B).
 - **71% of type 1 and 77% of type 2** patients with jaundice achieved remission **without** a stent. Initial prednisolone dose did not differ between the steroid-alone (0.60 ± 0.12 mg/kg/day) and drainage-plus-steroid (0.60 ± 0.17 mg/kg/day) groups.
 
 ### CQ-4. Minimum starting dose for induction
@@ -74,13 +75,13 @@ The panel states the recommendations are based on available evidence plus easter
 - **Timing:** of relapses after starting steroids, **56% within 1 year, 76% within 2 years, 92% within 3 years**.
 - **Type 1 vs type 2:** **302 of 978 (31%)** type 1 relapsed at least once vs **8 (9%)** type 2 (the document gives no type 2 denominator). Type 1 relapses occur in the biliary system or pancreas; **type 2 relapses are limited to the pancreas**.
 - **Relative to steroid course:** 67% of relapses after discontinuation, 15% during taper, 18% on maintenance.
-- IgG4-SC is the strongest single marker in the international data: **56.1% of 171 with IgG4-related SC relapsed vs 25.7% of 551 without**. **69% of relapsed patients showed re-elevation of serum IgG4 before the relapse.**
+- International data: **56.1% of 171 with IgG4-related SC (any type) relapsed vs 25.7% of 551 without**; the document concludes the **proximal type** of IgG4-SC "may be" a risk factor. **69% of relapsed patients showed re-elevation of serum IgG4 before the relapse.**
 - ⚠ The Japanese and international studies **disagree** on persistently abnormal IgG4: Japan found 30% vs 10% relapse by IgG4 status; the international study found **no difference** (32.7% vs 31.4%).
 
 ### CQ-8. How should relapse be treated?
 - **No "gold standard"; steroids and steroid-sparing agents (immunomodulators or rituximab) are useful** (level B).
 - **Steroids:** re-administer or increase the dose. Most relapses remit on **the same prednisolone dose as the initial course**, though the taper may need to be slower.
-- **Immunomodulators** — thiopurines (azathioprine, 6-mercaptopurine), mycophenolate mofetil, methotrexate. **Thiopurines and mycophenolate require 6–8 weeks of overlap with steroids**, with the disease in remission when steroids are withdrawn. **They are not effective as single agents for induction.** Azathioprine added for relapse induced remission in **56 of 68 (85%)**, maintained in 86%.
+- **Immunomodulators** — thiopurines (azathioprine, 6-mercaptopurine), mycophenolate mofetil, methotrexate. **Thiopurines and mycophenolate require 6–8 weeks of overlap with steroids**, with the disease in remission when steroids are withdrawn. **They are not effective as single agents for induction.** Azathioprine added for relapse induced remission in **56 of 68 (85%)**; remission was sustained in 86% of those who received immunomodulators.
 - **Rituximab** works in IgG4-related disease including type 1 AIP that is resistant to or intolerant of steroids and immunomodulators, and **may be used as a single agent even in active disease** — but **jaundiced patients may need 4–6 weeks of steroids first**, because rituximab's onset is delayed.
 - **Hepatitis B reactivation:** patients who are **anti-HBs or anti-HBc positive but HBs-antigen negative should be monitored with HBV DNA** during rituximab, immunomodulator, steroid or anti-cancer therapy.
 
@@ -91,12 +92,12 @@ The panel states the recommendations are based on available evidence plus easter
 
 ## Relevance to Wiki
 - **[[autoimmune-pancreatitis]]** — the page stated in its own text that the **steroid-trial dose, duration and definition of response** were unspecified by its sources. Between this document and [[shimosegawa-2011-icdc-autoimmune-pancreatitis|ICDC 2011]] that is closed: induction dose and floor, the two taper schedules, the 12-week induction total, the maintenance dose band and ceiling, the explicit maintenance-vs-no-maintenance criteria, the relapse predictors, and the relapse regimens including rituximab's 4–6-week steroid overlap in jaundice.
-- **[[igg4-related-cholangitis]]** — proximal IgG4-SC as the dominant relapse risk factor (56.1% vs 25.7%) and a maintenance indication.
+- **[[igg4-related-cholangitis]]** — IgG4-related SC and relapse (56.1% vs 25.7%); proximal IgG4-SC as a possible relapse risk factor and a maintenance indication.
 
 ## Contradictions / Open Questions
 - **Persistently elevated IgG4 after treatment as a relapse predictor is contradicted within this document.** The consensus statement lists it (level B), citing Japanese data (30% vs 10%); the international multicentre study it also cites found **no difference** (32.7% vs 31.4%). The statement stands as written, but the predictor is weaker than the list implies.
 - **Maintenance therapy has no high-level evidence** — the panel says so. The low-dose band (2.5–7.5 mg/day) and the up-to-3-years ceiling are Japanese expert practice, and the duration is openly "still debating".
 - **Eastern vs western practice differ on steroid-sparing agents** — more commonly used in western countries; Japanese use is constrained by insurance regulation, which the document notes affects the recommendations themselves.
-- **Contradiction with [[aga-2019-autoimmune-pancreatitis]] on serum IgG4 after treatment.** AGA 2019 states flatly that **"after treatment, there is no value to following serum IgG4 levels to predict relapse or diagnose recurrence"** (its ref 11, Hart 2013). This consensus lists **"persistently high serum IgG4 levels after steroid treatment"** among its level-B relapse predictors and makes **IgG4 >2× ULN after treatment** an indication for maintenance therapy. AGA 2019 is the newer tier-1 source and keeps the page's headline statement; the disagreement is surfaced on [[autoimmune-pancreatitis]] → *Relapse and Maintenance*, which also carries the **>4× ULN pre-treatment** threshold AGA 2019 does not give.
+- **Contradiction with [[aga-2019-autoimmune-pancreatitis]] on serum IgG4 after treatment.** AGA 2019 states flatly that **"after treatment, there is no value to following serum IgG4 levels to predict relapse or diagnose recurrence"** (its ref 11, Hart 2013). This consensus lists **"persistently high serum IgG4 levels after steroid treatment"** among its level-B relapse predictors and makes **IgG4 >2× ULN after treatment** an indication for maintenance therapy. AGA 2019 is a *Clinical Gastroenterology and Hepatology* "Here and Now: Clinical Practice" column, not a guideline, CPU or consensus statement, so this consensus's level-B statements stand on [[autoimmune-pancreatitis]] → *Relapse and Maintenance*, with the AGA 2019 view and the within-document 32.7% vs 31.4% result surfaced beside them.
 - **Force of the biliary-stenting statement.** This document says **"in some cases of mild jaundice without signs of infection, steroid treatment alone can be performed safely without biliary stenting"** (level B). [[aga-2019-autoimmune-pancreatitis]] renders the same content as **"ICDC recommend treating mild jaundice with no signs of infection with steroid therapy alone"** — a stronger, directive form, and attributed to the ICDC although its citation (its ref 3) is this document, not [[shimosegawa-2011-icdc-autoimmune-pancreatitis]].
 - Otherwise **no conflict with [[aga-2019-autoimmune-pancreatitis]]**: this consensus supplies the dosing detail AGA 2019 omits rather than disputing it.

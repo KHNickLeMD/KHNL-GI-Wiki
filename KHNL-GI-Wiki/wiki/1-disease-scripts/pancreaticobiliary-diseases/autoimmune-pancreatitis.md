@@ -3,7 +3,9 @@ title: "Autoimmune Pancreatitis (AIP / IDCP)"
 category: disease-script
 tags: [autoimmune-pancreatitis, aip, idcp, igg4, igg4-related-disease, pancreas, obstructive-jaundice, corticosteroids, rituximab, icdc, pancreatic-cancer]
 created: 2026-09-04
-updated: 2026-11-04
+updated: 2026-12-08
+quality_reviewed: 2026-12-08
+verified: 2026-12-08
 sources: [aga-2019-autoimmune-pancreatitis, shimosegawa-2011-icdc-autoimmune-pancreatitis, okazaki-2017-aip-treatment-consensus]
 ---
 
@@ -47,7 +49,7 @@ A **chronic, steroid-responsive fibroinflammatory disease of the pancreas** whos
 
 **International Consensus Diagnostic Criteria (ICDC)** — most sensitive published set. **Five cardinal features:** pancreatic imaging (parenchyma **or** duct) · serology (serum IgG4) · OOI · pancreatic histology · steroid response. Output: **type 1 AIP**, **type 2 (IDCP)** or **AIP not otherwise specified**.
 
-- Each feature scores **level 1** (higher reliability) or **level 2**; with *typical* vs *indeterminate* parenchymal imaging that yields **definitive** or **probable** disease. Optional sixth criterion **Rt (steroid response)** applies only in indeterminate-imaging rows.
+- Each feature scores **level 1** (higher reliability) or **level 2**; with *typical* vs *indeterminate* parenchymal imaging that yields **definitive** or **probable** disease. Optional sixth criterion **Rt (steroid response)** — for type 1 used only with indeterminate imaging; for type 2 and AIP–NOS with typical or indeterminate imaging.
 - Fitting none of the combinations below — incl. clinically suspected but histologically unconfirmed type 2 — is **"probable AIP."** **Burnt-out AIP is outside these criteria** ([[shimosegawa-2011-icdc-autoimmune-pancreatitis]]).
 
 #### ICDC Level 1 vs Level 2 — Type 1 AIP
@@ -87,24 +89,27 @@ A **chronic, steroid-responsive fibroinflammatory disease of the pancreas** whos
 | **AIP–not otherwise specified** | Typical / indeterminate | **D1/2 + Rt** — ductal evidence only |
 
 > [!pearl] Type 2 is the one that needs tissue
-> Definitive **type 1** can be reached on surrogate criteria with no histology; **definite IDCP requires histological confirmation**. Imaging and steroid response do not separate the types — only **serology, OOI and histology** do, and all three are type-1 features, so a seronegative patient without OOI is **not thereby type 2** ([[shimosegawa-2011-icdc-autoimmune-pancreatitis]]).
+> Definitive **type 1** can be reached on surrogate criteria with no histology; **definite IDCP requires histological confirmation**. Imaging and steroid response do not seem to separate the types, and a seronegative patient without OOI is **not thereby type 2** ([[shimosegawa-2011-icdc-autoimmune-pancreatitis]]).
 
 #### ICDC Diagnostic Algorithm — Typical Imaging
 
 ```mermaid
 flowchart TD
-    A["Obstructive jaundice and/or<br/>pancreatic enlargement"] --> B["CT/MRI: pancreatic findings<br/>TYPICAL for AIP (level 1 P)"]
-    B --> C["OOI on CT/MRI + exam<br/>Serum IgG4<br/>If insufficient: ampullary biopsy, IgG4 stain"]
-    C --> D{"≥1 non-ductal<br/>level 1/2 criterion?"}
-    D -->|No| E["Type 2 algorithm"]
-    D -->|Yes| F["Highly suggestive of type 1 AIP"]
-    F --> G["Prednisone 0.6–1 mg/kg × 2 weeks<br/>(only after a negative cancer workup)"]
-    G --> H{"Serum IgG4, CA 19-9,<br/>morphology improved?"}
-    H -->|Yes| I["Type 1 AIP confirmed"]
-    H -->|No| J["Reconsider the diagnosis"]
+    A(["Obstructive jaundice and/or<br/>pancreatic enlargement"]) --> B["CT/MRI: pancreatic findings<br/>typical for AIP (level 1 P)"]
+    B --> C["OOI on CT/MRI + exam · serum IgG4<br/>If insufficient: ampullary biopsy, IgG4 stain"]
+    C -- "No non-ductal level 1/2 criterion" --> E(["Type 2 algorithm"])
+    C -- "≥1 non-ductal level 1/2 criterion:<br/>highly suggestive of type 1 AIP" --> G["Prednisone 0.6–1 mg/kg × 2 weeks<br/>(only after a negative cancer workup)"]
+    G -- "Response to steroids<br/>(reassess IgG4, CA 19-9, morphology)" --> I(["Type 1 AIP confirmed"])
+    G -- "No response" --> J(["Reconsider the diagnosis"])
+    class A start
+    class B,C,G test
+    class I act
+    class E,J stop
 ```
-
-*Figure 1 recreated — ICDC algorithm, type 1 AIP with typical (level 1) parenchymal imaging. ([[shimosegawa-2011-icdc-autoimmune-pancreatitis]])*
+*ICDC diagnostic algorithm — type 1 AIP with typical (level 1) parenchymal imaging*
+*Source: redrawn from ICDC 2011 Figure 1*
+*[[shimosegawa-2011-icdc-autoimmune-pancreatitis|ICDC 2011 International Consensus Diagnostic Criteria for AIP]]*
+*AIP = autoimmune pancreatitis · CT = computed tomography · MRI = magnetic resonance imaging · P = parenchymal imaging · OOI = other organ involvement · IgG4 = immunoglobulin G4*
 
 #### The Diagnostic Steroid Trial
 
@@ -150,7 +155,7 @@ Type sets the serology, the histology to request, the systemic associations and 
 | Age at presentation | **7th decade** | **5th decade** |
 | Male sex | 75% | 50% |
 | OOI / IgG4-related disease | Present in **~50%** | **None** |
-| Association with IBD | Low | **High (10%–20%)** |
+| Association with IBD | Low | **High (10%–20%)** — ICDC 2011: ~30% of reported IDCP cases |
 | Serum IgG4 elevation | Present in **~66%** | Present in ~25% |
 | *Histology —* lymphoplasmacytic infiltration, storiform fibrosis, periductal inflammation | Present | Present |
 | *Histology —* obliterative phlebitis | **Characteristic** | Rarely noted |
@@ -174,7 +179,7 @@ Type sets the serology, the histology to request, the systemic associations and 
 - **Other causes of a [[biliary-stricture|biliary stricture]]** — AIP produces both a distal stricture (head swelling) and a proximal one, so it enters that differential from both ends.
 
 > [!pitfall] A mildly raised IgG4 does not exclude cancer
-> Pancreatic cancer can elevate serum IgG4; **only 1% exceed 2× ULN (280 mg/dL)**, which is what gives the ≥2× cutoff its 99% specificity. Focal mass-like lesions are also **more common in IDCP (~35%)** — the type with no serologic marker ([[shimosegawa-2011-icdc-autoimmune-pancreatitis]], [[aga-2019-autoimmune-pancreatitis]]).
+> Pancreatic cancer can elevate serum IgG4; **only 1% exceed 2× ULN (280 mg/dL)**. Focal mass-like lesions are also **more common in IDCP (~35%)** — the type with no serologic marker ([[shimosegawa-2011-icdc-autoimmune-pancreatitis]], [[aga-2019-autoimmune-pancreatitis]]).
 
 ## Diagnostics
 
@@ -186,9 +191,7 @@ Type sets the serology, the histology to request, the systemic associations and 
 | ICDC **level 2** | **IgG4 1–2× ULN** |
 | Sensitivity / specificity | **53% / 99%** |
 | Elevated in AIP overall | **~66%** |
-| False positives in pancreatic cancer | Elevated IgG4 can occur; **only 1% exceed 280 mg/dL** |
-| Utility in **IDCP** | **None** — no reliable serologic marker for type 2 |
-| Utility **after** treatment | **None** for predicting relapse or diagnosing recurrence ([[aga-2019-autoimmune-pancreatitis]]) — but see [[#Relapse and Maintenance]] |
+| Utility **after** treatment | Sources disagree — [[#Relapse and Maintenance]] |
 
 - **Score the fold elevation, not the absolute value** — the ULN varies between laboratories; 280 mg/dL is the equivalent printed by [[aga-2019-autoimmune-pancreatitis]], not an ICDC cut-point.
 - **Only serum IgG4 counts.** IgG, IgG4 and antinuclear antibody titres are all commonly raised in AIP and each is falsely raised in cancer and other disorders — as a panel, false positivity reaches **up to 40%**.
@@ -201,20 +204,19 @@ Type sets the serology, the histology to request, the systemic associations and 
 |---|---|---|
 | **Diffuse parenchymal enlargement** | the **"sausage shape"** pancreas | Characteristic |
 | **Low-attenuating capsule** | the **capsule-like "rim enhancement"** | Characteristic |
-| **Focal mass-like lesion** | the dangerous one — overlaps pancreatic cancer, triggers the tissue pathway | **Less common** overall; **~35% in IDCP** |
+| **Focal mass-like lesion** | the dangerous one — overlaps pancreatic cancer, triggers the tissue pathway | **Less common** overall; more common in IDCP ([[#Differential Diagnosis]]) |
 | **Diffuse pancreatic atrophy** | | Less common |
 
 ### Ductal Imaging
 
 - **[[mri-mrcp|Magnetic resonance cholangiopancreatography (MRCP)]] or [[ercp|endoscopic retrograde cholangiopancreatography (ERCP)]]** — **diffuse or multifocal narrowing of the pancreatic duct *without upstream dilatation*.** **Absent upstream dilatation is the discriminator** from an obstructing tumour.
-- **The D criterion rests on ERP**, which Western endoscopists generally avoid in suspected AIP, so a level 1 D finding is often unobtainable in US practice. Its place is as **collateral evidence** when parenchymal imaging is not typical, or in a seronegative patient without OOI.
+- **The D criterion rests on ERP**, which Western endoscopists generally avoid in **obstructive jaundice** (fear of causing pancreatitis). In the West a diagnostic pancreatogram serves as **collateral evidence** when parenchymal imaging is not typical, or in a seronegative patient without OOI ([[shimosegawa-2011-icdc-autoimmune-pancreatitis]]).
 
 ### Histology and Tissue Acquisition
 
 - **Core biopsy, not aspiration.** EUS-guided fine-needle **aspiration** (cytology) has **poor sensitivity even with larger-diameter needles** — the diagnosis is architectural (storiform fibrosis, obliterative phlebitis, periductal inflammation, granulocyte epithelial lesions). **EUS-guided fine-needle *biopsy* preserves gland architecture** and smaller cohort studies showed it safe and effective in AIP. Needle choice and yield: [[endoscopic-ultrasound]].
 - **Ask for a core when:** **focal mass and/or obstructive jaundice, cancer excluded, diagnosis unclear** ([[aga-2019-autoimmune-pancreatitis]], citing the ICDC).
 - **IgG4 immunostaining separates the types:** **≥10 cells/HPF (AIP)** vs **<10 cells/HPF (IDCP)**.
-- **Do not re-biopsy after treatment** ([[#Monitoring After Treatment]]).
 
 ## Therapeutics
 
@@ -226,7 +228,7 @@ Both AIP and IDCP are managed **primarily medically**, with **close follow-up an
 
 | Patient | Treat? |
 |---|---|
-| **Symptomatic** — pancreatic: obstructive jaundice, [[acute-pancreatitis\|acute pancreatitis]], abdominal pain, back pain; **or** OOI, e.g. jaundice from a bile-duct stricture | **Indication for treatment** [B] |
+| **Symptomatic** — pancreatic: obstructive jaundice, abdominal pain, back pain; **or** OOI, e.g. jaundice from a bile-duct stricture | **Indication for treatment** [B] |
 | **Asymptomatic** | **Only** for a **persistent pancreatic mass on imaging**, **or** persistent liver function test abnormalities in the setting of **IgG4-SC / other organ involvement** [B] |
 | **Asymptomatic, neither of those** | **Watchful waiting** — about **10%–25% improve spontaneously** without any intervention |
 
@@ -235,8 +237,8 @@ Both AIP and IDCP are managed **primarily medically**, with **close follow-up an
 ### Corticosteroids
 
 - **First-line in every patient with active untreated AIP unless contraindicated** [A]. Before starting: **control blood glucose, settle biliary drainage** where indicated.
-- **Known or high risk of severe steroid intolerance → rituximab induction instead** (immunomodulators only if rituximab unavailable). Rituximab can induce remission as a single agent [B]; **thiopurines and other steroid-sparing agents cannot** [C]. In a jaundiced patient its onset is delayed enough that **4–6 weeks of steroid cover may be needed first**.
-- **Failure to respond is a diagnostic event, not a dosing one** — the only branch is to reconsider the diagnosis.
+- **Known or high risk of severe steroid intolerance → rituximab induction instead** (immunomodulators only if rituximab unavailable). Rituximab can induce remission as a single agent [B]; **thiopurines and other steroid-sparing agents are poorly effective as single agents for induction** [C]. In a jaundiced patient its onset is delayed enough that **4–6 weeks of steroid cover may be needed first**.
+- **No response → consider an alternative diagnosis** ([[aga-2019-autoimmune-pancreatitis]] Figure 1); for refractory induction see the steroid mini-pulse below.
 - **Reassess imaging and serology within 1–2 weeks**; taper against symptoms, liver enzymes, IgG/IgG4 and repeat imaging.
 - Screen for hepatitis B before rituximab, an immunomodulator or steroids: [[chronic-hepatitis-b]].
 
@@ -255,39 +257,41 @@ Both AIP and IDCP are managed **primarily medically**, with **close follow-up an
 
 ```mermaid
 flowchart TD
-    A1["Initial diagnosis of AIP"] --> C["Clinical symptoms<br/>(abdominal pain, obstructive jaundice)<br/>or other organ involvement"]
-    A2["Initial diagnosis of IDCP"] --> C
-    C --> D["Prednisone 40 mg/day × 4 weeks"]
-    D -->|"No response"| E["Consider alternative diagnosis"]
-    D -->|"Steroid intolerance or<br/>incomplete remission"| F["Rituximab induction"]
-    D -->|"Complete remission"| G["Prednisone taper by 5 mg per week"]
-    G -->|"High risk of relapse<br/>with proximal IgG4-SC"| H["Consider one of these regimens:<br/>• Prednisone 40 mg/day for 4–6 weeks,<br/>then gradual taper or low-dose maintenance steroids<br/>• Prednisone 40 mg/day + immunomodulator<br/>(MMF / 6-MP / AZA), steroid taper, then stop steroids<br/>• Rituximab induction<br/>• Rituximab induction and maintenance"]
-    G -->|"Relapse"| I["AIP"]
-    G -->|"Relapse"| J["IDCP"]
-    I --> H
-    J --> K["Prednisone 40 mg/day × 4 weeks,<br/>then taper by 5 mg per week"]
+    A1(["Initial diagnosis of AIP"]) -- "Clinical symptoms (abdominal pain,<br/>obstructive jaundice) or OOI" --> D["Prednisone 40 mg/day × 4 weeks"]
+    A2(["Initial diagnosis of IDCP"]) -- "Clinical symptoms (abdominal pain,<br/>obstructive jaundice) or OOI" --> D
+    D -- "No response" --> E(["Consider alternative diagnosis"])
+    D -- "Steroid intolerance or<br/>incomplete remission" --> F(["Rituximab induction"])
+    D -- "Complete remission" --> G["Prednisone taper by 5 mg per week"]
+    G -- "High risk of relapse<br/>with proximal IgG4-SC,<br/>or relapse of AIP" --> H(["Consider one of these regimens:<br/>• Prednisone 40 mg/day for 4–6 weeks,<br/>then gradual taper or low-dose maintenance steroids<br/>• Prednisone 40 mg/day + immunomodulator<br/>(MMF / 6-MP / AZA), steroid taper, then stop steroids<br/>• Rituximab induction<br/>• Rituximab induction and maintenance"])
+    G -- "Relapse of IDCP" --> K(["Prednisone 40 mg/day × 4 weeks,<br/>then taper by 5 mg per week"])
+    class A1,A2 start
+    class D,G test
+    class F,H,K act
+    class E stop
 ```
-
-*Figure 1 — management of initial presentation and of relapse in AIP and IDCP. MMF, mycophenolate mofetil; 6-MP, 6-mercaptopurine; AZA, azathioprine. ([[aga-2019-autoimmune-pancreatitis]])*
+*Management of the initial presentation and of relapse in AIP and IDCP*
+*Source: redrawn from AGA 2019 Figure 1*
+*[[aga-2019-autoimmune-pancreatitis|AGA 2019 Management of Autoimmune Pancreatitis]]*
+*AIP = autoimmune pancreatitis (type 1) · IDCP = idiopathic duct centric pancreatitis (type 2) · OOI = other organ involvement · IgG4-SC = IgG4-sclerosing cholangitis · MMF = mycophenolate mofetil · 6-MP = 6-mercaptopurine · AZA = azathioprine*
 
 ### Biliary Drainage and Surgery
 
 > [!pearl] The jaundice is treated with steroids, not a stent
-> **[[ercp|ERCP]] and biliary stenting are *rarely* indicated** for the obstructive jaundice of AIP: in **mild jaundice without signs of infection, steroid treatment alone can be performed safely without biliary stenting** [B]. **Both qualifiers carry the decision** — *mild* jaundice and *no signs of infection*; neither source gives a bilirubin threshold for "mild" or says what to do above it ([[aga-2019-autoimmune-pancreatitis]], [[okazaki-2017-aip-treatment-consensus]]).
+> **[[ercp|ERCP]] and biliary stenting are *rarely* indicated** for the obstructive jaundice of AIP: in **some cases of mild jaundice without signs of infection, steroid treatment alone can be performed safely without biliary stenting** [B]. **The qualifiers carry the decision** — *some cases*, *mild* jaundice and *no signs of infection*; neither source gives a bilirubin threshold for "mild" or says what to do above it ([[aga-2019-autoimmune-pancreatitis]], [[okazaki-2017-aip-treatment-consensus]]).
 
 - The case *for* drainage: **prevents biliary infection**, and **brushings separate IgG4-SC from biliary malignancy** [B] ([[brush-cytology|brush cytology]]).
 - **Surgery is indicated for suspected malignancy** ([[aga-2019-autoimmune-pancreatitis]]); it **may also help some refractory cases** [B] — poor medical response that would otherwise mean long-term biliary stenting.
 
 ### Monitoring After Treatment
 
-- **Do not follow serum IgG4 as a relapse test** — see [[#Relapse and Maintenance]] for the disagreement between the sources.
+- **Serum IgG4 after treatment** — the sources disagree ([[#Relapse and Maintenance]]).
 - **Do not re-biopsy** — histologic re-evaluation is not recommended after treatment.
 - **Expect imperfect restitution.** Despite the efficacy of corticosteroids, **normal pancreatic morphology and function may not be restored** — as the inflammation resolves the **fibro-atrophic component becomes more prominent**. Persistent abnormal morphology is therefore not, by itself, treatment failure.
 - Close follow-up for underlying malignancy is required, but **no modality, interval or duration is specified**.
 
 ### Relapse and Maintenance
 
-- **Up to 60% of AIP relapse after initial response — vs <10% of IDCP.** **Type 1 relapses hit the biliary system or the pancreas, type 2 only the pancreas.**
+- **Relapse risk by type:** [[#Classification / Typing]]. **Type 1 relapses hit the biliary system or the pancreas, type 2 only the pancreas.**
 - **Timing: during the taper or after discontinuation** — **67% after discontinuation**, 15% during taper, 18% on maintenance; **56% within 1 year, 76% within 2, 92% within 3** ([[okazaki-2017-aip-treatment-consensus]]).
 
 **Relapse predictors** (the consensus prefaces its own list with *"risk factors for relapsing remain poorly understood"*):
@@ -297,11 +301,11 @@ flowchart TD
 | **Remarkably high pre-treatment serum IgG4 — e.g. >4× ULN** | [[okazaki-2017-aip-treatment-consensus]] [B] |
 | **Persistently high serum IgG4 after steroid treatment** | [[okazaki-2017-aip-treatment-consensus]] [B] |
 | **Diffuse enlargement of the pancreas** | [[okazaki-2017-aip-treatment-consensus]] [B] |
-| **Proximal type of IgG4-SC** (56.1% relapse vs 25.7% without) | both |
+| **Proximal type of IgG4-SC** (any IgG4-SC: 56.1% relapsed vs 25.7% without) | both |
 | **Extensive multi-organ involvement (≥2 OOI)** | [[okazaki-2017-aip-treatment-consensus]] [B] |
 | **Elevated pre-treatment immunoglobulin E (IgE)** | [[aga-2019-autoimmune-pancreatitis]] |
 
-- **The sources disagree on post-treatment serum IgG4.** [[aga-2019-autoimmune-pancreatitis]] — newer, and what this page follows — finds **no value in following serum IgG4** to predict relapse or diagnose recurrence. [[okazaki-2017-aip-treatment-consensus]] makes persistently high post-treatment IgG4 both a level-B predictor and a maintenance indication (below), noting **69% of relapsing patients re-elevate IgG4 before the relapse**. **Do not decide on IgG4 alone** — pre-treatment IgE, pancreatic morphology and the OOI/stricture phenotype carry it.
+- ⚠ **The sources disagree on post-treatment serum IgG4.** [[okazaki-2017-aip-treatment-consensus]] — the international consensus, which this page follows — makes persistently high post-treatment IgG4 both a level-B predictor and a maintenance indication (below), noting **69% of relapsing patients re-elevate IgG4 before the relapse**; the Japanese data it cites showed more relapse with persistent IgG4 (30% vs 10%), but the international study found **no difference** (32.7% vs 31.4%). [[aga-2019-autoimmune-pancreatitis]], a practice column, finds **no value in following serum IgG4** to predict relapse or diagnose recurrence.
 - **What high risk buys:** long-term maintenance with steroids or an immunomodulator — **one of the four regimens in the [[#Management Algorithm]]**, given as alternatives with no immunomodulator or rituximab dose and no criterion for choosing among them.
 - **Relapsed IDCP is different** — repeat induction (**prednisone 40 mg/day × 4 weeks, taper 5 mg/week**), not one of the four.
 
@@ -312,7 +316,7 @@ flowchart TD
 | **No maintenance** | **Type 1 with low disease activity before treatment, and all type 2** [C]. Low activity = pancreas-only segmental/focal lesion, **no OOI**, complete radiological remission with normalized IgG/IgG4, rapid steroid response → **taper off within 3 months** |
 | **Maintenance** | Type 1 with **diffuse pancreatic enlargement** · **delayed radiological remission** · **persistently high serum IgG4 (>2× ULN) after treatment** · **≥2 OOI** · **proximal IgG4-SC before treatment** [B] |
 | **Maintenance regimen** | **Low-dose glucocorticoid 2.5–7.5 mg/day, up to 3 years**, stopping once radiological and serological improvement is established — or a steroid-sparing agent / rituximab |
-| **Relapse treatment** | No gold standard [B]. **Re-administer or increase steroid — usually the same dose as the initial course, tapered more slowly.** Immunomodulators (thiopurines, mycophenolate mofetil, methotrexate) **require 6–8 weeks of overlap with steroids** and are **not effective as single agents**; azathioprine added for relapse induced remission in **85%** |
+| **Relapse treatment** | No gold standard [B]. **Re-administer or increase steroid — usually the same dose as the initial course, tapered more slowly.** Immunomodulators (thiopurines, mycophenolate mofetil, methotrexate) — **thiopurines and mycophenolate require 6–8 weeks of overlap with steroids**; immunomodulators are **not effective as single agents**; azathioprine added for relapse induced remission in **85%** |
 
 ---
 

@@ -3,7 +3,8 @@ title: "International Consensus Diagnostic Criteria for Autoimmune Pancreatitis:
 category: source
 tags: [autoimmune-pancreatitis, aip, idcp, igg4, icdc, pancreas, diagnostic-criteria]
 created: 2026-10-27
-updated: 2026-11-02
+updated: 2026-12-08
+verified: 2026-12-08
 sources: []
 raw: "GI Guidelines/Other/Shimosegawa 2011 ICDC International Consensus Diagnostic Criteria Autoimmune Pancreatitis.pdf"
 ---
@@ -18,7 +19,7 @@ raw: "GI Guidelines/Other/Shimosegawa 2011 ICDC International Consensus Diagnost
 
 ## Summary
 
-The consensus of a working group convened at the 14th Congress of the International Association of Pancreatology (Fukuoka, 11–13 July 2010), merging the previously competing Japanese (JPS 2002/2006), Korean, Asian, HISORt and Italian criteria into one set. It is **the defining document for how autoimmune pancreatitis (AIP) is diagnosed** and the source of the **level 1 / level 2** vocabulary used everywhere since.
+The consensus of a working group convened at the 14th Congress of the International Association of Pancreatology (Fukuoka, 11–13 July 2010), developed after review of the existing criteria — JPS (2002, 2006), HISORt (2006, 2009), Korean (2007), Asian (2008), Mannheim (2009) and Italian (2003, 2009). It defines how autoimmune pancreatitis (AIP) is diagnosed with **level 1 / level 2** criteria.
 
 Its architecture: **five cardinal features** — **P** parenchymal imaging, **D** ductal imaging, **S** serology, **OOI** other organ involvement, **H** histology — plus an **optional sixth criterion, Rt (response to steroid)**. Each feature is graded **level 1** (higher diagnostic reliability) or **level 2**. The combination of features, read against whether parenchymal imaging is **typical** or **indeterminate**, yields **definitive** or **probable** **type 1 AIP** (lymphoplasmacytic sclerosing pancreatitis, LPSP — an IgG4-related disease), **type 2 AIP** (idiopathic duct-centric pancreatitis, IDCP), or **AIP–not otherwise specified**.
 
@@ -86,7 +87,7 @@ Two design decisions drive the whole document. First, **the enemy is pancreatic 
 - OOI may be established by **histology**, by **imaging** (proximal bile duct stricture, retroperitoneal fibrosis) or by **clinical examination** (salivary gland enlargement).
 
 ### Distinguishing type 1 from type 2
-- **Neither imaging nor steroid response distinguishes the types.** Only serology, OOI and histology do.
+- **On current knowledge, imaging and steroid response do not seem to distinguish the types.**
 - **Typical serological abnormalities and OOI are seen only in type 1.**
 - **Inflammatory bowel disease associates with both, more so with type 2.**
 - **Absence of serological abnormality or OOI does not imply type 2** — type 1 can also be seronegative and without OOI.
@@ -128,7 +129,8 @@ Two design decisions drive the whole document. First, **the enemy is pancreatic 
 - **[[igg4-related-cholangitis]]** — the OOI criteria (bile-duct stricture pattern, retroperitoneal fibrosis, salivary/lachrymal enlargement, renal involvement) and the >10 IgG4 cells/HPF threshold.
 
 ## Contradictions / Open Questions
-- **The serum IgG4 cut-point is written differently by the two sources.** This document's Table 2 gives level 1 serology as **IgG4 >2× ULN** and level 2 as **1–2× ULN**, deliberately in fold elevation only, because laboratory upper limits differ. [[aga-2019-autoimmune-pancreatitis]] reports it as **≥2× ULN** and attaches **280 mg/dL**; that absolute number is AGA's, not the ICDC's. Both are recorded on [[autoimmune-pancreatitis]] with their attributions. Otherwise no conflict: AGA 2019 names the same five cardinal features and remains the newer source on management.
-- **Western practice and ductal imaging.** The D criterion is built on endoscopic retrograde pancreatography, which the document itself notes Western endoscopists generally avoid in suspected AIP — so a level 1 D finding is often unobtainable in US practice, and the criteria are in effect applied without it.
+- **The serum IgG4 cut-point is written differently by the two sources.** This document's Table 2 gives level 1 serology as **IgG4 >2× ULN** and level 2 as **1–2× ULN**, deliberately in fold elevation only, because laboratory upper limits differ. [[aga-2019-autoimmune-pancreatitis]] reports it as **≥2× ULN** and attaches **280 mg/dL**; that absolute number is AGA's, not the ICDC's. Both are recorded on [[autoimmune-pancreatitis]] with their attributions. Otherwise no conflict: AGA 2019 lists the cardinal features as pancreatic imaging (parenchyma or ducts), serology, OOI, pancreatic histology and response to steroid therapy (steroid response counted as a cardinal feature, where the ICDC makes it an optional sixth criterion). AGA 2019 is a *Clinical Gastroenterology and Hepatology* "Here and Now: Clinical Practice" column, not a society guideline.
+- **Western practice and ductal imaging.** The D criterion is built on endoscopic retrograde pancreatography; the document notes Western endoscopists generally avoid injecting the pancreatic duct in patients with **obstructive jaundice** for fear of causing pancreatitis. In the West a diagnostic pancreatogram may serve as **collateral evidence** when imaging is not typical, or in seronegative patients without OOI (Figure 2 includes it).
+- **IBD in IDCP:** this document says ~30% of reported IDCP cases have associated inflammatory bowel disease; [[aga-2019-autoimmune-pancreatitis]] Table 1 gives 10%–20%. Both shown on [[autoimmune-pancreatitis]].
 - **The 2-week steroid-trial duration rests on a single study** (Moon et al.), which the document states explicitly.
 - **Burnt-out AIP is out of scope** — the criteria do not apply to it and the document says diagnosis at that stage is not easy.

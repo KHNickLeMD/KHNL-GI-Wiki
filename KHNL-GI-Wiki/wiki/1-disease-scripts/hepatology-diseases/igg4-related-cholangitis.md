@@ -3,8 +3,8 @@ title: "IgG4-Related Sclerosing Cholangitis (IgG4-SC)"
 category: disease-script
 tags: [igg4, igg4-related-disease, igg4-sclerosing-cholangitis, biliary, cholestasis, biliary-stricture, psc, cholangiocarcinoma, autoimmune-pancreatitis, corticosteroids, rituximab]
 created: 2026-10-10
-updated: 2026-11-16
-sources: [aasld-2022-psc, acg-2015-psc, aga-2019-autoimmune-pancreatitis, asge-2023-indeterminate-biliary-strictures, acg-2017-liver-chemistries, nccn-2026-biliary-tract-cancers, esge-2026-biliary-strictures]
+updated: 2026-12-08
+sources: [aasld-2022-psc, acg-2015-psc, aga-2019-autoimmune-pancreatitis, asge-2023-indeterminate-biliary-strictures, acg-2017-liver-chemistries, nccn-2026-biliary-tract-cancers, esge-2026-biliary-strictures, okazaki-2017-aip-treatment-consensus, shimosegawa-2011-icdc-autoimmune-pancreatitis]
 ---
 
 The biliary manifestation of immunoglobulin G4 (IgG4)-related disease, and **the one sclerosing cholangitis that responds to corticosteroids** — which is the whole reason it must be separated from [[primary-sclerosing-cholangitis|primary sclerosing cholangitis (PSC)]], where steroids do nothing, and from [[cholangiocarcinoma|cholangiocarcinoma (CCA)]], where a missed cancer is the cost of guessing wrong. It is the same disease process as type 1 [[autoimmune-pancreatitis|autoimmune pancreatitis (AIP)]] expressed in the bile duct, and pancreatic involvement accompanies it frequently.
@@ -103,20 +103,20 @@ IgG4-SC sits on the spectrum of IgG4-related disease. The full list of other org
 
 - **Read each threshold with its question.** The 280 mg/dL cutoff is an AIP criterion, in mg/dL; the 5.6 g/L cutoff is a biliary one, in g/L. **Do not merge them into a single rule.**
 - **False positives are real but uncommon at high titer** — patients with [[pancreatic-cancer|pancreatic cancer]] can have an elevated IgG4, but **only 1% exceed 280 mg/dL** ([[aga-2019-autoimmune-pancreatitis]]). A high-titer result is therefore informative; a mildly raised one is not.
-- ⚠ **The two guidelines disagree on what counts as a "marked" elevation.** [[acg-2015-psc]] defines marked elevation as **>140 mg/dL** (= 1.4 g/L); [[aasld-2022-psc]] puts the IgG4-SC-suggesting titer at **>5.6 g/L** (= 560 mg/dL), fourfold higher, and treats 1.4–2.8 g/L as an **indeterminate band requiring the IgG4/IgG1 ratio**. **AASLD 2022 governs this page** as the newer tier-1 source. ACG 2015 itself states the distinction "is not fully standardized."
-- **After treatment, serum IgG4 has no role.** It does **not** predict relapse and does **not** diagnose recurrence ([[aga-2019-autoimmune-pancreatitis]]) — see [[#Monitoring After Treatment]].
+- ⚠ **The two guidelines disagree on what counts as a "marked" elevation.** [[acg-2015-psc]] defines marked elevation as **>140 mg/dL** (= 1.4 g/L); [[aasld-2022-psc]] puts the IgG4-SC-suggesting titer at **>5.6 g/L** (= 560 mg/dL), fourfold higher, and treats 1.4–2.8 g/L as an **indeterminate band requiring the IgG4/IgG1 ratio**. **AASLD 2022 governs this page** as the newer tier-1 source.
+- **After treatment:** see [[#Monitoring After Treatment]] — the sources disagree on following serum IgG4.
 
 ### Imaging and Cholangiography
 
 - **[[mri-mrcp|Magnetic resonance imaging (MRI) / MRCP]] is the first imaging modality** for a suspected sclerosing cholangiopathy, and **[[ercp|ERCP]] should be avoided for diagnosis alone** ([[aasld-2022-psc]] GS 1, GS 3) — reserve it for tissue sampling or therapy of a relevant stricture.
-- **Look at the pancreas on the same study.** The features that identify the pancreatic half of the disease ([[aga-2019-autoimmune-pancreatitis]]): **diffuse parenchymal enlargement ("sausage shape")**, a **low-attenuating capsule ("rim enhancement")**, and **diffuse or multifocal narrowing of the pancreatic duct without upstream dilatation**. Their presence converts an indeterminate biliary stricture into a confident IgG4 diagnosis.
+- **Look at the pancreas on the same study.** The features that identify the pancreatic half of the disease ([[aga-2019-autoimmune-pancreatitis]]): **diffuse parenchymal enlargement ("sausage shape")**, a **low-attenuating capsule ("rim enhancement")**, and **diffuse or multifocal narrowing of the pancreatic duct without upstream dilatation**.
 - **Distinguish the two mechanisms of jaundice**, because only one is IgG4-SC: **distal biliary compression by pancreatic head swelling** (a pancreatic problem) vs a **proximal biliary stricture** (IgG4-SC proper, and the one tied to relapse risk).
 
 ### Tissue Acquisition and Histology
 
 **Histology is one leg of the diagnostic triad, and the stricture must usually be sampled anyway to exclude cancer.**
 
-- **Target: elevated IgG4-positive plasma cells in tissue** ([[aasld-2022-psc]]). On the pancreatic side the printed cutoff is **≥10 IgG4-positive cells per high-power field** ([[aga-2019-autoimmune-pancreatitis]], for AIP vs type 2 disease); **no ingested source prints a bile-duct–specific cell count.**
+- **Target: elevated IgG4-positive plasma cells in tissue** ([[aasld-2022-psc]]). On the pancreatic side the printed cutoff is **≥10 IgG4-positive cells per high-power field (HPF)** ([[aga-2019-autoimmune-pancreatitis]], for AIP vs type 2 disease). For extrapancreatic tissue **including endoscopic bile-duct biopsies**, ICDC level 2 OOI requires **both** marked lymphoplasmacytic infiltration without granulocytic infiltration **and abundant (>10 cells/HPF) IgG4-positive cells** ([[shimosegawa-2011-icdc-autoimmune-pancreatitis]]).
 - **Pancreatic sampling — biopsy, not aspiration.** [[endoscopic-ultrasound|Endoscopic ultrasound (EUS)]]-guided **fine-needle aspiration (FNA) cytology has poor sensitivity even with larger-diameter needles**; **fine-needle biopsy (FNB), which preserves gland architecture, is what gives the tissue diagnosis.** The ICDC recommends **core biopsy where there is a focal mass and/or obstructive jaundice, cancer has been excluded, and the diagnosis is unclear** ([[aga-2019-autoimmune-pancreatitis]]).
 - **Biliary sampling — the indeterminate-stricture pathway** ([[asge-2023-indeterminate-biliary-strictures]], all *conditional recommendations, very low quality of evidence*):
 
@@ -139,14 +139,14 @@ IgG4-SC sits on the spectrum of IgG4-related disease. The full list of other org
 | **Trigger to treat** | Clinical symptoms (abdominal pain, obstructive jaundice) **or** other organ involvement. An **asymptomatic** patient is treated only for a persistent pancreatic mass, **or persistent liver function test (LFT) abnormalities in the setting of IgG4-SC / OOI** — the biliary indication |
 | **Induction** | **Prednisone 40 mg/day × 4 weeks** |
 | **Complete remission** | **Taper by 5 mg per week** |
-| **No response** | **Reconsider the diagnosis** — do not escalate the dose |
+| **No response** | **Consider alternative diagnosis** |
 | **Steroid intolerance or incomplete remission** | **Rituximab induction** |
 
-- **Steroid response is ~100%** in the pancreatic disease, and failure to respond should move the clinician back toward malignancy rather than toward more steroid.
+- **Steroid response is ~100%** in the pancreatic disease ([[aga-2019-autoimmune-pancreatitis]] Table 1).
 
 ### Biliary Drainage
 
-- **[[ercp|ERCP]] and biliary stenting are *rarely* indicated for the obstructive jaundice** — the ICDC advises treating **mild jaundice with no signs of infection with steroid therapy alone** ([[aga-2019-autoimmune-pancreatitis]]).
+- **[[ercp|ERCP]] and biliary stenting are *rarely* indicated for the obstructive jaundice** — **in some cases of mild jaundice without signs of infection, steroid treatment alone can be performed safely without biliary stenting** (level B; [[okazaki-2017-aip-treatment-consensus]] CQ-3).
 - **Drainage is reserved for two situations: septic [[acute-cholangitis|cholangitis]], or a long-standing fibrotic stricture** ([[esge-2026-biliary-strictures]]). **Immunosuppression is the key treatment** and the stricture is not a stenting problem.
 - **When drainage is needed, balloon dilation is preferred; short-course stenting only if the stricture is refractory to dilation** ([[esge-2026-biliary-strictures]]).
 - **The decision turns on two qualifiers: *mild* jaundice and *no signs of infection*.** The source **defines neither** — no bilirubin threshold is given, and no guidance is offered for non-mild jaundice.
@@ -155,7 +155,7 @@ IgG4-SC sits on the spectrum of IgG4-related disease. The full list of other org
 
 ### Monitoring After Treatment
 
-- **Do not track serum IgG4** — no value for predicting relapse or diagnosing recurrence.
+- ⚠ **Serum IgG4 after treatment — the sources disagree.** [[okazaki-2017-aip-treatment-consensus|The 2017 international AIP treatment consensus]] lists **persistently high serum IgG4 after steroid treatment** as a relapse predictor (level B) and **IgG4 >2× ULN after treatment** as a maintenance indication in type 1 AIP; [[aga-2019-autoimmune-pancreatitis]] (a practice column) finds no value in following IgG4 to predict relapse or diagnose recurrence. Detail: [[autoimmune-pancreatitis#Relapse and Maintenance]].
 - **Do not re-biopsy** — histologic re-evaluation is not recommended after treatment.
 - **Follow-up must be close and must watch for occult malignancy**, but the source specifies **no modality, no interval and no duration**.
 
@@ -164,7 +164,7 @@ IgG4-SC sits on the spectrum of IgG4-related disease. The full list of other org
 - **Proximal IgG4-SC is itself the high-relapse marker.** The two stated risk factors are an **elevated pre-treatment immunoglobulin E (IgE)** and **OOI with a proximal bile duct stricture or IgG4-SC** ([[aga-2019-autoimmune-pancreatitis]]) — a patient on this page is, by definition, in the high-risk group.
 - Relapse occurs in **up to 60%** of AIP patients, **during the steroid taper or after discontinuation**.
 - **High risk warrants long-term maintenance** — one of the four regimens (prednisone 40 mg/day for 4–6 weeks then gradual taper or low-dose maintenance; prednisone plus an immunomodulator then steroid withdrawal; rituximab induction; rituximab induction and maintenance). The regimens, and the doses the source does and does not give, live on [[autoimmune-pancreatitis]].
-- ⚠ **The relapse decision cannot rest on the marker that made the diagnosis** — serum IgG4 is useless for it. Use the pre-treatment IgE and the stricture level instead.
+- Who gets maintenance (incl. the IgG4-based criteria): [[autoimmune-pancreatitis#Relapse and Maintenance]].
 
 ## See Also
 
@@ -181,3 +181,5 @@ IgG4-SC sits on the spectrum of IgG4-related disease. The full list of other org
 5. [[acg-2017-liver-chemistries|ACG 2017: Evaluation of Abnormal Liver Chemistries]]
 6. [[nccn-2026-biliary-tract-cancers|NCCN Clinical Practice Guidelines in Oncology: Biliary Tract Cancers (Version 1.2026)]]
 7. [[esge-2026-biliary-strictures|Biliary Stricture Management: European Society of Gastrointestinal Endoscopy (ESGE) Guideline (2026)]]
+8. [[okazaki-2017-aip-treatment-consensus|International Consensus for the Treatment of Autoimmune Pancreatitis (2017)]]
+9. [[shimosegawa-2011-icdc-autoimmune-pancreatitis|International Consensus Diagnostic Criteria for Autoimmune Pancreatitis: Guidelines of the International Association of Pancreatology (ICDC, 2011)]]
