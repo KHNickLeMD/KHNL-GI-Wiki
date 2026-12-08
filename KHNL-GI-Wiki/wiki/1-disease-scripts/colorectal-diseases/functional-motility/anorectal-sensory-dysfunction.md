@@ -3,9 +3,10 @@ title: "Anorectal Sensory Dysfunction"
 category: disease-script
 tags: [anorectal, rectal-sensation, rectal-hyposensitivity, rectal-hypersensitivity, rome-v, dgbi, fecal-incontinence, dyssynergic-defecation, biofeedback, colorectal]
 created: 2026-11-14
-updated: 2026-11-14
+updated: 2026-12-08
 sources: [rome-v-2026-anorectal-disorders]
 quality_reviewed: 2026-11-14
+verified: 2026-12-08
 ---
 
 ## Contents
@@ -70,8 +71,9 @@ First sensation is excluded from the hypersensitivity criteria because it is the
 | Enlarged rectum and/or increased rectal compliance | Secondary hyposensitivity |
 | Opioids ([[opioid-induced-constipation\|opioid-induced bowel dysfunction]]) | Secondary hyposensitivity |
 | Parkinson disease, spinal cord injury, diabetes | Secondary hyposensitivity |
-| Prolonged stool retention; stool-withholding behavior | Secondary hyposensitivity |
-| IBS with a history of physical or sexual abuse | Hyposensitivity may reflect psychological dissociation — "screening out" painful sensations |
+| Prolonged stool retention | Secondary hyposensitivity |
+| Stool-withholding behavior | Psychological factor that may contribute to hyposensitivity, FI and constipation |
+| IBS with a history of physical and sexual abuse | Hyposensitivity may reflect psychological dissociation — "screening out" painful sensations |
 | Reduced rectal capacity | Secondary hypersensitivity (urge FI: urgency tracks reduced capacity + hypersensitivity) |
 
 ---
@@ -91,7 +93,7 @@ First sensation is excluded from the hypersensitivity criteria because it is the
 ### Interpreting the Thresholds
 
 - **Hypersensitivity to the maximum tolerated threshold (or pain) is the most clinically relevant phenotype.**
-- Rome V prints **no normal threshold volumes or pressures** — abnormality is judged against the normal range of the balloon or barostat system used, so thresholds from different systems are not interchangeable.
+- Rome V prints **no normal threshold volumes or pressures** — abnormality is judged against the normal range of the balloon or barostat system used. Techniques (inflation rate, increments, volumes) vary, so the method should be specified.
 - The one published operative set: a study that required **≥2** thresholds below 2 SDs of healthy participants (rather than Rome V's ≥1) used **first sensation ≤20 mL, desire to defecate ≤80 mL, urgency to defecate or maximum tolerable volume ≤150 mL**.
 
 ---

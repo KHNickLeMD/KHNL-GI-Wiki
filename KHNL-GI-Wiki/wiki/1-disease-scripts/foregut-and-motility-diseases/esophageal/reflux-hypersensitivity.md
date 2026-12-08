@@ -3,9 +3,10 @@ title: "Reflux Hypersensitivity"
 category: disease-script
 tags: [esophagus, dgbi, heartburn, reflux, functional, rome-v]
 created: 2026-11-05
-updated: 2026-11-13
+updated: 2026-12-08
 sources: [rome-v-2026-functional-esophageal-disorders]
 quality_reviewed: 2026-11-13
+verified: 2026-12-08
 ---
 
 ## Contents
@@ -42,7 +43,7 @@ Reflux hypersensitivity is heartburn or chest pain with **physiologic acid expos
 - **"Optimized antisecretory therapy" = 8 weeks of optimized [[proton-pump-inhibitors|proton pump inhibitor (PPI)]] or [[potassium-competitive-acid-blockers|potassium-competitive acid blocker (PCAB)]] therapy.** Rome V specifies no dose beyond "optimized".
 
 > [!pearl] Belching or regurgitation alone is a different diagnosis
-> If belching and/or regurgitation are the **only** symptoms associated with reflux events, the answer is **[[rumination-syndrome|rumination]] or supragastric belching** — not reflux hypersensitivity ([[abdominal-bloating-and-distention]]).
+> Belching and regurgitation alone do not count toward reflux hypersensitivity. If they are the **only** symptoms associated with reflux events, consider an alternative diagnosis such as **[[rumination-syndrome|rumination]] or supragastric belching** ([[abdominal-bloating-and-distention]]).
 
 ### Separating It from Functional Heartburn and GERD
 
@@ -78,7 +79,7 @@ All three present as heartburn that fails a PPI. The reflux study separates them
 - [[functional-chest-pain|Functional chest pain]] — when chest pain predominates without heartburn
 - [[eosinophilic-esophagitis|Eosinophilic esophagitis]] — excluded histologically (<15 eosinophils/high power field)
 - [[rumination-syndrome|Rumination syndrome]] / supragastric belching — when regurgitation or belching is the reflux-associated symptom
-- [[achalasia]], [[esophagogastric-junction-outflow-obstruction|EGJOO]], distal esophageal spasm, hypercontractile esophagus — exclusionary major motor disorders
+- [[achalasia]], conclusive [[esophagogastric-junction-outflow-obstruction|EGJOO]], absent contractility, distal esophageal spasm, hypercontractile esophagus — exclusionary major motor disorders
 
 ---
 
@@ -108,7 +109,7 @@ Management parallels [[functional-heartburn]], starting with **reassurance and e
 - **Antisecretory therapy — response may be better here than in the other E-DGBIs.** Patients with an acid-sensitive esophagus may improve on standard or high-dose PPIs or PCABs; those whose triggers are weakly acid or nonacid reflux often remain refractory.
 - **Pain modulators are the cornerstone** — tricyclic antidepressants (TCAs), selective serotonin reuptake inhibitors (SSRIs), serotonin norepinephrine reuptake inhibitors (SNRIs), gabapentinoids. Direct evidence is limited.
   - **Citalopram**, placebo-controlled: **38.5% remained symptomatic vs 66.7% on placebo** (*P* = .021).
-  - **Imipramine 25 mg/day** reduced the proportion of symptomatic patients by 37.2% in a trial spanning functional heartburn and reflux hypersensitivity.
+  - **Imipramine 25 mg/day**, in a trial spanning functional heartburn and reflux hypersensitivity: response printed as "Patients −37.2%" (Table 2 of the source).
 - **[[brain-gut-behavioral-therapy|Psychological therapies]]** — gut-directed cognitive behavioral therapy, hypnosis, biofeedback — should be integrated into management when appropriate.
 - **[[antireflux-surgery|Antireflux surgery]]:** limited data suggest it **may help select patients, particularly those with a concurrent [[hiatal-hernia|hiatal hernia]]**. A randomized trial found it superior to medical therapy (PPI, [[baclofen]], desipramine) in refractory heartburn including reflux hypersensitivity, but response did not differ by acid burden. This is the one E-DGBI where surgery is not simply discouraged — it is to be **avoided** in functional heartburn and is **unsupported** in [[globus|globus]] alone.
 - **Endoscopic radiofrequency energy delivery showed no benefit** in a sham-controlled trial.

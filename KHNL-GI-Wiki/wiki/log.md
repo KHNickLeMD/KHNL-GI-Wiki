@@ -6,6 +6,22 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-08] lint | Lint pass ($10 cap)
+
+**Ingest:** nothing qualified. No untracked `raw/` files; 0 source pages at `ingest: partial`. Every non-lecture `raw/` file not named in a source page `raw:` line is the known set (7 USMSTF/ASGE co-published twins, NCCN ×3 EULA skip, IANS 2024 no text layer). Lectures gated, untouched.
+
+**Health check:** 0 unescaped alias pipes in tables; 0 `.DS_Store`.
+
+**Quality review queue:** top never-reviewed pages still all rest on NCCN source pages (EULA — awaiting Nick). Took verify-only pages whose source pages are all verified, single-source first.
+
+**Verification (fidelity-check → fresh subagent → main thread confirmed each finding against the raw file → changed lines re-checked by a second fresh subagent → `verified: 2026-12-08`):**
+- [[functional-chest-pain]] (~75 claims; Table 2 neuromodulator rows all supported): 1 management + 2 minor. **Management:** the requirements table said EoE is "confirmed histologically at <15 eosinophils/hpf" — inverted; Rome V uses <15 eos/hpf histology to *exclude* EoE before any E-DGBI diagnosis. Theophylline restored to the "cautious use" list. "Assess psychological comorbidity in every patient" → "is common" (Rome V says addressing it is essential, not to screen everyone).
+- [[reflux-hypersensitivity]] (~45 claims; all 19 SIGN lines read off rendered pages): 3 minor. Belching/regurgitation pearl: Rome V says rumination/supragastric belching "should be considered", not "the answer is". Differential motor-disorder list now says *conclusive* EGJOO (+ absent contractility). Imipramine 25 mg/d: Table 2 prints only "Patients −37.2%" — page no longer interprets it.
+- [[anorectal-sensory-dysfunction]] (~45 claims; all SIGN lines supported): 3 minor. "Physical **or** sexual abuse" → "physical **and** sexual" (Rome V wording). Stool withholding split from the secondary-cause list (Rome V lists it as a psychological factor that "may contribute"). Removed the inference "thresholds from different systems are not interchangeable" → Rome V's "the method should be specified".
+- **Copies fixed:** card anorectal-sensory-dysfunction [ef9005] (stool-withholding cloze removed, Back Extra "physical and sexual"; edited in place, `page_updated:` unbumped). Source pages [[rome-v-2026-functional-esophageal-disorders]] / [[rome-v-2026-anorectal-disorders]] already correct. [[defecation-disorders]] "physical or sexual abuse" is an ACG 2021 claim — not a copy.
+
+---
+
 ## [2026-12-07] lint | Quality review — release sweep, third run ($10 cap)
 
 **Queue:** the top 10 never-reviewed pages all cite NCCN source pages (EULA bars LLM use, so they wait for Nick's call), and were skipped. The run took verify-only pages whose source pages are all verified, shortest and fewest raw files first.

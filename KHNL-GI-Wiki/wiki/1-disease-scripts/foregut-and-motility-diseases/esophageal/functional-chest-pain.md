@@ -3,9 +3,10 @@ title: "Functional Chest Pain"
 category: disease-script
 tags: [esophagus, dgbi, chest-pain, noncardiac-chest-pain, functional, rome-v]
 created: 2026-11-05
-updated: 2026-11-15
+updated: 2026-12-08
 sources: [rome-v-2026-functional-esophageal-disorders]
 quality_reviewed: 2026-11-15
+verified: 2026-12-08
 ---
 
 ## Contents
@@ -50,7 +51,7 @@ Functional chest pain = **recurring retrosternal chest pain of presumed esophage
 ### Severity Assessment
 
 - **Rome V sets no severity grade for functional chest pain** — the criteria give only a floor: bothersome symptoms at least once a week.
-- **Assess psychological comorbidity in every patient.** Anxiety, depression and somatization are common in NCCP, chest pain is a common feature of panic attacks, and these patients often show higher levels of neuroticism.
+- **Psychological comorbidity is common.** Anxiety, depression and somatization are common in NCCP, chest pain is a common feature of panic attacks, and these patients often show higher levels of neuroticism.
 - These psychological factors track with **poorer quality of life, more frequent pain episodes and reduced treatment response**. Whether causal or consequential, **addressing them is essential to effective management**.
 
 ---
@@ -78,7 +79,7 @@ Testing sequence (cardiac clearance → antisecretory trial → endoscopy → re
 | Cardiac causes ruled out | Cardiac evaluation **before** any esophageal workup | Confirmation — typically from the patient's cardiologist or primary care physician — that symptoms are unrelated to concurrent or new coronary artery disease |
 | Symptoms persist despite acid suppression | **8 weeks of optimized [[proton-pump-inhibitors\|proton pump inhibitor (PPI)]] or [[potassium-competitive-acid-blockers\|potassium-competitive acid blocker (PCAB)]]** | Simple and cost-effective given the high prevalence of GERD within NCCP, and determines whether GERD is triggering the pain |
 | GERD excluded | [[upper-endoscopy\|Upper endoscopy]] (unclear role, but exclusionary value) + [[ambulatory-reflux-monitoring\|ambulatory reflux monitoring]] read by Lyon Consensus 2.0 | **≥LA grade B esophagitis**, or an abnormal reflux burden, means GERD rather than functional chest pain — Lyon 2.0 cut-points on [[reflux-testing]] |
-| Nonreflux esophagitis excluded | Mucosal biopsies — **considered only if the chest pain is meal-triggered** | EoE confirmed histologically at **<15 eosinophils/high power field** in the appropriate clinical context must be excluded before any E-DGBI diagnosis |
+| Nonreflux esophagitis excluded | Mucosal biopsies — **considered only if the chest pain is meal-triggered** | EoE must be excluded before any E-DGBI diagnosis — by histologic confirmation of **<15 eosinophils/high power field** in the appropriate clinical context |
 | Major motor disorders excluded | [[high-resolution-manometry\|High-resolution manometry (HRM)]] read by Chicago Classification version 4.0 | Achalasia, conclusive EGJOO, absent contractility, hypercontractile esophagus and distal esophageal spasm are exclusionary; **IEM and inconclusive EGJOO are not** |
 
 **Mechanism — why no test confirms it:**
@@ -96,7 +97,7 @@ Treatment primarily targets **neuromodulation of pain** ([[rome-v-2026-functiona
 
 - **Tricyclic antidepressants (TCAs), serotonin norepinephrine reuptake inhibitors (SNRIs) and trazodone — up to 50% effectiveness above placebo** in randomized trials; **selective serotonin reuptake inhibitors (SSRIs) show inconsistent results**.
 - **Side effects or stigma may limit use of neuromodulators.**
-- Alternative agents explored but requiring **cautious use because of potential side effects**: gabapentin, pregabalin, dronabinol.
+- Alternative agents explored but requiring **cautious use because of potential side effects**: gabapentin, pregabalin, dronabinol, theophylline.
 
 Randomized trials of neuromodulators bearing on chest pain (Table 2 of the source; response wording as printed there):
 
