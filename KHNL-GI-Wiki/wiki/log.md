@@ -6,6 +6,41 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-08] update | Card pass — dedup, stale verified pages, card quality review ($6 cap)
+
+**Dedup:** `anki-dupes.mjs` → 0 unjudged candidate pairs; nothing to merge.
+
+**New cards:** none — no verified page lacks a card file except the standing skips (peginterferon-alfa-2a, li-rads-treatment-response).
+
+**Stale verified pages re-correlated (page_updated → 2026-12-08):**
+- `reflux-hypersensitivity` — 4 → 4, no change needed
+- `functional-chest-pain` — 4 → 4; theophylline added to cautious-use list in Back Extra
+- `anorectal-sensory-dysfunction` — 6 → 6, already matched
+- `mast-cell-activation-syndrome` — 8 → 8; criteria note recut under 40 words with "severe" restored; BPA 7 Back Extra no longer implies Table 2 autoimmunity drugs are MCAS treatment; BPA 15 wording
+- `alpha-gal-syndrome` — 9 → 9, already matched
+
+**Card quality review (cards_reviewed → 2026-12-08):**
+- `entamoeba-histolytica-infection` 4 → 4, no change · `hemin` 4 → 4, no change · `heydes-syndrome` 3 → 3, no change · `operational-tolerance` 3 → 3, no change
+- `polymerase-proofreading-associated-polyposis` 4 → 4; dropped an unsupported "larger cohorts" line; pelvic-ultrasound line credited to ACG 2015
+- `vonoprazan` 4 → 4; b7c003 no longer calls dual therapy "the only" regimen usable without susceptibility data (removed at verification)
+- `resmetirom` 9 → 9; thyroid Back Extra corrected (free T4 fall, 3–6-month checks); "autoimmune-hepatitis-like case" replaced by the page's PBC case
+- `preprocedure-testing` 9 → 9; bilateral tubal ligation; hemoglobin note limited to Rec 7 triggers (risk-factor text moved to Back Extra); Rec 4/7/8 grades added
+- `angioectasia` 8 → 8; angiogram-prediction Back Extra (not on page) replaced with the page's refractory-bleeding regimen
+- `bismuth-quadruple-therapy` 7 → 7; salicylate allergy answer = "no bismuth subsalicylate" as printed
+- `glp-1-receptor-agonists` 7 → 7, no change · `centrally-mediated-abdominal-pain-syndrome` 6 → 6, no change · `brush-cytology` 3 → 3, no change · `fish` 2 → 2, no change · `uc-vs-crohns-comparison` 3 → 3, no change · `brca-pathogenic-variants` 1 → 1, no change · `il-23-and-il-12-23-inhibitors` 11 → 11, no change
+- `ibd-in-malignancy` 7 → 7; Back Extra table (IBD drug × cancer type) added to b14001
+- `lubiprostone` 6 → 6; diarrhea 6–14% labelled IBS-C
+- `heller-myotomy` 5 → 5; "sigmoid" and "up to 5%" removed (not on page); c8a005 recut with bolus-retention qualifier and Rec 19 wording
+- `postural-orthostatic-tachycardia-syndrome` 4 → 4; "about" dropped from 2 L / 10 g targets
+- `potassium-competitive-acid-blockers` 2 → 2; onset = maximal suppression day 1 vs PPI 3–5 days; note trimmed under 40 words
+- `low-fodmap-diet` 9 → 9; fructan challenge reworded to "significantly higher symptoms"; non-responder step as printed
+
+**Skipped:** `gastroenteropancreatic-neuroendocrine-tumors` (NCCN-sourced, page unverified — standing skip).
+
+**Build:** 5136 notes; only remaining problems are the pre-existing "cards stale" backlog (41).
+
+---
+
 ## [2026-12-08] lint | Quality review — release sweep ($10 cap)
 
 **Queue:** the top 10 never-reviewed pages (gallbladder-cancer → esophageal-cancer) all cite NCCN source pages (EULA bars LLM use; awaiting Nick) — skipped. First eligible never-reviewed page is [[acute-lower-gi-bleeding]] (2 unverified source pages, 4,800 words); on a $10 cap the run verified its source pages to unlock it and took short verify-only pages whose source pages are all verified.
