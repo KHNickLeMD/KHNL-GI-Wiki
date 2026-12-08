@@ -4,6 +4,7 @@ category: med
 tags: [porphyria, acute-hepatic-porphyria, heme]
 created: 2026-07-20
 updated: 2026-11-12
+verified: 2026-12-08
 sources: [aga-2023-acute-hepatic-porphyria]
 quality_reviewed: 2026-11-12
 ---

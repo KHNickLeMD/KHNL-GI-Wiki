@@ -36,7 +36,7 @@ Acute hepatic porphyrias (AHP) are rare inborn errors of heme metabolism in whic
 - **Suspicion is the whole diagnosis** — average delay ~15 years from symptom onset to diagnosis in the US and Europe.
 - Classic attack: **severe pain, usually abdominal and generalized, without peritoneal signs or abnormalities on cross-sectional imaging.**
 - Other neurovisceral features: nausea, vomiting, constipation, muscle weakness, neuropathy, tachycardia, systemic arterial hypertension. Attacks may include hyponatremia, hypomagnesemia, seizures.
-- ~90% of symptomatic patients are **women aged 15–50 y**; attacks rare before menses or after menopause. Some luteal-phase attacks are progesterone-triggered.
+- ~90% of symptomatic patients are **women**; attacks rare before menses or after menopause. Some luteal-phase attacks are progesterone-triggered.
 - **Whom to screen (Best Practice Advice [BPA] 1):** women 15–50 y with unexplained, recurrent severe abdominal pain without a clear etiology after an initial workup.
 - Diagnose **biochemically first**, then confirm genetically.
 - Low penetrance explains the gap between gene and disease: pathogenic-variant prevalence for acute intermittent porphyria (AIP) is **1 in 1300–1785**, vs symptomatic AHP ~**1 in 100,000**.
