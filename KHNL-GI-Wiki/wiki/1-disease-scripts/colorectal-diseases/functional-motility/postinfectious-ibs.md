@@ -3,9 +3,10 @@ title: "Postinfectious Irritable Bowel Syndrome (PI-IBS)"
 category: disease-script
 tags: [ibs, postinfectious-ibs, travelers-diarrhea, gastroenteritis, functional-gi, rome-v, giardia, campylobacter]
 created: 2026-05-19
-updated: 2026-11-13
+updated: 2026-12-09
 sources: [acg-2016-acute-diarrhea, acg-2020-ibs, rome-v-2026-dgbi, rome-v-2026-bowel-disorders, idsa-2017-infectious-diarrhea, aga-2019-lab-evaluation-functional-diarrhea-ibs-d]
 quality_reviewed: 2026-11-13
+verified: 2026-12-09
 ---
 
 Postinfectious irritable bowel syndrome (PI-IBS) is [[irritable-bowel-syndrome|irritable bowel syndrome (IBS)]] arising as a chronic sequela of [[acute-diarrhea|acute infectious gastroenteritis]], including traveler's diarrhea (TD). The defining idea is a paradigm shift: an **external event (the enteric infection) produces prolonged and permanent changes in gastrointestinal (GI) function that are *not* directly mediated by persistence of the infectious agent** ([[acg-2016-acute-diarrhea]]).
@@ -26,10 +27,10 @@ Postinfectious irritable bowel syndrome (PI-IBS) is [[irritable-bowel-syndrome|i
 ### Establishing the Diagnosis
 
 - **Apply conventional IBS criteria to a patient who has been sick with gastroenteritis or TD** ([[acg-2016-acute-diarrhea]], which framed the diagnosis around Rome III). There is **no separate criteria set for PI-IBS** — the antecedent infection plus the IBS criteria is the diagnosis.
-- **Current criteria are [[rome-v-2026-dgbi|Rome V]] (2026)**: pain or discomfort **≥3 days/month in the last 3 months** (Rome IV required ≥1 day/week), "abdominal discomfort" re-admitted, and the pain must **not be continuous**. The looser frequency bar means more post-infection patients now qualify. Full criteria and the Rome IV→V diff live on [[irritable-bowel-syndrome]].
+- **Current criteria are [[rome-v-2026-dgbi|Rome V]] (2026)**: pain or discomfort **≥3 days/month in the last 3 months** (Rome IV required ≥1 day/week), "abdominal discomfort" re-admitted, and the pain must **not be continuous**. Full criteria and the Rome IV→V diff live on [[irritable-bowel-syndrome]].
 - **No commercially available serologic or other diagnostic test confirms PI-IBS** — the diagnosis rests on the temporal link plus the IBS criteria ([[acg-2016-acute-diarrhea]]).
 - IBS can arise **within months** of the index infection ([[acg-2020-ibs]]).
-- **≥14 days of diarrhea is the duration that should trigger the thought.** Infectious Diseases Society of America (IDSA) **Recommendation 13**: in uncomplicated traveler's diarrhea, diagnostic testing is not recommended unless treatment is indicated, but **travelers with diarrhea lasting ≥14 days should be evaluated for intestinal parasitic infections**, *[[clostridioides-difficile|Clostridioides difficile]]* testing should be performed if antimicrobials were given in the **preceding 8–12 weeks**, and **[[inflammatory-bowel-disease|inflammatory bowel disease (IBD)]] and PI-IBS should be considered** for evaluation *(strong, moderate)* ([[idsa-2017-infectious-diarrhea]]). Both infectious and inflammatory causes are excluded before settling on PI-IBS.
+- **≥14 days of diarrhea is the duration that should trigger the thought.** Infectious Diseases Society of America (IDSA) **Recommendation 13**: in uncomplicated traveler's diarrhea, diagnostic testing is not recommended unless treatment is indicated, but **travelers with diarrhea lasting ≥14 days should be evaluated for intestinal parasitic infections**, *[[clostridioides-difficile|Clostridioides difficile]]* testing should be performed if antimicrobials were given in the **preceding 8–12 weeks**, and **[[inflammatory-bowel-disease|inflammatory bowel disease (IBD)]] and PI-IBS should be considered** for evaluation *(strong, moderate)* ([[idsa-2017-infectious-diarrhea]]).
 - IDSA also recommends that clinicians **evaluate people for postinfectious and extraintestinal manifestations** associated with enteric infections *(strong, moderate)* ([[idsa-2017-infectious-diarrhea]]).
 
 ### Triggers and Risk Factors
@@ -58,7 +59,7 @@ Postinfectious irritable bowel syndrome (PI-IBS) is [[irritable-bowel-syndrome|i
 - [[irritable-bowel-syndrome|IBS]] without an infectious trigger — same criteria, no antecedent gastroenteritis.
 - Persistent infection — e.g. [[giardiasis]], [[cryptosporidiosis]], [[entamoeba-histolytica-infection|amebiasis]]; PI-IBS is by definition *not* agent persistence, so an unresolved pathogen must be excluded. Parasitic infections in particular range from asymptomatic to chronic [[abdominal-bloating-and-distention|bloating]], diarrhea, and abdominal pain — **clinically similar to IBS** ([[acg-2020-ibs]]).
 - Brainerd diarrhea — the other cause IDSA pairs with PI-IBS for **chronic watery diarrhea often lasting a year or more**; its etiologic agent has not been identified ([[idsa-2017-infectious-diarrhea]], Table 3).
-- [[celiac-disease|Celiac disease]], [[microscopic-colitis|microscopic colitis]], [[small-intestinal-bacterial-overgrowth|small intestinal bacterial overgrowth (SIBO)]], [[bile-acid-diarrhea|bile acid diarrhea]] — organic mimics of postinfectious bowel symptoms.
+- [[celiac-disease|Celiac disease]], [[microscopic-colitis|microscopic colitis]], [[small-intestinal-bacterial-overgrowth|small intestinal bacterial overgrowth (SIBO)]], [[bile-acid-diarrhea|bile acid diarrhea]] — causes of chronic diarrhea covered by the IBS with diarrhea workup on [[irritable-bowel-syndrome]].
 - [[inflammatory-bowel-disease|IBD]] presenting after an enteric infection.
 
 ## Diagnostics

@@ -6,6 +6,21 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-09] lint | Quality review — release sweep ($10 cap)
+
+**Queue:** top 10 never-reviewed pages are NCCN-sourced except [[acute-lower-gi-bleeding]] (EULA bars LLM use; awaiting Nick) — skipped. Worked the first eligible pages.
+
+**Pages (fidelity-check → fresh verifier against the raw files → main thread confirmed each finding in the raw text → stamped 2026-12-09):**
+- [[acute-lower-gi-bleeding]] — review done last pass; this pass the independent check (~190 claims, both flowcharts read rendered): **0 management, 4 minor** — rectal/stercoral/NSAID ulcers are ACG "other common", only Dieulafoy and colorectal varices "less common" (portal-hypertension link on varices unsourced, removed); ACG Key Concept 8 is narrower than ASGE 2026 (source *known* anorectal/distal vs *strongly suspected*); "newer guidelines prefer mechanical therapy" → ACG 2023 Rec 10 (clips, EBL **or coagulation**, strong/moderate) and ASGE 2026 side-based band/clip; NG aspirate 28% scoped to the retrospective melena cohort. ASGE 2026 Figure 1 extravasation routing re-read at 150 dpi — page matches. `quality_reviewed:` + `verified:` set.
+- [[proctalgia-syndromes]] (verify-only; ~70 claims): 1 borderline management + 7 minor — unsourced "colonoscopy only if alarm features" removed; differential table (SRUS, pudendal neuralgia and every Key Features cell incl. "pelvic MRI" unsourced) → the Rome V exclusion list; sexual-abuse association direction fixed (women with abuse history had more LAS/PF); ACG "rare congenital form" and IAS thickening separated; LAS imaging vs manometric hypothesis separated; Mermaid labels re-attributed (F2c criteria 2 and 3; "hours to days" dropped; ARM/BET-not-advocated is ACG text, not Key concept 5); "no further testing" / "manage concurrently" trimmed to the source. 1 ABSENT (Rec 1 strong/very low) confirmed in ACG Table 7. `verified:` set.
+- [[postinfectious-ibs]] (verify-only; ~45 claims): 3 minor unsourced inferences removed or reworded (Rome V frequency change "more post-infection patients qualify"; IDSA Rec 13 "exclude before settling on PI-IBS"; celiac/MC/SIBO/BAD "mimics of postinfectious symptoms" → pointer to the IBS-D workup). `verified:` set.
+- [[biofeedback-therapy]] (verify-only; ~65 claims; 3 ABSENT grades confirmed in ACG text — DD strong/moderate, FI Rec 2 strong/moderate, levator Rec 1 strong/very low): **1 management** — pitfall said ACG 2021 requires **both** ARM and BET to be *abnormal*; ACG requires both to be *performed* (Key concept 4) and cites Rome IV's ≥2 abnormal tests; AGA 2026: "2 out of 3 abnormal tests are typically required" — callout now gives the US bar from AGA 2026. Minor: levator-trial balloon/relaxation findings were improvements in levator-tender patients, not enrolment criteria; stepwise correction at 2/6 weeks is Rome V's single illustrative patient; colectomy line "should be trialed" (not "required"), strong consensus is on avoiding colectomy with ileorectal anastomosis in DD. Copies: [[chronic-constipation]] states the rule correctly; no card copies. `verified:` set.
+- **Copies:** grep of `wiki/` for each wrong claim — none outside these pages ([[rome-v-2026-anorectal-disorders]]'s "IAS hypertrophy … hereditary form" is Rao's own wording, correct there). **Card copy fixed:** `proctalgia-syndromes` card file, proctalgia-fugax note Back Extra (congenital form vs IAS thickening separated; edited in place, `page_updated:` unbumped). No other card copies; all four card files go to the front of the card review queue (`verified:` newer than `cards_reviewed:`).
+
+**Not done (budget):** next verify-only pages with all sources verified — [[jaundice]], [[paracentesis]]; first non-NCCN review+verify pages — [[mesalamine-5-asa]], [[early-onset-colorectal-cancer]], [[antireflux-surgery]] (sources all verified); [[flip-panometry]] and [[subepithelial-lesion]] need source-page verification first. NCCN-sourced pages still top the queue (Nick's call).
+
+---
+
 ## [2026-12-09] lint | Lint pass — 06:00 ($10 cap)
 
 **Daily fetch:** nothing qualified — every *Scores* and *Guidelines* row on `needed-sources.md` is 🔒 or 🌐; no label rows. Downloaded nothing.

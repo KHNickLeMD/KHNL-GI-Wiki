@@ -3,9 +3,10 @@ title: "Biofeedback Therapy"
 category: advanced-procedure
 tags: [biofeedback, pelvic-floor, dyssynergic-defecation, defecation-disorders, fecal-incontinence, levator-ani, constipation, anorectal]
 created: 2026-06-01
-updated: 2026-11-16
+updated: 2026-12-09
 sources: [acg-2021-anorectal-disorders, aga-2026-refractory-constipation, rome-v-2026-dgbi, rome-v-2026-anorectal-disorders]
 quality_reviewed: 2026-11-14
+verified: 2026-12-09
 ---
 
 *Instrument-based pelvic floor retraining — the cornerstone of [[defecation-disorders|dyssynergic defecation]] management and a Strong-recommendation therapy for [[fecal-incontinence|fecal incontinence]] and levator ani syndrome. Delivered as a course of supervised sessions, not a single procedure.*
@@ -95,7 +96,7 @@ Suggested treatment protocol for anorectal biofeedback — American College of G
 *A = pretreatment (flat rectal pressure on push, paradoxical anal contraction); B = after 2 weeks (push effort improved, paradoxical contraction persists); C = after 6 weeks (rectal pressure rises with simultaneous anal relaxation)*
 
 - **Initial measures come first** — normalize stool form and give toileting position/behavior advice before or alongside the course.
-- **Correction is stepwise:** push effort improves before anal relaxation does — paradoxical contraction can still be present at 2 weeks and fully corrected by 6 weeks ([[rome-v-2026-anorectal-disorders]]).
+- **Correction can be stepwise:** in Rome V's illustrative patient, push effort improved before anal relaxation — paradoxical contraction still present at 2 weeks, fully corrected by 6 weeks ([[rome-v-2026-anorectal-disorders]]).
 - **Time to benefit: often up to 6 months of consistent practice** before benefit manifests. ([[aga-2026-refractory-constipation]])
 - **Confirming response: normalisation of the BET after biofeedback suggests the defecatory disorder (DD) has resolved.** ([[aga-2026-refractory-constipation]])
 - **In fecal incontinence (FI) the same protocol is re-aimed:** increase strength and coordination of the external anal sphincter without contracting the abdominal wall, and correct rectal sensation — in rectal hypersensitivity the goal is to *reduce* sensation so defecation can be postponed. Tailor to the specific anorectal dysfunction.
@@ -105,7 +106,7 @@ Suggested treatment protocol for anorectal biofeedback — American College of G
 ## Patient Selection
 
 - Requires objective anorectal physiology testing first: **ARM + BET** are required to diagnose a defecation disorder and to identify biofeedback candidates in levator ani syndrome ([[acg-2021-anorectal-disorders]]).
-- **What "abnormal ARM" means in levator syndrome** — the single trial behind the Strong recommendation selected patients by **failure to evacuate a 50 mL water-filled balloon** *plus* **manometric inability to relax the pelvic floor during simulated defecation**, in the setting of levator tenderness. Exclude overlapping pelvic conditions (chronic prostatitis in men, chronic pelvic pain syndrome in women) before a conservative trial.
+- **What "abnormal ARM" means in levator syndrome** — in the single trial behind the Strong recommendation, patients with levator tenderness who showed **failure to evacuate a 50 mL water-filled balloon** and **manometric inability to relax the pelvic floor during simulated defecation** often improved with biofeedback. Exclude overlapping pelvic conditions (chronic prostatitis in men, chronic pelvic pain syndrome in women) before a conservative trial.
 - Digital rectal examination is recommended in all patients with suspected defecation disorder — **75% sensitivity, 87% specificity** for dyssynergia. It also identifies structural abnormalities ([[anal-fissure|anal fissures]], [[hemorrhoids]], fecal impaction, descending perineum syndrome, anorectal cancer) and grades sphincter function.
 - **Symptoms that suggest a defecation disorder:** excessive straining, sense of anorectal blockage, manual maneuvers to facilitate evacuation, sense of incomplete evacuation.
 - **Baseline ARM + BET predict the outcome** and guide how the course is aimed.
@@ -114,7 +115,7 @@ Suggested treatment protocol for anorectal biofeedback — American College of G
 - **Predictors of a favorable outcome** in dyssynergic defecation ([[rome-v-2026-anorectal-disorders]]): **anal digitation**, **hard stools**, **greater patient motivation**, **undergoing ≥5 sessions**, and a **prolonged balloon expulsion time**. **Psychological distress adversely affects outcomes.**
 
 > [!pitfall] How many abnormal tests it takes is version-dependent
-> ACG 2021 requires **both** ARM and BET to be abnormal; **[[rome-v-2026-dgbi|Rome V]] (2026) requires difficult-evacuation symptoms plus only 1 of 3 abnormal tests** (balloon expulsion, manometry, **or** imaging) and has dropped anal EMG. ACG (a US guideline) governs here; Rome V's 1-of-3 bar is the conflicting international view. Version table: [[defecation-disorders]]; test detail: [[anorectal-manometry]].
+> **AGA 2026: 2 of 3 abnormal tests are typically required** to diagnose a defecation disorder ([[aga-2026-refractory-constipation]]); ACG 2021 cites the same Rome IV bar (at least 2 abnormal tests) and requires ARM and BET to be performed. **[[rome-v-2026-dgbi|Rome V]] (2026) requires difficult-evacuation symptoms plus only 1 of 3 abnormal tests** (balloon expulsion, manometry, **or** imaging) and has dropped anal EMG. The US guidelines govern here; Rome V's 1-of-3 bar is the conflicting international view. Version table: [[defecation-disorders]]; test detail: [[anorectal-manometry]].
 
 ---
 
@@ -136,7 +137,7 @@ Biofeedback is a **gate** that must be passed before the "refractory" label ([[a
 - **BPA 1:** refractory constipation is defined by infrequent and/or unsatisfactory bowel habits, with or without abdominal pain, **despite an adequate trial of lifestyle, dietary, medical, and/or pelvic floor biofeedback therapy when indicated** in adults meeting criteria for chronic constipation or constipation-predominant [[irritable-bowel-syndrome|irritable bowel syndrome (IBS)]].
 - **BPA 10:** surgical therapy for refractory constipation only after confirming slow-transit constipation **and excluding pelvic floor dysfunction** — i.e. an untreated defecation disorder must be excluded by ARM/BET ± biofeedback before an operation is considered.
 
-- **A biofeedback trial is required before colectomy.** It may normalise colonic transit in many patients with a DD; there is ample evidence and strong consensus for addressing the DD before colectomy with ileorectal anastomosis. Failure to address it first gives poor functional outcomes — persistent abdominal pain and constipation — and low satisfaction.
+- **Biofeedback should be trialed before colectomy** — it may normalise colonic transit in many patients with a DD; ample evidence supports addressing the DD before colectomy with ileorectal anastomosis, and there is strong consensus on avoiding that operation in patients with DD. Failure to address it first gives poor functional outcomes — persistent abdominal pain and constipation — and low satisfaction.
 
 See [[chronic-idiopathic-constipation]] for the full refractory pathway.
 

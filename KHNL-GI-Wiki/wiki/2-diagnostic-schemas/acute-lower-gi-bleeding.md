@@ -5,6 +5,8 @@ tags: [lower-gi-bleeding, lgib, hematochezia, diverticular, colonoscopy, hemorrh
 created: 2026-05-15
 updated: 2026-12-09
 sources: [asge-2026-lgib, acg-2023-lgib, asge-2014-lgib, acg-2021-ugib, asge-2015-bowel-preparation]
+quality_reviewed: 2026-12-09
+verified: 2026-12-09
 ---
 
 ## Contents
@@ -59,7 +61,7 @@ sources: [asge-2026-lgib, acg-2023-lgib, asge-2014-lgib, acg-2021-ugib, asge-201
   - **Blood urea nitrogen-to-creatinine (BUN:Cr) ratio >30** — likelihood ratio (LR) 7.5 (95% confidence interval [CI] 2.8–12.0); poor overall discrimination elsewhere (area under the receiver operating characteristic curve [AUROC] 0.63), cutoff **35** → specificity 90.1% ([[acg-2023-lgib]])
   - **BUN alone**, threshold **21 mg/dL** — specificity **93.0%** ([[acg-2023-lgib]])
 - **Blood clots in stool argue against UGIB** — LR **0.05** (95% CI 0.01–0.38).
-- **Nasogastric (NG) aspirate:** sensitivity **28%** → **routine NG tube not recommended** ([[acg-2023-lgib]]).
+- **Nasogastric (NG) aspirate:** sensitivity only **28%** for an upper GI source (retrospective cohort with melena) → **routine NG tube not recommended** ([[acg-2023-lgib]]).
 
 ---
 
@@ -77,7 +79,8 @@ sources: [asge-2026-lgib, acg-2023-lgib, asge-2014-lgib, acg-2021-ugib, asge-201
 | **Colitis** | [[inflammatory-bowel-disease\|Inflammatory bowel disease (IBD)]], infectious, [[radiation-proctopathy\|radiation proctopathy]] (rectal telangiectasias) ([[acg-2023-lgib]], [[asge-2014-lgib]]) |
 | [[nsaid-enteropathy\|NSAID colopathy]] | Ulcers and diaphragm-like strictures, mainly terminal ileum and right colon ([[asge-2014-lgib]]) |
 
-- **Less common:** rectal/stercoral ulcers, Dieulafoy lesion (aberrant submucosal vessel, minute mucosal defect), colorectal varices ([[portal-hypertension|portal hypertension]]) ([[acg-2023-lgib]]).
+- **Other common:** rectal/stercoral/NSAID-induced ulcers ([[acg-2023-lgib]]).
+- **Less common:** Dieulafoy lesion (aberrant submucosal vessel, minute mucosal defect), colorectal varices ([[acg-2023-lgib]]).
 - **No etiology found:** 23% with low colonoscopy use (UK audit) vs as low as 5% with high use ([[acg-2023-lgib]]).
 
 ---
@@ -214,7 +217,7 @@ flowchart TD
 - **Urgent colonoscopy — selected patients only:** high pretest probability of stigmata of recent hemorrhage (SRH) (e.g., postpolypectomy bleeding), hemostasis-expert team ([[acg-2023-lgib]]); **full bowel prep**, controlled setting, **full range of hemostasis devices** ([[asge-2026-lgib]]).
 
 **Preparation** *(regimens and scales: [[bowel-preparation]])*:
-- **Full bowel preparation unless strong suspicion of a distal source or iatrogenic bleeding at a known location** ([[asge-2026-lgib]], **Strong**, very low) → then colonoscopy or sigmoidoscopy **unprepped or with enema(s)**. ACG Key Concept 8 agrees (anorectal or distal colon source).
+- **Full bowel preparation unless strong suspicion of a distal source or iatrogenic bleeding at a known location** ([[asge-2026-lgib]], **Strong**, very low) → then colonoscopy or sigmoidoscopy **unprepped or with enema(s)**. ACG Key Concept 8 is narrower: unprepared evaluation or routine flexible sigmoidoscopy not recommended unless the source is **known** to be anorectal or distal colon.
 
 > [!pitfall] Radiation proctopathy still needs a full prep
 > A suspected distal source, but treated with argon plasma coagulation (APC) — so prep fully first: **colonic explosion** risk with APC at higher intestinal gas levels ([[asge-2026-lgib]]).
@@ -259,7 +262,7 @@ flowchart TD
 > A **colonoscope**-loading band ligator is **not readily available in North America**, and the scope must be withdrawn, loaded and reinserted — hard in a redundant colon, amid bleeding, with higher body mass index. **Mark the site with a clip and/or tattoo**; attempt only if **experienced and equipped** ([[asge-2026-lgib]]).
 
 - **Thermal:** at the **rim, not the base**, lower power, shorter duration. **OTSC:** early evidence promising. **Doppler probes:** no LGIB data ([[asge-2026-lgib]]).
-- [[epinephrine|Epinephrine]]: [[asge-2014-lgib|ASGE 2014]] Rec 9 (high quality) preferred epinephrine **combined with** thermal or clips; newer guidelines prefer mechanical therapy, epinephrine as adjunct only.
+- [[epinephrine|Epinephrine]]: [[asge-2014-lgib|ASGE 2014]] Rec 9 (high quality) preferred epinephrine **combined with** thermal or clips; ACG 2023 Rec 10 recommends through-the-scope clips, endoscopic band ligation or coagulation for diverticular stigmata (strong, moderate) ([[acg-2023-lgib]]); ASGE 2026 chooses band ligation or clipping by side ([[asge-2026-lgib]]).
 
 **Other lesions** ([[asge-2026-lgib]], ungraded):
 - **Vascular — [[angioectasia|angioectasias]], [[radiation-proctopathy|radiation proctopathy]]:** **APC**; rebleeding 7.4% after APC for bleeding angioectasias. Modes, settings, right-colon submucosal pre-injection: [[argon-plasma-coagulation]]. Clips if refractory ([[acg-2023-lgib]]).

@@ -3,9 +3,10 @@ title: "Proctalgia Syndromes"
 category: disease-script
 tags: [proctalgia, levator-ani, chronic-proctalgia, proctalgia-fugax, anorectal, pelvic-floor, colorectal]
 created: 2026-05-16
-updated: 2026-11-14
+updated: 2026-12-09
 sources: [acg-2021-anorectal-disorders, rome-v-2026-dgbi, rome-v-2026-anorectal-disorders]
 quality_reviewed: 2026-11-14
+verified: 2026-12-09
 ---
 
 ## Contents
@@ -33,10 +34,10 @@ quality_reviewed: 2026-11-14
 ```mermaid
 flowchart TD
     A(["Recurrent anorectal pain, other causes excluded by history and testing"]) --> B["Duration of the painful episodes"]
-    B -- "Seconds to minutes, pain-free between attacks (F2c criterion 2)" --> C["Digital rectal examination (Key concept 6)"]
+    B -- "Seconds to minutes, pain-free between attacks (F2c criteria 2 and 3)" --> C["Digital rectal examination (Key concept 6)"]
     C -- "Normal" --> D(["Proctalgia fugax: explanation and reassurance (Key concept 8)"])
-    B -- "30 min or longer, often hours to days (F2a criterion 2)" --> E["Traction on the puborectalis (Key concepts 3 and 4)"]
-    E -- "No tenderness" --> F(["Unexplained anorectal pain: manometry and balloon expulsion not advocated (Key concept 5)"])
+    B -- "30 min or longer (F2a criterion 2)" --> E["Traction on the puborectalis (Key concepts 3 and 4)"]
+    E -- "No tenderness" --> F(["Unexplained anorectal pain: manometry and balloon expulsion not advocated (ACG 2021 text)"])
     E -- "Tenderness" --> G["Levator ani syndrome: manometry + balloon expulsion test (Key concept 5)"]
     G -- "Abnormal" --> H(["Biofeedback, or electrogalvanic stimulation if unavailable (Recommendations 1 and 2)"])
     class A start
@@ -46,7 +47,7 @@ flowchart TD
 ```
 
 *Duration and the rectal examination decide both the diagnosis and who is offered biofeedback*
-*Source: built from the Rome V F2a and F2c duration criteria plus ACG 2021 key concepts 3, 4, 5, 6 and 8 (Table 6) and treatment recommendations 1 and 2 (Table 7); neither document prints an anorectal-pain algorithm*
+*Source: built from the Rome V F2a and F2c duration criteria plus ACG 2021 key concepts 3, 4, 5, 6 and 8 (Table 6), its proctalgia text and treatment recommendations 1 and 2 (Table 7); neither document prints an anorectal-pain algorithm*
 *[[acg-2021-anorectal-disorders|ACG 2021 Clinical Guidelines: Management of Benign Anorectal Disorders]] · [[rome-v-2026-anorectal-disorders|Anorectal Disorders (Rome V, 2026)]]*
 *F2a = levator ani syndrome · F2c = proctalgia fugax*
 
@@ -85,8 +86,8 @@ flowchart TD
 | **F2b** | Unexplained (unspecified) anorectal pain | Chronic idiopathic proctalgia syndrome |
 | **F2c** | Proctalgia fugax | Proctalgia fugax |
 
-- **Levator ani syndrome and unexplained anorectal pain:** a vague, dull ache or pressure sensation in the rectum, **worse sitting** than standing or lying down; episodes often last **hours or even days**. Left-sided tenderness was formerly thought more common, but DRE reproduced pain in **1 or more anal quadrants with similar pain severity**. The split between the two rests largely on 1 study, and Rome V applies the same evaluation and treatment discussion to both. Associated with psychological disturbance; prior sexual abuse was more prevalent in a case-control study.
-- **Proctalgia fugax:** sudden severe pain described as cramping, gnawing, aching or stabbing, uncomfortable to unbearable, then disappearing completely; attacks are infrequent — **fewer than 5 times per year in 51%** — often recalled as nocturnal but can occur anytime, and **interrupt activities in 50%**. Attacks are often triggered by stressful life events or anxiety. **Pathophysiology unknown** with no consistently identified trigger; abnormal smooth muscle contraction is proposed, and **internal anal sphincter hypertrophy/thickening with elevated resting pressure** has been reported in a hereditary form.
+- **Levator ani syndrome and unexplained anorectal pain:** a vague, dull ache or pressure sensation in the rectum, **worse sitting** than standing or lying down; episodes often last **hours or even days**. Left-sided tenderness was formerly thought more common, but DRE reproduced pain in **1 or more anal quadrants with similar pain severity**. The split between the two rests largely on 1 study, and Rome V applies the same evaluation and treatment discussion to both. Associated with psychological disturbance; in a case-control study, women with a history of sexual abuse had a higher prevalence of levator ani syndrome and proctalgia fugax.
+- **Proctalgia fugax:** sudden severe pain described as cramping, gnawing, aching or stabbing, uncomfortable to unbearable, then disappearing completely; attacks are infrequent — **fewer than 5 times per year in 51%** — often recalled as nocturnal but can occur anytime, and **interrupt activities in 50%**. Attacks are often triggered by stressful life events or anxiety. **Pathophysiology unknown** with no consistently identified trigger; abnormal smooth muscle contraction is proposed. ACG 2021 notes a **rare congenital form**, and separately patients with **internal anal sphincter thickening with elevated resting pressure**.
 
 ---
 
@@ -94,34 +95,27 @@ flowchart TD
 
 *Workup is history + DRE (algorithm above); the pelvic-floor testing limb — the ARM/BET evaluation that decides biofeedback eligibility — is on [[defecation-disorders]].*
 
-| Condition | Key Features |
-|-----------|-------------|
-| [[rectal-prolapse#Solitary Rectal Ulcer Syndrome\|Solitary rectal ulcer syndrome]] | Endoscopic ulceration; straining history |
-| Coccydynia | Tailbone pain; tenderness over coccyx |
-| Chronic pelvic pain syndrome (women) | Gynecological source; pelvic examination |
-| Chronic prostatitis (men) | Perineal/prostatic tenderness; urinary symptoms |
-| Pudendal neuralgia | Burning quality; sitting-provoked |
-| Levator spasm secondary to [[anal-fissure\|anal fissure]] or [[hemorrhoids]] | Structural cause present; treat underlying condition |
-| [[crohns-disease\|Crohn's]] perianal disease | Fistulas, skin tags, atypical fissures |
-| Endometriosis | Women; cyclical pain; pelvic magnetic resonance imaging (MRI) |
+Causes the Rome V criteria require excluded ([[rome-v-2026-anorectal-disorders]]):
+
+- **Anorectal:** [[anal-fissure|anal fissure]], thrombosed [[hemorrhoids]], malignancy, perianal abscess and fistula, [[inflammatory-bowel-disease|inflammatory bowel disease]]
+- **Pelvic:** chronic prostatitis (men), gynecologic causes of pelvic pain incl. endometriosis (women), coccygodynia, major structural disorders of the pelvic floor
 
 - Symptoms overlap substantially with **chronic prostatitis in men and chronic pelvic pain syndrome in women** — ACG endorses excluding these with appropriate testing **before** starting a trial of conservative treatment.
-- Prolapsed [[hemorrhoids]], chronic anal fissure, or other anorectal pathology **does not invalidate a diagnosis of proctalgia fugax** — manage concurrently.
+- Prolapsed [[hemorrhoids]], chronic anal fissure, or other anorectal pathology **does not invalidate a diagnosis of proctalgia fugax**.
 
 ---
 
 ## Diagnostics
 
-- **Proctalgia fugax:** clinical history and a **normal DRE alone are sufficient**; no further testing.
+- **Proctalgia fugax:** clinical history and a **normal DRE alone are sufficient** to diagnose it (ACG Key concept 6).
 - **Anoscopy and sigmoidoscopy:** in chronic anorectal pain, to exclude a fissure and identify mucosal disease.
 - **Cross-sectional imaging:** if perianal disease (abscess or fistula) is suspected.
 - **[[anorectal-manometry|ARM]] + BET:** in levator ani syndrome, to identify patients eligible for [[biofeedback-therapy|biofeedback]] — **not advocated in idiopathic chronic proctalgia / unexplained anorectal pain**. Defecography and the translumbosacral anorectal magnetic stimulation test may also be considered.
-- **[[colonoscopy|Colonoscopy]]:** only if rectal bleeding, change in bowel habit, or other alarm features.
 
 **What the physiology shows in levator ani syndrome:**
 
 - **85% of patients with levator tenderness had dyssynergia** on manometry — without constipation — in a randomized controlled trial (RCT) of 157 patients with chronic anorectal pain, and **reversal of the dyssynergia with biofeedback strongly predicted symptom relief**.
-- **34%** of patients with levator ani syndrome met criteria for dyssynergic defecation; elevated resting pressures and a more contracted puborectalis at rest and on straining have been shown on imaging.
+- **34%** of patients with levator ani syndrome met criteria for dyssynergic defecation; the syndrome is hypothesized to reflect excessive pelvic floor contraction (elevated resting pressures); 3-dimensional anal ultrasound showed a more contracted puborectalis at rest and on straining.
 - Weak anal sphincters and a **prolonged balloon expulsion time**.
 - Prolonged motor evoked potential latencies on translumbosacral anorectal magnetic stimulation, indicating lumbar or sacral plexus neuropathy.
 
