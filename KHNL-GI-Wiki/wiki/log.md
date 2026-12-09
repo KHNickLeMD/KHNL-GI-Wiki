@@ -6,6 +6,19 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-09] lint | Quality review — release sweep (manual, $10 cap)
+
+**Skipped (NCCN source, awaiting Nick):** queue top 10 — gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, gastric-adenocarcinoma, cholangiocarcinoma, esophageal-cancer.
+
+**Pages:**
+
+- [[obesity]] — verify-only (fidelity-check: 4 NOMATCH, all supported; fresh verifier read rendered PDF pages, ~115 claims; main thread confirmed each in the raw text → `verified: 2026-12-09`). **1 management:** BMI 30–40 shown as the AGA 2021 balloon selection criterion in the threshold table — it is only the US-trial enrolment range (implementation remark); row and caption credit removed (balloon "who" line already correct). Minor: metabolic benefits rescoped to balloon vs lifestyle (LDL trend only, no triglyceride benefit; no MASLD remission claim); ASMBS–IFSO "not denied solely on BMI" kept in its Asian-population context; Gelesis100 24-week trial added to the AOM-table caption exception; anesthesia-hold callout now includes diethylpropion (AGA 2022 points it to Rec 4); "common practice" line split to the guideline's wording (AOMs + balloon: minimal, high-risk-of-bias data, not common practice); unsourced "no confirmatory test" removed. **Copies fixed:** card eb7010 (endoscopic-bariatric-therapies) Back Extra — balloons have no AGA BMI range, US trials enrolled 30–40; edited in place, `page_updated:` unbumped. Other wiki copies already correct.
+- [[acute-lower-gi-bleeding]] — **reviewed, NOT verified** (budget ran out before the independent check; neither `quality_reviewed:` nor `verified:` set → requeues as verify-only work next pass). Slimmed 4,805 → ~3,300 words (excl. Mermaid); fidelity-check now ABSENT 0 · OTHER 0 · NOMATCH 0. Fixes: instability no longer given as HR >100 / shock index ≥1 (no guideline numbers; ASGE 2026's cited-RCT definition quoted, shock index ≥1 kept only as a CTA-positivity predictor); embolization 98%/15.7%/12.7% spliced two meta-analyses → all from the NBCA meta-analysis (98.8%); ischemic colitis no longer "second most common" (ASGE 2026: anorectal, neoplasia, colitides ~20% each); CKD dropped as angioectasia risk factor; postpolypectomy bleeding window 14 days, rarely 30; PCC Rec 3 scope (VKA, nonvalvular AF) added; PEG-volume citations split ACG 2023 vs ASGE 2015; unsupported differentials (endometriosis, anastomotic ulcer, SRUS), hematemesis alarm and "Oakland >8 not a mandate to admit" removed. New Mermaid redraw of ASGE 2026 Figure 1; ACG 2023 Figure 1 redraw kept; Oakland/SHA2PE tables compacted from rendered Table 3. Hemostasis/APC/epinephrine detail cut to links (owners already hold it). Headings renamed; no inbound anchors. Copy grep: no other wiki or card copies of the wrong claims. Card file needs re-check once the page is verified.
+
+**Not done:** next queue pages (pancreatic-fluid-collection-drainage etc.) — budget.
+
+---
+
 ## [2026-12-09] lint | Lint pass (manual, $10 cap)
 
 **Ingest:** nothing qualified. No untracked `raw/` files; 0 source pages at `ingest: partial`. Of 21 non-lecture `raw/` files not matched by a single-line `raw:`, 10 are named in list-form `raw:` blocks (ACG IBS, ACG celiac, AGA 2015 cysts, Baveno VII/VIII, Padova, Aloysius, ENDURO) or covered by [[acg-2024-hp-treatment]] / [[usmstf-2025-bowel-prep]]; the other 11 are the known set (7 USMSTF/ASGE co-published twins, NCCN ×3 EULA skip, IANS 2024 no text layer). Lectures gated, untouched.
