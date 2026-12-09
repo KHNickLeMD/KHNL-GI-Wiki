@@ -69,7 +69,7 @@ sources: [acg-2021-crc-screening, uspstf-2021-crc-screening, acs-2018-crc-screen
 
 - Corroborating modelling ([[aga-2020-young-adult-onset-crc]]): +6.2% life-years for +17% colonoscopies vs starting at 50. Modelled best balance: annual fecal immunochemical test (FIT) at **45–49**, colonoscopy **50–70** ([[aga-2022-noninvasive-crc-screening]]).
 - **Why 45:** CRC incidence in adults **40–49 rose nearly 15%** from 2000–2002 to 2014–2016, and **10.5%** of new CRC cases now occur under 50 ([[uspstf-2021-crc-screening]]).
-- **Over 75** ([[aga-2023-crc-screening-risk-stratification|AGA 2023]]): individualize screening *and* surveillance — **3.8%–6.8%** have an emergency visit or admission within 30 days of colonoscopy; benefit lags **≥5 y**, so life expectancy <5 y is unlikely to benefit.
+- **Over 75** ([[aga-2023-crc-screening-risk-stratification|AGA 2023]]): individualize screening *and* surveillance — **3.8%–6.8%** have an emergency visit or admission within 30 days of colonoscopy; colonoscopy needs **≥5 y** to reduce CRC risk, so with life expectancy <5 y the lag time is likely too long for **surveillance** colonoscopy to help.
 - **What tips the balance after 75** ([[aga-2026-surveillance-older-adults]], Best Practice Advice 6): **a 10-year life expectancy is needed to derive a survival benefit** from cancer screening, and **age alone is an insufficient marker of prognosis** — use comorbidity and frailty (Lee–Schonberg 4- to 14-year mortality index, ePrognosis), not the birthday.
   - **Prior normal screening lowers the risk further:** after a normal screening colonoscopy or stool test, CRC risk is **0.39% / 0.23% at 2 y** and **1.29% / 1.21% at 8 y** — below the general population.
   - **Yield at 76–85 is low:** only **0.2%–0.5%** are diagnosed with CRC; advanced adenomas are found in **6%–8%**.
@@ -223,7 +223,7 @@ Colonoscopist metrics (ACG Recs 13–16, FIT-positive adenoma detection threshol
 | **Hereditary syndromes** | Syndrome pages: [[lynch-syndrome]], [[familial-adenomatous-polyposis]], [[serrated-polyposis-syndrome]] | — |
 | **IBD** | Dysplasia surveillance, not screening — [[ulcerative-colitis]] / [[crohns-disease]] | — |
 
-- **[[aga-2023-crc-screening-risk-stratification|AGA 2023]]** (unrated Best Practice Advice): **any first-degree relative with CRC** = increased risk, especially if diagnosed **<50 y** (relative risk [RR] 3.26 vs 1.83 if ≥50 y) — no <60/≥60 split. Increased risk → **colonoscopy** is the test of choice.
+- **[[aga-2023-crc-screening-risk-stratification|AGA 2023]]** (unrated Best Practice Advice): **any first-degree relative with CRC** = increased risk, especially if diagnosed **<50 y** (relative risk [RR] 3.26 vs 1.83 if older than 50 y) — no <60/≥60 split. Increased risk → **colonoscopy** is the test of choice.
 - ⚠ AGA's "any FDR" heuristic governs *when to start*; the ACG <60/≥60 split still governs *interval intensity*.
 
 ---
