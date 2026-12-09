@@ -3,9 +3,10 @@ title: "EUS-Guided Gallbladder Drainage (EUS-GBD)"
 category: advanced-procedure
 tags: [eus-gbd, lams, acute-cholecystitis, gallbladder-drainage, cholecystoscopy, percutaneous-cholecystostomy, transpapillary-drainage, therapeutic-eus]
 created: 2026-07-23
-updated: 2026-11-11
+updated: 2026-12-09
 sources: [i-eus-2025-eus-gallbladder-drainage, aga-2023-eus-gallbladder-drainage, asge-2024-therapeutic-eus-biliary, acg-2025-eus-quality, tg18-2018-gallbladder-drainage]
 quality_reviewed: 2026-11-11
+verified: 2026-12-09
 ---
 
 # EUS-Guided Gallbladder Drainage (EUS-GBD)
@@ -46,7 +47,7 @@ Statement numbers throughout are the consensus document's own ([[i-eus-2025-eus-
 
 ### Surgical Risk
 
-- **"High surgical risk" has no numeric definition.** The American Gastroenterological Association (AGA) Clinical Practice Update (CPU) gives it qualitatively — **"significant medical comorbidities that would make laparoscopic cholecystectomy excessively risky"** ([[aga-2023-eus-gallbladder-drainage]]); [[asge-2024-therapeutic-eus-biliary|American Society for Gastrointestinal Endoscopy (ASGE) 2024]] says only "not surgical candidates at the time of intervention."
+- **"High surgical risk" has no numeric definition.** The American Gastroenterological Association (AGA) Clinical Practice Update (CPU) gives it qualitatively — **"significant medical comorbidities that would make laparoscopic cholecystectomy excessively risky"** ([[aga-2023-eus-gallbladder-drainage]]); [[asge-2024-therapeutic-eus-biliary|American Society for Gastrointestinal Endoscopy (ASGE) 2024]] gives none either — its Recommendation 5a population is patients "not candidates for cholecystectomy."
 - **i-EUS prefers no one score and asks for a multidisciplinary evaluation** of surgical risk instead — to stratify prognosis, assess the preoperative risk of complications and decide the treatment strategy (Statement 1). The scores it names:
 
 | Score | What it estimates | Detail given |
@@ -59,7 +60,7 @@ Statement numbers throughout are the consensus document's own ([[i-eus-2025-eus-
 | **Acute Cholecystitis Mortality Estimation** | Mortality | Chronic obstructive pulmonary disease + dementia + **age >80 y** + preoperative vasoactive amines; **92% accuracy**, in surgical and non-surgical candidates |
 | **Chole-Risk** | In-hospital and 30-day mortality and major morbidity | Derived in **1429 patients** |
 
-- All were validated primarily preoperatively and are only now being studied in non-surgical candidates; **age >80 y independently predicts postoperative complications and mortality**, worse than at 65–79 y. ([[i-eus-2025-eus-gallbladder-drainage]])
+- All were validated primarily preoperatively and are only now being studied in non-surgical candidates; **age is an independent risk factor for mortality**, and **>80 y** carries significantly more postoperative complications (worse outcomes than at 65–79 y). ([[i-eus-2025-eus-gallbladder-drainage]])
 - Also required for the transmural route: **no evidence of free gallbladder perforation**, able to tolerate [[endoscopy-sedation|anesthesia]] and a therapeutic endoscopic procedure. ([[aga-2023-eus-gallbladder-drainage]])
 - **Multidisciplinary discussion whenever a later cholecystectomy is possible** — the cholecystogastrostomy or cholecystoduodenostomy may complicate it. ([[acg-2025-eus-quality]])
 
@@ -94,7 +95,7 @@ Statement numbers throughout are the consensus document's own ([[i-eus-2025-eus-
 
 **Access route — duodenum vs stomach.** **Either is acceptable; personalize it** to the EUS window, any potential future surgical indication, and the **expected duration of LAMS indwelling** ([[i-eus-2025-eus-gallbladder-drainage]], Statement 11); no significant adverse event (AE) difference between routes has been shown. AGA authors prefer the **duodenal bulb** (prepyloric antral LAMS occlude with food more easily; antral contraction raises inward-migration risk), but the deciding factor is the point of **closest gallbladder–gastrointestinal (GI) wall apposition**; the distal stomach is easier for a surgeon to reach if the site later needs closure. ([[aga-2023-eus-gallbladder-drainage]])
 
-**Stent choice — use a LAMS** (Statement 7, 100% agreement). Across a systematic review of 21 studies (166 patients) technical and clinical success were similar (**90%–100%**) for all three constructs; the adverse events and failure modes were not:
+**Stent choice — use a LAMS** (Statement 7, 100% agreement). Across a systematic review of 21 studies (166 patients) technical (**90%–100%**) and clinical success were similar for all three constructs; the adverse events and failure modes were not:
 
 | Stent | Adverse events | Failure mode |
 |---|---|---|
@@ -103,7 +104,7 @@ Statement numbers throughout are the consensus document's own ([[i-eus-2025-eus-
 | **LAMS** (preferred) | **10%** | Large bore, wide flanges and an electrocautery tip give single-step deployment |
 
 - In a meta-analysis of 27 studies (1004 patients), **antimigratory SEMS and LAMS** improved clinical success (odds ratio [OR] 2.16, 95% CI 1.07–4.36) and reduced adverse events (OR 0.36, 0.14–0.98). ([[i-eus-2025-eus-gallbladder-drainage]])
-- **Diameter: ≥15 mm could be preferred when cholecystoscopy is scheduled** (Statement 8) — i.e. when access for lithotomy, gallbladder clearance or polyp removal is planned. A 102-patient comparison of 10 mm (n = 78) vs 15 mm (n = 24) found **no significant difference in clinical success or adverse events**; the DRAC 1 trial and an international consensus suggest 10 mm for small and 15 mm for large gallbladder stones.
+- **Diameter: ≥15 mm could be preferred when cholecystoscopy is scheduled** (Statement 8) — i.e. when access for lithotomy, gallbladder clearance or polyp removal is planned. A 102-patient comparison of 10 mm (n = 78) vs 15 mm (n = 24) found **no significant difference in clinical success or adverse events**; the DRAC 1 trial and another study recommended 10 mm for small and 15 mm for larger gallbladder stones; an international consensus also advised 15 mm for large stones.
 - **Perform in a fluoroscopy-equipped room** (Statement 10), with access to interventional radiology and pancreatobiliary surgery. Fluoroscopy matters most when converting a percutaneous drain and for prophylactic EUS-GBD, and is mandatory for the Seldinger multistep technique.
 - **Contracted gallbladder or poor lumen visualization →** inject **saline mixed with iodine contrast through a 19-gauge fine-needle aspiration needle** to distend the lumen before puncture (Statement 12); injection through an existing percutaneous tube does the same when converting.
 
@@ -117,7 +118,7 @@ Statement numbers throughout are the consensus document's own ([[i-eus-2025-eus-
 - **vs PT-GBD** (5 comparative studies, 488 patients, incl. the DRAC 1 international RCT): comparable success, but percutaneous drainage brings a longer stay, slower resolution, more reintervention, more postprocedure pain and **recurrent cholecystitis 20% vs 2.6% (P = .029)**. **vs ET-GBD:** ET-GBD has lower technical (**84% vs 98%**) and clinical (**91% vs 97%**) success, its dominant failure mode being cystic duct occlusion by tumor, stone or uncovered metal stent; it also cannot treat gallstones. ([[aga-2023-eus-gallbladder-drainage]]) Route-by-route relative risks: [[acute-cholecystitis]].
 
 > [!pitfall] Two findings that complicate the "EUS-GBD is best" headline
-> **Mortality.** A pooled analysis found EUS-GBD had higher clinical success than ET-GBD and PT-GBD but an **all-cause mortality of 26% vs 16.6% and 11.2% (P = 0.001)**, which i-EUS attributes to **selection bias** (EUS-GBD done in patients with lower overall survival). The Strong recommendation rests on adverse events, recurrence and reintervention, **not on mortality**.
+> **Mortality.** A pooled analysis found EUS-GBD had higher clinical success than ET-GBD and PT-GBD but an **all-cause mortality of 26% vs 16.6% and 11.2% (P = 0.001)**, which i-EUS attributes to **selection bias** (EUS-GBD done in patients with lower overall survival). The Strong recommendation rests particularly on the single RCT (Teoh et al.: fewer adverse events, recurrent cholecystitis, reinterventions and unplanned readmissions vs PT-GBD).
 > **No modality wins outright.** On network meta-analysis EUS-GBD led on recurrent cholecystitis, **ET-GBD on reintervention, unplanned readmission and mortality**, and PT-GBD on technical success, with **adverse-event risk comparable across all three** ([[i-eus-2025-eus-gallbladder-drainage]]).
 
 ## Follow-Up / Stent Management
@@ -129,7 +130,7 @@ Two options once cholecystitis resolves; **which one is an individualized decisi
 
 **Periprocedural and follow-up positions** ([[i-eus-2025-eus-gallbladder-drainage]]):
 
-- **No routine antibiotic prophylaxis** before EUS-GBD (Statement 13).
+- **Antibiotic prophylaxis: strongly consider** before EUS-GBD (Table 4 of [[acg-2025-eus-quality|ACG/ASGE 2025]]; prophylactic antibiotics are advisable before interventional EUS). i-EUS 2025 differs — it does not suggest routine prophylaxis (Statement 13); its question covered EUS-GBD for indications other than acute cholecystitis (malignant biliary obstruction, PT-GBD conversion), because patients with cholecystitis are usually already on antibiotics.
 - **Antithrombotics: manage as for a high-risk-for-bleeding endoscopic procedure** (Statement 14). But the drainage need can override: **in patients at high bleeding risk, or when antithrombotic therapy cannot be stopped, EUS-GBD can still be considered** on the clinical need for drainage.
 - **No routine medical therapy afterwards** (Statement 15) — nothing is given as standard once the stent is in; provide analgesia, for which no standardized protocol exists.
 - **Early oral refeeding (<48 h)** after an uncomplicated procedure (Statement 16, 100% agreement). Food impaction causing recurrent cholecystitis has been reported only weeks later.
@@ -142,7 +143,7 @@ From [[acg-2025-eus-quality|ACG/ASGE 2025 EUS quality indicators]]:
 
 - **Technical success in EUS-GBD: target >90%** (indicator 13, level of evidence 2B)
 - **Overall adverse-event rate after EUS-GBD: <20%** (indicator 20, level of evidence 2C)
-- Both targets sit **deliberately below published success rates**: the literature comes from expert centers and early experience with a novel procedure.
+- The technical-success target is set at a **conservative 90%** because publications largely come from expert centers and early literature on a novel procedure tends to exaggerate success; the adverse-event target reflects an overall morbidity range of <10% to 20%.
 
 ## Training
 

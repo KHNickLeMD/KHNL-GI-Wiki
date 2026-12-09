@@ -6,6 +6,27 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-09] lint | Lint pass (manual, $10 cap)
+
+**Ingest:** nothing qualified. No untracked `raw/` files; 0 source pages at `ingest: partial`. Of 21 non-lecture `raw/` files not matched by a single-line `raw:`, 10 are named in list-form `raw:` blocks (ACG IBS, ACG celiac, AGA 2015 cysts, Baveno VII/VIII, Padova, Aloysius, ENDURO) or covered by [[acg-2024-hp-treatment]] / [[usmstf-2025-bowel-prep]]; the other 11 are the known set (7 USMSTF/ASGE co-published twins, NCCN ×3 EULA skip, IANS 2024 no text layer). Lectures gated, untouched.
+
+**Health check:** 0 unescaped alias pipes in tables; 0 `.DS_Store`; 0 stubs.
+
+**Stalest pages:** GEP-NETs, somatostatin-analogs, colorectal-cancer, cirrhosis skipped (NCCN source, awaiting Nick). [[colorectal-cancer-screening]] (2026-11-10) not started — 6 unverified source pages, more than this budget; next pass starts with them. Took [[eus-guided-gallbladder-drainage]] (2026-11-11; reviewed, unverified) and its two unverified source pages.
+
+**Source pages verified (fidelity-check → fresh subagent → main thread confirmed each finding in the raw text → `verified: 2026-12-09`):**
+- [[tg18-2018-gallbladder-drainage]] (~45 claims; both questions and levels correct, signs read off rendered pages): 2 minor — author list (Ukai, Shikata, Noguchi added, "et al."), unsourced "companion to the diagnostic-criteria papers" framing removed; "answering one question" → core question (document has Q1 and Q2).
+- [[i-eus-2025-eus-gallbladder-drainage]] (~140 claims; all 22 statements with Table 1 strength/certainty/agreement): 6 minor — 14% immediate-dilation figure is the share dilated, outcomes not reported; lower morbidity accuracy belongs to the Clinical Frailty Score (vs Tokyo/ASA), not the reverse; 1429 patients = Chole-Risk, not P-POSSUM; OR 2.16/0.36 is for antimigratory SEMS **and LAMS**; Statement 6 certainty very low (Table 1), not low; ET-GBD is the preferred alternative **to surgery**. 142-patient RCT and 6-study meta-analysis labelled as Question 2 discussion; Statement 11 "with LAMS". Contradiction added: Statement 13 vs ACG/ASGE 2025 Table 4 on antibiotic prophylaxis.
+
+**Page verified — [[eus-guided-gallbladder-drainage]]** (fidelity-check → fresh verifier, ~110 claims → fixes → changed lines re-checked by a second fresh subagent, 31/31 supported → `verified: 2026-12-09`):
+- **1 management:** antibiotic prophylaxis gave only i-EUS's non-US "no routine prophylaxis"; now leads with [[acg-2025-eus-quality|ACG/ASGE 2025]] Table 4 "strongly consider", i-EUS difference and its scope (indications other than acute cholecystitis) surfaced.
+- **Minor:** ASGE 2024's "not surgical candidates at the time of intervention" was a PT-GBD-preferred subgroup, not its population → Rec 5a "not candidates for cholecystectomy"; age >80 line split into mortality vs complications; 90%–100% is technical success only; 10/15 mm by stone size credited to DRAC 1 and another study (consensus: 15 mm for large stones); Strong rec basis → "particularly the single RCT"; "both targets deliberately below" → only the 90% technical target, with ACG's reason.
+- **Copies fixed:** [[index]] row (antibiotic stance). Card file edited in place, `page_updated:` unbumped: [9b0014] prophylaxis line removed (feeding/medication only); new note [9b001b] (ACG/ASGE 2025, `{at:follow-up-stent-management}`) for "strongly consider". Deck not rebuilt this pass (05:00 card pass builds).
+
+**Paused by budget, nothing done:** slim long pages, stub expansion (0 stubs), coverage-gap fill, card pass, daily fetch (not the 06:00 pass).
+
+---
+
 ## [2026-12-08] lint | Quality review — release sweep (manual, $10 cap)
 
 **Queue:** `review-queue.py --pages 10` top 10 all cite an NCCN source page (EULA bars LLM use; awaiting Nick) → skipped. Took verify-only pages whose source pages are all verified (budget sizing: verify-only first).

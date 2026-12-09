@@ -3,7 +3,8 @@ title: "Tokyo Guidelines 2018: Management Strategies for Gallbladder Drainage in
 category: source
 tags: [acute-cholecystitis, gallbladder-drainage, ptgbd, percutaneous-cholecystostomy, etgbd, eus-gbd, lams, antithrombotics, tokyo-guidelines]
 created: 2026-10-20
-updated: 2026-10-20
+updated: 2026-12-09
+verified: 2026-12-09
 sources: []
 raw: "GI Guidelines/Other/Tokyo Guidelines 2018 Gallbladder Drainage (Mori).pdf"
 ---
@@ -11,7 +12,7 @@ raw: "GI Guidelines/Other/Tokyo Guidelines 2018 Gallbladder Drainage (Mori).pdf"
 ## Bibliographic Info
 
 - **Article:** [Mori Y, Itoi T, Baron TH, et al. Tokyo Guidelines 2018: management strategies for gallbladder drainage in patients with acute cholecystitis (with videos). *Journal of Hepato-Biliary-Pancreatic Sciences*. 2018;25(1):87–95.](https://doi.org/10.1002/jhbp.504)
-- **Authors:** Yasuhisa Mori, Takao Itoi, Todd H. Baron, Tadahiro Takada, Steven M. Strasberg, Henry A. Pitt, Anthony Yuen Bun Teoh, and the Tokyo Guidelines 2018 panel
+- **Authors:** Yasuhisa Mori, Takao Itoi, Todd H. Baron, Tadahiro Takada, Steven M. Strasberg, Henry A. Pitt, Tomohiko Ukai, Satoru Shikata, Yoshinori Noguchi, Anthony Yuen Bun Teoh, et al.
 - **Year:** 2018 (online 21 November 2017)
 - **Journal/Publisher:** Journal of Hepato-Biliary-Pancreatic Sciences — Japanese Society of Hepato-Biliary-Pancreatic Surgery
 - **DOI:** [10.1002/jhbp.504](https://doi.org/10.1002/jhbp.504)
@@ -19,7 +20,7 @@ raw: "GI Guidelines/Other/Tokyo Guidelines 2018 Gallbladder Drainage (Mori).pdf"
 
 ## Summary
 
-The Tokyo Guidelines 2018 (TG18) article on gallbladder drainage — the companion to the TG18 diagnostic-criteria and severity-grading papers — answering one question: in a patient with acute cholecystitis who is **too high-risk for cholecystectomy**, how should the gallbladder be drained? It is built on systematic reviews and new meta-analyses performed for TG18 (PRISMA-reported, Review Manager 5.3, Mantel-Haenszel random-effects, odds ratios).
+The Tokyo Guidelines 2018 (TG18) article on gallbladder drainage. Core question: in a patient with acute cholecystitis who is **too high-risk for cholecystectomy**, how should the gallbladder be drained? It is built on systematic reviews and new meta-analyses performed for TG18 (PRISMA-reported, Review Manager 5.3, Mantel-Haenszel random-effects, odds ratios).
 
 Its answer is conservative and **differs from current US practice**: **percutaneous transhepatic gallbladder drainage (PTGBD) is the standard**, and the endoscopic routes — endoscopic transpapillary gallbladder drainage (ETGBD) and endoscopic ultrasound (EUS)-guided gallbladder drainage (EUS-GBD) — are positioned as options **only in high-volume institutes with skilled pancreaticobiliary endoscopists**. The stated reason is not inferior outcomes but non-establishment: systematic reviews showed no significant difference between PTGBD and EUS-GBD in technical success, clinical success or adverse events, but nearly all endoscopic reports came from expert centres, so the techniques "have not yet been established as standard procedures."
 
@@ -96,7 +97,7 @@ Within the transpapillary route it takes no position between **endoscopic naso-g
 
 ## Relevance to Wiki
 
-- **[[acute-cholecystitis]]** — adds TG18's own drainage stance (and the contradiction with current US guidance below), the PTGBD technique and its Grade III caveat, the PTGBA position, the **antithrombotic/coagulopathy rules for percutaneous drainage** (previously absent from the wiki), and the ENGBD-vs-EGBS choice with its device sizes and failure modes.
+- **[[acute-cholecystitis]]** — adds TG18's own drainage stance (and the contradiction with current US guidance below), the PTGBD technique and its Grade III caveat, the PTGBA position, the **antithrombotic/coagulopathy rules for percutaneous drainage**, and the ENGBD-vs-EGBS choice with its device sizes and failure modes.
 - **[[eus-guided-gallbladder-drainage]]** — corroborates the existing LAMS-first position with older pooled data; nothing contradictory, nothing net-new on technique beyond what [[aga-2023-eus-gallbladder-drainage]] and [[asge-2024-therapeutic-eus-biliary]] already carry.
 - **[[ercp]]**, **[[anticoagulation-gi-bleeding]]** — the transpapillary route and the periprocedural antithrombotic rules.
 
