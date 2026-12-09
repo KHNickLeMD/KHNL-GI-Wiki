@@ -3,9 +3,10 @@ title: "AGA 2021 Clinical Practice Update: Chemoprevention for Colorectal Neopla
 category: source
 tags: [crc, colorectal-cancer, chemoprevention, aspirin, nsaids, metformin, calcium, vitamin-d, folic-acid, statins, adenoma, sessile-serrated-lesion, aga]
 created: 2026-09-06
-updated: 2026-09-06
+updated: 2026-12-09
 sources: []
 raw: "GI Guidelines/AGA/AGA 2021 CPU Chemoprevention for Colorectal Neoplasia.pdf"
+verified: 2026-12-09
 ---
 
 ## Bibliographic Info
@@ -29,9 +30,9 @@ raw: "GI Guidelines/AGA/AGA 2021 CPU Chemoprevention for Colorectal Neoplasia.pd
 
 A tier-1 source whose primary subject is **drug chemoprevention of colorectal neoplasia**. It evaluates the seven agents that have been tested in randomized trials — aspirin, non-aspirin nonsteroidal anti-inflammatory drugs (NSAIDs), metformin, calcium, vitamin D, folic acid, and statins — and issues **9 Best Practice Advice (BPA) statements**, of which only **four are positive**: low-dose aspirin in a narrowly defined average-risk group (BPA 1), aspirin after colorectal cancer [CRC] (BPA 2), and metformin in type 2 diabetes for prevention (BPA 4) and for mortality after CRC (BPA 5). The remaining five are explicit **"should not use"** statements — non-aspirin NSAIDs, calcium, vitamin D, folic acid, and statins.
 
-The decisive clinical fact is **latency**. Aspirin's benefit on CRC incidence and mortality is **not present in the first decade**: pooled analysis of 4 trials (n = 69,535) found no difference in CRC incidence 0–12 years after starting aspirin (relative risk [RR] 0.99), while 3 of those trials (n = 47,464) showed a **40% reduction 10–19 years after initiation** (RR 0.60). That is why BPA 1 restricts aspirin chemoprevention to patients **under 70 with a life expectancy of at least 10 years** — a patient who will not live through the latency window gets the bleeding risk without the benefit.
+The decisive clinical fact is **latency**. Aspirin's benefit on CRC incidence and mortality is **not present in the first decade**: pooled analysis of 4 trials (n = 69,535) found no difference in CRC incidence 0–12 years after starting aspirin (relative risk [RR] 0.99), while 3 of those trials (n = 47,464) showed a **40% reduction 10–19 years after initiation** (RR 0.60). BPA 1 limits aspirin chemoprevention to patients **under 70 with a life expectancy of at least 10 years**.
 
-The counterweight is bleeding, and it is quantified: aspirin at any dose raises major gastrointestinal (GI) bleeding (odds ratio [OR] 1.59) and intracranial bleeding (OR 1.34), **the risk does not fall meaningfully at doses ≤100 mg daily**, and **GI bleeding risk is greater still above age 70**. The ASPREE trial (n = 19,114, 96% aged ≥70) found *higher* CRC mortality in the aspirin arm (hazard ratio [HR] 1.77) at a median 4.7 years. Hence the CPU aligns with the US Preventive Services Task Force (USPSTF) and adds a cardiovascular gate — a **10-year cardiovascular disease (CVD) risk of at least 10%** — so that aspirin is only started in people who would plausibly benefit on cardiovascular grounds anyway, with CRC reduction as the long-latency bonus.
+The counterweight is bleeding, and it is quantified: aspirin at any dose raises major gastrointestinal (GI) bleeding (odds ratio [OR] 1.59) and intracranial bleeding (OR 1.34), **the risk does not fall meaningfully at doses ≤100 mg daily**, and **GI bleeding risk is greater still above age 70**. The ASPREE trial (n = 19,114, 96% aged ≥70) found *higher* CRC mortality in the aspirin arm (hazard ratio [HR] 1.77) at a median 4.7 years. Benefit has been consistently shown only in adults younger than 70 at risk of cardiovascular disease, so, consistent with the US Preventive Services Task Force (USPSTF), BPA 1 includes a **10-year cardiovascular disease (CVD) risk of at least 10%**.
 
 Several negative statements carry a **harm signal, not just an absence of benefit**, and these are the ones most likely to surprise: calcium supplementation was associated with an **increased delayed risk of sessile serrated lesions (SSLs; RR 2.66)**, the calcium + vitamin D combination with **RR 3.82 for SSLs 6–10 years after supplementation began**, and folic acid with **increased advanced and multiple adenomas**, increased non-colorectal (particularly prostate) cancers, and a possible excess of **right-sided serrated lesions**.
 
@@ -151,7 +152,7 @@ All three must hold before starting aspirin for chemoprevention:
 - **Observational benefit vs randomized harm — the recurring pattern.** Calcium, vitamin D and folic acid all look protective in cohort data and fail or cause harm in trials. The CPU resolves this in favor of the trials; read any observational figure alongside the trial result.
 - **Aspirin dose is genuinely unsettled in this source.** CRC incidence effect *"does not seem to differ by dose"*; adenoma recurrence with prior adenoma benefits at **81–160 mg/d** but **not at ≥300 mg/d**; the trial in patients with prior CRC used **325 mg**. BPA 1 says "low-dose" without printing a milligram figure. **The CPU never states a specific chemopreventive dose.**
 - **ASPREE points the other way in the elderly.** Higher CRC mortality with aspirin (HR 1.77) at median 4.7 years without increased incidence. The CPU absorbs this into the age-<70 criterion rather than treating it as a contradiction; recorded here because it is the strongest counter-evidence in the document.
-- **Metformin rests almost entirely on observational data** plus one small nondiabetic RCT (n = 151) — hence "may consider," and hence the restriction to patients with diabetes who have an independent indication.
+- **Metformin rests almost entirely on observational data** plus one small nondiabetic RCT (n = 151) — hence "may consider"; BPA 4 and 5 apply only to people with type 2 diabetes.
 - **Scope exclusions leave real gaps.** This source does not cover chemoprevention in [[lynch-syndrome]], [[familial-adenomatous-polyposis]], other hereditary syndromes, or [[inflammatory-bowel-disease|IBD]] — the populations in which chemoprevention is most often actually discussed. Aspirin in Lynch syndrome (CAPP2) is **not in this source**; do not attribute it here.
 - **Age is 2021-vintage.** The D-Health Trial was pending at publication ("not expected until at least 2025"). Re-check BPA 6 against any newer CRC-screening or chemoprevention guideline.
 

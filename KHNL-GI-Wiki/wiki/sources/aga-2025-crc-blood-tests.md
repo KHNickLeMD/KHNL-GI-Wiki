@@ -3,9 +3,10 @@ title: "AGA Clinical Practice Update on Current Role of Blood Tests for Colorect
 category: source
 tags: [crc, colorectal-cancer, screening, blood-test, liquid-biopsy, cfdna, guardant-shield, freenome, fit, colonoscopy, multicancer-detection, cost-effectiveness]
 created: 2026-06-27
-updated: 2026-10-17
+updated: 2026-12-09
 sources: []
 raw: "GI Guidelines/AGA/AGA 2025 CPU Blood Tests for CRC Screening.pdf"
+verified: 2026-12-09
 ---
 
 ## Bibliographic Info
@@ -92,5 +93,5 @@ Unnumbered and ungraded in the original; numbering here is the wiki's.
 ## Contradictions / Open Questions
 - **Positioning of blood tests vs the existing "Not Recommended — Septin-9" note in [[colorectal-cancer-screening]]:** American College of Gastroenterology (ACG) 2021 recommended against the older Septin-9 blood test; this 2025 CPU addresses newer cfDNA tests (Shield FDA/CMS-approved) without endorsing them as equivalent to FIT/colonoscopy — it positions them as acceptable mainly for patients who would otherwise decline all screening. Not a direct contradiction; the newer test class is distinct.
 - **USPSTF status:** Table 1 marks colonoscopy, FIT and MT-sDNA as USPSTF-endorsed and leaves Shield and Freenome unendorsed ("—"); CMS covers Shield but not Freenome. So FDA approval and CMS coverage have run ahead of USPSTF endorsement for blood tests.
-- **Author conflicts of interest are extensive and disclosed:** all four authors report financial relationships with blood- or stool-test companies, including Guardant and Freenome (royalties, consulting, stock/stock options). Weigh the "acceptable option" framing accordingly.
+- **Author conflicts of interest are extensive and disclosed:** Shaukat (royalties) and Ladabaum (consulting) report relationships with Guardant and Freenome; Ladabaum also holds stock options/stock in other companies; Lieberman has consulted for Universal DX, Geneoscopy and ColoWrap; Kanth reports a tissue-biomarker patent with no commercial products. Weigh the "acceptable option" framing accordingly.
 - **Unknowns flagged by the source:** optimal repeat interval, real-world uptake, whether improved participation compensates for lower efficacy, and downstream colonoscopy completion after a positive blood test.

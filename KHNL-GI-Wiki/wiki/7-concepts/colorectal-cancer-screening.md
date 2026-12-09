@@ -3,8 +3,9 @@ title: "Colorectal Cancer Screening"
 category: concept
 tags: [crc, colorectal-cancer, screening, colonoscopy, fit, gfobt, multitarget-stool-dna, septin-9, colonoscopy-quality, adenoma, colorectal]
 created: 2026-05-16
-updated: 2026-11-10
+updated: 2026-12-09
 sources: [acg-2021-crc-screening, uspstf-2021-crc-screening, acs-2018-crc-screening, aga-2026-surveillance-older-adults, usmstf-2021-crc-screening-age, aga-2023-crc-screening-risk-stratification, aga-2025-crc-blood-tests, aga-2021-crc-chemoprevention, aga-2022-noninvasive-crc-screening, usmstf-2016-fit-screening, aga-2020-young-adult-onset-crc, usmstf-2025-bowel-prep]
+verified: 2026-12-09
 ---
 
 ## Contents
@@ -63,18 +64,18 @@ sources: [acg-2021-crc-screening, uspstf-2021-crc-screening, acs-2018-crc-screen
 | 76–85 | Individualize — best for never-screened, fit for treatment | **Never screened** → consider screening **up to 85**, by age and comorbidity — Weak / Low | **Selectively offer — Grade C**, weighing **overall health, prior screening history and preferences**; applies to the **previously screened**, and the never-screened are more likely to benefit | Individualize by **preferences, life expectancy, health status, prior screening history** — *qualified* |
 | >85 | Not recommended | Not recommended (ungraded) | **Discontinue after 85** — evidence lacking and competing mortality likely precludes any survival benefit | **Discourage** continuing — *qualified* |
 
-- **ACS 2018 was the first US guideline to move the start age to 45**, three years ahead of USPSTF 2021. Its two-level strength vocabulary is ***strong* / *qualified*** — not the usual strong/weak pair. ***Qualified*** means clear evidence of benefit but less certainty about the balance of benefits and harms or about patients' values, so different individuals may reasonably decide differently; it is **not** a weaker belief in the disease burden. The age-45 start is *qualified* **only because no screening RCT enrolled below age 50** ([[acs-2018-crc-screening]]).
+- **ACS 2018 moved the start age to 45** three years ahead of USPSTF 2021. Its two-level strength vocabulary is ***strong* / *qualified*** — not the usual strong/weak pair. ***Qualified*** means clear evidence of benefit but less certainty about the balance of benefits and harms or about patients' values, so different individuals may reasonably decide differently; it is **not** a weaker belief in the disease burden. The age-45 start is *qualified* because of differences in the type and quality of evidence below 50 — three European guaiac-based fecal occult blood test trials enrolled from 45 but were underpowered for age subgroups ([[acs-2018-crc-screening]]).
 
 - **The USPSTF grades are now read off the statement itself**, not relayed through ACG. **Grade B at 45–49 rests on modelling, not trials:** no screening trial reported results separately for adults under 50, so the benefit estimate comes from CISNET models. What the 5 earlier years buy, per 1000 screened: **+2–3 CRC cases averted, +1 CRC death averted, +22–27 life-years** — about **8–10 extra days of life per person screened**. The cost is procedural: colonoscopy every 10 y from 45 adds **784 lifetime colonoscopies and 2 complications per 1000 screened**.
 
-- Corroborating modelling ([[aga-2020-young-adult-onset-crc]]): +6.2% life-years for +17% colonoscopies vs starting at 50. Modelled best balance: annual fecal immunochemical test (FIT) at **45–49**, colonoscopy **50–70** ([[aga-2022-noninvasive-crc-screening]]).
+- Corroborating modelling ([[aga-2022-noninvasive-crc-screening]], [[acs-2018-crc-screening]]): +6.2% life-years for +17% colonoscopies vs starting at 50. Modelled best balance: annual fecal immunochemical test (FIT) at **45–49**, colonoscopy **50–70** ([[aga-2022-noninvasive-crc-screening]]).
 - **Why 45:** CRC incidence in adults **40–49 rose nearly 15%** from 2000–2002 to 2014–2016, and **10.5%** of new CRC cases now occur under 50 ([[uspstf-2021-crc-screening]]).
 - **Over 75** ([[aga-2023-crc-screening-risk-stratification|AGA 2023]]): individualize screening *and* surveillance — **3.8%–6.8%** have an emergency visit or admission within 30 days of colonoscopy; colonoscopy needs **≥5 y** to reduce CRC risk, so with life expectancy <5 y the lag time is likely too long for **surveillance** colonoscopy to help.
-- **What tips the balance after 75** ([[aga-2026-surveillance-older-adults]], Best Practice Advice 6): **a 10-year life expectancy is needed to derive a survival benefit** from cancer screening, and **age alone is an insufficient marker of prognosis** — use comorbidity and frailty (Lee–Schonberg 4- to 14-year mortality index, ePrognosis), not the birthday.
+- **What tips the balance after 75** ([[aga-2026-surveillance-older-adults]], Best Practice Advice 1 discussion): **a 10-year life expectancy is needed to derive a survival benefit** from cancer screening, and **age alone is an insufficient marker of prognosis** — use comorbidity and frailty (Lee–Schonberg 4- to 14-year mortality index, ePrognosis), not the birthday.
   - **Prior normal screening lowers the risk further:** after a normal screening colonoscopy or stool test, CRC risk is **0.39% / 0.23% at 2 y** and **1.29% / 1.21% at 8 y** — below the general population.
   - **Yield at 76–85 is low:** only **0.2%–0.5%** are diagnosed with CRC; advanced adenomas are found in **6%–8%**.
   - **Harms (~26 per 1000) likely outweigh the benefit of finding CRC (2–3 per 1000)** in the never-screened older adult; screening endoscopy after 75 in patients with significant comorbidities was **not** associated with reduced CRC death and **was** associated with increased non-CRC and all-cause mortality.
-  - **FIT is the preferred noninvasive test in older adults** — it performs well at all ages, whereas the **specificity of multitarget stool DNA, stool RNA, and blood-based tests falls with age to as low as 80%**, driving false positives and unnecessary colonoscopy. Any patient choosing a noninvasive strategy must be **willing and healthy enough to undergo colonoscopy if it is positive**.
+  - **FIT may be preferred over other noninvasive tests in older adults in whom minimizing unnecessary colonoscopy is a priority** — it performs well at all ages, whereas the **specificity of multitarget stool DNA, stool RNA, and blood-based tests falls with age to as low as 80%**, driving false positives and unnecessary colonoscopy. Any patient choosing a noninvasive strategy must be **willing and healthy enough to undergo colonoscopy if it is positive**.
   - Stopping *polyp surveillance* in this age group — including the 5-year CRC risks by polyp history and the decision algorithm — lives on [[colonoscopy-surveillance]].
 
 ---
@@ -107,7 +108,7 @@ sources: [acg-2021-crc-screening, uspstf-2021-crc-screening, acs-2018-crc-screen
 | Multi-target stool DNA (MTsDNA, Cologuard) | 3 y | If colonoscopy/FIT declined — Conditional / Very low (Recs 5, 8) | If colonoscopy and FIT declined — Strong / Low | + (**1–3 y**) |
 | Flexible sigmoidoscopy | 5–10 y | Same — Conditional / Very low | Same — Strong / High | + (5 y alone; **10 y + annual FIT**) |
 | Computed tomography (CT) colonography | 5 y | Same — Conditional / Very low | Same — Strong / Low | + (5 y) |
-| Colon [[capsule-endoscopy\|capsule]] | 5 y | Same — Conditional / Very low | Only if **all** above declined — Weak / Low | **Excluded** |
+| Colon [[capsule-endoscopy\|capsule]] | 5 y | Same — Conditional / Very low | Only if **all** above declined, and if available — Weak / Low | **Excluded** |
 | High-sensitivity guaiac fecal occult blood test (gFOBT) | 1 y | +* | No comment* | + (1 y) |
 | Septin 9 (blood) | — | **Suggest against** — Conditional / Very low (Rec 6) | Not recommended* | **Excluded** |
 
@@ -118,7 +119,7 @@ sources: [acg-2021-crc-screening, uspstf-2021-crc-screening, acs-2018-crc-screen
 
 - **The USPSTF excludes three test classes outright — serum tests, urine tests and capsule endoscopy** — for limited evidence, since other effective tests exist. That is why colon capsule and Septin 9 are *excluded* above rather than simply unendorsed.
 - **The USPSTF does not rank its strategies**; all seven are offered as equivalent options and the choice is framed as an adherence and implementation problem.
-- **MTsDNA interval:** USPSTF gives **1–3 y**, ACG/USMSTF 3 y — use **3 y**. (USPSTF modelling found **annual** MTsDNA inefficient: ~850 extra follow-up/surveillance colonoscopies per 1000 screened versus annual FIT, and every-2-year ~300 extra.)
+- **MTsDNA interval:** USPSTF gives **1–3 y**, ACG/USMSTF 3 y — use **3 y**. (USPSTF modelling: annual MTsDNA adds ~850 follow-up/surveillance colonoscopies per 1000 screened versus annual FIT, every-2-year ~300; **every-3-year** MTsDNA did not give an efficient balance of colonoscopy burden vs life-years gained.)
 - Flexible sigmoidoscopy: left colon only, less effective in women. CT colonography: needs prep, misses flat and sessile serrated lesions, extracolonic findings in 27%–69% ([[acg-2021-crc-screening]]).
 - FIT has replaced gFOBT (adherence, no diet restriction, fewer samples).
 - **An average-risk screening colonoscopy with an otherwise inadequate preparation but a well-visualized descending colon, sigmoid and rectum** (e.g. ascending or transverse colon inadequate) — reasonable to revisit screening options with the patient and the referring clinician. If the patient opts to treat the limited exam as a **flexible sigmoidoscopy** and prefers not to repeat the colonoscopy, **screen again by sigmoidoscopy or colonoscopy in 5 y**, or with a nonendoscopic test endorsed by USMSTF and USPSTF ([[usmstf-2025-bowel-prep]]). Repeat-colonoscopy intervals after an inadequate preparation: [[bowel-preparation]].
@@ -188,7 +189,7 @@ Modelled effect of each program (4 validated models):
 | Triennial Guardant Shield | 24%–47% | 53%–59% |
 
 - **Poor APL and stage 1 detection** → less prevention, fewer curable cancers; triennial Shield is less effective and costlier than FIT or colonoscopy (still inferior at $300).
-- **Use:** patients who decline all other screening (offering it raised uptake 17.5%). **Substituting** it for FIT/colonoscopy causes net harm unless participation rises ≥35%. Positive → colonoscopy is mandatory.
+- **Use:** patients who decline all other screening (offering it raised uptake 17.5%). **Substituting** it for FIT/colonoscopy gives inferior CRC outcomes; to match FIT/colonoscopy, participation would need to be ≥35% higher. Positive → colonoscopy is mandatory.
 - Multicancer detection tests (e.g., Galleri) and interval blood tests between colonoscopies: premature.
 
 ---
@@ -224,13 +225,13 @@ Colonoscopist metrics (ACG Recs 13–16, FIT-positive adenoma detection threshol
 | **IBD** | Dysplasia surveillance, not screening — [[ulcerative-colitis]] / [[crohns-disease]] | — |
 
 - **[[aga-2023-crc-screening-risk-stratification|AGA 2023]]** (unrated Best Practice Advice): **any first-degree relative with CRC** = increased risk, especially if diagnosed **<50 y** (relative risk [RR] 3.26 vs 1.83 if older than 50 y) — no <60/≥60 split. Increased risk → **colonoscopy** is the test of choice.
-- ⚠ AGA's "any FDR" heuristic governs *when to start*; the ACG <60/≥60 split still governs *interval intensity*.
+- ⚠ AGA 2023 suggests treating **any** family history of CRC, irrespective of the relative's age, as high risk warranting more intensive screening ([[aga-2023-crc-screening-risk-stratification]]); ACG 2021 Rec 11 returns an FDR diagnosed at ≥60 to average-risk screening — the two US sources differ; AGA 2023 is newer.
 
 ---
 
 ## Chemoprevention of Colorectal Neoplasia
 
-- [[aga-2021-crc-chemoprevention|AGA 2021]] covers **average risk only** — not diet, hereditary syndromes, or IBD (there, inflammation control: [[ulcerative-colitis]]). Ungraded; **"should"** = more robust evidence, **"may"** = less.
+- [[aga-2021-crc-chemoprevention|AGA 2021]] covers average-risk adults and people with a history of CRC (BPA 2, 5, 9) — not diet, hereditary syndromes, or IBD (there, inflammation control: [[ulcerative-colitis]]). Ungraded; **"should"** = more robust evidence, **"may"** = less.
 
 ### Aspirin — use it, in a narrowly defined group
 

@@ -3,9 +3,10 @@ title: "Screening for Colorectal Cancer: US Preventive Services Task Force Recom
 category: source
 tags: [colorectal-cancer, screening, fit, sdna-fit, colonoscopy, ct-colonography, flexible-sigmoidoscopy, uspstf, prevention]
 created: 2026-11-09
-updated: 2026-11-09
+updated: 2026-12-09
 sources: []
 raw: "GI Guidelines/Other/USPSTF 2021 Screening for Colorectal Cancer Recommendation Statement (Davidson).pdf"
+verified: 2026-12-09
 ---
 
 ## Bibliographic Info
@@ -18,7 +19,7 @@ raw: "GI Guidelines/Other/USPSTF 2021 Screening for Colorectal Cancer Recommenda
 
 ## Summary
 
-The US Preventive Services Task Force (USPSTF) recommendation statement that **moved the US starting age for average-risk colorectal cancer (CRC) screening from 50 to 45**, replacing the 2016 statement. It is the document behind the age-45 grade that payers and quality programs cite.
+The US Preventive Services Task Force (USPSTF) recommendation statement that **moved the US starting age for average-risk colorectal cancer (CRC) screening from 50 to 45**, replacing the 2016 statement.
 
 Three lettered recommendations: **Grade A** for ages 50–75, **Grade B** for ages 45–49, and **Grade C** — selectively offer, individualized — for ages 76–85 in adults previously screened. The 2016 statement's position that screening be **discontinued after age 85** is continued. The 45–49 extension rests on moderate certainty of moderate net benefit, driven by Cancer Intervention and Surveillance Modeling Network (CISNET) modeling rather than by direct trial evidence in that age band: no screening trial reported results separately for adults younger than 50.
 
@@ -41,7 +42,7 @@ The statement devotes a dedicated section to **CRC in Black adults** — higher 
 
 ### Population to whom this applies
 - **Asymptomatic adults 45 years or older at average risk** — defined as **no prior diagnosis of colorectal cancer, adenomatous polyps, or inflammatory bowel disease**, and **no personal diagnosis or family history of a known genetic disorder predisposing to high lifetime CRC risk** (such as Lynch syndrome or familial adenomatous polyposis).
-- **All adults 45 or older should be offered screening even if other risk factors are absent.** Family history of CRC without a known inherited syndrome, male sex, obesity, diabetes, long-term smoking and unhealthy alcohol use raise risk but do not change the offer.
+- **All adults 45 or older should be offered screening even if other risk factors are absent.** Family history of CRC without a known inherited syndrome, male sex, obesity, diabetes, long-term smoking and unhealthy alcohol use are associated with higher incidence; screening is offered at 45 even when they are absent.
 
 ### Recommended screening strategies and intervals
 *The USPSTF does not rank these; all are recommended options.*
@@ -60,21 +61,21 @@ The statement devotes a dedicated section to **CRC in Black adults** — higher 
 - **A positive result on any stool-based or non-colonoscopy visualization test requires follow-up colonoscopy** — "to achieve the benefits of screening, abnormal results on stool-based tests, CT colonography, and flexible sigmoidoscopy should be followed up with colonoscopy."
 - Only one stool DNA test is FDA-approved and it includes a FIT component (sDNA-FIT).
 - **Test-collection differences that drive adherence:** HSgFOBT requires **dietary and medication restrictions** and samples from **3 separate bowel movements**; FIT and sDNA-FIT require **neither restriction**, FIT from a **single** stool sample, sDNA-FIT from an **entire bowel movement**.
-- Flexible sigmoidoscopy visualizes only rectum, sigmoid and descending colon; availability in the US has declined and it may be unavailable in some communities.
+- Flexible sigmoidoscopy visualizes only rectum, sigmoid and descending colon; availability in the US has declined, but it may be available in some communities where colonoscopy is less available.
 
 ### Rationale by age band (Table 2)
 | | 45–49 y | 50–75 y | ≥76 y |
 |---|---|---|---|
 | Detection | **Adequate** evidence tests accurately detect early-stage CRC and adenomatous polyps | **Convincing** | **Convincing** |
 | Benefit | **Adequate** evidence of **moderate** benefit | **Convincing** evidence of **substantial** benefit | **Adequate** evidence of **small to moderate** benefit (76–85 y) |
-| Harms | **Adequate** evidence harms are **small** | **Adequate** evidence harms are **small to moderate** | **Small to moderate**; serious adverse events from colonoscopy and extracolonic findings on CT colonography **increase with age** |
+| Harms | **Adequate** evidence harms are **small** | **Adequate** evidence harms are **small** | **Small to moderate**; serious adverse events from colonoscopy and extracolonic findings on CT colonography **increase with age** |
 | Net benefit | **Moderate certainty of moderate net benefit** | **High certainty of substantial net benefit** | **Moderate certainty of small net benefit** (76–85 y, previously screened) |
 
 ### What starting at 45 instead of 50 buys (CISNET modeling, per 1000 adults screened)
 - **+2 to 3 CRC cases averted**, **+1 CRC death averted**, **+22 to 27 life-years gained** — i.e. an estimated **8 to 10 additional days of life per person screened**.
-- Absolute totals across strategies starting at 45 and continuing to 75: **286–337 life-years gained**, **42–61 CRC cases averted**, **24–26 CRC deaths averted** per 1000 screened (104–123 days of life per person).
+- Absolute totals across strategies starting at 45 and continuing to 75: **286–337 life-years gained**, **42–61 CRC cases averted**, **24–28 CRC deaths averted** per 1000 screened (104–123 days of life per person).
 - **Cost in procedures:** colonoscopy every 10 years starting at 45 adds **784 lifetime colonoscopies per 1000 screened** (4248 vs 3464) and **2 additional complications per 1000** (16 vs 14) — the largest added complication burden of any strategy.
-- sDNA-FIT **annually** adds ~850 follow-up/surveillance colonoscopies per 1000 screened versus annual FIT; **every 2 years**, ~300 more. Annual sDNA-FIT and every-3-year HSgFOBT did **not** give an efficient balance of life-years gained versus colonoscopy burden.
+- sDNA-FIT **annually** adds ~850 follow-up/surveillance colonoscopies per 1000 screened versus annual FIT; **every 2 years**, ~300 more. sDNA-FIT **every 3 years** and **annual** HSgFOBT did **not** give an efficient balance of life-years gained versus colonoscopy burden.
 - Incidence rationale: CRC incidence in adults **40–49** rose nearly **15%** from 2000–2002 to 2014–2016; **10.5%** of new CRC cases occur in people younger than 50. Age-specific incidence 20.0 per 100,000 at 40–49 vs 47.8 at 50–59 and 105.2 at ≥60.
 
 ### Harms (direct estimates)
@@ -90,11 +91,12 @@ The statement devotes a dedicated section to **CRC in Black adults** — higher 
 | FIT (OC-Sensor family, 20 µg hemoglobin/g threshold) | **0.74** (95% CI 0.64–0.83; 9 studies, n = 34,352) | **0.94** (0.93–0.96) |
 | sDNA-FIT | **0.93** (95% CI 0.87–1.0; 4 studies, n = 12,424) | **0.84** (0.84–0.86) |
 | Colonoscopy (adenomas ≥10 mm) | 0.89–0.95 | 0.89 (single study) |
-| CT colonography (adenomas ≥10 mm) | 0.86–1.0 (6 of 7 studies) | pooled 0.94 (0.89–1.0) |
+| CT colonography (CRC) | 0.86–1.0 (6 of 7 studies) | not reported |
+| CT colonography (adenomas ≥10 mm) | pooled 0.89 (0.83–0.96) | pooled 0.94 (0.89–1.0) |
 
 - Sensitivity for **advanced adenomas** is much lower than for cancer: HSgFOBT 0.06–0.17; FIT 0.23 (0.20–0.25); sDNA-FIT 0.43 (0.40–0.46).
 - No studies reported flexible sigmoidoscopy accuracy against a colonoscopy reference standard.
-- Accuracy studies generally found **no significant difference by age strata**; two suggested lower specificity for CRC detection at age ≥70 and one suggested decreasing sDNA-FIT specificity with increasing age.
+- The 10 FIT accuracy studies reporting by age generally found **no significant difference by age strata**; two suggested lower specificity for CRC detection at age ≥70 and one suggested decreasing sDNA-FIT specificity with increasing age.
 
 ### Direct evidence of benefit
 - **Flexible sigmoidoscopy:** 4 RCTs (n = 458,002) — CRC mortality rate ratio **0.74** (95% CI 0.68–0.80) over 11 to 17 years. **None of the trials included people younger than 50.**
@@ -119,5 +121,5 @@ The statement devotes a dedicated section to **CRC in Black adults** — higher 
 - **Starting age for Black adults — a stated disagreement with the US Multi-Society Task Force.** The USPSTF names it in the document: the USMSTF recommends starting at **45 in Black adults and 50 in others**, while the USPSTF recommends **45 for everyone**. Since the USPSTF statement also moves everyone to 45, the two now converge for Black adults and differ only for other races.
 - **Grade B at 45–49 rests on modeling, not trials.** No screening trial reported results separately for adults younger than 50; the benefit estimate comes from CISNET models assuming 100% adherence and an elevated population risk reflecting birth-cohort effects.
 - **HSgFOBT evidence is indirect** — the mortality trials used Hemoccult II, an older gFOBT no longer commonly used, and there is "considerable uncertainty" in the model predictions for HSgFOBT strategies.
-- **Open:** whether sDNA-FIT's higher cancer sensitivity justifies its lower specificity and the extra colonoscopy burden — the statement calls the evidence on longitudinal follow-up after a negative sDNA-FIT insufficient and does not resolve the interval (1 to 3 years).
+- **Open:** whether sDNA-FIT's higher cancer sensitivity justifies its lower specificity and the extra colonoscopy burden — the statement calls the evidence on longitudinal follow-up of an abnormal sDNA-FIT after a negative follow-up colonoscopy insufficient and does not resolve the interval (1 to 3 years).
 - **Scope limit, not a contradiction:** this statement covers **average-risk screening only**. Post-polypectomy surveillance, inflammatory bowel disease surveillance and hereditary-syndrome screening are explicitly outside its population and are governed by other sources.

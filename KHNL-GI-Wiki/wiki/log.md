@@ -6,6 +6,31 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-09] lint | Lint pass — 06:00 ($10 cap)
+
+**Daily fetch:** nothing qualified — every *Scores* and *Guidelines* row on `needed-sources.md` is 🔒 or 🌐; no label rows. Downloaded nothing.
+
+**Ingest:** nothing qualified. No untracked `raw/` files; 0 source pages at `ingest: partial`; remaining unmatched `raw/` files are the known set (7 USMSTF/ASGE twins, NCCN ×3 EULA skip, IANS 2024 no text layer, gated lectures).
+
+**Health check:** 0 unescaped alias pipes in tables; 0 `.DS_Store`; 0 stubs → *Expand stubs* nothing qualified. *Fill coverage gaps* and *Slim long pages* not run (budget kept for verification).
+
+**Stalest pages — continued [[colorectal-cancer-screening]]'s unverified source pages (fidelity-check → fresh verifier per page → main thread confirmed each finding in the raw text → `verified: 2026-12-09`):**
+- [[uspstf-2021-crc-screening]] (~85 claims; 14 ABSENT all space-formatted thousands, confirmed in text; Figures 2/3 and accuracy pages read rendered): **1 management** — the strategies CISNET judged *not* efficient are sDNA-FIT **every 3 years** and **annual** HSgFOBT (page had annual sDNA-FIT and every-3-year HSgFOBT). Minor: deaths averted 24–**28** (not 24–26); 50–75 y harms "small" (not small to moderate — that is ≥76 y); flexible sigmoidoscopy "may be **available** in some communities where colonoscopy is less available" (meaning was inverted); CT colonography row split — 0.86–1.0 is CRC sensitivity, adenomas ≥10 mm pooled 0.89 (0.83–0.96)/0.94; "no difference by age" scoped to the 10 FIT studies; insufficient-evidence gap is follow-up of an abnormal sDNA-FIT after a negative colonoscopy; risk-factor line → "offered at 45 even when absent"; unsourced payer/quality-program sentence removed.
+- [[aga-2025-crc-blood-tests]] (~85 claims; 2 ABSENT resolved — `<$125–$140` printed p.1488; Tables 1–2 and all signs read rendered): 1 minor — conflict-of-interest line said all four authors had test-company ties; only Shaukat and Ladabaum are tied to Guardant/Freenome (Kanth: tissue-biomarker patent, no commercial products).
+- [[acs-2018-crc-screening]] (~110 claims; all 6 recommendations and strength labels correct; Tables 1–3 read rendered; the 2 ABSENT "1 year" cells = Table 1 "every year"): 5 minor — 11% mortality rise is for adults **<55** (not <50); stage III/IV doubling compared with colonoscopy "in the first few months" (not "first 9 months"); ACS **considered and excluded** FS-10 + annual FIT (not a silent omission); capsule and mSept9 are explicitly excluded in its *Emerging Technologies* section (not "says nothing"); unsourced "first US organization" claim removed.
+- [[aga-2021-crc-chemoprevention]] (~115 claims; all 9 BPAs, Table 2 and dose signs read rendered): 3 minor — unsourced rationale removed (CPU "adds a cardiovascular gate"; latency → "bleeding risk without benefit" inference); metformin BPA 4–5 scope is type 2 diabetes only (no "independent indication" in source). Verifier noted Figure 1 (Venn decision figure) and statin-adenoma/EPA data are not on the page — not added this pass.
+- [[aga-2022-noninvasive-crc-screening]] (~115 claims; Tables 1–2 read rendered; MT-sDNA "every 1–3 y" superscripts confirm USPSTF 1 y vs ACG/USMSTF 3 y): 2 minor — Septin 9 "not Medicare-**approved**" (not "covered"); "not endorsed by CRC screening guidelines" is said of Septin 9, not of blood tests generally.
+- **Copies:** `grep` of wiki and card files for each wrong claim — none outside the source pages. All 12 of [[colorectal-cancer-screening]]'s source pages are now verified.
+
+**Page verified — [[colorectal-cancer-screening]]** (fidelity-check: ABSENT 0, 2 OTHER = ACS Table 1 "every year", supported; fresh verifier ~150 claims across all 12 raw files, rendered pages; main thread confirmed each finding in the raw text → `verified: 2026-12-09`; `quality_reviewed:` **not** set — page is ~3,600 words, over the ceiling; slim + full review next pass):
+- **1 management:** "ACG <60/≥60 split still governs interval intensity" was not in any source — AGA 2023 suggests treating any family history of CRC, irrespective of the relative's age, as high risk warranting more intensive screening; now stated beside ACG Rec 11 (FDR ≥60 → average risk) as a US-source difference, AGA 2023 newer.
+- **Minor:** MTsDNA modelling — it is **every-3-year** MTsDNA (not annual) that USPSTF found inefficient; ACS age-45 *qualified* reason (three European gFOBT trials enrolled from 45, underpowered); "first US guideline" claim removed; +6.2%/+17% modelling re-credited AGA 2022 + ACS 2018 (not AGA 2020); AGA 2026 life-expectancy point is BPA 1 discussion (not BPA 6); FIT "may be preferred … where minimizing unnecessary colonoscopy is a priority"; USMSTF capsule "if available"; blood-test substitution → inferior outcomes (not "net harm"); AGA 2021 chemoprevention also covers people with a history of CRC.
+- **Copies fixed:** card file `colorectal-cancer-screening` blood-test note Back Extra "net harm" → "inferior outcomes" (edited in place, `page_updated:` unbumped). No other wiki copies.
+
+**Not done (budget):** coverage-gap fill, slim long pages, card pass, colorectal-cancer-screening full quality review.
+
+---
+
 ## [2026-12-09] lint | Quality review — release sweep (manual, $10 cap)
 
 **Skipped (NCCN source, awaiting Nick):** queue top 10 — gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, gastric-adenocarcinoma, cholangiocarcinoma, esophageal-cancer.
