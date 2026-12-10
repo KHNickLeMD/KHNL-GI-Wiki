@@ -6,6 +6,37 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-10] update | Card pass — dedup, re-card of 12-10 verified pages, card quality review ($6 cap)
+
+**Dedup:** `anki-dupes.mjs` → 0 unjudged candidate pairs; nothing to merge.
+
+**Cards written / re-carded (page_updated → 2026-12-10):**
+- `acute-appendicitis` — new file, 2 notes (IDSA 2024 imaging by population; next imaging after an equivocal ultrasound, plus a Back Extra table). Antibiotic durations, cultures and non-operative regimens left uncarded: surgical practice, not GI; source-control timing and the cIAI regimens are already owned by `diverticulitis`.
+- `colorectal-cancer-screening`, `hrm-antireflux-surgery` — the 12-10 page edits were already in the cards; page_updated bumped only.
+- `cannabinoid-hyperemesis-syndrome` — [f2000d] Back Extra changed to the page's "cessation >6 months or ≥3 cycles currently proposed" wording.
+- `focal-liver-lesions` — [b6f008] changed to match the verified KC 1: "oral contraceptives, steroids" (was anabolic steroids/androgens); "patient sex" removed from the history list.
+- `juvenile-polyposis-syndrome` — [9b1002] front changed from "sequence" to "test".
+- `rectovaginal-fistula` — [fac001] now says "stool-bulking fiber supplements".
+- Skipped on purpose: `peginterferon-alfa-2a`, `li-rads-treatment-response` (standing non-cardable pages).
+
+**Card quality review (cards_reviewed → 2026-12-10):**
+- `acute-appendicitis` 2 → 2; `cannabinoid-hyperemesis-syndrome` 13 → 13; `juvenile-polyposis-syndrome` 10 → 10 (removed "Recommendation 8/11" from Back Extra; USMSTF does not number its recommendations); `focal-liver-lesions` 9 → 9 ([b6f006] follow-up now reads "generally every 3–6 months"); `hrm-antireflux-surgery` 14 → 14; `colorectal-cancer-screening` 17 → 17.
+- `rectovaginal-fistula` 2 → 2, added the repair-options table to Back Extra.
+- `disconnected-pancreatic-duct-syndrome` 8 → 8: [ea5006] now says "insufficient evidence to recommend" (was "not recommended"); [ea5008] wording fixed; DPD-vs-leak table added.
+- `hiv-aids-related-diarrhea` 8 → 8: [0a0005] front now says GVHD after HSCT; [0a0006] albendazole timing matches IDSA Table 6; Table 6 added to Back Extra.
+- `ibd-pain-management` 8 → 8: [0b4005]/[0b4006] wording matched to the page; Table 2 neuromodulator dosing added.
+- `london-classification` 8 → 8, no change needed.
+- `anal-fistula` 7 → 7, added the operations table (Recs 6–10).
+- `shiga-toxin-producing-e-coli` 7 → 7: [ec0101] non-Stx2 STEC now "debatable" per Rec 35 (was "avoidance advised"); [ec0102] monitoring cloze changed to "daily", and the days 1–14 risk window moved to Back Extra.
+- `t-cell-mediated-rejection-liver-transplant` 7 → 6 active: [7c3003] merged into [7c3007] as c3.
+- `direct-acting-antivirals` 7 → 7: [da1106] lost a "general ≥6-month rule" clause that is not on the page.
+- `brain-gut-behavioral-therapy` 7 → 7: [b91001] lost a "commonest reason a referral fails" clause that is not on the page.
+- Skipped: `gastroenteropancreatic-neuroendocrine-tumors` (NCCN-sourced, page unverified).
+
+**Build:** 5145 notes; every remaining problem is a pre-existing "cards stale" line on other pages.
+
+---
+
 ## [2026-12-10] lint | Quality review — release sweep ($10 cap)
 
 **Skipped:** [[gallbladder-cancer]] (queue #1) — cites `nccn-2026-biliary-tract-cancers` (NCCN EULA forbids LLM use; awaiting Nick).
