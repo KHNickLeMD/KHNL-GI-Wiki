@@ -3,7 +3,8 @@ title: "Rectovaginal Fistula"
 category: disease-script
 tags: [anorectal, rectovaginal-fistula, obstetric-injury, advancement-flap, sphincteroplasty, crohns]
 created: 2026-11-13
-updated: 2026-11-16
+updated: 2026-12-10
+verified: 2026-12-10
 sources: [ascrs-2022-anorectal-abscess-fistula]
 quality_reviewed: 2026-11-16
 ---
@@ -71,14 +72,14 @@ A rectovaginal fistula (RVF) is a **tract between the rectum or anal canal and t
 
 ## Differential Diagnosis
 
-[[anal-fistula|Cryptoglandular fistula-in-ano]] · [[perianal-fistulizing-crohns-disease|perianal fistulizing Crohn's disease]] · anastomotic leak after colorectal resection · radiation injury ([[radiation-proctopathy]]) · anorectal or gynecologic malignancy · [[anorectal-abscess]] with vaginal extension ([[ascrs-2022-anorectal-abscess-fistula]]).
+ASCRS 2022 gives no differential diagnosis; the causes it lists are obstetric injury (most common) · [[perianal-fistulizing-crohns-disease|Crohn's disease]] · malignancy · infection · failed colorectal anastomosis · anorectal operation · radiation therapy ([[radiation-proctopathy]]) ([[ascrs-2022-anorectal-abscess-fistula]]). Related anorectal fistula and abscess: [[anal-fistula|fistula-in-ano]], [[anorectal-abscess]].
 
 ---
 
 ## Diagnostics
 
 - **Imaging** — the modalities used for anorectal abscess and fistula and their reported performance live on [[anal-fistula#Diagnostics|fistula-in-ano]].
-- **Anal sphincter anatomy and function** — [[anorectal-manometry]] and endoanal ultrasound.
+- **Anal sphincter anatomy and function** — assessing them is a key step, because the sphincter complex drives the choice of repair; endosonographic and [[anorectal-manometry|manometric]] sphincter abnormalities are associated with repair failure.
 - Routine diagnostic imaging is **not** typically necessary for anorectal abscess or fistula. Imaging **may be considered** in selected patients with an occult anorectal abscess, **recurrent or complex** anal fistula, **immunosuppression**, or **anorectal Crohn's disease** ([[ascrs-2022-anorectal-abscess-fistula]] rec 2, *strong recommendation, moderate-quality evidence, 1B*).
 
 ---
@@ -130,7 +131,7 @@ A rectovaginal fistula (RVF) is a **tract between the rectum or anal canal and t
 
 - **Transperineal technique:** division of various degrees of the **anterior anal sphincter complex and rectovaginal septum**, then repair. **Differs from sphincteroplasty** in the amount of perineal skin, external anal sphincter and rectovaginal septum that must be divided to reach and repair the RVF.
 - **Functional outcome is acceptable.** In 50 patients with obstetrical or cryptoglandular RVFs, postoperative fecal incontinence was "rare" in 46 (92%) at median follow-up 49 months; of the 25 patients (50%) with **preoperative** fecal incontinence, only **4 (8%)** had postoperative incontinence. In a smaller series of 8 obstetrical fistulas, all healed and none reported fecal incontinence (follow-up 6 months to 8 years).
-- **A stoma is not required.** Of 42 patients with mostly obstetrical RVFs and significant anterior anal sphincter defects (recurrence in 11, 26%), 23 (55%) had a stoma at the time of episioproctotomy, but **fecal diversion was not significantly associated with outcomes**. In another cohort of 50 patients, temporary diversion was reserved for those with a **recurrent fistula or extensive scarring** (36 patients, 72%). Where a stoma preceded repair, most were closed within **3 months** (median 3.4 mo).
+- **Fecal diversion:** of 42 patients with mostly obstetrical RVFs and significant anterior anal sphincter defects (recurrence in 11, 26%), 23 (55%) had a stoma at the time of episioproctotomy, but **fecal diversion was not significantly associated with outcomes**. In another cohort of 50 patients, temporary diversion was reserved for those with a **recurrent fistula or extensive scarring** (36 patients, 72%). Where a stoma preceded repair, most were closed within **3 months** (median 3.4 mo).
 
 ### Tissue Interposition Flaps
 

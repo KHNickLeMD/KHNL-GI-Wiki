@@ -3,7 +3,7 @@ title: "Padova Consensus: High-Resolution Manometry Before and After Antireflux 
 category: source
 tags: [HRM, antireflux-surgery, fundoplication, GERD, esophageal-manometry, EGJ, foregut, Padova-classification]
 created: 2026-05-15
-updated: 2026-11-22
+updated: 2026-12-10
 sources: []
 raw:
   - "GI Guidelines/Other/Padova Consensus 2025 HRM for Antireflux Surgery.pdf"
@@ -69,7 +69,7 @@ verified: 2026-11-22
 - **Expected post-ARS physiology:**
   - Asymptomatic patients studied 3 mo after partial or complete fundoplication invariably had a single HPZ.
   - IRP typically higher after ARS than surgery-naive, especially after 360° wrap; barium passage usually normal.
-  - **IRP after ARS:** minimal data in asymptomatic patients; varies with wrap type and manometry system. **Any IRP <15 mmHg on Medtronic systems is consistent with normal, but a higher value may still be within normal limits** — no post-ARS upper limit is set.
+  - **IRP after ARS:** minimal data in asymptomatic patients; varies with wrap type and manometry system. **Any IRP <15 mmHg on Medtronic systems is consistent with normal, but a higher value may still be within normal limits**; Supplemental Table 2's PFOO criterion is median IRP **>19 mmHg** (Medtronic).
   - IRP alone may be insufficient to judge outflow obstruction → combine with IBP.
   - One cohort found no significant IRP difference between complete and partial wraps.
 - **Normative post-operative HRM metrics (Supplemental Table 1)** — median (5th–95th percentile) for Medtronic, median (95th percentile) for Diversatek; LN = laparoscopic Nissen, LT = laparoscopic Toupet:
@@ -158,7 +158,7 @@ verified: 2026-11-22
 ## Contradictions / Open Questions
 
 - **Figure vs text:** Figure 1 assigns "slipped" to the HPZ-above-CD branch and the basal-pressure split to HPZ-below-CD; the classification text and discussion state the reverse. Separation written ≥1 cm (text) vs >1 cm (figure, discussion).
-- **Post-ARS IRP:** <15 mmHg (Medtronic) is consistent with normal, but higher values may also be normal — the source sets no post-ARS upper limit, and Chicago Classification v4.0 thresholds were built for surgery-naive patients ([[chicago-v4-2021-esophageal-dysmotility]]).
+- **Post-ARS IRP:** <15 mmHg (Medtronic) is consistent with normal, but higher values may also be normal — the source's PFOO criterion is median IRP >19 mmHg (Supplemental Table 2), and Chicago Classification v4.0 thresholds were built for surgery-naive patients ([[chicago-v4-2021-esophageal-dysmotility]]).
 - **Main text vs supplement:** the article body states no numeric post-ARS abnormality cutoffs (only that IRP <15 mmHg on Medtronic is consistent with normal), while Supplemental Table 2 gives Medtronic cutoffs (<8 mmHg low basal, >48 mmHg elevated basal, >19 mmHg elevated median IRP). No numeric cutoff for IBP in either; no post-ARS FLIP normative values.
 - Supplemental Table 3 lists the section header "HRM Following Anti-Reflux Procedure" with a score row (median 6, range 1–8, 37%) but no statement text; that row is omitted above.
 - **EGJOO before ARS** — consistent with [[chicago-v4-2021-esophageal-dysmotility]] (EGJOO conclusive only with obstructive symptoms + supportive barium or FLIP).

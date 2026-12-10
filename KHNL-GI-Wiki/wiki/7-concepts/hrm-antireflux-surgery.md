@@ -3,7 +3,8 @@ title: "HRM Before and After Antireflux Surgery (Padova Classification)"
 category: concept
 tags: [HRM, antireflux-surgery, fundoplication, GERD, esophageal-manometry, EGJ, Padova-classification, PFOO, pseudoachalasia]
 created: 2026-05-15
-updated: 2026-11-17
+updated: 2026-12-10
+verified: 2026-12-10
 sources: [padova-2025-hrm-antireflux]
 quality_reviewed: 2026-11-17
 ---
@@ -58,7 +59,7 @@ quality_reviewed: 2026-11-17
 | DES **without** obstructive symptoms + objective GERD | **Can be referred for ARS** | 7 / 81% |
 
 - Manometric criteria for each of these diagnoses: [[chicago-classification-v4]].
-- [[ineffective-esophageal-motility|Ineffective esophageal motility]] and peristaltic vigor: **no agreement** (48% appropriate) that ineffective swallows, peristaltic breaks, or multiple rapid swallow (MRS) response should choose total vs partial fundoplication. Retrospective data: absent contraction reserve on MRS associated with more post-ARS dysphagia, higher reflux burden, persistent hypomotility.
+- [[ineffective-esophageal-motility|Ineffective esophageal motility (IEM)]] and peristaltic vigor: **no agreement** (48% appropriate) that IEM and absent contractility, diagnosed by contraction vigor (distal contractile integral (DCI)) and peristaltic breaks, help choose partial vs complete fundoplication; **no agreement** (59%) that, in IEM, absent augmentation after multiple rapid swallows (MRS) increases the likelihood of late post-operative dysphagia. Retrospective data: absent contraction reserve on MRS associated with more post-ARS dysphagia, higher reflux burden, persistent hypomotility.
 - No agreement (66%) that EGJ obstruction seen only on the rapid drink challenge warrants further pre-ARS work-up.
 
 ### EGJ Barrier Assessment
@@ -98,7 +99,7 @@ quality_reviewed: 2026-11-17
 | % premature swallows | 0 (0–20) | — | 0 (0–26.5) | — |
 | % failed swallows | 0 (0–50) | — | 0 (0–40) | — |
 | % ineffective swallows | 0 (0–20) | — | 0 (0–66.5) | — |
-| Distal contractile integral (DCI) (mmHg·cm·s) | 1014.1 (252.6–2552.1) | 817 (3698.2) | 718.6 (189.7–3462.8) | 348 (2353) |
+| DCI (mmHg·cm·s) | 1014.1 (252.6–2552.1) | 817 (3698.2) | 718.6 (189.7–3462.8) | 348 (2353) |
 
 *Normative HRM metrics after laparoscopic fundoplication, by wrap type and manometry system*
 *Source: recreated from Supplemental Table 1 of the Padova Consensus 2025*
@@ -106,7 +107,7 @@ quality_reviewed: 2026-11-17
 *LES = lower esophageal sphincter · IRP = integrated relaxation pressure · DCI = distal contractile integral*
 
 > [!pitfall] 15 mmHg is not a post-operative IRP cutoff
-> IRP runs higher after ARS than in surgery-naive patients, and varies with wrap type and manometry system. **Any IRP <15 mmHg (Medtronic) is consistent with normal, but a higher value may still be normal** — Padova sets no post-ARS upper limit of normal for IRP ([[padova-2025-hrm-antireflux]]).
+> IRP runs higher after ARS than in surgery-naive patients, and varies with wrap type and manometry system. **Any IRP <15 mmHg (Medtronic) is consistent with normal, but a higher value may still be normal**; Padova's PFOO criterion is median IRP **>19 mmHg** (Medtronic) ([[padova-2025-hrm-antireflux]]).
 
 ### PFOO — Post-Fundoplication Outflow Obstruction
 
@@ -114,7 +115,7 @@ quality_reviewed: 2026-11-17
 - **Very prominent single HPZ with impaired or failed deglutitive relaxation → twisted or too-tight fundoplication** (median 8, **86%**).
 - PFOO = **hypertensive neo-LES** (tight wrap or tight crural repair) **or normotensive neo-LES with elevated median IRP**; intrabolus pressurization increases confidence.
 - **Manometric criteria (Medtronic; device-dependent):** neo-LES basal pressure **>48 mmHg** *or* median IRP **>19 mmHg**. The low-pressure cutoff used elsewhere in the classification is **<8 mmHg**.
-- Padova gives no numeric post-ARS cutoff for elevated IBP, and the surgery-naive supine IBP threshold on [[chicago-classification-v4]] has not been validated after fundoplication.
+- Padova gives no numeric post-ARS cutoff for elevated IBP.
 
 ### New Dysphagia With Normal Endoscopy
 
