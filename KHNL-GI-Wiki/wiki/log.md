@@ -33,6 +33,14 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
   - "deletion/duplication analysis" was not in the source → replaced with SMAD4/BMPR1A testing, 14% large deletions.
 
   Copies fixed in card `.../juvenile-polyposis-syndrome.md`: Back Extra "sequencing with deletion and duplication analysis" and "Recommendation 10" (now the grade words) + the footnote-e interval rule. `verified` set.
+- [[cannabinoid-hyperemesis-syndrome]] (verify-only) — gate: ABSENT "≥1 month", OTHER/NOMATCH "19% … >4 weeks"; both resolved. Signs read off the rendered Rome V p.11 (>4 weeks, ≥1 month, >6 months, ≥3 cycles). The verifier found 0 management and 4 minor issues, all confirmed and fixed:
+  - the 19% abstinence figure and the metabolite/urine-testing bullet are Rome V GD, not AGA CVS/CHS (credits added; the abstinence period is now worded ">6 months or ≥3 typical CHS cycles is currently proposed");
+  - hot bathing is *reported by* 48% of CVS non-cannabis users (it doesn't *relieve* 48%);
+  - the subtype-view rationale ("much of the therapy shared") was not in Rome, which advocates a distinct diagnosis because pathophysiology and treatment differ.
+
+  Card copy fixed: `.../cannabinoid-hyperemesis-syndrome.md` Back Extra (48%). `verified` set.
+
+**Stopped:** budget. Next verify-only rows with all sources verified: poem, pneumatic-dilation, spontaneous-bacterial-peritonitis, probiotics.
 
 **Queue note:** every other row in the top 10 (somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, gastric-adenocarcinoma, cholangiocarcinoma) cites an NCCN source page and was skipped. The first non-NCCN rows, pancreatic-fluid-collection-drainage and chronic-pancreatitis, each need 2+ unverified source pages verified first.
 

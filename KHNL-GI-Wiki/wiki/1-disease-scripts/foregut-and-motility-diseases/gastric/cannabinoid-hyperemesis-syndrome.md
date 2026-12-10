@@ -3,9 +3,10 @@ title: "Cannabinoid Hyperemesis Syndrome (CHS)"
 category: disease-script
 tags: [cannabinoid-hyperemesis-syndrome, chs, cyclic-vomiting-syndrome, cannabis, dgbi, capsaicin, amitriptyline, olanzapine, foregut]
 created: 2026-07-18
-updated: 2026-11-14
+updated: 2026-12-10
 sources: [aga-2024-chs, aga-2024-cvs, rome-v-2026-gastroduodenal-disorders, rome-v-2026-dgbi]
 quality_reviewed: 2026-11-14
+verified: 2026-12-10
 ---
 
 Chronic [[disorders-of-gut-brain-interaction|disorder of gut–brain interaction (DGBI)]] of cyclic vomiting, nausea, and abdominal pain arising from chronic (years), heavy (daily/near-daily) cannabis use; predominantly male. Rising and underrecognized ([[aga-2024-chs]]). Included in the Rome classification of DGBI since Rome IV (2016).
@@ -17,7 +18,7 @@ Chronic [[disorders-of-gut-brain-interaction|disorder of gut–brain interaction
 | [[aga-2024-chs]] / [[aga-2024-cvs]] (2024 Clinical Practice Updates [CPUs]) | Treated as a **subtype of [[cyclic-vomiting-syndrome\|cyclic vomiting syndrome (CVS)]]** — cannabinoid hyperemesis syndrome (CHS) criteria are defined by reference to CVS-like episodes |
 | [[rome-v-2026-dgbi]] (2026, newer) | A **separate adult entity, B2c**, alongside B2a chronic nausea vomiting syndrome and B2b CVS under "Nausea and vomiting disorders." In the **pediatric** classification it remains nested under CVS (**G3b.i**) |
 
-Rome V is the newer consensus, so in adults **treat CHS as its own entity (B2c)** — the framing used below. Whether CHS is a CVS subtype or a distinct entity is still debated; the older subtype view describes the practical clinical relationship, since the workup and much of the therapy are shared ([[rome-v-2026-gastroduodenal-disorders]]).
+Rome V is the newer consensus, so in adults **treat CHS as its own entity (B2c)** — the framing used below. Whether CHS is a CVS subtype or a distinct entity is still debated; Rome V advocates a distinct diagnosis because its pathophysiology and treatment differ from CVS ([[rome-v-2026-gastroduodenal-disorders]]).
 
 ## Contents
 - [[#Assessment]]
@@ -58,9 +59,9 @@ Suspect in any patient with **chronic nausea/vomiting + cannabis use**. Diagnosi
 > [!pitfall] Cannabis use in a cyclic vomiter is not CHS
 > **Up to 80% of CVS patients use cannabis to relieve vomiting or abdominal pain during acute attacks and likely do not have CHS** ([[rome-v-2026-gastroduodenal-disorders]]). The use must be prolonged and heavy, and must *precede* symptom onset ([[aga-2024-cvs]]).
 
-- **Criterion 3 is the practical roadblock, not a formality** — **only 19% of patients were able to abstain from cannabis for >4 weeks** in one analysis, so the confirmatory step often cannot be completed. Offer abortive and preventive therapy regardless of cannabis use or diagnostic certainty ([[aga-2024-cvs]]).
+- **Criterion 3 is the practical roadblock, not a formality** — **only 19% of patients were able to abstain from cannabis for >4 weeks** in one analysis ([[rome-v-2026-gastroduodenal-disorders]]), so the confirmatory step often cannot be completed. Offer abortive and preventive therapy regardless of cannabis use or diagnostic certainty ([[aga-2024-cvs]]).
 - **Not every case is episodic** — up to **18%** of cases in one review did not show episodic emesis, so not all CHS mimics CVS.
-- **Compulsive hot-water bathing** (long hot baths/showers) relieves symptoms: reported in **71%** of CHS cases, and **92%** report it reduces vomiting and pain during attacks. Supportive but **not pathognomonic** — also reported in CVS, where it relieves ~48% of non-cannabis users.
+- **Compulsive hot-water bathing** (long hot baths/showers) relieves symptoms: reported in **71%** of CHS cases, and **92%** report it reduces vomiting and pain during attacks. Supportive but **not pathognomonic** — also reported by 48% of CVS patients who do not use cannabis.
 - Factors associated with the diagnosis in one review: cannabis use >1 year · daily use · at least weekly use · symptom resolution with abstinence · compulsive bathing to relieve symptoms · **male sex** · **age <50 years**.
 - **Complications:** dehydration, acute kidney injury, electrolyte/metabolic imbalance; rarely pneumothorax/pneumomediastinum; death.
 
@@ -112,7 +113,7 @@ Outpatient differential diagnosis (DDx) after excluding structural disease ([[ag
 - There is **no consensus on a minimum test set** — evaluation is limited, individualized and driven by clinical suspicion, aimed only at excluding mimics ([[aga-2024-chs]]).
 - Anatomic evaluation: [[upper-endoscopy|upper endoscopy]] or computed tomography (CT) of abdomen or pelvis to exclude obstruction.
 - **Brain imaging** if focal neurologic symptoms and signs.
-- **Urine drug testing for THC metabolites** — consider in patients who do not admit to cannabis use, but **no metabolite profile is specific for CHS**. Metabolites persist **≥1 month** and cannabis-induced brain impairment may last longer, which is why the diagnostic abstinence period is set at 6 months or 3 typical cycles.
+- **Urine drug testing for THC metabolites** — consider in patients who do not admit to cannabis use, but **no metabolite profile is specific for CHS**. Metabolites persist **≥1 month** and cannabis-induced brain impairment may last longer, so cessation **>6 months or ≥3 typical CHS cycles** is currently proposed for diagnosis ([[rome-v-2026-gastroduodenal-disorders]]).
 
 ## Therapeutics
 
