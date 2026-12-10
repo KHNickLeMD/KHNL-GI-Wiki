@@ -6,6 +6,33 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-10] update | Card pass — dedup, re-card of verified pages, card quality review ($6 cap)
+
+**Dedup:** 4 candidate pairs — 1 merged (`anorectal-manometry` [a71009] → `defecation-disorders` [dd0001], `{also:anorectal-manometry}` added), 3 distinct. Queue now empty.
+
+**Re-carded (stale files on pages verified today; no new notes — every new page fact is owned by another carded page or not tier-1):**
+- `pamoras`, `paracentesis`, `mycophenolate-mofetil`, `ineffective-esophageal-motility` (stays empty by design) — notes still match; `page_updated` bumped
+- `gastric-antral-vascular-ectasia` [7a4103] — Back Extra "endoscopic diagnosis, no surrogate test" removed (cut from the page by the verifier)
+- `jaundice` [da1004] — "stone-probability strata" → "ASGE 2019 risk strata" (page wording)
+- `bariatric-surgery-leak` [ba7001] — closure "is not the goal" → "often not necessarily the goal" (verified wording)
+- `giardiasis` [91a002] — Back Extra put AGA's >95% on O&P microscopy; now on antigen EIA/PCR; the PCR 10² figure marked "one study"
+- No eligible verified page left without cards (peginterferon and LI-RADS treatment response are standing skips)
+
+**Card quality review (notes before → after):**
+- `colonoscopy-surveillance` 13 → 13; 2 Back Extra tables added (adenoma and SSP intervals by count, USMSTF 2020)
+- `thiopurines` 11 → 11, `ursodeoxycholic-acid` 11 → 11, `therapeutic-drug-monitoring-ibd` 10 → 10, `extraintestinal-manifestations-ibd` 12 → 12, `atrophic-gastritis` 12 → 12, `hepatitis-e` 12 → 12, `liver-disease-in-pregnancy` 12 → 12, `progressive-familial-intrahepatic-cholestasis` 10 → 10 — all match the page, no change needed
+- `opioid-induced-constipation` 10 → 9 — [0c1a01] merged into [0c1a02] (same decision: scheduled ≥2-class laxatives before an antagonist)
+- `gallbladder-polyps` 10 → 10 — [2f12ba] "any size" dropped (page has it only for PSC polyps)
+- `capsule-endoscopy` 9 → 9 — [ca5003] answer "total enteroscopy" (not on page) → double-balloon enteroscopy, `{at:}` set; [ca5009] front "call for" → "could be considered" (Rec 14 wording)
+- `electrosurgery` 13 → 13 — [aaca62] front no longer gives away its cloze ("perforates")
+- `iron-deficiency-anemia` 11 → 11 — [d70008] "infusion reactions ~1:200" → *mild* reactions (page)
+- The 8 RE-CHECK files above also stamped `cards_reviewed` after correlation
+- Skipped: `gastroenteropancreatic-neuroendocrine-tumors` (NCCN-sourced, page unverified — standing skip)
+
+**Build:** 5143 notes; only "cards stale" problems remain (45 → 37).
+
+---
+
 ## [2026-12-10] lint | Quality review — release sweep ($10 cap, second run)
 
 **Queue:** `review-queue.py --pages 10` top 10 all cite an NCCN source page (EULA bars LLM use; awaiting Nick) — gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, gastric-adenocarcinoma, cholangiocarcinoma, esophageal-cancer → skipped. Worked verify-only pages whose source pages are all verified (budget sizing: verify-only first).
