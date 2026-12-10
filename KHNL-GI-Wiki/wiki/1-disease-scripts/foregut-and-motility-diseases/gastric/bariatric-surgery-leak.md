@@ -3,9 +3,10 @@ title: "Staple-Line Leak After Bariatric Surgery"
 category: disease-script
 tags: [bariatric, staple-line-leak, sleeve-gastrectomy, gastric-bypass, stent, endoscopic-vacuum-therapy, septotomy, obesity]
 created: 2026-09-30
-updated: 2026-11-16
+updated: 2026-12-10
 sources: [aga-2021-early-complications-bariatric-surgery]
 quality_reviewed: 2026-11-16
+verified: 2026-12-10
 ---
 
 ## Contents
@@ -31,7 +32,7 @@ quality_reviewed: 2026-11-16
 
 - Leak through a surgical staple line after [[bariatric-surgery|bariatric/metabolic surgery]] — most commonly along the staple line of the **proximal stomach immediately below the angle of His** after sleeve gastrectomy (SG), and at the **gastrojejunal (GJ) anastomosis** after Roux-en-Y gastric bypass (RYGB).
 - After SG, surgeons may leave a small fundal pouch or "dog ear" in this area to avoid stapling too close to the esophagus.
-- **Mechanism — why it is a late, pressure-driven event, not a technical failure at the table:**
+- **Mechanism — most leaks are not present on completion of the operation:**
   - Ischemia from take-down of the short gastric arteries.
   - Mismatch in staple-height selection against the thinner wall of the gastric fundus.
   - **Downstream stenosis at the incisura angularis.**
@@ -65,9 +66,9 @@ Other early (<90 day) complications of bariatric/metabolic surgery ([[bariatric-
 
 - **[[upper-gi-bleeding|Upper gastrointestinal hemorrhage]]** — staple lines, or an acute marginal ulcer after RYGB.
 - **Acute luminal obstruction** — postoperative edema or hematoma at the anastomosis; severe torsion of the gastric lumen.
-- **Functional stenosis** at the incisura angularis or proximal stomach — the precipitant and propagator of leaks, and a diagnosis in its own right.
+- **Functional stenosis** (seen at the incisura angularis or proximal stomach when SG follows a prior laparoscopic adjustable gastric band) — the precipitant and propagator of leaks, and a diagnosis in its own right.
 - **Gastropleural fistula** — a contraindication to internal drainage as a sole strategy.
-- Comorbid conditions mimicking or complicating the picture: nutrient deficiencies, infection, pulmonary embolism, depression and anxiety.
+- Comorbid conditions to screen for: nutrient deficiencies, infection, pulmonary embolism, depression and anxiety.
 
 ---
 
@@ -82,7 +83,7 @@ Other early (<90 day) complications of bariatric/metabolic surgery ([[bariatric-
 
 ## Therapeutics
 
-**The goal is not initial closure of the leak site.** It is to make intragastric pressure lower than pressure in the perigastric collection so contents drain preferentially into the stomach and the leak closes by **secondary intention** ([[aga-2021-early-complications-bariatric-surgery]], Best Practice Advice 7). Oral contents likewise flow down the stomach rather than against a pressure gradient through the leak.
+**The goal is often not necessarily initial closure of the leak site**, but to make intragastric pressure lower than pressure in the perigastric collection so contents drain preferentially into the stomach and the leak closes by **secondary intention** ([[aga-2021-early-complications-bariatric-surgery]], Best Practice Advice 7). Oral contents likewise flow down the stomach rather than against a pressure gradient through the leak.
 
 **Why primary closure fails.** Historically treatment aimed at percutaneous drainage (interventional radiology or surgical) followed by endoscopic closure of the leak — endoscopic suturing and over-the-scope clip (OTSC). **Recurrent leak is frequent when primary-closure methods are used in isolation**, for three reasons:
 
