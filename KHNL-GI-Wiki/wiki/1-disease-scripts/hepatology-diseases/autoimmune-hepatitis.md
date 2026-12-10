@@ -3,7 +3,7 @@ title: "Autoimmune Hepatitis"
 category: disease-script
 tags: [aih, autoimmune, hepatitis, liver, hpb, igg, immunosuppression, pregnancy, azathioprine, budesonide, mycophenolate-mofetil, mmf, tacrolimus, overlap-syndrome, pbc, psc, cirrhosis, liver-transplant]
 created: 2026-05-16
-updated: 2026-12-02
+updated: 2026-12-10
 sources: [acg-2017-liver-chemistries, acg-2016-liver-disease-pregnancy, easl-2025-autoimmune-hepatitis, aasld-2020-autoimmune-hepatitis, aasld-2018-pbc, de-martin-2021-surfasa-acute-severe-aih, hennes-2008-simplified-aih-criteria, alvarez-1999-iaihg-revised-criteria, gerussi-2026-pbc-aih-delphi, ecco-2024-eim-ibd, aasld-ast-2025-liver-transplant-graft-complications]
 ---
 
@@ -535,7 +535,7 @@ Requires **2 of the 3 PBC criteria**, plus — on a background of **interface he
 | Third | [[tacrolimus\|Tacrolimus]] | **0.05 mg/kg/day** in 2 divided doses; trough ≈**5 ng/ml** | Rarely used second-line; adverse events ≈42%; nephrotoxicity and diabetes risk |
 | Third | Cyclosporine ([[calcineurin-inhibitors\|calcineurin inhibitor]]) | **4 mg/kg/day** in 2 divided doses; trough **200–250 ng/ml**, decreasing after remission | Occasional induction use; adverse events ≈78%; cosmetic side effects, nephrotoxicity |
 
-- **MMF is the preferred second/third-line agent, then calcineurin inhibitors** (*LoE 3, strong*) — monitor closely, including MMF teratogenicity
+- **Second/third-line agents such as MMF and calcineurin inhibitors are recommended for treatment-refractory cases** (*LoE 3, strong*) — monitor closely, including MMF teratogenicity; the text names MMF the preferred agent, followed by calcineurin inhibitors
 - **Use dispersible tablets and syrups** in younger children or developmental delay, to avoid incorrect dosing (*LoE 2, strong*) — children under 6 years often cannot swallow tablets, and 44% of European paediatricians have carers crush tablets instead
 - **Vaccination:** give HAV and HBV vaccines if not in the national programme; **live vaccines only cautiously and after discussion with the medical teams** (*LoE 3, strong*). Complete vaccination *before* starting treatment unless the child has ALF — then start once immunosuppression is tapered
 - Biochemical remission on predniso(lo)ne ± azathioprine is reported in **75–95% within the first year**

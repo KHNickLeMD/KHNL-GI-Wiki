@@ -3,9 +3,10 @@ title: "Mycophenolate Mofetil"
 category: med
 tags: [mycophenolate, mmf, immunosuppression, antimetabolite, autoimmune-hepatitis, aih, liver, liver-transplant, teratogenic, pregnancy]
 created: 2026-11-16
-updated: 2026-11-16
+updated: 2026-12-10
 sources: [easl-2025-autoimmune-hepatitis, aasld-ast-2025-liver-transplant-graft-complications, aasld-ast-2025-liver-transplant-non-graft-complications, aga-2021-ici-colitis-hepatitis, aga-2019-autoimmune-pancreatitis, aga-2021-seronegative-enteropathies]
 quality_reviewed: 2026-11-16
+verified: 2026-12-10
 ---
 
 Mycophenolate mofetil (MMF) is an antimetabolite immunosuppressant — a potent, non-competitive, reversible inhibitor of **isoform type II of inosine-5′-monophosphate dehydrogenase** ([[easl-2025-autoimmune-hepatitis]]). Its main use in gastroenterology and hepatology is [[autoimmune-hepatitis|autoimmune hepatitis (AIH)]], where it became a **first-line alternative to [[thiopurines|azathioprine]]** in 2025; it is also the antimetabolite used to spare the [[calcineurin-inhibitors|calcineurin inhibitor]] after [[liver-transplantation|liver transplantation]].
@@ -39,7 +40,7 @@ Mycophenolate mofetil (MMF) is an antimetabolite immunosuppressant — a potent,
 
 ### Children
 
-**5–10 mg/kg twice daily, increased to 20 mg/kg twice daily (max 1,000 mg twice daily)** — it replaces azathioprine in refractory paediatric AIH and is the preferred second/third-line agent ahead of [[calcineurin-inhibitors|calcineurin inhibitors]] (*level of evidence [LoE] 3, strong recommendation*). Adverse events ≈48%; metabolites are not routinely measured; teratogenicity requires explicit counselling and monitoring. Full paediatric regimen: [[autoimmune-hepatitis#Paediatric AIH]]. ([[easl-2025-autoimmune-hepatitis]])
+**5–10 mg/kg twice daily, increased to 20 mg/kg twice daily (max 1,000 mg twice daily)** — it replaces azathioprine in refractory paediatric AIH and, with [[calcineurin-inhibitors|calcineurin inhibitors]], is a recommended second/third-line agent for treatment-refractory cases, with close monitoring including for teratogenicity (*level of evidence [LoE] 3, strong recommendation*); the text names MMF the preferred one, followed by calcineurin inhibitors. Adverse events ≈48%; metabolites are not routinely measured; teratogenicity requires explicit counselling and monitoring. Full paediatric regimen: [[autoimmune-hepatitis#Paediatric AIH]]. ([[easl-2025-autoimmune-hepatitis]])
 
 ## Where MMF Sits in the AIH Pathway
 
@@ -48,7 +49,7 @@ Mycophenolate mofetil (MMF) is an antimetabolite immunosuppressant — a potent,
 | **First line** | Alternative to azathioprine, with predniso(lo)ne | *LoE 2, strong* |
 | **Second line** | Agent of choice for thiopurine **intolerance** or side effects | *LoE 2, strong* |
 | **Before third line** | After unsuccessful intensification/optimisation of azathioprine (**insufficient response**) | *LoE 2, weak* |
-| **Children** | Preferred second/third-line agent, ahead of calcineurin inhibitors | *LoE 3, strong* |
+| **Children** | Second/third-line agent with calcineurin inhibitors for refractory cases (MMF preferred — ungraded text) | *LoE 3, strong* |
 
 - **Insufficient response to first-line MMF → switch to a thiopurine** before escalating to third-line agents
 - **Intolerant to both azathioprine and MMF**, mild disease, CBR attained → low-dose predniso(lo)ne monotherapy (*LoE 3, weak*)
@@ -65,8 +66,8 @@ Mycophenolate mofetil (MMF) is an antimetabolite immunosuppressant — a potent,
 
 - **Better tolerated than azathioprine** — discontinuation **0–8%** across AIH cohorts
 - Reported events: **gastrointestinal (GI) — nausea, abdominal pain, diarrhoea, weight loss**; **leukopenia and other cytopenias**; rash, fatigue, alopecia, headache; **infections**; skin cancer ([[easl-2025-autoimmune-hepatitis]]). In transplant use the profile is given as cytopenias, GI, infections and teratogenicity ([[aasld-ast-2025-liver-transplant-graft-complications]])
-- **May further lower the platelet count** — a competing cause of thrombocytopenia to weigh before acting on platelet-based [[portal-hypertension|portal hypertension]] rules in AIH, where the Baveno cut-offs are unvalidated ([[liver-stiffness-measurement]])
-- **Villous atrophy** — mycophenolate is a reported medication cause, and so a mimic of refractory [[celiac-disease|celiac disease]] ([[aga-2021-seronegative-enteropathies]]); workup on [[seronegative-villous-atrophy]]
+- **May further lower the platelet count** — a competing cause of thrombocytopenia to weigh before acting on platelet-based [[portal-hypertension|portal hypertension]] rules in AIH; EASL notes the liver stiffness rule-out cut-off still needs validation in AIH, though Baveno VII criteria were found useful for selecting patients for endoscopy screening ([[easl-2025-autoimmune-hepatitis]]; [[liver-stiffness-measurement]])
+- **Villous atrophy** — mycophenolate mofetil is listed as an iatrogenic medication cause of seronegative villous atrophy, a [[celiac-disease|celiac disease]] differential ([[aga-2021-seronegative-enteropathies]]); workup on [[seronegative-villous-atrophy]]
 
 > [!pitfall] Acid suppression blunts mycophenolate exposure
 > Antacids and [[proton-pump-inhibitors|proton pump inhibitors (PPIs)]] **decrease systemic exposure** to mycophenolate, as do calcium-free phosphate binders and drugs that interfere with enterohepatic recirculation ([[aasld-ast-2025-liver-transplant-graft-complications]], Table 4).
@@ -78,7 +79,7 @@ Mycophenolate mofetil (MMF) is an antimetabolite immunosuppressant — a potent,
 
 - Counselling of **both female and male** patients is a strong recommendation in its own right (*LoE 2*)
 - Risks to quote to pubertal girls and their families: **birth defects (24% incidence)** and spontaneous abortion
-- **After liver transplantation the interval is written differently:** mycophenolic acid products are contraindicated in pregnancy and should be stopped **≥6 weeks before conception in women and ≥90 days in men** (*Strong, Level 1* — the US Food and Drug Administration [FDA] recommendation), shorter than the 3 months given for AIH above ([[aasld-ast-2025-liver-transplant-non-graft-complications]])
+- **After liver transplantation the interval is written differently:** mycophenolic acid products are contraindicated in pregnancy and should be stopped **≥6 weeks before conception in women and ≥90 days in men** (*Strong, Level 1* — the US Food and Drug Administration [FDA] recommendation) — for women shorter than the 3 months given for AIH above ([[aasld-ast-2025-liver-transplant-non-graft-complications]])
 - In AIH it is **thiopurines (± corticosteroids), not MMF**, that continue through pregnancy — see [[liver-disease-in-pregnancy]]
 
 ## Other Uses
@@ -86,7 +87,7 @@ Mycophenolate mofetil (MMF) is an antimetabolite immunosuppressant — a potent,
 - [[liver-transplantation]] — antimetabolite (off-label) added to reduce or replace the calcineurin inhibitor, including for renal sparing and for chronic ductopenic rejection on tacrolimus monotherapy (*Weak, Level 4*); dose table on [[calcineurin-inhibitors]]. **Mycophenolate monotherapy is not recommended** to slow progression of chronic kidney disease after transplant — strong association with acute cellular rejection (*Strong, Level 2*) ([[aasld-ast-2025-liver-transplant-graft-complications]], [[aasld-ast-2025-liver-transplant-non-graft-complications]])
 - [[antibody-mediated-rejection-liver-transplant]] — one of the agents added when immunosuppression is augmented in acute and chronic rejection ([[aasld-ast-2025-liver-transplant-graft-complications]])
 - **Recurrent AIH after transplant** — MMF use **in the first year** after transplantation is a risk factor for recurrence (use beyond the first year is not); low-dose MMF on a [[tacrolimus]] backbone has been proposed as long-term recurrence prophylaxis but is unvalidated ([[easl-2025-autoimmune-hepatitis]])
-- [[immune-checkpoint-inhibitor-hepatitis]] — second-line immunomodulator when hepatitis fails to improve within **3–5 days** of glucocorticoids ([[aga-2021-ici-colitis-hepatitis]])
+- [[immune-checkpoint-inhibitor-hepatitis]] — **grade 3** hepatitis: second-line immunomodulator (with azathioprine) **may be considered** when hepatitis fails to improve within **3–5 days** ([[aga-2021-ici-colitis-hepatitis]])
 - [[autoimmune-pancreatitis]] — immunomodulator combined with prednisone in the maintenance and relapse regimens ([[aga-2019-autoimmune-pancreatitis]])
 
 ---

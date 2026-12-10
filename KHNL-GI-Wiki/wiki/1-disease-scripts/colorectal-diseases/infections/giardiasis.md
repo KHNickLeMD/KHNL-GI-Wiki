@@ -3,9 +3,10 @@ title: "Giardiasis"
 category: disease-script
 tags: [giardia, parasitic-diarrhea, diarrhea, travelers-diarrhea, metronidazole, tinidazole, nitazoxanide]
 created: 2026-05-19
-updated: 2026-11-15
+updated: 2026-12-10
 sources: [acg-2016-acute-diarrhea, idsa-2017-infectious-diarrhea, aga-2019-lab-evaluation-functional-diarrhea-ibs-d, acg-2020-ibs]
 quality_reviewed: 2026-11-15
+verified: 2026-12-10
 ---
 
 *Giardia* is a common cause of watery diarrhea throughout the United States and the leading parasitic cause of traveler's diarrhea. Diagnosis is by **stool antigen immunoassay or polymerase chain reaction (PCR)**, not ova-and-parasite microscopy ([[aga-2019-lab-evaluation-functional-diarrhea-ibs-d]]), and treatment is pathogen-directed ([[idsa-2017-infectious-diarrhea]]).
@@ -49,8 +50,7 @@ quality_reviewed: 2026-11-15
 ### Severity Assessment
 
 - Severity is judged by **duration and host**, not by a score — no ingested guideline grades giardiasis severity.
-- **Persistent symptoms (14–30 days)** trigger the ACG persistent-diarrhea workup: serologic and clinical laboratory testing is recommended *(strong recommendation, very low level of evidence)*. [[acg-2016-acute-diarrhea]]
-- Protozoal diarrhea is **more likely to be severe, chronic, or relapsing** in impaired cell-mediated immunity, including advanced [[hiv-aids-related-diarrhea|human immunodeficiency virus (HIV)]] infection. [[idsa-2017-infectious-diarrhea]]
+- **Persistent symptoms (14–30 days):** ACG recommends **against** serological and clinical laboratory testing *(strong recommendation, very low level of evidence)*. [[acg-2016-acute-diarrhea]]
 
 ---
 
@@ -71,7 +71,7 @@ quality_reviewed: 2026-11-15
 |---|---|---|
 | **Stool *Giardia* antigen enzyme immunoassay (EIA) or nucleic acid amplification test (NAAT) / PCR** | The tests to send. Sensitivity and specificity **>95%** in many studies *(strong recommendation, high-quality evidence — the only high-quality rating in that document)*; PCR targets the *Giardia* small subunit ribosomal RNA | [[aga-2019-lab-evaluation-functional-diarrhea-ibs-d]], [[idsa-2017-infectious-diarrhea]] |
 | **Fecal immunoassay or PCR** (same tests, ACG figures) | Sensitivity **82%–100%**, specificity **91.5%–100%** | [[acg-2020-ibs]] |
-| **Multiplex gastrointestinal (GI) molecular panel** | *Giardia* is a routine target; real-time PCR for *G. intestinalis* detects as little as **10² spores/mL** of stool vs microscopy, which required **>10⁶ spores/mL** | [[acg-2016-acute-diarrhea]] |
+| **Real-time PCR assay for *G. intestinalis*** | In one study, detected as little as **10² spores/mL** of stool vs microscopy, which required **>10⁶ spores/mL** | [[acg-2016-acute-diarrhea]] |
 | **Ova-and-parasite microscopy** | Suggested **against** for parasites *other than Giardia* when there is no travel history to, or recent immigration from, a high-risk area *(conditional recommendation, low-quality evidence)* | [[aga-2019-lab-evaluation-functional-diarrhea-ibs-d]] |
 | **Duodenal fluid / aspirate** | **May be considered in select people** for suspected *Giardia*, *Strongyloides*, *Cystoisospora*, or microsporidia *(weak, low)* — shown useful when stool evaluation did not yield an etiology in recurring diarrhea | [[idsa-2017-infectious-diarrhea]] |
 
@@ -88,9 +88,9 @@ quality_reviewed: 2026-11-15
 
 | Line | Agent | Notes |
 |---|---|---|
-| **First choice** | **Tinidazole** | Approved in the United States for children aged **≥3 years**; available as tablets that can be crushed |
-| **First choice** | **[[nitazoxanide\|Nitazoxanide]]** | Both first choices are based on data from HIV-uninfected children |
-| **Alternative** | **Metronidazole** | High frequency of GI side effects; no commercial pediatric suspension (can be compounded from tablets) |
+| **First choice** | **Tinidazole** | Based on data from [[hiv-aids-related-diarrhea\|human immunodeficiency virus (HIV)]]-uninfected children; approved in the United States for children aged **≥3 years**; available as tablets that can be crushed |
+| **First choice** | **[[nitazoxanide\|Nitazoxanide]]** | — |
+| **Alternative** | **Metronidazole** | Based on data from HIV-uninfected children; high frequency of GI side effects; no commercial pediatric suspension (can be compounded from tablets) |
 
 - [[acg-2016-acute-diarrhea]] independently names **metronidazole, tinidazole, or nitazoxanide** for *Giardia* infections, stating the evidence is **strong** for antimicrobial treatment of specific parasitic causes of acute diarrheal infection.
 - Neither guideline states a dose, interval, or duration for any of the three agents.

@@ -3,9 +3,10 @@ title: "Gastric Antral Vascular Ectasia (GAVE)"
 category: disease-script
 tags: [GAVE, gastric, gi-bleeding, iron-deficiency-anemia, cirrhosis, portal-hypertension, band-ligation, argon-plasma-coagulation, baveno]
 created: 2026-10-12
-updated: 2026-11-15
+updated: 2026-12-10
 sources: [baveno-viii-2026-portal-hypertension, aga-2024-ida-management, aasld-2023-portal-hypertension, baveno-vii-2022-portal-hypertension]
 quality_reviewed: 2026-11-15
+verified: 2026-12-10
 ---
 
 ## Contents
@@ -26,7 +27,7 @@ quality_reviewed: 2026-11-15
 
 ### Establishing the Diagnosis
 
-- **Gastric antral vascular ectasia (GAVE) is an endoscopic diagnosis** made in the gastric antrum — an **uncommon but often difficult-to-manage cause of chronic gastrointestinal (GI) blood loss** ([[aga-2024-ida-management]]).
+- **Gastric antral vascular ectasia (GAVE)** — an **uncommon but often difficult-to-manage cause of chronic gastrointestinal (GI) blood loss** ([[aga-2024-ida-management]]).
 - **Associated chronic conditions — not only liver disease:** [[cirrhosis]], chronic kidney disease, systemic sclerosis.
 - The antral appearance is taken as recognized at endoscopy: neither [[baveno-viii-2026-portal-hypertension|Baveno VIII]] nor the [[aasld-2023-portal-hypertension|AASLD 2023 guidance]] describes the pattern, prints example images, or defines diagnostic criteria beyond the lesion's antral location.
 - **GAVE scores within the severity system for [[portal-hypertensive-gastropathy|portal hypertensive gastropathy (PHG)]].** In the Baveno III classification its presence scores 2 and its absence 1 — the full table is on that page.
@@ -34,14 +35,14 @@ quality_reviewed: 2026-11-15
 
 ### Severity Assessment
 
-Neither document grades GAVE endoscopically. Severity is operationalized by transfusion need and by the response to iron — and the two guideline triggers for escalating to endoscopic therapy are not the same:
+Neither document grades GAVE endoscopically. Severity is operationalized by transfusion need and by the response to iron — and the two guidelines frame the endoscopic-therapy population differently:
 
-| Document | Trigger for endoscopic therapy | What the document leaves open |
+| Document | Population addressed | What the document leaves open |
 |---|---|---|
-| [[baveno-viii-2026-portal-hypertension\|Baveno VIII]] 5.43 | **Requiring serial transfusion** | How many transfusions, over what interval, count as "serial" |
-| [[aga-2024-ida-management\|AGA 2024]] best practice advice (BPA) 12 | **Inadequate response to iron replacement** | What counts as inadequate in GAVE specifically |
+| [[baveno-viii-2026-portal-hypertension\|Baveno VIII]] 5.43 | **Requiring serial transfusion** — chooses EVL over APC for them | When to start endoscopic therapy; how many transfusions, over what interval, count as "serial" |
+| [[aga-2024-ida-management\|AGA 2024]] best practice advice (BPA) 12 | **Inadequate response to iron replacement** → consider endoscopic therapy | What counts as inadequate in GAVE specifically |
 
-- AGA 2024's stated expectation on **adherent oral iron** is a **hemoglobin (Hgb) rise of 1 g/dL within 2 weeks** and a **rise in ferritin within a month**. Failing those is its trigger to switch oral → **intravenous (IV)** iron; it is not in itself an indication for endoscopic therapy.
+- AGA 2024's stated expectation on **adherent oral iron** is a **hemoglobin (Hgb) rise of 1 g/dL within 2 weeks** and a **rise in ferritin within a month**. Failing those is its trigger to switch oral → **intravenous (IV)** iron.
 
 ## Differential Diagnosis
 
@@ -49,7 +50,7 @@ Neither document grades GAVE endoscopically. Severity is operationalized by tran
 
 > [!pitfall] GAVE is not portal hypertensive gastropathy
 > Lowering portal pressure treats PHG, not GAVE: PHG is managed with [[nonselective-beta-blockers|nonselective beta-blockers (NSBB)]] and, when refractory, [[tips|transjugular intrahepatic portosystemic shunt (TIPS)]], while GAVE has no proven pharmacologic therapy and is managed endoscopically ([[baveno-viii-2026-portal-hypertension]] 5.43 and 5.44; [[aga-2024-ida-management]]).
-> The two must be distinguished at the index endoscopy "because treatments are different" — [[baveno-vii-2022-portal-hypertension|Baveno VII]] 7.12 *(B.1)*, carried forward among the prior statements that remain valid in Baveno VIII.
+> The two must be distinguished "because treatments are different" — [[baveno-vii-2022-portal-hypertension|Baveno VII]] 7.12 *(B.1)*, carried forward among the prior statements that remain valid in Baveno VIII.
 
 ### Distinguishing From Portal Hypertensive Gastropathy
 
@@ -73,7 +74,7 @@ Also consider:
 ## Diagnostics
 
 - **[[upper-endoscopy|Esophagogastroduodenoscopy (EGD)]] is the diagnostic test** — GAVE is recognized by its antral appearance at endoscopy.
-- **[[iron-deficiency-anemia|Iron-deficiency anemia (IDA)]] is usually how it presents** — chronic occult blood loss rather than overt hemorrhage. Ferritin and transferrin-saturation cutoffs are on that page.
+- **Chronic GI blood loss → [[iron-deficiency-anemia|iron-deficiency anemia (IDA)]]**; the AGA update addresses GAVE within IDA management. Ferritin and transferrin-saturation cutoffs are on that page.
 - Baveno VIII and the AGA update give no interval for repeat endoscopy once GAVE has been treated.
 
 ## Therapeutics
@@ -98,7 +99,7 @@ Also consider:
 | Outcome | Result | Favors |
 |---|---|---|
 | Endoscopic success | High for **both** modalities | — |
-| Transfusion requirement | Difference in mean transfusions **−2.30 units** | EBL |
+| Transfusion requirement | Difference in mean transfusions **−2.30** | EBL |
 | Hemoglobin improvement | **+0.59 g/dL** (95% confidence interval 0.17–1.00) | EBL |
 | Sessions to obliteration | **2.63 vs 3.83** (means) | EBL |
 | Safety | Favorable for both | — |

@@ -3,9 +3,10 @@ title: "PAMORAs (Peripherally Acting Mu-Opioid Receptor Antagonists)"
 category: med
 tags: [pamora, opioids, oic, constipation, naldemedine, naloxegol, methylnaltrexone, alvimopan, postoperative-ileus, drug-class]
 created: 2026-09-26
-updated: 2026-11-28
+updated: 2026-12-10
 sources: [aga-2019-opioid-induced-constipation, aga-2017-opioids-in-gastroenterology, rome-v-2026-bowel-disorders, ueg-epc-2026-acute-pancreatitis-pain]
 quality_reviewed: 2026-11-15
+verified: 2026-12-10
 ---
 
 ## Contents
@@ -39,11 +40,11 @@ quality_reviewed: 2026-11-15
 |---|---|---|---|---|
 | **Naldemedine** | OIC — approved March 2017 | Oral | **0.2 mg**, the dose used in both 12-week phase 3 trials in noncancer pain | — |
 | **Naloxegol** | OIC in adults with chronic non-cancer pain — approved 2014 | Oral | **12.5 mg or 25 mg**; **25 mg** met the primary endpoint in both 12-week phase 3 trials | **Adverse cardiovascular events** — an explicit FDA condition of approval |
-| **Methylnaltrexone** | OIC in chronic non-cancer pain — the **12 mg subcutaneous injection** is the approved form | Subcutaneous injection **and** oral tablet | Subcutaneous **8 mg or 12 mg**, daily or every other day; oral tablet **150 mg**, with a recommended dosage of **450 mg daily** | — |
+| **Methylnaltrexone** | OIC in chronic non-cancer pain — **12 mg subcutaneous injection** FDA-approved | Subcutaneous injection **and** oral tablet | Subcutaneous **8 mg or 12 mg**, daily or every other day; oral tablet **150 mg**, with a recommended dosage of **450 mg daily** | — |
 | **Alvimopan** | **Postoperative ileus after bowel resection** — not OIC | — | not printed in these sources | — |
 
-- Doses are from [[rome-v-2026-bowel-disorders|Rome V 2026]]; approvals from [[aga-2017-opioids-in-gastroenterology|AGA 2017]] and [[aga-2019-opioid-induced-constipation|AGA 2019]], which prints no PAMORA doses.
-- **Dosing frequency for naldemedine and naloxegol is not stated consistently.** AGA 2017 prints naloxegol as "12.5 or 25 mg 4 times a day orally," while the trials it tabulates gave naloxegol once daily; Rome V prints the strengths without a frequency.
+- Doses are from [[rome-v-2026-bowel-disorders|Rome V 2026]] and [[aga-2017-opioids-in-gastroenterology|AGA 2017]]; approvals from AGA 2017 and [[aga-2019-opioid-induced-constipation|AGA 2019]], which prints no PAMORA doses.
+- **Dosing frequency for naldemedine and naloxegol is not stated consistently.** AGA 2017 prints naloxegol as "12.5 or 25 mg 4 times a day orally"; its trial table gives the doses without a frequency, and Rome V prints the strengths without a frequency.
 - Neither AGA document nor Rome V gives a **renal or hepatic dose adjustment**, a **titration schedule**, or a **treatment duration** for any PAMORA.
 
 ## Agents
@@ -66,7 +67,7 @@ quality_reviewed: 2026-11-15
 
 - **Quaternary N-methyl derivative of naltrexone** — the methyl group decreases lipid solubility and increases polarity, so the drug **cannot cross the blood–brain barrier**.
 - Opioid antagonist effects **throughout the body** — **reverses itching as well as constipation**.
-- The only agent in the class available in **both oral and subcutaneous injection** forms.
+- Available in **both oral and subcutaneous injection** forms.
 - ⚠ **Perforation reports — 7 cases of gastric or intestinal perforation** reported to the FDA Adverse Event Reporting System during the **first 18 months after approval** [[aga-2017-opioids-in-gastroenterology]]. **Causation has not been established:** the affected patients had either a coincidental gastric ulcer or severe constipation, itself a risk factor for perforation.
 
 ### Alvimopan
