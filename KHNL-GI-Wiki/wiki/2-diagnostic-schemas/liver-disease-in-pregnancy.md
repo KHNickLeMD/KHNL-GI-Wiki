@@ -169,7 +169,7 @@ flowchart TD
 
 - **Suspected intra-abdominal infection** — Infectious Diseases Society of America (IDSA) 2024 (no diagnostic-accuracy studies in pregnancy):
   - [[acute-cholecystitis|Acute cholecystitis]] or cholangitis → ultrasound **or** MRI; panel unable to recommend one over the other (knowledge gap) ([[idsa-2024-ciai-imaging-cholecystitis-cholangitis]])
-  - Appendicitis → **ultrasound first** (R5), **MRI if ultrasound equivocal/non-diagnostic and suspicion persists** (R6) — both conditional, very low certainty; [[diverticulitis]] or abscess → ultrasound or MRI, no preference (R13, R17; knowledge gap) ([[idsa-2024-ciai-risk-imaging-microbiology]]; wiki numbering)
+  - [[acute-appendicitis|Appendicitis]] → **ultrasound first** (R5), **MRI if ultrasound equivocal/non-diagnostic and suspicion persists** (R6) — both conditional, very low certainty; [[diverticulitis]] or abscess → ultrasound or MRI, no preference (R13, R17; knowledge gap) ([[idsa-2024-ciai-risk-imaging-microbiology]]; wiki numbering)
 
 ---
 

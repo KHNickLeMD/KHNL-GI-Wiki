@@ -75,7 +75,7 @@ sources: [acg-2016-acute-diarrhea, idsa-2017-infectious-diarrhea, aga-2020-probi
 | Visible blood in stool | [[shiga-toxin-producing-e-coli\|Shiga toxin–producing *E. coli* (STEC)]], [[shigellosis\|*Shigella*]], [[salmonella-infection\|*Salmonella*]], [[campylobacter-infection\|*Campylobacter*]], [[entamoeba-histolytica-infection\|*Entamoeba histolytica*]], noncholera *Vibrio*, *Yersinia*, *Balantidium coli*, *Plesiomonas* |
 | Fever | Not highly discriminatory; higher temperatures suggest bacteria or *E. histolytica*; STEC usually **afebrile** at presentation |
 | Severe abdominal pain, often grossly bloody stools, minimal or no fever | STEC, *Salmonella*, *Shigella*, *Campylobacter*, *Yersinia enterocolitica* |
-| Persistent abdominal pain and fever | *Y. enterocolitica*, *Y. pseudotuberculosis* — may mimic appendicitis |
+| Persistent abdominal pain and fever | *Y. enterocolitica*, *Y. pseudotuberculosis* — may mimic [[acute-appendicitis\|appendicitis]] |
 | Vomiting + nonbloody diarrhea ≤2–3 days | Norovirus (low-grade fever in the first 24 h in 40%) |
 | Nausea and vomiting ≤24 h | *Staphylococcus aureus* enterotoxin or *Bacillus cereus* (short-incubation emetic syndrome) |
 | Diarrhea and cramping 1–2 days | *Clostridium perfringens* or *B. cereus* |

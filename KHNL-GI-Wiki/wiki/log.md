@@ -6,6 +6,24 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-10] lint | Lint pass — 06:00 ($10 cap)
+
+**Daily fetch:** nothing qualified — every *Scores*, *Guidelines* and *Labels* row on `needed-sources.md` is 🔒 or 🌐. Downloaded nothing.
+
+**Ingest:** nothing qualified. No untracked `raw/` files; 0 source pages at `ingest: partial`; unmatched `raw/` files are the known set (7 USMSTF/ASGE twins, NCCN ×3 EULA skip, IANS 2024 no text layer, gated lectures).
+
+**Health check:** 0 unescaped alias pipes in tables; 0 `.DS_Store`; 0 stubs → *Expand stubs* nothing qualified.
+
+**Stalest pages:** GEP-NETs, somatostatin-analogs, colorectal-cancer, cirrhosis, lynch-syndrome all cite an NCCN source page (EULA; awaiting Nick) → skipped; next stalest (functional-dysphagia, globus, hepatitis-c-in-pregnancy) verified 2026-11-30 → no change needed.
+
+**Coverage gap filled (1):** [[acute-appendicitis]] (queue #3; per-oral cholecystoscopy and post-transplant vascular complications above it both carry a "check the volume / decide scope first" flag and were left). Built from the verified source pages [[idsa-2024-ciai-risk-imaging-microbiology]], [[sis-2024-intra-abdominal-infection]] and [[idsa-2017-infectious-diarrhea]] (*Yersinia* mimic, Rec 10a). Imaging-by-population table (R2–R6), severity/risk strata, cultures table (R20/R21 vs SIS), post-appendectomy duration table, perforated-appendicitis regimens; 1 pitfall + 1 pearl.
+- Gate: fidelity-check ABSENT 1 (R20 "conditional, moderate" — hyphenated across a line break on p.6, supported); SIS APACHE-II ≥10 read rendered by the verifier (Table 3 ≥10; narrative >10 — both now on the page).
+- Fresh verifier (~50 claims, all three raw files): **0 management, 4 minor**, each confirmed in the raw text and fixed — adult "no further imaging" remark had been placed under equivocal CT (IDSA makes no adult subsequent-imaging recommendation); exploratory-laparoscopy remark is R4 only; children: no *cIAI-specific* score; SIS makes **no** culture recommendation for uncomplicated appendicitis (its "IAI" = complicated), so "IDSA and SIS agree" was wrong. Added SIS's qualifier on the 24-h oral course (trial 74% gangrenous; may not apply elsewhere). `verified: 2026-12-10`.
+- **Copy fixed:** [[idsa-2024-ciai-risk-imaging-microbiology]] Contradictions carried the same "the two agree for uncomplicated appendicitis" claim → corrected from the SIS scope text (p.2); `updated:` bumped. No card copies.
+- Inline links added on [[liver-disease-in-pregnancy]], [[acute-diarrhea]], [[fever-returning-traveler]], [[crohns-disease]], [[acute-cholecystitis]]; See Also on [[diverticulitis]]; [[index]] row added, queue row removed. No card file yet (05:00 card pass; page verified, tier-1 sources).
+
+---
+
 ## [2026-12-10] update | Card pass — dedup, re-card of verified pages, card quality review ($6 cap)
 
 **Dedup:** 4 candidate pairs — 1 merged (`anorectal-manometry` [a71009] → `defecation-disorders` [dd0001], `{also:anorectal-manometry}` added), 3 distinct. Queue now empty.

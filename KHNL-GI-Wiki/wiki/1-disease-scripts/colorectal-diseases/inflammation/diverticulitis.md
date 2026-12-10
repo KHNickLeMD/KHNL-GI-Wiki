@@ -212,7 +212,7 @@ Recurrence is common and rises with each episode (10-yr risk: ≥22% after 1st, 
 
 ## See Also
 
-[[colorectal-cancer]], [[colorectal-cancer-screening]], [[colonoscopy]], [[colonoscopy-surveillance]], [[acute-lower-gi-bleeding]], [[colonic-stricture]], [[colon-ischemia]], [[ulcerative-colitis]], [[crohns-disease]], [[segmental-colitis-associated-with-diverticulosis]], [[disorders-of-gut-brain-interaction]], [[rifaximin]], [[probiotics]], [[iron-deficiency-anemia]], [[abdominal-bloating-and-distention]], [[clostridioides-difficile]], [[obesity]], [[mesalamine-5-asa]], [[fecal-incontinence]]
+[[colorectal-cancer]], [[colorectal-cancer-screening]], [[colonoscopy]], [[colonoscopy-surveillance]], [[acute-appendicitis]], [[acute-lower-gi-bleeding]], [[colonic-stricture]], [[colon-ischemia]], [[ulcerative-colitis]], [[crohns-disease]], [[segmental-colitis-associated-with-diverticulosis]], [[disorders-of-gut-brain-interaction]], [[rifaximin]], [[probiotics]], [[iron-deficiency-anemia]], [[abdominal-bloating-and-distention]], [[clostridioides-difficile]], [[obesity]], [[mesalamine-5-asa]], [[fecal-incontinence]]
 
 ---
 

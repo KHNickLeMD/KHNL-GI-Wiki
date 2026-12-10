@@ -108,7 +108,7 @@ No single test — integrate:
 | [[colon-ischemia\|Ischemic colitis]] | Vascular risk factors; watershed (splenic flexure) |
 | [[celiac-disease\|Celiac disease]] | Proximal small bowel; tissue transglutaminase antibody; gluten-free diet response |
 | [[irritable-bowel-syndrome\|Irritable bowel syndrome (IBS)]] | No objective inflammation — normal FC, CRP, endoscopy |
-| Appendicitis | Acute right lower quadrant pain, fever; appendix on computed tomography (CT) |
+| [[acute-appendicitis\|Appendicitis]] | Acute right lower quadrant pain, fever; appendix on computed tomography (CT) |
 | Lymphoma | Weight loss, mass; biopsy |
 | Endometriosis | Cyclical symptoms; pelvic imaging |
 

@@ -3,7 +3,7 @@ title: "2024 Clinical Practice Guideline Update by the Infectious Diseases Socie
 category: source
 tags: [intra-abdominal-infection, appendicitis, acute-cholecystitis, acute-cholangitis, diverticulitis, intra-abdominal-abscess, imaging, ultrasound, ct, mri, mrcp, hida, blood-cultures, peritoneal-fluid-culture, severity-score, apache-ii, pregnancy, pediatrics, idsa, guideline]
 created: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-10
 sources: []
 raw: "GI Guidelines/Other/IDSA 2024 cIAI Update Overview (Bonomo).pdf"
 verified: 2026-11-20
@@ -178,7 +178,7 @@ PICO: in adults and children with known or suspected intra-abdominal infection (
 - **Intra-abdominal (peritoneal) fluid cultures — IDSA 2024 vs SIS 2024.**
   - IDSA R20: suggests obtaining intra-abdominal cultures in adults and children with cIAI having a source-control procedure (conditional, moderate certainty); R21: not routinely at appendectomy for uncomplicated appendicitis.
   - [[sis-2024-intra-abdominal-infection]] source page: recommends **against routine peritoneal fluid cultures in lower-risk patients with community-acquired IAI** (Grade 1-B; a carried-forward 2017 recommendation) and against changing therapy on culture results in lower-risk patients responding to treatment.
-  - Both are 2024 US guidelines. IDSA's statement is the newer GRADE review (moderate certainty); SIS's is a reaffirmed 2017 recommendation. The two agree for uncomplicated appendicitis; they diverge for lower-risk community-acquired cIAI undergoing source control.
+  - Both are 2024 US guidelines. IDSA's statement is the newer GRADE review (moderate certainty); SIS's is a reaffirmed 2017 recommendation. SIS makes no culture recommendation for uncomplicated appendicitis (its "IAI" means complicated IAI unless otherwise stated), so R21 stands alone there; they diverge for lower-risk community-acquired cIAI undergoing source control.
 - **Severity scoring.** IDSA R1 prefers APACHE II (or the World Society of Emergency Surgery Sepsis Severity Score) if a score is used, without a cut-off. SIS 2024 uses **APACHE-II ≥10** as one criterion for higher risk ([[sis-2024-intra-abdominal-infection]]). Not a conflict; IDSA gives no threshold. [[acg-2024-acute-pancreatitis]] calls APACHE scoring cumbersome in acute pancreatitis — different disease, not in conflict.
 - **Diverticulitis imaging.**
   - [[diverticulitis]] page and [[acg-2026-diverticulitis]] source page: CT essential/useful to confirm diagnosis, especially at first presentation and in severe cases; neither page addresses US, MRI or pregnancy.
