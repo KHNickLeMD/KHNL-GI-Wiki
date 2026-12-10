@@ -6,6 +6,21 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-10] lint | Lint pass (manual, $10 cap)
+
+**Ingest:** nothing qualified. No untracked `raw/` files; 0 source pages at `ingest: partial`; the 13 non-lecture `raw/` files not named in any `raw:` field are the known set (7 USMSTF/ASGE twins, NCCN ×3 EULA skip, IANS 2024 no text layer, 2 Aloysius abstract images covered by a list-form `raw:`).
+
+**Health check:** 0 unescaped alias pipes in tables; 0 `.DS_Store`; 0 stubs → *Expand stubs* nothing qualified.
+
+**Stalest pages:** [[overview]] (2026-08-29) is a one-line pointer to the README → no change needed. Next stalest are NCCN-sourced (skipped, awaiting Nick) or already verified 2026-11-11 pages.
+
+**Verify-only pages (all source pages already verified; fidelity-check → fresh verifier against the raw files → main thread confirmed each finding in the raw text → `verified: 2026-12-10`):**
+- [[paracentesis]] (~55 claims; Table 3 and Figure 2 read rendered; OTHER flag = the 40 g/64 g worked example): **0 management, 6 minor** — 40 g after the fifth litre / 64 g after 8 L re-credited to AASLD 2021 (AGA 2024 gives only 6–8 g/L and ~4 g/L); "keep a session under 8 L" → AASLD's actual statement (no held volume limit with adequate albumin, PPCD risk increases with >8 L); culture inoculation "≥10 mL each, aerobic and anaerobic" → at least 10 mL into blood culture bottles; AFB/ADA sit on the SAAG <1.1 g/dL peritoneal-disease branch of Figure 2 (not "suspected TB"); 2-day repeat tap is optional ("may"); pearl title no longer turns the 12–24 h mortality association into a definition of "as soon as possible". Uncited home-drainage line → AGA 2025's indwelling-catheter statement (US source; Baveno VIII 6.11 not needed).
+- [[jaundice]] (~75 claims; ASGE 2019 Table 15, ACG 2017 Figure 5 read rendered): **2 management, 10 minor** — (1) "cholangitis → urgent drainage" ignored grade: TG18 grade I usually needs antibiotics alone, drainage if no response; (2) ASGE 2019 strata given as >50% / 10–50% / <10% with "low → neither" — the >50%/<10% cut-offs are the **2010** ASGE algorithm (2019 Table 15 has none; only Rec 1 cites 10–50%), and intermediate options include laparoscopic IOC / intraoperative US; a dilated duct alone is already intermediate. Minor: unsourced hemolysis causes, smear and Coombs removed; "most common cause of extrahepatic obstruction", "MRCP beading", "Crigler-Najjar (rare)", "distinct pediatric pathway" removed; Mermaid now matches Figure 5 (dilated → ERCP or MRCP; no MRCP for all non-dilated; biopsy reachable from every branch). Changed lines re-checked by a second fresh subagent: 6/6 supported. `quality_reviewed:` left at 2026-11-14.
+- **Copies fixed:** [[ercp]] indications table (verified 2026-11-30) also credited the >50%/<10% strata to ASGE 2019 Rec 6 → percentages removed (intermediate 10–50% kept, Rec 1; confirmed in the raw text); [[index]] rows for paracentesis (8 L "ceiling", Baveno alfapump, optional repeat tap) and jaundice (source count 5 → 6). Card file `paracentesis` [fa0001] front reworded to the association + Back Extra removed (edited in place, `page_updated:` unbumped). No other wiki or card copies.
+
+---
+
 ## [2026-12-09] lint | Quality review — release sweep ($10 cap)
 
 **Queue:** top 10 never-reviewed pages are NCCN-sourced except [[acute-lower-gi-bleeding]] (EULA bars LLM use; awaiting Nick) — skipped. Worked the first eligible pages.
