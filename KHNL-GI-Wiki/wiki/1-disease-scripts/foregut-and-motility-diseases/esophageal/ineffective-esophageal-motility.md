@@ -3,9 +3,10 @@ title: "Ineffective Esophageal Motility"
 category: disease-script
 tags: [iem, motility, esophageal, dysphagia, gerd, chicago-classification]
 created: 2026-05-16
-updated: 2026-11-13
+updated: 2026-12-10
 sources: [chicago-v4-2021-esophageal-dysmotility, aga-2025-flip-esophageal, acg-2020-esophageal-physiologic-testing]
 quality_reviewed: 2026-11-13
+verified: 2026-12-10
 ---
 
 *A disorder of peristalsis under [[chicago-classification-v4|Chicago Classification v4.0 (CCv4.0)]]. CCv4.0 absorbed fragmented peristalsis into ineffective esophageal motility (IEM), made the IEM threshold more stringent, and no longer separates major from minor motility disorders.*
@@ -95,7 +96,7 @@ Not required for the definition of IEM; each adds confidence, and is what CCv4.0
 | **HRM** | Makes the diagnosis (criteria above). A careful index endoscopy comes first — endoscopic or radiographic mechanical obstruction precludes the use of CCv4.0, which also does not apply after foregut surgery or with a large hiatal/paraesophageal hernia |
 | **Impedance or barium esophagram** | Bolus transit — supportive, not required |
 | **MRS during HRM** | Contraction reserve — supportive, and the pre-ARS question |
-| **[[flip-panometry\|FLIP panometry]]** | Not a substitute for HRM here. With **normal EGJ opening** (EGJ distensibility index ≥2.0 mm²/mm Hg **and** maximum EGJ diameter ≥16 mm), an absent or diminished contractile response → test and/or treat for reflux or a disorder of gut–brain interaction, and **consider HRM if hypocontractility or spasm is suspected**. Absent contractile response occurs in **23%–43%** of patients with normal primary peristalsis on HRM, so with normal EGJ opening it does not by itself indicate a distinct motor disorder ([[aga-2025-flip-esophageal]]) |
+| **[[flip-panometry\|FLIP panometry]]** | Not a substitute for HRM here. When endoscopy is not suggestive of achalasia and FLIP shows **normal EGJ opening** (EGJ distensibility index ≥2.0 mm²/mm Hg **and** maximum EGJ diameter ≥16 mm; high negative predictive value for achalasia) → test and/or treat for reflux or a disorder of gut–brain interaction, and **consider HRM if hypocontractility or spasm is suspected**. Absent contractile response occurs in **23%–43%** of patients with normal primary peristalsis on HRM, so with normal EGJ opening it does not by itself indicate a distinct motor disorder ([[aga-2025-flip-esophageal]]) |
 
 ---
 
