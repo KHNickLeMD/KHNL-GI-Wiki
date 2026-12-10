@@ -6,6 +6,38 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-10] lint | Quality review — release sweep ($10 cap)
+
+**Skipped:** [[gallbladder-cancer]] (queue #1) — cites `nccn-2026-biliary-tract-cancers` (NCCN EULA forbids LLM use; awaiting Nick).
+
+**Pages reviewed:**
+
+- [[acute-appendicitis]] — built and independently verified at 06:00 today from verified sources; review found only "IAI" unexpanded (fixed). Gate unchanged from 06:00 (ABSENT R20 grade hyphenated across a line break, supported; SIGN hits = callout markers + APACHE ≥10 read rendered). No new visual: the imaging-by-population table already carries R2–R6; a flowchart would repeat it. `quality_reviewed` set; `verified` kept (abbreviation edit only).
+- [[colorectal-cancer-screening]] — removed a maintainer note ("read off the statement itself, not relayed through ACG"); condensed the ACS-strength, USPSTF-modelling and ACS six-test prose; replaced the non-standard abbreviations HSgFOBT/mt-sDNA with the page's gFOBT/MTsDNA; expanded BPA at first use; merged the two AGA 2023 family-history bullets. A fresh verifier checked the changed lines (67, 68, 116, 226) against the ACS 2018, USPSTF 2021, AGA 2023 and ACG 2021 PDFs: all supported except a pre-existing **management** error. "ACG 2021 Rec 11 returns an FDR ≥60 to average-risk screening" left out the early start (Rec 11: start at 40 or 10 y before the youngest affected relative, *then* resume average-risk screening). Fixed on the page. Copy fixed in the card file `7-concepts/colorectal-cancer-screening.md` (Back Extra, line 44; `page_updated` unbumped). No other wiki copies. Gate: OTHER ×2 = ACS intervals confirmed in ACS Table 1; NOMATCH ×3 on unchanged or just-verified lines. No visual added (11 tables already; blood-test modelling ranges are not single values, so no chart). Re-stamped `verified` + `quality_reviewed`. Body still ~3,600 words, so it remains a slim candidate.
+- [[focal-liver-lesions]] (verify-only) — gate clean (NOMATCH FNH row, confirmed). The verifier against the ACG 2024 PDF found 0 management and 7 minor issues; 6 were confirmed and fixed:
+  - the 2.5–18% prevalence is for cystic liver lesions as a group, not simple cysts;
+  - KC 1 medications are "OCPs and steroids" (removed "androgens" and "sex");
+  - KC 23 covers men only, and "no monitoring during pregnancy" comes from the narrative;
+  - imaging-table descriptors now use the source's wording (FNH portal phase iso; HCA portal phase iso, not "mild washout"; hemangioma "peripheral nodular"; HCC T2 blank, since ACG defers HCC imaging to AASLD);
+  - biopsy trigger = diagnosis cannot be made definitively on imaging → multidisciplinary discussion + core biopsy ("and would change management" was not in the source).
+
+  One false alarm: CA 19-9 "28–73% of BCAs" read off the rendered p.26 matches the page. Copy fixed in card `2-diagnostic-schemas/focal-liver-lesions.md` [b6f005]: it tested the invented two-condition biopsy rule and was rewritten. `verified` set.
+- [[juvenile-polyposis-syndrome]] (verify-only) — gate clean. The verifier against ACG 2015 and USMSTF 2022 found 2 management issues (both confirmed and fixed):
+  - ACG 2015 Table 10 footnote e: colonoscopy/EGD interval by findings, polyps present → annually, none → every 2–3 y. It had been dropped under "concordant q1–3 y".
+  - ACG Rec 15/16 grades: the body text says *strong*, the summary table *conditional*. The page had only "conditional"; it now shows both, matching the source page.
+
+  It also found 5 minor issues, all fixed:
+  - the 21% upper-GI figure is footnoted "Incidence";
+  - USMSTF doesn't number its recommendations (the page now says the R-numbers are the wiki's);
+  - the "only one lists the family-history criterion" contradiction is gone (ACG's narrative wording is now quoted);
+  - "deletion/duplication analysis" was not in the source → replaced with SMAD4/BMPR1A testing, 14% large deletions.
+
+  Copies fixed in card `.../juvenile-polyposis-syndrome.md`: Back Extra "sequencing with deletion and duplication analysis" and "Recommendation 10" (now the grade words) + the footnote-e interval rule. `verified` set.
+
+**Queue note:** every other row in the top 10 (somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, gastric-adenocarcinoma, cholangiocarcinoma) cites an NCCN source page and was skipped. The first non-NCCN rows, pancreatic-fluid-collection-drainage and chronic-pancreatitis, each need 2+ unverified source pages verified first.
+
+---
+
 ## [2026-12-10] lint | Lint pass — 06:00 ($10 cap)
 
 **Daily fetch:** nothing qualified — every *Scores*, *Guidelines* and *Labels* row on `needed-sources.md` is 🔒 or 🌐. Downloaded nothing.

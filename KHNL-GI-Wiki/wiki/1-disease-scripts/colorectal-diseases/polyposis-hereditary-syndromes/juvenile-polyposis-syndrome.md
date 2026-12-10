@@ -3,9 +3,10 @@ title: "Juvenile Polyposis Syndrome"
 category: disease-script
 tags: [juvenile-polyposis, jps, smad4, bmpr1a, hamartoma, hereditary-crc, hht, upper-gi-cancer, genetic-testing]
 created: 2026-05-19
-updated: 2026-11-14
+updated: 2026-12-10
 sources: [acg-2015-hereditary-gi-cancer, aga-2022-hamartomatous-polyposis]
 quality_reviewed: 2026-11-14
+verified: 2026-12-10
 ---
 
 ## Contents
@@ -43,7 +44,7 @@ Juvenile polyposis syndrome (JPS) is an autosomal-dominant hamartomatous polypos
 
 ACG 2015's narrative also lists the family-history criterion among the "generally accepted clinical criteria" for JPS; its summary statement for who to evaluate names only the first two.
 
-- **Use the 2022 thresholds** — the newer document, and the only one of the two that lists the family-history criterion
+- **Use the 2022 thresholds** — the newer document (ACG 2015's narrative words the family-history criterion as any number of juvenile polyps with a known family history of juvenile polyps)
 - General referral trigger for *any* hamartomatous polyposis syndrome: **≥2 lifetime hamartomatous polyps**, a family history of hamartomatous polyps, or a hamartomatous-syndrome–associated cancer in a **first- or second-degree relative**; test with a **multigene panel** *(R1; Strong, low)*
 
 **Juvenile polyp — appearance and histology** [[acg-2015-hereditary-gi-cancer]]:
@@ -52,7 +53,7 @@ ACG 2015's narrative also lists the family-history criterion among the "generall
 - Microscopic: abundant lamina propria, benign but elongated and cystically dilated mucus-filled glands, **lack of a smooth-muscle core**, nondysplastic surface and cyst epithelium
 - Juvenile polyps are **pathologically indistinct from inflammatory (retention) polyps**, and solitary juvenile polyps in infants and children are usually sporadic, not syndromic [[aga-2022-hamartomatous-polyposis]]
 
-**Genetic testing:** *SMAD4* and *BMPR1A* sequencing + deletion/duplication analysis; **~60%** of clinically defined JPS has an identifiable pathogenic variant [[acg-2015-hereditary-gi-cancer]].
+**Genetic testing:** *SMAD4* and *BMPR1A* mutations (14% of mutations are large deletions); **~60%** of clinically defined JPS has an identifiable pathogenic variant [[acg-2015-hereditary-gi-cancer]].
 
 - **14%** of mutations are large deletions; **10%** are promoter mutations
 - Both genes are tumor suppressors in the transforming growth factor-β (TGF-β) signaling pathway, affecting cell growth inhibition and apoptosis
@@ -74,7 +75,7 @@ Cancer risk is concentrated in the **colon and stomach**, and is largely *SMAD4*
 | [[colorectal-cancer\|Colorectal]] | 38–68% | mean 34 (range 15–68) | [[acg-2015-hereditary-gi-cancer\|ACG 2015]] Table 5 + text |
 | Colorectal — matched cohort (n=84) | relative risk (RR) **34** (95% confidence limits (CL) 14.4–65.7); cumulative **38.7%** | mean **43.9** | [[aga-2022-hamartomatous-polyposis\|USMSTF 2022]] |
 | [[gastric-adenocarcinoma\|Gastric]] — *SMAD4* carriers with gastric polyposis | **≥30%** | median **58** | [[aga-2022-hamartomatous-polyposis\|USMSTF 2022]] |
-| Upper GI (stomach, pancreas, small bowel combined) | 21% | 54 | [[acg-2015-hereditary-gi-cancer\|ACG 2015]] Table 7 |
+| Upper GI (stomach, pancreas, small bowel combined) | 21% (incidence) | 54 | [[acg-2015-hereditary-gi-cancer\|ACG 2015]] Table 7 |
 
 - **Colorectal cancer (CRC) risk by age:** **17–22% by age 35**, approaching **68% by age 60** [[acg-2015-hereditary-gi-cancer]] — the reason surveillance starts in the early teens
 - USMSTF 2022 Table 3 sets the same two risks against Surveillance, Epidemiology, and End Results (SEER) baselines: **colon 39%** (general population 4.3%), mean age 44; **stomach 5–21%** (general population <1%), mean age 54
@@ -102,7 +103,7 @@ Cancer risk is concentrated in the **colon and stomach**, and is largely *SMAD4*
 
 ### Surveillance Schedule
 
-Start ages and intervals are **concordant** between [[acg-2015-hereditary-gi-cancer|ACG 2015]] Table 10 and [[aga-2022-hamartomatous-polyposis|USMSTF 2022]] R10 *(weak, low)*.
+Start ages and the 1–3 y range are **concordant** between [[acg-2015-hereditary-gi-cancer|ACG 2015]] Table 10 and [[aga-2022-hamartomatous-polyposis|USMSTF 2022]] R10 *(weak, low)*. ACG 2015 Table 10 sets the colonoscopy and EGD interval by findings: **polyps present → repeat annually; no polyps → every 2–3 y**. USMSTF 2022 does not number its recommendations; R-numbers on this page are the wiki's, in source reading order.
 
 | Test / site | Start | Interval | Polyps to remove |
 |---|---|---|---|
@@ -114,7 +115,7 @@ Start ages and intervals are **concordant** between [[acg-2015-hereditary-gi-can
 | Vascular-lesion / HHT screen, *SMAD4* carriers | **within the first 6 months of life** (ACG 2015 Table 10; same cell in USMSTF 2022 Table 4) — USMSTF R11 words it as **at the time of JPS diagnosis** | see [[hereditary-hemorrhagic-telangiectasia]] | — |
 
 - The **small-bowel, pancreas and vascular-lesion** rows are ACG 2015 Table 10; lifetime risk at the small bowel and pancreas is described there as **rare and undefined**. USMSTF 2022 addresses only the colon and stomach
-- **Organs to survey:** colon and stomach *(USMSTF 2022 R9; Strong, low)*; ACG 2015 Rec 15 adds the **small bowel** *(Conditional, very low)*
+- **Organs to survey:** colon and stomach *(USMSTF 2022 R9; Strong, low)*; ACG 2015 Rec 15 adds the **small bowel** *(strong, very low in the body text; the summary table grades it conditional)*
 - ACG 2015 also lists an **annual CBC** among JPS screening generally
 - Comparators reported inside USMSTF 2022 Table 4: **National Comprehensive Cancer Network (NCCN) 2020** starts later and stretches the interval — **age 15, q2–3 y** for colonoscopy and upper endoscopy alike; **European Society for Paediatric Gastroenterology, Hepatology and Nutrition (ESPGHAN) 2019** agrees on **12–15** for colonoscopy (no interval given) and puts upper endoscopy in the **late teens**
 
@@ -143,7 +144,7 @@ Who is scoped above the duodenum in childhood depends on genotype [[aga-2022-ham
 
 ### Surgical Management
 
-**Colectomy with ileorectal anastomosis (IRA)** — [[acg-2015-hereditary-gi-cancer|ACG 2015]] Rec 16 *(Conditional, low)* indicates colectomy + IRA **or** proctocolectomy + ileal pouch-anal anastomosis (IPAA) for polyp-related symptoms or polyps not manageable endoscopically; its text adds **cancer or high-grade dysplasia**. [[aga-2022-hamartomatous-polyposis|USMSTF 2022]] states the trigger list explicitly — **any one** of:
+**Colectomy with ileorectal anastomosis (IRA)** — [[acg-2015-hereditary-gi-cancer|ACG 2015]] Rec 16 *(strong, low in the body text; the summary table grades it conditional)* indicates colectomy + IRA **or** proctocolectomy + ileal pouch-anal anastomosis (IPAA) for polyp-related symptoms or polyps not manageable endoscopically; its text adds **cancer or high-grade dysplasia**. [[aga-2022-hamartomatous-polyposis|USMSTF 2022]] states the trigger list explicitly — **any one** of:
 
 - **CRC**
 - **Endoscopically unmanageable colonic polyp burden**

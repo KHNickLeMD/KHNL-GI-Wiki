@@ -6,6 +6,7 @@ created: 2026-12-10
 updated: 2026-12-10
 sources: [idsa-2024-ciai-risk-imaging-microbiology, sis-2024-intra-abdominal-infection, idsa-2017-infectious-diarrhea]
 verified: 2026-12-10
+quality_reviewed: 2026-12-10
 ---
 
 Acute appendicitis sits inside the scope of two 2024 US intra-abdominal infection guidelines: the Infectious Diseases Society of America (IDSA) for imaging and cultures ([[idsa-2024-ciai-risk-imaging-microbiology|IDSA 2024]]), and the Surgical Infection Society (SIS) for antibiotics and source control ([[sis-2024-intra-abdominal-infection|SIS 2024]]). Neither gives clinical diagnostic criteria or a clinical appendicitis score.
@@ -89,7 +90,7 @@ Imaging: [[#Establishing the Diagnosis]].
 | Changing therapy on culture results, lower-risk community-acquired infection responding to source control and empiric therapy | Recommend **against** (SIS, carried-forward 2017) | 1-B |
 
 - R21 exceptions: **immunocompromised** → cultures generally warranted (higher risk of resistant organisms); **complicated disease suspected or recognized at surgery** → cultures may be advised.
-- **IDSA vs SIS:** SIS makes no culture recommendation for uncomplicated appendicitis (its "IAI" means complicated infection). The two 2024 US guidelines diverge for lower-risk community-acquired complicated infection undergoing source control (IDSA R20 obtain; SIS against routine). IDSA's is the newer GRADE review (moderate certainty); SIS's is a reaffirmed 2017 recommendation.
+- **IDSA vs SIS:** SIS makes no culture recommendation for uncomplicated appendicitis (its "IAI" [intra-abdominal infection] means complicated infection). The two 2024 US guidelines diverge for lower-risk community-acquired complicated infection undergoing source control (IDSA R20 obtain; SIS against routine). IDSA's is the newer GRADE review (moderate certainty); SIS's is a reaffirmed 2017 recommendation.
 - **Blood cultures** (IDSA R18/R19 triggers, incl. what counts as concern for resistant organisms): [[acute-cholecystitis#Diagnostics]].
 
 ## Therapeutics

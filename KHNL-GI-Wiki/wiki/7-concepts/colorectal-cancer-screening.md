@@ -3,9 +3,10 @@ title: "Colorectal Cancer Screening"
 category: concept
 tags: [crc, colorectal-cancer, screening, colonoscopy, fit, gfobt, multitarget-stool-dna, septin-9, colonoscopy-quality, adenoma, colorectal]
 created: 2026-05-16
-updated: 2026-12-09
+updated: 2026-12-10
 sources: [acg-2021-crc-screening, uspstf-2021-crc-screening, acs-2018-crc-screening, aga-2026-surveillance-older-adults, usmstf-2021-crc-screening-age, aga-2023-crc-screening-risk-stratification, aga-2025-crc-blood-tests, aga-2021-crc-chemoprevention, aga-2022-noninvasive-crc-screening, usmstf-2016-fit-screening, aga-2020-young-adult-onset-crc, usmstf-2025-bowel-prep]
-verified: 2026-12-09
+verified: 2026-12-10
+quality_reviewed: 2026-12-10
 ---
 
 ## Contents
@@ -64,9 +65,8 @@ verified: 2026-12-09
 | 76–85 | Individualize — best for never-screened, fit for treatment | **Never screened** → consider screening **up to 85**, by age and comorbidity — Weak / Low | **Selectively offer — Grade C**, weighing **overall health, prior screening history and preferences**; applies to the **previously screened**, and the never-screened are more likely to benefit | Individualize by **preferences, life expectancy, health status, prior screening history** — *qualified* |
 | >85 | Not recommended | Not recommended (ungraded) | **Discontinue after 85** — evidence lacking and competing mortality likely precludes any survival benefit | **Discourage** continuing — *qualified* |
 
-- **ACS 2018 moved the start age to 45** three years ahead of USPSTF 2021. Its two-level strength vocabulary is ***strong* / *qualified*** — not the usual strong/weak pair. ***Qualified*** means clear evidence of benefit but less certainty about the balance of benefits and harms or about patients' values, so different individuals may reasonably decide differently; it is **not** a weaker belief in the disease burden. The age-45 start is *qualified* because of differences in the type and quality of evidence below 50 — three European guaiac-based fecal occult blood test trials enrolled from 45 but were underpowered for age subgroups ([[acs-2018-crc-screening]]).
-
-- **The USPSTF grades are now read off the statement itself**, not relayed through ACG. **Grade B at 45–49 rests on modelling, not trials:** no screening trial reported results separately for adults under 50, so the benefit estimate comes from CISNET models. What the 5 earlier years buy, per 1000 screened: **+2–3 CRC cases averted, +1 CRC death averted, +22–27 life-years** — about **8–10 extra days of life per person screened**. The cost is procedural: colonoscopy every 10 y from 45 adds **784 lifetime colonoscopies and 2 complications per 1000 screened**.
+- **ACS 2018 moved the start age to 45** three years ahead of USPSTF 2021. Strength vocabulary ***strong* / *qualified***: *qualified* = clear evidence of benefit but less certainty about the benefit–harm balance or patients' values, so individuals may reasonably decide differently. Age-45 start is *qualified* because evidence below 50 differs in type and quality — three European guaiac-based fecal occult blood test trials enrolled from 45 but were underpowered for age subgroups ([[acs-2018-crc-screening]]).
+- **USPSTF Grade B at 45–49 rests on CISNET modelling, not trials** — no screening trial reported results separately for adults under 50. The 5 earlier years buy, per 1000 screened: **+2–3 CRC cases averted, +1 CRC death averted, +22–27 life-years** (~**8–10 days of life per person**); colonoscopy every 10 y from 45 adds **784 lifetime colonoscopies and 2 complications per 1000**.
 
 - Corroborating modelling ([[aga-2022-noninvasive-crc-screening]], [[acs-2018-crc-screening]]): +6.2% life-years for +17% colonoscopies vs starting at 50. Modelled best balance: annual fecal immunochemical test (FIT) at **45–49**, colonoscopy **50–70** ([[aga-2022-noninvasive-crc-screening]]).
 - **Why 45:** CRC incidence in adults **40–49 rose nearly 15%** from 2000–2002 to 2014–2016, and **10.5%** of new CRC cases now occur under 50 ([[uspstf-2021-crc-screening]]).
@@ -112,9 +112,9 @@ verified: 2026-12-09
 | High-sensitivity guaiac fecal occult blood test (gFOBT) | 1 y | +* | No comment* | + (1 y) |
 | Septin 9 (blood) | — | **Suggest against** — Conditional / Very low (Rec 6) | Not recommended* | **Excluded** |
 
-*\*Starred cells per [[aga-2022-noninvasive-crc-screening]]. USPSTF column read off [[uspstf-2021-crc-screening]] itself (`+` = a recommended strategy).*
+*\*Starred cells per [[aga-2022-noninvasive-crc-screening]]. USPSTF column per [[uspstf-2021-crc-screening]] (`+` = a recommended strategy).*
 
-- **ACS 2018 offers the same six tests at the same intervals** (FIT 1 y, HSgFOBT 1 y, mt-sDNA 3 y, colonoscopy 10 y, CT colonography 5 y, flexible sigmoidoscopy 5 y) and **deliberately does not rank them** — the menu is chosen by patient preference and test availability, because offering a choice improves adherence more than offering colonoscopy alone. It lists neither colon capsule nor a blood-based test. Its mt-sDNA 3-y interval is attributed to the **manufacturer**, not to its own evidence review ([[acs-2018-crc-screening]]).
+- **ACS 2018: same six tests, same intervals** (FIT 1 y, high-sensitivity gFOBT 1 y, MTsDNA 3 y, colonoscopy 10 y, CT colonography 5 y, flexible sigmoidoscopy 5 y), **deliberately unranked** — choose by patient preference and availability; offering a choice improves adherence more than offering colonoscopy alone. No colon capsule, no blood-based test. MTsDNA 3-y interval attributed to the **manufacturer**, not its own evidence review ([[acs-2018-crc-screening]]).
 - **Low-sensitivity gFOBT is not recommended for CRC screening**; only the high-sensitivity version qualifies ([[acs-2018-crc-screening]]).
 
 - **The USPSTF excludes three test classes outright — serum tests, urine tests and capsule endoscopy** — for limited evidence, since other effective tests exist. That is why colon capsule and Septin 9 are *excluded* above rather than simply unendorsed.
@@ -224,18 +224,17 @@ Colonoscopist metrics (ACG Recs 13–16, FIT-positive adenoma detection threshol
 | **Hereditary syndromes** | Syndrome pages: [[lynch-syndrome]], [[familial-adenomatous-polyposis]], [[serrated-polyposis-syndrome]] | — |
 | **IBD** | Dysplasia surveillance, not screening — [[ulcerative-colitis]] / [[crohns-disease]] | — |
 
-- **[[aga-2023-crc-screening-risk-stratification|AGA 2023]]** (unrated Best Practice Advice): **any first-degree relative with CRC** = increased risk, especially if diagnosed **<50 y** (relative risk [RR] 3.26 vs 1.83 if older than 50 y) — no <60/≥60 split. Increased risk → **colonoscopy** is the test of choice.
-- ⚠ AGA 2023 suggests treating **any** family history of CRC, irrespective of the relative's age, as high risk warranting more intensive screening ([[aga-2023-crc-screening-risk-stratification]]); ACG 2021 Rec 11 returns an FDR diagnosed at ≥60 to average-risk screening — the two US sources differ; AGA 2023 is newer.
+- ⚠ **[[aga-2023-crc-screening-risk-stratification|AGA 2023]]** (unrated Best Practice Advice): **any first-degree relative with CRC**, irrespective of the relative's age, = increased risk warranting more intensive screening, especially if diagnosed **<50 y** (relative risk [RR] 3.26 vs 1.83 if older than 50 y). Increased risk → **colonoscopy** is the test of choice. ACG 2021 Rec 11 instead starts an FDR diagnosed at ≥60 early (40, or 10 y before the youngest affected relative) and then resumes average-risk screening — the two US sources differ; AGA 2023 is newer.
 
 ---
 
 ## Chemoprevention of Colorectal Neoplasia
 
-- [[aga-2021-crc-chemoprevention|AGA 2021]] covers average-risk adults and people with a history of CRC (BPA 2, 5, 9) — not diet, hereditary syndromes, or IBD (there, inflammation control: [[ulcerative-colitis]]). Ungraded; **"should"** = more robust evidence, **"may"** = less.
+- [[aga-2021-crc-chemoprevention|AGA 2021]] covers average-risk adults and people with a history of CRC (Best Practice Advice [BPA] 2, 5, 9) — not diet, hereditary syndromes, or IBD (there, inflammation control: [[ulcerative-colitis]]). Ungraded; **"should"** = more robust evidence, **"may"** = less.
 
 ### Aspirin — use it, in a narrowly defined group
 
-**All must hold** — [[acg-2021-crc-screening|ACG 2021]] Rec 17 (Conditional / Low) and AGA 2021 Best Practice Advice (BPA) 1 ("should"):
+**All must hold** — [[acg-2021-crc-screening|ACG 2021]] Rec 17 (Conditional / Low) and AGA 2021 BPA 1 ("should"):
 
 | Criterion | ACG 2021 | AGA 2021 | Why |
 |---|---|---|---|

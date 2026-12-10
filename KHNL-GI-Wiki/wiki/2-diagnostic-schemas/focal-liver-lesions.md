@@ -3,9 +3,10 @@ title: "Focal Liver Lesions"
 category: diagnostic-schema
 tags: [focal-liver-lesion, liver, hpb, mri, gadoxetate, ceus, fnh, hca, hemangioma, hcc]
 created: 2026-06-20
-updated: 2026-11-16
+updated: 2026-12-10
 sources: [acg-2024-focal-liver-lesions]
 quality_reviewed: 2026-11-14
+verified: 2026-12-10
 ---
 
 ## Contents
@@ -39,7 +40,7 @@ quality_reviewed: 2026-11-14
 
 - **Solid, benign:** [[hepatic-hemangioma|hemangioma]] (most common; prevalence up to 20%, 4:1 female predominance), [[focal-nodular-hyperplasia|FNH]] (second most common solid lesion, 0.3–3% at autopsy), [[hepatocellular-adenoma|hepatocellular adenoma]].
 - **Solid, malignant / malignant potential:** [[hepatocellular-carcinoma|HCC]], metastasis, [[cholangiocarcinoma|intrahepatic cholangiocarcinoma]], fibrolamellar HCC, hepatic epithelioid hemangioendothelioma (HEHE), hepatic angiosarcoma.
-- **Cystic:** [[hepatic-cysts|simple cyst]] (prevalence 2.5–18% on cross-sectional imaging), complex cyst, polycystic liver disease (PCLD), mucinous cystic neoplasm of the liver (MCN-L), hydatid/echinococcal cyst, pyogenic abscess, choledochal cyst, biliary hamartoma, peribiliary cyst, intraductal papillary neoplasm of the bile duct (IPNB).
+- **Cystic** (cystic liver lesions as a group: prevalence 2.5–18% in recent ultrasound and CT series): [[hepatic-cysts|simple cyst]], complex cyst, polycystic liver disease (PCLD), mucinous cystic neoplasm of the liver (MCN-L), hydatid/echinococcal cyst, pyogenic abscess, choledochal cyst, biliary hamartoma, peribiliary cyst, intraductal papillary neoplasm of the bile duct (IPNB).
 
 ---
 
@@ -47,7 +48,7 @@ quality_reviewed: 2026-11-14
 
 ### Initial Evaluation
 
-- **Context first** *(KC 1)*: prior cancer; constitutional symptoms (weight loss, loss of appetite, fever); medications (**oral contraceptives, anabolic steroids/androgens**); chronic-liver-disease risk factors (viral hepatitis, transfusions, tattoos, intravenous drug use, alcohol excess); metabolic syndrome features; **sex** (drives adenoma management); blood tests ([[abnormal-liver-chemistries|liver enzymes]], tumor markers, viral hepatitis panel).
+- **Context first** *(KC 1)*: prior cancer; constitutional symptoms (weight loss, loss of appetite, fever); medications (**oral contraceptives, steroids**); chronic-liver-disease risk factors (viral hepatitis, transfusions, tattoos, intravenous drug use, alcohol excess); metabolic syndrome features; blood tests ([[abnormal-liver-chemistries|liver enzymes]], tumor markers, viral hepatitis panel).
 - **Then multiphasic contrast-enhanced imaging** — computed tomography (CT) or magnetic resonance imaging (MRI) — **recommended for any FLL of uncertain etiology** *(Rec 1, strong recommendation / low quality evidence)*. Which study, by patient:
 
 ```mermaid
@@ -83,7 +84,7 @@ Once characterized, the management axis differs by entity; thresholds live on th
 | Lesion | What the decision turns on | Home page |
 |---|---|---|
 | [[hepatic-hemangioma\|Hemangioma]] | Nothing, if the liver is normal — **no follow-up at any size**, including cavernous hemangiomas >10 cm *(KC 27a, 28)*. Exception below for cirrhosis/chronic hepatitis B | [[hepatic-hemangioma]] |
-| [[focal-nodular-hyperplasia\|FNH]] | Nothing — **no follow-up once confirmed** *(KC 20)*; no routine oral contraceptive discontinuation *(Rec 10)*; men and pregnancy handled identically *(KC 23)* | [[focal-nodular-hyperplasia]] |
+| [[focal-nodular-hyperplasia\|FNH]] | Nothing — **no follow-up once confirmed** *(KC 20)*; no routine oral contraceptive discontinuation *(Rec 10)*; men handled identically to women *(KC 23)*; no monitoring during pregnancy | [[focal-nodular-hyperplasia]] |
 | [[hepatocellular-adenoma\|Hepatocellular adenoma]] | **Sex, size (5 cm), subtype, pregnancy** — β-catenin mutation and male sex drive resection regardless of size | [[hepatocellular-adenoma]] |
 | [[hepatocellular-carcinoma\|HCC]] / at-risk liver | [[li-rads\|LI-RADS]] category | [[li-rads]], [[hepatocellular-carcinoma]] |
 
@@ -132,10 +133,10 @@ Once characterized, the management axis differs by entity; thresholds live on th
 
 | Lesion | T2 signal | Arterial phase | Portal / delayed | HBP (gadoxetate) | Central scar | Malignant potential |
 |---|---|---|---|---|---|---|
-| **FNH** | Iso (scar hyperintense) | Marked homogeneous arterial phase hyperenhancement (APHE) | Iso / mildly hyper | **Uptake (iso/hyper)** — key | **Yes** (T2-bright) | Extremely slim |
-| **HCA** | Variable (fat in HNF-1α) | Hyperenhancement | Iso/hypo; mild washout | **No uptake** (iso/hypo) | No | Subtype-dependent (β-catenin highest) |
-| **Hemangioma** | **Markedly hyper** ("light-bulb") | Peripheral nodular discontinuous | **Centripetal fill-in** | No uptake (hypo) | No | None |
-| **HCC** | Mild hyper | APHE | **Washout** | No uptake (hypo) | No (scar in fibrolamellar variant) | Malignant (cirrhosis; [[li-rads\|LI-RADS]]) |
+| **FNH** | Iso (scar hyperintense) | Homogeneous arterial phase hyperenhancement (APHE) | Iso | **Uptake (iso/hyper)** — key | **Yes** (T2-bright) | Extremely slim |
+| **HCA** | Variable (fat in HNF-1α) | Hyperenhancement | Iso | **No uptake** (iso/hypo) | No | Subtype-dependent (β-catenin highest) |
+| **Hemangioma** | **Markedly hyper** ("light-bulb") | Peripheral nodular | **Centripetal fill-in** | No uptake (hypo) | No | None |
+| **HCC** | — | APHE | **Washout** | No uptake (hypo) | No (scar in fibrolamellar variant) | Malignant (cirrhosis; [[li-rads\|LI-RADS]]) |
 
 *Source: [[acg-2024-focal-liver-lesions|ACG Clinical Guideline: Focal Liver Lesions (2024)]].*
 
@@ -149,7 +150,7 @@ Once characterized, the management axis differs by entity; thresholds live on th
 
 ### Biopsy
 
-- [[liver-biopsy|Core biopsy]] only when imaging is indeterminate *and* the result would change management.
+- Diagnosis cannot be definitively made on imaging → multidisciplinary discussion and [[liver-biopsy|core biopsy]] should be considered.
 - **Do biopsy:** adenoma with uncharacteristic imaging, or interval change concerning for malignant transformation (**rapid increase in size, new intralesional lipid, or new washout on portal venous/delayed phase**) *(KC 8)*; fibrolamellar HCC — biopsy **must** confirm the diagnosis, though molecular analysis to guide systemic therapy is not beneficial *(KC 39)*.
 - **Avoid / not needed:** suspected hemangioma (bleeding risk, *KC 26*); FNH confirmed on multiphase MRI with hepatobiliary contrast *(KC 19)*; adenoma in a woman <5 cm unless there is concern for β-catenin mutation; HEHE when imaging is very suspicious and resection is already planned *(KC 33)*; fluid aspiration or biopsy of MCN-L (low sensitivity, *KC 45*).
 - Biopsy of a presumed adenoma often returns well-differentiated HCC; when pathology is inconclusive, take it back to multidisciplinary discussion.
