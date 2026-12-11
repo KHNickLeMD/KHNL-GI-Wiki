@@ -3,12 +3,13 @@ title: "NSAID Enteropathy"
 category: disease-script
 tags: [nsaid, small-bowel, drug-induced-injury, nsaid-colopathy, gi-bleeding, capsule-endoscopy, ibd-mimic]
 created: 2026-10-30
-updated: 2026-11-13
+updated: 2026-12-11
 quality_reviewed: 2026-11-13
+verified: 2026-12-11
 sources: [acg-2025-crohns, asge-2025-ibd-endoscopy-consensus, asge-2014-lgib, asge-2015-ibd, acg-2023-lgib, acg-2015-small-bowel-bleeding, asge-2017-small-bowel-bleeding, asge-2010-diarrhea, gralnek-2008-lewis-score]
 ---
 
-Mucosal injury of the small bowel and right colon caused by nonsteroidal anti-inflammatory drugs (NSAIDs). Injury sits **distal to the duodenum** and is endoscopically indistinguishable from [[crohns-disease|Crohn's disease (CD)]] — the whole clinical problem is separating the two, in both directions. When the colon and terminal ileum are involved, [[asge-2014-lgib|ASGE 2014]] calls it **NSAID colopathy**.
+Mucosal injury of the small bowel and right colon caused by nonsteroidal anti-inflammatory drugs (NSAIDs). Injury sits **distal to the duodenum** and may be misdiagnosed as [[inflammatory-bowel-disease|inflammatory bowel disease (IBD)]] ([[asge-2014-lgib]]); its histology overlaps with [[crohns-disease|Crohn's disease (CD)]] ([[asge-2025-ibd-endoscopy-consensus|ASGE 2025]]). When the colon and terminal ileum are involved, [[asge-2014-lgib|ASGE 2014]] calls it **NSAID colopathy**.
 
 ## Contents
 - [[#Assessment]]
@@ -25,7 +26,7 @@ Mucosal injury of the small bowel and right colon caused by nonsteroidal anti-in
 
 ### Establishing the Diagnosis
 
-- **No confirmatory test and no diagnostic criteria.** Diagnosis = drug exposure + compatible lesions + exclusion of mimics.
+- **No confirmatory test and no diagnostic criteria.**
 - **Lesions by site:**
 
 | Site | Lesions |
@@ -35,10 +36,10 @@ Mucosal injury of the small bowel and right colon caused by nonsteroidal anti-in
 | Right colon | Colon ulcerations and diaphragm-like strictures ([[asge-2014-lgib]]) |
 
 - **Histology does not settle it** ([[asge-2025-ibd-endoscopy-consensus|ASGE 2025]]): features of NSAID enteropathy and CD overlap; **lymphoplasmacytic inflammation is less frequent in NSAID enteropathy**.
-- **Timing** ([[asge-2015-ibd]]): NSAID-induced small-bowel mucosal injury can be detected **within 1–2 weeks of ingestion** — recent exposure is enough to explain the findings.
+- **Timing** ([[asge-2015-ibd]]): NSAID-induced small-bowel mucosal injury can be detected **within 1–2 weeks of ingestion**.
 - **Mechanism** ([[acg-2025-crohns]]): NSAID therapy increases mucosal permeability → more exposure to luminal toxins and antigens.
 - **Typical presentations:**
-  - **Bleeding** — ulcers from anti-inflammatory agents, together with [[angioectasia|angioectasias]] and other vascular lesions, are **more likely in patients over 40 years**; under 40, [[inflammatory-bowel-disease|inflammatory bowel disease (IBD)]] and [[meckels-diverticulum|Meckel's diverticulum]] are the likelier causes of small-bowel bleeding ([[acg-2015-small-bowel-bleeding]]).
+  - **Bleeding** — ulcers from anti-inflammatory agents, together with [[angioectasia|angioectasias]] and other vascular lesions, are **more likely in patients over 40 years**; under 40, IBD and [[meckels-diverticulum|Meckel's diverticulum]] are the likelier causes of small-bowel bleeding ([[acg-2015-small-bowel-bleeding]]).
   - **[[acute-lower-gi-bleeding|Lower gastrointestinal (GI) bleeding]]** — NSAID use raises the risk, including diverticular bleeding; NSAID-use prevalence **as high as 86%** in patients with lower GI bleeding ([[asge-2014-lgib]]).
   - **[[chronic-diarrhea|Chronic diarrhea]] with abdominal pain** — capsule endoscopy yield **13%–24%**, NSAID-induced enteropathy among the diagnoses found alongside CD, [[celiac-disease|celiac disease]] and submucosal masses ([[asge-2010-diarrhea]]).
 
@@ -59,7 +60,7 @@ The differential runs in both directions — NSAID injury is mistaken for IBD, a
 
 | Mimic | Separating feature |
 |---|---|
-| [[crohns-disease\|Crohn's disease]] | NSAID colopathy **may be misdiagnosed as IBD** ([[asge-2014-lgib]]); NSAIDs cause terminal ileal changes that **mimic IBD** ([[asge-2010-diarrhea]]). Histology overlaps — only **less frequent lymphoplasmacytic inflammation** favors NSAID injury ([[asge-2025-ibd-endoscopy-consensus\|ASGE 2025]]). Drug history and response to withdrawal are the other discriminators |
+| [[crohns-disease\|Crohn's disease]] | NSAID colopathy **may be misdiagnosed as IBD** ([[asge-2014-lgib]]); NSAIDs cause terminal ileal changes that **mimic IBD** ([[asge-2010-diarrhea]]). Histology overlaps — only **less frequent lymphoplasmacytic inflammation** favors NSAID injury ([[asge-2025-ibd-endoscopy-consensus\|ASGE 2025]]) |
 | Infection, [[colon-ischemia\|ischemia]], radiation injury | Listed beside drug-induced injury as causes of small-bowel mucosal ulceration ([[asge-2015-ibd]]) |
 | Carcinoid, tuberculosis, lymphoma, adenocarcinoma | Other causes of abnormal terminal ileal findings in diarrhea ([[asge-2010-diarrhea]]) |
 
@@ -68,9 +69,9 @@ The differential runs in both directions — NSAID injury is mistaken for IBD, a
 ## Diagnostics
 
 - **Targeted drug history first** — a history that specifically includes NSAID use helps determine the source of bleeding and guide further management ([[asge-2014-lgib]]).
-- **[[capsule-endoscopy|Capsule endoscopy]]** — demonstrates the lesions, and is the test most easily fooled by them.
+- **[[capsule-endoscopy|Capsule endoscopy]]** — demonstrates the lesions, but its mucosal breaks are nonspecific (pitfall above).
 - **[[colonoscopy|Ileocolonoscopy]]** with terminal ileal intubation — reaches the right-colon and ileal territory where NSAID colopathy lives.
-- **[[upper-endoscopy|Upper endoscopy (EGD)]]** — consider when no source is found in the colon, **especially with upper GI symptoms, iron deficiency anemia, or NSAID use** ([[asge-2014-lgib]]); NSAID use is also one of the factors that raises the yield of a **repeat** EGD in occult bleeding ([[asge-2017-small-bowel-bleeding]]).
+- **[[upper-endoscopy|Upper endoscopy (EGD)]]** — in **occult GI bleeding**, recommended when no source is found in the colon, **especially with upper GI symptoms, iron deficiency anemia, or NSAID use** ([[asge-2014-lgib]], Rec 2); NSAID use is also one of the factors that raises the yield of a **repeat** EGD in occult bleeding ([[asge-2017-small-bowel-bleeding]]).
 - **[[device-assisted-enteroscopy|Deep enteroscopy]]** — for tissue and therapy when a lesion must be reached.
 
 ### NSAID Hold Before the Examination
@@ -85,7 +86,7 @@ Stopping the drug before you look is what keeps NSAID injury from being read as 
 
 ## Therapeutics
 
-- **Withdrawal is the intervention.** Neither the ACG Crohn's guideline nor the ASGE endoscopy guidelines give a drug therapy, a prophylaxis regimen, a re-scope interval, or a rule for dilating NSAID diaphragm-like strictures.
+- **No general treatment recommendation.** Neither the ACG Crohn's guideline nor the ASGE endoscopy guidelines give a drug therapy, a prophylaxis regimen, a re-scope interval, or a rule for dilating NSAID diaphragm-like strictures.
 - **After hospitalization for diverticular hemorrhage** ([[acg-2023-lgib]]): *discontinue nonaspirin NSAIDs* (strong recommendation, low-quality evidence). Aspirin is handled separately — see [[acute-lower-gi-bleeding]].
 - **In CD** ([[acg-2025-crohns]], Key concept 35 — ungraded): *NSAIDs may exacerbate disease activity and routine use should be viewed with caution among patients with CD.* Supporting data:
   - **17%–28% relapse of quiescent IBD within 9 days** of therapy with the nonselective NSAIDs naproxen and nabumetone, in a comparison study against acetaminophen, nimesulide and aspirin.

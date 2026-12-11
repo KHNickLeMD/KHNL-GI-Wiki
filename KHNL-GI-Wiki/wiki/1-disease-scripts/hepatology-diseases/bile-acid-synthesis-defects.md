@@ -5,6 +5,7 @@ tags: [bile-acid-synthesis-defects, basd, hsd3b7, akr1d1, genetic-cholestasis, n
 created: 2026-12-11
 updated: 2026-12-11
 verified: 2026-12-11
+quality_reviewed: 2026-12-11
 sources: [easl-2024-genetic-cholestatic-liver-diseases]
 ---
 

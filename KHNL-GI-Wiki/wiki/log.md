@@ -6,6 +6,17 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-11] lint | Quality review sweep ($10 cap, manual)
+
+**Quality review:**
+
+- [[bile-acid-synthesis-defects]] — no change needed: gate clean (0 ABSENT/OTHER/NOMATCH), ADDT order, abbreviations and caption fine; `verified:` from this morning's independent check kept (page unchanged since) → `quality_reviewed:` set.
+- Skipped: [[gallbladder-cancer]] and the next eight queued pages (somatostatin-analogs, igg4-related-cholangitis, GEP-NET, colorectal-cancer, HDGC, li-rads, gastric-adenocarcinoma, cholangiocarcinoma) — each cites an NCCN guideline, whose EULA bars LLM use, so those claims cannot be checked against the raw file; they wait on Nick's NCCN decision.
+- [[aga-2024-tailored-polypectomy]] (source page; last unverified source of [[epinephrine]]) — verified: all 12 BPAs present with the document's numbering. 3 minor fixes: large-capacity cold forceps noninferior for **≤3-mm** polyps (was "3-mm", ×2; sign read off rendered p.474); Table 1 illustrations = Supplementary Figures 1–5 (was 1–6); submucosal injection for serrated >10 mm "may be helpful" (Summary had made it required). Copy fixed: [[polypectomy]] Table row (≤3-mm). Card [8e4d19] checked, no change. `verified:` set.
+- [[nsaid-enteropathy]] (verify-only) — gate clean; verifier 45 claims / 38 supported. Removed 6 uncited inferences ("endoscopically indistinguishable from CD", the diagnosis formula, "recent exposure is enough to explain the findings" — management-level, "response to withdrawal" as a discriminator, capsule "most easily fooled", "withdrawal is the intervention"); EGD line restored to ASGE 2014 Rec 2 scope (**occult GI bleeding**, "recommend"). IBD expansion moved to first use. Card copies fixed in place: [5ea001] and [5ea003] Back Extra (same two inferences). `verified:` set.
+
+---
+
 ## [2026-12-11] lint | Lint pass, 06:00 ($10 cap)
 
 **Daily source fetch:** nothing qualified — every `needed-sources.md` row is 🔒, 🌐 or an NCCN file (EULA skip); downloaded nothing.

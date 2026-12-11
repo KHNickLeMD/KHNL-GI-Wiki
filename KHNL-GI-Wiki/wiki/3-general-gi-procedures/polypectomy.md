@@ -233,7 +233,7 @@ Structured optical assessment (Paris/NICE/WASP/Kudo/JNET — see [[#Optical Diag
 | Scenario | Technique |
 |---|---|
 | **<10 mm** | **CSP** (BPA 2) |
-| **1–3 mm, CSP technically difficult** | Cold forceps acceptable — use **large-capacity/jumbo** forceps (noninferior for 3-mm polyps in a recent randomized controlled trial [RCT]) (BPA 2) |
+| **1–3 mm, CSP technically difficult** | Cold forceps acceptable — use **large-capacity/jumbo** forceps (noninferior for ≤3-mm polyps in a recent randomized controlled trial [RCT]) (BPA 2) |
 | **Any diminutive/small** | **Never hot forceps** (higher incomplete removal + delayed bleeding, esp. right colon) (BPA 3) |
 | **Intermediate 10–19 mm** | Judgment call — be familiar with CSP, hot snare polypectomy (HSP), and EMR (BPA 4). Larger/bulkier/**sessile/adenomatous** → hot (HSP ± injection); **flat (Paris IIa/IIb) or serrated** → cold (cold EMR [c-EMR] preferred). Cold-snare failure is size-dependent (**~53% incomplete at 16–20 mm**) |
 | **Sessile 10–19 mm** | Consider **lifting agents or underwater EMR** (BPA 5) |
