@@ -6,6 +6,30 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-11] update | Card pass — dedup, new cards, card quality review
+
+**Dedup:** 1 candidate pair (acute-appendicitis [a7a101]/[a7a102], initial vs follow-up imaging) → marked distinct.
+
+**Cards written (verified pages):**
+- `intra-abdominal-abscess` — new file, 3 notes (IDSA 2024 imaging by population; SIS 2024 least-invasive source control; oral step-down). SIS timing/duration facts already owned by diverticulitis cards; culture comparison owned by acute-appendicitis (not yet carded there).
+- `alagille-syndrome` — new file, 5 notes (genes/inheritance + organ table, biopsy R13, IBAT inhibitors R14, no statins R15, transplant indications).
+- Stale files re-synced to re-verified pages: `fmt` ([fa2003] corrected — AGA 2026 says *caution* in severe immunocompromise, not "not advised"; [fa2002] notes the 2–4 figure count), `abdominal-bloating-and-distention` ([c4a002] Back Extra "may be associated with GERD"), `pancreas-divisum`, `focal-nodular-hyperplasia`, `post-transplant-lymphoproliferative-disorder` (layout/abbreviation edits only; all carded facts still on page).
+- Nothing else eligible: `peginterferon-alfa-2a`, `li-rads-treatment-response` are standing skips.
+
+**Card quality review (notes before → after):**
+- alagille-syndrome 5→5, intra-abdominal-abscess 3→3, abdominal-bloating-and-distention 18→18, fmt 17→17 (RE-CHECK rows; correlated above).
+- fecal-immunochemical-test 7→7 — [fd1001] "advanced adenoma" → advanced neoplasia (USMSTF wording); [fd1005] return "promptly, preferably within 24 h" (was "up to 10 days acceptable"); [fd1004] anticoagulants/antiplatelets added; cut-off table added to [fd1002]. Copy fixed: `index.md` FIT row (advanced neoplasia, ≤20 µg/g).
+- bile-duct-injury 6→5 — [bd1004] retired (operative reconstruction technique); [bd1006] recut to test repair timing, prevalence moved to Back Extra.
+- plecanatide 3→2 — [b20006] merged into [b20005].
+- tenapanor 3→3 — [e2b003] rates corrected to page values (14.8%, 6.6%) and moved to Back Extra.
+- meckels-diverticulum 3→3 — [dc0001] prevalence cloze moved to Back Extra.
+- No change: albumin, botulinum-toxin, anorectal-abscess, toxic-megacolon, fammm-syndrome, abnormal-liver-tests-after-liver-transplant, extraesophageal-reflux, noncardiac-chest-pain, hereditary-mixed-polyposis-syndrome, zenkers-diverticulum, abdominal-migraine, tegaserod, fatty-pancreas, acute-mesenteric-ischemia, recurrent-acute-pancreatitis.
+- Skipped: gastroenteropancreatic-neuroendocrine-tumors (NCCN-sourced, standing skip).
+
+**For lint triage:** [[toxic-megacolon]] FMT timing for refractory fulminant CDI states ACG 2021 (after 48–72 h, repeat every 3–5 days) while [[fmt]] carries the newer AGA 2024 (within 2–5 days) and AGA 2026 (2–4 administrations) — surface the contradiction on the page.
+
+---
+
 ## [2026-12-11] lint | Quality review sweep ($10 cap)
 
 **Pages finished:**
