@@ -3,9 +3,10 @@ title: "Dyspepsia"
 category: diagnostic-schema
 tags: [dyspepsia, functional, stomach, foregut, dgbi, test-and-treat]
 created: 2026-05-16
-updated: 2026-11-14
+updated: 2026-12-11
 sources: [acg-cag-2017-dyspepsia, rome-v-2026-gastroduodenal-disorders, rome-v-2026-dgbi, acg-2022-gastroparesis]
 quality_reviewed: 2026-11-14
+verified: 2026-12-11
 ---
 
 ## Contents
@@ -41,13 +42,12 @@ Dyspepsia = one or more of postprandial fullness, early satiation, epigastric pa
 
 ## Differential Diagnosis
 
-- [[helicobacter-pylori-infection|*H. pylori* infection]] — most common treatable cause
+- [[helicobacter-pylori-infection|*H. pylori* infection]]
 - [[functional-dyspepsia|Functional dyspepsia]] — the diagnosis when evaluation finds no causative lesion
 - [[peptic-ulcer-disease|Peptic ulcer disease]] — structural; found on EGD
 - [[gastroparesis]] — overlaps heavily with postprandial-distress-type symptoms; the two labels are unstable on repeat emptying studies ([[functional-dyspepsia]])
-- [[gastric-intestinal-metaplasia]] / [[gastric-premalignant-conditions]] — found on EGD
 - [[gerd|Gastroesophageal reflux disease (GERD)]] — heartburn/regurgitation predominant
-- Medication-induced — nonsteroidal anti-inflammatory drugs (NSAIDs), iron, metformin
+- Medication-induced — dyspepsia is more common with nonsteroidal anti-inflammatory drugs (NSAIDs)
 - [[celiac-disease|Celiac disease]] — not tested for routinely (see [[#Key Tests]])
 - Upper GI malignancy — the reason the age and alarm-feature rules below exist
 
@@ -134,10 +134,10 @@ flowchart TD
 | What sends a patient to endoscopy | **Age ≥60.** Under 60, alarm features are weighed case-by-case | **Alarm features or risk factors**, with no age cut-off printed |
 | *H. pylori* testing | Non-invasive test-and-treat under 60 | **Status determined in every patient** with dyspeptic symptoms |
 | Empirical [[proton-pump-inhibitors\|PPI]] | Once-daily standard dose if negative or still symptomatic after eradication | Same indication; **4–8 weeks**, stop if improvement insufficient |
-| Routine labs (incl. celiac serology), imaging, duodenal biopsy, motility testing | Not covered | **Not recommended** — low diagnostic yield |
+| Routine labs (incl. celiac serology), imaging, duodenal biopsy, motility testing | **Against routine motility studies** in FD (Statement 13; selected patients — Statement 14); **no routine pancreatic imaging under 60**; labs and biopsy not covered | **Not recommended** — low diagnostic yield |
 | Where the algorithm ends | Functional dyspepsia; **subtype does not steer therapy** | Assign a subtype — PDS or EPS, or both |
 
-**Which to follow:** Rome V is the newer source but prints no age threshold, so the ACG/CAG **≥60** endoscopy rule stands for US practice; Rome V adds the steps ACG/CAG does not cover (drug withdrawal first, what *not* to test).
+**Which to follow:** Rome V is the newer source but prints no age threshold, so the ACG/CAG **≥60** endoscopy rule stands for US practice; Rome V adds the steps ACG/CAG does not cover (drug withdrawal first; no routine labs, celiac serology or duodenal biopsy).
 
 ### After a Normal Endoscopy
 
@@ -149,7 +149,7 @@ A normal EGD closes this schema and opens [[functional-dyspepsia]] — which hol
 
 | Test | When | Notes |
 |---|---|---|
-| Non-invasive *H. pylori* test — urea breath test or stool antigen | Every patient with dyspeptic symptoms (Rome V); the first step under 60 (ACG/CAG) | Acid suppression and antibiotics must be held before testing; hold intervals and test characteristics are on [[helicobacter-pylori-infection]] |
+| Non-invasive *H. pylori* test | Every patient with dyspeptic symptoms (Rome V); the first step under 60 (ACG/CAG) | ACG/CAG does not specify which test; test choice and hold intervals are on [[helicobacter-pylori-infection]] |
 | [[upper-endoscopy\|Upper endoscopy]] | Age ≥60; alarm features or risk factors; high gastric-cancer-risk childhood or family history of upper GI malignancy; failure of empiric therapy | Mandatory with alarm features. ACG/CAG does not address management of the pathology it finds — see the relevant disease page |
 | Pancreatic imaging (abdominal ultrasound) | Combine with endoscopy in **new-onset dyspepsia ≥60**; pain radiating to the back at any age | **Not routine under 60** — <0.01% of >57,000 dyspepsia patients had [[pancreatic-cancer\|pancreatic cancer]] |
 | Routine labs incl. celiac serology, routine imaging, routine duodenal biopsy, motility studies | **Not recommended** in the routine workup (Rome V) | Low diagnostic yield; no international consensus supports routine duodenal biopsies |
@@ -159,12 +159,11 @@ A normal EGD closes this schema and opens [[functional-dyspepsia]] — which hol
 
 ## Red Flags / Alarm Features
 
-- Age ≥60 with new-onset symptoms — an independent threshold, not an alarm feature
+- Age ≥60 — an independent threshold, not an alarm feature
 - Weight loss (unintentional, especially **>20 lb**)
-- Dysphagia or odynophagia, especially rapidly progressive
+- Dysphagia, especially rapidly progressive
 - Persistent vomiting
-- GI bleeding or [[iron-deficiency-anemia|iron deficiency anemia]]
-- Palpable abdominal mass
+- Anemia
 - Family history of gastric or upper GI cancer
 - [[jaundice|Jaundice]] — investigate with tests other than endoscopy
 
