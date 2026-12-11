@@ -6,6 +6,7 @@ created: 2026-12-11
 updated: 2026-12-11
 sources: [easl-2024-genetic-cholestatic-liver-diseases]
 verified: 2026-12-11
+quality_reviewed: 2026-12-11
 ---
 
 Alagille syndrome (ALGS) = multi-system **autosomal dominant** disease with predominantly hepatic manifestations. Mutations in *JAG1* (most patients) or *NOTCH2* (a small minority) disturb biliary tree development → **bile duct paucity**. Care generally belongs in a tertiary referral centre ([[easl-2024-genetic-cholestatic-liver-diseases|European Association for the Study of the Liver (EASL) 2024]], pp. 303, 310–311).

@@ -3,9 +3,10 @@ title: "Abdominal Bloating, Distention, and Belching"
 category: diagnostic-schema
 tags: [bloating, distention, belching, aerophagia, dgbi, functional-gi, sibo, fodmap, rome-v]
 created: 2026-07-19
-updated: 2026-11-12
+updated: 2026-12-11
 sources: [aga-2023-bloating, rome-v-2026-gastroduodenal-disorders, rome-v-2026-bowel-disorders, rome-v-2026-dgbi, aga-2020-sibo, acg-2020-sibo]
 quality_reviewed: 2026-11-12
+verified: 2026-12-11
 ---
 
 ## Contents
@@ -30,10 +31,10 @@ quality_reviewed: 2026-11-12
 Three prevalent, often-overlapping symptoms; when frequent/severe enough to impair daily activity they are **disorders of gut-brain interaction (DGBIs)** ([[aga-2023-bloating]]).
 
 - **Belching** (eructation) — audible escape of air from the esophagus or stomach into the pharynx. Two mechanisms, plus one mirror-image complaint:
-  - **Gastric belching** (Rome V **B3b**) — physiologic: proximal gastric distension triggers a transient relaxation of the lower esophageal sphincter → gastric air vented; often associated with [[gerd|gastroesophageal reflux disease (GERD)]].
+  - **Gastric belching** (Rome V **B3b**) — physiologic: proximal gastric distension triggers a transient relaxation of the lower esophageal sphincter → gastric air vented; may be associated with [[gerd|gastroesophageal reflux disease (GERD)]].
   - **Supragastric belching** (Rome V **B3a**) — a *learned behavior*: air sucked (less often injected) into the esophagus from the pharynx and immediately expelled, independent of peristalsis; associated with anxiety; **stops during sleep, distraction, or speaking**.
   - **Inability to belch syndrome** — **new in Rome V**; see [[#Inability to belch syndrome]].
-- **Aerophagia** — excess air swallowing → air reaches intestine/colon → bloating and flatulence rather than belching; not a Rome V category.
+- **Aerophagia** — excess air swallowing → air reaches intestine/colon → bloating and flatulence rather than belching; not an adult Rome V category (Rome V lists aerophagia syndrome among pediatric disorders, [[rome-v-2026-dgbi]]).
 
 **Rome V criteria — belching disorders (B3)** ([[rome-v-2026-gastroduodenal-disorders]]) — fulfilled for the last 3 months, onset ≥6 months before diagnosis:
 
@@ -63,7 +64,7 @@ Three prevalent, often-overlapping symptoms; when frequent/severe enough to impa
 >
 > Mild pain or discomfort related to the bloating, and minor bowel movement abnormalities, may be present but must not predominate.
 
-- Primary functional bloating is uncommon (~3.5% globally; 4.6% women, 2.4% men — [[aga-2023-bloating]]), but bloating/distention accompany most other DGBIs: **96.6%** of patients with IBS and **88.9%** with functional dyspepsia report them, vs 53.8% of people without a DGBI.
+- Primary functional bloating is uncommon (~3.5% globally; 4.6% women, 2.4% men — [[aga-2023-bloating]]), but bloating/distention accompany most other DGBIs: **96.6%** of patients with IBS and **88.9%** with functional dyspepsia report them, vs 53.8% of people without a DGBI ([[rome-v-2026-bowel-disorders]]).
 - Evaluation follows the principles applied to IBS and chronic constipation; **evidence-based guidance for testing in functional abdominal bloating specifically is lacking**.
 
 ---
@@ -129,7 +130,7 @@ Diaphragmatic breathing, central neuromodulators, and brain–gut behavioral the
 - Suspected carbohydrate intolerance → **2-week dietary restriction** (simplest and cheapest; symptom resolution = a positive result) → breath testing only if refractory.
 - Bloating + IBS with diarrhea (IBS-D) features → **celiac serology** (tissue transglutaminase [tTG]-IgA + total immunoglobulin A [IgA]); if positive → small-bowel biopsy.
 - Constipation/difficult evacuation → **anorectal physiology testing + balloon expulsion** to rule out a pelvic floor disorder (BPA 8); abdominal x-ray may show stool burden.
-- **SIBO risk factors** (the branch above, spelled out) — cystic fibrosis · Parkinson disease · scleroderma · diabetes · connective tissue disease · post-surgical motility disorders · IBS and functional dyspepsia · opioid and steroid use. **High-risk** (test or treat empirically): chronic watery diarrhea, malnutrition/weight loss, or a systemic/structural disease causing small-bowel dysmotility or delayed transit. Test = glucose or lactulose hydrogen breath test, or small-bowel aspirate and culture (reference standard, but costly and technically difficult).
+- **SIBO testing** — not routine for bloating; **high-risk** (test or treat empirically): chronic watery diarrhea, malnutrition/weight loss, or a systemic/structural disease causing small-bowel dysmotility or delayed transit (e.g. cystic fibrosis, Parkinson disease). AGA also lists conditions in which SIBO is *seen* (scleroderma, diabetes, connective tissue disease, post-surgical motility disorders, IBS and functional dyspepsia, opioid and steroid use) — not testing triggers on their own. Test = glucose or lactulose hydrogen breath test, or small-bowel aspirate and culture (reference standard, but costly and technically difficult).
 - Nausea/vomiting present → consider a gastric emptying study (not routine for bloating alone, BPA 7); see [[nausea-and-vomiting]].
 - Refractory upper-gastrointestinal (GI) symptoms + weight loss / suspected neuromyopathy → [[small-bowel-motility|antroduodenal manometry]], wireless motility capsule, whole-gut scintigraphy, radiopaque markers (tertiary referral).
 
@@ -169,7 +170,8 @@ Order labs/imaging/endoscopy (BPA 6) when present:
 
 **Belching**
 
-- **Supragastric belching / aerophagia** — [[brain-gut-behavioral-therapy|brain–gut behavioral therapy]] (CBT, diaphragmatic breathing), speech therapy, central neuromodulators; **not acid suppression** (the air is nonacidic). Dedicated CBT improves symptoms *and* reduces objectively measured supragastric belches.
+- **Supragastric belching** — [[brain-gut-behavioral-therapy|brain–gut behavioral therapy]] (CBT, diaphragmatic breathing), speech therapy, central neuromodulators; consider a PPI only if related to GERD (AGA Figure 4) — Rome V: acid suppression diminishes supragastric belches temporally linked to reflux events.
+- **Aerophagia** — brain–gut behavioral therapy (AGA Figure 4). Dedicated CBT improves symptoms *and* reduces objectively measured supragastric belches.
 - **Gastric belching** — dietary modification (avoid sucking candies and chewing gum, eat slowly, small swallows, avoid carbonated beverages); commonly recommended but **not rigorously tested**. [[baclofen|Baclofen]] only when gastric belching is driven by GERD; not for supragastric belching alone.
 - Two negatives worth knowing: **gum chewing has no effect** on either belch type, and **no evidence supports surface-tension-reducing drugs** (dimethicone, simethicone) for belching ([[rome-v-2026-gastroduodenal-disorders]]).
 - Reassurance and mechanism explanation matter: some clinicians belch intentionally to demonstrate, or **interrupt the patient's belching by having them bite on a pencil**, to show the behavior is learned.
@@ -201,7 +203,7 @@ Order labs/imaging/endoscopy (BPA 6) when present:
 | Rifaximin | 550 mg 3× daily × 14 d | Nonconstipated IBS — adequate relief of bloating 40% vs 30% placebo |
 | [[prucalopride]] | 2 mg once daily | Chronic constipation with moderate–severe bloating (post hoc: 62% vs 50%) |
 | Secretagogues | — | Superior to placebo for bloating on meta-analysis of randomized trials |
-| Peppermint oil | 2–4× daily before meals | May improve bloating and distention |
+| Peppermint oil | 2–4× daily before meals | May improve bloating and distention (Rome V); AGA 2023 cites an IBS randomized controlled trial with no bloating improvement at 6 weeks |
 | Simethicone · α-galactosidase | Over the counter | Gas/bloating; α-galactosidase for high-oligosaccharide meals |
 
 ---

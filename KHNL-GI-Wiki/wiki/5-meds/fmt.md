@@ -3,9 +3,10 @@ title: "Fecal Microbiota Transplantation (Fecal Microbiota-Based Therapies)"
 category: med
 tags: [fmt, microbiome, cdiff, recurrent-cdi]
 created: 2026-07-26
-updated: 2026-11-12
+updated: 2026-12-11
 sources: [aga-2024-fmt, aga-2026-cdiff-adults, aga-2026-cdiff-ibd, acg-2021-cdiff, feuerstadt-2022-ser109-cdiff, rebyota-2022-live-jslm-label, vowst-2025-live-brpk-label]
 quality_reviewed: 2026-11-12
+verified: 2026-12-11
 ---
 
 ## Contents
@@ -26,7 +27,7 @@ quality_reviewed: 2026-11-12
 - Fecal microbiota transplantation (FMT): transfer of stool-derived microbiota to restore a disrupted gut microbiome.
 - Three forms — **conventional FMT** (screened donor stool via [[colonoscopy]], capsule, or enema) and two **US Food and Drug Administration (FDA)-approved live biotherapeutics**: fecal microbiota live-jslm (RBL, rectal) and fecal microbiota spores live-brpk (VOS, oral).
 - Established role is **only** [[clostridioides-difficile|C. difficile]] infection (CDI): recurrence prevention after standard-of-care antibiotics, and severe/fulminant disease refractory to antimicrobials ([[aga-2024-fmt]]). Everything else is investigational.
-- **All three prevent recurrence; none treats active CDI** — they follow the antibiotic course, never replace it.
+- **For recurrent CDI, all three prevent recurrence; neither licensed product treats active CDI** — they follow the antibiotic course, never replace it. Exception: conventional FMT as adjuvant treatment of refractory severe or fulminant CDI (below).
 - Conventional FMT is now minimally available (major United States stool banks no longer supply specimens), so RBL and VOS are the main routes to microbiota restoration ([[aga-2026-cdiff-ibd]]).
 - **Regulatory:** the FDA prohibits stool-bank donor material outside an investigational new drug (IND) application; locally procured FMT falls under **FDA enforcement discretion** and requires an explicit risk–benefit discussion ([[aga-2026-cdiff-adults]]).
 - CDI diagnosis, severity definitions, antibiotic regimens and the overall pathway: [[clostridioides-difficile]], [[cdiff-antibiotics]].
@@ -114,8 +115,8 @@ The stratum decides Rec 2, so the criteria are the decision. **Severely immunoco
 - **No data in CDI with IBD**, but either product is reasonable on mild-to-moderate immunocompromising medications, given the similar mechanism and response ([[aga-2026-cdiff-ibd]]).
 
 > [!howto] Preparing a patient for VOS
-> 1. **Finish the antibacterial course 2–4 days before** the first capsule — vancomycin and fidaxomicin persist 5–7 days and inactivate the dose species ([[feuerstadt-2022-ser109-cdiff]]).
-> 2. The **day before**, and **≥8 h before** the first dose, drink **296 mL (10 oz) magnesium citrate**.
+> 1. **Finish the antibacterial course 2–4 days before** the first capsule (label).
+> 2. The **day before**, and **≥8 h before** the first dose, drink **296 mL (10 oz) magnesium citrate** — vancomycin and fidaxomicin can persist up to 5–7 days and inactivate the dose species ([[feuerstadt-2022-ser109-cdiff]]).
 > 3. **Nothing by mouth but small sips of water for ≥8 h** before the first dose.
 > 4. Day 1 dose on the empty stomach; **Days 2 and 3 in the morning before breakfast**.
 
@@ -131,7 +132,7 @@ The stratum decides Rec 2, so the criteria are the decision. **Severely immunoco
 - Give **on completion** of a standard-of-care antibiotic course; **bridge** with suppressive oral vancomycin **≥125 mg daily** until the therapy is approved and accessible ([[aga-2024-fmt]], [[aga-2026-cdiff-adults]]).
 - Washout before dosing: see [[#Products]]. Rapid recurrence within 1–2 days of stopping antibiotics is a risk when setting the window.
 - **When in the course:** after the **second recurrence (third episode)**, or earlier (after an initial infection or first recurrence) in patients at high risk of recurrent or morbid recurrence — **age >65 years**, **immunocompromised**, **resident of a skilled nursing facility**, a prior severe/fulminant/treatment-refractory episode, or significant comorbidities. Per product labeling, both FDA-approved products are approved to prevent CDI **regardless of the number of recurrences** ([[aga-2024-fmt]], [[aga-2026-cdiff-adults]]).
-- **Route — guidelines differ.** [[aga-2024-fmt|AGA 2024]]: insufficient evidence to recommend any route. [[acg-2021-cdiff|American College of Gastroenterology (ACG) 2021]]: **colonoscopy or oral capsules** (both strong; equivalent, 96.2% vs 96.2% in one randomized trial), **enema** only if neither is available (conditional; lower efficacy in meta-analyses). FMT for a second or further recurrence is an ACG strong recommendation, moderate quality.
+- **Route — guidelines differ.** [[aga-2024-fmt|AGA 2024]]: insufficient evidence to recommend any route. [[acg-2021-cdiff|American College of Gastroenterology (ACG) 2021]]: **colonoscopy or oral capsules** (both strong; capsules noninferior to colonoscopy, 96.2% vs 96.2%, in one randomized trial), **enema** only if neither is available (conditional; lower efficacy in meta-analyses). FMT for a second or further recurrence is an ACG strong recommendation, moderate quality.
 - **Recurrence within 8 weeks of FMT → repeat FMT** (ACG, conditional); most failures occur within 4 weeks and <5% fail a second FMT. Restart anti-CDI antibiotics to control symptoms first, and consider colonoscopic delivery if the first dose was by enema or capsule ([[acg-2021-cdiff]]).
 - **Caution** in patients needing frequent or long-term antibiotics — ongoing antibiotics may diminish efficacy.
 - Patients who decline: vancomycin taper or tapered-pulsed fidaxomicin ([[cdiff-antibiotics]]). *(AGA 2024 also lists bezlotoxumab; [[aga-2026-cdiff-adults|AGA 2026]] reports it is **no longer commercially available**.)*
@@ -147,7 +148,7 @@ The stratum decides Rec 2, so the criteria are the decision. **Severely immunoco
 - **Stop other nonessential antibiotics** where possible. Oral vancomycin may be **held on the day of FMT** but is otherwise continued, and anti-CDI antibiotics are usually resumed or continued around dosing.
 - **Follow-up:** stool output, white blood cell count (WBC), and C-reactive protein (CRP).
 - **At discharge:** after colitis resolves, continue **suppressive vancomycin** and perform a **final fecal microbiota–based therapy as an outpatient** to prevent recurrence — that dose may be given by colonoscopy, capsule, or enema.
-- **Not advised** with bowel perforation or obstruction, **high-grade colonic stricture** ([[aga-2026-cdiff-adults]]), or severe immunocompromise. **Colectomy** is the standing alternative.
+- **Not advised** with bowel perforation or obstruction or **high-grade colonic stricture**; **caution** in severe immunocompromise ([[aga-2026-cdiff-adults]]) — softer than [[aga-2024-fmt|AGA 2024]], which suggests against fecal microbiota–based therapy when severely immunocompromised. **Colectomy** is the standing alternative.
 - Severity definitions (leukocyte and creatinine thresholds; fulminant = severe plus shock, ileus, or [[toxic-megacolon|megacolon]]) are on [[clostridioides-difficile]] — read them before invoking Rec 3.
 
 ## Place in Therapy

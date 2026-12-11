@@ -6,6 +6,7 @@ created: 2026-12-11
 updated: 2026-12-11
 sources: [idsa-2024-ciai-risk-imaging-microbiology, sis-2024-intra-abdominal-infection]
 verified: 2026-12-11
+quality_reviewed: 2026-12-11
 ---
 
 Intra-abdominal abscess falls inside two 2024 US intra-abdominal infection (IAI) guidelines: the Infectious Diseases Society of America (IDSA) for imaging and cultures in adults, children and pregnant people ([[idsa-2024-ciai-risk-imaging-microbiology|IDSA 2024]]), and the Surgical Infection Society (SIS) for source control and antibiotics in adults ([[sis-2024-intra-abdominal-infection|SIS 2024]]). SIS does not single out abscess; its recommendations below are for complicated IAI generally.

@@ -6,6 +6,26 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-11] lint | Quality review sweep ($10 cap)
+
+**Pages finished:**
+- [[intra-abdominal-abscess]] — no change needed (created and fresh-verified today, 0 findings); `quality_reviewed:` set.
+- [[alagille-syndrome]] — no change needed (created and fresh-verified today); `quality_reviewed:` set.
+
+**Skipped:** queue rows 3–10 except these all cite an NCCN source page (EULA bars LLM use; awaiting Nick) → gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, hereditary-diffuse-gastric-cancer, li-rads, gastric-adenocarcinoma left. Verify-only rows taken next (cheaper; fit the cap).
+
+**Source pages verified (fresh subagent, raw file read as rendered pages):**
+- [[aga-2023-bloating]] — 15/15 BPAs present; 2 minor, confirmed and fixed: "not PPIs" for supragastric belching → PPI only when related to GERD (Figure 4); SIBO-testing high-risk examples are cystic fibrosis and Parkinson disease (scleroderma/diabetes were from the p. 795 "SIBO seen in" list). No other copies in `wiki/`. `verified:` set.
+- [[rebyota-2022-live-jslm-label]] — 5 minor, confirmed and fixed: file is the 12/2024 SPL (not 11/2022); unsupported "first licensed" claim removed; trial washout 24–72 h was Study 1 only (Study 2 24–48 h); 6-month sustained response is Study 1 only (8-week figures are the Bayesian estimate across both); "vancomycin alone" 87.4% is Study 1. Added the label's own per-mL vs per-150-mL strength discrepancy to Open Questions. Copy fixed: [[index]] row (revision date, Study 1). `verified:` set.
+
+**Gate:** [[abdominal-bloating-and-distention]] OTHER ×3 — IBS 96.6% / FD 88.9% / 53.8% are Rome V bowel-disorders figures, uncited → [[rome-v-2026-bowel-disorders]] citation added. [[fmt]] ABSENT ×5 = scientific-notation parse artifacts; values on the Rebyota label §11.
+
+**Verify-only pages finished:**
+- [[abdominal-bloating-and-distention]] — fresh verifier (~95 claims, 6 raw files): 1 management + 4 minor + 1 unsurfaced contradiction, all confirmed in the raw files and fixed: supragastric belching "not acid suppression" → PPI if related to GERD (AGA Figure 4; Rome V: acid suppression diminishes reflux-linked supragastric belches); aerophagia split out (brain–gut behavioral therapy only); SIBO "risk factors" list re-scoped — high-risk testing triggers are dysmotility diseases e.g. cystic fibrosis/Parkinson, the rest are conditions where SIBO is *seen*; gastric belching "often" → "may be" GERD-associated; aerophagia is a pediatric (not adult) Rome V category; peppermint row now notes AGA's negative IBS RCT. No copies elsewhere. `verified:` set.
+- [[fmt]] — fresh verifier (~110 claims, 7 raw files): 1 management + 3 minor, confirmed and fixed: "none treats active CDI" scoped to the licensed products (conventional FMT is adjuvant treatment for refractory severe/fulminant CDI); vancomycin/fidaxomicin persistence (up to 5–7 days) moved to the magnesium-citrate step it justifies; ACG trial = noninferior, not equivalent; AGA 2026 says *caution* in severe immunocompromise (AGA 2024 suggested against) — difference surfaced. Card copies fixed in `cards/5-meds/fmt.md` Back Extra (VOS prep, route trial), `page_updated:` left. `verified:` set.
+
+---
+
 ## [2026-12-11] lint | Lint pass ($10 cap)
 
 **Ingest:** nothing qualified. `git status` shows no untracked `raw/` files (raw/ is gitignored); 0 source pages at `ingest: partial`. Audit of all 589 `raw/` files against every source page's `raw:` field (block lists included) → unmatched set is the known one: 7 USMSTF/ASGE twins, NCCN ×3 (EULA skip), IANS 2024 (no text layer), 62 gated lectures.

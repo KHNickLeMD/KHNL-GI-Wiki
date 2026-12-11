@@ -3,7 +3,8 @@ title: "AGA Clinical Practice Update on Evaluation and Management of Belching, A
 category: source
 tags: [bloating, distention, belching, dgbi, functional-gi, sibo, aga, cpu]
 created: 2026-07-19
-updated: 2026-10-31
+updated: 2026-12-11
+verified: 2026-12-11
 sources: []
 raw: "GI Guidelines/AGA/AGA 2023 CPU Belching, Bloating & Distention.pdf"
 ---
@@ -20,7 +21,7 @@ raw: "GI Guidelines/AGA/AGA 2023 CPU Belching, Bloating & Distention.pdf"
 
 AGA Expert Review covering three highly prevalent, often-overlapping gastrointestinal (GI) symptoms — **belching, abdominal bloating, and abdominal distention** — which, when frequent/severe enough to impair daily activity, are categorized as **disorders of gut–brain interaction (DGBIs)**. Because systematic reviews were not performed, the best practice advice (BPA) statements carry **no formal Grading of Recommendations Assessment, Development and Evaluation (GRADE) ratings**; where evidence was insufficient, level-5 (expert opinion) guidance is given.
 
-Belching is separated from bloating/distention given differing location, pathophysiology, and diagnostic/treatment pathways. **Belching** is subdivided into **gastric** (a true transient lower esophageal sphincter (LES) relaxation letting gastric air escape; associated with gastroesophageal reflux disease [GERD]) and **supragastric** (a learned behavior — air sucked/injected into the esophagus and immediately expelled, independent of peristalsis; associated with anxiety, stops during sleep/distraction/speaking). **Aerophagia** (excess air swallowing) is distinct and presents mainly with bloating/flatulence. High-resolution manometry with impedance/impedance-pH differentiates the belching syndromes. Supragastric belching is a behavioral disorder → treated with brain–gut behavioral therapies (cognitive behavioral therapy [CBT], diaphragmatic breathing), speech therapy, and central neuromodulators, not proton pump inhibitors (PPIs).
+Belching is separated from bloating/distention given differing location, pathophysiology, and diagnostic/treatment pathways. **Belching** is subdivided into **gastric** (a true transient lower esophageal sphincter (LES) relaxation letting gastric air escape; associated with gastroesophageal reflux disease [GERD]) and **supragastric** (a learned behavior — air sucked/injected into the esophagus and immediately expelled, independent of peristalsis; associated with anxiety, stops during sleep/distraction/speaking). **Aerophagia** (excess air swallowing) is distinct and presents mainly with bloating/flatulence. High-resolution manometry with impedance/impedance-pH differentiates the belching syndromes. Supragastric belching is a behavioral disorder → treated with brain–gut behavioral therapies (cognitive behavioral therapy [CBT], diaphragmatic breathing), speech therapy, and central neuromodulators; proton pump inhibitors (PPIs) only when the belching is related to GERD (Figure 4).
 
 **Abdominal bloating** (subjective sensation of fullness/gas/tightness) and **distention** (objective, visible increase in girth) have interrelated pathophysiology and are diagnosed by **Rome IV** criteria as primary DGBIs only when irritable bowel syndrome (IBS), functional constipation/diarrhea, and functional dyspepsia are excluded. Prevalence of primary functional bloating/distention is ~3.5% (higher in women), but bloating/distention are >50% prevalent when overlapping other DGBIs. Diagnostic testing is **algorithmic and symptom-driven** — most patients need no labs/imaging/endoscopy absent alarm features. Management combines dietary (low–fermentable oligosaccharides, disaccharides, monosaccharides, and polyols [FODMAP], fructan/gluten avoidance with dietitian), treatment of underlying constipation/pelvic-floor dyssynergia (biofeedback), and central neuromodulators + brain–gut behavioral therapies for visceral hypersensitivity. **Probiotics are not recommended** for bloating/distention.
 
@@ -47,7 +48,7 @@ Belching is separated from bloating/distention given differing location, pathoph
 - Rome IV **functional bloating/distention** = recurrent fullness/pressure or visible girth increase ≥1 day/week, active ≥3 months, onset ≥6 months prior, without predominant pain or altered bowel habits, and not meeting IBS/functional constipation/diarrhea/functional dyspepsia criteria.
 - Supragastric belching before reflux does **not** respond to PPI; after a reflux episode it may.
 - [[baclofen|Baclofen]] not advocated for supragastric belching alone; may be considered for gastric belching due to GERD (reduces LES relaxations).
-- Small intestinal bacterial overgrowth (SIBO) testing **not** advocated routinely for bloating/distention unless clear risk factors or severe symptoms (chronic watery diarrhea, malnutrition/weight loss, small-bowel dysmotility diseases — cystic fibrosis, Parkinson, scleroderma, diabetes).
+- Small intestinal bacterial overgrowth (SIBO) testing **not** advocated routinely for bloating/distention unless clear risk factors or severe symptoms (chronic watery diarrhea, malnutrition/weight loss, systemic/structural diseases causing small-bowel dysmotility or GI transit delay, e.g. cystic fibrosis, Parkinson disease). SIBO is also seen in scleroderma and diabetes (p. 795 list), not named as testing criteria.
 - Fructose intolerance (60%) more common than lactose (51%) across DGBIs.
 - Bloating/fullness can be a presenting symptom of **ovarian cancer** (highest risk women ≥50) — alarm-feature imaging caveat.
 
