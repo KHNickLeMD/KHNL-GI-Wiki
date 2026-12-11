@@ -3,7 +3,8 @@ title: "AGA Clinical Practice Update on the Role of Intestinal Ultrasound in Inf
 category: source
 tags: [intestinal-ultrasound, ibd, crohns, ulcerative-colitis, monitoring, treat-to-target, aga, cpu]
 created: 2026-07-19
-updated: 2026-10-31
+updated: 2026-12-11
+verified: 2026-12-11
 sources: []
 raw: "GI Guidelines/AGA/AGA 2024 CPU Intestinal Ultrasound in IBD.pdf"
 ---
@@ -24,7 +25,7 @@ CPU Commentary reviewing **intestinal ultrasound (IUS)** for monitoring inflamma
 
 **Technique:** high-resolution system with a low-frequency convex transducer (global survey) then a high-frequency linear transducer (activity assessment); linear alone often suffices in children/small body habitus. Primary activity measures = **bowel wall thickness (BWT)** and **bowel wall hyperemia (color Doppler)**. Inflammatory mesenteric fat, loss of wall stratification, and lymphadenopathy indicate more severe disease. IUS detects strictures, fistulae, sinus tracts, phlegmons, abscesses. Accurate for small-bowel and colonic inflammation but less accurate for mid/proximal small bowel location, disease length (esp. >10 cm), and proximal small-bowel and **rectal** inflammation.
 
-**Comparative accuracy:** IUS by trained operators is comparable to magnetic resonance enterography (MRE) and computed tomography enterography (CTE) for ileal Crohn's disease (CD) activity and for detecting complications (fistula, stricture, abscess), with practical advantages (no contrast/radiation, point-of-care, real-time treatment change). Interobserver reliability moderate-excellent, and higher than serial MRE in one substudy (82% vs 69% agreement). Ileocolonoscopy/video capsule endoscopy (VCE) directly visualize mucosa but are more time-/cost-intensive and require sedation.
+**Comparative accuracy:** IUS by trained operators is comparable to magnetic resonance enterography (MRE) and computed tomography enterography (CTE) for ileal Crohn's disease (CD) activity and for detecting complications (fistula, stricture, abscess), with practical advantages (no contrast/radiation, point-of-care, real-time treatment change). Interobserver reliability moderate-excellent, and higher than serial MRE in one substudy (82% vs 69% agreement). Ileocolonoscopy/video capsule endoscopy (VCE) directly visualize mucosa but are more time-/cost-intensive; ileocolonoscopy often requires sedation (Table 1: VCE needs fasting, optional bowel prep, no sedation listed).
 
 **Special value** in pregnant patients (avoids radiation/sedation; sensitivity 84%, specificity 98% vs clinical activity/fecal calprotectin [FC]; terminal ileum [TI] + colon visualized in up to 92% in 3rd trimester), patients with serious comorbidities (renal failure, sedation risk), and obese patients (image quality may drop but findings not significantly different by weight). Limitations: poor for proximal/duodenal disease (bowel gas), rectal disease (needs distended bladder), precise disease-length measurement, and **not advised for dysplasia surveillance** (use endoscopy). No US certification for gastrointestinal (GI) IUS yet; the International Bowel Ultrasound Group (IBUS) offers a 3-module training/certification pathway.
 

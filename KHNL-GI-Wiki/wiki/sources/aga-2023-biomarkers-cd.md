@@ -23,16 +23,15 @@ raw: "GI Guidelines/AGA/AGA 2023 Biomarkers in CD.pdf"
 
 ## Summary
 
-This American Gastroenterological Association (AGA) guideline defines how **fecal calprotectin, C-reactive protein (CRP), and the Endoscopic Healing Index** can substitute for or triage endoscopy in monitoring [[crohns-disease]], supporting a **biomarker- and symptom-based** treat-to-target strategy over symptoms alone.
+This American Gastroenterological Association (AGA) guideline defines how **fecal calprotectin and C-reactive protein (CRP)** can rule inflammation in or out, or triage endoscopy, in monitoring [[crohns-disease]] (no recommendation for or against the Endoscopic Healing Index — Rec 12, knowledge gap), supporting a **biomarker- and symptom-based** treat-to-target strategy over symptoms alone.
 
 ---
 
 ## Key Recommendations
 
 - Use a **biomarker- and symptom-based monitoring** strategy rather than symptoms alone.
-- In patients in **symptomatic remission:** a **fecal calprotectin <150 µg/g** plus **normal CRP** rules out active inflammation and **avoids routine endoscopy**.
-- In patients with **active symptoms:** elevated **fecal calprotectin / CRP** supports active inflammation and the need for treatment adjustment; normal biomarkers with persistent symptoms warrant endoscopic evaluation to confirm.
-- Thresholds guide escalation/de-escalation within a treat-to-target framework.
+- **Symptomatic remission with recent confirmation of endoscopic remission** (no change in clinical status, stable therapy): **fecal calprotectin <150 µg/g and/or CRP <5 mg/L** to rule out active inflammation and avoid routine endoscopy (Rec 2, conditional, low to moderate certainty).
+- **Mild symptoms + elevated biomarkers** (fecal calprotectin >150 µg/g, CRP >5 mg/L): endoscopic assessment rather than empiric treatment adjustment (Rec 6, conditional, very low certainty).
 
 ---
 
