@@ -6,6 +6,31 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-11] update | Card pass — dedup, stale re-cards, card quality review
+
+**Dedup:** 2 candidate pairs, both distinct (acute-appendicitis [a7a101]/[a7a102] vs intra-abdominal-abscess [a1a001] — different diseases); marked in ledger.
+
+**Cards written / re-carded (all eligible verified pages; peginterferon and LI-RADS treatment response skipped as standing non-cardable):**
+- `bile-acid-synthesis-defects` — new file, 2 notes (clinical clues; urinary bile acid MS + genetics → cholic acid), organ table in Back Extra
+- `dyspepsia` — a90c75 Back Extra: removed "urea breath test or stool antigen" (verifier removed it from page); a90c31: dropped early satiation from ACG/CAG definition
+- `epinephrine` — e3a004: unsourced "Statement S2c.11" label removed; dilution/volume table added to e3a001
+- `toxic-megacolon` — 9a0005: AGA 2026 FMT timing marked as governing
+- `nsaid-enteropathy` — 5ea002: removed unsourced "ask about NSAIDs" line
+- `heydes-syndrome` — de0001: removed "diagnosis rests on the clinical association" (removed from page at verification)
+- `pneumatic-dilation`, `progressive-familial-intrahepatic-cholestasis`, `hemin` — page changes touched no carded fact; page_updated bumped
+
+**Card quality review:**
+- `clostridioides-difficile` — no notes cut; cd1032 trial numbers (not on this page) removed
+- `acute-liver-failure` — no notes cut; a1f014 "primary de novo" → "primary infection" (page wording), Rec 8 grade added
+- `hepatopulmonary-syndrome-portopulmonary-hypertension` — one fewer active note; c10012 merged into c10038 (Rec 24 table in Back Extra)
+- `bowel-preparation` — no notes cut; b4c1f2 "advanced-adenoma" overreach removed
+- `immune-checkpoint-inhibitor-colitis` — no change needed. Retired block ac101c still holds full note text with no recorded reason — left for Nick
+- `eoe-therapies` — no notes cut; e0e112 "recommends against" → "suggests against (conditional)", anti-IL-5 vs eosinophil-depleting split; e0e10d deep-remission figure to page's 9.4%
+- `nutrition-in-hospitalized-patients` — no change needed
+- Skipped: GEP-NET (NCCN-sourced, page unverified), nitazoxanide (0 notes)
+
+---
+
 ## [2026-12-11] lint | Quality review sweep ($10 cap, manual)
 
 **Quality review:**
