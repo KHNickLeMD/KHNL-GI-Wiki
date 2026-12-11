@@ -3,7 +3,7 @@ title: "Pancreas Divisum"
 category: disease-script
 tags: [pancreas-divisum, congenital-anomaly, recurrent-acute-pancreatitis, minor-papilla, ercp, hpb]
 created: 2026-07-29
-updated: 2026-11-11
+updated: 2026-12-11
 sources: [acg-asge-2026-ercp-quality-indicators, aga-2022-recurrent-pancreatitis-endoscopy, rome-v-2026-gallbladder-sphincter-of-oddi]
 quality_reviewed: 2026-11-11
 verified: 2026-12-04
@@ -61,16 +61,16 @@ Endotherapy aims to relieve outflow obstruction by **enlarging the minor papilla
 
 ### Patient Selection
 
-- **RAP only.** No role for ERCP to treat **pain alone** in PD — AGA 2022 states there are no data supporting it.
+- **RAP only.** No role for ERCP to treat **pain alone** in PD — American Gastroenterological Association (AGA) 2022 states there are no data supporting it.
 - **Objective radiologic signs of ductal outflow obstruction** may be more likely to benefit:
   - **Dilated dorsal pancreatic duct**
   - **Santorinicele** — AGA 2022 names it as such a finding but does not define it, and gives no size cutoff for either feature.
 - **Evidence-based predictors of response are yet to be defined** — there is no validated threshold, score or stratum that selects responders.
 - Other causes of RAP excluded first (see [[#Differential Diagnosis]]).
 
-> **Best Practice Advice 2 (American Gastroenterological Association [AGA] 2022):** The role of ERCP for reducing the frequency of AP episodes in patients with PD is controversial, but minor papilla endotherapy may be considered, particularly for those with objective signs of outflow obstruction, such as a dilated dorsal pancreatic duct and/or santorinicele. There is no role for ERCP to treat pain alone in patients with PD.
+> **Best Practice Advice 2 (AGA 2022):** The role of ERCP for reducing the frequency of AP episodes in patients with PD is controversial, but minor papilla endotherapy may be considered, particularly for those with objective signs of outflow obstruction, such as a dilated dorsal pancreatic duct and/or santorinicele. There is no role for ERCP to treat pain alone in patients with PD.
 
-**Where the evidence now stands:** AGA 2022 wrote Best Practice Advice 2 while the sham-controlled trial was still underway. That trial — **SHARP** (Sphincterotomy for Acute Recurrent Pancreatitis) — has since reported **no benefit** (Rome V 2026). ACG/ASGE 2026: these findings **challenge the longstanding practice of empiric minor papilla sphincterotomy** in this population. Neither 2026 document makes a recommendation or addresses AGA's subgroup with objective signs of outflow obstruction.
+**Where the evidence now stands:** AGA 2022 wrote Best Practice Advice 2 while the sham-controlled trial was still underway. That trial — **SHARP** (Sphincterotomy for Acute Recurrent Pancreatitis) — has since reported **no benefit** (Rome V 2026). American College of Gastroenterology (ACG)/American Society for Gastrointestinal Endoscopy (ASGE) 2026: these findings **challenge the longstanding practice of empiric minor papilla sphincterotomy** in this population. Neither 2026 document makes a recommendation or addresses AGA's subgroup with objective signs of outflow obstruction.
 
 ### Evidence for Minor Papilla Endotherapy
 
@@ -100,7 +100,7 @@ Endotherapy aims to relieve outflow obstruction by **enlarging the minor papilla
 *ERCP = endoscopic retrograde cholangiopancreatography · RAP = recurrent acute pancreatitis*
 
 > [!pitfall] Papillotomy can leave the patient worse than before
-> Post-papillotomy stenosis occurs in up to **1 of 5** patients and may result in RAP **more frequent than at presentation** ([[aga-2022-recurrent-pancreatitis-endoscopy]]) — weigh it against a negative sham-controlled trial.
+> Weigh post-papillotomy stenosis and the more frequent RAP it can cause (table above; [[aga-2022-recurrent-pancreatitis-endoscopy]]) against the negative sham-controlled SHARP trial ([[#Evidence for Minor Papilla Endotherapy]]).
 
 ---
 

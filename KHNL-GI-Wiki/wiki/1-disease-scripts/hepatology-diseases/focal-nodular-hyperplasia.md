@@ -3,7 +3,7 @@ title: "Focal Nodular Hyperplasia"
 category: disease-script
 tags: [fnh, liver, hpb, focal-liver-lesion, benign-liver, gadoxetate, mri]
 created: 2026-05-07
-updated: 2026-11-11
+updated: 2026-12-11
 sources: [acg-2024-focal-liver-lesions]
 quality_reviewed: 2026-11-11
 verified: 2026-12-04
@@ -41,7 +41,7 @@ verified: 2026-12-04
 
 - Prevalence **0.3%–3%** on autopsy series
 - Female preponderance; compared with men, women develop **larger** lesions that **present earlier**
-- **No causative role for sex hormones** — no correlation between oral contraceptive pill (OCP) use and FNH growth or prevalence, and no evidence of change during pregnancy (unlike [[hepatocellular-adenoma|hepatocellular adenoma (HCA)]])
+- **No causative role for sex hormones** — no correlation between oral contraceptive pill (OCP) use and FNH growth or prevalence (unlike [[hepatocellular-adenoma|hepatocellular adenoma (HCA)]])
 - Up to **20%** of patients with FNH also have a coexisting [[hepatic-hemangioma|hepatic hemangioma]]
 
 **Pathophysiology:** local reaction to a vascular abnormality — usually an **aberrant dystrophic artery or vascular injury** → disturbed local blood flow → hyperperfusion, oxidative stress from hypoxia, hepatic stellate cell response → hyperplastic microenvironment. Same mechanism underlies FNH-like lesions (e.g. nodular regenerative hyperplasia) in livers with abnormal vascular flow, such as cardiac [[cirrhosis]].
@@ -131,7 +131,6 @@ Hepatobiliary-phase uptake occurs because FNH contains hepatocyte-specific membr
 
 - Inadequately characterized and/or atypical focal liver lesions should be **reviewed at a multidisciplinary liver tumor board** (KC 2)
 - Imaging non-diagnostic and biopsy not pursued → **surveillance imaging, usually every 3–6 months**
-- HBP-hyperintense but atypical for FNH on dynamic imaging → **follow closely**, do not discharge
 
 ---
 

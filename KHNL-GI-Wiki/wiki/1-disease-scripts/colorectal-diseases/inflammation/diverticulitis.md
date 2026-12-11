@@ -49,7 +49,7 @@ Inflammation in and around a colonic diverticulum. Lifetime risk ~3% (men) / 5% 
 ### Severity Assessment
 
 - **Uncomplicated:** localized inflammation without abscess, perforation, stricture, or fistula.
-- **Complicated:** inflammation + **phlegmon, abscess, perforation, peritonitis, stricture, or fistula.** Abscess is the most common complication.
+- **Complicated:** inflammation + **phlegmon, [[intra-abdominal-abscess|abscess]], perforation, peritonitis, stricture, or fistula.** Abscess is the most common complication.
   - **Risk of complicated disease is highest at the *initial* presentation and falls with each subsequent recurrence.**
 - **High-risk features** predicting progression (~5% of uncomplicated cases complicate within 3 months, most in the first 10 days). **Any one of these → treat as high risk and give antibiotics** (AGA 2021 BPA 7):
 
@@ -130,7 +130,7 @@ Inflammation in and around a colonic diverticulum. Lifetime risk ~3% (men) / 5% 
 - **Complicated disease needing drainage or surgery** — [[sis-2024-intra-abdominal-infection|Surgical Infection Society (SIS) 2024]] guideline on intra-abdominal infection (acute diverticulitis is among the infections it covers):
   - **Higher risk** = sepsis or septic shock by Surviving Sepsis Campaign criteria, or APACHE-II ≥10 *(1-B)*.
   - **Source control within 12 hours** in lower-risk patients; **within 6 hours** in higher-risk patients with septic shock *(both 1-B)* — in septic shock from gastrointestinal perforation, survival was zero with operative delays >6 hours. Start antimicrobials **within an hour** in higher-risk patients with sepsis *(1-B)*.
-  - **No more than four days (96 h) after adequate source control** *(1-A)*; four days also after **percutaneous drainage**, in higher-risk patients with sepsis, and in patients with diabetes, obesity or higher illness severity *(each 1-B)*; suggest a limit of eight days in critically ill patients *(2-B)*.
+  - **Duration after source control** (four days, incl. after percutaneous drainage; SIS duration table): [[intra-abdominal-abscess#Antimicrobial therapy]].
   - Empiric choice: cefepime + metronidazole, imipenem-cilastatin or meropenem, or piperacillin-tazobactam *(each 1-A)*; lower-risk community-acquired infection → cefotaxime or ceftriaxone + metronidazole, or ertapenem *(1-A)*; serious β-lactam allergy (lower risk) → ciprofloxacin + metronidazole or moxifloxacin *(1-A)*.
   - **Not empirically:** vancomycin or tigecycline *(each 1-B)*; anti-enterococcal cover in lower-risk community-acquired infection *(1-B)* — but suggested in higher-risk patients *(2-B)*; antifungals *(against: lower risk 2-B, higher-risk community-acquired 1-B)*.
 - **Diet during an acute episode:** clear liquids for the first few days may ease discomfort (ACG 2026: no proof it speeds healing; AGA 2021 BPA 5 advises it), advancing as symptoms improve. **Unable to advance diet after 3–5 days → follow up immediately** (AGA 2021).

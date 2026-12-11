@@ -6,6 +6,32 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-11] lint | Lint pass ($10 cap)
+
+**Ingest:** nothing qualified. `git status` shows no untracked `raw/` files (raw/ is gitignored); 0 source pages at `ingest: partial`. Audit of all 589 `raw/` files against every source page's `raw:` field (block lists included) → unmatched set is the known one: 7 USMSTF/ASGE twins, NCCN ×3 (EULA skip), IANS 2024 (no text layer), 62 gated lectures.
+
+**Health check:** 0 unescaped alias pipes in tables; 0 `.DS_Store`; 0 stubs → *Expand stubs* nothing qualified.
+
+**Stalest pages:** GEP-NETs, somatostatin-analogs, colorectal-cancer, cirrhosis, lynch-syndrome still cite an NCCN source page (EULA; awaiting Nick) → skipped; functional-dysphagia, globus, hepatitis-c-in-pregnancy reviewed 12-10. Next three (all `verified: 2026-12-04`) — layout/link/abbreviation fixes only, no clinical claim changed, `verified:` kept:
+- [[focal-nodular-hyperplasia]] — two within-page duplicates cut (pregnancy line repeated in *Hormones and Pregnancy*; "HBP-hyperintense but atypical → follow closely" repeated the pitfall callout).
+- [[post-transplant-lymphoproliferative-disorder]] — non-schema italic line atop Differential Diagnosis removed (repeated Recs 58–59); rejection now links both [[t-cell-mediated-rejection-liver-transplant]] and [[antibody-mediated-rejection-liver-transplant]]; duplicate "monomorphic" clause cut.
+- [[pancreas-divisum]] — AGA and ACG/ASGE spelled out at first use; pitfall callout no longer restates the Adverse Events table numbers (points to it). Decision gap already stated plainly on page: AGA 2022 does not define "dilated dorsal duct" or santorinicele size.
+
+**Coverage gaps filled:**
+- [[intra-abdominal-abscess]] (queue #4; #1 per-oral cholecystoscopy and #2 post-transplant vascular complications still carry "check volume / decide scope first" flags → left). Built from the verified source pages [[idsa-2024-ciai-risk-imaging-microbiology]] and [[sis-2024-intra-abdominal-infection]]: cIAI definition + both guidelines' scope exclusions; imaging-by-population table (R14–R17); blood cultures for "complex abscess" (R19 remark, undefined by IDSA); fluid cultures (IDSA R20 vs SIS against routine culture in lower-risk CA-IAI); SIS source-control timing and duration table; 1 pearl (4 days after percutaneous drainage, 1-B). Empiric regimens linked to [[diverticulitis]], not copied.
+  - Gate: ABSENT 1 (R20 "conditional, moderate" hyphenated across a line break, p.6 — supported); SIGN 3 read rendered by the verifier.
+  - Fresh verifier (46 claims, both raw files read as rendered pages): **0 findings**. `verified: 2026-12-11`. SIS's own ≥10 (Table 3) vs >10 (narrative) APACHE-II split is already recorded on the source page.
+  - Inline links added on [[acute-appendicitis]], [[diverticulitis]], [[crohns-disease]], [[inflammatory-bowel-disease]], [[acute-cholecystitis]], [[idsa-2024-ciai-risk-imaging-microbiology]] (link-only, `verified:` kept). [[index]] row added, queue row removed. No card file yet (05:00 card pass; verified, tier-1 sources).
+  - One home: [[diverticulitis]] SIS duration bullet (verbatim copy of the new page's table) → one-line link to [[intra-abdominal-abscess#Antimicrobial therapy]]. Broken anchor fixed on [[acute-appendicitis]] (`acute-cholecystitis#Diagnostics` → `#Antimicrobial Therapy`, where the IDSA blood-culture triggers live).
+- [[alagille-syndrome]] (queue #6) from the verified [[easl-2024-genetic-cholestatic-liver-diseases]] + its raw PDF (pp. 303–312): genetics, Figure 3 manifestations recreated as a table (paywalled — © EASL, no CC licence → no embed), severe-hepatic-outcome predictors, R13–R15 (no routine biopsy; IBAT inhibitor for cholestatic pruritus; no statins — each strong, strong consensus, 100%), Table 3 pruritus-drug rows for ALGS, maralixibat/odevixibat trial evidence, transplant referral. Genetic-testing flowchart and pruritus ladder stay on [[progressive-familial-intrahepatic-cholestasis]] (linked).
+  - Gate: 0 ABSENT/OTHER/NOMATCH; 8 FAR = journal page numbers; 4 SIGN read rendered by the verifier.
+  - Fresh verifier (~42 claims, raw PDF rendered): **0 management, 2 minor**, both confirmed in the raw text and fixed — the 57-child week-72 durability result is the combined ITCH-extension + UK-study analysis, not ICONIC's extension (moved to its own bullet); tertiary-centre statement locator p.303 (Summary), not pp.305/310. Grep of wiki — no other copies. `verified: 2026-12-11`.
+  - Inline links on [[progressive-familial-intrahepatic-cholestasis]] and the EASL source page (its stale "no wiki page yet for Alagille" line rewritten as a relevance row). [[index]] row added, queue row removed. No card file yet (05:00 card pass; verified, tier-1).
+
+**Not done (budget):** *Slim long pages* (longest: [[autoimmune-hepatitis]] ~8,900 body words, [[polypectomy]] ~6,500, [[celiac-disease]] ~5,900); coverage-gap queue next: bile-acid-synthesis-defects, choledochal-cyst (#1/#2 still need a scope decision). No figures added → licence gate not needed. Deck not rebuilt (05:00 card pass builds).
+
+---
+
 ## [2026-12-10] update | Card pass — dedup, re-card of 12-10 verified pages, card quality review ($6 cap)
 
 **Dedup:** `anki-dupes.mjs` → 0 unjudged candidate pairs; nothing to merge.

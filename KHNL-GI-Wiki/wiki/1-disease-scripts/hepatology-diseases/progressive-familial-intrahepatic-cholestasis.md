@@ -74,7 +74,7 @@ Progressive familial intrahepatic cholestasis (PFIC) = monogenic defects of cana
 
 *Workup: see [[abnormal-liver-chemistries]].*
 
-- [[alpha-1-antitrypsin-deficiency-liver-disease|Alpha-1 antitrypsin deficiency (AATD)]], Alagille syndrome — the other monogenic cholestatic disorders in EASL 2024
+- [[alpha-1-antitrypsin-deficiency-liver-disease|Alpha-1 antitrypsin deficiency (AATD)]], [[alagille-syndrome|Alagille syndrome]] — the other monogenic cholestatic disorders in EASL 2024
 - **Bile acid synthesis defects** (*HSD3B7*, *AKR1D1*) — infant cholestasis with **no pruritus**, **normal GGT**, normal or low serum primary bile acids; diagnosis by **mass spectrometry of urinary bile acids** + the mutation; treat with an oral primary bile acid (**cholic acid**) (R38, strong)
 - [[intrahepatic-cholestasis-of-pregnancy|Intrahepatic cholestasis of pregnancy (ICP)]] — heterozygous *ABCB11*, *ABCB4* or *ATP8B1* variants predispose
 - [[drug-induced-liver-injury|Drug-induced liver injury (DILI)]] — transporter variants predispose

@@ -26,7 +26,7 @@ verified: 2026-11-28
 - **Conflicts:** International Committee of Medical Journal Editors (ICMJE) disclosure forms accompany the article (not printed).
 
 ## Summary
-- **Scope (p. 305):** six monogenic cholestatic disorders — **alpha-1 antitrypsin deficiency (AATD)**, **Alagille syndrome (ALGS)**, **familial intrahepatic cholestasis type 1 (FIC1) deficiency** (progressive familial intrahepatic cholestasis [PFIC] 1), **bile salt export pump (BSEP) deficiency** (PFIC2), **multidrug resistance protein 3 (MDR3) deficiency** (PFIC3 and other *ABCB4* phenotypes) and **bile acid synthesis defects (BASD)** — plus general approaches to genetic testing and cholestatic pruritus. Care generally belongs in a tertiary referral centre. Rarer PFIC types (Table 5) are outside scope.
+- **Scope (p. 305):** six monogenic cholestatic disorders — **alpha-1 antitrypsin deficiency (AATD)**, **[[alagille-syndrome|Alagille syndrome (ALGS)]]**, **familial intrahepatic cholestasis type 1 (FIC1) deficiency** (progressive familial intrahepatic cholestasis [PFIC] 1), **bile salt export pump (BSEP) deficiency** (PFIC2), **multidrug resistance protein 3 (MDR3) deficiency** (PFIC3 and other *ABCB4* phenotypes) and **bile acid synthesis defects (BASD)** — plus general approaches to genetic testing and cholestatic pruritus. Care generally belongs in a tertiary referral centre. Rarer PFIC types (Table 5) are outside scope.
 - **38 boxed recommendations**; none numbered by the document (the R-numbers below are the wiki's, in document order). **28 strong / 10 weak.** Levels of evidence: LoE 2 ×5, LoE 3 ×24, LoE 4 ×4, LoE 5 ×5.
 - **Core positions:**
   - AATD: serum AAT level as triage (measured without inflammation); **50 mg/dL (9.2 µmol/L)** raises suspicion of severe AATD; genotyping for definitive diagnosis; Pi\*ZZ livers not used as grafts.
@@ -270,7 +270,8 @@ flowchart TD
 - [[liver-stiffness-measurement]] — use in adults with Pi\*ZZ (R7); non-invasive fibrosis tests in *ABCB4* follow-up (R33).
 - [[abnormal-liver-chemistries]], [[drug-induced-liver-injury]], [[liver-disease-in-pregnancy]], [[mri-mrcp]], [[liver-biopsy]] — genetic testing in unexplained cholestasis (Figure 1), heterozygous transporter variants as DILI/ICP susceptibility, MRI/MRCP in *ABCB4* follow-up (R34).
 - [[progressive-familial-intrahepatic-cholestasis]] — FIC1, BSEP and MDR3 deficiency incl. BRIC, LPAC and *ABCB4* carriers (R16–R37), genetic testing (Figure 1), pruritus ladder (Figure 2), bile acid synthesis defects as a differential (R38).
-- No wiki page yet for Alagille syndrome, bile acid synthesis defects, IBAT inhibitors (odevixibat, maralixibat) or cholestatic pruritus — this guideline is the main ingested source for all of them.
+- [[alagille-syndrome]] — manifestations (Figure 3), no routine biopsy, IBAT inhibitor for pruritus, no statins (R13–R15), transplant referral.
+- No wiki page yet for bile acid synthesis defects, IBAT inhibitors (odevixibat, maralixibat) or cholestatic pruritus — this guideline is the main ingested source for all of them.
 
 ## Contradictions / Open Questions
 - **AATD — newer multi-society guidance:** [[aga-aasld-easl-2026-aatd-liver-disease]] (2026, US societies co-author) prefers VCTE for staging with LSM-based monitoring intervals and states biopsy is **not required** for diagnosis (consider at 8–15 kPa). EASL 2024 only says LSM "can be used" (weak, R7) and that biopsy "should be considered" when non-invasive evaluation is inconclusive (R10). Compatible in direction; the 2026 document is more specific and governs for adults.

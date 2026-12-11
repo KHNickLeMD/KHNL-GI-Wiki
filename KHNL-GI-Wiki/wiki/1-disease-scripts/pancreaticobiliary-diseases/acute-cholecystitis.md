@@ -144,7 +144,7 @@ flowchart TD
 *CT = computed tomography · IV = intravenous · HIDA = hepatobiliary iminodiacetic acid · MRI = magnetic resonance imaging · MRCP = magnetic resonance cholangiopancreatography*
 
 - **Grades:** R1 ultrasound first and R2 CT second — conditional recommendation, very low certainty of evidence; R3 [[mri-mrcp|magnetic resonance imaging (MRI)/magnetic resonance cholangiopancreatography (MRCP)]] or hepatobiliary iminodiacetic acid (HIDA) scan — conditional recommendation, low certainty for HIDA, knowledge gap for MRI/MRCP.
-- **CT before HIDA** when other diagnoses for right upper quadrant pain are being considered; **CT when complications are suspected** (biloma, intraabdominal abscess, bile duct injury, hepatic injury, small bowel injury, infection, retained bile duct stones, bleeding).
+- **CT before HIDA** when other diagnoses for right upper quadrant pain are being considered; **CT when complications are suspected** (biloma, [[intra-abdominal-abscess|intraabdominal abscess]], bile duct injury, hepatic injury, small bowel injury, infection, retained bile duct stones, bleeding).
 - **MRI/MRCP vs HIDA:** MRI/MRCP gives a clearer picture of surrounding structures, a faster result and is more readily available; HIDA is considered the gold standard, is far less costly, but needs fasting for several hours beforehand.
 - Ultrasound may be limited by abdominal tenderness and obesity.
 - **Pregnancy:** ultrasound or MRI can be considered first; IDSA is unable to recommend one over the other (knowledge gap).

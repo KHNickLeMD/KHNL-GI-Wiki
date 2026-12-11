@@ -3,7 +3,7 @@ title: "Post-Transplant Lymphoproliferative Disorder (PTLD)"
 category: disease-script
 tags: [ptld, lymphoma, ebv, transplant, liver-transplant, de-novo-malignancy, immunosuppression]
 created: 2026-05-19
-updated: 2026-11-11
+updated: 2026-12-11
 quality_reviewed: 2026-11-11
 verified: 2026-12-04
 sources: [aasld-2012-liver-transplant-long-term, aasld-ast-2025-liver-transplant-non-graft-complications]
@@ -44,15 +44,13 @@ Post-transplant lymphoproliferative disorder (PTLD): spectrum of lymphoid prolif
 
 - **EBV-associated vs EBV-negative** — the association with EBV is variable in adult LT recipients; **later-onset PTLD is less likely to be EBV-associated** ([[aasld-2012-liver-transplant-long-term]]).
 - **Monomorphic vs non-monomorphic** is the only histologic split either American Association for the Study of Liver Diseases (AASLD) guideline uses, and it carries both the prognosis and the treatment decision.
-- Neither guideline defines the World Health Organization PTLD categories (early lesions / polymorphic / monomorphic / classic Hodgkin-like) or gives a staging system; "monomorphic" is the only histologic term they use.
+- Neither guideline defines the World Health Organization PTLD categories (early lesions / polymorphic / monomorphic / classic Hodgkin-like) or gives a staging system.
 
 ## Differential Diagnosis
 
-*Consider PTLD with unexplained fever, lymphadenopathy or cytopenias; diagnosis requires tissue histopathology ([[aasld-2012-liver-transplant-long-term]] Recs 58–59).*
-
 - Other **de novo post-transplant malignancy**, including lymphoma — overall post-LT cancer risk is **2.45-fold** that of the general population, with the largest relative risk for non-Hodgkin lymphoma and the greatest absolute risk increase for non-melanoma skin cancer ([[aasld-ast-2025-liver-transplant-non-graft-complications]]); full post-LT surveillance schedule on [[liver-transplantation]].
 - **Opportunistic infection** driving fever or cytopenias — CMV disease, EBV infection, fungal infection.
-- **[[antibody-mediated-rejection-liver-transplant|Allograft rejection]]** and other causes of unexplained fever or cytopenias in the LT recipient.
+- **Allograft rejection** ([[t-cell-mediated-rejection-liver-transplant|T-cell–mediated]], [[antibody-mediated-rejection-liver-transplant|antibody-mediated]]) and other causes of unexplained fever or cytopenias in the LT recipient.
 
 ## Diagnostics
 
@@ -76,7 +74,7 @@ Post-transplant lymphoproliferative disorder (PTLD): spectrum of lymphoid prolif
 
 ## See Also
 
-[[liver-transplantation]], [[antibody-mediated-rejection-liver-transplant]], [[calcineurin-inhibitors]], [[tacrolimus]]
+[[liver-transplantation]], [[t-cell-mediated-rejection-liver-transplant]], [[antibody-mediated-rejection-liver-transplant]], [[calcineurin-inhibitors]], [[tacrolimus]]
 
 ---
 
