@@ -3,10 +3,10 @@ title: "Toxic Megacolon"
 category: disease-script
 tags: [toxic-megacolon, colitis, cdiff, ibd, ulcerative-colitis, asuc, surgical-emergency]
 created: 2026-07-26
-updated: 2026-11-22
+updated: 2026-12-11
 quality_reviewed: 2026-11-22
-verified: 2026-11-22
-sources: [acg-2025-uc, acg-2021-cdiff, aga-2026-inpatient-ibd]
+verified: 2026-12-11
+sources: [acg-2025-uc, acg-2021-cdiff, aga-2026-inpatient-ibd, aga-2026-cdiff-adults, aga-2024-fmt]
 ---
 
 Highly morbid **acute colonic dilation with systemic toxicity** complicating severe colitis — a complication of [[inflammatory-bowel-disease|inflammatory bowel disease (IBD)]], above all acute severe ulcerative colitis (ASUC; see [[ulcerative-colitis]]), and the "megacolon" criterion of fulminant [[clostridioides-difficile|Clostridioides difficile infection (CDI)]].
@@ -145,6 +145,7 @@ Toxic megacolon arises at the severe end of the underlying colitis — grade the
 **Fulminant CDI — choices behind the table** ([[acg-2021-cdiff]])
 - Rec 9 vancomycin: strong recommendation, very low quality; IV metronidazole may help most when ileus impairs oral delivery.
 - **FMT** for severe or fulminant CDI refractory to antibiotics, particularly poor surgical candidates (Rec 11, strong, low quality); consider after 48–72 h of maximal medical therapy; repeat every 3–5 days until pseudomembranes resolve.
+  - **Newer AGA timing differs — AGA 2026 governs for fulminant CDI:** FMT by lower endoscopy (no bowel preparation) when there is **no improvement within 48 h** and no indication for surgery, **repeated every 2–4 days** until pseudomembranes or GI symptoms resolve (Figure 2C, [[aga-2026-cdiff-adults]]); AGA 2024: generally **within 2–5 days** of starting CDI treatment, repeat generally every 3–5 days ([[aga-2024-fmt]]). Full protocol on [[fmt#Severe or Fulminant CDI]].
 - No routine IV immunoglobulin or bedside polyethylene glycol (PEG) colonic lavage; no data for fidaxomicin in fulminant CDI.
 - No standard criteria for when colectomy should be performed — monitor closely.
 
@@ -182,3 +183,5 @@ Toxic megacolon arises at the severe end of the underlying colitis — grade the
 1. [[acg-2025-uc|ACG 2025: Ulcerative Colitis in Adults (Guideline Update)]]
 2. [[acg-2021-cdiff|ACG Clinical Guideline: Prevention, Diagnosis, and Treatment of Clostridioides difficile Infections (2021)]]
 3. [[aga-2026-inpatient-ibd|AGA Clinical Practice Update on Inpatient Management of Adults With Inflammatory Bowel Disease: Expert Review]]
+4. [[aga-2026-cdiff-adults|AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults: Expert Review]]
+5. [[aga-2024-fmt|AGA Clinical Practice Guideline: Fecal Microbiota-Based Therapies for Select GI Diseases (2024)]]

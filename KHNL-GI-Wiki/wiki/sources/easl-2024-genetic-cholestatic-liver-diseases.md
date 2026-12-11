@@ -269,9 +269,10 @@ flowchart TD
 - [[primary-sclerosing-cholangitis]] — *ABCB4* testing in (young) small-duct PSC (p. 304).
 - [[liver-stiffness-measurement]] — use in adults with Pi\*ZZ (R7); non-invasive fibrosis tests in *ABCB4* follow-up (R33).
 - [[abnormal-liver-chemistries]], [[drug-induced-liver-injury]], [[liver-disease-in-pregnancy]], [[mri-mrcp]], [[liver-biopsy]] — genetic testing in unexplained cholestasis (Figure 1), heterozygous transporter variants as DILI/ICP susceptibility, MRI/MRCP in *ABCB4* follow-up (R34).
-- [[progressive-familial-intrahepatic-cholestasis]] — FIC1, BSEP and MDR3 deficiency incl. BRIC, LPAC and *ABCB4* carriers (R16–R37), genetic testing (Figure 1), pruritus ladder (Figure 2), bile acid synthesis defects as a differential (R38).
+- [[progressive-familial-intrahepatic-cholestasis]] — FIC1, BSEP and MDR3 deficiency incl. BRIC, LPAC and *ABCB4* carriers (R16–R37), genetic testing (Figure 1), pruritus ladder (Figure 2), bile acid synthesis defects as a differential.
+- [[bile-acid-synthesis-defects]] — diagnostic features, urinary bile acid mass spectrometry, cholic acid (R38), Figure 3 manifestations.
 - [[alagille-syndrome]] — manifestations (Figure 3), no routine biopsy, IBAT inhibitor for pruritus, no statins (R13–R15), transplant referral.
-- No wiki page yet for bile acid synthesis defects, IBAT inhibitors (odevixibat, maralixibat) or cholestatic pruritus — this guideline is the main ingested source for all of them.
+- No wiki page yet for IBAT inhibitors (odevixibat, maralixibat) or cholestatic pruritus — this guideline is the main ingested source for all of them.
 
 ## Contradictions / Open Questions
 - **AATD — newer multi-society guidance:** [[aga-aasld-easl-2026-aatd-liver-disease]] (2026, US societies co-author) prefers VCTE for staging with LSM-based monitoring intervals and states biopsy is **not required** for diagnosis (consider at 8–15 kPa). EASL 2024 only says LSM "can be used" (weak, R7) and that biopsy "should be considered" when non-invasive evaluation is inconclusive (R10). Compatible in direction; the 2026 document is more specific and governs for adults.

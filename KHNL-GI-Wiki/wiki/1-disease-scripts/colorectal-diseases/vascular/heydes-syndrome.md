@@ -3,7 +3,7 @@ title: "Heyde's Syndrome"
 category: disease-script
 tags: [heydes-syndrome, aortic-stenosis, angioectasia, von-willebrand, gi-bleeding, small-bowel, vascular-lesion]
 created: 2026-05-19
-updated: 2026-11-12
+updated: 2026-12-11
 sources: [acg-2015-small-bowel-bleeding, asge-2014-lgib]
 quality_reviewed: 2026-11-12
 verified: 2026-12-08
@@ -28,7 +28,7 @@ verified: 2026-12-08
 
 - Clinical association, not a test: known/newly found aortic stenosis **plus** bleeding angioectasia.
 - Angioectasia is identified wherever it is looked for — at [[colonoscopy]], or on the [[small-bowel-bleeding|small bowel bleeding]] workup ([[capsule-endoscopy|video capsule endoscopy (VCE)]] → [[device-assisted-enteroscopy|double-balloon enteroscopy (DBE)]]).
-- **No laboratory or echocardiographic cutoff defines the syndrome.** Neither guideline gives a von Willebrand factor (vWF) or multimer assay threshold, nor an aortic-stenosis severity grade; the diagnosis rests on the clinical association. [[asge-2014-lgib|American Society for Gastrointestinal Endoscopy (ASGE) 2014]] states the hypothesis as **severe** aortic stenosis causing type 2 von Willebrand disease that precipitates bleeding from underlying angioectasia, without defining "severe".
+- **No laboratory or echocardiographic cutoff defines the syndrome.** Neither guideline gives a von Willebrand factor (vWF) or multimer assay threshold, nor an aortic-stenosis severity grade. [[asge-2014-lgib|American Society for Gastrointestinal Endoscopy (ASGE) 2014]] states the hypothesis as **severe** aortic stenosis causing type 2 von Willebrand disease that precipitates bleeding from underlying angioectasia, without defining "severe".
 
 ### Severity Assessment
 

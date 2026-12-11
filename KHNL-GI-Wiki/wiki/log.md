@@ -6,6 +6,28 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-11] lint | Lint pass, 06:00 ($10 cap)
+
+**Daily source fetch:** nothing qualified — every `needed-sources.md` row is 🔒, 🌐 or an NCCN file (EULA skip); downloaded nothing.
+
+**Ingest:** nothing qualified. 0 source pages at `ingest: partial`; no untracked `raw/` files. Audit of `raw/` against every source page's `raw:` field → only the known unmatched set (7 USMSTF/ASGE twins, NCCN ×3, IANS 2024, gated lectures).
+
+**Health check:** 0 unescaped alias pipes in tables; 0 `.DS_Store`; 0 stubs → *Expand stubs* nothing qualified.
+
+**Stalest pages** (NCCN-citing pages and the three reviewed 12-10 skipped; next three, layout/link/abbreviation only — no clinical claim changed, `verified:` kept where present):
+- [[heydes-syndrome]] — one repeated clause cut.
+- [[flip-panometry]] — AGA, EGJ-DI, EGD, IEM, CARS, DI spelled out at first use, re-expansions removed; links moved to first mention, repeats removed, new links to [[esophageal-stricture]] and [[esophageal-dilation]]; within-page duplicates cut (two subsections that restated the clinical-correlates table, the whole *Key Clinical Rules* section, two repeated clauses); two unsupported phrases deleted ("before manometry-directed therapy"; HRM "guides POEM vs PD vs LHM selection"); LA-grade line citing two sources not in `sources:` → pointer to [[reflux-testing]]. Card [fe110c] re-anchored to the v2.0 classification section and its front's unsupported phrase dropped. Still over the word ceiling → slim candidate.
+- [[hemin]] — `## Contents` added; opening bullets under `## Class / Mechanism` (parallel to givosiran).
+
+**Coverage gap filled:** [[bile-acid-synthesis-defects]] (queue #7; #1/#2 still need a scope decision). The volume check passed for a short ADDT page — a named diagnosis whose five EASL 2024 siblings all have pages. Built from the verified [[easl-2024-genetic-cholestatic-liver-diseases]] rows: diagnostic clues, Figure 3 organ table, urinary bile acid mass spectrometry + mutation, R38 (LoE 3 · strong · strong consensus), cholic acid rationale.
+- Gate: 0 ABSENT/OTHER/NOMATCH (7 FAR = journal page numbers).
+- Fresh verifier (~35 claims across all three items in this pass, raw PDF pages rendered): 0 management findings. One omission added: replacement is by cholic **or chenodeoxycholic** acid (p. 319). `verified: 2026-12-11`.
+- One home: the full BASD line on [[progressive-familial-intrahepatic-cholestasis]] → short differential bullet + link (verifier checked; `verified:` re-stamped). Linked from [[alagille-syndrome]] and the EASL source page (stale "no wiki page yet" line updated). [[index]] row added, queue row removed. No card file yet (05:00 card pass).
+
+**Lint triage item closed — [[toxic-megacolon]] FMT timing:** the ACG 2021 Rec 11 bullet (48–72 h, repeat every 3–5 days) now has a sub-bullet giving the newer AGA timing: AGA 2026 Figure 2C (no improvement within 48 h → FMT by lower endoscopy, repeat every 2–4 days) governs for fulminant CDI; AGA 2024 = within 2–5 days, every 3–5 days. Links to [[fmt#Severe or Fulminant CDI]]; [[aga-2026-cdiff-adults]] and [[aga-2024-fmt]] added to `sources:`. Gate clean. Verifier: 1 minor scope finding — AGA 2026's 48-h trigger is fulminant-only (severe nonresponse = 5–7 days) — fixed by scoping "governs" to fulminant CDI. `verified:` re-stamped 2026-12-11. Card copy: `toxic-megacolon` [9a0005] Back Extra gained the AGA 2026 line (`page_updated:` left).
+
+---
+
 ## [2026-12-11] update | Card pass — dedup, new cards, card quality review
 
 **Dedup:** 1 candidate pair (acute-appendicitis [a7a101]/[a7a102], initial vs follow-up imaging) → marked distinct.

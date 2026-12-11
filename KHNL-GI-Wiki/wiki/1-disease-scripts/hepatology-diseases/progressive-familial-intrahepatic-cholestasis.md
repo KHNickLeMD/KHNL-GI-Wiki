@@ -3,8 +3,8 @@ title: "Progressive Familial Intrahepatic Cholestasis (PFIC)"
 category: disease-script
 tags: [pfic, fic1-deficiency, bsep-deficiency, mdr3-deficiency, atp8b1, abcb11, abcb4, bric, lpac, genetic-cholestasis, cholestatic-pruritus, ibat-inhibitors, biliary-diversion, genetic-testing]
 created: 2026-11-28
-updated: 2026-11-28
-verified: 2026-11-28
+updated: 2026-12-11
+verified: 2026-12-11
 quality_reviewed: 2026-11-28
 sources: [easl-2024-genetic-cholestatic-liver-diseases]
 ---
@@ -75,7 +75,7 @@ Progressive familial intrahepatic cholestasis (PFIC) = monogenic defects of cana
 *Workup: see [[abnormal-liver-chemistries]].*
 
 - [[alpha-1-antitrypsin-deficiency-liver-disease|Alpha-1 antitrypsin deficiency (AATD)]], [[alagille-syndrome|Alagille syndrome]] — the other monogenic cholestatic disorders in EASL 2024
-- **Bile acid synthesis defects** (*HSD3B7*, *AKR1D1*) — infant cholestasis with **no pruritus**, **normal GGT**, normal or low serum primary bile acids; diagnosis by **mass spectrometry of urinary bile acids** + the mutation; treat with an oral primary bile acid (**cholic acid**) (R38, strong)
+- [[bile-acid-synthesis-defects|Bile acid synthesis defects]] (*HSD3B7*, *AKR1D1*) — infant cholestasis with **no pruritus** and **normal GGT**; diagnosis and cholic acid treatment (R38) on that page
 - [[intrahepatic-cholestasis-of-pregnancy|Intrahepatic cholestasis of pregnancy (ICP)]] — heterozygous *ABCB11*, *ABCB4* or *ATP8B1* variants predispose
 - [[drug-induced-liver-injury|Drug-induced liver injury (DILI)]] — transporter variants predispose
 - [[primary-sclerosing-cholangitis|Small-duct primary sclerosing cholangitis (PSC)]] — *ABCB4* testing can be considered in (young) patients ([[easl-2024-genetic-cholestatic-liver-diseases]], p. 304)

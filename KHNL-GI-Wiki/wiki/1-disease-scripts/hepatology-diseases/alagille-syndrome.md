@@ -65,7 +65,7 @@ Predictors of a **severe hepatic outcome** (death from liver-related complicatio
 
 *Workup: see [[abnormal-liver-chemistries]].*
 
-- The other monogenic cholestatic disorders in EASL 2024: [[progressive-familial-intrahepatic-cholestasis|progressive familial intrahepatic cholestasis (PFIC)]] (familial intrahepatic cholestasis type 1, bile salt export pump and multidrug resistance protein 3 deficiencies), [[alpha-1-antitrypsin-deficiency-liver-disease|alpha-1 antitrypsin deficiency (AATD)]], bile acid synthesis defects
+- The other monogenic cholestatic disorders in EASL 2024: [[progressive-familial-intrahepatic-cholestasis|progressive familial intrahepatic cholestasis (PFIC)]] (familial intrahepatic cholestasis type 1, bile salt export pump and multidrug resistance protein 3 deficiencies), [[alpha-1-antitrypsin-deficiency-liver-disease|alpha-1 antitrypsin deficiency (AATD)]], [[bile-acid-synthesis-defects|bile acid synthesis defects]]
 - Other causes of **neonatal cholestasis** (p. 311)
 
 ---

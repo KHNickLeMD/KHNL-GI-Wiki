@@ -3,11 +3,22 @@ title: "Hemin (Heme Therapy)"
 category: med
 tags: [porphyria, acute-hepatic-porphyria, heme]
 created: 2026-07-20
-updated: 2026-11-12
+updated: 2026-12-11
 verified: 2026-12-08
 sources: [aga-2023-acute-hepatic-porphyria]
 quality_reviewed: 2026-11-12
 ---
+
+## Contents
+- [[#Class / Mechanism]]
+- [[#Indications]]
+- [[#Dosing and Administration]]
+- [[#Adverse Effects and Cautions]]
+- [[#Monitoring]]
+- [[#See Also]]
+- [[#Sources]]
+
+## Class / Mechanism
 
 - **Class / mechanism:** exogenous heme — rapidly down-regulates hepatic ALAS1 expression, cutting the continued overproduction and accumulation of δ-aminolevulinic acid (ALA) and porphobilinogen (PBG).
 - **Status:** intravenous (IV) hemin is the **currently approved treatment for acute attacks** of [[acute-hepatic-porphyria|acute hepatic porphyria (AHP)]]. Prophylactic IV hemin to prevent recurrent attacks is **off-label**.
