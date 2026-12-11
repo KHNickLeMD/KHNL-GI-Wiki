@@ -3,9 +3,10 @@ title: "Epinephrine (Endoscopic and Anaphylaxis Use)"
 category: med
 tags: [epinephrine, injection-therapy, endoscopic-hemostasis, lifting-agents, polypectomy, diverticular-bleeding, anaphylaxis, alpha-gal]
 created: 2026-10-22
-updated: 2026-11-13
+updated: 2026-12-11
 sources: [aga-2020-nvugib-endoscopic-therapies, acg-2021-ugib, asge-2014-lgib, asge-2026-lgib, aga-2024-tailored-polypectomy, asge-2020-endoscopic-removal, usmstf-2020-endoscopic-removal, aga-2025-lifting-agents, aga-2023-alpha-gal-syndrome]
 quality_reviewed: 2026-11-13
+verified: 2026-12-11
 ---
 
 Epinephrine reaches gastrointestinal (GI) practice in three distinct roles, each with its own dilution and its own rule: **submucosal injection for hemostasis** (temporizing, never alone), **an adjunct in the lifting solution** for endoscopic resection, and **self-injectable epinephrine** for anaphylaxis in food-allergic patients seen by the GI clinician. The device-by-device hemostasis algorithm lives on [[endoscopic-hemostasis]]; this page owns the drug's concentrations, volumes, and limits.
@@ -31,7 +32,7 @@ Epinephrine reaches gastrointestinal (GI) practice in three distinct roles, each
 | Ulcer bleeding, upper GI | **1:10,000 = 100 µg/mL** | **0.5–2.0 mL aliquots** — described as the common practice, not a graded recommendation | [[acg-2021-ugib\|American College of Gastroenterology (ACG) 2021]], [[aga-2020-nvugib-endoscopic-therapies\|American Gastroenterological Association (AGA) 2020]] |
 | Diverticular bleeding | **1:10,000 or 1:20,000** | **1–2 mL aliquots**, at the site of active bleeding or around a nonbleeding visible vessel | [[asge-2014-lgib\|American Society for Gastrointestinal Endoscopy (ASGE) 2014]] |
 | Giant pedunculated polyp, to shrink the head before resection | **1:10,000** | **4–8 mL** into head *and* stalk — case series of 3 lesions ≥30 mm only | [[asge-2020-endoscopic-removal\|ASGE 2020]] |
-| Lifting-solution adjunct, cold or electrocautery [[endoscopic-mucosal-resection\|endoscopic mucosal resection (EMR)]] | **1:200,000 to 1:500,000** usual; the agent table spans **1:50,000–1:500,000** | not specified | [[aga-2025-lifting-agents\|AGA 2025]] |
+| Lifting-solution adjunct, cold or electrocautery [[endoscopic-mucosal-resection\|endoscopic mucosal resection (EMR)]] | Cold EMR: **1:200,000 to 1:500,000** usual; often used with electrocautery EMR too (no usual dilution given); the agent table spans **1:50,000–1:500,000** | not specified | [[aga-2025-lifting-agents\|AGA 2025]] |
 
 None of these documents sets a maximum total dose, a number of injection sites, or a systemic adverse-effect threshold (tachyarrhythmia, hypertension) for submucosal epinephrine.
 
@@ -39,7 +40,7 @@ None of these documents sets a maximum total dose, a number of injection sites, 
 
 ## Injection for Hemostasis
 
-- **Mechanism:** injected at or near the bleeding site, it achieves initial hemostasis by **inducing vasospasm** — a local tamponade-plus-vasoconstriction effect, not vessel obliteration ([[aga-2020-nvugib-endoscopic-therapies]]).
+- **Mechanism:** injected at or near the bleeding site, it achieves initial hemostasis by **inducing vasospasm** — a temporizing measure only ([[aga-2020-nvugib-endoscopic-therapies]]).
 - Therefore it is a **temporizing measure** — slow the bleeding, clear the field, so definitive thermal or mechanical therapy can be aimed accurately. The same framing applies to bleeding from a colonic resection bed ([[asge-2026-lgib]]).
 
 ### Never as Monotherapy
@@ -67,9 +68,9 @@ None of these documents sets a maximum total dose, a number of injection sites, 
 
 ### Diverticular Bleeding
 
-- **Current preference is mechanical:** band ligation or through-the-scope clipping chosen by colonic side — band ligation where feasible for transverse and more proximal lesions, clipping for distal lesions ([[asge-2026-lgib|ASGE 2026]], conditional, very-low quality). Epinephrine is not part of that regimen; it remains an adjunctive temporizing measure. Site-specific algorithm: [[acute-lower-gi-bleeding]].
+- **Current preference is mechanical:** band ligation or through-the-scope clipping chosen by colonic side — band ligation where feasible for transverse and more proximal lesions, clipping for distal lesions ([[asge-2026-lgib|ASGE 2026]], conditional, very-low quality). Epinephrine is not part of that regimen. Site-specific algorithm: [[acute-lower-gi-bleeding]].
 - **This replaces the older preference.** [[asge-2014-lgib|ASGE 2014]] Recommendation 9 (⊕⊕⊕⊕, high quality) made **epinephrine injection combined with thermal coagulation or clip placement** the preferred management of diverticular bleeding.
-- **If epinephrine is used:** 1:10,000 or 1:20,000, 1–2 mL aliquots at the site of active bleeding or around a nonbleeding visible vessel, alone or with thermal contact therapy ([[asge-2014-lgib]]).
+- **If epinephrine is used:** 1:10,000 or 1:20,000, 1–2 mL aliquots at the site of active bleeding or around a nonbleeding visible vessel; thermal contact therapy (heater probe, bipolar) can be used alone or combined with epinephrine injection ([[asge-2014-lgib]]) — not epinephrine alone.
 
 ---
 
@@ -85,7 +86,7 @@ Both documents use the same lesion threshold and disagree only on whether epinep
 | [[usmstf-2020-endoscopic-removal\|US Multi-Society Task Force on Colorectal Cancer (USMSTF) 2020]] and [[asge-2020-endoscopic-removal\|ASGE 2020]] | head ≥20 mm **or** stalk thickness ≥5 mm | **mechanical ligation only** — detachable loop or clips | strong recommendation, moderate-quality evidence |
 
 - The 2020 documents prefer mechanical ligation precisely because it **may reduce immediate and delayed bleeding compared with epinephrine injection alone or no therapy**; AGA 2024 is the more recent statement and accepts either.
-- Independent of prophylaxis, pedunculated lesions >10 mm are removed by hot snare — thresholds and technique on [[polypectomy]].
+- Independent of prophylaxis, larger pedunculated lesions are removed by hot snare — size thresholds and technique on [[polypectomy]].
 
 ### Intraprocedural Bleeding
 
@@ -113,7 +114,7 @@ From [[aga-2023-alpha-gal-syndrome|AGA 2023]], for [[alpha-gal-syndrome|alpha-ga
 - **Ensure access to self-injectable epinephrine**, especially where there is concern for respiratory compromise. On accidental exposure: tell a reliable person and take **1–2 diphenhydramine 25 mg tablets**.
 - **Self-challenge:** if tick bites are avoided, it is reasonable to repeat alpha-gal immunoglobulin E (IgE) **6–12 months after diagnosis**; as the level falls or becomes negative, patients may resume **first dairy, then mammalian meat**, in small portions. Self-challenge = **a quarter serving** of meat, with antihistamines **and an epinephrine autoinjector available** and another person present.
 - Patients with **significant systemic symptoms (itching, hives)** should work with an allergist before self-challenge.
-- **Refer to an allergist — and arrange formal autoinjector counseling — for skin or systemic changes with reactions:** facial or throat swelling, voice change, difficulty breathing, hives, or fainting. **No allergist-established desensitization protocol exists for alpha-gal syndrome.**
+- **Consider allergist referral — and arrange formal autoinjector counseling — for skin or systemic changes with reactions:** facial or throat swelling, voice change, difficulty breathing, hives, or fainting. **No allergist-established desensitization protocol exists for alpha-gal syndrome.**
 
 ---
 
