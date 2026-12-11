@@ -3,7 +3,8 @@ title: "Pneumatic Dilation"
 category: advanced-procedure
 tags: [achalasia, pneumatic-dilation, rigiflex, esophageal-motility, les, perforation, foregut]
 created: 2026-08-30
-updated: 2026-11-16
+updated: 2026-12-11
+verified: 2026-12-11
 sources: [acg-2020-achalasia, asge-2020-achalasia, sages-2024-poem, aga-2024-poem-advances, acg-cag-2022-anticoag-gi-bleeding]
 quality_reviewed: 2026-11-14
 ---
@@ -59,7 +60,7 @@ Which of the definitive achalasia therapies a given patient should get — PD, [
 ## Technique
 
 - **Dilator:** non-radiopaque **graded-size polyethylene balloon (Rigiflex)**. Three sizes: **3.0, 3.5, 4.0 cm** (30, 35, 40 mm).
-- **[[endoscopy-sedation|Sedation]]:** always performed under sedation, **with or without fluoroscopy**; fluoroscopic guidance is the most common approach ([[asge-2020-achalasia]]).
+- **[[endoscopy-sedation|Sedation]]:** always performed under sedation, **with or without fluoroscopy** ([[acg-2020-achalasia|ACG 2020]]); fluoroscopic guidance is the most common approach ([[asge-2020-achalasia]]).
 - **Positioning — the step that determines effectiveness:** accurate placement of the balloon **across the LES**, confirmed either fluoroscopically or endoscopically by seating the balloon's **two rings at the esophagogastric junction (EGJ)**.
 - **Inflation:** pressure sufficient to **obliterate the fluoroscopic waist** (or reach maximum balloon dilation endoscopically) — usually **10–15 psi of air, held 15–60 seconds**.
 - ⚠ **No standardized protocol exists.** ACG 2020 states there is substantial practice variability in predilation setup, the dilation protocol itself, and postdilation recovery.
@@ -120,7 +121,7 @@ Cumulative good-to-excellent symptom relief, average follow-up **1.6 years** (ra
 ### GERD
 
 - [[gerd|gastroesophageal reflux disease (GERD)]] occurs in **15%–35%** after PD → [[proton-pump-inhibitors|proton pump inhibitor (PPI)]] therapy is indicated in those affected ([[acg-2020-achalasia]]).
-- [[asge-2020-achalasia|ASGE 2020]] pools **symptomatic** GERD lower, at **9% (95% CI 5–16%)** at ~6 months — the two figures use **different GERD definitions**, not different populations.
+- [[asge-2020-achalasia|ASGE 2020]] pools **symptomatic** GERD lower, at **9% (95% CI 5–16%)** at ~6 months; ACG does not define GERD for its figure.
 - **Recurrent [[dysphagia|dysphagia]] after PD is not automatically recurrent achalasia** — consider a **GERD-related distal [[esophageal-stricture|esophageal stricture]]** as a contributor.
 
 ## Retreatment and Salvage
@@ -128,7 +129,7 @@ Cumulative good-to-excellent symptom relief, average follow-up **1.6 years** (ra
 - **Re-evaluate before retreating.** About **10%–15%** of patients have persistent or recurrent symptoms after an initial myotomy; the minimum workup is repeat [[upper-endoscopy|upper endoscopy]], **HRM**, and **TBE** ([[aga-2024-poem-advances]]).
 - **PD after failed [[heller-myotomy|LHM]]: 89% success** — systematic review of 87 post-LHM patients, mean **2.5** dilations (range 1–3) at mean 26-month intervals, with extremely low complication rates. The graded statement is *"PD is an appropriate and safe treatment option for patients with achalasia post-initial surgical myotomy or POEM in need of retreatment"* (*Strong; Moderate*, [[acg-2020-achalasia]]).
   - *Contradiction surfaced:* [[asge-2020-achalasia|ASGE 2020]] puts the post-LHM PD response at **50%–75%** from retrospective series. ACG 2020 is the later of the two 2020 documents, so its 89% leads the page; counsel within that range.
-- **[[poem|POEM]] after failed PD or LHM: 94%–95.7%** — uncontrolled single-arm figures (a 51-patient prospective multicentre registry and a 46-patient case series; both Eckardt score ≤3). ACG's graded statement covers **safety only**: *"POEM is a safe option in patients with achalasia who have previously undergone PD or LHM"* (*Strong; Low*).
+- **[[poem|POEM]] after failed LHM: 94%–95.7%** — uncontrolled single-arm figures (a 51-patient prospective multicentre registry and a 46-patient case series; both Eckardt score ≤3). ACG's graded statement covers **safety only**: *"POEM is a safe option in patients with achalasia who have previously undergone PD or LHM"* (*Strong; Low*).
 - ⚠ **PD vs POEM head to head, after failed LHM: PD 27% vs POEM 62%** — the **only RCT** in this setting, reported by the newer [[aga-2024-poem-advances|American Gastroenterological Association (AGA) 2024]] Clinical Practice Update (CPU) (Best Practice Advice [BPA] 12); no difference in esophagitis, reflux symptoms, PPI use, or serious adverse events. **This is the number to counsel from when choosing between PD and POEM for a failed myotomy** — the 89% and 94%–95.7% above are single-arm rates from different cohorts and cannot be compared with each other. The decision stays shared, weighing post-procedural reflux, need for repeat intervention, local expertise, and preference.
 - After a failed initial myotomy (POEM or LHM), ASGE 2020 suggests **either PD or a redo myotomy** by the same or the alternative technique.
 - PD can also be used after failed POEM — retrospective observational data only; ACG expects it to remain effective by analogy to the post-LHM experience.
