@@ -110,7 +110,7 @@ The hamartomatous syndromes (PJS, JPS, Cowden) each receive dedicated guidance o
 - Breast risk 25–85%; thyroid 3–38%; endometrial 5–28%; CRC 9–16%; renal cell 15–34%
 - Colonoscopy from age 15 q2y; EGD from age 15 q2–3y
 - Thyroid ultrasound annually from adolescence; monthly breast self-exam from 25, annual mammography + breast MRI from 30–35; annual endometrial sampling or vaginal ultrasound from age 30–35; annual urinalysis with cytology and possibly renal ultrasound from age 18; annual skin exam
-- Diffuse esophageal glycogenic acanthosis is pathognomonic when combined with colonic polyposis
+- It has been suggested that diffuse esophageal glycogenic acanthosis combined with colonic polyposis should be considered pathognomonic
 
 **Serrated Polyposis Syndrome (SPS)**
 

@@ -6,6 +6,7 @@ created: 2026-05-07
 updated: 2026-11-16
 sources: [acg-2024-focal-liver-lesions]
 quality_reviewed: 2026-11-16
+verified: 2026-12-12
 ---
 
 # Hepatocellular Adenoma
@@ -110,7 +111,7 @@ Three main molecular subtypes (inflammatory, hepatocyte nuclear factor-1α [HNF-
 - **[[focal-nodular-hyperplasia|Focal nodular hyperplasia]] (FNH)** — central scar with delayed enhancement; **takes up gadoxetate** on the hepatobiliary phase (HCA usually does not); extremely slim chance of malignancy; no follow-up once confirmed
 - **[[hepatic-hemangioma|Hepatic hemangioma]]** — T2 hyperintense; peripheral nodular enhancement with centripetal fill-in
 - **[[hepatocellular-carcinoma|Hepatocellular carcinoma]]** — arterial phase hyperenhancement (APHE), washout, and capsule; [[li-rads|Liver Imaging Reporting and Data System (LI-RADS)]] applies in at-risk livers. Imaging cannot reliably separate well-differentiated HCC from β-catenin mutated HCA; absent chronic liver disease risk factors, adenoma is the more likely diagnosis
-- **Metastasis** — known primary malignancy; often multiple lesions
+- **Metastasis** — a new incidental lesion in a patient with a known primary extrahepatic malignancy most likely represents metastasis
 - **Malignant transformation of a known HCA** — a **change in imaging characteristics** or **rapid growth**; biopsy or resection often required
 
 ---
@@ -148,7 +149,6 @@ Atoll sign = T2-hyperintense rim with central isointensity.
 
 - **Do biopsy (KC 8):** uncharacteristic imaging appearance, or a change in imaging features concerning for malignant transformation (rapid increase in size, new intralesional lipid, new washout on portal-venous or delayed phase)
 - **Do not biopsy routinely:** for subtyping alone in women with lesions <5 cm, until prospective data support it; and not before planned resection in men — but **do** biopsy a man who is not a surgical candidate and will need ablation or embolization
-- [[liver-biopsy|Percutaneous biopsy]] carries bleeding risk given the lesion's vascularity
 - **Immunostains:** liver FABP (lost in HNF-1α), CRP/amyloid A (inflammatory), β-catenin/glutamine synthase (β-catenin activated)
 - Pathology of an adenoma often returns **well-differentiated HCC**; a glypican-3 / heat shock protein 70 / glutamine synthase panel helps separate the two. Inconclusive biopsy → multidisciplinary discussion to choose resection vs close imaging surveillance
 - **Next-generation sequencing** can enhance histopathological diagnosis and subtyping when tissue is adequate and subtype would influence management
@@ -156,7 +156,7 @@ Atoll sign = T2-hyperintense rim with central isointensity.
 ### Serum Biomarkers
 
 - **No serum biomarker is diagnostic of HCA.**
-- **Alpha-fetoprotein (AFP)** — order **only when there is concern for malignant transformation**; it has **low sensitivity** for detecting HCC in this setting and AFP levels are **not reliable** for identifying transformation. Next-generation sequencing can help.
+- **Alpha-fetoprotein (AFP)** — recommended **when there is concern for malignant transformation**; it has **low sensitivity** for detecting HCC in this setting and AFP levels are **not reliable** for identifying transformation. Next-generation sequencing can help.
 - Alkaline phosphatase may rise with larger or multiple adenomas, and CRP/fibrinogen in the inflammatory subtype, but **evidence is insufficient to check CRP or fibrinogen routinely**.
 
 ---
@@ -167,7 +167,8 @@ Atoll sign = T2-hyperintense rim with central isointensity.
 
 First step in every patient:
 
-- **Rec 2 (Strong / Low):** discontinue OCPs or **hormone-impregnated intrauterine devices (IUDs)**; also stop anabolic-androgenic steroids
+- **Rec 2 (Strong / Low):** discontinue OCPs or **hormone-impregnated intrauterine devices (IUDs)**
+- Also stop anabolic or other exogenous steroids (narrative text, not part of Rec 2)
 - **Rec 3 (Conditional / Very low):** encourage weight loss in overweight or obese patients — no specific weight-loss target for adenoma regression has been established
 - **Rec 5 (Conditional / Very low):** in women with HCA <5 cm, discontinue exogenous hormones and advise weight loss if applicable
 - Stabilization or regression follows elimination of hormonal stimuli and aggressive management of metabolic risk factors

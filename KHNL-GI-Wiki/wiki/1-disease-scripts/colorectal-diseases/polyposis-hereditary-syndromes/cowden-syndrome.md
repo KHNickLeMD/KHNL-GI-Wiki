@@ -6,6 +6,7 @@ created: 2026-05-19
 updated: 2026-11-16
 sources: [acg-2015-hereditary-gi-cancer, aga-2022-hamartomatous-polyposis, aga-2020-young-adult-onset-crc]
 quality_reviewed: 2026-11-16
+verified: 2026-12-12
 ---
 
 ## Contents
@@ -32,14 +33,14 @@ quality_reviewed: 2026-11-16
 - Cowden syndrome (CS) is one phenotype of the **PTEN hamartoma tumor syndrome (PHTS)**, caused by inactivating germline pathogenic variants in the **PTEN** tumor suppressor gene
 - PHTS also covers **Bannayan-Riley-Ruvalcaba syndrome (BRRS)** and some cases of Proteus syndrome; patients with CS are additionally at risk for dysplastic cerebellar gangliocytoma (**Lhermitte-Duclos disease**) [[aga-2022-hamartomatous-polyposis]]
 - Gain-of-function germline variants in **WWP1** inhibit PTEN activity and cause a CS-like syndrome (oligopolyposis, cancer-prone phenotype) [[aga-2022-hamartomatous-polyposis]]
-- **Genetic diagnosis = a germline pathogenic PTEN variant.** Neither ingested guideline reproduces the clinical diagnostic criteria for CS: [[aga-2022-hamartomatous-polyposis|US Multi-Society Task Force on Colorectal Cancer (USMSTF) 2022]] states they are "complex, and can be found at the National Comprehensive Cancer Network website," and [[acg-2015-hereditary-gi-cancer|American College of Gastroenterology (ACG) 2015]] prints only testing indications. The list below is a **referral threshold for PTEN testing, not a diagnosis**
+- **Genetic diagnosis = a germline pathogenic PTEN variant.** [[aga-2022-hamartomatous-polyposis|US Multi-Society Task Force on Colorectal Cancer (USMSTF) 2022]] states the clinical diagnostic criteria for CS are "complex, and can be found at the National Comprehensive Cancer Network website." [[acg-2015-hereditary-gi-cancer|American College of Gastroenterology (ACG) 2015]] introduces its major/minor lists (Table 11) as clinical diagnostic criteria but frames the combinations (footnote b) as criteria for testing. The list below is used as a **referral threshold for PTEN testing**
 
 **Triggers for genetic evaluation** [[aga-2022-hamartomatous-polyposis]]:
 
 | Trigger | Statement | Strength |
 |---|---|---|
 | **Multiple gastrointestinal (GI) hamartomas or ganglioneuromas** → evaluate for Cowden's syndrome and related conditions | R12 | Strong recommendation, low quality of evidence |
-| Any hamartomatous polyposis syndrome: **≥2 lifetime hamartomatous polyps**, a family history of hamartomatous polyps, or a hamartomatous-syndrome–associated cancer in a **first- or second-degree relative** → test with a **multigene panel** | R1 | Strong recommendation, low quality of evidence |
+| Any hamartomatous polyposis syndrome: **≥2 lifetime hamartomatous polyps**, a family history of hamartomatous polyps, or a hamartomatous-syndrome–associated cancer in a **first- or second-degree relative** → genetic testing (if indicated) with a **multigene panel** | R1 | Strong recommendation, low quality of evidence |
 | Organs to survey — **breast, thyroid, kidney, uterus, colon, skin**, via a **multidisciplinary** approach | R13 | Strong recommendation, low quality of evidence |
 
 *R-numbers are the wiki's reading-order labels; USMSTF 2022 does not number its 14 recommendations.*
@@ -75,7 +76,7 @@ quality_reviewed: 2026-11-16
 - USMSTF 2022 prints **35 y** as the mean age of colorectal cancer in its risk table and **44 y (range 35–49)** in its text
 - ACG 2015 qualifies three of the ages: thyroid 31–38 is a **median**, endometrium 25 and kidney 40 are **onset of risk**, melanoma 3 is the **youngest age of onset**
 - Median age at first cancer **36 y**; cumulative risk of **any** cancer by age 70 is **85%** (French series, 154 carriers) to **89%** (Mayo series, 211 patients, in which lifetime colorectal cancer (CRC) risk was **16%**)
-- Cumulative risk of **colonic polyps 70% by age 60**; benign GI polyps found in **31%** of one cohort at mean age 38
+- Cumulative risk of **polyps 70% by age 60**; benign GI polyps found in **31%** of one cohort at mean age 38
 - In a "relaxed" International Cowden Consortium series, **13% of PTEN carriers who underwent colonoscopy developed CRC — all before age 50** (youngest 35), SIR **224.1** (95% confidence interval 109.3–411.3). An earlier 9-country report put cumulative CRC risk at **18% by age 60**, occurring between ages 53 and 62
 
 ---
@@ -103,8 +104,8 @@ quality_reviewed: 2026-11-16
 - Multiple hamartomatous polyps also occur in the stomach, duodenum, and small bowel
 - **Diffuse esophageal glycogenic acanthosis** — frequent; one or a few lesions are nonspecific, but **diffuse lesions (sometimes hundreds) are seen in ≥80% of PHTS patients**. It is **benign**: no reported increased [[esophageal-cancer|esophageal cancer]] risk
 
-> [!pearl] Glycogenic acanthosis plus polyposis is pathognomonic
-> Diffuse esophageal glycogenic acanthosis **combined with colonic polyposis** should be considered pathognomonic for Cowden syndrome ([[acg-2015-hereditary-gi-cancer]]) — look for it on the [[upper-endoscopy|upper endoscopy]] done at diagnosis.
+> [!pearl] Glycogenic acanthosis plus polyposis suggests Cowden
+> It has been suggested that diffuse esophageal glycogenic acanthosis **combined with colonic polyposis** should be considered pathognomonic for Cowden syndrome ([[acg-2015-hereditary-gi-cancer]]) — look for it on the [[upper-endoscopy|upper endoscopy]] done at diagnosis.
 
 ### Assessment at Diagnosis
 
@@ -134,7 +135,7 @@ Ages in years; `—` = the source gives no value.
 | Examination | [[acg-2015-hereditary-gi-cancer\|ACG 2015]] | NCCN 2020 † | [[aga-2022-hamartomatous-polyposis\|USMSTF 2022]] — *use this* |
 |---|---|---|---|
 | Colonoscopy | **15**, q2 y | **35**, q5 y | **35**, q≤5 y — *graded (weak, low)* |
-| [[upper-endoscopy\|Upper endoscopy]] | **15**, q2–3 y; repeat sooner if duodenal polyposis | — | At diagnosis; **no surveillance interval given** |
+| [[upper-endoscopy\|Upper endoscopy]] | **15**, q2–3 y; if duodenal polyposis, interval depends on polyp number | — | At diagnosis; **no surveillance interval given** |
 | Thyroid exam + ultrasound | **Adolescence**, annual | **7**, annual | **Annual from the time of PHTS diagnosis, including in childhood** ‡ |
 | Breast | Self-examination **monthly from 25**; mammography + MRI **30–35**, annual | **30–35**, annual | Clinical breast examination **q6–12 mo from 25**; mammography + MRI annual from **30–35** (or **5–10 y before the earliest known family breast cancer**) ‡ |
 | Endometrium | Endometrial sampling **or** vaginal ultrasound, **30–35**, annual | (no start age given), q1–2 y | From **30–35**: symptom education (abnormal uterine or postmenopausal bleeding) + **endometrial biopsy q1–2 y can be considered** ‡ |

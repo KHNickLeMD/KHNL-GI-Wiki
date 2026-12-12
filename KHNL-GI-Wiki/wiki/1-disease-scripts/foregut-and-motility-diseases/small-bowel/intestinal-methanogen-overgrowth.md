@@ -6,6 +6,7 @@ created: 2026-05-19
 updated: 2026-11-15
 sources: [acg-2020-sibo, aga-2020-sibo]
 quality_reviewed: 2026-11-15
+verified: 2026-12-12
 ---
 
 Excess methane-producing organisms in the intestinal tract, distinguished from classical hydrogen-predominant [[small-intestinal-bacterial-overgrowth|small intestinal bacterial overgrowth (SIBO)]]. Intestinal methanogen overgrowth (IMO) is the term proposed by the American College of Gastroenterology ([[acg-2020-sibo|ACG]]) because the responsible organisms are **archaea, not bacteria** — the "B" in SIBO is technically incorrect — and because methane may arise **throughout** the intestinal tract rather than only the small bowel.
@@ -73,7 +74,7 @@ Rationale for treating at all: **targeting methanogens may reduce methane produc
 
 ### Antibiotic Regimens
 
-Two studies, both in patients whose IMO was defined by **lactulose** breath test. Larger of the two was a **retrospective chart review of 74 patients**; all arms treated **10 days**; endpoint = methane reduced to undetectable (**<3 ppm**) on repeat breath testing:
+Two studies, both in patients whose IMO was defined by **lactulose** breath test. Regimen comparison from a **retrospective chart review of 74 patients**; all arms treated **10 days**; endpoint = methane reduced to undetectable (**<3 ppm**) on repeat breath testing:
 
 | Regimen | Dose | Duration | Methane normalized (<3 ppm) |
 |---|---|---|---|
@@ -90,8 +91,8 @@ Two studies, both in patients whose IMO was defined by **lactulose** breath test
 
 ### Response and Monitoring
 
-- **Routine retesting is not required when symptoms respond:** *"It is not necessary to repeat diagnostic tests for SIBO after antibiotic therapy should gastrointestinal symptoms respond"* ([[aga-2020-sibo]], the later 2020 publication).
-- Where retesting is done, [[acg-2020-sibo]] holds that it **may** correlate with symptom improvement and **may be confirmed by normalization** of methane levels (Key Concept 15), and treats a post-treatment methane of **no greater than 10 ppm** as successful eradication.
+- No US guideline addresses retesting in IMO specifically. For SIBO, AGA advises against routine retesting when symptoms respond: *"It is not necessary to repeat diagnostic tests for SIBO after antibiotic therapy should gastrointestinal symptoms respond"* ([[aga-2020-sibo]]).
+- [[acg-2020-sibo]] holds that IMO treatment response **may** correlate with symptom improvement and **may be confirmed by normalization** of methane levels (Key Concept 15). Its trial-design guidance (outcome measures, not a clinical pathway) treats a post-intervention methane of **no greater than 10 ppm** as successful eradication.
 - The guideline's proposed criteria for an IMO treatment trial set the response bar explicitly (Table 6 — trial-design guidance, not a clinical pathway):
 
 | Element | ACG proposed criterion |

@@ -6,6 +6,7 @@ created: 2026-05-19
 updated: 2026-11-15
 sources: [acg-2016-acute-diarrhea, idsa-2017-infectious-diarrhea]
 quality_reviewed: 2026-11-15
+verified: 2026-12-12
 ---
 
 *Campylobacter* is an invasive enteric pathogen causing abdominal pain and often grossly bloody diarrhea, and one of the enteropathogens for which antimicrobial agents may confer clinical benefit — so it is specifically looked for in fever or bloody diarrhea ([[idsa-2017-infectious-diarrhea]], Rec 3). It is also a major traveler's diarrhea (TD) pathogen: its high prevalence in Thailand is why azithromycin outperformed ciprofloxacin for TD there, and **fluoroquinolone (FQ) resistance drives nearly every treatment decision**. [[acg-2016-acute-diarrhea]]
@@ -58,7 +59,7 @@ quality_reviewed: 2026-11-15
 ## Diagnostics
 
 - **Stool:** routine enteric pathogen culture **or** NAAT (IDSA Table 5). Culture is what supports subtyping, susceptibility testing and proof-of-clearance testing; multiplex panels detect nucleic acid, **not necessarily viable organisms** *(Rec 14, strong/low)*.
-- **FQ susceptibility is the one result that changes the prescription** — azithromycin is first-line for *Campylobacter* in travelers **unless FQ susceptibility is confirmed**. IDSA advises susceptibility testing when selecting an agent; ACG 2016 does not recommend routine antibiotic sensitivity testing for managing the individual patient *(ACG Rec 4, strong/very low)* — the newer, pathogen-specific guidance governs here.
+- **FQ susceptibility is the one result that changes the prescription** — azithromycin is first-line for *Campylobacter* in travelers **unless FQ susceptibility is confirmed** (FQ resistance remains low in US and Canadian patients without international travel). IDSA says susceptibility testing should be considered when selecting an agent; ACG 2016 does not recommend routine antibiotic sensitivity testing for managing the individual patient *(ACG Rec 4, strong/very low)* — the newer, pathogen-specific guidance governs here.
 - **Blood cultures** per the general indications (sepsis signs, systemic manifestations, immunocompromise) — see [[acute-diarrhea]].
 
 ---
@@ -69,7 +70,7 @@ quality_reviewed: 2026-11-15
 
 | Situation | Treat? |
 |---|---|
-| Immunocompetent, uncomplicated | **No** — self-limited; the risks of treatment outweigh the modest benefit |
+| Immunocompetent, uncomplicated | Not routinely — IDSA calls treatment reasonable only for particularly prolonged or severe disease |
 | Particularly **prolonged or severe** disease | **Yes** — reasonable |
 | **Immunocompromised**, even with otherwise uncomplicated gastroenteritis | **Yes** — reasonable, despite the lack of evidence; fatal infection is rare but more common in severe immunocompromise |
 | Empiric, before the organism is known | Only per the [[acute-diarrhea]] empiric carve-outs ([[fever-returning-traveler\|recent international travel]] with temperature ≥38.5 °C and/or sepsis signs; presumptive bacillary dysentery; infants <3 months; immunocompromised with severe bloody diarrhea) |
@@ -87,7 +88,7 @@ Unlike [[salmonella-infection|nontyphoidal *Salmonella*]], there is **no evidenc
 | Line | Agent | Notes |
 |---|---|---|
 | **First choice** | **Azithromycin** — **1,000 mg by mouth (PO) single dose** OR **500 mg PO once daily** (ACG Table 4 regimens — see [[acute-diarrhea]]) | IDSA Table 6 first choice. Active against FQ-resistant strains; ACG's empiric first line in Southeast Asia and India to cover FQ-resistant *Campylobacter* |
-| **Alternative** | **Ciprofloxacin** (or another fluoroquinolone) | IDSA Table 6 alternative — only where FQ susceptibility is confirmed; FQ dosing in the ACG Table 4 regimens |
+| **Alternative** | **Ciprofloxacin** | IDSA Table 6 alternative — in travelers only where FQ susceptibility is confirmed; FQ dosing in the ACG Table 4 regimens |
 | Not advised | trimethoprim-sulfamethoxazole (TMP-SMX), tetracyclines | May work in individual isolates, but resistance rates are considerably higher and there is **no advantage over azithromycin** [[idsa-2017-infectious-diarrhea]] |
 | Never | [[rifaximin\|Rifaximin]] | Non-absorbable — **do not use** when *Campylobacter* or another invasive cause is suspected [[acg-2016-acute-diarrhea]] |
 
@@ -112,7 +113,7 @@ Unlike [[salmonella-infection|nontyphoidal *Salmonella*]], there is **no evidenc
 - Rehydration per [[acute-diarrhea]]. Antimotility, antinausea and antiemetic agents may be considered **once the patient is adequately hydrated**, and never substitute for fluid and electrolyte therapy *(Rec 46, weak/low)*.
 
 > [!pitfall] No loperamide in febrile or bloody diarrhea
-> [[loperamide|Loperamide]] and other antimotility drugs are to be **avoided at any age with fever or inflammatory diarrhea**, or where [[toxic-megacolon|toxic megacolon]] may result *(Rec 47, strong/low)*, and are **not given under 18 years** *(strong/moderate)* — which covers the usual *Campylobacter* presentation. ACG instead recommends adjunctive loperamide **with** antibiotics for TD *(ACG Rec 8, strong/moderate)*; the newer IDSA guidance governs, so restrict loperamide to the **non-febrile, non-dysenteric watery** case on antibiotic cover.
+> [[loperamide|Loperamide]] and other antimotility drugs are to be **avoided at any age with fever or inflammatory diarrhea**, or where [[toxic-megacolon|toxic megacolon]] may result *(Rec 47, strong/low)*, and are **not given under 18 years** *(strong/moderate)* — which covers the usual *Campylobacter* presentation. IDSA allows loperamide in immunocompetent adults with **acute watery diarrhea** *(Rec 47, weak/moderate)*; ACG recommends it as an adjunct **with** antibiotics for TD *(ACG Rec 8, strong/moderate)*.
 
 ### Public health and follow-up testing
 

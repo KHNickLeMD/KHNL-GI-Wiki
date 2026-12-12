@@ -6,9 +6,10 @@ created: 2026-07-28
 updated: 2026-11-16
 sources: [aga-2024-esophageal-immunity-infection]
 quality_reviewed: 2026-11-16
+verified: 2026-12-12
 ---
 
-Framework for the **esophageal manifestations of systemic autoimmune, eosinophilic, and dermatologic disease**, and for **secondary (mimic) achalasia**. Underrecognized causes of dysphagia, odynophagia, chest pain, and [[gerd|heartburn]]. Endoscopy is frequently unrevealing — rings, texture changes, or nonspecific mucosal appearances — so diagnosis rests on a high index of suspicion, directed history, and targeted testing.
+Framework for the **esophageal manifestations of systemic autoimmune, eosinophilic, and dermatologic disease**, and for **secondary (mimic) achalasia**. Underrecognized causes of dysphagia, odynophagia, chest pain, and [[gerd|heartburn]]. Immune-mediated disorders may present endoscopically with rings, texture changes, or nonspecific mucosal appearances — so diagnosis rests on a high index of suspicion, directed history, and targeted testing.
 
 *For the localized entities, see [[eosinophilic-esophagitis|eosinophilic esophagitis (EoE)]], [[lymphocytic-esophagitis|lymphocytic esophagitis]], and [[infectious-esophagitis|infectious esophagitis]]. Symptom workup: [[dysphagia]].*
 
@@ -92,7 +93,7 @@ Framework for the **esophageal manifestations of systemic autoimmune, eosinophil
 
 - **Who:** **most common bullous disorder**; affects males and females **equally**, often **ages 40–60**.
 - **Isolated esophageal PV** is described only in a few case reports.
-- **Endoscopy:** in a prospective study of 28 patients with oral PV, **18 had dysphagia** with objective esophageal involvement — **erythema, red longitudinal lines, erosions, blisters, and/or ulcers**, all at similar rates (ulcers in only one patient). Findings are otherwise nonspecific; **red longitudinal lines** were the most common. During biopsy, pemphigus may show **sloughing with dislodgement of epithelium**, analogous to the cutaneous Nikolsky's sign.
+- **Endoscopy:** in a prospective study of 28 patients with oral PV, **18 had dysphagia** with objective esophageal involvement — **erythema, red longitudinal lines, erosions, blisters, and/or ulcers**, all at similar rates (ulcers in only one patient). In a second study (26 patients with PV and esophageal symptoms, 12 DIF-positive), findings were nonspecific but commonly involved **red longitudinal lines**. During biopsy, pemphigus may show **sloughing with dislodgement of epithelium**, analogous to the cutaneous Nikolsky's sign.
 - **DIF:** **positive for immunoglobulin G (IgG) and C3 deposition is diagnostic of PV.**
 
 > [!pitfall] A negative DIF does not exclude pemphigus

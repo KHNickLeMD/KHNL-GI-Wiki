@@ -6,6 +6,7 @@ created: 2026-05-19
 updated: 2026-11-17
 sources: [acg-2016-acute-diarrhea, idsa-2017-infectious-diarrhea]
 quality_reviewed: 2026-11-17
+verified: 2026-12-12
 ---
 
 Rotavirus — with [[norovirus]] and adenovirus — is one of the viral agents behind **most community-acquired [[acute-diarrhea|acute diarrhea]]**, which antibiotics do not shorten. [[acg-2016-acute-diarrhea]] Before US vaccine programs began in 2006 it was the leading cause of acute gastroenteritis producing medical visits and hospitalization in children **<5 years**; a routine infant vaccine is now recommended for all. [[idsa-2017-infectious-diarrhea]]
@@ -30,24 +31,24 @@ Rotavirus — with [[norovirus]] and adenovirus — is one of the viral agents b
 ### Establishing the Diagnosis
 
 - **Non-inflammatory, watery diarrhea.** Without high fever, significant abdominal pain, or duration >3 days — the features that suggest an inflammatory bacterial infection — viral infection becomes significantly more likely, and antimicrobial treatment is ineffective and potentially harmful. [[idsa-2017-infectious-diarrhea]]
-- No clinical feature identifies rotavirus; confirmation is a stool test, and **most cases need no etiologic testing**. Stool studies are reserved for dysentery, moderate-to-severe disease, or symptoms lasting >7 days *(strong, very low)* (Rec 2), and for the patient at high risk of spreading disease to others or a known/suspected outbreak *(strong, low)* (Rec 1). [[acg-2016-acute-diarrhea]]
+- No clinical feature identifies rotavirus; confirmation is a stool test, and **most cases need no etiologic testing**. Stool studies may be used for dysentery, moderate-to-severe disease, or symptoms lasting >7 days *(strong, very low)* (Rec 2), and for the patient at high risk of spreading disease to others or a known/suspected outbreak *(strong, low)* (Rec 1). [[acg-2016-acute-diarrhea]]
 - **Possible outbreak** (several people who shared a common meal, a sudden rise in cases) → consider a broader bacterial, viral, and parasitic set regardless of fever or bloody/mucoid stools, choosing agents by host and epidemiologic risk and coordinating with public health *(strong, moderate)*. [[idsa-2017-infectious-diarrhea]] (Rec 11)
 - **Immunocompromised host** → broad differential evaluated by culture, viral studies, and parasite examination *(strong, moderate)*. [[idsa-2017-infectious-diarrhea]] (Rec 12)
 
-**Exposures and host factors that raise the pretest probability** [[idsa-2017-infectious-diarrhea]] (Table 2)
+**Exposures and host factors that raise the pretest probability** [[idsa-2017-infectious-diarrhea]] (Table 2, except the inoculum row)
 
 | Factor | Detail |
 |---|---|
 | Age | **6–18 months** |
 | Setting exposure | Child care center attendance or employment; healthcare, long-term care, or prison exposure or employment |
-| Inoculum | Low-inoculum pathogen (like [[norovirus]], *Giardia*, [[shigellosis\|*Shigella*]], [[shiga-toxin-producing-e-coli\|Shiga toxin–producing *E. coli* (STEC)]]) → efficient person-to-person spread |
+| Inoculum | Rotavirus is spread by a low inoculum (like [[norovirus]], *Giardia*, [[shigellosis\|*Shigella*]], [[shiga-toxin-producing-e-coli\|Shiga toxin–producing *E. coli* (STEC)]]) → secondary transmission (IDSA introduction) |
 
 > [!pearl] Persistent rotavirus diarrhea — look for primary immunodeficiency
 > Persistent rotavirus diarrhea, both non-vaccine strain and vaccine strain, has been reported in young children with primary immunodeficiency ([[idsa-2017-infectious-diarrhea]]).
 
 ### Severity Assessment
 
-- **Evaluate every patient with acute diarrhea for dehydration** — it raises the risk of life-threatening illness and death, especially in the young and in older adults *(strong, high)*. [[idsa-2017-infectious-diarrhea]] (Rec 5) Severity is driven by volume depletion, not by the organism.
+- **Evaluate every patient with acute diarrhea for dehydration** — it raises the risk of life-threatening illness and death, especially in the young and in older adults *(strong, high)*. [[idsa-2017-infectious-diarrhea]] (Rec 5) Volume depletion is a frequently identified risk factor for diarrhea-related deaths.
 - A variety of scales grade dehydration severity in young children, but **no single standard, validated method exists**; signs of dehydration may be **masked when a child is hypernatremic**. [[idsa-2017-infectious-diarrhea]]
 - The grade sets the rehydration route — see [[#Supportive Care]].
 
@@ -69,7 +70,7 @@ Rotavirus — with [[norovirus]] and adenovirus — is one of the viral agents b
 
 | Test | Role |
 |---|---|
-| Stool nucleic acid amplification test (NAAT) — multiplex gastrointestinal (GI) panel | Detects rotavirus (Table 5); culture-independent methods are recommended at least as an adjunct to traditional methods (culture, microscopy, antigen testing), which miss most etiologies *(strong, low)* [[acg-2016-acute-diarrhea]] (Rec 3) |
+| Stool nucleic acid amplification test (NAAT) — multiplex gastrointestinal (GI) panel | Detects rotavirus ([[idsa-2017-infectious-diarrhea]] Table 5); culture-independent methods are recommended at least as an adjunct to traditional methods (culture, microscopy, antigen testing), which miss most etiologies *(strong, low)* [[acg-2016-acute-diarrhea]] (Rec 3) |
 | **Stool enzyme immunoassay (EIA; antigen)** | The traditional rotavirus-specific assay; also detects enteric adenovirus (Table 5) [[idsa-2017-infectious-diarrhea]] |
 | Specimen | **Fresh stool** is preferred for viral agents *(weak, low)*; a rectal swab substitutes only for **bacterial** targets when a timely diarrheal stool cannot be collected [[idsa-2017-infectious-diarrhea]] (Rec 19) |
 | Serology | **Do not use** to establish etiology *(strong, low)* — exception: may be considered in post-diarrheal hemolytic uremic syndrome (HUS) when stool culture yielded no Shiga toxin–producing organism *(weak, low)* [[idsa-2017-infectious-diarrhea]] (Rec 21) |
