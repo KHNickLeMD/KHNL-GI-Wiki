@@ -6,6 +6,17 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-12] lint | Quality review sweep ($10 cap, manual)
+
+**Skipped:** top 10 review-queue rows (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, gastric-adenocarcinoma, cholangiocarcinoma, esophageal-cancer) all cite an NCCN source page, which cannot be verified (EULA); still waiting on Nick's NCCN decision. pancreatic-fluid-collection-drainage (first non-NCCN row) would need ACG 2024 AP (5,200-word source page) + SAGES 2026 verified first, which won't fit $10, so this pass took the first non-NCCN row that can finish: [[flip-panometry]].
+
+**Quality review / verification:**
+- [[dallas-2025-flip-panometry]] (source page) verified. Fresh verifier read all 19 rendered pages: all 40 statements present, every median/agreement value matches, ~112 claims / 110 supported. Fixed: *Relevance* line had diminished/absent CR "prompting HRM" (Dallas sends spastic/disordered CR and possible spasm/spastic obstruction to HRM; NEO + diminished/absent = hypocontractility). *Scope* line said "not validated" and "no FLIP norms after ARS" (not in the source; Padova cross-reference dropped). Added the main-text vs Supplementary Table 2 discrepancy for the normal-FLIP group (no EGJ outflow disorder vs 1%). `verified: 2026-12-12`.
+- [[flip-panometry]] (review+verify). Review: `## Standard Protocol` → `## Technique` (procedure-page rule; no inbound anchor links; 5 card `{at:}` anchors retargeted); Normal-FLIP cohort bullets condensed, no number changed; ASGE 2026 Statement 16 paragraph split into For/Against bullets; Dallas Supplementary Table 2 caveat added. Gate: 0 OTHER; the 3 ABSENT lines are "5 s"/"6 cm" unit misparses, and the NOMATCH (AGA ≤40/>40 mmHg) is supported per the verifier. Verifier: ~185 claims, 176 supported. **Management fix:** the "FLIP vs. HRM" table's HRM column was unsourced and called EGJOO "defined by IRP + IBP criteria", while AGA 2025 says EGJOO on HRM is inconclusive under CCv4.0 and needs FLIP or TBE. Table replaced by 4 sourced bullets (no gold standard; EGJOO on HRM inconclusive; achalasia possible despite normal IRP; spastic FLIP may support HRM). Minor: unsourced IEM/DES/hypercontractile examples removed from the correlates table (links and abbreviation expansions moved to the cohort line); "e.g." restored on the CARS ≥4 column header (AGA Figure 2). Re-check of every changed line: 22/22 supported. `quality_reviewed` + `verified: 2026-12-12`. Still 3,800 words: most of it is decision content pinned by cards → slim-pass candidate.
+- Copies: grep of `wiki/` and the deck found no other copy of the removed claims. No carded fact changed (card file: anchors only, `page_updated:` left).
+
+---
+
 ## [2026-12-12] lint | Lint pass ($10 cap, manual)
 
 **Ingest:** nothing qualified. 0 source pages at `ingest: partial`; git status clean (no untracked `raw/` files from the inbox sync). Audit of `raw/` against every source page's `raw:` field → only the known unmatched set (AGA/ASGE USMSTF twins ×7, NCCN ×3 — EULA skip, IANS 2024 — no text layer, 60 gated lectures). Backlog mode stays off.

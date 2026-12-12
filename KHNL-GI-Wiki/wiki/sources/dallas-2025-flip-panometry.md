@@ -3,9 +3,10 @@ title: "A Standardized Approach to Performing and Interpreting FLIP Panometry fo
 category: source
 tags: [FLIP, panometry, esophageal-motility, EGJ, achalasia, EGJOO, functional-lumen-imaging, foregut]
 created: 2026-05-15
-updated: 2026-10-04
+updated: 2026-12-12
 sources: []
 raw: "GI Guidelines/Other/Dallas Consensus 2025 EndoFLIP.pdf"
+verified: 2026-12-12
 ---
 
 ## Bibliographic Info
@@ -172,7 +173,8 @@ raw: "GI Guidelines/Other/Dallas Consensus 2025 EndoFLIP.pdf"
 
 - [[flip-panometry]] — home of the protocol, EGJ opening thresholds, CR categories, and the v2.0 classification (Figures 2, 5, 6 embedded there).
 - [[achalasia]], [[esophagogastric-junction-outflow-obstruction]] — nonspastic obstruction supports an EGJ outflow disorder; NEO argues against achalasia.
-- [[distal-esophageal-spasm]], [[hypercontractile-esophagus]], [[ineffective-esophageal-motility]] — spastic, disordered, or diminished/absent CR prompts HRM.
+- [[distal-esophageal-spasm]], [[hypercontractile-esophagus]] — possible spasm, spastic obstruction, or possible obstruction with spastic/disordered CR → pursue HRM.
+- [[ineffective-esophageal-motility]] — NEO with diminished/absent CR = hypocontractility (lower probability of clinically relevant hypocontractility with diminished than absent CR).
 - [[chicago-classification-v4]], [[high-resolution-manometry]] — FLIP as complementary test; inconclusive or spastic FLIP → HRM and/or TBE.
 
 ## Contradictions / Open Questions
@@ -180,7 +182,8 @@ raw: "GI Guidelines/Other/Dallas Consensus 2025 EndoFLIP.pdf"
 - **Catheter positioning:** Dallas — 2 sensors (2 cm) below the crural diaphragm; [[aga-2025-flip-esophageal|AGA 2025 clinical practice update]] — 1–3 impedance sensor pairs distal to the EGJ. Compatible in practice; Dallas is the more specific protocol.
 - **Diminished vs disordered cut:** statements use <40 vs ≥40 mmHg; Figure 5 asks whether pressure is ">40 mmHg" — a value of exactly 40 falls differently [[aga-2025-flip-esophageal|AGA 2025]] also differs: diminished ≤40 vs disordered >40 mmHg in its text (Table 1: <40 vs >40 mmHg pressure increase).
 - **Distinct antegrade contraction:** Table 1 prints the pressure increase as "≥10 mm"; Figure 3 reads "10 mmHg or greater".
-- **Scope:** classification not validated after foregut surgery or with mechanical obstruction; no FLIP norms after antireflux surgery ([[padova-2025-hrm-antireflux]] agrees).
+- **Scope:** classification is for patients without previous foregut surgery and without mechanical obstruction or abnormal anatomy — these cause secondary motility findings.
+- **Normal FLIP group (n = 86):** main text reports no achalasia or EGJOO on HRM; Supplementary Table 2 reports 92% normal HRM and **1%** with findings consistent with an EGJ outflow disorder.
 - **Inconclusive categories** (inconclusive EGJ opening, RRCs, vigorous antegrade contractions) are named by the authors as targets for future work.
 - **Evidence base:** only 2 statements underwent formal literature review; data largely retrospective, single-center (Chicago) cohorts.
 

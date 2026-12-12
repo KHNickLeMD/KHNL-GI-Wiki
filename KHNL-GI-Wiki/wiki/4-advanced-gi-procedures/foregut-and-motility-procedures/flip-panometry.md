@@ -3,13 +3,15 @@ title: "FLIP Panometry"
 category: advanced-procedure
 tags: [FLIP, panometry, esophageal-motility, EGJ, functional-lumen-imaging, achalasia, EGJOO, foregut]
 created: 2026-05-15
-updated: 2026-12-11
+updated: 2026-12-12
+quality_reviewed: 2026-12-12
+verified: 2026-12-12
 sources: [dallas-2025-flip-panometry, aga-2025-flip-esophageal, asge-2026-eoe-endoscopic-management-part-2]
 ---
 
 ## Contents
 - [[#Overview]]
-- [[#Standard Protocol]]
+- [[#Technique]]
 - [[#EGJ Opening Classification]]
 - [[#Contractile Response (CR) Classification]]
 - [[#FLIP Panometry Motility Classification v2.0]]
@@ -33,7 +35,7 @@ FLIP panometry generates a 2-axis motility profile — EGJ opening versus contra
 
 **Scope limit (Dallas):** the classification is intended for patients **without previous foregut surgery and without mechanical obstruction or abnormal anatomy** ([[esophageal-stricture|strictures]], paraesophageal hernia) — these produce *secondary* motility abnormalities. In post-surgical or obstructed anatomy, findings must be read against that specific anatomy (see [[#FLIP After Foregut Intervention]]).
 
-## Standard Protocol
+## Technique
 
 **Equipment** ([[aga-2025-flip-esophageal]]):
 
@@ -166,8 +168,8 @@ Clinical correlates:
 | Classification | Correlate |
 |---|---|
 | **Normal** | Major motor disorder unlikely (median 9.0, 94% agreement) |
-| **Hypocontractility** | Diminished CR carries a lower probability of clinically relevant hypocontractility than absent CR; consider HRM if hypocontractility suspected (AGA) — e.g. [[ineffective-esophageal-motility\|ineffective esophageal motility (IEM)]] |
-| **Possible Spasm** | May support HRM to define the type and extent of spastic activity (e.g. [[distal-esophageal-spasm\|distal esophageal spasm (DES)]], [[hypercontractile-esophagus\|hypercontractile esophagus]]) |
+| **Hypocontractility** | Diminished CR carries a lower probability of clinically relevant hypocontractility than absent CR; consider HRM if hypocontractility suspected (AGA) |
+| **Possible Spasm** | May support HRM to define the type and extent of spastic activity |
 | **Spastic Obstruction** | SOCs are associated with spastic disorders such as achalasia type III; HRM to define type and extent of spastic activity — AGA: to tailor therapy to the length of the spastic segment. AGA Table 1: REO + spastic or disordered CR → **spastic achalasia is likely** |
 | **Obstruction with Normal Contractility** | Suggests **mechanical** obstruction — re-inspect for subtle stricture/ring, consider dilation (AGA Table 1: mechanical obstruction is possible) |
 | **Non-spastic Obstruction** | Supports a disorder of EGJ outflow (median 8.5, 94% agreement); may suffice for a definitive diagnosis with supportive clinical data, even if HRM alone is inconclusive; discordant tests → more testing. AGA Table 1: REO + absent or diminished CR → **nonspastic achalasia is likely** |
@@ -183,10 +185,10 @@ AGA 2025: **EGJ metrics drive the final diagnosis** of obstruction vs no obstruc
 
 ### Normal FLIP
 
-- In the largest cohort (**722 subjects** with manometry), **86** had a normal FLIP (NCR + NEO). Of those: **92% normal motility**, **6%** absent contractility/IEM, **2%** DES or hypercontractile esophagus, and **no achalasia or EGJOO** on HRM.
-- In 687 symptomatic patients, NEO was found in **<1%** of the 243 with HRM achalasia or TBE-confirmed conclusive EGJOO (AGA); Dallas reports the same cohort as **99% of 203 with NEO** having normal EGJ outflow on HRM. In another cohort, **0 of 23** patients with achalasia had NEO.
-- In a cohort of **706** patients, **none of 108** with a normal contractile response had achalasia or absent contractility.
-- Among 17 patients with HRM-only EGJOO and NEO on FLIP, **none** had a ≥5-cm barium column at 5 minutes on TBE, and 9 of 10 followed longitudinally did well on conservative treatment (AGA); Dallas: **90%** of NEO + inconclusive-EGJOO patients given conservative non-achalasia therapy reported good outcomes.
+- **Normal FLIP (NCR + NEO):** 86 of 722 subjects with manometry → **92% normal motility**, 6% absent contractility/[[ineffective-esophageal-motility|ineffective esophageal motility (IEM)]], 2% [[distal-esophageal-spasm|distal esophageal spasm (DES)]] or [[hypercontractile-esophagus|hypercontractile esophagus]], **no achalasia or EGJOO** on HRM (Dallas Supplementary Table 2 gives this group as 92% normal HRM and 1% with findings of an EGJ outflow disorder).
+- **NEO:** <1% of 243 with HRM achalasia or TBE-confirmed conclusive EGJOO had NEO (687 symptomatic patients; AGA) — Dallas reports the same cohort as **99% of 203 with NEO** having normal EGJ outflow on HRM; 0 of 23 with achalasia in another cohort.
+- **Normal CR:** none of 108 (706-patient cohort) had achalasia or absent contractility.
+- **HRM-only EGJOO + NEO:** 0 of 17 had a ≥5-cm barium column at 5 minutes on TBE; 9 of 10 followed did well on conservative treatment (AGA). Dallas: **90%** of NEO + inconclusive-EGJOO patients did well on conservative non-achalasia therapy.
 - **Caution:** absent secondary peristalsis on FLIP is reported in **23%–43%** of patients with normal primary peristalsis on HRM — so an absent CR alongside NEO does not by itself define a motor disorder.
 
 ### Non-spastic Obstruction (REO + Absent/Diminished CR)
@@ -239,7 +241,7 @@ Practical use of FLIP, keyed to the Best Practice Advice numbers ([[aga-2025-fli
 
 Then read FLIP against the endoscopy:
 
-| FLIP | **EGD not suggestive of achalasia** (e.g. hiatus hernia; CARS <4) | **EGD suggestive of achalasia** (CARS ≥4) |
+| FLIP | **EGD not suggestive of achalasia** (e.g. hiatus hernia; CARS <4) | **EGD suggestive of achalasia** (e.g. CARS ≥4) |
 |---|---|---|
 | **NEO** | High NPV for achalasia (BPA 4). Test/treat for [[gerd\|gastroesophageal reflux disease (GERD)]] or a [[disorders-of-gut-brain-interaction\|disorder of gut-brain interaction (DGBI)]]; consider HRM if spasm or hypocontractility suspected | High NPV for achalasia (BPA 4). Consider HRM for a disorder of peristalsis; consider TBE for anatomy/mechanical obstruction |
 | **REO** | Achalasia or obstructive disorder **possible** (BPA 6). Endoscopic re-evaluation, dilate a stricture if found; consider HRM and/or TBE | Achalasia or obstructive disorder **confirmed** (BPA 5). Absent/diminished CR → LES-directed therapy; spastic CR → HRM to tailor therapy to the length of the spastic segment; consider intra-procedure FLIP (BPA 9) |
@@ -253,7 +255,9 @@ Then read FLIP against the endoscopy:
 - Standard endoscopy sedation (propofol/fentanyl/midazolam) does **not** meaningfully alter FLIP findings (BPA 3). **Avoid inhalation anesthetics** when assessing motility: sevoflurane can raise EGJ diameter and EGJ-DI vs propofol and impair secondary peristalsis; desflurane/isoflurane effects unknown. See [[endoscopy-sedation]].
 - **Do not use FLIP to diagnose GERD** or to decide on antireflux intervention (BPA 8) — no discriminative EGJ-DI threshold separates symptomatic GERD from controls, and EGJ-DI does not correlate with acid exposure time. Need for antireflux intervention is set by symptoms and reflux burden; FLIP can identify achalasia and obstructive syndromes that refute reflux disease in PPI nonresponders.
 - **EoE (BPA 7):** FLIP measures esophageal remodeling — *distensibility plateau* (static diameter despite rising distension volume/pressure) is lower in patients with prior food impaction than dysphagia alone, and low distensibility index (DI)/plateau tracks with symptom duration and diagnostic delay. FLIP **should not be used to diagnose EoE**; use it when the mechanism of persisting dysphagia is unclear on endoscopy/histology. An **achalasia-like pattern** can occur in EoE (possibly fibrostenotic pseudoachalasia) → irreversible LES-disruptive treatment only cautiously and only if supported by complementary tests.
-  - **[[asge-2026-eoe-endoscopic-management-part-2|ASGE 2026]] agrees the definitive role is undetermined (Statement 16):** FLIP uniquely measures wall compliance and distensibility, is more sensitive than endoscopy for strictures, explains persistent dysphagia in an otherwise normal-looking esophagus, and predicts food impaction independently — but it needs the device, added cost and procedure time, substantial operator and staff expertise, and normative diameters for young children are lacking. **Routine use in all EoE patients is not recommended.** No EoE-specific FLIP protocol consensus exists yet (the published one covers suspected motility disorders).
+  - **[[asge-2026-eoe-endoscopic-management-part-2|ASGE 2026]] (Statement 16): definitive role undetermined; routine use in all EoE patients is not recommended.**
+    - For: uniquely measures wall compliance and distensibility; more sensitive than endoscopy for strictures; explains persistent dysphagia in a normal-looking esophagus; predicts food impaction independently.
+    - Against: device, added cost and procedure time, substantial operator and staff expertise; no normative diameters for young children; no EoE-specific FLIP protocol (the published consensus covers suspected motility disorders).
 - **Contraindicated with actively bleeding [[variceal-upper-gi-bleeding|varices]].**
 - FLIP identifies hiatal hernia with **84% correlation** to HRM, but **elicits or enlarges** a hernia in up to **25%**.
 
@@ -285,15 +289,10 @@ Where the numbers actually change management ([[aga-2025-flip-esophageal]]):
 
 ## FLIP vs. HRM
 
-| Feature | FLIP Panometry | HRM |
-|---|---|---|
-| Performed when | During sedated endoscopy | Separate awake/lightly sedated procedure |
-| EGJ opening | Directly measured (EGJ-DI, max diameter) | Inferred from integrated relaxation pressure (IRP) and intrabolus pressure (IBP) |
-| Motor pattern | Contractile response to distension | Peristaltic response to wet swallows |
-| Achalasia exclusion | Normal FLIP: major motor disorder unlikely; NPV >90% for EGJ outflow disorder when REO criteria not met | Defines achalasia subtypes ([[chicago-classification-v4\|Chicago Classification]]) |
-| EGJOO | PPV >75% with REO | Defined by IRP + IBP criteria |
-| Expertise required | FLIP panometry interpretation | Chicago Classification 4.0 interpretation |
-| Complementarity | Often used together; FLIP adds at-scope information | Provides subtype detail FLIP cannot |
+- **No single test is a gold standard:** HRM, TBE and FLIP each give inconclusive findings of uncertain relevance in isolation ([[aga-2025-flip-esophageal]]).
+- **EGJOO on HRM is inconclusive** under [[chicago-classification-v4|Chicago Classification version 4.0]] → FLIP or TBE to confirm or refute its clinical significance.
+- **Achalasia remains possible despite a normal integrated relaxation pressure (IRP) on HRM** → FLIP can show obstructive EGJ metrics when suspicion is high or HRM and TBE disagree.
+- FLIP is done during sedated endoscopy; a spastic pattern on FLIP may support pursuing HRM to further characterize the type and extent of spastic motor activity ([[dallas-2025-flip-panometry]]).
 
 ---
 
