@@ -3,7 +3,7 @@ title: "Polypectomy (Colorectal)"
 category: general-procedure
 tags: [polypectomy, cold-snare, colonoscopy, colorectal, paris-classification, nice-classification, malignant-polyp, submucosal-invasion, haggitt, kikuchi, tumor-budding, lymphovascular-invasion]
 created: 2026-05-07
-updated: 2026-11-16
+updated: 2026-12-12
 sources: [weo-2024-large-colorectal-lst-consensus, asge-acg-2024-colonoscopy-quality-indicators, usmstf-2026-serrated-polyposis-syndrome, usmstf-2020-endoscopic-removal, asge-2020-endoscopic-removal, usmstf-2020-malignant-colorectal-polyps, aga-2024-tailored-polypectomy, aga-2025-endoscopic-resection-crc, aga-2026-electrosurgery, aga-2021-colonoscopy-quality]
 ---
 
@@ -50,8 +50,12 @@ Optical assessment and removal of colorectal polyps at [[colonoscopy]] — the t
 - Photo before removal; suggest photo of post-resection defect
 - Resection method in procedure report
 - **How to size it:** photograph polyps ≥10 mm with a **snare of known size fully opened** over and against the polyp; for smaller polyps the same technique or the **snare sheath tip (2.4 mm)** against the polyp base ([[asge-acg-2024-colonoscopy-quality-indicators]])
-- **For every LST ≥20 mm, three things must be recorded** ([[weo-2024-large-colorectal-lst-consensus]]): the **Paris** type (**Strong**/High), the **LST classification** for nonserrated lesions — granular homogeneous, granular mixed, nongranular pseudodepressed, nongranular flat elevated (**Strong**/High) — and **some classification predicting submucosal invasion risk** (**Strong**/Moderate). Assess on a **high-definition** scope (**Strong**/High) with **virtual chromoendoscopy, dye-based chromoendoscopy, or both** (**Strong**/High). The consensus deliberately **endorses no single optical system** — the statement favoring one over the others failed at <50% agreement.
-- **Competency:** resecting a large LST requires training in image-enhanced endoscopy and optical evaluation (**Strong**/Moderate), adequate caseload for the chosen technique (**Strong**/Moderate), and **self-audit of R0, curative resection, recurrence, perforation and bleeding rates** (**Strong**/Moderate). **No case number was agreed** — that statement was dropped at <50% agreement ([[weo-2024-large-colorectal-lst-consensus]]).
+- **Every laterally spreading tumor (LST) ≥20 mm — record three things** ([[weo-2024-large-colorectal-lst-consensus]]):
+  - **Paris** type (**Strong**/High)
+  - **LST classification** for nonserrated lesions — granular homogeneous, granular mixed, nongranular pseudodepressed, nongranular flat elevated (**Strong**/High)
+  - **Some classification predicting submucosal invasion risk** (**Strong**/Moderate) — no single optical system endorsed
+  - Assess with a **high-definition** scope (**Strong**/High) plus **virtual chromoendoscopy, dye-based chromoendoscopy, or both** (**Strong**/High)
+- **Competency for large LSTs:** training in image-enhanced endoscopy and optical evaluation, adequate caseload for the chosen technique, **self-audit of R0, curative resection, recurrence, perforation and bleeding rates** (all **Strong**/Moderate); no case number agreed ([[weo-2024-large-colorectal-lst-consensus]]).
 
 ### Paris Classification (type 0 superficial lesions)
 
@@ -71,7 +75,7 @@ Type 0 = superficial lesions (types 1–5 = advanced cancers). Split by **polypo
 
 ### Laterally Spreading Tumors (LSTs, ≥10mm)
 
-Single home for laterally spreading tumor (LST) submucosal-invasion risk — the two US Multi-Society Task Force (USMSTF) 2020 documents describe the same four subtypes with different granularity, so both are given side by side:
+LST submucosal-invasion risk from the two US Multi-Society Task Force (USMSTF) 2020 documents, side by side:
 
 | Subtype | SMI risk ([[usmstf-2020-endoscopic-removal]]) | SMI risk by size ([[usmstf-2020-malignant-colorectal-polyps]]) |
 |---|---|---|
@@ -80,14 +84,10 @@ Single home for laterally spreading tumor (LST) submucosal-invasion risk — the
 | LST-NG-FE (non-granular flat elevated) | Higher | 6.4% (10–19 mm); 10.4% (20–29 mm) |
 | LST-NG-PD (non-granular pseudodepressed — sessile/depressed) | ~31.6% | 27.8% (10–19 mm); 41.4% (20–29 mm) |
 
-- **Deep** SMI in LST-NG with depression/ulceration (181 lesions): 12.5% (10–19 mm), 32.4% (20–29 mm), 83.3% (≥30 mm) ([[usmstf-2020-malignant-colorectal-polyps]]).
+- **Deep** SMI in LST-NG with depression/ulceration: 12.5% (10–19 mm), 32.4% (20–29 mm), 83.3% (≥30 mm) ([[usmstf-2020-malignant-colorectal-polyps]]).
 - LST-G mixed: invasion usually under the **largest nodule** → remove it (and any suspicious nodule) in one piece. LST-NG often has submucosal fibrosis → harder snare/EMR; invasion often multifocal.
 
-*See Figure 2 in [[usmstf-2020-endoscopic-removal|USMSTF 2020 Endoscopic Removal]] for example images: granular LSTs (nodular surface) vs non-granular LSTs (smooth surface).*
-
-*See Figure 5 in [[usmstf-2020-malignant-colorectal-polyps|USMSTF 2020 Malignant Polyps]] for example images: granular LSTs (LST-G) with a nodular surface or mixed nodular morphology.*
-
-*See Figure 6 in [[usmstf-2020-malignant-colorectal-polyps|USMSTF 2020 Malignant Polyps]] for example images: non-granular LSTs (LST-NG) with a smooth surface or a pseudodepressed area.*
+*Example images: Figure 2 in [[usmstf-2020-endoscopic-removal|USMSTF 2020 Endoscopic Removal]] (granular, nodular vs non-granular, smooth); Figures 5 and 6 in [[usmstf-2020-malignant-colorectal-polyps|USMSTF 2020 Malignant Polyps]] (LST-G nodular/mixed; LST-NG smooth/pseudodepressed).*
 
 ### Optical Diagnosis
 
@@ -108,7 +108,8 @@ Single home for laterally spreading tumor (LST) submucosal-invasion risk — the
 *[[usmstf-2020-endoscopic-removal|USMSTF 2020 Endoscopic Removal]]*
 *NBI = narrow-band imaging · NICE = NBI International Colorectal Endoscopic*
 
-- Usable with or without optical (zoom) magnification; stating a confidence level (high or low) for each optical diagnosis is important in clinical practice. The white structures of type 2 may represent the pits and the epithelium of the crypt opening. Sessile serrated polyps often show some dark, dilated crypt orifices. **Type 2 spans Vienna types 3, 4 and superficial 5** (adenomas with low- or high-grade dysplasia, or with superficial submucosal carcinoma); an irregular vessel or surface pattern, often with atypical morphology (eg, a depressed area), may suggest high-grade dysplasia or superficial submucosal carcinoma ([[usmstf-2020-endoscopic-removal]]).
+- Usable with or without optical (zoom) magnification; state a confidence level (high or low) for each optical diagnosis. Sessile serrated polyps often show dark, dilated crypt orifices ([[usmstf-2020-endoscopic-removal]]).
+- **Type 2 spans Vienna types 3, 4 and superficial 5** (adenoma with low- or high-grade dysplasia, or superficial submucosal carcinoma); irregular vessel or surface pattern, often with atypical morphology (eg, depressed area) → may suggest high-grade dysplasia or superficial submucosal carcinoma.
 
 *See Figure 3 in [[usmstf-2020-endoscopic-removal|USMSTF 2020 Endoscopic Removal]] for example images: an NBI view of a type 1, type 2 and type 3 lesion.*
 
@@ -127,11 +128,11 @@ Single home for laterally spreading tumor (LST) submucosal-invasion risk — the
 
 *See Figure 3 in [[usmstf-2020-malignant-colorectal-polyps|USMSTF 2020 Malignant Polyps]] for example images: magnified NBI views of a 2B-low and a 2B-high lesion.*
 
-- **Workgroup Serrated Polyps and Polyposis (WASP) criteria:** adds 4 SSL features to NICE for serrated vs HP distinction. Within NICE type 1, the sessile serrated lesion–like features are a **clouded surface, indistinct borders, irregular shape, and dark spots inside the crypts**; **≥2 features are sufficient to diagnose an SSL** rather than a hyperplastic lesion ([[usmstf-2020-endoscopic-removal]]).
+- **Workgroup Serrated Polyps and Polyposis (WASP) criteria** — SSL vs HP within NICE type 1: **clouded surface, indistinct borders, irregular shape, dark spots inside the crypts**; **≥2 features are sufficient to diagnose an SSL** ([[usmstf-2020-endoscopic-removal]]).
 
 *See Figure 4 in [[usmstf-2020-endoscopic-removal|USMSTF 2020 Endoscopic Removal]] for example images: each of the four sessile serrated lesion–like features.*
 
-- Non-lifting sign = SMI or fibrosis (prior polypectomy cautery, [[inflammatory-bowel-disease|colitis]]). On submucosal injection the lesion **infolds**, because only the submucosa of the surrounding normal mucosa expands; fibrosis also occurs under non-granular LSTs ([[usmstf-2020-endoscopic-removal]]).
+- Non-lifting sign (lesion **infolds** on injection as only the surrounding submucosa expands) = SMI or fibrosis (prior polypectomy cautery, [[inflammatory-bowel-disease|colitis]], non-granular LSTs) ([[usmstf-2020-endoscopic-removal]]).
 
 *See Figure 9 in [[usmstf-2020-endoscopic-removal|USMSTF 2020 Endoscopic Removal]] for example images: non-lifting lesions from submucosal invasion, from fibrosis in a non-granular LST, and after prior polypectomy cautery.*
 
@@ -162,19 +163,17 @@ flowchart TD
 
 ### ≤5mm (Diminutive)
 
-- **Cold snare polypectomy (CSP):** standard of care for diminutive (≤5 mm) and small (6–9 mm) lesions (Strong; **high**-quality per Table 1 of [[usmstf-2020-endoscopic-removal]], **moderate**-quality where the same sentence appears in that document's body text — an unresolved internal discrepancy, verified in both printings)
+- **Cold snare polypectomy (CSP):** standard of care for diminutive (≤5 mm) and small (6–9 mm) lesions (Strong; **high**-quality per Table 1 of [[usmstf-2020-endoscopic-removal]], **moderate**-quality in its body text)
 - **Cold forceps: NOT recommended for diminutive (≤5 mm) lesions** — 9–61% incomplete resection (Strong; moderate-quality)
-- Hot biopsy forceps: NOT recommended for polypectomy of diminutive (≤5 mm) and small (6–9 mm) lesions — incomplete resection, inadequate histopathologic specimens, complications (Strong; moderate-quality). *The graded statement is scoped to diminutive and small lesions (≤9 mm); the guideline gives no graded recommendation against hot biopsy forceps at larger sizes.*
-- **Cold-forceps exception — the size cutoff differs between guidelines:**
+- Hot biopsy forceps: NOT recommended for diminutive (≤5 mm) and small (6–9 mm) lesions — incomplete resection, inadequate histopathologic specimens, complications (Strong; moderate-quality); no graded statement for larger sizes
+- **Cold-forceps exception — cutoff differs between guidelines:**
   - **≤2 mm**, only when CSP is technically difficult and single-bite resection is anticipated, using jumbo/large-capacity forceps ([[usmstf-2020-endoscopic-removal]], [[asge-2020-endoscopic-removal]])
-  - **1–3 mm** when CSP is technically difficult ([[aga-2024-tailored-polypectomy]] best practice advice [BPA] 2 — newer; see the tailored-technique table below). Newer tier-1 source, so 1–3 mm is what this page follows.
+  - **1–3 mm** when CSP is technically difficult ([[aga-2024-tailored-polypectomy]] best practice advice [BPA] 2) — newer tier-1 source; this page follows 1–3 mm
 
 ### 6–9mm (Small)
 
-- **Cold snare:** preferred; complete resection comparable to hot snare, lower delayed bleeding
-- Hot snare: acceptable; comparable complete resection rates
-- Cold snare advantage: no delayed bleeding or coagulation syndrome
-- **This is a measured quality indicator: ≥90% of 4–9 mm lesions resected with a cold snare** — and it carries grade **1A**, the only one in the 2024 task-force set ([[asge-acg-2024-colonoscopy-quality-indicators]]). Benchmarks: [[colonoscopy-quality-indicators]]
+- **Cold snare:** preferred — complete resection comparable to hot snare (hot snare acceptable), lower delayed bleeding, no coagulation syndrome
+- **Quality indicator: ≥90% of 4–9 mm lesions resected with a cold snare** — grade **1A**, the only one in the 2024 task-force set ([[asge-acg-2024-colonoscopy-quality-indicators]]). Benchmarks: [[colonoscopy-quality-indicators]]
 
 ### 10–19mm Non-Pedunculated
 
@@ -187,12 +186,10 @@ flowchart TD
 
 ### ≥20mm Non-Pedunculated
 
-- **EMR — preferred; first-line over surgery**
-- Requires experienced endoscopist
-- Resect all visible tissue in single session, minimum number of pieces
+- **EMR — preferred; first-line over surgery**, by an experienced endoscopist; technique (single session, fewest pieces) on [[endoscopic-mucosal-resection]]
 - Prior failed attempts → higher recurrence risk; refer to experienced endoscopist, not surgery
 
-**En bloc vs piecemeal — by optical class and site** ([[weo-2024-large-colorectal-lst-consensus|WEO 2024]] Delphi consensus, GRADE-rated; **the rectum is handled separately throughout** because rectal lesions carry higher submucosal invasion rates yet are safer to take en bloc):
+**En bloc vs piecemeal — by optical class and site** ([[weo-2024-large-colorectal-lst-consensus|World Endoscopy Organization (WEO) 2024]] Delphi consensus; **rectum handled separately** — higher submucosal invasion rates, yet safer to take en bloc):
 
 | Optical class / morphology | Proximal to rectum | Rectum |
 |---|---|---|
@@ -200,16 +197,16 @@ flowchart TD
 | **JNET 2A, granular homogeneous** — low risk of superficial SMI | **Either** (**Strong**/Mod) | **Attempt en bloc if feasible** (**Strong**/Mod) |
 | **JNET 2B** — suspected **superficial (<1000 μm)** SMI | **En bloc** (**Strong**/Mod) | **En bloc** (**Strong**/Mod) |
 | **Nongranular · granular mixed with a large dominant nodule · demarcated depressed area** — increased superficial-SMI risk | **En bloc** (**Strong**/Mod) | **En bloc** (**Strong**/Mod) |
-| **JNET 3 · Kudo VN · Kudo VI-severe with demarcated area** — suspected **deep** SMI | **Multidisciplinary evaluation** of resection suitability and modality (**Strong**/Mod) | **Lower rectum**, staging negative for LNM/distant metastasis: a deeper-plane en bloc method (endoscopic intermuscular dissection, peranal endoscopic myectomy) **can be considered in patients declining surgery** after MDT review (Conditional/Low) |
+| **JNET 3 · Kudo VN · Kudo VI-severe with demarcated area** — suspected **deep** SMI | **Multidisciplinary evaluation** of resection suitability and modality (**Strong**/Mod) | **Lower rectum**, staging negative for lymph node metastasis (LNM)/distant metastasis: a deeper-plane en bloc method (endoscopic intermuscular dissection, peranal endoscopic myectomy) **can be considered in patients declining surgery** after multidisciplinary review (Conditional/Low) |
 
 > [!pearl] JNET 2B is a low-confidence call, which is why it buys en bloc resection
 > Positive predictive value for high-grade dysplasia or submucosal invasion in **JNET 2B is only 50.9%**, against **91.0%–98.3%** for JNET 2A predicting neither. A 2B lesion may be restratified for *deep* invasion with the **Kudo pit pattern** (Conditional/High), ideally with optical magnification ([[weo-2024-large-colorectal-lst-consensus]]).
 
-- **Piece count is the modifiable recurrence driver:** **~10% recurrence after 3 pieces, up to 25% after 4** in >20 mm lesions. Residual microscopic tissue sits in the **margin of 19.5%** and the **base of 23.8%** of post-EMR defects. Aim for as few pieces as possible **when it is safe** (Conditional/Low) — larger pieces carry their own adverse-event risk, and **cold snare transection fails above ~8 mm per piece.**
-- **Submucosal invasion rates with no overt signs of invasion** (n=1712): **proximal granular homogeneous 0.7%**, **rectal granular homogeneous 1.2%**.
-- **All rectal LSTs belong in a center where both ESD and EMR are readily available.** A rectum-specific strategy — piecemeal for flat lesions with no optical signs of invasion and **no nodule >10 mm**, ESD for the rest — cured **100%** of potentially curable superficially invasive cancers in 190 lesions.
-- **Deviation is expected, in one direction:** attempting **piecemeal when en bloc is recommended is preferred over sending a benign lesion to surgery.** The consensus states it has **no agreed numeric threshold** for low, moderate or high submucosal invasion risk.
-- **Serrated lesion with an overt dysplastic focus: no recommendation** — neither cold vs hot snare nor en bloc vs piecemeal, for lack of data. Piecemeal cold snare of ≥20 mm sessile serrated lesions recurs in **4.7%** (95% CI 0.9–8.5) in expert hands, but incomplete resection of 1–20 mm serrated lesions across expert *and* nonexpert endoscopists runs **28.5% vs 13.3%** for adenomas — **reserve the cold piecemeal approach for experts in optical diagnosis and advanced resection.**
+- **Piece count drives recurrence:** **~10% after 3 pieces, up to 25% after 4** in >20 mm lesions → as few pieces as possible **when safe** (Conditional/Low); larger pieces carry their own adverse-event risk, and **cold snare transection fails above ~8 mm per piece.**
+- **SMI with no overt signs of invasion:** **proximal granular homogeneous 0.7%**, **rectal granular homogeneous 1.2%**.
+- **All rectal LSTs → a center with both ESD and EMR readily available.** Rectum-specific strategy — piecemeal for flat lesions with no optical signs of invasion and **no nodule >10 mm**, ESD for the rest — cured **100%** of potentially curable superficially invasive cancers.
+- **Piecemeal when en bloc is recommended is preferred over sending a benign lesion to surgery.** No agreed numeric threshold for low, moderate or high SMI risk.
+- **Serrated lesion with an overt dysplastic focus: no recommendation** (cold vs hot, en bloc vs piecemeal). Piecemeal cold snare of ≥20 mm SSLs recurs in **4.7%** in expert hands, but incomplete resection of 1–20 mm serrated lesions across expert and nonexpert endoscopists is **28.5% vs 13.3%** for adenomas → **reserve cold piecemeal for experts in optical diagnosis and advanced resection.**
 
 ### Pedunculated
 
@@ -217,7 +214,7 @@ flowchart TD
 - **Prophylactic mechanical ligation** (detachable loop or clips) for:
   - Head ≥20mm OR stalk ≥5mm
   - Reduces immediate and delayed [[endoscopic-hemostasis|post-polypectomy bleeding]]
-  - ⚠ Sources differ on epinephrine: [[usmstf-2020-endoscopic-removal|USMSTF 2020]] / [[asge-2020-endoscopic-removal|ASGE 2020]] (strong, moderate) specify **mechanical ligation**, which may reduce bleeding compared with epinephrine injection alone; the newer [[aga-2024-tailored-polypectomy|AGA 2024]] also accepts **epinephrine injection into the stalk** as prophylaxis for the same lesions (detail: [[epinephrine]])
+  - ⚠ Sources differ on epinephrine: [[usmstf-2020-endoscopic-removal|USMSTF 2020]] / [[asge-2020-endoscopic-removal|American Society for Gastrointestinal Endoscopy (ASGE) 2020]] (strong, moderate) specify **mechanical ligation**, which may reduce bleeding compared with epinephrine injection alone; the newer [[aga-2024-tailored-polypectomy|American Gastroenterological Association (AGA) 2024]] also accepts **epinephrine injection into the stalk** as prophylaxis for the same lesions (detail: [[epinephrine]])
 - Retrieve large specimens en bloc (don't divide head for retrieval)
 
 ### Difficult Locations
@@ -228,7 +225,7 @@ flowchart TD
 
 ### Tailored Technique Selection (AGA 2024 CPU)
 
-Structured optical assessment (Paris/NICE/WASP/Kudo/JNET — see [[#Optical Diagnosis]]) precedes technique choice; overt deep SMI (NICE 3 / Kudo V) is not resected endoscopically. [[aga-2024-tailored-polypectomy|American Gastroenterological Association (AGA) 2024]] Best Practice Advice, by scenario:
+Optical assessment ([[#Optical Diagnosis]]) precedes technique choice. [[aga-2024-tailored-polypectomy|AGA 2024]] BPA by scenario:
 
 | Scenario | Technique |
 |---|---|
@@ -242,11 +239,10 @@ Structured optical assessment (Paris/NICE/WASP/Kudo/JNET — see [[#Optical Diag
 | **≥20 mm, difficult location, or recurrence** | Refer to an **endoscopic referral center** (BPA 9) |
 | **Nonpedunculated with clear submucosally invasive cancer (SMIC)** | **Surgical** evaluation (BPA 11) |
 
-- **Intermediate-size RCT data:** complete resection CSP 81.6% / c-EMR 94.1% / hot-EMR 95.5% (6–20 mm); immediate bleeding higher with cold, delayed bleeding higher with hot. SSLs ≥10 mm resect cold with practically no upper size limit (recurrence 0–10%, no perforations; c-EMR vs h-EMR eliminates the ~5% bleeding / ~3% deep-mural-injury of hot).
-- **Prophylactic clips (BPA 8):** do **not** routinely clip resection sites for polyps **<20 mm** — benefit is limited to **≥20 mm proximal-colon** lesions (individual-patient-data meta-analysis: 38% ↓ delayed bleeding, adjusted OR 0.62). Serrated polyps have low bleeding risk and don't need clipping. *(Consistent with the ≥20 mm / right-colon clipping guidance on [[endoscopic-mucosal-resection]].)*
-- **Electrosurgical generator (ESG; BPA 12):** know your suite's ESG settings for polypectomy and post-polypectomy thermal techniques. Settings by manufacturer, waveform physics, and safety are on **[[electrosurgery]]**.
-
-- **Which current, when a hot technique is chosen:** **either cut- or coagulation-predominant is acceptable** — no clear difference in serious adverse events, complete resection, or recurrence ([[aga-2026-electrosurgery]] BPA 5). For **large pedunculated** polyps a coagulation-predominant waveform may be preferable, to seal vessels across the thick stalk. *RCT numbers and the analog-generator caveat: [[electrosurgery#Polypectomy]].*
+- **Intermediate size (6–20 mm):** complete resection CSP 81.6% / c-EMR 94.1% / hot EMR 95.5%; immediate bleeding higher with cold, delayed bleeding higher with hot. SSLs ≥10 mm: cold resection with practically no upper size limit.
+- **Prophylactic clips (BPA 8):** do **not** routinely clip resection sites for polyps **<20 mm** — benefit limited to **≥20 mm proximal-colon** lesions; serrated polyps (low bleeding risk) don't need clipping.
+- **Electrosurgical generator (ESG; BPA 12):** know your suite's ESG settings for polypectomy and post-polypectomy thermal techniques — settings and safety on [[electrosurgery]].
+- **Which current, when a hot technique is chosen:** **either cut- or coagulation-predominant is acceptable** — no clear difference in serious adverse events, complete resection, or recurrence ([[aga-2026-electrosurgery]] BPA 5). **Large pedunculated** polyps: coagulation-predominant may be preferable, to seal stalk vessels. Detail: [[electrosurgery#Polypectomy]].
 - **Snare placement on a stalk: across the *mid-stalk*, not near the base** — too basal transmits excessive thermal injury to the colonic wall ([[aga-2026-electrosurgery]] BPA 6).
 
 ---
@@ -262,11 +258,13 @@ Structured optical assessment (Paris/NICE/WASP/Kudo/JNET — see [[#Optical Diag
 
 ## Malignant Polyp Recognition and Management
 
-*Source: [[usmstf-2020-malignant-colorectal-polyps]]. See also [[colorectal-cancer]], [[colorectal-cancer-screening]], [[endoscopic-ultrasound]], [[lynch-syndrome]]. For en-bloc modality choice and curative-resection criteria in early (T1) colorectal cancer (CRC), see [[colorectal-esd]].*
+*Source: [[usmstf-2020-malignant-colorectal-polyps]]. En-bloc modality choice and curative-resection criteria in early (T1) [[colorectal-cancer|colorectal cancer (CRC)]]: [[colorectal-esd]].*
 
 ### Definition
 
-A **malignant polyp** is a colorectal polyp with neoplastic invasion of the submucosa without extension into the muscularis propria (pT1). Synonymous term: *submucosally invasive lesion*. Prevalence of cancer in colorectal polyps: 0.2–5%. High-grade dysplasia confined to the epithelium, lamina propria, or muscularis mucosae = "Tis": no risk of residual neoplasia in the bowel wall or lymph nodes after complete endoscopic resection → endoscopic resection alone; avoid the words "carcinoma"/"cancer" for these lesions. Malignant polyp = Vienna category 5.2 (submucosal carcinoma). Deep submucosal invasion (≥1 mm) → 10%–18% risk of residual cancer in the bowel wall or lymph nodes (lymph node metastasis [LNM]); superficial (<1 mm) → LNM 0%–4% without other adverse histology.
+- **Malignant polyp** (*submucosally invasive lesion*; Vienna 5.2) = colorectal polyp with invasion into the submucosa, not the muscularis propria (pT1).
+- **"Tis"** = high-grade dysplasia confined to epithelium, lamina propria or muscularis mucosae → no risk of residual neoplasia after complete endoscopic resection → endoscopic resection alone; avoid "carcinoma"/"cancer" for these.
+- **Deep** SMI (≥1 mm) → 10%–18% risk of residual cancer in bowel wall or lymph nodes; **superficial** (<1 mm) → LNM 0%–4% without other adverse histology.
 
 *See Figure 1 in [[usmstf-2020-malignant-colorectal-polyps|USMSTF 2020 Malignant Polyps]] for a schematic: cancer depth through the layers of the colon wall for American Joint Committee on Cancer (AJCC) Tis through T4.*
 
@@ -281,8 +279,8 @@ A **malignant polyp** is a colorectal polyp with neoplastic invasion of the subm
 | JNET | Type 3: loose vessel areas, thick vessel interruption, amorphous surface |
 | Nonlifting sign | Positive predictive value (PPV) ~80% for deep SMI in sessile polyps (but can be false-positive from fibrosis after biopsy, cautery, or tattoo — then not a contraindication to endoscopic resection) |
 
-- **NICE 3:** any 1 of the 3 features (color, vessels, surface) → 94% accuracy, 96% negative predictive value for deep SMI (validation study: 80 images, 5 expert endoscopists). Specific but not sensitive.
-- **Kudo V:** deep SMI in 56% (14/25) of polyps ≥20 mm with pit pattern V vs 4%–5% with other patterns. **Kudo VN:** meta-analysis of 20 studies (sub-analysis 1,623 lesions) — pooled sensitivity 90.4%, specificity 88.4%.
+- **NICE 3:** any 1 of the 3 features (color, vessels, surface) → 94% accuracy, 96% negative predictive value for deep SMI; specific but not sensitive.
+- **Kudo V:** deep SMI in 56% of polyps ≥20 mm vs 4%–5% with other patterns. **Kudo VN:** pooled sensitivity 90.4%, specificity 88.4%.
 
 | Kudo type | Pit pattern |
 |---|---|
@@ -305,18 +303,18 @@ A **malignant polyp** is a colorectal polyp with neoplastic invasion of the subm
 
 **Recommendation 2a (Weak; moderate-quality evidence):** LST-NG with sessile shape or depression, and LST-G with a dominant nodule, predict a higher risk of submucosally invasive cancer.
 
-*Subtype-by-size SMI risk percentages: see [[#Laterally Spreading Tumors (LSTs, ≥10mm)]] above — one table, not repeated here.*
+*LST subtype-by-size SMI risk: [[#Laterally Spreading Tumors (LSTs, ≥10mm)]].*
 
 Other morphologic predictors of SMI ([[usmstf-2020-malignant-colorectal-polyps]]):
 
-- **Paris 0-IIc (depressed):** invasive even when small — 61% of 0-IIc lesions had SMI in one series of 3,680 lesions (the Paris table above gives 27–35.9% from a different source and series). In lesions ≥20 mm, any 0-IIc component → specificity 95.9%, sensitivity 21% for SMI.
-- **Covert SMI** (no endoscopic invasive features), lesions ≥20 mm: 0-Is nongranular odds ratio (OR) 22.5 (95% confidence interval [CI] 7.07–71.6); 0-IIa+Is nongranular OR 14.4 (4.53–45.5).
-- **Size:** vs ≤5 mm, SMI OR 4.27 (95% CI 3.06–5.96) for >16 mm and 10 (6.97–14.56) for >35 mm. Size or location alone is not discriminating enough.
-- **Rectosigmoid location** (lesions ≥20 mm): OR 1.91 (1.31–2.79) for SMI. **Rectum:** *en bloc* relatively safe (thick wall, partly below peritoneal reflection) and rectal surgery more morbid than colonic → stronger case for *en bloc*.
+- **Paris 0-IIc (depressed):** invasive even when small — 61% had SMI in one series (Paris table above: 27–35.9%, different source). Lesions ≥20 mm: any 0-IIc component → specificity 95.9%, sensitivity 21% for SMI.
+- **Covert SMI** (no endoscopic invasive features), lesions ≥20 mm: 0-Is nongranular odds ratio (OR) 22.5; 0-IIa+Is nongranular OR 14.4.
+- **Size:** vs ≤5 mm, SMI OR 4.27 for >16 mm and 10 for >35 mm. Size or location alone is not discriminating enough.
+- **Rectosigmoid location** (lesions ≥20 mm): OR 1.91 for SMI. **Rectum:** *en bloc* relatively safe (thick wall, partly below peritoneal reflection) and rectal surgery more morbid → stronger case for *en bloc*.
 
 ### Management by Deep SMI Features (Recommendation 1b, Weak; low-quality evidence)
 
-- **Nonpedunculated with NICE 3 / Kudo V:** Biopsy (at area of surface feature disruption) + tattoo (unless in/near cecum) + surgical referral. Tattoo near the polyp base and on the opposite lumen wall (algorithm notes below).
+- **Nonpedunculated with NICE 3 / Kudo V:** Biopsy (at area of surface feature disruption) + tattoo (unless in/near cecum) + surgical referral.
 - **Pedunculated with deep SMI features:** Endoscopic polypectomy is still appropriate (histologic features may still be favorable after resection) — *en bloc* through the stalk; pathology bivalves head and stalk.
 
 **USMSTF malignant polyp algorithm** — two entry points, pedunculated and large non-pedunculated lesions ([[usmstf-2020-malignant-colorectal-polyps]]):
@@ -359,15 +357,14 @@ Algorithm notes ([[usmstf-2020-malignant-colorectal-polyps]]):
 - **Tattoo:** not required for cecal polyps; target it near the base of the polyp as well as the opposite lumen wall.
 - **Endoscopic mucosal resection:** piecemeal if size >20 mm.
 - **Attempted en bloc resection:** if complete removal is unlikely, tattoo the areas near the polyp and refer the resection to endoscopists or centers with more experience at endoscopic mucosal resection.
-- **Unfavorable histological criteria:** depth of submucosal invasion >1 mm, polypectomy margins positive for tumor cells, poor grade of differentiation, tumor budding, or lymphovascular invasion (see [[#Favorable vs. Unfavorable Histologic Criteria]]).
+- **Unfavorable histological criteria:** see [[#Favorable vs. Unfavorable Histologic Criteria]].
 
 ### En Bloc Resection for Superficial SMI Risk (Recommendation 2b, Weak; low-quality evidence)
 
 - LST-NG (sessile/depressed) and LST-G with dominant nodule: consider *en bloc* resection rather than piecemeal, **when feasible and based on local expertise**.
 - For LST-G with dominant nodule: at minimum, resect the nodule *en bloc*.
-- All pedunculated polyps (even large): resect *en bloc* regardless of size.
-- *En bloc* resection enables accurate pathologic assessment of depth of invasion and margins.
-- If *en bloc* beyond local expertise, refer to dedicated center with advanced endoscopic skills; [[colorectal-esd|ESD]] achieves highest *en bloc* rates but, vs EMR, carries more complications (incl. perforation), cost, post-procedure hospitalization, and a longer learning curve. Final approach weighs size, morphology, location, and local expertise.
+- All pedunculated polyps (even large): resect *en bloc* regardless of size — enables accurate assessment of invasion depth and margins.
+- *En bloc* beyond local expertise → refer to a dedicated advanced-endoscopy center; ESD gives the highest *en bloc* rates but, vs EMR, more complications (incl. perforation), cost, hospitalization, and a longer learning curve.
 
 ### Haggitt Classification (Pedunculated Polyps)
 
@@ -379,9 +376,9 @@ Algorithm notes ([[usmstf-2020-malignant-colorectal-polyps]]):
 | 3 | Cancer cells invade stalk |
 | 4 | Invade submucosa below stalk (but not muscularis propria) |
 
-- One study of 150 surgically treated polyps with submucosal cancer: Haggitt levels 1–3 → no LNM; level 4 → 27% LNM prevalence.
-- Every malignant nonpedunculated lesion is level 4 by definition (limited utility for sessile/flat polyps).
-- **Clinical note:** Pedunculated polyps are transected through the stalk endoscopically; in practice, clinicians rely on resection margin width rather than Haggitt level.
+- Levels 1–3 → no LNM; level 4 → 27% LNM (one surgical series).
+- Every malignant nonpedunculated lesion is level 4 by definition → limited use for sessile/flat polyps.
+- In practice, pedunculated polyps are judged on resection margin width rather than Haggitt level.
 
 *See Figure 8 in [[usmstf-2020-malignant-colorectal-polyps|USMSTF 2020 Malignant Polyps]] for a schematic: Haggitt levels 0–4 in a pedunculated adenoma beside a sessile adenoma.*
 
@@ -396,8 +393,7 @@ Algorithm notes ([[usmstf-2020-malignant-colorectal-polyps]]):
 *See Figure 7 in [[usmstf-2020-malignant-colorectal-polyps|USMSTF 2020 Malignant Polyps]] for a schematic: Kikuchi levels SM1, SM2 and SM3 of submucosal invasion in a sessile lesion.*
 
 - SM1 → can be managed with endoscopic resection alone plus close surveillance; SM2/SM3 → surgical resection warranted.
-- **In practice:** SM level is often indeterminate in endoscopic resection specimens (muscularis propria absent) → Kikuchi largely replaced by optical micrometer depth: <1 mm = superficial SMI; ≥1 mm = deep SMI → generally an indication for surgery.
-- Meta-analysis (n=7376 polyps): deep SMI (>1 mm) → LNM OR 3.00 (95% CI 1.36–6.62).
+- **In practice:** SM level often indeterminate in endoscopic specimens (no muscularis propria) → replaced by optical micrometer depth: <1 mm = superficial SMI; ≥1 mm = deep SMI → generally an indication for surgery. Deep SMI (>1 mm) → LNM OR 3.00.
 
 ### Favorable vs. Unfavorable Histologic Criteria
 
@@ -421,11 +417,9 @@ After endoscopic resection reveals a malignant polyp, histologic features determ
 **Key data:**
 
 - Margins ≥1 mm: LNM/recurrence 0–2%; margins <1 mm: recurrence 21–33%.
-- Positive margins: OR 22 (95% CI 10.3–46.6) for unfavorable outcomes (31 studies, n=1900).
-- Poor differentiation: OR 8.27 (95% CI 4.6–14.6) for LNM (13 studies, n=7066).
-- LVI: OR 5.47 (95% CI 2.46–12.17) for LNM (8 studies); 45% of patients with LVI had LNM (16 case series, 351 patients).
-- Tumor budding: OR 4.59 (95% CI 3.44–6.13) for LNM (13 studies, n=7066). [[usmstf-2020-malignant-colorectal-polyps|USMSTF 2020]]'s own text describes buds as clusters of ≤5 cells while citing the ITBCC ≤4-cell definition above; it gives no Bd cut-off and notes budding is recommended, but not a required core element, in College of American Pathologists (CAP) synoptic reporting.
-- Pedunculated vs nonpedunculated: resection margin is the key factor for pedunculated polyps; depth of invasion for nonpedunculated.
+- Positive margins: OR 22 for unfavorable outcomes. OR for LNM: poor differentiation 8.27 · LVI 5.47 (45% of patients with LVI had LNM) · tumor budding 4.59.
+- [[usmstf-2020-malignant-colorectal-polyps|USMSTF 2020]] text describes buds as clusters of ≤5 cells (while citing the ITBCC ≤4-cell definition), gives no Bd cut-off, and notes budding is recommended but not a required core element in College of American Pathologists (CAP) synoptic reporting.
+- Key factor: resection margin for pedunculated polyps; depth of invasion for nonpedunculated.
 - **Also an indication for surgery:** any cancer in a lesion resected **piecemeal**, or in a pedunculated polyp that could not be **oriented** for pathology. Each risk factor is weighed against surgical risk and comorbidity ([[#Multidisciplinary Management]]).
 
 **Recommendation 4b (Strong; moderate evidence):** Pedunculated malignant polyps should be considered at high risk of residual or recurrent cancer if they have any of: poor tumor differentiation, lymphovascular invasion, or tumor within 1 mm of the resection margin.
@@ -453,11 +447,11 @@ After endoscopic resection reveals a malignant polyp, histologic features determ
 - Presence or absence of lymphovascular invasion
 - Suggested additions: specimen integrity, polyp size, polyp morphology (pedunculated vs. sessile), tumor budding (counted in the hotspot)
 
-**How the specimen must be handled to make that report possible** ([[weo-2024-large-colorectal-lst-consensus]]; all **Strong** unless noted, quality Very low for the first three):
+**Specimen handling for that report** ([[weo-2024-large-colorectal-lst-consensus]]; **Strong** unless noted, quality Very low for the first three):
 
-- **Pin the en bloc specimen in the endoscopy room** — not later, not by the lab.
-- **Embed carefully** enough to produce well-oriented stained sections.
-- **Cut at 2–3 mm intervals** throughout the specimen, **along parallel lines**.
+- **Pin the en bloc specimen in the endoscopy room.**
+- **Embed carefully** for well-oriented stained sections.
+- **Cut at 2–3 mm intervals**, **along parallel lines**.
 - Read by a **pathologist specialized in GI sections** (**Strong**/Moderate); with submucosal invasion, a **second pathologist can be considered** (Conditional/Moderate).
 - With submucosal invasion, consider **desmin** (marks the muscularis mucosae, so depth can be measured), **D2-40** (lymphatic invasion) and **elastic fiber staining such as Elastica van Gieson** (venous invasion) (Conditional/Low).
 - **R0 = no neoplasia at the resection margins** (Conditional/Low).
@@ -471,19 +465,18 @@ After endoscopic resection reveals a malignant polyp, histologic features determ
 | **Deep (≥1000 μm)** SMI, none of the three | **Shared decision making** — patient, endoscopist, pathologist, surgeon — on further resection vs close follow-up (Conditional/Low) |
 | **Deep (≥1000 μm)** SMI **with any** of the three | **Refer for surgical and oncologic evaluation** (**Strong**/High) |
 
-- **Inadvertent piecemeal resection of an invasive cancer is not automatically a failure:** among 142 such cases in 3372 LSTs, **no residual cancer was found where the deep margin was R0**; nodal-metastasis risk tracked **poor differentiation and lymphovascular invasion** ([[weo-2024-large-colorectal-lst-consensus]]).
-- **Follow-up after resection of a ≥20 mm LST:** **6 months after piecemeal** resection (**Strong**/Moderate); **1–3 years after en bloc R0**, whether or not high-grade dysplasia or intramucosal carcinoma was present (Conditional/Low for both) — that later exam looks for synchronous and metachronous lesions, not residual disease. Recurrence, when it happens, is usually small and endoscopically treatable (**>90%** success across 213 recurrences). General intervals: [[colonoscopy-surveillance]].
+- **Inadvertent piecemeal resection of an invasive cancer is not automatically a failure:** **no residual cancer where the deep margin was R0**; nodal-metastasis risk tracked **poor differentiation and lymphovascular invasion** ([[weo-2024-large-colorectal-lst-consensus]]).
+- **Follow-up after resection of a ≥20 mm LST:** **6 months after piecemeal** (**Strong**/Moderate); **1–3 years after en bloc R0**, with or without high-grade dysplasia or intramucosal carcinoma (Conditional/Low for both) — for synchronous and metachronous lesions, not residual disease. Recurrence is usually small and endoscopically treatable (**>90%** success). General intervals: [[colonoscopy-surveillance]].
 - **After EMR, same-day discharge is reasonable** in the proper setting once the post-endoscopy care unit shows no immediate complication (**Strong**/High).
 
 ### Multidisciplinary Management
 
 **Recommendation 6 (Weak; low-quality evidence):** Establish communication among the gastroenterologist, pathologist, oncologist, surgeon, and patient for management of malignant polyps.
 
-- Overall colon cancer surgical mortality: 1–8% (age- and comorbidity-dependent).
-- Surgical decision is individualized: patient age, comorbidities, preferences, AND polyp features (size, histology, completeness of resection).
-- Healthy patient with any unfavorable histologic criterion: surgical resection generally advisable.
-- Poor surgical candidate with a tumor that has no unfavorable histologic features: surgery clearly should be avoided.
-- Elderly with several comorbidities: forgoing surgery may be appropriate even with an unfavorable feature. Young patient at very low surgical risk: may choose surgery even when all histology is favorable.
+- Colon cancer surgical mortality 1–8% (age- and comorbidity-dependent); decision weighs age, comorbidities, preferences AND polyp features (size, histology, completeness of resection).
+- Healthy patient + any unfavorable histologic criterion → surgery generally advisable.
+- Poor surgical candidate + no unfavorable histologic features → surgery clearly should be avoided.
+- Elderly with several comorbidities → forgoing surgery may be appropriate even with an unfavorable feature; young, very low surgical risk → may choose surgery even with all-favorable histology.
 - Residual-cancer risk similar to surgical mortality → shared decision-making.
 
 ---
@@ -492,9 +485,9 @@ After endoscopic resection reveals a malignant polyp, histologic features determ
 
 - Endoscopy first-line for all benign colorectal lesions; refer to advanced endoscopist (not surgery) when unable to remove confidently
 - Use CO2 insufflation (reduces post-procedure pain, faster absorption if perforation)
-- **Why it matters — endoscopic resection of a nonmalignant colon polyp is more cost-effective, with a lower adverse-event rate, than surgical resection**, yet many such polyps are still sent to surgery because a colonoscopist who does not do complex polypectomy misjudges a "large" polyp as malignant ([[aga-2021-colonoscopy-quality]])
-- **Polypectomy quality is variable: residual neoplasia is found at approximately 14% of post-polypectomy sites** ([[aga-2021-colonoscopy-quality]])
-- **Forceps are never the primary modality for a polyp >5 mm** ([[aga-2021-colonoscopy-quality]]); the size-by-size forceps rules are above
+- **Endoscopic resection of a nonmalignant colon polyp is more cost-effective, with fewer adverse events, than surgery** — yet many are sent to surgery when a colonoscopist who does not do complex polypectomy misjudges a "large" polyp as malignant ([[aga-2021-colonoscopy-quality]])
+- **Residual neoplasia at approximately 14% of post-polypectomy sites** ([[aga-2021-colonoscopy-quality]])
+- **Forceps are never the primary modality for a polyp >5 mm** ([[aga-2021-colonoscopy-quality]])
 
 **Graded quality recommendations ([[usmstf-2020-endoscopic-removal]]):**
 
@@ -504,9 +497,8 @@ After endoscopic resection reveals a malignant polyp, histologic features determ
 | *"We suggest measuring and reporting the **proportion of patients undergoing colonoscopy who are referred to surgery for benign colorectal lesion management**."* | **Conditional; moderate**-quality evidence |
 | *"We suggest the use of polypectomy **competency assessment tools**, such as **Direct Observation of Polypectomy Skills (DOPyS)** and/or the **Cold Snare Polypectomy Competency Assessment Tool (CSPAT)**, in endoscopic training programs, and in practice improvement programs."* | **Conditional; low**-quality evidence |
 
-- **Why competency is measured separately from detection:** polypectomy competency varies widely between colonoscopists — a prospective observational study of 13 high-volume screening colonoscopists at a US academic center found **overall competency rates of 30%–90%**, and those scores **did not correlate with [[colonoscopy|adenoma detection rate or withdrawal time]]**. Detection skills and resection skills are separate.
-- Adverse events to measure and report: **bleeding, perforation, hospital admissions, and the number of benign colorectal lesions referred for surgical management.** Resection method should be documented in the procedure report.
-- The guideline body does not enumerate the individual scored items within DOPyS or CSPAT; they are in its Appendix 4.
+- **Competency is separate from detection:** overall polypectomy competency **30%–90%** among high-volume screening colonoscopists, **not correlated with [[colonoscopy|adenoma detection rate or withdrawal time]]**.
+- Adverse events to measure and report: **bleeding, perforation, hospital admissions, and the number of benign colorectal lesions referred for surgical management.**
 
 ---
 

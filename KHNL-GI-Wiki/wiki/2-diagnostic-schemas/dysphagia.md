@@ -3,9 +3,10 @@ title: "Dysphagia"
 category: diagnostic-schema
 tags: [dysphagia, esophageal, oropharyngeal, motility, achalasia, eosinophilic-esophagitis, odynophagia, globus]
 created: 2026-06-04
-updated: 2026-11-14
+updated: 2026-12-12
 sources: [asge-2014-dysphagia, acg-2020-esophageal-physiologic-testing, chicago-v4-2021-esophageal-dysmotility, acg-2025-egd-quality, acg-2021-gerd, aga-2024-esophageal-immunity-infection, rome-v-2026-functional-esophageal-disorders]
 quality_reviewed: 2026-11-14
+verified: 2026-12-12
 ---
 
 ## Contents
@@ -41,7 +42,7 @@ quality_reviewed: 2026-11-14
 
 ### Bolus Pattern in Esophageal Dysphagia
 
-The single most useful historical discriminator ([[asge-2014-dysphagia]]):
+Typical patterns ([[asge-2014-dysphagia]]):
 
 | Pattern | Points to |
 |---|---|
@@ -53,7 +54,7 @@ The single most useful historical discriminator ([[asge-2014-dysphagia]]):
 ### Symptoms That Are Not Dysphagia
 
 - **Odynophagia** — painful swallowing. An appropriate indication for EGD in its own right ([[acg-2025-egd-quality]]) and an alarm feature ([[rome-v-2026-functional-esophageal-disorders]]).
-- **[[globus|Globus]]** — sensation of a lump in the throat *between* swallows (Rome V esophageal [[disorders-of-gut-brain-interaction|disorder of gut–brain interaction (DGBI)]] **A4**). Diagnosis **requires the absence of dysphagia and of alarm features (odynophagia, weight loss)**; initial evaluation is examination of the neck followed by laryngoscopy ([[rome-v-2026-functional-esophageal-disorders]]).
+- **[[globus|Globus]]** — sensation of a lump in the throat occurring *between meals* (Rome V esophageal [[disorders-of-gut-brain-interaction|disorder of gut–brain interaction (DGBI)]] **A4**). Diagnosis **requires the absence of dysphagia and of alarm features (odynophagia, weight loss)**; initial evaluation is examination of the neck followed by laryngoscopy ([[rome-v-2026-functional-esophageal-disorders]]).
 - **[[functional-dysphagia|Functional dysphagia]]** — Rome V **A5**, and this schema's endpoint once endoscopy with biopsy, a barium study with a solid bolus, [[high-resolution-manometry|high-resolution manometry (HRM)]] and (where available) FLIP are all normal. Full criteria on [[functional-dysphagia]].
 
 ---
@@ -63,13 +64,12 @@ The single most useful historical discriminator ([[asge-2014-dysphagia]]):
 ### Oropharyngeal
 
 - **UES dysfunction and cricopharyngeal bar** — endoscopic dilation and injection therapy have been described for both; a cricopharyngeal bar is amenable to [[esophageal-dilation|dilation]] ([[asge-2014-dysphagia]]).
-- **Proximal esophageal web** — also amenable to dilation ([[asge-2014-dysphagia]]).
 
 ASGE 2014 does not list the neuromuscular and structural causes of oropharyngeal dysphagia; it addresses only how to separate it from esophageal dysphagia and what endoscopy adds.
 
 ### Esophageal
 
-**Mechanical / structural** — all amenable to dilation ([[asge-2014-dysphagia]]):
+**Mechanical / structural** — amenable to dilation except extrinsic compression ([[asge-2014-dysphagia]]):
 
 - **[[esophageal-stricture|Peptic stricture]]** — sequela of [[gerd|gastroesophageal reflux disease (GERD)]]; **up to 80% of all benign esophageal strictures**, though the incidence has fallen with widespread [[proton-pump-inhibitors|proton pump inhibitor (PPI)]] use
 - **[[eosinophilic-esophagitis|Eosinophilic esophagitis (EoE)]]** — a common benign cause, with rising reported prevalence
@@ -82,15 +82,16 @@ ASGE 2014 does not list the neuromuscular and structural causes of oropharyngeal
 
 - **[[achalasia]]** — dysphagia to solids *and* liquids; diagnosed on [[high-resolution-manometry|HRM]] ([[chicago-classification-v4|Chicago Classification]] types I–III)
 - **[[esophagogastric-junction-outflow-obstruction|EGJ outflow obstruction (EGJOO)]]** — a manometric pattern requiring corroboration with FLIP or timed barium plus symptoms
-- **[[distal-esophageal-spasm|Distal (diffuse) esophageal spasm]]** — premature contractions; **does not respond to dilation**
-- **[[hypercontractile-esophagus]]** (jackhammer) and **[[ineffective-esophageal-motility]]**
+- **[[distal-esophageal-spasm|Distal (diffuse) esophageal spasm]]** — premature contractions ([[chicago-v4-2021-esophageal-dysmotility]]); **does not respond to dilation** ([[asge-2014-dysphagia]])
+- **[[hypercontractile-esophagus]]** and **[[ineffective-esophageal-motility]]**
 - **[[esophageal-dysfunction-systemic-disease|Hypomotility secondary to connective tissue disease]]** (scleroderma and others) — **does not respond to dilation**
 
 **Mucosal / inflammatory:**
 
-- Erosive esophagitis from [[gerd]]; [[infectious-esophagitis|infectious esophagitis]] (*Candida*, herpes simplex virus [HSV], cytomegalovirus [CMV] — especially the immunocompromised; usually odynophagia); pill esophagitis (doxycycline, bisphosphonates, nonsteroidal anti-inflammatory drugs [NSAIDs], potassium chloride)
+- Erosive esophagitis from [[gerd]] ([[acg-2021-gerd]])
+- [[infectious-esophagitis|Infectious esophagitis]] (*Candida*, herpes simplex virus [HSV], cytomegalovirus [CMV] — especially the immunocompromised; dysphagia or odynophagia); medication-induced ulceration (e.g., doxycycline) ([[aga-2024-esophageal-immunity-infection]])
 
-**Immune-mediated / systemic** — endoscopy is often nonspecific, so keep a high index of suspicion:
+**Immune-mediated / systemic** — endoscopy is often nonspecific, so keep a high index of suspicion ([[aga-2024-esophageal-immunity-infection]]):
 
 - [[lymphocytic-esophagitis|Lymphocytic esophagitis]]
 - [[esophageal-dysfunction-systemic-disease|Esophageal manifestations of systemic disease]] — connective tissue disease (systemic sclerosis [SSc], mixed connective tissue disease [MCTD], systemic lupus erythematosus [SLE], Sjögren's, myositis), esophageal [[crohns-disease|Crohn's disease]], hypereosinophilic syndrome / eosinophilic granulomatosis with polyangiitis (EGPA), and dermatologic disease (esophageal lichen planus, pemphigus vulgaris)
@@ -105,26 +106,24 @@ ASGE 2014 does not list the neuromuscular and structural causes of oropharyngeal
 
 ```mermaid
 flowchart TD
-    A(["Esophageal dysphagia"]) --> B["Upper endoscopy with esophageal biopsies"]
-    B -- "Mucosal or mechanical cause" --> C(["Treat the lesion"])
-    B -- "None found" --> D["High-resolution manometry<br/>with provocative maneuvers"]
-    D -- "Major motor disorder" --> E(["Treat per the Chicago Classification v4.0 diagnosis"])
-    D -- "Borderline, or study cannot be completed" --> F["FLIP panometry"]
-    D -- "Normal" --> G["Timed upright barium esophagram<br/>with a 13 mm barium tablet"]
-    F -- "Obstruction confirmed" --> E
-    F -- "Normal" --> H(["Functional dysphagia"])
-    G -- "Abnormal emptying or tablet retention" --> E
-    G -- "Normal" --> H
+    A(["Obstructive esophageal symptoms"]) --> B["Endoscopy to evaluate for<br/>mucosal and mechanical processes"]
+    B -- "Abnormal" --> C(["Management proceeds accordingly"])
+    B -- "No cause found" --> D["High-resolution manometry<br/>(high-resolution impedance manometry)"]
+    D --> E["Provocative HRM: rapid drink challenge,<br/>standardized test meal — outflow obstruction"]
+    E --> F["Barium radiography — alternative or<br/>complementary approach to motor disorders"]
+    F --> G["FLIP — alternative or complementary<br/>approach to motor disorders"]
+    D -- "Borderline findings, or study cannot be completed (Key concept 4)" --> G
+    G -- "Normal FLIP and negative endoscopy (Rome V)" --> H(["Functional dysphagia likely"])
     class A start
-    class B,D,F,G test
-    class C,E act
+    class B,D,E,F,G test
+    class C act
     class H stop
 ```
 
-*Workup of esophageal dysphagia after endoscopy*
-*Source: redrawn from the obstructive-symptom arm of ACG 2020 Figure 1, with the normal-FLIP endpoint as Rome V states it*
+*Workup of obstructive esophageal symptoms*
+*Source: redrawn from the obstructive arm of ACG 2020 Figure 1 (a linear sequence); the FLIP shortcut is built from ACG 2020 Key concept 4 and the normal-FLIP endpoint from Rome V's Dallas Classification statement*
 *[[acg-2020-esophageal-physiologic-testing|ACG 2020: Clinical Use of Esophageal Physiologic Testing]] · [[rome-v-2026-functional-esophageal-disorders|Functional Esophageal Disorders (Rome V, 2026)]]*
-*FLIP = functional lumen imaging probe*
+*HRM = high-resolution manometry · FLIP = functional lumen imaging probe*
 
 > [!pitfall] A normal-looking esophagus still needs biopsies
 > Take **≥6 biopsies from ≥2 levels (proximal/mid *and* distal)** in anyone reporting dysphagia when endoscopy shows no cause — EGD quality indicator 4, performance target **>90%**, grade 2B ([[acg-2025-egd-quality]]). Biopsies taken with dilation confer no extra perforation risk ([[asge-2014-dysphagia]]), and EoE may be missed if biopsies are taken on PPI therapy or in a fibrostenotic phenotype ([[rome-v-2026-functional-esophageal-disorders]]).
@@ -135,7 +134,7 @@ flowchart TD
 
 - **[[upper-endoscopy|EGD]]** — first-line for esophageal dysphagia: direct visualization, biopsy, and therapeutic [[esophageal-dilation|dilation]]. Retroflex before dilating to look for malignancy or varices in the gastric cardia ([[asge-2014-dysphagia]]).
 - **Videofluoroscopy** — test of choice for suspected **oropharyngeal** dysphagia ([[rome-v-2026-functional-esophageal-disorders]]).
-- **Barium esophagram** — use a **standardized, upright, timed protocol**, and **include a 13 mm barium tablet**: abnormal tablet passage or retention indicates an obstructive process at the EGJ (Recommendation 4, conditional / very low; Key concept 2 — [[acg-2020-esophageal-physiologic-testing]]). Solid boluses (tablet, cookie, marshmallow) detect subtle strictures, obstructive lesions and paraesophageal hernias missed at endoscopy ([[rome-v-2026-functional-esophageal-disorders]]).
+- **Barium esophagram** — use a **standardized, upright, timed protocol**, and **include a 13 mm barium tablet**: abnormal tablet passage or retention can indicate an obstructive process at the EGJ (Recommendation 4, conditional / very low; Key concept 2 — [[acg-2020-esophageal-physiologic-testing]]). Solid boluses (tablet, cookie, marshmallow) detect subtle strictures, obstructive lesions and paraesophageal hernias missed at endoscopy ([[rome-v-2026-functional-esophageal-disorders]]).
 - **[[high-resolution-manometry|HRM]]** — the test for motility disorders; **HRM over conventional line-tracing manometry** (strong / moderate), with **provocative maneuvers added to the protocol** to raise diagnostic yield (conditional / low) — protocol detail on [[high-resolution-manometry]]. Interpreted by the [[chicago-classification-v4|Chicago Classification v4.0]].
 - **[[flip-panometry|FLIP]]** — **complements HRM when HRM findings are borderline** (conditional / low), and **FLIP topography may be used when a manometry study cannot be completed** (e.g. catheter placement failure despite endoscopic attempts) ([[acg-2020-esophageal-physiologic-testing]]).
 - **Ambulatory [[reflux-testing|reflux testing]]** ([[ambulatory-reflux-monitoring]]) — when [[gerd|GERD]] is the suspected driver of the dysphagia or of a peptic stricture.
@@ -156,9 +155,9 @@ The question that decides whether the diagnostic EGD becomes a therapeutic one (
 
 - **Dysphagia begins at a luminal diameter of ≤13 mm**; a modified diet is usually tolerated at **15 mm** and a regular diet at **18 mm** ([[asge-2014-dysphagia]]).
 
-> [!pearl] Empiric large-bore dilation — the newer position reverses the older one
-> **Rome V (2026):** empiric bougie dilation to **50–54 Fr** benefited **68%–85%** of patients with unexplained food dysphagia, probably treating subtle proximal abnormalities routine testing misses; balloon dilation at the EGJ had limited utility ([[rome-v-2026-functional-esophageal-disorders]]).
-> **ASGE 2014** took the opposite view — several studies of 50 F dilation with a normal endoscopy failed to improve dysphagia scores, and perforation risk may outweigh benefit, **especially with undiagnosed EoE** ([[asge-2014-dysphagia]]).
+> [!pitfall] Empiric large-bore dilation — the US guideline and Rome V disagree
+> **ASGE 2014 (US guideline, governs here):** several studies of large-bore (50F) dilation with normal endoscopic findings failed to improve dysphagia scores, and perforation risk may outweigh benefit, **especially with undiagnosed EoE** ([[asge-2014-dysphagia]]).
+> **Rome V (2026, international consensus):** empiric bougie dilation to **50–54 Fr** benefited **68%–85%** of patients with unexplained food dysphagia, probably treating subtle proximal abnormalities routine testing misses; balloon dilation at the EGJ had limited utility ([[rome-v-2026-functional-esophageal-disorders]]).
 > Rome V requires EoE and GERD to be excluded, by antisecretory therapy plus endoscopy with biopsy, before functional dysphagia is diagnosed.
 
 ---
@@ -168,8 +167,8 @@ The question that decides whether the diagnostic EGD becomes a therapeutic one (
 - **Dysphagia is itself an alarm symptom.** Endoscopy is the **first test** for patients presenting with dysphagia or other alarm symptoms — **weight loss** and **gastrointestinal (GI) bleeding** — and for patients with multiple risk factors for [[barretts-esophagus|Barrett's esophagus]]: strong recommendation, low quality evidence ([[acg-2021-gerd]]).
 - **Odynophagia** and **food impaction** are appropriate indications for EGD alongside dysphagia ([[acg-2025-egd-quality]]).
 - EGD's diagnostic yield was **54%** in patients over 40 presenting with dysphagia together with heartburn, odynophagia and weight loss ([[asge-2014-dysphagia]]).
-- **[[ingested-foreign-body|Acute food impaction]]** — see [[ingested-foreign-body]] for the timing of endoscopy; strongly associated with [[eosinophilic-esophagitis|EoE]] and rings.
-- **Odynophagia or weight loss excludes a [[globus]] diagnosis** — reassurance is not the answer in a patient with either ([[rome-v-2026-functional-esophageal-disorders]]).
+- **[[ingested-foreign-body|Acute food impaction]]** — see [[ingested-foreign-body]] for the timing of endoscopy.
+- **Odynophagia or weight loss excludes a [[globus]] diagnosis** ([[rome-v-2026-functional-esophageal-disorders]]).
 - **Esophageal stasis** from [[achalasia]], a diverticulum or a tight stricture may require a prolonged fast or a nasogastric tube before endoscopy, to minimize aspiration risk ([[asge-2014-dysphagia]]).
 
 ---
@@ -188,4 +187,5 @@ The question that decides whether the diagnostic EGD becomes a therapeutic one (
 4. [[acg-2021-gerd|ACG 2021 Clinical Guideline: Diagnosis and Management of GERD]]
 5. [[aga-2024-esophageal-immunity-infection|AGA Clinical Practice Update on Esophageal Dysfunction Due to Disordered Immunity and Infection: Expert Review (2024)]]
 6. [[acg-2025-egd-quality|ACG/ASGE 2025: Quality Indicators for Upper GI Endoscopy (EGD)]]
+7. [[rome-v-2026-functional-esophageal-disorders|Functional Esophageal Disorders (Rome V, 2026)]]
 7. [[rome-v-2026-functional-esophageal-disorders|Functional Esophageal Disorders (Rome V, 2026)]]
