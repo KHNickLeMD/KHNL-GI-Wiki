@@ -105,7 +105,7 @@ Numbered from the lumen outward ([[aga-2022-subepithelial-lesions]]). Layer of o
 | [[gastrointestinal-stromal-tumor\|GIST]] | 4th (rarely 2nd/3rd) | Hypoechoic; smooth round if low-risk | CD117+ (95%), DOG1+ (use when CD117−); spindle 70% / epithelioid 20% / mixed 10% |
 | Leiomyoma | 2nd, 3rd, or 4th | Hypoechoic, well-circumscribed; mostly esophageal | CD117−/CD34−, **desmin+ / smooth muscle actin (SMA)+** (separates from GIST) |
 | Granular cell tumor | 2nd or 3rd | Hypoechoic, heterogeneous; mostly esophageal "submucosal pill" | Schwann-cell origin, **S-100+**; malignancy rare (>4 cm) |
-| Glomus tumor | 3rd & 4th | Hypo-/hyperechoic, internal hyperechoic foci (calcification), prominent Doppler (hypervascular); usually antrum | Actin+/vimentin+, CD117−/chromogranin−/CEA−/NSE− |
+| Glomus tumor | 3rd & 4th | Hypo-/hyperechoic, internal hyperechoic foci (calcification), prominent Doppler (hypervascular); usually antrum | Actin+/vimentin+, CD117−/chromogranin−/carcinoembryonic antigen (CEA)−/neuron-specific enolase (NSE)− |
 | Inflammatory fibroid polyp | 3rd or 4th | Hypo- to hyperechoic, indistinct margin, homogeneous; ulcerated overlying mucosa, 2–5 cm | Sessile solitary polyp |
 | Brunner's gland hyperplasia | 2nd & 3rd | Hyperechoic with anechoic areas (ducts), smooth margin | Duodenal bulb, usually single |
 | Lymphangioma | 3rd | Anechoic with internal septa | More common in intestine; easily compressed |
@@ -138,7 +138,7 @@ Assess:
 6. **Regional lymph nodes** (malignant features)
 7. **Extrinsic vs. intramural** (EUS: 92% sensitivity, 100% specificity for this distinction)
 
-EUS imaging alone has only 43–50% diagnostic accuracy for solid nonlipomatous SEL. For **predicting malignant potential** specifically, EUS is **64% sensitive / 80% specific**, and interpretation is operator-dependent ([[aga-2022-subepithelial-lesions]]). **Tissue acquisition is required for a definitive diagnosis** of most solid SEL.
+EUS imaging alone has only 43–50% diagnostic accuracy for solid nonlipomatous SEL ([[acg-2023-subepithelial-lesions]]). For **predicting malignant potential** specifically, EUS is **64% sensitive / 80% specific**, and interpretation is operator-dependent ([[aga-2022-subepithelial-lesions]]). **Tissue acquisition is required for a definitive diagnosis** of most solid SEL.
 
 **Separating GIST from leiomyoma without tissue:** the two are indistinguishable on standard EUS. **Contrast-enhanced EUS and EUS elastography** discriminate them with **accuracy >95%** — **GIST hyperenhances**, **leiomyoma hypoenhances**.
 
@@ -197,7 +197,7 @@ Stylet, suction, fanning, and ROSE have **unproven** incremental yield. Jumbo/pa
 ### Step 4 — Cross-Sectional Imaging (CT/MRI)
 
 - Generally inferior to EUS for small lesions (CT misses lesions averaging 11 mm; EUS detects them)
-- CT/MRI: reserve for when EUS is unavailable, or for large GIST (staging, surgical planning, neoadjuvant imatinib decisions)
+- CT/magnetic resonance imaging (MRI): reserve for when EUS is unavailable, or for large GIST (staging, surgical planning, neoadjuvant imatinib decisions)
 - CT: 80–85% sensitivity for neoplastic vs. non-neoplastic gastric SEL, but performs poorly for small lesions
 
 ### Surveillance (if no tissue diagnosis and no resection)
@@ -236,7 +236,7 @@ AGA's BPA-8 statement box is written for all MP-derived SEL; the body text of th
 
 ### Indications for Prompt Resection
 
-- SEL causing **GI bleeding** or **obstructive symptoms** → resect regardless of size or confirmed diagnosis
+- SEL causing **symptoms** or **GI bleeding** → resection **may be justified** regardless of size and without a preresection diagnosis ([[acg-2023-subepithelial-lesions]] KC 1); AGA: ulcerated, bleeding or symptomatic SEL **should be considered** for resection
   - Exception: very large GIST → obtain tissue first to enable neoadjuvant imatinib
 - **GIST** (all nongastric; gastric >2 cm) → resect; metastatic risk rises significantly above 2 cm, up to 86% for >10 cm with high mitotic rate. Full action table: [[gastrointestinal-stromal-tumor|GIST]]
 
@@ -279,11 +279,11 @@ Presence of ≥2 of: irregular border, echogenic foci, cystic spaces → maligna
 |---|---|---|---|
 | Type 1 | [[atrophic-gastritis\|Atrophic gastritis]] → hypergastrinemia (antral G cells) | Indolent; multifocal common | **Endoscopic mucosal resection (EMR) or endoscopic submucosal dissection (ESD)** for prominent tumors ≤10 mm — no preference (Rec 9). Comparative data favor **ESD** on margins: R0 **95% (ESD) vs 83% (EMR)** (P = 0.17, not significant [NS]) and **lower vertical-margin involvement, 3% (ESD) vs 17% (EMR)** (P = 0.04); a smaller series found 0% vs 67%. ACG's reasoning for making no preference: the **indolent nature** of type 1 gNET makes it unclear whether ESD's higher R0 is clinically meaningful, and EMR has significantly shorter procedure time |
 | Type 2 | Multiple endocrine neoplasia type 1 (MEN-1) syndrome → hypergastrinemia | Low metastatic rate; multifocal | Endoscopic resection for debulking or bleeding control; EMR vs. ESD per local expertise |
-| Type 3 | Sporadic; no hypergastrinemia | More aggressive | ESD preferred for small (<1 cm), low-grade, no lymphadenopathy; positive margins require surgical resection |
+| Type 3 | Sporadic; no hypergastrinemia | More aggressive | ESD preferred over EMR for small (<1 cm), low-grade, no radiologic/EUS lymphadenopathy, not undergoing surgical resection (Rec 10); positive margins require surgical resection |
 
 **Size cut-points and intervals ([[aga-2022-subepithelial-lesions]]):**
 
-- **Type 1:** **<1 cm → may be surveyed without resection**; **<2 cm → EMR (or ESD) may be considered**; **larger → surgical removal**. NCCN: endoscopic surveillance with resection of prominent lesions **every 2–3 years**.
+- **Type 1:** **<1 cm → may be surveyed without resection**; **<2 cm → EMR (or ESD) may be considered**; **larger → surgical removal**. National Comprehensive Cancer Network (NCCN): endoscopic surveillance with resection of prominent lesions **every 2–3 years**.
 - **Type 2:** NCCN advises resecting the primary gastrinoma; if it is not resected, surveil and endoscopically resect **small (<2 cm)** gastric lesions.
 - **Type 3:** radical resection usually required; endoscopic resection only in the subset with smaller lesions and **no regional lymphadenopathy**.
 - Types 1 and 2 are both well-differentiated, have low mitotic indices, rarely metastasize, and are **<1–2 cm**. Type 3 may be well-differentiated but less-differentiated forms occur; a subset is aggressive, large, and resembles large-cell or small-cell carcinoma.
@@ -296,7 +296,7 @@ Presence of ≥2 of: irregular border, echogenic foci, cystic spaces → maligna
   - **Band-ligation EMR vs ESD:** band EMR R0 **96–100% vs 54–75%** for ESD (statistically higher, 2 studies, n=159) — band EMR draws up more deep submucosal tissue (speculative mechanism)
   - Underwater EMR: equivalent to ESD in R0 rate with shorter procedure time
 - 11–19 mm → more aggressive approach warranted; ≥20 mm → surgical evaluation
-- **After resection ([[aga-2022-subepithelial-lesions]]):** incidentally found, **completely resected <1 cm → no further surveillance**. **1–2 cm** → endoscopic techniques or transanal surgery if **T1 without nodal involvement**, then surveil with endoscopy **and EUS or magnetic resonance imaging (MRI) at 6 and 12 months**
+- **After resection ([[aga-2022-subepithelial-lesions]]):** incidentally found, **completely resected <1 cm → no further surveillance**. **1–2 cm** → endoscopic techniques or transanal surgery if **T1 without nodal involvement**, then surveil with endoscopy **and EUS or MRI at 6 and 12 months**
 - EUS for lymphadenopathy staging: not mandatory for small (<1 cm) incidental rectal NETs found at [[colonoscopy]] — primary excision often performed at time of discovery
 
 ### Duodenal NETs

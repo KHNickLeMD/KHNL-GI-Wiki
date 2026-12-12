@@ -3,9 +3,10 @@ title: "AGA Clinical Practice Update on Management of Subepithelial Lesions Enco
 category: source
 tags: [subepithelial-lesion, gist, eus, endoscopic-resection, leiomyoma, lipoma, carcinoid, aga]
 created: 2026-09-22
-updated: 2026-09-22
+updated: 2026-12-12
 sources: []
 raw: "GI Guidelines/AGA/AGA 2022 CPU Subepithelial Lesions in Routine Endoscopy.pdf"
+verified: 2026-12-12
 ---
 
 ## Bibliographic Info
@@ -16,7 +17,7 @@ raw: "GI Guidelines/AGA/AGA 2022 CPU Subepithelial Lesions in Routine Endoscopy.
 - **DOI:** [10.1016/j.cgh.2022.05.054](https://doi.org/10.1016/j.cgh.2022.05.054)
 - **Type:** guideline (American Gastroenterological Association [AGA] Institute Clinical Practice Update — Expert Review)
 
-**Format of the advice.** Ten **numbered Best Practice Advice statements (BPA 1–10)**, reproduced verbatim below. The Update attaches **no Grading of Recommendations Assessment, Development and Evaluation (GRADE) rating, no strength of recommendation, and no certainty-of-evidence label** to any statement — AGA Expert Reviews do not use a formal rating scheme.
+**Format of the advice.** Ten **numbered Best Practice Advice statements (BPA 1–10)**, reproduced verbatim below. The Update attaches **no Grading of Recommendations Assessment, Development and Evaluation (GRADE) rating, no strength of recommendation, and no certainty-of-evidence label** to any statement.
 
 ---
 
@@ -176,7 +177,7 @@ Categorized as **exposed vs non-exposed**, by whether the MP is breached and the
 ## Relevance to Wiki
 
 - [[subepithelial-lesion]] — the whole page: definition, 1-in-300 prevalence, EUS 5-layer/echogenicity framework, Table 1 differential, Table 2 resection techniques, and the size/symptom-driven management rules.
-- [[gastrointestinal-stromal-tumor]] — the size×site×mitotic-index metastasis-risk numbers, the ≤2 cm gastric surveillance rule (BPA 8), the >2 cm resection rule (BPA 9), and the high-risk EUS features that mandate surgical evaluation.
+- [[gastrointestinal-stromal-tumor]] — the size×site×mitotic-index metastasis-risk numbers, EUS surveillance of MP-derived SEL <2 cm (BPA 8) and of gastric GIST ≤2 cm (narrative text), the >2 cm resection rule (BPA 9), and the high-risk EUS features that mandate surgical evaluation.
 - [[gastroenteropancreatic-neuroendocrine-tumors]] — the gastric type 1/2/3 classification and the site-specific size cutoffs for resection vs surveillance.
 - [[endoscopic-ultrasound]] — layer-of-origin and echogenicity characterization; FNA vs FNB accuracy by lesion size; contrast-enhanced EUS/elastography for GIST vs leiomyoma.
 - [[endoscopic-full-thickness-resection]], [[endoscopic-submucosal-dissection]] — indications, limitations, and adverse-event rates in Table 2; STER as a technique.
@@ -188,9 +189,9 @@ Categorized as **exposed vs non-exposed**, by whether the MP is breached and the
 ## Contradictions / Open Questions
 
 - **The surveillance interval for small GISTs is explicitly unestablished.** The Update states the optimal interval for <2 cm gastric GISTs without high-risk features has not been established and that practice varies by region; annual surveillance is what is commonly done, not what is proven.
-- **BPA 8 and BPA 9 do not cover the same lesions.** BPA 8 advises EUS surveillance for **MP-derived SELs <2 cm** (i.e. before a tissue diagnosis exists); BPA 9 advises resection for **GISTs >2 cm** once GIST is established. Gastric GISTs of **2–4 cm without high-risk features** sit between them and are handled by multidisciplinary decision with a confirmed low mitotic index, not by either BPA alone.
+- **BPA 8 and BPA 9 do not cover the same lesions.** BPA 8 advises EUS surveillance for **MP-derived SELs <2 cm** (i.e. before a tissue diagnosis exists); BPA 9 advises considering resection for **gastric GISTs >2 cm**. Within BPA 9, some gastric GISTs of **2–4 cm without high-risk features** can be removed **endoscopically** (advanced resection) — decided in a multidisciplinary fashion, with confirmation of a low mitotic index (or Ki-67) and no metastatic disease on cross-sectional imaging; unfavorable location → surgery.
 - **EUS alone is not sufficient to determine malignant potential** — sensitivity 64%, specificity 80%, operator-dependent. GIST and leiomyoma are indistinguishable on standard EUS; separating them needs contrast-enhanced EUS/elastography or tissue with immunohistochemistry (CD117/DOG1 vs desmin/smooth muscle actin [SMA]).
-- **Mitotic index frequently cannot be obtained from EUS-FNA**, which is the parameter the resect-vs-surveil decision for 2–4 cm gastric GIST turns on.
+- **Mitotic index frequently cannot be obtained from EUS-FNA**, yet a confirmed low mitotic index (or Ki-67) is required before endoscopic rather than surgical removal of a 2–4 cm gastric GIST.
 - **Evidence for ESD/STER in SEL is limited to retrospective single-center studies and case series**, and FTR device experience in the upper GI tract is limited.
 
 ---
