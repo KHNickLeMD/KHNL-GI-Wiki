@@ -6,6 +6,28 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-12] update | Card pass — dedup, stale re-cards, card quality review ($6 cap, manual)
+
+**Dedup:** `anki-dupes.mjs` → 0 unjudged candidate pairs; nothing to merge.
+
+**Stale re-cards (verified pages; all closed with `page_updated: 2026-12-12`):**
+- `flip-panometry` — notes still matched the verified page; +1 note [fe1117] (achalasia suspected despite normal IRP → FLIP); ASGE 2026 Statement 16 added to [fe1111] Back Extra. 21 → 22 notes.
+- `dysphagia` — every new page fact already carded on its owner page (esophageal-dilation, upper-endoscopy, EoE, functional-dysphagia, GERD, Chicago); [d7f115] Back Extra rewritten to page wording. 6 → 6.
+- `subepithelial-lesion` — +4 notes (CT/MRI only when EUS unavailable [e81014]; sampling route by layer [e81015]; granular cell tumor options [e81016]; ESMR size and cautions [e81017]); [e81008] recut (was over the word cap); [e81004] re-sourced to ACG 2023; [e81012] Back Extra corrected ("give" → "consider" antibiotics; esophageal cysts only). NET facts left to the GEP-NET owner page. 12 → 16.
+- Not carded, on purpose: `peginterferon-alfa-2a`, `li-rads-treatment-response` (standing skips).
+
+**Card quality review (`cards_reviewed: 2026-12-12`):**
+- `aki-in-cirrhosis` — baseline-creatinine notes [3c21b0] + [3c21a1] merged. 19 → 18.
+- `acute-diarrhea` — all facts matched; duplicate loperamide line dropped from [ad9020]. 19 → 19.
+- `bariatric-surgery` — retired block [ba2115] still held full text; replaced with a merge reason. 19 → 19.
+- `disorders-of-gut-brain-interaction` — [b10051] "never" → "should not be prescribed" (page wording); duplicate Back Extra line trimmed. 19 → 19.
+- `chronic-idiopathic-constipation` — [40b161] retired (tested an example trigger, not a threshold). 18 → 17.
+- `hepatic-hydrothorax` — [da0007] re-sourced to AGA 2025 (page credits the SBE definition there); [da0004] "occult" wording corrected. 18 → 18.
+- `infections-in-ibd`, `immune-checkpoint-inhibitor-hepatitis` — all facts matched; no change needed.
+- Skipped: `gastroenteropancreatic-neuroendocrine-tumors` (NCCN-sourced, page unverified; awaits Nick's NCCN decision); `nitazoxanide` (0 active notes).
+
+---
+
 ## [2026-12-12] lint | Quality review sweep ($10 cap, manual)
 
 **Skipped:** top 10 review-queue rows (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, gastric-adenocarcinoma, cholangiocarcinoma, esophageal-cancer) all cite an NCCN source page, which cannot be verified (EULA); still waiting on Nick's NCCN decision. pancreatic-fluid-collection-drainage (first non-NCCN row) would need ACG 2024 AP (5,200-word source page) + SAGES 2026 verified first, which won't fit $10, so this pass took the first non-NCCN row that can finish: [[flip-panometry]].
