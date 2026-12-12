@@ -3,7 +3,7 @@ title: "Hepatitis C in Pregnancy"
 category: disease-script
 tags: [hepatitis-c, hcv, pregnancy, vertical-transmission, perinatal, hpb, liver]
 created: 2026-05-19
-updated: 2026-11-11
+updated: 2026-12-12
 sources: [aasld-idsa-2023-hcv, acg-2016-liver-disease-pregnancy, aasld-2021-reproductive-liver, aga-2024-pregnancy-gi-liver]
 quality_reviewed: 2026-11-11
 verified: 2026-11-30
@@ -38,7 +38,7 @@ verified: 2026-11-30
 
 *Management is driven by **vertical-transmission risk**, not by maternal disease activity — HCV rarely requires urgent therapy and treatment can generally wait until after delivery. Maternal fibrosis staging uses the general cutoffs on [[hepatitis-c]].*
 
-- **Pregnancy does not alter the course of HCV, and no HCV-specific monitoring is needed during pregnancy or postpartum** ([[aasld-2021-reproductive-liver]]). Alanine aminotransferase (ALT) declines in the 2nd/3rd trimester and rebounds postpartum; viral load peaks in the 3rd trimester then returns to pre-pregnancy levels after delivery. Unlike hepatitis B, postpartum HCV flares have not been described ([[acg-2016-liver-disease-pregnancy]]).
+- **Pregnancy does not alter the course of HCV, and no HCV-specific monitoring is needed during pregnancy or postpartum** ([[aasld-2021-reproductive-liver]]). Alanine aminotransferase (ALT) declines in the 2nd/3rd trimester and rebounds postpartum; viral load peaks in the 3rd trimester then returns to pre-pregnancy levels after delivery. Unlike [[chronic-hepatitis-b|hepatitis B]], postpartum HCV flares have not been described ([[acg-2016-liver-disease-pregnancy]]).
 - Anti-HCV positivity carries **1.6-fold higher odds of preterm birth** (meta-analysis, 5,218 women) — confounding by substance use, comorbidity and socioeconomic status is unmeasured ([[aasld-2021-reproductive-liver]]).
 - **When transmission happens:** intrapartum events account for up to 40% of cases; the **peripartum period is the highest-risk window** ([[aasld-2021-reproductive-liver]]).
 
@@ -70,7 +70,7 @@ ACG 2016 gives the transmission risk at birth as 3–10%, highest with HIV co-in
   - HELLP (hemolysis, elevated liver enzymes, low platelets) syndrome
 - [[drug-induced-liver-injury]] — medication history
 - [[autoimmune-hepatitis]] — ALT flares most likely postpartum ([[aasld-2021-reproductive-liver]])
-- [[chronic-hepatitis-b]] — test hepatitis B surface antigen (HBsAg) for co-infection
+- Hepatitis B co-infection — test hepatitis B surface antigen (HBsAg) for co-infection
 
 ---
 

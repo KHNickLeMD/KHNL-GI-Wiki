@@ -3,7 +3,7 @@ title: "Globus"
 category: disease-script
 tags: [esophagus, dgbi, globus, throat, functional, rome-v]
 created: 2026-11-05
-updated: 2026-11-11
+updated: 2026-12-12
 sources: [rome-v-2026-functional-esophageal-disorders]
 quality_reviewed: 2026-11-11
 verified: 2026-11-30
@@ -43,9 +43,9 @@ Globus is a **persistent or intermittent, nonpainful sensation of a lump or fore
 **Where the exclusion thresholds live:** the reflux-burden cut-offs behind criterion 2 (acid exposure time bands, reflux-episode counts, mean nocturnal baseline impedance, Lyon Consensus 2.0) are on [[ambulatory-reflux-monitoring]]; the manometric criteria for each exclusionary diagnosis in criterion 3 are on [[chicago-classification-v4]]. Across all five E-DGBIs, [[eosinophilic-esophagitis|eosinophilic esophagitis (EoE)]] must first be excluded by **histology (<15 eosinophils/high power field)** in the appropriate clinical context.
 
 > [!pitfall] A gastric inlet patch rules out the diagnosis
-> A disorder of gut–brain interaction requires the **absence of a mucosal abnormality**, so finding a proximal gastric inlet patch **precludes** the globus DGBI label ([[rome-v-2026-functional-esophageal-disorders]]). Rome V also **downgraded** the clinical impact of the inlet patch; Rome IV was more supportive of ablation.
+> A disorder of gut–brain interaction (DGBI) requires the **absence of a mucosal abnormality**, so finding a proximal gastric inlet patch **precludes** the globus DGBI label ([[rome-v-2026-functional-esophageal-disorders]]). Rome V also **downgraded** the clinical impact of the inlet patch; Rome IV was more supportive of ablation.
 
-- **Dysphagia or odynophagia is not globus.** Their presence, or any alarm feature (weight loss), redirects the workup — see [[dysphagia]].
+- **Dysphagia or odynophagia is not globus.** Their presence, or any alarm feature (weight loss), redirects the workup to the dysphagia pathway.
 - The sensation **occurring during meals** rather than between them also argues against the diagnosis.
 
 ### Epidemiology and Natural History
@@ -112,7 +112,7 @@ flowchart TD
 
 Treatment follows a systematic order: rule out structural lesions → assess for GERD → psychobehavioral care.
 
-- **Antisecretory therapy:** 8-week empiric PPI trial, particularly when typical reflux symptoms coexist. **Response rates are modest, and PPI therapy should be discontinued if ineffective.** PCABs have not been studied in this context.
+- **Antisecretory therapy:** 8-week empiric [[proton-pump-inhibitors|PPI]] trial, particularly when typical reflux symptoms coexist. **Response rates are modest, and PPI therapy should be discontinued if ineffective.** [[potassium-competitive-acid-blockers|PCABs]] have not been studied in this context.
 - **[[antireflux-surgery|Antireflux surgery]] is not supported for globus alone.** In a trial of patients with proven GERD and atypical symptoms (including globus), both Nissen and Toupet fundoplication reduced reflux-symptom index scores — but more than half the cohort also had typical GERD symptoms and there was no control group, limiting interpretation.
 - **Gastric inlet patch ablation** ([[argon-plasma-coagulation|argon plasma coagulation]] or [[radiofrequency-ablation|radiofrequency]]) has shown symptomatic benefit in **small, low-quality, non-definitive** studies.
 

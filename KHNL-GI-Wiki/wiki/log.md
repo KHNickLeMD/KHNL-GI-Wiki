@@ -6,6 +6,21 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-12] lint | Lint pass ($10 cap, manual)
+
+**Ingest:** nothing qualified. 0 source pages at `ingest: partial`; git status clean (no untracked `raw/` files from the inbox sync). Audit of `raw/` against every source page's `raw:` field → only the known unmatched set (AGA/ASGE USMSTF twins ×7, NCCN ×3 — EULA skip, IANS 2024 — no text layer, 60 gated lectures). Backlog mode stays off.
+
+**Health check:** 0 unescaped alias pipes in tables; 0 `.DS_Store`; 0 stubs → *Expand stubs* nothing qualified.
+
+**Stalest pages** (the five oldest cite NCCN — skipped, waiting on Nick's NCCN decision; next three, layout/link/abbreviation only — no clinical claim changed, `verified:` kept; card files' `page_updated:` bumped, no carded fact touched):
+- [[hepatitis-c-in-pregnancy]] — hepatitis B link moved to first mention.
+- [[functional-dysphagia]] — *Mechanism* block moved out from under `### FLIP panometry` into its own `### Mechanism` under Assessment (one topic, one section; `## Contents` updated); EGJOO spelled out at first use. No card anchors on the moved block.
+- [[globus]] — DGBI spelled out; second in-body [[dysphagia]] schema link removed (the Differential Diagnosis pointer is the one); inline links to [[proton-pump-inhibitors]] and [[potassium-competitive-acid-blockers]].
+
+**Coverage gaps:** nothing qualified. #1 (per-oral cholecystoscopy) and #2 (hepatic artery thrombosis) still need a scope decision. #8 choledochal cyst: the queue row said "a mention on hepatic-cysts", but [[hepatic-cysts#Choledochal Cysts]] already holds the full verified ACG 2024 content (Todani table, malignancy risk, KC 49–50) with nine carded notes; a split would move those notes to new ids and drop their review history, and EASL 2025 adds only non-US surveillance-modality statements (#8, #11) where ACG KC 49b already rules. Row rewritten to put that decision to Nick; page not created. #9/#10 are likewise subsections of existing pages — same move-cost question, not started.
+
+---
+
 ## [2026-12-11] update | Card pass — dedup, stale re-cards, card quality review
 
 **Dedup:** 2 candidate pairs, both distinct (acute-appendicitis [a7a101]/[a7a102] vs intra-abdominal-abscess [a1a001] — different diseases); marked in ledger.

@@ -3,7 +3,7 @@ title: "Functional Dysphagia"
 category: disease-script
 tags: [esophagus, dgbi, dysphagia, flip, functional, rome-v]
 created: 2026-11-05
-updated: 2026-11-11
+updated: 2026-12-12
 sources: [rome-v-2026-functional-esophageal-disorders]
 quality_reviewed: 2026-11-11
 verified: 2026-11-30
@@ -13,6 +13,7 @@ verified: 2026-11-30
 - [[#Assessment]]
   - [[#Establishing the Diagnosis]]
   - [[#Epidemiology]]
+  - [[#Mechanism]]
 - [[#Differential Diagnosis]]
 - [[#Diagnostics]]
   - [[#FLIP panometry]]
@@ -34,7 +35,7 @@ Functional dysphagia is **the sensation of food sticking or passing abnormally t
 > 1. **Sense of solid and/or liquid foods sticking to, lodging in, or passing abnormally through the esophagus**
 > 2. **Absence of evidence that esophageal mucosal or structural abnormality is the cause of the symptom** — a normal esophagram with a tablet/marshmallow, or a normal functional lumen imaging probe (FLIP) study, may be supportive
 > 3. Absence of evidence that **[[gerd|gastroesophageal reflux disease (GERD)]]** (abnormal endoscopy ≥Los Angeles [LA] grade B esophagitis, or reflux burden by Lyon Consensus 2.0) **or nonreflux esophagitis** is the cause of the symptoms
-> 4. **Absence of disorders of esophagogastric junction (EGJ) obstruction and/or disorders of esophageal peristalsis** — [[achalasia]], conclusive [[esophagogastric-junction-outflow-obstruction|EGJOO]], absent contractility, [[hypercontractile-esophagus|hypercontractile esophagus]], [[distal-esophageal-spasm|distal esophageal spasm]] — **except [[ineffective-esophageal-motility|ineffective esophageal motility (IEM)]]**, per [[chicago-classification-v4|Chicago Classification version 4.0]]. A **normal solid test meal during high-resolution manometry (HRM) may be supportive**.
+> 4. **Absence of disorders of esophagogastric junction (EGJ) obstruction and/or disorders of esophageal peristalsis** — [[achalasia]], conclusive [[esophagogastric-junction-outflow-obstruction|EGJ outflow obstruction (EGJOO)]], absent contractility, [[hypercontractile-esophagus|hypercontractile esophagus]], [[distal-esophageal-spasm|distal esophageal spasm]] — **except [[ineffective-esophageal-motility|ineffective esophageal motility (IEM)]]**, per [[chicago-classification-v4|Chicago Classification version 4.0]]. A **normal solid test meal during high-resolution manometry (HRM) may be supportive**.
 >
 > Criteria fulfilled for the past 3 months, symptom onset ≥6 months before diagnosis, frequency **at least once a week**.
 
@@ -50,6 +51,15 @@ Functional dysphagia is **the sensation of food sticking or passing abnormally t
 - Early surveys estimated **7%–8%** of dysphagia was unexplained. A global Rome IV–based survey of nearly 55,000 individuals reported **3.2%** prevalence (3.5% female, 2.9% male) — but many of those cases likely included **oropharyngeal or structural causes not systematically excluded**.
 - In a large tertiary referral series, **only 2.4% of 694 patients had persistent dysphagia despite negative testing** — and FLIP was not used in that cohort.
 - Because FLIP identifies subtle EGJ or contractile abnormalities missed by standard testing, **the true prevalence is likely even lower**, and as FLIP is integrated earlier in the diagnostic pathway, the prevalence of **truly idiopathic functional dysphagia is anticipated to continue to decline**.
+
+### Mechanism
+
+Heightened esophageal perception rather than structural abnormality:
+
+- Mild bolus stasis and ineffective swallows occur in **asymptomatic** individuals, and dry solid boluses may need multiple swallows even in health — physiologic vs pathologic transit is hard to define.
+- Major motor disorders correlate strongly with impaired bolus transit; **normal motility or IEM may be seen with significant dysphagia and normal objective findings** — on upright high-resolution impedance manometry with 200 mL water, dysphagia was reported by **23%–25%** of those with normal motility or IEM despite no stasis or pressurization.
+- **Distensibility may be impaired despite normal bolus transit metrics**; nadir impedance during provocative swallows correlates with narrow luminal areas, i.e. less esophageal stretch underlying perceived bolus arrest.
+- **Hypervigilance, anxiety and fear of swallowing or choking** contribute to symptom severity regardless of whether organic abnormalities are present; rates of depression and somatization are higher, and acute stress can transiently disrupt esophageal motility.
 
 ---
 
@@ -97,13 +107,6 @@ FLIP gives real-time assessment of EGJ opening, esophageal wall distensibility, 
 - A subset previously classified as functional dysphagia under Rome IV actually had **EGJ abnormalities or borderline achalasia-like patterns** that would have been missed without FLIP.
 - **A normal FLIP** — adequate EGJ opening, distensibility and peristaltic response — **rules out mechanical causes and supports a perceptual origin** for the symptom.
 - **The Dallas Classification** recommends that with **negative endoscopy and normal FLIP metrics** (metric cut-offs on [[flip-panometry]]), functional dysphagia is likely and **can be diagnosed earlier in the workup**.
-
-**Mechanism** — heightened esophageal perception rather than structural abnormality:
-
-- Mild bolus stasis and ineffective swallows occur in **asymptomatic** individuals, and dry solid boluses may need multiple swallows even in health — physiologic vs pathologic transit is hard to define.
-- Major motor disorders correlate strongly with impaired bolus transit; **normal motility or IEM may be seen with significant dysphagia and normal objective findings** — on upright high-resolution impedance manometry with 200 mL water, dysphagia was reported by **23%–25%** of those with normal motility or IEM despite no stasis or pressurization.
-- **Distensibility may be impaired despite normal bolus transit metrics**; nadir impedance during provocative swallows correlates with narrow luminal areas, i.e. less esophageal stretch underlying perceived bolus arrest.
-- **Hypervigilance, anxiety and fear of swallowing or choking** contribute to symptom severity regardless of whether organic abnormalities are present; rates of depression and somatization are higher, and acute stress can transiently disrupt esophageal motility.
 
 ---
 
