@@ -3,7 +3,9 @@ title: "Subepithelial Lesion (SEL)"
 category: diagnostic-schema
 tags: [subepithelial-lesion, gist, leiomyoma, carcinoid, net, lipoma, eus, endoscopy]
 created: 2026-05-15
-updated: 2026-12-04
+updated: 2026-12-12
+quality_reviewed: 2026-12-12
+verified: 2026-12-12
 sources: [acg-2023-subepithelial-lesions, asge-2017-subepithelial-lesions, aga-2022-subepithelial-lesions]
 ---
 
@@ -74,7 +76,8 @@ Numbered from the lumen outward ([[aga-2022-subepithelial-lesions]]). Layer of o
 | Granular cell tumor | Esophagus | MM, SM | Rare | Yes |
 | Duplication/bronchogenic cyst | Esophagus/mediastinum | Any/extrinsic | Extremely rare | No |
 | [[variceal-upper-gi-bleeding\|Esophageal varices]] | Esophagus | SM | None | No |
-| Spine / xyphoid | Fundus | Extrinsic | None | No |
+| Spine | Esophagus | Extrinsic | None | No |
+| Xyphoid | Fundus | Extrinsic | None | No |
 | GIST | Stomach (most common) | MM, MP | Yes | Yes |
 | Heterotopic pancreas (pancreatic rest) | Gastric antrum | MM, SM, MP | Extremely rare | No (often) |
 | Schwannoma | Stomach | SM, MP | None | Yes |
@@ -124,7 +127,7 @@ Numbered from the lumen outward ([[aga-2022-subepithelial-lesions]]). Layer of o
 - Document lesion location, size estimate, and surface characteristics
 - If pillow sign positive + yellow color + no firmness → lipoma; confirm with CT if large (fat density). **No EUS or tissue needed**
 - If extrinsic compression suspected (moves with respiration) → EUS to confirm extrinsic vs. intramural origin
-- **Do not perform bite-on-bite biopsies before EUS** ([[acg-2023-subepithelial-lesions]]). [[aga-2022-subepithelial-lesions|AGA 2022]] sequences it the other way — forceps bite-on-bite, deep-well, or tunnel biopsies may be done first and sometimes establish the diagnosis (best practice advice [BPA] 1), with EUS reserved for indeterminate lesions or non-diagnostic forceps tissue (BPA 2). Follow American College of Gastroenterology (ACG) 2023 as the more recent guidance; the trade-off AGA accepts is that biopsy-first can save an EUS, the trade-off ACG avoids is fibrosis and bleeding before the lesion is characterized
+- **Do not perform bite-on-bite biopsies before EUS** ([[acg-2023-subepithelial-lesions]]). [[aga-2022-subepithelial-lesions|AGA 2022]] sequences it the other way — forceps bite-on-bite, deep-well, or tunnel biopsies may be done first and sometimes establish the diagnosis (best practice advice [BPA] 1), with EUS reserved for indeterminate lesions or non-diagnostic forceps tissue (BPA 2). Follow American College of Gastroenterology (ACG) 2023 as the more recent guidance; the trade-off AGA accepts is that biopsy-first can save an EUS; ACG's condition is that bite-on-bite comes only after EUS confirms the lesion is not vascular or extrinsic
 
 ### Step 2 — EUS Evaluation (preferred for all nonlipomatous SEL)
 
@@ -197,8 +200,8 @@ Stylet, suction, fanning, and ROSE have **unproven** incremental yield. Jumbo/pa
 ### Step 4 — Cross-Sectional Imaging (CT/MRI)
 
 - Generally inferior to EUS for small lesions (CT misses lesions averaging 11 mm; EUS detects them)
-- CT/magnetic resonance imaging (MRI): reserve for when EUS is unavailable, or for large GIST (staging, surgical planning, neoadjuvant imatinib decisions)
-- CT: 80–85% sensitivity for neoplastic vs. non-neoplastic gastric SEL, but performs poorly for small lesions
+- CT/magnetic resonance imaging (MRI): contrast-enhanced imaging may add useful information but should be reserved for when EUS is unavailable (ACG KC 2)
+- Contrast-enhanced CT: sensitivity 80% / specificity 81% for diagnosing neoplastic SEL; 85% / 86% for detecting the lesion at all; performs poorly for small lesions
 
 ### Surveillance (if no tissue diagnosis and no resection)
 
@@ -223,10 +226,10 @@ AGA's BPA-8 statement box is written for all MP-derived SEL; the body text of th
 | Test | Role | Notes |
 |---|---|---|
 | [[endoscopic-ultrasound\|EUS]] | First-line for nonlipomatous SEL | Determines layer of origin, echogenicity, size, margins; superior to CT for small lesions |
-| EUS-FNB | Preferred tissue acquisition | Higher histologic yield, fewer passes vs. FNA alone; 73–84% diagnostic accuracy |
+| EUS-FNB | Preferred tissue acquisition | Higher histologic yield, fewer passes vs. FNA alone; any tissue acquisition (FNA or FNB) raises accuracy to 73–84% |
 | EUS-FNA + ROSE | Preferred if FNB unavailable | See Step 3 |
 | Unroofing (MIAB / submucosal tunnel biopsy) | Rescue after nondiagnostic FNA/FNB | See Step 3 |
-| CT/MRI with contrast | Large lesions, staging, surgical planning | See Step 4 |
+| CT/MRI with contrast | When EUS is unavailable | See Step 4 |
 | High-frequency miniprobe EUS | Small SEL precluding standard tissue acquisition | 80–93% accuracy; limited depth and no Doppler/biopsy capability |
 | Endoscopy alone | Lipoma identification (pillow sign) | Not reliable for other SEL |
 
@@ -277,7 +280,7 @@ Presence of ≥2 of: irregular border, echogenic foci, cystic spaces → maligna
 
 | Type | Background | Behavior | Management |
 |---|---|---|---|
-| Type 1 | [[atrophic-gastritis\|Atrophic gastritis]] → hypergastrinemia (antral G cells) | Indolent; multifocal common | **Endoscopic mucosal resection (EMR) or endoscopic submucosal dissection (ESD)** for prominent tumors ≤10 mm — no preference (Rec 9). Comparative data favor **ESD** on margins: R0 **95% (ESD) vs 83% (EMR)** (P = 0.17, not significant [NS]) and **lower vertical-margin involvement, 3% (ESD) vs 17% (EMR)** (P = 0.04); a smaller series found 0% vs 67%. ACG's reasoning for making no preference: the **indolent nature** of type 1 gNET makes it unclear whether ESD's higher R0 is clinically meaningful, and EMR has significantly shorter procedure time |
+| Type 1 | [[atrophic-gastritis\|Atrophic gastritis]] → hypergastrinemia (antral G cells) | Indolent; multifocal common | **Endoscopic mucosal resection (EMR) or endoscopic submucosal dissection (ESD)** — no preference (Rec 9; no size limit in the recommendation). Comparative data (type 1 gNET ≤10 mm) favor **ESD** on margins: R0 **95% (ESD) vs 83% (EMR)** (P = 0.17, not significant [NS]) and **lower vertical-margin involvement, 3% (ESD) vs 17% (EMR)** (P = 0.04); a smaller series found 0% vs 67%. ACG's reasoning for making no preference: the **indolent nature** of type 1 gNET makes it unclear whether ESD's higher R0 is clinically meaningful |
 | Type 2 | Multiple endocrine neoplasia type 1 (MEN-1) syndrome → hypergastrinemia | Low metastatic rate; multifocal | Endoscopic resection for debulking or bleeding control; EMR vs. ESD per local expertise |
 | Type 3 | Sporadic; no hypergastrinemia | More aggressive | ESD preferred over EMR for small (<1 cm), low-grade, no radiologic/EUS lymphadenopathy, not undergoing surgical resection (Rec 10); positive margins require surgical resection |
 
@@ -292,7 +295,7 @@ Presence of ≥2 of: irregular border, echogenic foci, cystic spaces → maligna
 
 - **Metastatic risk by size:** **3%** if ≤10 mm, **66%** at 11–19 mm, **73%** if ≥20 mm — this size ladder is the decision
 - <1 cm, low-grade: endoscopic resection (EMR or ESD — no proven superiority, Rec 11). **Which EMR matters more than EMR-vs-ESD:**
-  - **ESD vs conventional injection-and-snare EMR:** ESD R0 **90–97% vs 71–77%** (statistically higher), but longer procedure time (**11.4–20.4 vs 4.2–6.6 min**)
+  - **ESD vs conventional injection-and-snare EMR:** ESD R0 **90–97% vs 71–77%** (statistically higher), but longer procedure time (**11.4–20.44 vs 4.2–6.6 min**)
   - **Band-ligation EMR vs ESD:** band EMR R0 **96–100% vs 54–75%** for ESD (statistically higher, 2 studies, n=159) — band EMR draws up more deep submucosal tissue (speculative mechanism)
   - Underwater EMR: equivalent to ESD in R0 rate with shorter procedure time
 - 11–19 mm → more aggressive approach warranted; ≥20 mm → surgical evaluation
