@@ -6,6 +6,29 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-12] lint | Lint pass, 06:00 ($10 cap)
+
+**Ingest:** nothing qualified. 0 source pages at `ingest: partial`; `git status --untracked-files=all raw` empty (no inbox-sync arrivals). Audit of `raw/` against every source page's `raw:` field → only the known unmatched set (AGA/ASGE USMSTF twins ×7, NCCN ×3 — EULA skip, IANS 2024 — no text layer, 60 gated lectures). Backlog mode stays off.
+
+**Daily fetch:** nothing qualified, nothing downloaded. Every `needed-sources.md` row is 🔒 (Eckardt 1992, WHO 5th ed.), 🌐 (CDC, NIH OI), an NCCN file already in `raw/` (EULA), or a figure capture from an ingested PDF.
+
+**Health check:** 0 unescaped alias pipes in tables; 0 `.DS_Store`; 0 stubs → *Expand stubs* nothing qualified. **Orphans:** 2 verified source pages had 0 inbound links. [[chen-2026-biliary-drainage-trial-methodology]] → one-line pointer (trial definitions of success/stent dysfunction, methods consensus, no numbers) under [[eus-guided-biliary-drainage#Outcomes]], added to that page's sources. [[asge-2026-endoscopic-research-quality]] → pointer in the [[endoscopy-quality-indicators]] intro (research, not patient care), added to its sources. No clinical claim changed; `verified:` kept; card `page_updated:` bumped on both.
+
+**Coverage gaps:** nothing qualified. #1, #2, #8–#10 still wait on Nick's scope decisions (see the 12-12 lint entry below).
+
+**Stalest pages** (the five oldest cite NCCN; skipped while the NCCN decision is pending):
+- [[barretts-esophagus]] (subagent): `## Contents` gained the missing `#### Stopping Surveillance`; EGD expanded at its first use (the Mermaid screening chart came first, so the later expansion was removed); PEEC, CE-D and CE-IM spelled out; EUS linked inline; repeat inline links to upper-endoscopy/EMR removed; "LN risk ~0–2%" for IMC was in both the Severity and Classification tables → kept in Severity only. No clinical claim or heading changed; card [6bd93e] Back Extra fact still on the page; card `page_updated:` bumped. For triage: Stopping Surveillance flowchart is old-style (no classes, PCP unexpanded) → Quality review; `sm1` unexpanded; ≥8-biopsy rule stated three times; two non-US mentions (UK/Asia-Pacific IM definition, ESGE stopping ages) need a US-beats-non-US check with the sources open.
+- [[pancreatic-fluid-collection-drainage]] (subagent): procedure-page `## Technique` created from "Choosing the Route" (Stent Selection and Dwell Time and Direct Endoscopic Necrosectomy demoted to `###` under it; no inbound or card anchors used the old heading; card `{at:}` all resolve); the "Graded Recommendations (ASGE 2016)" table duplicated body statements → removed, with each rec number + grade (Recs 2–7) attached inline where the rec is stated. I checked that all 12 recs remain on the page; grades were copied from the removed table and match the verified source page. Step-up Mermaid converted to role classes and arrow labels, with a 4-line caption (built from AGA BPA 15 + ASGE Rec 10, the citations already in the text above it). CT/VARD/CI/IR expanded once; inline links to [[mri-mrcp]], [[endoscopy-sedation]], [[endoscopic-management-of-perforation]]. No clinical claim changed. Gate: 0 ABSENT; the 2 OTHER (hydrogen-peroxide 100–500 mL / 3% credited to AGA 2020 but found in ASGE 2016) and 1 NOMATCH (SAGES lead paragraph) are on lines this pass didn't touch → Quality review. For triage: AGA BPA 7 ("co-equal first-line") still reads as current under *Endoscopic vs Percutaneous*, though *Modality Choice* says SAGES 2026 supersedes it. Card `page_updated:` bumped.
+- [[endoscopic-oncology]]: inline links on squamous cell carcinoma → [[esophageal-cancer]] and early gastric adenocarcinoma → [[gastric-adenocarcinoma]]; otherwise compliant. Card `page_updated:` bumped.
+- Barrett's gate after the edits: 0 OTHER; the 1 ABSENT (L207 "conditional / very low" credited to AGA 2018 screening CPU) and 3 NOMATCH (L207, L212, L222) are on lines this pass didn't touch → Quality review.
+
+**Slim long pages:** nothing kept. A subagent slimmed [[autoimmune-hepatitis]] (longest page, ~6,700 body words) by about 400 words, but cut ~14 numbers that the page's card Back Extras still carry (e.g. relapse/withdrawal percentages on [a11019]/[a11020], post-LT recurrence on [a11025], Paris-criteria accuracy on [a11022], budesonide on [a11038]). That would have orphaned card facts for a 6% cut, so the edit was reverted (page byte-identical to HEAD). Reaching ~2,500 words needs whole sections moved to owner pages and the cards moved with them, which is a structural decision.
+- For triage: the page's Severity Assessment says it "uses the newer EASL ones" for the acute-severe INR threshold (EASL ≥1.5 vs AASLD 2020 >1.5) and the ALF encephalopathy window (EASL 8 weeks vs AASLD 26 weeks). Under US-beats-non-US (Nick, 2026-11-19), AASLD 2020 should govern and EASL should fill gaps only. Fixing it means rewriting carded thresholds with both PDFs open → Quality review of [[autoimmune-hepatitis]].
+
+**Not done:** no figures added (licence gate not needed); `fidelity-check` run on PFC and Barrett's (results above). Deck not rebuilt; the 05:00 card pass builds.
+
+---
+
 ## [2026-12-12] update | Card pass — dedup, stale re-cards, card quality review ($6 cap, manual)
 
 **Dedup:** `anki-dupes.mjs` → 0 unjudged candidate pairs; nothing to merge.

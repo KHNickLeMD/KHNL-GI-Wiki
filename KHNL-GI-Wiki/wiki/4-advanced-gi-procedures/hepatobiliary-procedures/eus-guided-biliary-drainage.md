@@ -3,10 +3,10 @@ title: "EUS-Guided Biliary Drainage (EUS-BD)"
 category: advanced-procedure
 tags: [eus, eus-bd, eus-cds, eus-hgs, edge, biliary-drainage, biliary-obstruction, ercp, ptbd, lams, interventional-eus, asge, esge]
 created: 2026-10-06
-updated: 2026-12-02
+updated: 2026-12-12
 quality_reviewed: 2026-12-02
 verified: 2026-12-02
-sources: [jges-2026-eus-biliary-drainage-consensus, asge-2024-therapeutic-eus-biliary, acg-2025-eus-quality, acg-2023-biliary-strictures, aga-2021-malignant-alimentary-tract-obstruction, esge-2026-biliary-strictures, delphi-2026-eus-cds-lams]
+sources: [jges-2026-eus-biliary-drainage-consensus, asge-2024-therapeutic-eus-biliary, acg-2025-eus-quality, acg-2023-biliary-strictures, aga-2021-malignant-alimentary-tract-obstruction, esge-2026-biliary-strictures, delphi-2026-eus-cds-lams, chen-2026-biliary-drainage-trial-methodology]
 ---
 
 ## Contents
@@ -247,6 +247,8 @@ Numbering is the document's own. Grading of Recommendations Assessment, Developm
 
 ASGE 2024 evidence review ([[asge-2024-therapeutic-eus-biliary]]); odds ratio (OR) with 95% confidence interval (CI).
 
+- Standardized trial definitions of technical success, clinical success and stent dysfunction for malignant distal biliary obstruction (a methods consensus for investigators, not a clinical guideline): [[chen-2026-biliary-drainage-trial-methodology]].
+
 **EUS-BD vs PTBD after failed ERCP, native anatomy** — 13 studies (2 randomized controlled trials [RCTs], 11 observational), 379 vs 376 patients:
 
 | Outcome | Result |
@@ -350,3 +352,4 @@ Non-US Delphi: 14 experts, six countries, **≥80% agreement required**; agreeme
 5. [[aga-2021-malignant-alimentary-tract-obstruction|AGA Clinical Practice Update: Endoscopic Management of Malignant Alimentary Tract Obstruction (2021)]]
 6. [[esge-2026-biliary-strictures|Biliary Stricture Management: European Society of Gastrointestinal Endoscopy (ESGE) Guideline (2026)]]
 7. [[delphi-2026-eus-cds-lams|EUS-Guided Choledochoduodenostomy With Lumen-Apposing Metal Stents: A Recommendation From an Expert Delphi Consensus (2026)]]
+8. [[chen-2026-biliary-drainage-trial-methodology|Methodological Standards for Biliary Drainage Trials in Malignant Distal Biliary Obstruction: An International Consensus (Chen 2026)]]

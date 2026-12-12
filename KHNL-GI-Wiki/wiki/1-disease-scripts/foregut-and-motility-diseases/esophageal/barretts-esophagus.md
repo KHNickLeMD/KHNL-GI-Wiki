@@ -3,7 +3,7 @@ title: "Barrett's Esophagus"
 category: disease-script
 tags: [barretts-esophagus, esophageal, dysplasia, eet, rfa, surveillance, foregut]
 created: 2026-05-15
-updated: 2026-11-12
+updated: 2026-12-12
 sources: [aga-2026-surveillance-older-adults, acg-2022-barretts, aga-2018-barretts-screening-techniques, aga-2025-barretts-surveillance, aga-2024-barretts-eet, asge-2018-barretts-eet, asge-2019-barretts-screening-surveillance, aga-2020-endoscopic-treatment-barretts-dysplasia, aga-2020-post-endoscopy-esophageal-adenocarcinoma, aga-2016-low-grade-dysplasia-barretts, aga-2022-barretts-new-technology]
 ---
 
@@ -25,6 +25,7 @@ Barrett's esophagus (BE): distal esophageal squamous epithelium replaced by colu
     - [[#Nonendoscopic and Alternative-Endoscopic Screening Tools]]
   - [[#Medical Therapy / Chemoprevention]]
   - [[#Surveillance Intervals]]
+    - [[#Stopping Surveillance]]
   - [[#Endoscopic Eradication Therapy (EET)]]
   - [[#Post-CEIM Surveillance]]
   - [[#Post-Endoscopy Esophageal Adenocarcinoma (PEEC) and Examination Quality]]
@@ -73,7 +74,7 @@ Dysplasia grade drives risk and management. **Quote the right endpoint** — EAC
 | IND | Can't separate dysplasia from inflammation | Expert gastrointestinal (GI) pathologist; intensify PPI |
 | LGD | Low-grade cytologic dysplasia | **Second expert GI pathologist** before any management change |
 | HGD | High-grade cytologic dysplasia | Second expert GI pathologist |
-| IMC | EAC confined to mucosa | LN risk ~0–2% |
+| IMC | EAC confined to mucosa | — |
 | T1b EAC | Submucosal invasion | sm1 vs sm2/3 decides EET vs surgery → [[esophageal-adenocarcinoma]] |
 
 **LGD is overcalled** — agreement 42% (IND 23%); **community LGD downstaged in 73%**. Expert-confirmed LGD progresses 9.1%/patient-yr vs 0.6–0.9% if downstaged ([[acg-2022-barretts]]).
@@ -108,7 +109,7 @@ Dysplasia grade drives risk and management. **Quote the right endpoint** — EAC
 
 ### Initial Endoscopic Evaluation
 
-**High-quality BE exam (10 steps):**
+**High-quality BE esophagogastroduodenoscopy (EGD) (10 steps):**
 
 1. Identify and document landmarks — diaphragmatic hiatus, top of gastric folds (gastroesophageal junction [GEJ]), squamocolumnar junction (SCJ, Z line)
 2. Consider a distal attachment cap (esp. prior dysplasia)
@@ -154,7 +155,7 @@ Dysplasia grade drives risk and management. **Quote the right endpoint** — EAC
 
 ### Adjunct Staging Tests
 
-- **Endoscopic ultrasound (EUS) not for T1a vs T1b** — ASGE 2019 strong against (sensitivity 41%); resection histology stages. EUS and computed tomography/positron emission tomography for T1b and beyond → [[esophageal-adenocarcinoma]]
+- **[[endoscopic-ultrasound|Endoscopic ultrasound (EUS)]] not for T1a vs T1b** — ASGE 2019 strong against (sensitivity 41%); resection histology stages. EUS and computed tomography/positron emission tomography for T1b and beyond → [[esophageal-adenocarcinoma]]
 
 ---
 
@@ -186,7 +187,7 @@ flowchart TD
 
 - BE-related neoplasia flowchart → [[#Endoscopic Eradication Therapy (EET)]]
 
-**Single screening [[upper-endoscopy]]** — criteria differ by society:
+**Single screening [[upper-endoscopy|upper endoscopy]]** — criteria differ by society:
 
 | Source | Who |
 |---|---|
@@ -196,7 +197,7 @@ flowchart TD
 
 - Risk tools (AGA 2022 BPA 10): HUNT (Nord-Trøndelag Health Study), M-BERET (Michigan BE pREdiction Tool), Kunzmann beat GERD symptoms alone; no published cut-points
 - **No repeat screening** after a negative exam
-- **Erosive esophagitis [[reflux-testing|Los Angeles (LA)]] grade B or worse** at index → repeat esophagogastroduodenoscopy (EGD) after 8–12 wk PPI to unmask BE
+- **Erosive esophagitis [[reflux-testing|Los Angeles (LA)]] grade B or worse** at index → repeat EGD after 8–12 wk PPI to unmask BE
 
 > [!pitfall] Screening only GERD patients misses most cancers
 > Most EAC patients never had frequent GERD symptoms or a BE diagnosis — a GERD-negative patient with ≥3 other risk factors can still be offered screening ([[aga-2022-barretts-new-technology]], [[asge-2019-barretts-screening-surveillance]]). The size of the miss, quantified: **fewer than 10% of EAC patients carry a prior BE diagnosis**, **~40% describe no antecedent GERD at all**, **~50% of short-segment BE patients have no GERD symptoms**, and only about **10% of patients with recurrent GERD symptoms are scoped in a given year**. Capturing the GERD-negative 40% of cancers "would involve screening approximately 80% of the adult US population" ([[aga-2018-barretts-screening-techniques]]).
@@ -213,7 +214,7 @@ flowchart TD
 | **Tethered capsule endomicroscopy · liquid biopsy (circulating microRNA) · serum adipokines · electronic nose breath testing** | — | Promising but **unvalidated**; a 4-microRNA panel gave 78%/86% in 41 BE vs 15 controls | None has a surveillance role; liquid biopsy and breath testing are scored as **unestablished** for both screening and surveillance accuracy |
 
 - **Cost:** capsule sponge screening versus no screening, **$26,358–$33,307 per quality-adjusted life-year** — below the **<$50,000** threshold cited. **Endoscopy versus capsule sponge costs $107,583–$330,361** per quality-adjusted life-year, above it. Unsedated TNE costs **3–4× less** than sedated endoscopy in the community ([[aga-2018-barretts-screening-techniques]]).
-- ⚠ **A cheap test does not automatically save money.** Applied to an expanded population, the positives it generates all funnel back into [[upper-endoscopy|endoscopy]], so the societal saving "could be reduced, eliminated, or even reversed." The tools are for **enriching** an already-defined high-risk population, not for widening it.
+- ⚠ **A cheap test does not automatically save money.** Applied to an expanded population, the positives it generates all funnel back into endoscopy, so the societal saving "could be reduced, eliminated, or even reversed." The tools are for **enriching** an already-defined high-risk population, not for widening it.
 - **Named harms of overdiagnosis:** psychological stress, higher health and life insurance premiums, and identification of innocuous lesions leading to potentially hazardous invasive treatment.
 
 ### Medical Therapy / Chemoprevention
@@ -295,7 +296,7 @@ flowchart TD
 
 - Procedures use high-definition white light and virtual chromoendoscopy, generally after starting twice-daily PPI. Resection precedes ablation; if resection upstages the BE, follow the branch for the most severe histology ([[acg-2022-barretts]])
 
-[[endoscopic-eradication-therapy|EET]] = resect visible lesions ([[endoscopic-mucosal-resection|EMR]]; [[endoscopic-submucosal-dissection|endoscopic submucosal dissection (ESD)]] for selected lesions), then ablate the residual flat segment ([[radiofrequency-ablation|radiofrequency ablation (RFA)]] preferred). Technique, ablation rules, outcomes, adverse events, center volume → [[endoscopic-eradication-therapy]].
+[[endoscopic-eradication-therapy|EET]] = resect visible lesions (EMR; [[endoscopic-submucosal-dissection|endoscopic submucosal dissection (ESD)]] for selected lesions), then ablate the residual flat segment ([[radiofrequency-ablation|radiofrequency ablation (RFA)]] preferred). Technique, ablation rules, outcomes, adverse events, center volume → [[endoscopic-eradication-therapy]].
 
 | Indication | [[asge-2018-barretts-eet\|ASGE 2018]] | [[aga-2024-barretts-eet\|AGA 2024]] |
 |---|---|---|
@@ -307,7 +308,7 @@ flowchart TD
 - Confirm LGD/HGD with ≥1 expert GI pathologist before EET — changes the diagnosis in ~55% (ASGE 2018)
 - **T1b:** EET is an alternative to esophagectomy only for **sm1 (<500 µm) with negative deep margin, well/moderate differentiation, and no lymphovascular invasion** — all four; full criteria and nodal risk → [[esophageal-adenocarcinoma]] ([[acg-2022-barretts]])
 - LGD evidence: SURF RCT (n=136) — RFA cut HGD/EAC progression 26.5% → 1.5% (number needed to treat 4); persistence not required before offering EET
-- Goal: complete eradication of dysplasia and of intestinal metaplasia within **18 months** — performance targets differ: **CE-D ≥80%**, **CE-IM ≥70%** ([[acg-2022-barretts]]); most need ~3 sessions
+- Goal: complete eradication of dysplasia (CE-D) and of intestinal metaplasia (CE-IM) within **18 months** — performance targets differ: **CE-D ≥80%**, **CE-IM ≥70%** ([[acg-2022-barretts]]); most need ~3 sessions
 
 > [!pitfall] Ablate only flat, healed mucosa
 > Inspect with HD-WLE + chromoendoscopy at every session and resect anything visible first — ablating over an unrecognized invasive cancer is the worst treatment-phase outcome ([[aga-2020-endoscopic-treatment-barretts-dysplasia]]).
@@ -329,7 +330,7 @@ flowchart TD
 
 Early post-endoscopy neoplasia is mostly **missed prevalent disease** ([[aga-2020-post-endoscopy-esophageal-adenocarcinoma|AGA 2020]]).
 
-- **PEEC** (proposed): EAC and/or BE-related HGD within ~**1 year** of an index endoscopy. **Interval EAC:** after a negative exam, before the next scheduled one
+- **Post-endoscopy esophageal adenocarcinoma (PEEC)** (proposed definition): EAC and/or BE-related HGD within ~**1 year** of an index endoscopy. **Interval EAC:** after a negative exam, before the next scheduled one
 - Scale: PEEC 3–25% across studies; **25.3%** of HGD/EAC in surveillance deemed missed. Failure to reach CEIM → recurrent HGD/EAC relative risk 2.2 — residual IM marks prevalent dysplasia
 - Seattle sampling, even done well, covers **<5%** of the segment
 

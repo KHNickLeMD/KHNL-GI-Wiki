@@ -3,7 +3,7 @@ title: "Endoscopic Oncology"
 category: concept
 tags: [endoscopic-oncology, advanced-endoscopy, gi-cancers, esd, eus, staging]
 created: 2026-05-15
-updated: 2026-11-12
+updated: 2026-12-12
 sources: [asge-2017-privileging-credentialing, chang-2024-endoscopic-oncologist, asge-2023-esd, acg-2025-eus-quality]
 quality_reviewed: 2026-11-12
 ---
@@ -38,7 +38,7 @@ Endoscopy used for the diagnosis, staging, curative resection, and palliation of
 ## Boundaries with Other Specialties
 
 - **General GI** — screening and surveillance [[colonoscopy]] and [[upper-endoscopy|esophagogastroduodenoscopy (EGD)]]. Privileges are granted independently for each major category of endoscopy, and complex polypectomy, cap- or band-assisted EMR, ESD, [[poem|per-oral endoscopic myotomy (POEM)]], stent placement and radiofrequency ablation each require separate credentialing and monitoring ([[asge-2017-privileging-credentialing]]).
-- **Surgery** — [[asge-2023-esd|American Society for Gastrointestinal Endoscopy (ASGE) 2023]] suggests *against* surgery where endoscopic cure is feasible: esophageal squamous dysplasia or early, well-differentiated, nonulcerated squamous cell carcinoma without submucosal invasion, and well- or moderately differentiated intestinal-type early gastric adenocarcinoma measuring under 30 mm. **Poorly differentiated early gastric cancer, any size → surgical evaluation over endoscopic approaches.** The size and histology criteria that decide ESD vs EMR vs surgery are on [[endoscopic-submucosal-dissection]] (all of these are conditional recommendations, low quality of evidence).
+- **Surgery** — [[asge-2023-esd|American Society for Gastrointestinal Endoscopy (ASGE) 2023]] suggests *against* surgery where endoscopic cure is feasible: esophageal squamous dysplasia or early, well-differentiated, nonulcerated [[esophageal-cancer|squamous cell carcinoma]] without submucosal invasion, and well- or moderately differentiated intestinal-type early [[gastric-adenocarcinoma|gastric adenocarcinoma]] measuring under 30 mm. **Poorly differentiated early gastric cancer, any size → surgical evaluation over endoscopic approaches.** The size and histology criteria that decide ESD vs EMR vs surgery are on [[endoscopic-submucosal-dissection]] (all of these are conditional recommendations, low quality of evidence).
 
 ---
 

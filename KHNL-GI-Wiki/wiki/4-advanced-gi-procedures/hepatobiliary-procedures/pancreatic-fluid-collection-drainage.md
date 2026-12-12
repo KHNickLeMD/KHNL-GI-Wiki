@@ -3,7 +3,7 @@ title: "Pancreatic Fluid Collection Drainage (Pseudocyst and WON)"
 category: advanced-procedure
 tags: [pancreatic-fluid-collection, pseudocyst, walled-off-necrosis, necrosectomy, lams, step-up, cystgastrostomy, eus, drainage, pancreatitis]
 created: 2026-10-05
-updated: 2026-11-12
+updated: 2026-12-12
 sources: [asge-2016-pancreatic-fluid-collections, aga-2020-cpu-pancreatic-necrosis, acg-2024-acute-pancreatitis, uspg-2025-disconnected-pancreatic-duct, sages-2026-walled-off-pancreatic-necrosis]
 ---
 
@@ -21,22 +21,21 @@ Endoscopic decompression of an inflammatory **pancreatic fluid collection (PFC)*
 - [[#Before the Procedure]]
 - [[#Modality Choice]]
 - [[#Step-Up Approach]]
-- [[#Choosing the Route]]
+- [[#Technique]]
   - [[#Transmural vs Transpapillary]]
   - [[#Endoscopic vs Percutaneous]]
-- [[#Stent Selection and Dwell Time]]
-- [[#Direct Endoscopic Necrosectomy]]
+  - [[#Stent Selection and Dwell Time]]
+  - [[#Direct Endoscopic Necrosectomy]]
 - [[#After the Procedure]]
 - [[#Disconnected Pancreatic Duct]]
 - [[#Adverse Events]]
 - [[#Outcomes]]
-- [[#Graded Recommendations (ASGE 2016)]]
 
 ## Collection Types (Revised Atlanta)
 
-The Atlanta classification of [[acute-pancreatitis|acute pancreatitis (AP)]] was revised in 2012; inflammatory PFCs are categorized into four entities. The split that matters at the scope is **fluid only vs fluid + solid necrosis**, and **wall vs no wall**. ([[asge-2016-pancreatic-fluid-collections]], ASGE Table 2)
+The Atlanta classification of acute pancreatitis (AP) was revised in 2012; inflammatory PFCs are categorized into four entities. The split that matters at the scope is **fluid only vs fluid + solid necrosis**, and **wall vs no wall**. ([[asge-2016-pancreatic-fluid-collections]], ASGE Table 2)
 
-| Term | Definition | Contrast-enhanced CT findings |
+| Term | Definition | Contrast-enhanced computed tomography (CT) findings |
 |---|---|---|
 | **Acute peripancreatic fluid collection (peri-PFC)** | Peripancreatic fluid associated with **interstitial edematous** pancreatitis, **no** associated peripancreatic necrosis. Term applies only within the **first 4 weeks** after onset, and without the features of a pseudocyst | Homogeneous, fluid density · confined by normal peripancreatic fascial planes · **no definable wall** · adjacent to the pancreas (no intrapancreatic extension) |
 | **Pancreatic pseudocyst** | Encapsulated collection of fluid with a **well-defined inflammatory wall**, usually outside the pancreas, with **minimal or no necrosis**. Usually requires **>4 weeks** after onset of interstitial edematous pancreatitis to mature | Well circumscribed, round/oval, homogeneous fluid density · **no non-liquid component** · well-defined, completely encapsulated wall · occurs after interstitial edematous pancreatitis |
@@ -48,7 +47,7 @@ The Atlanta classification of [[acute-pancreatitis|acute pancreatitis (AP)]] was
 - ANCs contain necrotic tissue, are often associated with main pancreatic duct disruption, and are **more likely to become infected**. The distinction between an ANC and an acute peri-PFC typically becomes clear **after 1 week**.
 - Pseudocysts may also arise from necrotizing pancreatitis when necrosis of the neck and body isolates a still-viable segment of tail parenchyma — a **disconnected duct** (see [[#Disconnected Pancreatic Duct]]). Pseudocysts contain amylase-rich fluid, essentially no solid debris, and a well-defined non-epithelialized wall.
 - WON may be **multiple**, may become infected, and may sit **some distance from the pancreas**.
-- **Imaging choice:** contrast-enhanced computed tomography (CT) is used initially, but **magnetic resonance imaging (MRI) and magnetic resonance cholangiopancreatography (MRCP) may be superior to CT for detecting debris within a collection** — i.e. for separating pseudocyst from WON — and for assessing integrity of the main pancreatic duct. EUS may also aid characterization.
+- **Imaging choice:** contrast-enhanced CT is used initially, but **[[mri-mrcp|magnetic resonance imaging (MRI) and magnetic resonance cholangiopancreatography (MRCP)]] may be superior to CT for detecting debris within a collection** — i.e. for separating pseudocyst from WON — and for assessing integrity of the main pancreatic duct. EUS may also aid characterization.
 - Roughly **20%** of patients with AP develop necrosis, with secondary infection in **30%** of those.
 
 ## Indications for Drainage
@@ -57,10 +56,10 @@ The Atlanta classification of [[acute-pancreatitis|acute pancreatitis (AP)]] was
 
 | Scenario | Drain? |
 |---|---|
-| **Symptomatic pancreatic pseudocyst** | **Yes** — recommended |
-| **Rapidly enlarging pancreatic pseudocyst** | **Yes** — suggested |
-| **Infected PFC failing conservative management alone** | **Yes** — recommended for all |
-| **Symptomatic sterile necrosis lasting >8 weeks after onset of AP** | **Yes** — recommended |
+| **Symptomatic pancreatic pseudocyst** | **Yes** — recommended (Rec 3, moderate quality) |
+| **Rapidly enlarging pancreatic pseudocyst** | **Yes** — suggested (Rec 4, low quality) |
+| **Infected PFC failing conservative management alone** | **Yes** — recommended for all (Rec 5, high quality) |
+| **Symptomatic sterile necrosis lasting >8 weeks after onset of AP** | **Yes** — recommended (Rec 6, moderate quality) |
 | **Sterile WON causing gastric outlet or biliary obstruction** | **Yes** — this complication may appear within **4–8 weeks** of onset |
 | **Sterile WON with refractory abdominal pain, ongoing systemic illness, anorexia, or weight loss >8 weeks after onset** | **Yes** |
 | **Acute peri-PFC or ANC** | **Generally no** — recent onset (<4 weeks) and no mature wall; these typically do not undergo endoscopic intervention |
@@ -73,7 +72,7 @@ The Atlanta classification of [[acute-pancreatitis|acute pancreatitis (AP)]] was
 
 ### Timing and Wall Maturation
 
-**The ~4-week rule, with its qualifier:** wait for the cyst wall to mature before endoscopic intervention. Drainage, if required, should be undertaken **after 4 weeks** to allow encapsulation and better definition of the collection's margins, and potentially to reduce adverse events. ([[asge-2016-pancreatic-fluid-collections]])
+**The ~4-week rule, with its qualifier:** wait for the cyst wall to mature before endoscopic intervention (Rec 2, moderate quality). Drainage, if required, should be undertaken **after 4 weeks** to allow encapsulation and better definition of the collection's margins, and potentially to reduce adverse events. ([[asge-2016-pancreatic-fluid-collections]])
 
 - **Delay any intervention — surgical, radiologic, or endoscopic — in stable patients, preferably 4 weeks**, to let the wall mature ([[acg-2024-acute-pancreatitis]] Key concept 23). Antibiotics in infected necrosis are used **largely to delay drainage beyond 4 weeks**; some patients avoid drainage altogether because the infection resolves (Key concept 16).
 - **Hard floor at 2 weeks:** avoid debridement in the **first 2 weeks** — associated with increased morbidity and mortality. Optimally delay to **4 weeks**; perform earlier **only when there is an organized collection *and* a strong indication** — both, not either ([[aga-2020-cpu-pancreatic-necrosis]] BPA 6).
@@ -84,7 +83,7 @@ The Atlanta classification of [[acute-pancreatitis|acute pancreatitis (AP)]] was
 
 - Infected necrosis is **not initially distinguishable from sterile necrosis clinically**, but usually becomes apparent **2 to 4 weeks after onset**, when the incidence of infected necrosis peaks.
 - **Signs:** new-onset or persistent sepsis · clinical deterioration despite adequate support · no alternative source of infection · **gas bubbles within the PFC on radiologic imaging**.
-- **Do not aspirate to prove it.** Routine fine-needle aspiration (FNA) is **not required** to diagnose infected necrosis: high false-negative rate, and the diagnostic puncture may **contaminate a previously sterile collection**. Intervening on clinical suspicion alone was accurate in **>90%** of cases in one study. [[acg-2024-acute-pancreatitis]] (Rec 9, conditional, very low quality) goes further and suggests **against** FNA in suspected infected pancreatic necrosis.
+- **Do not aspirate to prove it.** Routine fine-needle aspiration (FNA) is **not required** to diagnose infected necrosis ([[asge-2016-pancreatic-fluid-collections]] Rec 7, *suggest*, low quality): high false-negative rate, and the diagnostic puncture may **contaminate a previously sterile collection**. Intervening on clinical suspicion alone was accurate in **>90%** of cases in one study. [[acg-2024-acute-pancreatitis]] (Rec 9, conditional, very low quality) goes further and suggests **against** FNA in suspected infected pancreatic necrosis.
 
 ## Before the Procedure
 
@@ -95,14 +94,14 @@ The Atlanta classification of [[acute-pancreatitis|acute pancreatitis (AP)]] was
 | **Exclude the mimics** | Cystic neoplasm, pseudoaneurysm, duplication cyst — cross-sectional imaging or EUS (see [[pancreatic-cysts]]) |
 | **[[ercp\|Endoscopic retrograde cholangiopancreatography (ERCP)]] beforehand?** | **Pseudocyst:** may be considered before percutaneous, transmural or surgical drainage to define anatomy and guide therapy — **not necessary in most patients** when high-quality cross-sectional imaging is available. Done preoperatively, perform it **shortly before surgery** to minimize infecting the collection. **WON: not typically used** — transmural drainage is the standard initial endoscopic approach |
 | **Antithrombotics** | Anticoagulants and antiplatelets **other than aspirin** ideally stopped before endoscopy — drainage and necrosectomy carry **acute and delayed bleeding** risk |
-| **Backup on site** | Surgical **and** interventional radiology (IR) support available for severe bleeding or perforation — a graded recommendation (Rec 11, high quality), not a courtesy |
-| **Sedation** | Deep sedation or general anesthesia, given procedural complexity |
+| **Backup on site** | Surgical **and** interventional radiology (IR) support available for severe bleeding or [[endoscopic-management-of-perforation\|perforation]] — a graded recommendation (Rec 11, high quality), not a courtesy |
+| **[[endoscopy-sedation\|Sedation]]** | Deep sedation or general anesthesia, given procedural complexity |
 | **Insufflation** | **Carbon dioxide**, to minimize gas embolism (Rec 12, low quality) |
 | **Antibiotics** | Typically given, **especially for suspected WON** |
 
 ## Modality Choice
 
-**Who should do the first intervention on a symptomatic WON — endoscopy, interventional radiology (IR), or the operating room.** [[sages-2026-walled-off-pancreatic-necrosis]] is the only head-to-head, GRADE-graded comparison; it writes **walled-off pancreatic necrosis (WOPN)** for the same entity. **Every statement is conditional on very low certainty evidence — none is strong,** and the panel's own emphasis is that **optimal treatment includes debridement, not drainage alone.**
+**Who should do the first intervention on a symptomatic WON — endoscopy, IR, or the operating room.** [[sages-2026-walled-off-pancreatic-necrosis]] is the only head-to-head, GRADE-graded comparison; it writes **walled-off pancreatic necrosis (WOPN)** for the same entity. **Every statement is conditional on very low certainty evidence — none is strong,** and the panel's own emphasis is that **optimal treatment includes debridement, not drainage alone.**
 
 | Comparison | What the panel suggests |
 |---|---|
@@ -126,10 +125,10 @@ The Atlanta classification of [[acute-pancreatitis|acute pancreatitis (AP)]] was
 - **No enteric contact, poorly organized collection, or no advanced endoscopic expertise → IR first, with a low threshold for transfer to a tertiary center if it fails.**
 - Endoscopic intervention **may be less effective or feasible** in patients presenting with **sepsis** and in **unorganized collections**.
 - A **"hostile abdomen" or multiple prior abdominal operations** argues against MIS.
-- **Extent of necrosis favors VARD:** a step-up approach to video-assisted retroperitoneal debridement allows greater access and more debridement tools in severe necrosis.
+- **Extent of necrosis favors video-assisted retroperitoneal debridement (VARD):** a step-up approach to VARD allows greater access and more debridement tools in severe necrosis.
 - ⚠ **Combining endoscopic and percutaneous drainage risks an enterocutaneous fistula** — a **percutaneous transgastric** route can often avert it.
 
-**The numbers behind Rec 1 (image-guided vs endoscopic, 3 non-randomized studies):** mortality odds ratio (OR) 4.80 (95% CI 1.03–22.39, n = 467) · combined reintervention OR 3.94 (2.33–6.65) · surgical reintervention OR 12.76 (2.38–68.49) · organ failure (Clavien–Dindo IV) OR 5.42 (1.65–17.79) · length of stay 15.75 days longer (3.66–27.84), all against image-guided. Return to the operating room and overall complications crossed the line of null effect. Against open surgery, image-guided halved mortality (OR 0.40, 0.20–0.82) at the cost of more surgical reintervention (OR 4.28, 2.00–9.17). Endoscopic vs MIS (2 randomized controlled trials, n = 100): complications and quality of life favored endoscopy, **reintervention of every kind favored MIS**, and mortality, return to the operating room, organ failure and length of stay were equivalent.
+**The numbers behind Rec 1 (image-guided vs endoscopic, 3 non-randomized studies):** mortality odds ratio (OR) 4.80 (95% confidence interval [CI] 1.03–22.39, n = 467) · combined reintervention OR 3.94 (2.33–6.65) · surgical reintervention OR 12.76 (2.38–68.49) · organ failure (Clavien–Dindo IV) OR 5.42 (1.65–17.79) · length of stay 15.75 days longer (3.66–27.84), all against image-guided. Return to the operating room and overall complications crossed the line of null effect. Against open surgery, image-guided halved mortality (OR 0.40, 0.20–0.82) at the cost of more surgical reintervention (OR 4.28, 2.00–9.17). Endoscopic vs MIS (2 randomized controlled trials, n = 100): complications and quality of life favored endoscopy, **reintervention of every kind favored MIS**, and mortality, return to the operating room, organ failure and length of stay were equivalent.
 
 **Supersedes [[aga-2020-cpu-pancreatic-necrosis]] BPA 7 on first-line modality** (same tier, newer, systematic-review based), which treated endoscopic and percutaneous drainage as co-equal first-line options. AGA's remaining percutaneous indications — the patient too ill for endoscopy or surgery, and deep extension of disease — are not contradicted and stand (see [[#Endoscopic vs Percutaneous]]).
 
@@ -139,24 +138,29 @@ The Atlanta classification of [[acute-pancreatitis|acute pancreatitis (AP)]] was
 
 ```mermaid
 flowchart TD
-    A["WON with a strong indication<br/>for drainage/debridement"] --> B["Step 1 — drainage<br/>percutaneous OR endoscopic transmural<br/>(plastic stents + irrigation, or a metal stent alone)"]
-    B --> C{"Clinical improvement?"}
-    C -->|Yes| D["Continue; image at 4–6 weeks"]
-    C -->|"No (48–72 h)"| E["Step 2 — direct endoscopic necrosectomy"]
-    E --> F{"Resolved?"}
-    F -->|Yes| D
-    F -->|No| G["Step 3 — surgical debridement<br/>minimally invasive preferred over open"]
+    A(["WON with a strong indication<br/>for drainage/debridement"]) --> B["Step 1 — drainage<br/>percutaneous OR endoscopic transmural<br/>(plastic stents + irrigation, or a metal stent alone)"]
+    B -- "Clinical improvement" --> D(["Continue; image at 4–6 weeks"])
+    B -- "No improvement (48–72 h)" --> E["Step 2 — direct endoscopic necrosectomy"]
+    E -- "Resolved" --> D
+    E -- "Not resolved" --> G(["Step 3 — surgical debridement<br/>minimally invasive preferred over open"])
+    class A start
+    class B,E test
+    class D,G act
 ```
+*Step-up sequence for walled-off necrosis*
+*Source: built from AGA 2020 BPA 15 and ASGE 2016 Rec 10, with the 48–72 h trigger and 4–6 week imaging from the ASGE 2016 text (neither guideline has a flowchart)*
+*[[aga-2020-cpu-pancreatic-necrosis|AGA 2020 CPU: Pancreatic Necrosis]] · [[asge-2016-pancreatic-fluid-collections|ASGE 2016: Inflammatory Pancreatic Fluid Collections]]*
+*WON = walled-off necrosis*
 
 - Escalation trigger inside step 1: step-up to necrosectomy after **no clinical improvement within 48–72 hours** of nasocystic lavage plus transmural drainage "has been advocated by some authors" — ASGE text, not a graded recommendation ([[asge-2016-pancreatic-fluid-collections]]).
 - The original step-up trial sequence (percutaneous drainage → minimally invasive retroperitoneal necrosectomy → open necrosectomy) reduced morbidity and mortality vs primary open necrosectomy, confirmed at long-term follow-up.
 - **Pure endoscopic vs step-up, the trade-off** (1 randomized controlled trial, n = 98, step-up arm performed as VARD): pure endoscopic gave **less organ failure** (Clavien–Dindo IV OR 0.36, 0.14–0.95) and 16 fewer hospital days, with surgical reintervention and complications trending in its favor but not significant; step-up gave **fewer repeat procedures** — IR reintervention OR 4.48 (1.36–14.70) and endoscopic reintervention OR 2.96 (1.18–7.39) against pure endoscopic. Mortality and 7-year quality of life were equivalent. Hence Rec 7's "either" ([[sages-2026-walled-off-pancreatic-necrosis]]).
 - **Standardize the algorithm** — a PANTER-style predefined step-up sequence is what makes outcomes reproducible.
-- Disease-level sequencing, antibiotic choice and the surgical menu (video-assisted retroperitoneal debridement [VARD], transgastric and open debridement) live on [[acute-pancreatitis]].
+- Disease-level sequencing, antibiotic choice and the surgical menu (VARD, transgastric and open debridement) live on [[acute-pancreatitis]].
 
-## Choosing the Route
+## Technique
 
-Four factors decide the approach for a pseudocyst ([[asge-2016-pancreatic-fluid-collections]]):
+**Choosing the route** — four factors decide the approach for a pseudocyst ([[asge-2016-pancreatic-fluid-collections]]):
 
 1. **Anatomic relationship** of the collection to the stomach or duodenum
 2. **Ductal communication** with the pseudocyst
@@ -186,7 +190,7 @@ Four factors decide the approach for a pseudocyst ([[asge-2016-pancreatic-fluid-
 
 **When EUS guidance is required rather than optional** — Rec 9 (high quality): use EUS for transmural drainage **in the absence of a luminal bulge** or when **[[portal-hypertension|portal hypertension]] is suspected**. Also preferred for an unusual collection location, documented intervening varices, or a prior failed direct endoscopic approach. Where an endoscopically visible indentation exists and there is no portal hypertension, direct endoscopic and EUS-assisted drainage were **equivalent**.
 
-## Stent Selection and Dwell Time
+### Stent Selection and Dwell Time
 
 | Stent | What it is and when it is used |
 |---|---|
@@ -198,7 +202,7 @@ Four factors decide the approach for a pseudocyst ([[asge-2016-pancreatic-fluid-
 - **Metal is not proven better for pseudocysts.** [[asge-2016-pancreatic-fluid-collections]]: **no clear data support SEMS superiority over plastic stents** for PFC resolution, and SEMS adds direct procedure cost. [[aga-2020-cpu-pancreatic-necrosis]] BPA 9 states LAMS "appear to be superior to plastic stents" **for necrosis** — but the same document's text notes a randomized trial that **did not show superiority**. Treat BPA 9 as expert opinion.
 - **Dwell time:** plastic stents may stay until the collection resolves on cross-sectional imaging, and **potentially indefinitely** where the main pancreatic duct is disrupted. **A LAMS or any SEMS, by contrast, is not left long-term** — dwell limits and the bleeding risk behind them are on [[lumen-apposing-metal-stents]].
 
-## Direct Endoscopic Necrosectomy
+### Direct Endoscopic Necrosectomy
 
 **What it is:** passing the endoscope **into the cavity** through the transmural tract and mechanically removing necrosis with grasping forceps, polypectomy snares, or retrieval nets.
 
@@ -224,7 +228,7 @@ Four factors decide the approach for a pseudocyst ([[asge-2016-pancreatic-fluid-
 Necrosis of the neck/body can sever continuity between the upstream (tail-side) duct and the gastrointestinal lumen, leaving a viable but disconnected remnant that secretes into a persistent collection.
 
 - **Endoscopic transmural drainage beats transpapillary drainage here:** success **>90%** vs **~55%** ([[uspg-2025-disconnected-pancreatic-duct]]).
-- **Leave the stents in.** At least **2 double-pigtail plastic stents in the residual cavity** is the position of the 2025 consensus, and where multiple plastic stents were placed initially they **can remain indefinitely** if drainage was successful. Long-term indwelling transmural stents may be indicated in disconnected duct syndrome or duct disruption at high risk of PFC recurrence ([[asge-2016-pancreatic-fluid-collections]]).
+- **Leave the stents in.** At least **2 double-pigtail plastic stents in the residual cavity** is the position of the 2025 consensus, and where multiple plastic stents were placed initially they **can remain indefinitely** if drainage was successful (ASGE 2016 indication for long-term stents: [[#After the Procedure]]).
 - ⚠ **Conflicts with the older [[aga-2020-cpu-pancreatic-necrosis]] BPA 14**, which calls transmural stenting only **temporizing**, makes **distal pancreatectomy** the definitive management in operative candidates, and finds insufficient evidence for long-term transenteric stenting. **USPG 2025 is the same tier and newer, so the long-term-stent strategy is what this page asserts**; the surgical option is not withdrawn, only narrowed.
 - Definitions, diagnostic criteria, imaging sequence and the full stent strategy live on [[disconnected-pancreatic-duct-syndrome]].
 
@@ -255,28 +259,9 @@ Necrosis of the neck/body can sever continuity between the upstream (tail-side) 
 - **Endoscopic vs surgical necrosectomy (randomized, 22 patients with infected necrotizing pancreatitis):** endoscopic necrosectomy much-reduced the inflammatory response, **significantly reduced new-onset multiple-organ failure**, and reduced the number of pancreatic fistulas.
 - **Durability:** of 93 patients treated with endoscopic necrosectomy, **84% with initial resolution stayed recurrence-free** over a mean 43-month follow-up; pancreatitis recurred in **16%**, with **10%** needing repeat endoscopic treatment and **4%** surgery.
 
-## Graded Recommendations (ASGE 2016)
-
-Quality of evidence as graded in the document (GRADE); ASGE's Standards of Practice statements use *recommend* vs *suggest* for strength. ([[asge-2016-pancreatic-fluid-collections]])
-
-| # | Recommendation | Quality |
-|---|---|---|
-| 1 | Perform endoscopic drainage of PFCs **only after sufficient exclusion of alternative diagnoses**, such as cystic pancreatic neoplasms and pseudoaneurysms | High |
-| 2 | **Wait for maturation of the cyst wall** before endoscopic intervention | Moderate |
-| 3 | Drain **symptomatic** pancreatic pseudocysts | Moderate |
-| 4 | *Suggest* draining **rapidly enlarging** pancreatic pseudocysts | Low |
-| 5 | Drain **all infected PFCs** in patients who fail to improve with conservative management alone | High |
-| 6 | Drain **symptomatic sterile necrosis lasting >8 weeks** after onset of acute pancreatitis | Moderate |
-| 7 | *Suggest* that **routine FNA is not required** to diagnose infected necrosis | Low |
-| 8 | Consider **endoscopic drainage before surgical drainage** as initial therapy for pancreatic pseudocysts | Moderate |
-| 9 | Use **EUS** for transmural drainage **in the absence of a luminal bulge, or when portal hypertension is suspected** | High |
-| 10 | **Initial endoscopic transmural and/or percutaneous drainage of WON** before considering transmural necrosectomy or surgical drainage | Moderate |
-| 11 | Perform endoscopic PFC drainage **only with surgical and interventional radiology support available** | High |
-| 12 | *Suggest* **carbon dioxide** insufflation for transmural drainage procedures | Low |
-
 ## See Also
 
-[[acute-pancreatitis]], [[chronic-pancreatitis]], [[disconnected-pancreatic-duct-syndrome]], [[pancreatic-cysts]], [[lumen-apposing-metal-stents]], [[endoscopic-ultrasound]], [[ercp]], [[recurrent-acute-pancreatitis]], [[eus-guided-gallbladder-drainage]], [[endoscopic-management-of-perforation]]
+[[acute-pancreatitis]], [[chronic-pancreatitis]], [[disconnected-pancreatic-duct-syndrome]], [[pancreatic-cysts]], [[lumen-apposing-metal-stents]], [[endoscopic-ultrasound]], [[ercp]], [[recurrent-acute-pancreatitis]], [[eus-guided-gallbladder-drainage]], [[endoscopic-management-of-perforation]], [[mri-mrcp]], [[endoscopy-sedation]]
 
 ---
 

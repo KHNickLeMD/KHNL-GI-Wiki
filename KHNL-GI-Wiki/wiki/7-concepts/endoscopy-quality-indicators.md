@@ -3,12 +3,12 @@ title: "Endoscopy Quality Indicators (Common to All Procedures)"
 category: concept
 tags: [quality, quality-indicators, endoscopy, sedation, antithrombotics, informed-consent, photodocumentation, adverse-events, specimen-handling]
 created: 2026-10-25
-updated: 2026-11-16
-sources: [asge-acg-2024-common-endoscopy-quality-indicators]
+updated: 2026-12-12
+sources: [asge-acg-2024-common-endoscopy-quality-indicators, asge-2026-endoscopic-research-quality]
 quality_reviewed: 2026-11-16
 ---
 
-*The base layer of the quality series: what applies to **every** gastrointestinal (GI) endoscopic procedure, whichever one it is. Procedure-specific sets sit on top — [[colonoscopy-quality-indicators|colonoscopy]], [[ercp-quality-indicators|endoscopic retrograde cholangiopancreatography (ERCP)]], and the [[upper-endoscopy|upper endoscopy]] and [[endoscopic-ultrasound|endoscopic ultrasound (EUS)]] documents. The task force calls these the "building blocks" the others stand on.*
+*The base layer of the quality series: what applies to **every** gastrointestinal (GI) endoscopic procedure, whichever one it is. Procedure-specific sets sit on top — [[colonoscopy-quality-indicators|colonoscopy]], [[ercp-quality-indicators|endoscopic retrograde cholangiopancreatography (ERCP)]], and the [[upper-endoscopy|upper endoscopy]] and [[endoscopic-ultrasound|endoscopic ultrasound (EUS)]] documents. The task force calls these the "building blocks" the others stand on. Quality measures for endoscopic **research** (study design, conduct, reporting), not patient care, are a separate ASGE document: [[asge-2026-endoscopic-research-quality]].*
 
 ## Contents
 - [[#The 19 Common Indicators]]
@@ -219,3 +219,4 @@ Delayed bleeding rises after [[endoscopic-mucosal-resection|endoscopic mucosal r
 ## Sources
 
 1. [[asge-acg-2024-common-endoscopy-quality-indicators|ASGE/ACG 2024: Quality Indicators Common to All GI Endoscopic Procedures]]
+2. [[asge-2026-endoscopic-research-quality|ASGE 2026: Quality Measures in the Design, Conduct, and Reporting of Endoscopic Research]]
