@@ -3,16 +3,16 @@ title: "Choledocholithiasis"
 category: disease-script
 tags: [biliary, gallstones, common-bile-duct, jaundice, cholangitis, ercp, eus, mrcp, gallstone-pancreatitis]
 created: 2026-06-04
-updated: 2026-11-16
+updated: 2026-12-13
 sources: [acg-asge-2026-ercp-quality-indicators, asge-2019-choledocholithiasis, bsg-2017-common-bile-duct-stones, aga-2024-pregnancy-gi-liver, asge-2021-cholangitis]
 quality_reviewed: 2026-11-16
+verified: 2026-12-13
 ---
 
 ## Contents
 - [[#Assessment]]
   - [[#Establishing the Diagnosis]]
   - [[#Risk Stratification — ASGE 2019]]
-  - [[#Risk Stratification — BSG 2017]]
 - [[#Differential Diagnosis]]
 - [[#Diagnostics]]
 - [[#Therapeutics]]
@@ -27,7 +27,7 @@ quality_reviewed: 2026-11-16
 
 ## Assessment
 
-- Gallstones in the **common bile duct (CBD)** — most common cause of obstructive [[jaundice]] in adults; precipitates [[acute-cholangitis|acute cholangitis]] and gallstone [[acute-pancreatitis|pancreatitis]].
+- Gallstones in the **common bile duct (CBD)** — causes obstructive [[jaundice]]; precipitates [[acute-cholangitis|acute cholangitis]] and gallstone [[acute-pancreatitis|pancreatitis]].
 - **Secondary** stones migrate from the gall bladder via the cystic duct — the majority in Western practice. **Primary** stones form de novo in the ducts, most prevalent in Asian populations, and cause recurrent pyogenic cholangitis. ([[bsg-2017-common-bile-duct-stones]])
 - **Prevalence:** CBD stones in **10%–20%** of patients with symptomatic gallstones, but **<5%** where there was no clinical suspicion before surgery. **2%–4%** of people with gall bladder stones become symptomatic per year. ([[bsg-2017-common-bile-duct-stones]])
 
@@ -43,36 +43,13 @@ quality_reviewed: 2026-11-16
 |---|---|---|---|
 | **High** | >50% | **Any one of:** CBD stone on US or cross-sectional imaging · total bilirubin **>4 mg/dL** ***and*** dilated CBD on US/cross-sectional imaging · clinical ascending cholangitis | Straight to [[ercp\|ERCP]] for stone extraction |
 | **Intermediate** | 10%–50% | **Any one of** (no high-risk criterion met): abnormal liver biochemical tests · age **>55 years** · dilated CBD on US/cross-sectional imaging | Confirm first — [[endoscopic-ultrasound\|EUS]], MRCP, laparoscopic intraoperative cholangiogram (IOC) or laparoscopic intraoperative US |
-| **Low** | <10% | No predictors present | Cholecystectomy for symptomatic cholelithiasis, ± IOC or intraoperative US |
+| **Low** | <10% | No predictors present | Cholecystectomy for symptomatic cholelithiasis (Table 15 adds ± IOC or intraoperative US; Rec 6 suggests cholecystectomy **without** IOC) |
 
 - **Dilated CBD** = **>6 mm** with the gall bladder in situ, **>8 mm** after cholecystectomy.
 - **Bilirubin and dilation count only as a pair.** Either finding alone is **intermediate** risk; requiring both raised specificity from **74% to 94%** and positive predictive value (PPV) from **64% to 85%** in validation.
 - **What changed from ASGE 2010** (readers carry the old version): 2010 counted *total bilirubin 1.8–4.0 mg/dL plus duct dilation*, **or** *total bilirubin >4 mg/dL alone*, as high-risk; 2019 requires **both** >4 mg/dL and dilation. **Gallstone pancreatitis is no longer an intermediate-risk criterion** — the panel dropped it for lack of correlation with persistent CBD stones.
-- The 2019 high-risk category performs well (sensitivity **96.87%**, PPV **89.57%**), but the way to drive diagnostic-only ERCP toward zero is **definitive visualization of the stone** — US, IOC, MRCP or EUS. Do **EUS before any ERCP in which a stone has not been confidently identified** on prior imaging, where EUS is available. ([[acg-asge-2026-ercp-quality-indicators]])
-
-### Risk Stratification — BSG 2017
-*The British Society of Gastroenterology (BSG) uses the same three strata but assigns them from ultrasound + liver function tests (LFTs) rather than a criteria table, and names the step most pathways leave implicit — what to do when the confirmatory test is negative.*
-
-```mermaid
-flowchart TD
-    A(["Duct stone suspected"]) --> B["Ultrasound and liver function tests"]
-    B -- "Low: both normal" --> C(["Consider alternative diagnosis"])
-    B -- "Low but suspicion persists" --> M
-    B -- "Intermediate: duct dilatation with normal LFTs, or abnormal LFTs with a normal-calibre biliary system" --> M["MRCP or EUS<br/>unless proceeding directly to cholecystectomy with IOC or LUS"]
-    B -- "High: stone seen on US, features of cholangitis, or pain + duct dilatation + jaundice with a gallstone history" --> H["Further imaging not routinely required;<br/>CT if the differential includes operable malignancy"]
-    M -- "Not suggestive of a stone" --> C
-    M -- "Suggestive of a stone" --> T
-    H --> T(["ERCP or surgical extraction;<br/>percutaneous radiological technique if neither clears the duct"])
-    class A start
-    class B,M,H test
-    class T act
-    class C stop
-```
-
-*Investigation of a suspected common bile duct stone*
-*Source: redrawn from the BSG 2017 suspected-stone algorithm*
-*[[bsg-2017-common-bile-duct-stones|BSG 2017: Updated Guideline on the Management of Common Bile Duct Stones (CBDS)]]*
-*US = ultrasound · LFTs = liver function tests · MRCP = magnetic resonance cholangiopancreatography · EUS = endoscopic ultrasound · IOC = intraoperative cholangiography · LUS = laparoscopic ultrasound · CT = computed tomography · ERCP = endoscopic retrograde cholangiopancreatography*
+- The 2019 high-risk category performs well (sensitivity **96.87%**, PPV **89.57%**), but the way to drive diagnostic-only ERCP toward zero is **definitive visualization of the stone** — US, IOC, MRCP or EUS. **EUS before any ERCP in which a stone has not been confidently identified** on prior imaging is likely to reduce diagnostic ERCP, though local EUS availability may limit it. ([[acg-asge-2026-ercp-quality-indicators]])
+- Confirmatory MRCP or EUS **not suggestive of a stone → consider an alternative diagnosis**; computed tomography (CT) if the differential includes operable malignancy. ([[bsg-2017-common-bile-duct-stones]] Figure 1)
 
 ## Differential Diagnosis
 
@@ -85,7 +62,7 @@ flowchart TD
 
 ## Diagnostics
 
-- **Transabdominal US and LFTs** are the first tests in everyone not previously investigated; what they are worth depends on pre-test probability (Cochrane data, ≥6 months of clinical follow-up in patients not explored): ([[bsg-2017-common-bile-duct-stones]])
+- **Transabdominal US and liver function tests (LFTs)** are the first tests in everyone not previously investigated; what they are worth depends on pre-test probability (Cochrane data, ≥6 months of clinical follow-up in patients not explored): ([[bsg-2017-common-bile-duct-stones]])
 
 | Test (cut-off) | Sensitivity | Specificity | Pre-test probability | Positive → | Negative → |
 |---|---|---|---|---|---|
@@ -111,7 +88,7 @@ flowchart TD
 | — | Every image captured for later review |
 
 - **CT** is not the test for stones — sensitivity **69%–87%**, specificity **68%–96%** on modern multislice scanners, falling further for small stones and stones isodense with bile. Its place is where stone and malignancy coexist. ([[bsg-2017-common-bile-duct-stones]])
-- **ERCP** — therapeutic; reserve it as a purely diagnostic test only when EUS and MRCP are unavailable.
+- **ERCP** — reserve for patients whose preceding assessment indicates a need for endoscopic therapy. ([[bsg-2017-common-bile-duct-stones]])
 
 ## Therapeutics
 
@@ -122,7 +99,7 @@ flowchart TD
 - **Large and difficult stones:** intraductal therapy — [[cholangioscopy|cholangioscopy-guided]] electrohydraulic or laser lithotripsy — **or** conventional therapy with papillary dilation; mechanical lithotripsy is the other adjunct. Choose by local expertise, cost and patient/physician preference (Rec 4). *Both guidelines' definitions of a "difficult" stone live on [[cholangioscopy]].*
 - **Timing around cholecystectomy:** pre-operative ERCP, post-operative ERCP or laparoscopic duct clearance are all acceptable for high-risk patients or a positive IOC — decided by local surgical and endoscopic expertise (Rec 7).
 - **Surgery is co-equal, not a fallback.** Transcystic or transductal **laparoscopic bile duct exploration (LBDE)** at laparoscopic cholecystectomy shows **no difference in efficacy, mortality or morbidity versus perioperative ERCP**, with a **shorter hospital stay** — the two are **equally valid** (high quality; strong). Most surgeons use the **transductal** approach (transcystic reaches only small stones and gives poor access to the common hepatic duct), and **primary duct closure beats planned T-tube insertion** (same bile-leak and recurrent-stone rates, shorter stay and operating time, return to work ~8 days sooner). ([[bsg-2017-common-bile-duct-stones]])
-- **When the whole ladder fails:** percutaneous radiological extraction or open duct exploration — **major complications 3.6%–6.8%**; for the few in whom endoscopic and laparoscopic routes fail or are impossible. ([[bsg-2017-common-bile-duct-stones]])
+- **When the whole ladder fails:** percutaneous radiological extraction (**major complications 3.6%–6.8%** in two large series) or open duct exploration; for the few in whom endoscopic and laparoscopic routes fail or are impossible. ([[bsg-2017-common-bile-duct-stones]])
 - **Mirizzi syndrome:** per-oral [[cholangioscopy|cholangioscopic]] therapy may substitute for surgical stone management where expertise exists, but **gall bladder resection is required regardless of strategy**. **Hepatolithiasis** needs a multidisciplinary approach — endoscopy + interventional radiology + surgery (Rec 8).
 
 > [!pearl] Extract the stone even when it is small
@@ -149,7 +126,7 @@ flowchart TD
 - Drain within **48 h** of presentation, ERCP as first-line modality ([[asge-2021-cholangitis]]). Diagnostic criteria, severity grading, antibiotics and the timing evidence: [[acute-cholangitis]].
 
 ### In Pregnancy
-- Confirm the stone with **[[mri-mrcp|MRCP]]** (no contrast) or **EUS** before ERCP — CT involves radiation and is not typically needed for gallstone evaluation, and EUS can obviate ERCP by excluding a duct stone. ([[aga-2024-pregnancy-gi-liver]])
+- **[[mri-mrcp|MRCP]]** (no contrast) can be performed; **EUS** if MRCP is not possible, to confirm the absence of a duct stone and obviate ERCP. CT involves radiation and is not typically needed for gallstone evaluation. ([[aga-2024-pregnancy-gi-liver]])
 - **ERCP is an urgent indication** in pregnancy for choledocholithiasis, cholangitis and some gallstone pancreatitis — ideally in the **2nd trimester**, with fetal-radiation minimization and pre-/post-procedure fetal monitoring; if deferring would harm mother or fetus, convene a multidisciplinary team (best practice advice [BPA] 8).
 - **Cholecystectomy is safe in pregnancy** — laparoscopic is the standard of care regardless of trimester, ideally the second (BPA 9).
 - Full pregnancy context: [[liver-disease-in-pregnancy]].
