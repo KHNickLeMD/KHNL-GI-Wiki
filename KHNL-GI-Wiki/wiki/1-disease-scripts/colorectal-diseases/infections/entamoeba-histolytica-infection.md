@@ -3,7 +3,7 @@ title: "Entamoeba histolytica Infection (Amebiasis)"
 category: disease-script
 tags: [entamoeba, amebiasis, amebic-dysentery, parasitic-diarrhea, travelers-diarrhea, metronidazole]
 created: 2026-05-19
-updated: 2026-11-13
+updated: 2026-12-13
 sources: [acg-2016-acute-diarrhea, idsa-2017-infectious-diarrhea]
 quality_reviewed: 2026-11-13
 verified: 2026-12-08
@@ -28,7 +28,7 @@ verified: 2026-12-08
 
 - **Visible blood in stool** puts *E. histolytica* on the differential — it is one of the few parasitic causes of grossly bloody stools (differential below). [[idsa-2017-infectious-diarrhea]]
 - **Higher body temperature** — fever is not highly discriminatory, but higher temperatures suggest either a bacterial etiology or *E. histolytica*. [[idsa-2017-infectious-diarrhea]]
-- **Persistent or [[chronic-diarrhea|chronic diarrhea]]** — *E. histolytica* heads this differential together with *Cryptosporidium*, *Giardia*, *Cyclospora* and *Cystoisospora*. [[idsa-2017-infectious-diarrhea]]
+- **Persistent or [[chronic-diarrhea|chronic diarrhea]]** — *E. histolytica* heads this differential together with [[cryptosporidiosis|*Cryptosporidium*]], [[giardiasis|*Giardia*]], *Cyclospora* and *Cystoisospora*. [[idsa-2017-infectious-diarrhea]]
 - Confirmation is **microbiologic, not clinical**, and ordinary stool microscopy cannot make it (see [[#Diagnostics]]).
 
 **When to send stool studies**
@@ -52,7 +52,7 @@ verified: 2026-12-08
 
 - Bacterial dysentery — [[shigellosis]], [[campylobacter-infection]], [[salmonella-infection]], and **[[shiga-toxin-producing-e-coli|Shiga toxin–producing *E. coli* (STEC)]]** — the last of which must **not** be given antimicrobials; it is a different organism from [[enterotoxigenic-e-coli|enterotoxigenic *E. coli* (ETEC)]]
 - [[clostridioides-difficile|*C. difficile*]] colitis — though bloody stools are not an expected manifestation of it
-- Other protozoa — [[giardiasis]], [[cryptosporidiosis]]
+- Other protozoa — giardiasis, cryptosporidiosis
 - [[inflammatory-bowel-disease|inflammatory bowel disease (IBD)]] flare ([[ulcerative-colitis]]) — a key mimic before immunosuppression is started
 - Travel-associated febrile illness — see [[fever-returning-traveler]]
 
@@ -64,7 +64,7 @@ Stool is the optimal specimen for every option below. [[idsa-2017-infectious-dia
 
 | Test | Role |
 |---|---|
-| ***E. histolytica* species-specific immunoassay, or nucleic acid amplification test (NAAT)** | The species-specific stool test IDSA lists for *E. histolytica*. [[idsa-2017-infectious-diarrhea]] (Table 5) |
+| ***E. histolytica* species-specific immunoassay, or nucleic acid amplification test (NAAT)** | The species-specific stool test the Infectious Diseases Society of America (IDSA) lists for *E. histolytica*. [[idsa-2017-infectious-diarrhea]] (Table 5) |
 | Multiplex gastrointestinal (GI) polymerase chain reaction (PCR) panel | Singleplex and multiplex PCR for enteric pathogens are **more sensitive than culture, microscopy or antigen detection** (evidence for Recs 11–12); culture-independent methods are recommended at least as an adjunct to traditional methods *(strong, low)* (Rec 3). [[acg-2016-acute-diarrhea]] |
 | Ova-and-parasite examination, including permanent stained smear | Detects *Entamoeba* but does not speciate it — see pitfall. [[idsa-2017-infectious-diarrhea]] (Table 5) |
 | Serology | Not recommended to establish the etiology of infectious diarrhea *(strong, low)*. [[idsa-2017-infectious-diarrhea]] (Rec 21) |
@@ -84,7 +84,7 @@ Stool is the optimal specimen for every option below. [[idsa-2017-infectious-dia
 - **Treat only a speciated infection.** For dysentery with no or low-grade fever (≤100°F) the sequence is microbiologic assessment, then an antimicrobial agent directed to the cause — for every pathogen except STEC. [[acg-2016-acute-diarrhea]] (Figure 1) Antimicrobial treatment should be modified or discontinued once a clinically plausible organism is identified *(strong, high)*. [[idsa-2017-infectious-diarrhea]] (Rec 38)
 - **Empiric therapy while awaiting results is not recommended** for bloody diarrhea in immunocompetent children and adults *(strong, low)*. Exceptions *(weak, low)*: infants <3 months with suspicion of a bacterial etiology; an ill immunocompetent person with fever documented in a medical setting plus abdominal pain, bloody diarrhea and bacillary dysentery (frequent scant bloody stools, fever, cramps, tenesmus) presumptively from *Shigella*; recent international travel with temperature **≥38.5°C** and/or signs of sepsis. In immunocompromised people with severe illness and bloody diarrhea, empiric antibacterial treatment **should be considered** *(strong, low)*. [[idsa-2017-infectious-diarrhea]] (Recs 30, 32) Agent choice when empiric therapy is given: see [[acute-diarrhea]].
 - **Asymptomatic detection:** IDSA 2017's recommendations on treating asymptomatic people cover an identified *bacterial* organism only; it gives no rule for an asymptomatic protozoan finding. [[idsa-2017-infectious-diarrhea]] (Question XVIII)
-- **[[loperamide]] — avoid.** Antimotility drugs are to be avoided at any age in inflammatory diarrhea or diarrhea with fever, and where toxic megacolon may result *(strong, low)*; never under 18 years of age *(strong, moderate)*. [[idsa-2017-infectious-diarrhea]] (Rec 47)
+- **[[loperamide]] — avoid.** Antimotility drugs are to be avoided at any age in inflammatory diarrhea or diarrhea with fever, and where [[toxic-megacolon|toxic megacolon]] may result *(strong, low)*; never under 18 years of age *(strong, moderate)*. [[idsa-2017-infectious-diarrhea]] (Rec 47)
 - **Rehydration** with reduced-osmolarity oral rehydration solution (ORS) is first-line for mild-to-moderate dehydration *(strong, moderate)* — details on [[acute-diarrhea]]. [[idsa-2017-infectious-diarrhea]] (Rec 39)
 
 ### Prevention and public health
@@ -96,7 +96,7 @@ Stool is the optimal specimen for every option below. [[idsa-2017-infectious-dia
 
 ## See Also
 
-[[acute-diarrhea]], [[chronic-diarrhea]], [[fever-returning-traveler]], [[hiv-aids-related-diarrhea]], [[giardiasis]], [[cryptosporidiosis]], [[shigellosis]], [[campylobacter-infection]], [[salmonella-infection]], [[shiga-toxin-producing-e-coli]], [[enterotoxigenic-e-coli]], [[clostridioides-difficile]], [[inflammatory-bowel-disease]], [[ulcerative-colitis]], [[colonoscopy]], [[loperamide]]
+[[acute-diarrhea]], [[chronic-diarrhea]], [[fever-returning-traveler]], [[hiv-aids-related-diarrhea]], [[giardiasis]], [[cryptosporidiosis]], [[shigellosis]], [[campylobacter-infection]], [[salmonella-infection]], [[shiga-toxin-producing-e-coli]], [[enterotoxigenic-e-coli]], [[clostridioides-difficile]], [[inflammatory-bowel-disease]], [[ulcerative-colitis]], [[colonoscopy]], [[loperamide]], [[toxic-megacolon]]
 
 ---
 

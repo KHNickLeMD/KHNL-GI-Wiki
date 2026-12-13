@@ -3,9 +3,10 @@ title: "Intraductal Ultrasound (IDUS)"
 category: advanced-procedure
 tags: [idus, biliary-stricture, cholangiocarcinoma, ampullary-adenoma, ercp, eus, hepatobiliary, staging]
 created: 2026-10-23
-updated: 2026-11-15
+updated: 2026-12-13
 sources: [asge-2023-indeterminate-biliary-strictures, acg-2023-biliary-strictures, esge-2021-ampullary-tumors, asge-2013-biliary-neoplasia, asge-2015-ampullary-duodenal-adenomas]
 quality_reviewed: 2026-11-15
+verified: 2026-12-13
 ---
 
 ## Contents
@@ -25,7 +26,7 @@ quality_reviewed: 2026-11-15
 
 - **Intraductal ultrasound (IDUS)** = high-frequency ultrasound probe advanced through the [[ercp|endoscopic retrograde cholangiopancreatography (ERCP)]] scope **into the biliary tree**, giving a cross-sectional view of the stricture and the surrounding duct ([[acg-2023-biliary-strictures]]).
 - **It images; it cannot sample.** Any tissue diagnosis still requires [[brush-cytology|brush cytology]], fluoroscopic-guided biopsy, or [[cholangioscopy]]-directed biopsy — IDUS earns its place by telling those tools *where* to sample ([[acg-2023-biliary-strictures]], [[esge-2021-ampullary-tumors]]).
-- Distinct from [[endoscopic-ultrasound|endoscopic ultrasound (EUS)]], which images the duct from outside it (stomach/duodenum). The two answer different questions and have opposite blind spots: EUS is strongest for **distal** strictures and for nodes ([[asge-2023-indeterminate-biliary-strictures]]); IDUS for **intraductal extent** and the duct wall itself.
+- Distinct from [[endoscopic-ultrasound|endoscopic ultrasound (EUS)]], which images the duct from outside it (stomach/duodenum). EUS is strongest for **distal** strictures and for nodes ([[asge-2023-indeterminate-biliary-strictures]]).
 - **Three-dimensional IDUS reconstruction** may add accuracy over standard IDUS and EUS ([[asge-2013-biliary-neoplasia]]).
 - These guidelines do not specify probe caliber or frequency, and none describes the insertion technique beyond passing the probe through the duodenoscope into the duct.
 
@@ -36,10 +37,9 @@ quality_reviewed: 2026-11-15
 *Full sampling algorithm: see [[biliary-stricture]].*
 
 - IDUS increases the sensitivity of diagnosing malignant strictures compared with ERCP alone ([[asge-2023-indeterminate-biliary-strictures]]).
-- **Not used alone** — combine with another diagnostic modality such as forceps biopsy ([[esge-2021-ampullary-tumors]]).
 
 > [!pearl] IDUS tells you where to biopsy
-> Its proposed role is not standalone diagnosis but **localizing the malignant-appearing region for targeted biopsy sampling** — the probe finds the abnormal segment, the forceps or brush go there ([[asge-2023-indeterminate-biliary-strictures]], [[esge-2021-ampullary-tumors]]).
+> Its proposed role is not standalone diagnosis but **localizing the malignant-appearing region for targeted biopsy sampling** — the probe finds the abnormal segment, the forceps or brush go there ([[asge-2023-indeterminate-biliary-strictures]]).
 
 ### Hilar Cholangiocarcinoma
 
@@ -50,10 +50,10 @@ quality_reviewed: 2026-11-15
 
 *Full workup, resection and intraductal-extension criteria: see [[ampullary-adenoma]].*
 
-- Assesses **depth of invasion relative to the muscularis propria**, **intraductal extension**, and periampullary nodal involvement — the findings that triage a patient to endoscopic papillectomy versus pancreaticoduodenectomy or surgical ampullectomy ([[asge-2013-biliary-neoplasia]]); both EUS and IDUS can identify malignancy and its extension beyond the muscularis propria ([[asge-2015-ampullary-duodenal-adenomas]]).
+- Assesses **depth of invasion relative to the muscularis propria**, **intraductal extension**, and periampullary nodal involvement — facilitating selection of patients with ampullary adenocarcinoma who can undergo surgical ampullectomy instead of pancreaticoduodenectomy ([[asge-2013-biliary-neoplasia]]); both EUS and IDUS can identify malignancy and its extension beyond the muscularis propria ([[asge-2015-ampullary-duodenal-adenomas]]).
 - **Selected patients only** — routine use is weighed against training, cost and pancreatitis risk ([[esge-2021-ampullary-tumors]]).
 - The graded pre-resection ultrasound recommendation is for **EUS**, not IDUS: EUS for large lesions or those with features concerning for malignancy. Some experts propose that lesions <1 cm **or** those without obvious signs of malignancy (ulceration, induration, bleeding) do not require ultrasound evaluation before endoscopic removal ([[asge-2015-ampullary-duodenal-adenomas]]).
-- Read across the whole literature, IDUS yields are **slightly higher than or comparable to EUS** ([[esge-2021-ampullary-tumors]]) — a narrower margin than the single-study gaps in the table below.
+- Read across the whole literature, IDUS yields are **slightly higher than or comparable to EUS**, and IDUS should be combined with other diagnostic modalities such as forceps biopsy ([[esge-2021-ampullary-tumors]]) — a narrower margin than the single-study gaps in the table below.
 
 ## Malignant Criteria
 
@@ -72,7 +72,7 @@ ASGE 2023 does not grade or weight these features, require a minimum number of t
 
 | Population | Measure | IDUS | Comparator | Source |
 |---|---|---|---|---|
-| Suspected malignant biliary stricture (1 prospective study) | Diagnostic accuracy of transpapillary biopsy | **90.8%** IDUS-guided | **76.9%** transpapillary biopsy alone (*P* = .028) | [[asge-2023-indeterminate-biliary-strictures]] |
+| Suspected malignant biliary stricture (1 study) | Diagnostic accuracy of transpapillary biopsy | **90.8%** IDUS-guided | **76.9%** transpapillary biopsy alone (*P* = .028) | [[asge-2023-indeterminate-biliary-strictures]] |
 | Biliary stricture | Accuracy | **up to 92%** | — | [[acg-2023-biliary-strictures]] |
 | Hilar CCA, staging of hilar lesions | Accuracy, IDUS **+** cholangioscopy | **95%–100%** | — | [[asge-2013-biliary-neoplasia]] |
 | Ampullary neoplasm (1 prospective study) | Tumor visualization | **100%** | EUS **59%**, computed tomography (CT) **30%** | [[asge-2015-ampullary-duodenal-adenomas]] |

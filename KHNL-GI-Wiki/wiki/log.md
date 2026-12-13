@@ -6,6 +6,33 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-13] lint | Lint pass ($10 cap, manual)
+
+**Ingest:** nothing qualified. 0 source pages at `ingest: partial`; `git status --untracked-files=all raw` empty (no inbox-sync arrivals, nothing to commit). Non-lecture `raw/` files named in no `raw:` line are the known set: 7 co-published USMSTF twins (covered by their twin pages), NCCN ×3 (EULA skip), IANS 2024 (no text layer), 2 Aloysius DDW PNGs (already [[aloysius-2026-ercp-timing-septic-shock-cholangitis]]). 60 lectures/chalk talks gated, untouched (need Nick's pick by name). Backlog mode stays off.
+
+**Daily fetch:** not run (manual pass, not the 06:00 cron).
+
+**Health check:** 0 unescaped alias pipes in tables; 0 `.DS_Store`; 0 stubs → *Expand stubs* nothing qualified; 0 orphan pages; 0 broken `[[links]]`.
+
+**Coverage gaps:** nothing qualified. #1, #2, #8–#10 all still wait on Nick's scope decisions (see the 12-12 lint entries).
+
+**Stalest pages** (the six oldest cite NCCN; skipped while the NCCN decision is pending). One subagent; link, abbreviation and date edits only, no clinical claim or heading changed:
+- [[entamoeba-histolytica-infection]] — giardiasis/cryptosporidiosis links moved to their first mention; IDSA spelled out at first body use; [[toxic-megacolon]] linked and added to See Also. `verified:` kept (no clinical edit). For triage: L45 "perforation is *the* recognized extraintestinal manifestation" (IDSA Table 4 wording?) and the "≤100°F" low-grade fever threshold credited to ACG 2016 Figure 1 → check on rendered pages at the next review.
+- [[radiofrequency-ablation]] — repeat links (EET, EMR, radiation proctopathy) removed; [[liver-transplantation]], [[esophageal-stricture]], [[bowel-preparation]] linked at first mention. For triage: no citation on the balloon vs focal catheter lines, the rectal technique line, or "RFA is treated as a high-bleeding-risk procedure" → Quality review.
+- [[prucalopride]] — [[chronic-constipation]] linked at first mention. The global-relief "RR 2.09 (0.15–3.0)" looked like a transcription error; checked against the AGA-ACG 2023 PDF, which prints exactly "RR 2.09, 95% CI 0.15–3.0" (a guideline typo, page faithful) → no change. For triage: dosing table (renal 1 mg, CrCl <30), mechanism and adverse-effect lines carry no inline citation, and "the label sets no limit" has no label among the page's sources → Quality review.
+
+**Slim long pages:** [[celiac-disease]] 5,882 → 5,358 body words (subagent; one file). Biopsy protocol stated twice → once under Duodenal Biopsy; serology table absorbed the EMA/DGP bullets; algorithm steps the flowcharts already show were dropped; villous-atrophy differential → one line to [[seronegative-villous-atrophy]] (owner table already lists them; peptic duodenitis kept here); existing ⚠ paragraphs became 3 pitfall boxes + 1 howto box (4 total); EGD/HLA/TCR/PCR expanded at first use, IEL/CVID re-expansions removed. Numeric diff vs HEAD: no number added; removed only duplicates and study statistics (P<0.0001, "≥4 obtained in only 39%"). No heading renamed; all 24 active card notes' facts still on the page. Still over the ceiling: the ~1,200-word refractory-CD block has no owner page (a `refractory-celiac-disease` page would be the structural fix → Nick's call, since its cards would move).
+- **Fidelity fix (management):** "Test first-degree relatives with confirmed CD — symptomatic or not" contradicted the next line ("consider" testing asymptomatic relatives). ACG 2022 summary box: "should be tested if they show possible signs, symptoms or laboratory evidence of CD"; the numbered list in the guideline body reads "whether they show…". Page now gives the summary wording and notes the body variant (verified source page [[acg-2022-celiac]] already had "test if possible signs/symptoms"). Copy fixed: card [ce1007] rewritten (2 clozes: symptomatic relatives → test; asymptomatic → consider). No other wiki/card copy (grep).
+- Gate: 0 ABSENT; 3 OTHER + 1 NOMATCH all on L270 (3 g gluten for 2 weeks, up to 6 more weeks) — the numbers live in ACG 2022 Figure 1 (image, no text layer), recorded on the verified source page → supported. Copy fixed: card [ce1003] Back Extra said ACG "states neither the gluten dose nor the duration" → now matches the page. Card `page_updated:` left unbumped on both edits (requeues).
+- For triage: card [ce100f] `{at:refractory-cd-rcd}` fact sits in the NRCD workup step 4; card [ce1017] `{at:monitoring-labs-at-diagnosis}` Back Extra list sits in the refractory nutrition section (both pre-existing); RCD prevalence "<1%" (ACG 2022, >12 mo) vs "~1%" (AGA 2022, ≥12 mo) shown without saying they differ.
+
+**Verification (verify-only, from the review queue's 22 reviewed-not-verified non-NCCN pages, shortest first):**
+- [[intraductal-ultrasound]] — gate: 0 ABSENT/OTHER/NOMATCH; 6 SIGN lines read off rendered pages by the verifier (all correct). Verifier: 41 claims / 37 supported, 4 minor, no source-priority issue (ESGE 2021 fills a gap no US guideline covers). Fixed: ESGE's "combine with forceps biopsy" is about ampullary tumors → moved from the biliary-stricture section to the ampullary section, ESGE dropped from the biliary pearl's citation; ASGE 2013 nodal/depth line said findings triage "endoscopic papillectomy vs pancreaticoduodenectomy or surgical ampullectomy" → ASGE's actual wording (selecting ampullary adenocarcinoma patients for surgical ampullectomy instead of pancreaticoduodenectomy); "(1 prospective study)" → "(1 study)"; uncited "opposite blind spots / IDUS for intraductal extent" clause removed. Copy grep: no other wiki or card copy. `verified: 2026-12-13`.
+
+**Not done:** Quality review (review+verify) — queue top ten all NCCN-sourced or too large for this budget. Deck not rebuilt (05:00 card pass builds; two celiac card edits above).
+
+---
+
 ## [2026-12-12] lint | Quality review sweep, second run ($10 cap, manual)
 
 **Skipped:** review-queue top 10 again cite an NCCN source page (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, gastric-adenocarcinoma, cholangiocarcinoma) or need two large unverified source pages first (pancreatic-fluid-collection-drainage, 4,200 words). NCCN cannot be verified (EULA), still waiting on Nick. This run takes the queue's verify-only tier instead: pages already reviewed, with all source pages verified, no `verified:` yet, shortest and fewest sources first.

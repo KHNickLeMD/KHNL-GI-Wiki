@@ -3,7 +3,7 @@ title: "Radiofrequency Ablation (RFA)"
 category: advanced-procedure
 tags: [barretts-esophagus, rfa, ablation, eet, dysplasia, radiation-proctopathy, biliary, hcc, foregut]
 created: 2026-06-04
-updated: 2026-11-13
+updated: 2026-12-13
 sources: [asge-2018-barretts-eet, acg-2022-barretts, aga-2024-barretts-eet, asge-2019-radiation-proctopathy, acg-2023-biliary-strictures, aasld-2023-hcc]
 quality_reviewed: 2026-11-13
 ---
@@ -31,10 +31,10 @@ In luminal gastrointestinal (GI) practice it is the **preferred primary ablative
 
 | Setting | Role | Source |
 |---|---|---|
-| Flat dysplastic BE (low-grade dysplasia [LGD], high-grade dysplasia [HGD]); residual flat segment after [[endoscopic-mucosal-resection\|endoscopic mucosal resection (EMR)]] | Preferred ablative modality within [[endoscopic-eradication-therapy\|EET]] | [[asge-2018-barretts-eet]], [[acg-2022-barretts]], [[aga-2024-barretts-eet]] |
+| Flat dysplastic BE (low-grade dysplasia [LGD], high-grade dysplasia [HGD]); residual flat segment after [[endoscopic-mucosal-resection\|endoscopic mucosal resection (EMR)]] | Preferred ablative modality within EET | [[asge-2018-barretts-eet]], [[acg-2022-barretts]], [[aga-2024-barretts-eet]] |
 | Non-dysplastic BE | **Not** routinely indicated (Rec 3, conditional) | [[aga-2024-barretts-eet]] |
 | Bleeding chronic radiation proctopathy | Suggested option alongside [[argon-plasma-coagulation\|argon plasma coagulation (APC)]], bipolar electrocoagulation, heater probe — no modality shown superior (Rec 1) | [[asge-2019-radiation-proctopathy]] |
-| Malignant perihilar [[cholangiocarcinoma]], not a candidate for resection or transplantation | **Adjuvant intraductal RFA (or photodynamic therapy [PDT]) + plastic stent** over plastic stent alone — survival advantage (Rec 10, conditional, low) | [[acg-2023-biliary-strictures]] |
+| Malignant perihilar [[cholangiocarcinoma]], not a candidate for resection or [[liver-transplantation\|transplantation]] | **Adjuvant intraductal RFA (or photodynamic therapy [PDT]) + plastic stent** over plastic stent alone — survival advantage (Rec 10, conditional, low) | [[acg-2023-biliary-strictures]] |
 | Early-stage HCC ≤3 cm, ineligible for/declining surgery | Thermal ablation (RFA or microwave) is the treatment of choice (Level 1, strong); RFA ≈ resection for tumors <2 cm, resection superior for larger (Guidance Statement [GS] 39) | [[aasld-2023-hcc]] |
 
 *Not suited to RFA in the liver: HCC >3 cm, or tumors next to large vessels, diaphragm, heart or central bile ducts — use another locoregional modality ([[aasld-2023-hcc]]). The American Association for the Study of Liver Diseases (AASLD) does not advise one thermal ablative modality over another (GS 39a); microwave may be less susceptible to heat-sink near large vessels.*
@@ -47,7 +47,7 @@ In luminal gastrointestinal (GI) practice it is the **preferred primary ablative
 
 ### Esophagus
 
-- **Sequence: resect, then ablate.** All visible lesions are resected first ([[endoscopic-mucosal-resection|EMR]] or [[endoscopic-submucosal-dissection|endoscopic submucosal dissection (ESD)]]); RFA treats the **remaining flat segment**.
+- **Sequence: resect, then ablate.** All visible lesions are resected first (EMR or [[endoscopic-submucosal-dissection|endoscopic submucosal dissection (ESD)]]); RFA treats the **remaining flat segment**.
 - **Catheter types:**
   - **Balloon-based (circumferential)** — long or circumferential segments.
   - **Focal** — short segments, tongues, islands, residual disease at follow-up sessions.
@@ -56,7 +56,7 @@ In luminal gastrointestinal (GI) practice it is the **preferred primary ablative
 
 ### Rectum
 
-- Bleeding chronic [[radiation-proctopathy]] — focal ablation catheter applied to the distal rectum, stopping short of the dentate line to spare anal sensory mucosa, and over a short segment only.
+- Bleeding chronic radiation proctopathy — focal ablation catheter applied to the distal rectum, stopping short of the dentate line to spare anal sensory mucosa, and over a short segment only.
 - Energy and power density, applications per site, electrode cleaning, margins and session intervals: [[radiation-proctopathy]] ([[asge-2019-radiation-proctopathy]]).
 
 ### Bile Duct
@@ -90,8 +90,8 @@ In luminal gastrointestinal (GI) practice it is the **preferred primary ablative
 
 ## Alternatives
 
-- **Cryotherapy** (spray liquid nitrogen or cryoballoon) — may be considered in patients **unresponsive to RFA** (ACG 2022 key concept, ungraded); no RCT vs RFA. Stricture rate **9–12%**, and a non-randomized multicenter comparison found comparable eradication rates for RFA and cryoballoon but **more strictures in the cryoballoon arm** ([[acg-2022-barretts]]).
-- **APC** — the most-used endoscopic modality for radiation proctopathy; note reported **colonic gas explosion** with inadequate bowel prep ([[asge-2019-radiation-proctopathy]]).
+- **Cryotherapy** (spray liquid nitrogen or cryoballoon) — may be considered in patients **unresponsive to RFA** (ACG 2022 key concept, ungraded); no RCT vs RFA. [[esophageal-stricture|Stricture]] rate **9–12%**, and a non-randomized multicenter comparison found comparable eradication rates for RFA and cryoballoon but **more strictures in the cryoballoon arm** ([[acg-2022-barretts]]).
+- **APC** — the most-used endoscopic modality for radiation proctopathy; note reported **colonic gas explosion** with inadequate [[bowel-preparation|bowel prep]] ([[asge-2019-radiation-proctopathy]]).
 - **Complete EMR of the entire BE segment** — **strongly recommended against** in favor of focal EMR + RFA ([[asge-2018-barretts-eet]] Rec 6); the comparative stricture, bleeding and perforation odds ratios are on [[endoscopic-eradication-therapy]].
 
 *Cryotherapy eradication rates in dysplastic BE ([[acg-2022-barretts]]):*
@@ -106,7 +106,7 @@ In luminal gastrointestinal (GI) practice it is the **preferred primary ablative
 
 ## See Also
 
-[[endoscopic-eradication-therapy]], [[barretts-esophagus]], [[endoscopic-mucosal-resection]], [[endoscopic-submucosal-dissection]], [[polypectomy]], [[argon-plasma-coagulation]], [[esophageal-adenocarcinoma]], [[radiation-proctopathy]], [[cholangiocarcinoma]], [[biliary-stricture]], [[ercp]], [[hepatocellular-carcinoma]], [[upper-endoscopy]], [[anticoagulation-gi-bleeding]]
+[[endoscopic-eradication-therapy]], [[barretts-esophagus]], [[endoscopic-mucosal-resection]], [[endoscopic-submucosal-dissection]], [[polypectomy]], [[argon-plasma-coagulation]], [[esophageal-adenocarcinoma]], [[radiation-proctopathy]], [[cholangiocarcinoma]], [[biliary-stricture]], [[ercp]], [[hepatocellular-carcinoma]], [[liver-transplantation]], [[esophageal-stricture]], [[bowel-preparation]], [[upper-endoscopy]], [[anticoagulation-gi-bleeding]]
 
 ---
 

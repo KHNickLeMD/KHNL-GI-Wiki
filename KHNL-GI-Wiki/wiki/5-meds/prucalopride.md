@@ -3,7 +3,7 @@ title: "Prucalopride"
 category: med
 tags: [prucalopride, 5-ht4-agonist, prokinetic, cic, constipation]
 created: 2026-05-19
-updated: 2026-11-13
+updated: 2026-12-13
 sources: [aga-acg-2023-constipation, aga-2025-gastroparesis, aga-2026-refractory-constipation, rome-v-2026-bowel-disorders, aga-2019-opioid-induced-constipation]
 quality_reviewed: 2026-11-13
 ---
@@ -63,7 +63,7 @@ Pooled from **5 twelve-week placebo-controlled RCTs of prucalopride 2 mg daily**
 ### Refractory Constipation
 
 - Prucalopride is one of the Food and Drug Administration (FDA)–approved agents to be trialled — alone *and* in combination — before off-label agents or surgery ([[aga-2026-refractory-constipation]] Best Practice Advice [BPA] 7, ungraded).
-- Prucalopride and [[linaclotide]] are the two agents shown **effective in chronic constipation unresponsive to OTC laxatives**, though the American Gastroenterological Association (AGA) cautions those trials **lacked rigorous evaluation of prior OTC therapy or colonic transit**.
+- Prucalopride and [[linaclotide]] are the two agents shown **effective in [[chronic-constipation|chronic constipation]] unresponsive to OTC laxatives**, though the American Gastroenterological Association (AGA) cautions those trials **lacked rigorous evaluation of prior OTC therapy or colonic transit**.
 - **Combination across mechanisms** (e.g. polyethylene glycol plus prucalopride) is common when monotherapy fails, but the data are **anecdotal**. Full pathway: [[chronic-idiopathic-constipation]].
 
 ### Gastroparesis

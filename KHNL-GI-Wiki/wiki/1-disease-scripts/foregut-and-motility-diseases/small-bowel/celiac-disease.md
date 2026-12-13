@@ -3,7 +3,7 @@ title: "Celiac Disease"
 category: disease-script
 tags: [celiac-disease, gluten, malabsorption, small-bowel, ttg, marsh, foregut]
 created: 2026-05-15
-updated: 2026-12-01
+updated: 2026-12-13
 sources: [acg-2022-celiac, aga-2019-celiac-monitoring, aga-2022-refractory-celiac, lenti-2025-ueg-malabsorption-part-1, bsg-2026-adult-coeliac-disease]
 ---
 
@@ -36,12 +36,12 @@ A permanent immune-mediated enteropathy triggered by gluten (proteins in wheat, 
 
 ### Establishing the Diagnosis
 
-**Who to test — case finding, not mass screening** (both strong recommendations, American College of Gastroenterology [ACG] 2022). Four key concepts:
+**Who to test — case finding, not mass screening** (both strong recommendations, American College of Gastroenterology [ACG] 2022):
 
-1. Test anyone with symptoms/signs/labs suggesting **malabsorption** (chronic diarrhea with weight loss, steatorrhea, abdominal pain, [[abdominal-bloating-and-distention|bloating]]).
-2. **Consider** testing when celiac disease (CD) would be a *treatable* cause of the finding.
-3. **Test** a patient with a first-degree family member with confirmed CD — symptomatic or not.
-4. **Consider** testing asymptomatic first-degree relatives. Screening advice extends to **second-degree relatives** as well.
+1. **Test:** symptoms/signs/labs suggesting **malabsorption** (chronic diarrhea with weight loss, steatorrhea, abdominal pain, [[abdominal-bloating-and-distention|bloating]]).
+2. **Consider:** when celiac disease (CD) would be a *treatable* cause of the finding.
+3. **Test:** first-degree family member with confirmed CD **if they show possible signs, symptoms or lab evidence of CD** (recommendation summary; the numbered list in the guideline text reads "whether they show…").
+4. **Consider:** asymptomatic first-degree relatives; advice extends to **second-degree relatives**.
 
 | CD occurs more frequently than in the general population (gluten-free diet [GFD] likely beneficial) | CD is a less common but reversible, treatable cause |
 |---|---|
@@ -63,63 +63,49 @@ A permanent immune-mediated enteropathy triggered by gluten (proteins in wheat, 
 
 *Table — conditions prompting CD testing, recreated from Table 4. ([[acg-2022-celiac]])*
 
-**Aim for a pretest probability of 5–10%** ([[aga-2019-celiac-monitoring|American Gastroenterological Association (AGA) 2019]]). Population prevalence is ~1%; serology and histology only gain positive predictive value once selection raises the tested population to 5–10%. Malabsorptive symptoms (including failure-to-thrive) raise the accuracy of antibody testing from **98% to 100%**.
+**Aim for a pretest probability of 5–10%** ([[aga-2019-celiac-monitoring|American Gastroenterological Association (AGA) 2019]]) — serology and histology gain positive predictive value only once selection raises the tested population to 5–10%. Malabsorptive symptoms (incl. failure-to-thrive) raise antibody-test accuracy from **98% to 100%**.
 
-Quantified risks in at-risk groups:
+At-risk groups:
 
-- **Family members** — up to **20% in siblings** and **10% in other first-degree relatives** in community-based studies; a large US multicenter study found rates as low as **5%** in both first- and second-degree relatives.
-- **Type 1 diabetes mellitus (T1DM)** — CD prevalence **3–10%**. Test if any suggestive symptoms/signs; in children, **yearly or every-other-year serologic screening** has been suggested. Patients with T1DM undergoing [[upper-endoscopy|upper endoscopy]] should have duodenal biopsies if CD testing has not already been done.
-- **Dyspepsia** — biopsy-proven CD prevalence is **1%**, the same as the general population, so systematic screening of dyspeptic patients is **not** recommended.
+- **Family members** — up to **20% of siblings**, **10% of other first-degree relatives** (community studies); a large US multicenter study: as low as **5%** in first- and second-degree relatives.
+- **Type 1 diabetes mellitus (T1DM)** — CD prevalence **3–10%**. Test if suggestive symptoms/signs; children: **yearly or every-other-year serologic screening** suggested. T1DM undergoing [[upper-endoscopy|upper endoscopy]] without prior CD testing → duodenal biopsies.
+- **Dyspepsia** — biopsy-proven CD **1%**, same as general population → **no** systematic screening.
 
-**Serology (must be on a gluten-containing diet):**
+**Serology — on a gluten-containing diet:**
 
 | Test | Use |
 |------|-----|
-| Tissue transglutaminase (TTG)-IgA + total immunoglobulin A (IgA) | First-line in all patients; check total IgA to rule out IgA deficiency |
-| Deamidated gliadin peptide (DGP)-immunoglobulin G (IgG) or TTG-IgG | Use when IgA-deficient (selective IgA deficiency voids IgA-based tests) |
-| Endomysial antibody (EMA)-IgA | High specificity; used as confirmatory test in pediatric nonbiopsy algorithm |
-| HLA-DQ2/DQ8 | Not required for routine diagnosis; use to rule out CD (negative = CD excluded), resolve serology-histology discordance, or guide gluten challenge in patients already on GFD |
+| Tissue transglutaminase (TTG)-IgA + total immunoglobulin A (IgA) | First-line in all patients; total IgA rules out IgA deficiency |
+| Deamidated gliadin peptide (DGP)-immunoglobulin G (IgG) or TTG-IgG | When IgA-deficient (selective IgA deficiency voids IgA-based tests). DGP reasonably accurate but **inferior to TTG-IgA** |
+| Endomysial antibody (EMA)-IgA | Second-line confirmatory test: high specificity, labor-intensive, judgment-dependent; confirmatory in pediatric nonbiopsy algorithm |
+| HLA-DQ2/DQ8 | Not routine — uses under [[#HLA Typing (HLA-DQ2 / DQ8)]] |
 
 - TTG-IgA sensitivity 63–93%, specificity 96–100% across labs
-- Negative TTG-IgA has high negative predictive value when pretest probability is low-moderate
-- If pretest suspicion is high (>5%), proceed to esophagogastroduodenoscopy (EGD) with biopsy regardless of serology (seronegative CD exists)
-- Testing must be performed on a gluten-containing diet; if already on GFD, human leukocyte antigen (HLA) testing is the preferred initial step
-- **Do not reduce or avoid gluten before testing** — it lowers the sensitivity of both serology *and* biopsy ([[aga-2019-celiac-monitoring|AGA 2019]], best practice advice [BPA] 7)
-- **TTG-IgG is not specific in the absence of IgA deficiency** — use IgG isotypes only when total IgA is low (BPA 3–4)
-- **What counts as low IgA:** selective IgA deficiency (sIgAD) = isolated total serum IgA **<0.07 g/L**. With marginally low IgA that is still **>0.2 g/L**, TTG-IgA responses remain detectable → IgG serology not warranted ([[bsg-2026-adult-coeliac-disease|British Society of Gastroenterology (BSG) 2026]], REC 3)
-- **Diagnosed by biopsy first?** Obtain celiac serology as a confirmatory test **before starting the GFD** (BPA 5)
-- **Strong suspicion but negative biopsies?** Still send TTG-IgA; if positive, repeat biopsies either then or later (BPA 6)
-- **EMA sequencing:** EMA is the second-line confirmatory test (high specificity, labor-intensive, judgment-dependent); DGP assays are reasonably accurate but **inferior to TTG-IgA**
+- **Do not reduce or avoid gluten before testing** — lowers sensitivity of serology *and* biopsy ([[aga-2019-celiac-monitoring|AGA 2019]], best practice advice [BPA] 7)
+- **TTG-IgG is not specific in the absence of IgA deficiency** — IgG isotypes only when total IgA is low (BPA 3–4)
+- **Low IgA:** selective IgA deficiency (sIgAD) = isolated total serum IgA **<0.07 g/L**. Marginally low IgA still **>0.2 g/L** → TTG-IgA responses remain detectable → IgG serology not warranted ([[bsg-2026-adult-coeliac-disease|British Society of Gastroenterology (BSG) 2026]], REC 3)
+- **Diagnosed by biopsy first?** Celiac serology as confirmatory test **before starting the GFD** (BPA 5)
 
-**Upper endoscopy with duodenal biopsy — standard diagnostic approach:**
-
-Biopsy protocol (ACG 2022 — strong recommendation):
-
-- 1–2 biopsies from the **duodenal bulb** (9-o'clock or 12-o'clock position)
-- ≥4 biopsies from the **postbulbar (distal) duodenum**
-- Rationale: Histological abnormalities are patchy. ≥4 specimens increase new CD diagnosis yield from 0.7% to 1.8% (P<0.0001) — yet ≥4 were obtained in only 39% of biopsied patients. Bulb biopsies catch 9–13% of cases with atrophy limited to the bulb; **targeted 9- or 12-o'clock bulb biopsy plus distal duodenal biopsies has 96% sensitivity** for CD.
-- **Normal-looking duodenum does not exclude CD** — endoscopic appearance is normal in **one-third**, so biopsy anyway; **duodenal scalloping or flattened Kerckring's folds must always prompt duodenal biopsies**, especially when CD was not suspected ([[lenti-2025-ueg-malabsorption-part-1|European malabsorption consensus 2025]])
-- Interpret bulb biopsies cautiously — normal surface architecture overlying Brunner glands and acute peptic duodenitis both mimic injury.
-- See [[upper-endoscopy]] for biopsy technique
+**Upper endoscopy with duodenal biopsy** — standard diagnostic approach; protocol under [[#Duodenal Biopsy]].
 
 **Nonbiopsy diagnosis in children (conditional recommendation, moderate evidence — European Society of Pediatric Gastroenterology, Hepatology, and Nutrition [ESPGHAN] 2020 / ACG 2022):**
 
 - **TTG-IgA >10× upper limit of normal (ULN)** *and* **positive EMA in a second blood sample** — both required
 - Family must agree with the no-biopsy strategy
-- HLA testing no longer required as a prerequisite (ESPGHAN dropped it in the 2020 update)
-- ESPGHAN 2020 additionally extends the biopsy-free approach to **asymptomatic** children, using the same two criteria (conditional)
-- Not standard in the US; biopsy remains preferred where feasible. Limits: TTG assays are not standardized, and misdiagnosis is a real risk if the ESPGHAN criteria are not followed strictly.
+- HLA testing no longer a prerequisite (dropped in the ESPGHAN 2020 update)
+- ESPGHAN 2020 extends the biopsy-free approach to **asymptomatic** children with the same two criteria (conditional)
+- Not standard in the US; biopsy preferred where feasible — TTG assays not standardized; misdiagnosis risk if ESPGHAN criteria not followed strictly
 
 **Nonbiopsy "likely CD" in adults:**
 
-- Reserved for **symptomatic** adults unwilling or unable to undergo upper endoscopy (e.g. endoscopy/biopsy poses cardiovascular or bleeding risk), or already on a GFD with a severe symptomatic response to gluten that makes a challenge inadvisable
-- Requires **TTG-IgA >10× ULN**; a confirmatory EMA in a second sample is also advisable in adults
-- [[aga-2019-celiac-monitoring|AGA 2019]] rates the positive predictive value (PPV) of TTG-IgA **>10× ULN *plus* a positive EMA on a second blood sample** as "virtually 100%", and holds that in adults meeting those criteria EGD with duodenal biopsies may still be done — but for **differential diagnosis**, not to confirm CD
-- **Why biopsy still wins:** a ≥10-fold TTG-IgA elevation *alone* has a positive predictive value of only **95%** in adults — given a lifelong GFD, that may be unacceptably low. This is an "after-the-fact" diagnosis of *likely* CD, not a definitive one.
+- Reserved for **symptomatic** adults unwilling or unable to undergo upper endoscopy (e.g. cardiovascular or bleeding risk), or already on a GFD with a severe symptomatic response to gluten that makes a challenge inadvisable
+- Requires **TTG-IgA >10× ULN**; confirmatory EMA in a second sample also advisable
+- [[aga-2019-celiac-monitoring|AGA 2019]]: positive predictive value (PPV) of TTG-IgA **>10× ULN *plus* positive EMA on a second sample** "virtually 100%"; esophagogastroduodenoscopy (EGD) with duodenal biopsies may still be done in such adults — for **differential diagnosis**, not to confirm CD
+- **Why biopsy still wins:** ≥10-fold TTG-IgA elevation *alone* → PPV only **95%** in adults — may be unacceptably low given a lifelong GFD. Nonbiopsy = "after-the-fact" diagnosis of *likely* CD, not definitive.
 
 ### Severity Assessment (Marsh Classification)
 
-CD histology is graded by **Marsh**, or by the more recent **simplified Corazza** classification ([[acg-2022-celiac]]). Only the low-grade lesions are defined in the guideline's main text.
+CD histology is graded by **Marsh**, or by the more recent **simplified Corazza** classification ([[acg-2022-celiac]]).
 
 | Grade | Histologic features (as stated by ACG 2022) | Clinical significance |
 |-------|--------------------|-----------------------|
@@ -138,11 +124,10 @@ CD histology is graded by **Marsh**, or by the more recent **simplified Corazza*
 | Type 3 | >40 / >25 | Hypertrophic | Total atrophy | **Grade B2** |
 | Type 4 | <40 | Normal | Total atrophy | — |
 
-- **Corazza collapses Marsh 1 and 2 into one grade (A)** — crypt hypertrophy without atrophy does not change the Corazza grade, so a grade A report does not tell you whether crypts were hypertrophic.
+- **Corazza collapses Marsh 1 and 2 into grade A** — a grade A report does not tell you whether crypts were hypertrophic.
 - **Marsh 0 and Marsh 4 have no Corazza equivalent.**
-- ACG 2022's table **splits type 3 as partial–subtotal (B1) versus total (B2) atrophy and prints no IIIa / IIIb / IIIc labels** — do not map B1/B2 onto a three-way IIIa/b/c split from the table alone.
-
-Note: Persistent intraepithelial lymphocytosis (Marsh I) may persist in 56% of treated CD patients with otherwise normal villous architecture; oat consumption is the only associated factor identified.
+- Type 3 splits as partial–subtotal (B1) vs total (B2) atrophy; the table **prints no IIIa / IIIb / IIIc labels** — do not map B1/B2 onto a three-way split.
+- Persistent intraepithelial lymphocytosis (Marsh I) in 56% of treated CD with otherwise normal villi; oat consumption the only associated factor identified.
 
 ### Classification / Typing
 
@@ -154,9 +139,9 @@ Note: Persistent intraepithelial lymphocytosis (Marsh I) may persist in 56% of t
 
 **Response categories after GFD:**
 
-- **Responsive CD:** Symptoms and serology improve within weeks to months; mucosal healing typically takes ~3 years in adults
-- **Nonresponsive CD (NRCD):** Persistent or recurrent symptoms/signs/lab abnormalities despite 6–12 months of GFD
-- **Refractory CD (RCD):** Persistent villous atrophy with malabsorptive symptoms despite strict GFD >12 months with no other cause; <1% of CD patients; poor prognosis
+- **Responsive CD:** symptoms and serology improve within weeks to months (healing times under [[#Gluten-Free Diet (GFD)]])
+- **Nonresponsive CD (NRCD):** persistent or recurrent symptoms/signs/labs despite 6–12 months of GFD — [[#Nonresponsive CD (NRCD) Workup]]
+- **Refractory CD (RCD):** persistent villous atrophy + malabsorptive symptoms despite strict GFD >12 months, no other cause; <1% of CD; poor prognosis — [[#Refractory CD (RCD)]]
 
 **Potential, seronegative and ultra-short CD** ([[bsg-2026-adult-coeliac-disease|BSG 2026]]):
 
@@ -169,10 +154,10 @@ Note: Persistent intraepithelial lymphocytosis (Marsh I) may persist in 56% of t
 - **Negative serology + isolated IEL increase (>25/100 epithelial cells) is not CD** — explore other causes (GPS 7).
 - ⚠ **Marsh 1 with positive serology:** BSG counts it as potential CD; the [[acg-2022-celiac|ACG 2022]] algorithm (below) maps **Marsh 1–3 → CD** and a normal biopsy → potential CD. ACG governs US practice.
 
-**Refractory CD subtypes:**
+**Refractory CD subtypes** (immunophenotype criteria under [[#Refractory CD (RCD)]]):
 
-- **RCD Type 1:** Polyclonal T-cell infiltrate (normal IEL immunophenotype — CD3+/CD8+ cells); heterogeneous etiology including inadvertent gluten exposure; better prognosis
-- **RCD Type 2:** Clonal T-cell infiltrate (aberrant IELs: CD3+/CD8−, with clonal T-cell receptor (TCR) gene rearrangement by polymerase chain reaction (PCR) or flow cytometry); frequent precursor to enteropathy-associated T-cell lymphoma (EATL); poor prognosis
+- **RCD Type 1:** polyclonal T-cell infiltrate (normal IEL immunophenotype); heterogeneous etiology incl. inadvertent gluten exposure; better prognosis
+- **RCD Type 2:** clonal T-cell infiltrate (aberrant IELs); frequent precursor to enteropathy-associated T-cell lymphoma (EATL); poor prognosis
 
 ---
 
@@ -180,40 +165,12 @@ Note: Persistent intraepithelial lymphocytosis (Marsh I) may persist in 56% of t
 
 *Workup: see [[chronic-diarrhea]].*
 
-**For villous atrophy on duodenal biopsy (seronegative enteropathy):**
-
-- Autoimmune enteropathy
-- Tropical sprue
-- [[small-intestinal-bacterial-overgrowth|SIBO]]
-- Hypogammaglobulinemia / common variable immune deficiency (CVID)
-- Collagenous sprue
-- Eosinophilic enteritis
-- [[crohns-disease|Crohn's disease]] (duodenal)
-- Peptic duodenitis
-- Medication-induced (olmesartan enteropathy, mycophenolate)
-
-**For CD-like symptoms without villous atrophy:**
-
-- [[disorders-of-gut-brain-interaction]] — IBS, functional [[dyspepsia]]
-- Food intolerances (lactose, fructose, fermentable oligo-, di-, and monosaccharides and polyols [FODMAPs])
-- SIBO
-- Eosinophilic enteritis
-- [[crohns-disease|Crohn's disease]]
-- [[microscopic-colitis|Microscopic colitis]]
-
-**For Marsh I (lymphocytic duodenosis only):**
-
-- H. pylori infection
-- NSAIDs
-- SIBO
-- Nonceliac wheat/gluten sensitivity
-- Systemic autoimmune disorders (rheumatoid arthritis, lupus, thyroid disease)
-
-**Serological considerations:**
-
-- Isolated DGP-IgG elevation: Low positive predictive value; not incorporated into standard diagnostic algorithms
-- Positive serology with normal biopsy: Consider timing (early disease, GFD already started), inadequate biopsy sampling, or alternative diagnosis
-- See [[atrophic-gastritis]] for differential of gastric atrophy coexisting with duodenal findings
+- **Villous atrophy on duodenal biopsy (seronegative enteropathy):** full etiology table on [[seronegative-villous-atrophy]] — autoimmune enteropathy, tropical sprue, [[small-intestinal-bacterial-overgrowth|SIBO]], hypogammaglobulinemia / common variable immune deficiency (CVID), collagenous sprue, eosinophilic enteritis, [[crohns-disease|Crohn's disease]] (duodenal), medications (olmesartan, mycophenolate); also peptic duodenitis
+- **CD-like symptoms without villous atrophy:** [[disorders-of-gut-brain-interaction]] (IBS, functional dyspepsia); food intolerances (lactose, fructose, fermentable oligo-, di-, and monosaccharides and polyols [FODMAPs]); SIBO; eosinophilic enteritis; Crohn's disease; [[microscopic-colitis|microscopic colitis]]
+- **Marsh I (lymphocytic duodenosis only):** causes in the [[#Severity Assessment (Marsh Classification)|Marsh table]]; systemic autoimmune disorders include rheumatoid arthritis, lupus, thyroid disease
+- **Isolated DGP-IgG elevation:** low PPV; not in standard diagnostic algorithms
+- **Positive serology, normal biopsy:** consider timing (early disease, GFD already started), inadequate biopsy sampling, or alternative diagnosis
+- Gastric atrophy coexisting with duodenal findings → [[atrophic-gastritis]]
 
 ---
 
@@ -282,31 +239,32 @@ flowchart TD
 *[[acg-2022-celiac|ACG 2022 Celiac Disease Guideline]]*
 *HLA = human leukocyte antigen · TTG = tissue transglutaminase · IgA = immunoglobulin A*
 
-1. Order **TTG-IgA + total IgA** simultaneously (patient on gluten-containing diet)
-2. If TTG-IgA elevated → proceed to [[upper-endoscopy]] with duodenal biopsy
-3. If total IgA deficient → order **DGP-IgG or TTG-IgG**
-4. If pretest probability high despite negative serology → proceed to EGD with biopsy anyway
-5. If already on GFD → HLA-DQ2/DQ8 testing; if negative, CD is excluded; if positive, consider gluten challenge before biopsy
-
-**Serology for children <2 years (IgA-sufficient):**
-
-- TTG-IgA alone is the preferred test (performs as well or better than DGP-IgG in this age group)
-- DGP-IgG or TTG-IgG when IgA-deficient
+- **Negative TTG-IgA** has high negative predictive value only when pretest probability is low–moderate
+- **Pretest suspicion high (>5%) despite negative serology → EGD with biopsy anyway** — seronegative CD exists
+- **Strong suspicion but negative biopsies?** Still send TTG-IgA; if positive, repeat biopsies either then or later ([[aga-2019-celiac-monitoring|AGA 2019]], BPA 6)
+- **Children <2 years (IgA-sufficient):** TTG-IgA alone preferred (as good as or better than DGP-IgG at this age); DGP-IgG or TTG-IgG when IgA-deficient
 
 ### Duodenal Biopsy
 
-- Protocol: 1–2 bulb biopsies (9 or 12 o'clock position) + ≥4 distal duodenum biopsies
-- Submit as separate labeled specimens; one bite per pass recommended for orientation
-- Histopathologist should apply Marsh or Corazza grading
-- EGD with biopsy is also useful to identify alternative causes of malabsorption (CVID, autoimmune enteropathy, eosinophilic enteritis, Crohn's disease, collagenous sprue)
+**Protocol** (ACG 2022 — strong recommendation):
+
+- 1–2 biopsies from the **duodenal bulb** (9-o'clock or 12-o'clock position)
+- ≥4 biopsies from the **postbulbar (distal) duodenum**
+- Submit as separate labeled specimens; one bite per pass for orientation
+- Histopathologist applies Marsh or Corazza grading
+- Rationale: histology is patchy — ≥4 specimens raise new-CD yield from 0.7% to 1.8%; bulb biopsies catch 9–13% with atrophy limited to the bulb; **targeted 9- or 12-o'clock bulb biopsy + distal duodenal biopsies → 96% sensitivity**
+- **Normal-looking duodenum does not exclude CD** — appearance normal in **one-third**, so biopsy anyway; **duodenal scalloping or flattened Kerckring's folds must always prompt duodenal biopsies**, especially when CD was not suspected ([[lenti-2025-ueg-malabsorption-part-1|European malabsorption consensus 2025]])
+- Interpret bulb biopsies cautiously — normal surface architecture over Brunner glands and acute peptic duodenitis both mimic injury
+- EGD also identifies alternative causes of malabsorption (CVID, autoimmune enteropathy, eosinophilic enteritis, Crohn's disease, collagenous sprue)
+- Biopsy technique: [[upper-endoscopy]]
 
 ### HLA Typing (HLA-DQ2 / DQ8)
 
-- Not required in standard diagnostic workup
-- Useful when:
-  - Serology-histology discordance
-  - Patient already on GFD before evaluation (negative HLA rules out CD; positive HLA justifies gluten challenge)
-  - Family members being evaluated for risk stratification
+Human leukocyte antigen (HLA) typing — not required in the standard workup. Useful when:
+
+- **Already on a GFD before evaluation — the preferred initial test:** negative HLA rules out CD; positive HLA justifies a gluten challenge before biopsy
+- Serology-histology discordance
+- Family members being evaluated for risk stratification
 - **Do not rule out CD on HLA-DQ7.5 alone** (DQA1\*05 without DQB1\*02 may still predispose) → seek expert advice ([[bsg-2026-adult-coeliac-disease|BSG 2026]], GPS 4)
 
 > [[acg-2022-celiac]] endorses offering a **gluten challenge** in an HLA-compatible patient already on a GFD. Its text gives no dose; its diagnostic algorithm (above) uses **3 g gluten daily for 2 weeks**, then **up to 6 additional weeks** if well tolerated, with serology repeated at the end of the challenge and **2–6 weeks after** it.
@@ -324,23 +282,20 @@ flowchart TD
 
 ### Gluten-Free Diet (GFD)
 
-- **Strict, lifelong GFD is the only proven treatment for CD** (strong recommendation)
-- Eliminate all wheat, barley, and rye; oats may be included (see below)
-- Symptoms typically improve within days to weeks (diarrhea improved in ~80% within 60 days)
-- Mucosal healing in adults takes a median of ~3 years; in children, >95% heal within 2 years
-- Refer to dietitian with GFD expertise at diagnosis — mandatory; follow-up visits as needed
+- **Strict, lifelong GFD is the only proven treatment for CD** (strong recommendation) — no wheat, barley, or rye
+- Symptoms improve within days to weeks (diarrhea improved in ~80% within 60 days)
+- Mucosal healing: adults median ~3 years; children >95% within 2 years
+- Dietitian with GFD expertise at diagnosis — mandatory; follow-up as needed
 
-**Oats in GFD:**
+**Oats:**
 
-- **Gluten-free oats are recommended** for most patients (strong/moderate evidence)
-- Gluten-free oats (e.g., Avena sativa varieties "Irina," "Potenza") are safe for the majority
-- Small subset may react to the oat protein avenin (immune reaction, IEL increase, or worsening symptoms)
-- Monitor for oat tolerance after introduction (symptoms, serology); monitoring intervals not yet standardized
-- Heterogeneity in oat tolerance may reflect differences in oat variety and harvesting contamination
+- **Gluten-free oats recommended** for most patients (strong/moderate evidence); safe for the majority (e.g., Avena sativa varieties "Irina," "Potenza")
+- Small subset reacts to the oat protein avenin (immune reaction, IEL increase, or worse symptoms) — possibly from oat variety and harvesting contamination
+- Monitor tolerance after introduction (symptoms, serology); intervals not standardized
 
 **Not recommended:**
 
-- Gluten detection devices (Nima sensor, etc.) for routine monitoring — insufficient evidence of benefit; significant false-positive and false-negative rates
+- Gluten detection devices (Nima sensor, etc.) for routine monitoring — insufficient evidence; significant false-positive and false-negative rates
 - [[probiotics|Probiotics]] — insufficient evidence; some marketed probiotics contain detectable gluten
 
 **Acute gluten exposure** ([[bsg-2026-adult-coeliac-disease|BSG 2026]], Box 7): reassure (symptoms settle; long-term damage highly unlikely) · identify the source · hydration · analgesia if needed · **ondansetron for protracted vomiting**.
@@ -368,36 +323,33 @@ flowchart TD
 *[[acg-2022-celiac|ACG 2022 Celiac Disease Guideline]]*
 *CD = celiac disease · TTG = tissue transglutaminase · DGP = deamidated gliadin peptide · CBC = complete blood count · ALT = alanine aminotransferase · AST = aspartate aminotransferase · DXA = dual-energy x-ray absorptiometry · GFD = gluten-free diet*
 
-**Clinical follow-up schedule:**
+**Visits:** 3, 6, and 12 months after diagnosis, then every 6–12 months — symptom control, GFD adherence, preventive care, surveillance for complications and comorbid autoimmune disease.
 
-- Visits at 3, 6, and 12 months after diagnosis; then every 6–12 months
-- Goals: symptom control, GFD adherence reinforcement, preventive care, surveillance for complications and comorbid autoimmune disease
+**Serology:**
 
-**Serologic monitoring — schedule and interpretation:**
-
-- **Check TTG-IgA at 6 months and 12 months after diagnosis, then yearly** (or DGP-IgG/TTG-IgG if IgA-deficient) ([[aga-2019-celiac-monitoring|AGA 2019]], BPA 10)
+- **TTG-IgA at 6 and 12 months after diagnosis, then yearly** (DGP-IgG/TTG-IgG if IgA-deficient) ([[aga-2019-celiac-monitoring|AGA 2019]], BPA 10)
 - Trend toward normalization supports adherence
-- **A negative serology does NOT guarantee the mucosa has healed** — serologic remission does not confirm histologic healing
+- **Negative serology does NOT guarantee mucosal healing**
 - **Persistently positive serology usually means ongoing intestinal damage and gluten exposure** → reassess diet with an expert dietitian
-- An **undetectable** TTG-IgA — reading the detectable levels *below* the upper normal limit rather than just "negative" — may help identify patients who have achieved mucosal healing
+- **Undetectable** TTG-IgA (reading detectable levels *below* the upper normal limit, not just "negative") may help identify mucosal healing
 
-Performance of persistently positive TTG-IgA/EMA for detecting **persistent villous atrophy** in patients on a GFD:
+Persistently positive TTG-IgA/EMA for detecting **persistent villous atrophy** on a GFD:
 
 | | Adults | Children |
 |---|---|---|
 | Sensitivity | **0.38** | **0.70** |
 | Specificity (on GFD ≥1 year) | **0.80** | **0.87** |
 
-- Bottom line: **follow-up serology is of limited use in adults, better in children.** In children the best-performing marker is EMA, with a **median time to mucosal healing of 2.2 years**.
+- **Follow-up serology: limited use in adults, better in children** — in children EMA performs best; **median time to mucosal healing 2.2 years**.
 
 **Follow-up biopsy:**
 
-- EGD with biopsy indicated when: lack of clinical response or relapse of symptoms despite GFD
+- EGD with biopsy indicated for lack of clinical response or symptom relapse despite GFD
 - **Persistent or relapsing symptoms with no other obvious explanation → endoscopic biopsies to determine healing, even if TTG-IgA is negative** ([[aga-2019-celiac-monitoring|AGA 2019]], BPA 11)
-- **If the follow-up biopsy still shows damage equating to at least Marsh 2 → repeat the biopsy after 12 months**
-- Consider repeat biopsy in asymptomatic adults after ~2 years of GFD to assess mucosal healing (conditional recommendation, shared decision-making required)
-- Follow-up biopsy in asymptomatic children not routinely recommended
-- [[bsg-2026-adult-coeliac-disease|BSG 2026]]: follow-up biopsy **not before 1–2 years** of GFD; take **4 D2 + 2 D1** biopsies, as at diagnosis, and compare with the index histology. Weighted score for the risk of persistent villous atrophy (Box 8):
+- **Follow-up biopsy still shows damage equating to at least Marsh 2 → repeat after 12 months**
+- Asymptomatic adults: consider repeat biopsy after ~2 years of GFD to assess healing (conditional recommendation, shared decision-making)
+- Asymptomatic children: not routinely recommended
+- [[bsg-2026-adult-coeliac-disease|BSG 2026]]: **not before 1–2 years** of GFD; **4 D2 + 2 D1** biopsies as at diagnosis, compared with index histology. Weighted score for risk of persistent villous atrophy (Box 8):
 
 | Factor | Points |
 |---|---|
@@ -412,20 +364,14 @@ Performance of persistently positive TTG-IgA/EMA for detecting **persistent vill
 | 2 | 16% (intermediate) |
 | ≥3 | 73% (high) |
 
-- Persistent villous atrophy (no mucosal healing) associated with:
-  - Lymphoproliferative malignancy risk (hazard ratio [HR] 2.81)
-  - Hip fracture risk (HR 1.67)
-  - Progression to RCD
+- Persistent villous atrophy (no mucosal healing) → lymphoproliferative malignancy (hazard ratio [HR] 2.81), hip fracture (HR 1.67), progression to RCD
 
 ### Preventive Care
 
-**Pneumococcal vaccination:**
+**Pneumococcal vaccination** — all patients with CD (conditional/low evidence):
 
-- Recommended for all patients with CD (conditional/low evidence)
-- Rationale: ~1/3 of CD patients have functional hyposplenism; ~2-fold increased pneumococcal infection risk
-- Follow Centers for Disease Control and Prevention (CDC) vaccination schedule:
-  - Adults with functional asplenia: PCV15 → PPSV23 at ≥1 year later, OR PCV20 alone
-  - Complex scenarios: consult vaccination clinic or infectious disease specialist
+- Rationale: ~1/3 have functional hyposplenism; ~2-fold pneumococcal infection risk
+- Centers for Disease Control and Prevention (CDC) schedule for adults with functional asplenia: PCV15 → PPSV23 ≥1 year later, OR PCV20 alone; complex scenarios → vaccination clinic or infectious disease specialist
 - **Booster after 5 years** for refractory CD and/or long-term immunosuppression (steroids or azathioprine) ([[bsg-2026-adult-coeliac-disease|BSG 2026]], GPS 17)
 
 **Hepatitis B virus (HBV) vaccine:** previously vaccinated, newly diagnosed patients — check the serological response and consider boosters (lower humoral response in CD) ([[bsg-2026-adult-coeliac-disease|BSG 2026]]).
@@ -436,34 +382,31 @@ Performance of persistently positive TTG-IgA/EMA for detecting **persistent vill
 - **Repeat DXA after 2–3 years** with persisting villous atrophy and/or refractory CD (GPS 16)
 - Low bone mineral density → treat per osteoporosis guidelines
 
-**Nutritional repletion:**
-
-- Correct micronutrient deficiencies identified at baseline (iron, folate, B12, vitamins D/A/E, copper, zinc)
-- Normal growth and development are achievable goals on GFD in children
+**Nutritional repletion:** correct deficiencies found on the [[#Monitoring Labs at Diagnosis|baseline labs]]; normal growth and development are achievable goals on GFD in children.
 
 ### Nonresponsive CD (NRCD) Workup
 
-Define: persistent symptoms/signs/labs after 6–12 months of GFD. Systematic stepwise evaluation ([[aga-2022-refractory-celiac|AGA 2022]], BPA 1–3):
+Definition: persistent symptoms/signs/labs after 6–12 months of GFD. Stepwise evaluation ([[aga-2022-refractory-celiac|AGA 2022]], BPA 1–3):
 
-1. **Confirm the original diagnosis was real** — review prior serology, endoscopy, and histology. A frequent misstep is labelling consistent pathology as CD and starting a GFD **without celiac serology**; non-celiac villous atrophy will not respond to diet. If prior workup was equivocal/discrepant → [[#HLA Typing (HLA-DQ2 / DQ8)|HLA-DQ2/DQ8]].
-2. **Exclude ongoing gluten ingestion** — the single largest cause, accounting for **40–50%** of nonresponsive CD.
+1. **Confirm the original diagnosis was real** — review prior serology, endoscopy, histology. Frequent misstep: labelling consistent pathology as CD and starting a GFD **without celiac serology**; non-celiac villous atrophy will not respond to diet. Prior workup equivocal/discrepant → [[#HLA Typing (HLA-DQ2 / DQ8)|HLA-DQ2/DQ8]].
+2. **Exclude ongoing gluten ingestion** — the single largest cause, **40–50%** of nonresponsive CD.
    - Expert **dietitian review is essential** to find inadvertent sources
-   - Serology — but **negative serology does not exclude** intermittent or low-level ingestion, and antibody levels are often normal in RCD
+   - Serology — but **negative serology does not exclude** intermittent or low-level ingestion; antibody levels often normal in RCD
    - **Gluten immunodominant peptides in stool or urine** — commercially available; not validated or widely available in Europe
 3. **Rule out alternative/coexisting conditions:**
-   - Lactose intolerance, fructose intolerance, FODMAP sensitivity (breath testing) — the **[[low-fodmap-diet|low-FODMAP diet]] is not indicated in all** nonresponsive CD
-   - [[exocrine-pancreatic-insufficiency|Exocrine pancreatic insufficiency]] — common here; treat with **gluten-free** pancreatic enzyme supplements
+   - Lactose or fructose intolerance, FODMAP sensitivity (breath testing) — **[[low-fodmap-diet|low-FODMAP diet]] not indicated in all** nonresponsive CD
+   - [[exocrine-pancreatic-insufficiency|Exocrine pancreatic insufficiency]] — common here; **gluten-free** pancreatic enzyme supplements
    - [[small-intestinal-bacterial-overgrowth|SIBO]] (breath testing)
-   - [[microscopic-colitis|Microscopic colitis]] and [[inflammatory-bowel-disease|inflammatory bowel disease (IBD)]] — **[[colonoscopy]] is indicated** for persistent or recurrent diarrhoea, as both are more common in CD and occur even with healed small-bowel mucosa
+   - [[microscopic-colitis|Microscopic colitis]] and [[inflammatory-bowel-disease|inflammatory bowel disease (IBD)]] — **[[colonoscopy]] indicated** for persistent or recurrent diarrhoea; both more common in CD, even with healed small-bowel mucosa
    - Functional GI disorder ([[disorders-of-gut-brain-interaction]])
-4. **Repeat EGD with duodenal biopsies** — to identify persistent villous atrophy. Persistent atrophy is **necessary but not sufficient** for RCD; it may equally reflect gluten ingestion or slowly responsive CD. Minimal/no histologic change → look elsewhere for the cause.
+4. **Repeat EGD with duodenal biopsies** for persistent villous atrophy — **necessary but not sufficient** for RCD; may equally reflect gluten ingestion or slowly responsive CD. Minimal/no histologic change → look elsewhere.
 
 **If villous atrophy persists or the CD diagnosis was never confirmed, work through the other causes of villous atrophy** ([[aga-2022-refractory-celiac|AGA 2022]], BPA 2):
 
 | Cause | Distinguishing features |
 |---|---|
 | **Medication-induced** | **Olmesartan enteropathy** — can be severe, **responds rapidly to drug cessation**. Other angiotensin receptor blockers (ARBs) reported. Mycophenolate, methotrexate, azathioprine |
-| **Common variable immunodeficiency** | Similar symptoms and pathology |
+| **CVID** | Similar symptoms and pathology |
 | **Autoimmune enteropathy** | Sprue-like biopsy + other autoimmune disease + anti-enterocyte and/or anti-goblet cell antibodies; absence of Paneth or goblet cells, increased crypt apoptotic bodies. **May coexist with CD** |
 | **Tropical sprue** | Requires travel/residence in the tropics; folate and/or B12 deficiency characteristic; **partial, patchy** villous atrophy with **less** intraepithelial lymphocytosis; responds rapidly to folic acid + tetracycline |
 | **"Unclassified sprue" / idiopathic villous atrophy** | Sprue-like histology with no other aetiology found |
@@ -471,17 +414,24 @@ Define: persistent symptoms/signs/labs after 6–12 months of GFD. Systematic st
 
 ### Refractory CD (RCD)
 
-**Definition** ([[aga-2022-refractory-celiac|AGA 2022]]): persistent symptoms of **malabsorption** *and* **villous atrophy** despite **≥12 months** of strict adherence to a gluten-free diet. Occurs in ~1% of CD patients (likely an overestimate — data come from referral centres).
+**Definition** ([[aga-2022-refractory-celiac|AGA 2022]]): persistent symptoms of **malabsorption** *and* **villous atrophy** despite **≥12 months** of strict GFD adherence. ~1% of CD (likely an overestimate — referral-centre data).
 
-- Symptoms raising suspicion: diarrhoea, weight loss, anaemia, malabsorption with persistent nutritional deficiencies
+- Suspicion: diarrhoea, weight loss, anaemia, malabsorption with persistent nutritional deficiencies
 - Complications may present as GI bleeding, fever, night sweats, bowel obstruction
-- ⚠ **Elevated celiac antibodies do not establish RCD** — they indicate ongoing gluten ingestion
 
-**Biopsy protocol when RCD is suspected** (BPA 4): if suspicion is strong — weight loss, anaemia, GI bleeding, or persistent nutritional deficiencies — take **up to 6 additional distal duodenal biopsies** beyond the routine set, of which **2–3 must go into normal saline or RPMI medium** for flow cytometry (it requires **fresh, unfixed** tissue). Immunohistochemistry (IHC) and TCR-rearrangement PCR work on formalin-fixed or fresh tissue. Biopsy any abnormal mucosa on target.
+> [!pitfall] Positive antibodies do not mean refractory disease
+> **Elevated celiac antibodies do not establish RCD** — they indicate ongoing gluten ingestion ([[aga-2022-refractory-celiac|AGA 2022]]).
+
+**Biopsy protocol when RCD is suspected** (BPA 4) — strong suspicion = weight loss, anaemia, GI bleeding, or persistent nutritional deficiencies:
+
+- **Up to 6 additional distal duodenal biopsies** beyond the routine set
+- **2–3 of them into normal saline or RPMI medium** for flow cytometry (needs **fresh, unfixed** tissue)
+- Immunohistochemistry (IHC) and T-cell receptor (TCR) rearrangement polymerase chain reaction (PCR) work on formalin-fixed or fresh tissue
+- Biopsy any abnormal mucosa on target
 
 #### RCD1 vs RCD2 — the IEL immunophenotype
 
-Subtyping is by intraepithelial lymphocyte (IEL) phenotype, **not** by symptoms. Requires an expert hematopathologist to interpret.
+Subtyping is by IEL phenotype, **not** by symptoms; needs an expert hematopathologist.
 
 | | **RCD1** | **RCD2** |
 |---|---|---|
@@ -497,7 +447,10 @@ Subtyping is by intraepithelial lymphocyte (IEL) phenotype, **not** by symptoms.
 | TCR β/γ rearrangement | Polyclonal | Clonal/monoclonal *supports* RCD2 |
 | Prognosis | Better | Low-grade intraepithelial malignancy; risk of **ulcerative jejunoileitis** and **EATL** |
 
-⚠ **TCR rearrangement alone cannot diagnose RCD2.** Clones occur in newly diagnosed CD, CD on a GFD, and RCD1, and prominent clonal peaks can persist without progression. Conversely **RCD2 can occur without clonal rearrangement** — absence does not exclude it. Interpret alongside immunophenotype, histology, and clinical findings. IHC cannot distinguish sCD3 from cytCD3 — **flow cytometry is required** for that.
+> [!pitfall] TCR rearrangement alone cannot diagnose RCD2
+> Clones occur in newly diagnosed CD, CD on a GFD, and RCD1, and prominent clonal peaks can persist without progression; **RCD2 can occur without clonal rearrangement** — absence does not exclude it. Interpret with immunophenotype, histology, clinical findings ([[aga-2022-refractory-celiac|AGA 2022]]).
+
+IHC cannot distinguish sCD3 from cytCD3 — **flow cytometry is required** for that.
 
 **Flow cytometry — handling and thresholds** ([[bsg-2026-adult-coeliac-disease|BSG 2026]], REC 13: reference standard for RCD2, strong, low certainty):
 
@@ -507,17 +460,16 @@ Subtyping is by intraepithelial lymphocyte (IEL) phenotype, **not** by symptoms.
 
 #### Staging imaging (BPA 5)
 
-- **RCD2 at diagnosis** → **[[capsule-endoscopy|capsule endoscopy]] *and* computed tomography (CT) or magnetic resonance (MR) enterography**, to exclude EATL and ulcerative jejunoileitis
-- **RCD1** → lymphoma risk is *extremely low*; image **only if not doing well** on therapy
-- Capsule endoscopy also quantifies extent/severity of villous atrophy — **greater in RCD2 than RCD1**
-- CT/MR enterography may show bowel wall thickening, mesenteric adenopathy, small bowel masses, ulcerative jejunoileitis
-- **Repeat imaging** in RCD2 patients who are clinically worsening (rising lymphoma risk)
-- Strictures, inflammation, erosions, ulcers, or mass lesions → **[[device-assisted-enteroscopy|small bowel enteroscopy]]** for tissue diagnosis
+- **RCD2 at diagnosis** → **[[capsule-endoscopy|capsule endoscopy]] *and* computed tomography (CT) or magnetic resonance (MR) enterography** to exclude EATL and ulcerative jejunoileitis
+- **RCD1** → lymphoma risk *extremely low*; image **only if not doing well** on therapy
+- Capsule quantifies extent/severity of villous atrophy — **greater in RCD2 than RCD1**; CT/MR enterography may show bowel wall thickening, mesenteric adenopathy, small bowel masses, ulcerative jejunoileitis
+- **Repeat imaging** in clinically worsening RCD2 (rising lymphoma risk)
+- Strictures, inflammation, erosions, ulcers, or mass lesions → **[[device-assisted-enteroscopy|small bowel enteroscopy]]** for tissue
 - **Obstruction suspected → cross-sectional imaging before capsule endoscopy** (retention risk) ([[bsg-2026-adult-coeliac-disease|BSG 2026]], REC 14)
 
 #### Nutritional assessment (BPA 6–7)
 
-Assess malnutrition by nonvolitional weight loss, low body mass index (BMI), loss of muscle mass/strength, ascites/oedema, physical signs of micronutrient deficiency. Test objectively:
+Assess malnutrition: nonvolitional weight loss, low body mass index (BMI), loss of muscle mass/strength, ascites/oedema, physical signs of micronutrient deficiency. Test objectively:
 
 - **Always:** vitamins **A, D, E**, **prothrombin time** (for vitamin K), **folate, B12, iron, copper, zinc**
 - **Consider** — particularly with chronic or severe diarrhoea: **thiamine, magnesium, selenium, vitamin B6**
@@ -526,7 +478,7 @@ Assess malnutrition by nonvolitional weight loss, low body mass index (BMI), los
 
 #### Treatment
 
-**First-line for both RCD1 and RCD2 is corticosteroids** (BPA 8) — open-capsule budesonide preferred, prednisone if unavailable. **80–90% of RCD patients respond** to one of these, with higher response in RCD1. Intravenous (IV) methylprednisolone is an alternative for severe disease, followed by oral prednisone or open-capsule budesonide.
+**First-line for both RCD1 and RCD2: corticosteroids** (BPA 8) — open-capsule budesonide preferred, prednisone if unavailable. **80–90% respond** to one of these, higher in RCD1. Intravenous (IV) methylprednisolone is an alternative for severe disease, followed by oral prednisone or open-capsule budesonide.
 
 | Therapy | Dose | Response | Notes |
 |---|---|---|---|
@@ -542,23 +494,25 @@ Assess malnutrition by nonvolitional weight loss, low body mass index (BMI), los
 | Autologous stem cell transplant | — | 85% clinical response; **66% 4-year survival** | **RCD2 only**; role not defined |
 | Anti-IL-15 monoclonal antibody (mAb; AMG 714) | 8 mg/kg IV day 0, day 7, then q2wk through wk 10 | Symptoms improved but **failed** its primary endpoint (no reduction in aberrant IELs) | **RCD2 only** |
 
-**Open-capsule budesonide — how it is given:** the **first capsule is opened into applesauce, the second opened and swallowed with water, and the third swallowed intact.**
+> [!howto] Open-capsule budesonide 3 mg three times daily
+> 1. First capsule opened into applesauce
+> 2. Second opened and swallowed with water
+> 3. Third swallowed intact ([[aga-2022-refractory-celiac|AGA 2022]])
 
-- **RCD1 steroid course** ([[bsg-2026-adult-coeliac-disease|BSG 2026]]): open-capsule budesonide 9 mg/day usually for **~3–4 months**; the taper BSG describes (not formally assessed) reduces by **3 mg every 3 months**, ending on **3 mg alternate days**. Relapse after stopping steroids **25–86%**.
-- **RCD1 thiopurines** ([[bsg-2026-adult-coeliac-disease|BSG 2026]], GPS 19): consider as steroid-sparing agents when longer-term treatment is needed; **reconsider after 2–3 years**, and use caution with prolonged use in **older adults** (lymphoma risk rises with age).
-- **Second-line** ([[aga-2022-refractory-celiac|AGA 2022]]): optimal choice unknown. Adding a thiopurine to steroids appears effective **in RCD1**. ⚠ **Immunosuppressants are not advised in RCD2** — concern for accelerated lymphoma development (data scarce, not definitive).
-- **Cladribine in RCD2 — read the harms:** in 17 patients, 58% histologic improvement and 35% decrease in aberrant IELs, but **41% were diagnosed with EATL and died**. A later series of 32 patients: **5-year survival 63% among responders, EATL risk 16%**.
-- **Surgery is rarely needed** — reserved for acute abdomen from perforation, or RCD2 with localised ulcerative jejunitis causing obstruction or recurrent GI bleeding.
+- **RCD1 steroid course** ([[bsg-2026-adult-coeliac-disease|BSG 2026]]): open-capsule budesonide 9 mg/day usually **~3–4 months**; BSG's taper (not formally assessed) reduces **3 mg every 3 months**, ending on **3 mg alternate days**. Relapse after stopping steroids **25–86%**.
+- **RCD1 thiopurines** ([[bsg-2026-adult-coeliac-disease|BSG 2026]], GPS 19): steroid-sparing when longer-term treatment needed; **reconsider after 2–3 years**; caution with prolonged use in **older adults** (lymphoma risk rises with age).
+- **Second-line** ([[aga-2022-refractory-celiac|AGA 2022]]): optimal choice unknown; adding a thiopurine to steroids appears effective **in RCD1**. ⚠ **Immunosuppressants not advised in RCD2** — concern for accelerated lymphoma (data scarce, not definitive).
+- **Cladribine in RCD2 — harms:** 17 patients: 58% histologic improvement, 35% decrease in aberrant IELs, but **41% diagnosed with EATL and died**. Later series of 32: **5-year survival 63% among responders, EATL risk 16%**.
+- **Surgery rarely needed** — acute abdomen from perforation, or RCD2 with localised ulcerative jejunitis causing obstruction or recurrent GI bleeding.
 
-⚠ **Steroid dose and taper for RCD are not rigorously established.** [[aga-2022-refractory-celiac|AGA 2022]] states outright that "initial doses and taper recommendations for steroids have not been examined rigorously"; the doses above come from the cited case series in its Table 1, not trial data, and the guideline gives no taper schedule. Whether steroids reduce lymphoma risk in RCD2 likewise **remains uncertain**, and there are **no FDA-approved therapies** for RCD.
+> [!pitfall] Steroid dose and taper for RCD are not established
+> [[aga-2022-refractory-celiac|AGA 2022]]: "initial doses and taper recommendations for steroids have not been examined rigorously" — the doses above come from case series in its Table 1, and it gives no taper schedule. Whether steroids reduce lymphoma risk in RCD2 **remains uncertain**; **no FDA-approved therapies** for RCD.
 
 #### Follow-up (BPA 9–10)
 
-- **Multidisciplinary — gastroenterologist *and* dietitian.** Follow-up schedule is expert opinion only.
-- **Visits every 3 months until disease is well controlled, then every 6 months.**
-- Clinical and laboratory parameters each visit, with aggressive correction of nutritional deficiencies.
-- Dietitian follow-up covers malnutrition management, adherence, and reinforcement of the strict GFD.
-- **No response to steroids → refer** to a centre with expertise, or for clinical-trial enrolment.
+- **Multidisciplinary — gastroenterologist *and* dietitian** (schedule is expert opinion only): malnutrition management, adherence, reinforcement of strict GFD
+- **Visits every 3 months until well controlled, then every 6 months** — clinical and laboratory parameters each visit; aggressive correction of nutritional deficiencies
+- **No response to steroids → refer** to a centre with expertise, or for clinical-trial enrolment
 
 ### Complications
 
