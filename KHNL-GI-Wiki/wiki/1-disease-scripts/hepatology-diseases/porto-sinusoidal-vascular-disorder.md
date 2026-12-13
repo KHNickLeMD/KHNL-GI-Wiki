@@ -3,9 +3,10 @@ title: "Porto-Sinusoidal Vascular Disorder (PSVD) / Non-Cirrhotic Portal Fibrosi
 category: disease-script
 tags: [psvd, ncpf, non-cirrhotic-portal-hypertension, idiopathic-portal-hypertension, nodular-regenerative-hyperplasia, obliterative-portal-venopathy, portal-hypertension, liver-biopsy, spleen-stiffness, varices]
 created: 2026-08-01
-updated: 2026-11-15
+updated: 2026-12-13
 sources: [multisociety-2026-psvd-ncpf-criteria, baveno-viii-2026-portal-hypertension, baveno-vii-2022-portal-hypertension]
 quality_reviewed: 2026-11-15
+verified: 2026-12-13
 ---
 
 ## Contents
@@ -56,8 +57,6 @@ quality_reviewed: 2026-11-15
 
 ### Severity Assessment
 
-- Prognosis generally better than cirrhosis while liver function is preserved; morbidity comes from portal hypertension ([[variceal-upper-gi-bleeding|variceal bleeding]], [[ascites]]) and from associated PVT.
-- Standard cirrhosis prognostic scores are not validated here.
 - **Nodules develop, less often than in [[budd-chiari-syndrome|Budd-Chiari syndrome]]**; most are benign, but **suspected [[hepatocellular-carcinoma|hepatocellular carcinoma (HCC)]] requires histological confirmation** (8.52).
 
 ### Classification / Typing
@@ -106,7 +105,7 @@ quality_reviewed: 2026-11-15
 **Narrowed or dropped in this revision** — this is where older lists mislead:
 
 - **Portal cavernoma is no longer an exclusion.** Patients can *develop* one — multiple dilated peribiliary and/or gallbladder-wall veins **>2 mm**, **irrespective of whether the main portal vein stays patent**. Every case described has been intrahepatic.
-- **SOS excludes only within 6 months.** SOS diagnosed **≥6 months earlier does not preclude** the diagnosis: survivors develop portal hypertension long-term and repeat biopsies beyond 6 months show a PSVD-like pattern. SOS after haematopoietic stem cell transplantation is **not** synonymous with PSVD or NCPF.
+- **SOS excludes only within 6 months.** SOS diagnosed **≥6 months earlier does not preclude** the diagnosis: survivors may develop portal hypertension during long-term follow-up, and repeat biopsies beyond 6 months show a PSVD-like pattern. SOS after haematopoietic stem cell transplantation is **not** synonymous with PSVD or NCPF.
 - **Schistosomiasis excludes only when hepatosplenic.** In endemic areas a **positive serology or a few incidental parasite eggs in the liver may coexist** and is not an exclusion.
 
 ### Histological Criteria
@@ -129,7 +128,7 @@ The specific / non-specific split is what the score weighs ([[multisociety-2026-
 
 | **Specific** (+3) | **Non-specific** (+2) |
 |---|---|
-| Gastrointestinal bleeding due to varices | Clinically overt [[ascites]] |
+| [[variceal-upper-gi-bleeding\|Gastrointestinal bleeding due to varices]] | Clinically overt [[ascites]] |
 | Medium or large oesophageal varices | Small oesophageal varices |
 | Gastric varices | Platelet count <150 G/L |
 | Spontaneous portosystemic shunts / collaterals | Splenomegaly |

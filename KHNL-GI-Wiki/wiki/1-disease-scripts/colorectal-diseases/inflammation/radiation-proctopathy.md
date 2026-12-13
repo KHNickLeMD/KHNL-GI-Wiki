@@ -3,9 +3,10 @@ title: "Radiation Proctopathy"
 category: disease-script
 tags: [radiation-proctopathy, radiation-proctitis, rectal-bleeding, hematochezia, argon-plasma-coagulation, pelvic-radiation, telangiectasia]
 created: 2026-06-22
-updated: 2026-11-15
+updated: 2026-12-13
 sources: [asge-2019-radiation-proctopathy]
 quality_reviewed: 2026-11-15
+verified: 2026-12-13
 ---
 
 ## Contents
@@ -26,11 +27,10 @@ quality_reviewed: 2026-11-15
 ## Assessment
 
 - **Definition:** epithelial damage to the rectum from pelvic radiation therapy (RT) — bladder, cervical, prostate, and rectal cancer. Up to **30%** of patients irradiated for a pelvic malignancy develop it ([[asge-2019-radiation-proctopathy]]).
-- "Proctopathy" is preferred over "proctitis" for the chronic form, which is *not* primarily inflammatory.
 
 ### Establishing the Diagnosis
 
-- **Diagnosis = history of pelvic RT + the characteristic endoscopic findings.** No laboratory or imaging test establishes it.
+- **Endoscopy is the main tool to establish the diagnosis** after pelvic RT (findings under [[#Diagnostics]]).
 - **Timing from RT separates acute from chronic** — the split that drives management (table below).
 - Chronic disease presents with rectal bleeding, [[fecal-incontinence|fecal incontinence]], or symptoms from [[colonic-stricture|stricture]] or fistula; it may also be acute symptoms persisting past 3 months.
 
@@ -38,8 +38,8 @@ quality_reviewed: 2026-11-15
 
 - **No validated severity grade exists.** [[asge-2019-radiation-proctopathy|American Society for Gastrointestinal Endoscopy (ASGE) 2019]] states there is an urgent need for a well-defined diagnostic criterion and a **unified endoscopic grading system**. Two scoring systems appear in the literature but require further validation before use in practice, and the document does not print their criteria — do not grade this disease off a named score.
 
-> [!pitfall] Anemia, not appearance, decides whether to treat
-> There is **no mandate to treat "cosmetic" rectal bleeding** — minor bleeding *without* anemia — because no studies support endoscopic management for that indication. Bleeding **with** anemia is the treatable indication ([[asge-2019-radiation-proctopathy]]).
+> [!pitfall] Minor bleeding without anemia carries no mandate to treat
+> There is **no mandate to treat "cosmetic" rectal bleeding** — minor bleeding *without* anemia — because no studies support endoscopic management for that indication ([[asge-2019-radiation-proctopathy]]).
 
 ### Classification / Typing
 
@@ -53,18 +53,15 @@ quality_reviewed: 2026-11-15
 
 *Workup: see [[acute-lower-gi-bleeding]].*
 
-- [[ulcerative-colitis]] / other [[inflammatory-bowel-disease|inflammatory bowel disease (IBD)]] proctitis ([[crohns-disease]])
-- Infectious proctitis (e.g., [[clostridioides-difficile|C. difficile]], sexually transmitted proctitis)
-- [[colon-ischemia|Ischemic proctitis]]
-- Rectal neoplasia / [[colorectal-cancer]]
-- [[hemorrhoids|Hemorrhoidal bleeding]]
-- [[angioectasia|Rectal angioectasia]]
+Other causes of proctitis named by ASGE 2019:
+
+- [[inflammatory-bowel-disease|Inflammatory bowel disease (IBD)]] proctitis ([[ulcerative-colitis]], [[crohns-disease]])
+- Infectious proctitis
 
 ## Diagnostics
 
-- **Endoscopy is the main tool** (flexible sigmoidoscopy or [[colonoscopy]]) — it establishes the diagnosis and helps determine the extent and severity of disease. Findings: mucosal **pallor, edema, friability**, spontaneous bleeding, and **telangiectasias**.
+- **Endoscopy is the main tool** — it establishes the diagnosis and helps determine the extent and severity of disease. Findings: mucosal **pallor, edema, friability**, spontaneous bleeding, and **telangiectasias**.
 - **Biopsy is discouraged.** Specimens can be taken to rule out another cause of proctitis (infection, IBD), but not otherwise.
-- **[[bowel-preparation|Bowel preparation]]:** a complete prep is required before any planned thermal therapy — see the explosion risk under [[#Endoscopic Therapy]].
 
 > [!pearl] Biopsy can create a non-healing ulcer
 > Biopsy sampling of irradiated rectum risks a non-healing ulcer or fistula — take specimens only to exclude another cause of proctitis ([[asge-2019-radiation-proctopathy]]).
@@ -84,14 +81,14 @@ quality_reviewed: 2026-11-15
 
 | Modality | Clinical success | Sessions (mean/median) | Interval | Settings as printed | Serious adverse events |
 |---|---|---|---|---|---|
-| **APC** — noncontact argon gas; most widely used | **87%** (95% confidence interval (CI) 85%–90%); 33 studies, 957 patients | 1–3.7 | 2–8 wk; **most studies 3–4 wk** (lets injured mucosa heal) | Power **25–80 W** (median **50 W**); argon flow **0.6–2.5 L/min** (median **1.5 L/min**). Success similar at ≤1 vs >1 L/min (87% vs 86%) | Pooled **4%** (95% CI 3%–6%). Most common adverse event is abdominal, rectal, or anal pain |
+| **APC** — noncontact argon gas; widely used, available in most endoscopy units | **87%** (95% confidence interval (CI) 85%–90%); 33 studies, 957 patients | 1–3.7 | 2–8 wk; **most studies 3–4 wk** (lets injured mucosa heal) | Power **25–80 W** (median **50 W**); argon flow **0.6–2.5 L/min** (median **1.5 L/min**). Success similar at ≤1 vs >1 L/min (87% vs 86%) | Pooled **4%** (95% CI 3%–6%). Most common adverse event is abdominal, rectal, or anal pain |
 | **Bipolar electrocoagulation** — contact, electrical current | **88%** (95% CI 68%–96%); 4 studies, 96 patients | 2.9–4 | 4–6 wk (one trial 30 days) | **50 W** in the 2 studies that reported a setting | Limited data. One randomized trial: worsening rectal bleeding during/after the procedure **33% (5/15)**, rectal stenosis **27% (4/15**, only 1 symptomatic). **No perforation or fistula reported** for this indication |
 | **Heater probe** — contact, direct heat not current | 8/8 in a case series; **6/9 (67%)** in the one randomized comparison (vs bipolar 75%, 12-mo follow-up) | 1–4 | 4–6 wk | **200–400 J per session** in the case series; the randomized trial used **10–15 J** — ASGE 2019 does not reconcile the two | **None reported** |
 | **RFA** — contact, single-use focal ablation catheter | 15/17 (**88%**) and 39/39 (**100%**); 3 case series, 66 patients; **no comparative trial or meta-analysis** | 1.5–1.9 | 1 month; **12–16 wk** in the largest series | Energy density **12–15 J/cm²** at power density **40 W/cm²** | **None reported**; mild anorectal pain in up to **12% of sessions** |
 | **Cryoablation** — noncontact carbon dioxide or liquid nitrogen *(not part of Recommendation 1)* | 7/7 (**100%**) and 7/10 (**70%**); 2 case series, 17 patients; **no comparative trial** | 1–3.7 | 2–3 days in the refractory series | **Not reported** in either series | Up to **10%** — 1 perforation in 10 patients requiring colectomy, attributed to over-insufflation from a failed decompression tube rather than cryotherapy itself |
 
 - **APC technique:** short **noncontact applications of 1–2 seconds**; **target individual vessels and avoid "painting"**, which causes large confluent ulcers; **suction the insufflated argon periodically** (bowel distension from rapid argon instillation is a main driver of the pain). Device-level detail across indications: [[argon-plasma-coagulation]].
-- ⚠ **Complete bowel preparation before APC.** Colonic explosions were reported in **2 poorly prepped patients who received an enema preparation only**.
+- ⚠ **Adequate [[bowel-preparation|bowel preparation]] before APC.** Colonic explosions were reported in **2 poorly prepped patients who received an enema preparation only**.
 - Most published APC series used the **first-generation generator (ICC/APC 300)**, which may not be available in most endoscopy units; only 3 of the 33 studies used the second-generation machine.
 
 > [!howto] Ablating the distal rectum with RFA

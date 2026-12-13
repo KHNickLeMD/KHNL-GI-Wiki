@@ -3,9 +3,10 @@ title: "Spontaneous Bacterial Peritonitis"
 category: disease-script
 tags: [sbp, ascites, cirrhosis, peritonitis, cefotaxime, albumin]
 created: 2026-05-15
-updated: 2026-11-14
+updated: 2026-12-13
 sources: [aasld-2021-ascites-sbp-hrs, aga-2025-ascites-cirrhosis, aga-2024-vasoactive-albumin-cirrhosis, baveno-viii-2026-portal-hypertension, baveno-vii-2022-portal-hypertension, aasld-2023-portal-hypertension]
 quality_reviewed: 2026-11-14
+verified: 2026-12-13
 ---
 
 Spontaneous bacterial peritonitis (SBP) is infection of [[ascites|ascitic fluid]] occurring without an obvious source of infection. It is one of the "spontaneous" infections unique to [[cirrhosis]] with [[portal-hypertension|portal hypertension]] — together with spontaneous bacteremia and spontaneous bacterial empyema — and is attributed to bacterial translocation from the gut to the bloodstream and other extraintestinal sites combined with decreased host defenses ([[aasld-2021-ascites-sbp-hrs|American Association for the Study of Liver Diseases (AASLD) 2021]]). Bacterial infections are present in roughly one-third of hospitalized patients with cirrhosis.
@@ -46,7 +47,7 @@ Spontaneous bacterial peritonitis (SBP) is infection of [[ascites|ascitic fluid]
 | Pleural fluid PMN **>250/mm³** in [[hepatic-hydrothorax\|hepatic hydrothorax (HH)]] | Spontaneous bacterial empyema (SBE) — same threshold, with or without culture positivity, no alternative infectious source |
 | PMN **<250/mm³** + positive culture, no signs of infection | Bacterascites — do **not** give antibiotics (usually self-resolves or is a contaminant); repeat diagnostic [[paracentesis]] to look for progression to SBP |
 | PMN **>250/mm³** with a focal intra-abdominal source (diverticulitis, cholecystitis) | Not SBP — treat that condition per standard of care and obtain a surgical consult |
-| Positive blood cultures without a raised fluid PMN count | Spontaneous bacteremia |
+| Positive blood cultures | Spontaneous bacteremia |
 
 > [!pitfall] Never place a chest tube for spontaneous bacterial empyema
 > Although "empyema" carries the implicit need for drainage, a chest tube should not be placed in SBE — treat with antibiotics as for SBP ([[aasld-2021-ascites-sbp-hrs]]).
@@ -59,8 +60,8 @@ Spontaneous bacterial peritonitis (SBP) is infection of [[ascites|ascitic fluid]
 - Any patient, hospitalized or not, developing signs, symptoms or laboratory abnormalities suggestive of infection. Suspect infection whenever a patient with cirrhosis deteriorates, particularly with [[hepatic-encephalopathy|encephalopathy]], acute kidney injury (AKI) and/or [[jaundice]].
 - Tense ascites with AKI — to exclude SBP as the cause of the AKI.
 - Part of the diagnostic workup of **hyponatremia** in cirrhosis (AGA 2025 BPA 8).
-- Every patient hospitalized with decompensation gets a minimal infection workup — diagnostic paracentesis, chest x-ray, blood/ascites/urine cultures, skin examination ([[baveno-vii-2022-portal-hypertension|Baveno VII]], reprinted as still in force by [[baveno-viii-2026-portal-hypertension|Baveno VIII]]).
-- **Thoracentesis:** when infection is still suspected and an effusion is present but there is no ascites or paracentesis has ruled out SBP; and in all hospitalized patients with cirrhosis and **new-onset HH**, even without signs of infection, because of the high risk of SBE (AGA 2025).
+- Every patient hospitalized with decompensation gets a minimal infection workup — diagnostic paracentesis, chest x-ray, blood/ascites/urine cultures, skin examination ([[baveno-vii-2022-portal-hypertension|Baveno VII]]).
+- **Thoracentesis:** when bacterial infection is suspected and there is no ascites or paracentesis has ruled out SBP (AASLD 2021); and in all hospitalized patients with cirrhosis and **new-onset HH**, even without signs of infection, because of the high risk of SBE (AGA 2025).
 
 > [!pearl] Up to a third of spontaneous infections are silent
 > Abdominal pain, tenderness and ileus are the symptoms specific to SBP, but up to one-third of patients with a spontaneous infection are entirely asymptomatic or present only with encephalopathy and/or AKI ([[aasld-2021-ascites-sbp-hrs]]).
@@ -88,8 +89,8 @@ Spontaneous bacterial peritonitis (SBP) is infection of [[ascites|ascitic fluid]
 | Secondary bacterial peritonitis | Suspect when the fluid PMN count falls <25% after 48 h of antibiotics; abdominal imaging for perforation or abscess |
 | Focal intra-abdominal infection (diverticulitis, cholecystitis) | Raised ascitic PMN from a treatable local source — treat that condition, surgical consult |
 | SBE | Pleural fluid PMN >250/mm³ in hepatic hydrothorax |
-| Spontaneous bacteremia | Positive blood cultures without a raised fluid PMN count |
-| [[acute-pancreatitis\|Pancreatitis]]-related ascites | Raised ascitic amylase |
+| Spontaneous bacteremia | Positive blood cultures |
+| [[acute-pancreatitis\|Pancreatitis]]-related ascites | Ascitic amylase, ordered only when a pancreatic origin is suspected (no cut-off given) |
 | Tuberculous peritonitis, peritoneal carcinomatosis | Serum-ascites albumin gradient (SAAG) **<1.1 g/dL**, which excludes portal hypertension as the cause of the ascites |
 
 ---
@@ -98,9 +99,10 @@ Spontaneous bacterial peritonitis (SBP) is infection of [[ascites|ascitic fluid]
 
 ### Fluid and Blood Tests
 
-- **Every diagnostic tap:** cell count with differential (PMN count), SAAG (ascitic [[albumin]] with a simultaneous serum albumin), total protein, Gram stain, culture.
+- **First episode of ascites:** cell count with differential (PMN count), SAAG (ascitic [[albumin]] with a simultaneous serum albumin), total protein; culture in inpatients (AASLD 2021 Table 3). AGA 2025 BPA 2 lists Gram stain and culture as well for new-onset ascites or admission for ascites or encephalopathy.
+- **Recurrent ascites:** PMN count at every tap; culture in inpatients; no SAAG; total protein only when primary SBP prophylaxis is clinically indicated (or, in inpatients, secondary bacterial peritonitis is suspected) (AASLD 2021 Table 3).
 - **Blood:** simultaneous blood cultures; creatinine, blood urea nitrogen (BUN) and bilirubin (prognosis and the albumin indication); serum albumin for the SAAG.
-- **Only when secondary bacterial peritonitis is suspected:** ascitic lactate dehydrogenase (LDH), glucose, total protein and cytology. AASLD 2021 and AGA 2025 order these tests in that situation but give no numeric cut-off values for them.
+- **Only when secondary bacterial peritonitis is suspected:** ascitic glucose and lactate dehydrogenase (LDH) (AASLD 2021 Table 3), with no numeric cut-off values given.
 - **Only when a cause of ascites other than cirrhosis is suspected:** cytology, mycobacterial culture; amylase when a pancreatic origin is suspected.
 
 ### Microbiology
@@ -139,11 +141,11 @@ Start IV antibiotics empirically — before culture results — in every patient
 - Tailor the broad-spectrum choice to local prevalence and local MDRO type; Baveno VII likewise ties empiric therapy to local epidemiology, multidrug-resistance risk factors and infection severity.
 - **Duration 5–7 days.** In a small study, stopping antibiotics once the PMN count fell <250/mm³ shortened therapy to a mean of 4.8 days versus 9.6 days when the duration was set empirically.
 - Narrow coverage as soon as culture and susceptibility results are available, and give it for as short a time as possible.
-- AASLD 2021 (Table 9) gives a dose only for cefotaxime; the broad-spectrum agents are named without doses.
+- AASLD 2021 gives a dose only for cefotaxime (in its text); Table 9 names the broad-spectrum agents without doses.
 
 ### Albumin
 
-- Give IV albumin **in addition to antibiotics: 1.5 g/kg body weight on day 1 and 1 g/kg on day 3.** The dose was set arbitrarily in the randomized trial that established the benefit and has remained the standard recommendation (AASLD 2021). Baveno VII 4.5 states short-term albumin is indicated for SBP (A.1), reprinted as still in force by Baveno VIII. AGA 2024 is softer — IV albumin **may be considered** in SBP (BPA 5).
+- Give IV albumin **in addition to antibiotics: 1.5 g/kg body weight on day 1 and 1 g/kg on day 3.** The dose was set arbitrarily in the randomized trial that established the benefit and has remained the standard recommendation (AASLD 2021). Baveno VII 4.5 states short-term albumin is indicated for SBP (A.1). AGA 2024 is softer — IV albumin **may be considered** in SBP (BPA 5).
 - In the supporting multicenter trial (105 patients), antibiotics plus albumin versus antibiotics alone lowered AKI (10% vs 33%) and death (10% vs 29%).
 - Benefit concentrates in the high-risk group:
 
@@ -152,7 +154,7 @@ Start IV antibiotics empirically — before culture results — in every patient
 | [[aga-2024-vasoactive-albumin-cirrhosis\|AGA 2024]] | Serum bilirubin **>4 mg/dL** **and** AKI at baseline (creatinine **>1.0 mg/dL** and BUN **>30 mg/dL**) |
 | [[aasld-2021-ascites-sbp-hrs\|AASLD 2021]] | Renal dysfunction (BUN **>30 mg/dL** **or** creatinine **>1.0 mg/dL**) **or** severe hepatic decompensation (bilirubin **>5 mg/dL**); its guidance statement names AKI and/or jaundice at diagnosis |
 
-- The two documents differ on the bilirubin cut-off and on whether the renal criteria are combined or alternative; a patient meeting either set should receive albumin.
+- The two documents differ on the bilirubin cut-off and on whether the renal criteria are combined or alternative. Both sets mark who benefits most; AASLD 2021 gives albumin to patients with SBP in addition to antibiotics (above).
 - Following the recommendations for albumin use in AKI instead is also appropriate — see [[aki-in-cirrhosis]].
 - **Vasoconstrictors have no role in SBP** (AGA 2024 BPA 7); reserve them for HRS-AKI.
 

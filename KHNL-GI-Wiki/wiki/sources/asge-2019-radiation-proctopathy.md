@@ -3,8 +3,9 @@ title: "ASGE 2019: Endoscopy for Bleeding from Chronic Radiation Proctopathy"
 category: source
 tags: [radiation-proctopathy, radiation-proctitis, rectal-bleeding, argon-plasma-coagulation, rfa, asge, lower-gi-bleeding]
 created: 2026-06-22
-updated: 2026-10-14
+updated: 2026-12-13
 sources: []
+verified: 2026-12-13
 raw: "GI Guidelines/ASGE/ASGE 2019 Endoscopy for Chronic Radiation Proctopathy.pdf"
 ---
 
@@ -39,7 +40,7 @@ Evidence is limited — mostly small case series, few comparative trials, no uni
 
 - **Clinical success** (the document's own composite, because trial definitions varied) = *any* of: bleeding cessation · hemoglobin improvement by 10% or normalization · bleeding-score improvement · eradication of telangiectasias. The pooled 87%–88% figures are that composite, **not** bleeding cessation alone.
 - **Severe adverse event**, defined a priori across all modalities = colonic **fistula, perforation, explosion, or stricture**.
-- **No validated diagnostic criterion and no unified endoscopic grading system exist.** Two scoring systems appear in the literature but require further validation before clinical use; the document does not print their criteria. Trials in the evidence tables used ad hoc instruments (a rectal telangiectasia density score, a radiation proctitis severity assessment scale) whose criteria the document also does not give.
+- **No validated diagnostic criterion and no unified endoscopic grading system exist.** Two scoring systems appear in the literature but require further validation before clinical use; the document does not print their criteria. Trials in the evidence tables used ad hoc instruments: a rectal telangiectasia density score (criteria not given) and a radiation proctitis severity assessment scale (components listed under Cryoablation below; item scoring not given).
 
 ### Disease background
 
@@ -118,7 +119,7 @@ Evidence is limited — mostly small case series, few comparative trials, no uni
 
 ## Relevance to Wiki
 
-- Primary reference for [[radiation-proctopathy]] — acute vs chronic definitions, the endoscopic diagnosis, the anemia threshold that gates treatment, and the full per-modality settings table.
+- Primary reference for [[radiation-proctopathy]] — acute vs chronic definitions, the endoscopic diagnosis, no mandate to treat minor bleeding without anemia, and the full per-modality settings table.
 - Supplies device-level detail for [[argon-plasma-coagulation]] (power, argon flow, 1–2-second noncontact applications, no "painting", gas evacuation, bowel-prep explosion risk), [[radiofrequency-ablation]] (energy/power density, 2 applications per site, dentate-line margins, electrode cleaning, leave the coagulum), and [[electrosurgery|bipolar electrocoagulation]] (50 W, session interval, stenosis risk).
 - Radiation proctopathy as a cause of hematochezia on [[acute-lower-gi-bleeding]]; complements [[asge-2014-lgib|ASGE 2014]] and [[acg-2023-lgib|ACG 2023]] lower gastrointestinal bleeding guidance, which cover the same lesion only in passing.
 - Supersedes [[asge-2010-anorectal-disorders|ASGE 2010]] as the primary reference for this disease — it is the document that revision replaces.
@@ -131,7 +132,8 @@ Evidence is limited — mostly small case series, few comparative trials, no uni
 - **The formalin recommendation is narrower than the evidence behind it.** The two comparative studies disagree on efficacy — one randomized trial found formalin at least as effective as APC with no adverse events in either arm, while the cohort study found formalin both less effective and far more toxic. The recommendation rests on adverse-event rates alone and the document does not reconcile the efficacy discrepancy.
 - **Heater probe energy is stated two ways.** The narrative gives 200–400 joules per session, while the randomized trial in the evidence table used 10–15 J. The document does not reconcile them or say which to use.
 - **Statement 3 is sometimes read as a recommendation against cryoablation — it is not.** It is an insufficient-evidence statement, ungraded. Both systems actually studied have been discontinued, so the evidence that exists does not apply to currently available devices.
-- **No grading system to anchor severity.** With no validated diagnostic criterion and no unified endoscopic grading system, "severity" cannot be scored; the only threshold the document offers for treating is the presence of anemia.
+- **No grading system to anchor severity.** With no validated diagnostic criterion and no unified endoscopic grading system, "severity" cannot be scored. The document sets no threshold for treating; it states only that minor ("cosmetic") bleeding without anemia carries no mandate to treat.
+- **APC vs bipolar eradication rates are assigned inconsistently.** The narrative gives "APC compared with bipolar electrocoagulation (93% vs 80%)", but the evidence tables give the same randomized trial (Lenz 2011) **14/15 (93.3%) for bipolar** and **0.800 for APC**. Either way the difference was not significant (P = .6).
 - **APC settings differ from newer same-tier guidance for a different target lesion.** [[acg-2023-lgib|ACG 2023]] gives 20–40 W at 0.8–1.0 L/min for colonic [[angioectasia|angioectasias]]; this document gives 25–80 W (median 50 W) at 0.6–2.5 L/min for radiation proctopathy. Different lesions, not a conflict — but do not carry one setting to the other indication.
 - Evidence base is small, uncontrolled, and heterogeneous in its definitions of both the disease and clinical success; no head-to-head superiority is established, and no data exist on patient preferences, resource utilization, or cost-effectiveness.
 
