@@ -6,6 +6,42 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-13] update | Card pass — dedup, re-card 7 re-verified pages, card quality review ($6 cap, manual)
+
+**Dedup:** 1 candidate — microscopic-colitis `c01ca5` / `c01ca7` (budesonide induction vs maintenance) → distinct, marked.
+
+**Build fix:** celiac-disease `ce1007` bullet over 12 words → reworded.
+
+**Stale verified pages re-carded (diffed since last `page_updated`, every note re-correlated; `page_updated` → 2026-12-13):**
+
+- `probiotics` — `9b300e` harm rewritten: "sepsis" (no longer on page) → bacteremia and fungemia in immunocompromised or severely ill patients (AGA 2026 CDI-in-IBD BPA 11); 7 → 7 notes
+- `i-see-eoe-severity-index` — all notes match; no change (4)
+- `variceal-obliteration` — all notes match; no change (9)
+- `poem` — `0e5007` "empiric PPI" → "pharmacologic acid suppression"; `0e500b` "barium studies" → upper gastrointestinal series, Back Extra wording per SAGES 2024; `0e5003` lone c2 → c1 (12)
+- `spontaneous-bacterial-peritonitis` — `a50004` Back Extra tap tests now per AASLD Table 3 (first episode); `a50009` secondary-peritonitis tests → glucose and LDH only (14)
+- `porto-sinusoidal-vascular-disorder` — `e10024` Back Extra "may underestimate" (17)
+- `radiation-proctopathy` — `7d1001` rewritten (anemia as the treatment threshold removed from the page → tests "no mandate to treat cosmetic bleeding without anemia"); `7d1004` acute treatment now hydration/antidiarrheal/stop RT per page; `7d1002` Back Extra fixed; `7d1005` merged into argon-plasma-coagulation `8b3f05` (same APC session-interval fact; procedure page owns technique); 5 → 4 notes
+- Remaining eligible pages `li-rads-treatment-response`, `peginterferon-alfa-2a` → standing skips (not cardable); no new pages carded.
+
+**Card quality review (`cards_reviewed` → 2026-12-13):**
+
+- the 7 RE-CHECK files above
+- `nitazoxanide` — 0 notes; drug choice per pathogen owned by disease pages, no dose on file → stays empty
+- `bmmrd-syndrome` — all 13 notes match; no change
+- `hereditary-diffuse-gastric-cancer` — `cd1005` "oesophageal inlet patches" → gastric inlet patches; `cd100b` unsupported rationale removed, "offer" → "consider" (13)
+- `acute-hepatic-porphyria` — `a4700c` front scoped to patients on treatment (13)
+- `argon-plasma-coagulation` — all match; `8b3f05` gains `{also:radiation-proctopathy}` (12)
+- `device-assisted-enteroscopy` — `d4e002` unsupported "registry mean 256 cm" removed (12)
+- `endoscopic-eradication-therapy` — all 12 match; no change
+- `intestinal-ultrasound` — `1b5007` "within 48 h" → 48 ± 24 h; `1b5008` Back Extra adds ECCO 2025 deep-abscess caveat (11)
+- `antireflux-surgery` — `cf3003` Back Extra "about 5 percentage points either way" → the page's figures (5.1% / 5.6% complete, 7.4% partial) (10)
+
+**Skipped (NCCN-sourced notes, EULA — awaiting Nick):** `gastroenteropancreatic-neuroendocrine-tumors`, `colorectal-cancer`, `gastrointestinal-stromal-tumor`, `li-rads`.
+
+**Build:** 5161 notes; only the known "cards stale" backlog remains. No wiki pages changed; not committed.
+
+---
+
 ## [2026-12-13] lint | Quality review — release sweep ($10 cap, manual)
 
 **Queue:** `review-queue.py --pages 10` top 10 all cite NCCN (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, gastric-adenocarcinoma, cholangiocarcinoma; pancreatic-fluid-collection-drainage is 4,224 words with 2 unverified source pages) → skipped (NCCN EULA, awaiting Nick; too costly for a $10 cap). Worked the cheapest non-NCCN rows from `--pages 60`.
