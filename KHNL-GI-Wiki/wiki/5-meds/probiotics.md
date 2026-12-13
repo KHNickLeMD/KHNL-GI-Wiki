@@ -3,9 +3,10 @@ title: "Probiotics"
 category: med
 tags: [probiotics, microbiome, dysbiosis, cdiff, ibd, pouchitis, ibs, nec, infectious-diarrhea]
 created: 2026-06-04
-updated: 2026-11-14
+updated: 2026-12-13
 sources: [aga-2020-probiotics, aga-2020-probiotics-technical-review, acg-2020-sibo, aga-2026-cdiff-adults, aga-2026-cdiff-ibd, acg-2021-cdiff, idsa-2017-infectious-diarrhea]
 quality_reviewed: 2026-11-14
+verified: 2026-12-13
 ---
 
 Live microorganisms that, when administered in adequate amounts, confer a health benefit on the host (Food and Agriculture Organization [FAO]/World Health Organization [WHO] definition). Sold as supplements rather than drugs in the US and Europe, so the industry is largely unregulated and product viability and manufacturing detail are usually unavailable ([[aga-2020-probiotics]]).
@@ -70,21 +71,21 @@ Not covered by the AGA guideline; per [[acg-2020-sibo]] (key concepts, expert co
 | Acute infectious gastroenteritis in children (evidence of **no** benefit in North America) | **Moderate** |
 | CDI treatment · *C difficile*–associated diarrhea (CDAD) prevention · IBS | **Low** |
 | Pouchitis prevention / maintenance | **Very Low** |
-| Crohn's disease · ulcerative colitis induction or maintenance | Knowledge gap |
+| Crohn's disease · ulcerative colitis induction or maintenance | **Low** |
 
 > [!pitfall] "No recommendation" usually means untested, not disproven
 > Across the 8 questions there was mostly "either insufficient evidence… or a significant knowledge gap." For IBS, 55 trials in 5301 patients tested **44 different strains or combinations**, so most rest on a **single trial** — and registered protocols with no publication raise publication-bias concern. The exception is pediatric acute gastroenteritis, where two large North American trials were genuinely **negative** ([[aga-2020-probiotics-technical-review]]).
 
-- **Pouchitis — small base, and the product may not be obtainable.** The whole 8-strain evidence base is **193 subjects**. Maintenance of chronic pouchitis remission at 9–12 mo: relative risk (RR) 20.24 (95% CI 4.28–95.81), Low CoE. Prevention of a first acute episode: RR 1.29 (95% CI 1.03–1.61), Very Low CoE, one of the two trials open-label. **Commercial availability has been in question** (ongoing litigation between manufacturer and patent holder), and **no other formulation has been tested as rigorously** — so substituting another 8-strain product is not evidence-based. Benefit in pouches created for [[familial-adenomatous-polyposis|familial adenomatous polyposis (FAP)]] or other intestinal disorders, and in children, is unknown.
+- **Pouchitis — small base, and the product may not be obtainable.** The whole probiotic pouchitis evidence base is **193 subjects**; the 8-strain maintenance trials total 76 patients. Maintenance of chronic pouchitis remission at 9–12 mo: relative risk (RR) 20.24 (95% CI 4.28–95.81), Low CoE. Prevention of a first acute episode: RR 1.29 (95% CI 1.03–1.61), Very Low CoE, one of the two trials open-label. **Commercial availability has been in question** (ongoing litigation between manufacturer and patent holder), and **no other formulation has been tested as rigorously** — so substituting another 8-strain product is not evidence-based. Benefit in pouches created for [[familial-adenomatous-polyposis|familial adenomatous polyposis (FAP)]] or other intestinal disorders, and in children, is unknown.
 - **NEC — the effect sizes belong to specific strains.** Reduced **all-cause mortality** on moderate/high-quality evidence with the group of *Lactobacillus* spp + *Bifidobacterium* spp combinations (including the 4-strain *L acidophilus* + *B bifidum* + *B animalis* subsp *lactis* + *B longum* subsp *longum*) or single-strain *B animalis* subsp *lactis*, *L reuteri* or *L rhamnosus*: OR 0.56 (95% CI 0.39–0.80). Severe NEC (Bell stage ≥II): *B animalis* subsp *lactis* OR 0.31, *L reuteri* OR 0.55, *L rhamnosus* OR 0.44. Combinations with the **largest** point estimates sit on low/very low evidence — a research priority, not a basis for practice.
 
 ## Dose and Duration
 
 > **[[aga-2020-probiotics]] names strains only — no colony-forming units (CFU), no product quantity, no treatment duration, for any of its eight indications.** The panel wrote that it "was not able to assess the viability of each formulation reported in the studies, as this information was not routinely available," and names "the lack of product manufacturing details" as a barrier to comparison. The recommendations therefore identify *which organisms*, not how much or for how long — a prescriber has to take the dose from the specific product's studied regimen.
 
-The companion technical review does not fill the gap. It states CFU doses only for a handful of individual trials, and only for the two indications where probiotics are **not** recommended:
+The companion technical review does not fill the gap. It states CFU doses only for a handful of individual trials, and only for two indications where probiotics are **not** recommended for use — CDI treatment (no recommendation; clinical trials only) and pediatric acute gastroenteritis (suggest against):
 
-| Indication (not recommended) | Strain / combination | Dose |
+| Indication | Strain / combination | Dose |
 |---|---|---|
 | CDI treatment | *S boulardii* | 1 g = **3 × 10¹⁰ CFU/d** |
 | CDI treatment | 4-strain *L acidophilus* ATCC 700396 + *L paracasei* subsp *paracasei* ATCC 335 + *B animalis* subsp *lactis* SD5220 + SD5219 | **1.70 × 10¹⁰ CFU/d** |
@@ -96,8 +97,8 @@ The companion technical review does not fill the gap. It states CFU doses only f
 
 ## Safety and Scope Limits
 
-- **Harms:** sepsis, especially in immunocompromised or severely ill patients — the mechanism of concern is **translocation of ingested microbes from intestine into bloodstream**. Product **contamination** is a separate and real risk: a fungal contaminant caused fatal gastrointestinal mucormycosis in a preterm infant ([[aga-2020-probiotics-technical-review]]).
-- **The trial evidence excludes the patients most often asked about.** Trials conducted exclusively in people with major comorbidities — cancer, HIV/AIDS, cystic fibrosis, spinal cord injury, organ failure, transplantation — were excluded from the technical review, so none of these ratings transfer to immunocompromised patients.
+- **Harms:** use with caution in immunocompromised, critically ill or otherwise fragile populations — the concern is **translocation of ingested live microbes from intestine into bloodstream**. Product **contamination** is a separate and real risk: a fungal contaminant caused fatal gastrointestinal mucormycosis in a preterm infant ([[aga-2020-probiotics-technical-review]]).
+- **The trial evidence excludes the patients most often asked about.** Trials conducted exclusively in people with major comorbidities — cancer, HIV/AIDS, cystic fibrosis, spinal cord injury, organ failure, transplantation — were excluded from the technical review, so its ratings rest on trials outside these populations.
 
 ## See Also
 
