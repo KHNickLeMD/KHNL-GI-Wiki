@@ -3,9 +3,10 @@ title: "Methotrexate"
 category: med
 tags: [methotrexate, immunomodulator, ibd, crohns, ulcerative-colitis, hepatotoxicity, teratogenicity, pregnancy]
 created: 2026-09-21
-updated: 2026-11-15
+updated: 2026-12-13
 sources: [acg-2025-crohns, acg-2025-uc, acg-2021-dili, acg-2025-ibd-preventive-care, aga-2024-pregnancy-gi-liver, global-consensus-2025-pregnancy-ibd]
 quality_reviewed: 2026-11-15
+verified: 2026-12-13
 ---
 
 Antifolate **immunomodulator** used in [[inflammatory-bowel-disease|inflammatory bowel disease (IBD)]]. **The indication is disease-specific and asymmetric:** suggested for **maintenance in [[crohns-disease|Crohn's disease (CD)]]** after corticosteroid induction, and recommended **against** in [[ulcerative-colitis|ulcerative colitis (UC)]] — against monotherapy for induction, and against maintenance. Third role: **adjunctive**, to suppress immunogenicity on [[anti-tnf-agents|anti-tumor necrosis factor (TNF)]] therapy. **Contraindicated in pregnancy.**
@@ -58,7 +59,7 @@ Antifolate **immunomodulator** used in [[inflammatory-bowel-disease|inflammatory
 |---|---|---|---|---|
 | CD maintenance after steroid induction | **25 mg** | **SC or IM** (parenteral) | **Once weekly** | If steroid-free remission is maintained at 25 mg/wk for **4 months**, the dose **may be lowered to 15 mg/week** |
 | CD maintenance — oral alternative | **15–25 mg** | **Oral (PO)** | Once weekly | Only in patients with **normal small bowel absorption**; may be started on oral or switched from parenteral. **Controlled data for oral methotrexate as primary CD treatment are lacking** |
-| Adjunctive, to reduce anti-TNF immunogenicity | **12.5–15 mg** | **PO** | Once weekly | Immunogenicity suppression, **not** a disease-controlling dose; ⚠ off-label. Paired with [[anti-tnf-agents\|anti-TNF]] therapy |
+| Adjunctive, to reduce anti-TNF immunogenicity | **12.5–15 mg** | **PO** | Once weekly | For reducing immunogenicity in patients on [[anti-tnf-agents\|anti-TNF]] therapy |
 
 > [!pitfall] Oral absorption is unreliable in small bowel disease
 > In **extensive small bowel disease or risk factors for malabsorption**, the bioavailability of oral methotrexate **at higher dosages may be variable** — **parenteral methotrexate may be the preferred route** ([[acg-2025-crohns]]).
@@ -101,9 +102,9 @@ Methotrexate is marked contraindicated across every phase — preconception, all
 | First / second / third trimester | **Avoid** | Known teratogen when given in the first trimester |
 | Lactation | **Avoid** | Active metabolite 7-hydroxymethotrexate is detectable in breastmilk; relative infant dose 0.11% |
 
-- **Breastfeeding exception:** if **low-dose methotrexate ≤25 mg/wk** is used, **no alternative drug compatible with breastfeeding is available**, and the mother strongly desires breastfeeding, it **may be considered with close monitoring of the infant**. Infant exposure falls **40% by 24 hours** after the maternal dose, so breastfeeding is not initiated within the first 24 hours of intake ([[global-consensus-2025-pregnancy-ibd]]).
+- **Breastfeeding exception:** if **low-dose methotrexate ≤25 mg/wk** is used, **no alternative drug compatible with breastfeeding is available**, and the mother strongly desires breastfeeding, it **may be considered with close monitoring of the infant**. Infant exposure falls **40% by 24 hours** after the maternal dose; it has been *speculated* that low-dose breastfeeding can continue provided it is not initiated within the first 24 hours of intake. Overall stance: avoid breastfeeding on methotrexate ([[global-consensus-2025-pregnancy-ibd]]).
 - **In utero exposure does not necessitate termination** — hold a detailed discussion with the mother about options. Continue or start **folic acid**: folate consumption in the presence of dihydrofolate reductase inhibitors, methotrexate included, reduced the relative risk of cardiac defects ([[global-consensus-2025-pregnancy-ibd]]).
-- **The guidelines give different washouts.** [[aga-2024-pregnancy-gi-liver]] (Best Practice Advice 7) states methotrexate **must be stopped at least 6 months before conception**, citing its long half-life; the newer [[global-consensus-2025-pregnancy-ibd]] gives **1–3 months**.
+- **The guidelines give different washouts.** [[aga-2024-pregnancy-gi-liver]] (Best Practice Advice 7) states methotrexate **must be stopped at least 6 months before conception**, citing its long half-life; the newer multi-society (ACG/AGA co-published) [[global-consensus-2025-pregnancy-ibd]] gives **1–3 months** (interval in its text and Table 9; Statement 15 itself names none).
 - Full reproductive management: [[ibd-in-pregnancy]].
 
 > [!pitfall] Confirm contraception before the first dose

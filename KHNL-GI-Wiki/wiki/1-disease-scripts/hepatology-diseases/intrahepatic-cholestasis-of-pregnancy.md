@@ -3,9 +3,10 @@ title: "Intrahepatic Cholestasis of Pregnancy"
 category: disease-script
 tags: [pregnancy, intrahepatic-cholestasis, icp, ihcp, bile-acids, pruritus, udca, liver, hpb, stillbirth]
 created: 2026-07-26
-updated: 2026-11-28
+updated: 2026-12-13
 sources: [aga-2024-pregnancy-gi-liver, aasld-2021-reproductive-liver, acg-2016-liver-disease-pregnancy, easl-2024-genetic-cholestatic-liver-diseases]
 quality_reviewed: 2026-11-16
+verified: 2026-12-13
 ---
 
 # Intrahepatic Cholestasis of Pregnancy
@@ -52,7 +53,7 @@ Total serum bile acids stratify **fetal**, not maternal, risk — intrauterine f
 | Total bile acids | IUFD prevalence | Comment |
 |---|---|---|
 | **<40 μmol/L** | **0.1%** | 80% of Swedish ICP cohort sat between 10 and 40 μmol/L, with fetal outcomes **similar to women without ICP** |
-| **40–99 μmol/L** | **0.3%** | [[acg-2016-liver-disease-pregnancy\|ACG 2016]]: fetal complications occur once bile acids exceed **40 μmol/L** |
+| **40–99 μmol/L** | **0.3%** | [[acg-2016-liver-disease-pregnancy\|ACG 2016]]: **most** fetal complications occur when bile acids exceed **40 μmol/L** |
 | **≥100 μmol/L** | **3.4%** | Highest-risk group; maternal and fetal bile acid levels correlate, supporting causality |
 
 - AASLD 2021 prints the lowest band as ">40 μmol/L"; the Swedish data it cites in the same sentence make clear this is the group **below** 40 μmol/L.
@@ -79,7 +80,7 @@ Total serum bile acids stratify **fetal**, not maternal, risk — intrauterine f
 | **HCV testing** | Recommended in **every** woman with ICP if not already done — HCV infection is a maternal risk factor for ICP ([[aasld-2021-reproductive-liver]]) |
 | **Prothrombin time (PT)** | Screens for the vitamin K deficiency that drives postpartum haemorrhage and fetal intracranial haemorrhage; monitor more often on cholestyramine ([[aasld-2021-reproductive-liver]]). Fat malabsorption in ICP can cause fat-soluble vitamin deficiency requiring supplementation ([[acg-2016-liver-disease-pregnancy]]) |
 | **Ultrasound** | Normal in ICP; to exclude [[choledocholithiasis\|cholelithiasis]] and [[biliary-stricture\|biliary obstruction]] — see [[#Establishing the Diagnosis]] for how strongly each guideline advises it |
-| **Genetic testing (*ABCB11*, *ABCB4*, *ATP8B1*)** | Consider in **severe ICP (total bile acids >100 μmol/L)**, **recurrent** ICP, or **early-onset** ICP — carriers may instead have benign recurrent or [[progressive-familial-intrahepatic-cholestasis\|progressive familial intrahepatic cholestasis]], and face risk of progressive liver disease, gallstones, and cholangitis ([[aasld-2021-reproductive-liver]]) |
+| **Genetic testing (*ABCB11*, *ABCB4*, *ATP8B1*)** | Consider in **severe ICP (total bile acids >100 μmol/L)**, **recurrent** ICP, or **early-onset** ICP — carriers may instead have benign recurrent or [[progressive-familial-intrahepatic-cholestasis\|progressive intrahepatic cholestasis]], and face risk of progressive liver disease, gallstones, and cholangitis ([[aasld-2021-reproductive-liver]]) |
 
 ## Therapeutics
 
@@ -89,8 +90,8 @@ Total serum bile acids stratify **fetal**, not maternal, risk — intrauterine f
 - Improves pruritus and lowers maternal and fetal serum bile acids and ALT; safe for mother and fetus. ([[aasld-2021-reproductive-liver]]; [[acg-2016-liver-disease-pregnancy]])
 - UDCA is **more effective than cholestyramine or dexamethasone** for controlling pruritus; it increases bile salt export pump expression and placental bile transporters. ([[acg-2016-liver-disease-pregnancy]])
 
-> [!pitfall] UDCA treats the pruritus, not the stillbirth risk
-> [[aga-2024-pregnancy-gi-liver|AGA 2024]] (newer) cites a meta-analysis showing **decreased preterm birth and stillbirth**. [[aasld-2021-reproductive-liver|AASLD 2021]] reads the largest placebo-controlled randomised trial (306 UDCA vs 300 placebo) the opposite way: **no difference in the composite of perinatal death, preterm delivery, and neonatal intensive care stay ≥4 hours — 23% vs 27%** (adjusted risk ratio 0.85; P = 0.28), none in the subgroup with baseline bile acids ≥40 μmol/L (18% in both), and none on post hoc analysis of the ≥100 μmol/L subgroup — concluding UDCA "has not been shown to reduce fetal complications." Both agree it is **safe** and first-line for **pruritus and liver test abnormalities**; a falling bile acid level on UDCA does not earn a later delivery date.
+> [!pitfall] UDCA's fetal benefit is disputed
+> [[aga-2024-pregnancy-gi-liver|AGA 2024]] (newer) cites a meta-analysis showing **decreased preterm birth and stillbirth**. [[aasld-2021-reproductive-liver|AASLD 2021]] reads the largest placebo-controlled randomised trial (306 UDCA vs 300 placebo) the opposite way: **no difference in the composite of perinatal death, preterm delivery, and neonatal intensive care stay ≥4 hours — 23% vs 27%** (adjusted risk ratio 0.85; P = 0.28), none in the subgroup with baseline bile acids ≥40 μmol/L (18% in both), and none on post hoc analysis of the ≥100 μmol/L subgroup — concluding UDCA "has not been shown to reduce fetal complications." Both agree it is **safe** and first-line for **pruritus and liver test abnormalities**.
 
 ### Refractory Pruritus
 
@@ -110,11 +111,10 @@ Delivery is advised based on **total serum bile acid levels**, as printed by [[a
 | Total bile acids | Recommended delivery |
 |---|---|
 | **≥100 μmol/L** | **36 weeks**, or at diagnosis if diagnosed after 36 wk — Society for Maternal-Fetal Medicine (SMFM). European Association for the Study of the Liver (EASL) advises considering early delivery at **>100 μmol/L**, since stillbirth risk in this group rises after 35 wk |
-| **<100 μmol/L** | **36 or 39 weeks**, the later figure if diagnosed late in gestation |
+| **<100 μmol/L** | **36 or 39 weeks** of gestation "if diagnosed later" (AGA wording) |
 | **<40 μmol/L** | Delivery at **term** should be considered; individualize |
 
-- **The two lower bands overlap as printed** — a patient at 20 μmol/L satisfies both. AGA 2024 resolves it only with "management should be individualized." Read **<40 μmol/L** as the low-risk group in which term delivery is defensible, and **40–99 μmol/L** as the group the 36-or-39-week rule is aimed at: 40 μmol/L is where fetal complications begin ([[acg-2016-liver-disease-pregnancy]]) and where IUFD triples ([[aasld-2021-reproductive-liver]]) — see [[#Severity Assessment]].
-- AGA 2024 does not state how to choose between **36 and 39 weeks**.
+- **The two lower bands overlap as printed** — a patient at 20 μmol/L satisfies both. AGA 2024 says only that management should be individualized, with term delivery considered below 40 μmol/L, and does not state how to choose between **36 and 39 weeks**. Fetal risk by band: [[#Severity Assessment]].
 - **Dexamethasone** may be used to promote fetal lung maturity before delivery, given the higher rate of prematurity in ICP; ACG 2016 gives no dose or gestational-age window. ([[acg-2016-liver-disease-pregnancy]])
 - **Alternative timing:** the American College of Obstetricians and Gynecologists (ACOG), as relayed by [[aasld-2021-reproductive-liver|AASLD 2021]], advises delivery at **36–37 weeks, or at diagnosis if diagnosed after 37 weeks**, without bile-acid stratification. Some favour individualizing, weighing the known harms of iatrogenic preterm delivery (respiratory distress) against the small, poorly characterised risk of IUFD.
 

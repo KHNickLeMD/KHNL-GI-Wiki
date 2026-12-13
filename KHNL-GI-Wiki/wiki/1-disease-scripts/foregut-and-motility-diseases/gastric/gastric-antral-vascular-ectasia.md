@@ -3,7 +3,7 @@ title: "Gastric Antral Vascular Ectasia (GAVE)"
 category: disease-script
 tags: [GAVE, gastric, gi-bleeding, iron-deficiency-anemia, cirrhosis, portal-hypertension, band-ligation, argon-plasma-coagulation, baveno]
 created: 2026-10-12
-updated: 2026-12-10
+updated: 2026-12-13
 sources: [baveno-viii-2026-portal-hypertension, aga-2024-ida-management, aasld-2023-portal-hypertension, baveno-vii-2022-portal-hypertension]
 quality_reviewed: 2026-11-15
 verified: 2026-12-10
@@ -60,7 +60,7 @@ Neither document grades GAVE endoscopically. Severity is operationalized by tran
 | Relation to portal pressure | Also occurs with chronic kidney disease and systemic sclerosis | [[portal-hypertension\|Portal hypertension]] is necessary but not sufficient; development usually requires clinically significant portal hypertension |
 | First move for chronic blood loss | Iron repletion, then endoscopic therapy if the trigger above is met | **Lower portal pressure — NSBB** |
 | Endoscopic therapy | **The definitive treatment** — [[endoscopic-band-ligation\|endoscopic variceal ligation (EVL)]] preferred over [[argon-plasma-coagulation\|argon plasma coagulation (APC)]] | Limited benefit — it does not lower portal pressure; reserved for focal bleeding lesions or salvage |
-| Rescue when transfusion-dependent | Not addressed | **TIPS — the most effective rescue therapy** |
+| Rescue when transfusion-dependent | Not addressed | **Consider TIPS** if transfusion-dependent despite NSBB (AASLD GS 51) |
 | Iron route | Oral or IV by severity of iron depletion and tolerance | **Oral first** (no malabsorptive defect); IV if ongoing bleeding without response to oral |
 
 *Rows from [[baveno-viii-2026-portal-hypertension]] 5.43–5.44, [[aasld-2023-portal-hypertension]], and [[aga-2024-ida-management]] BPA 10 and 12. PHG grading, prevalence and acute-bleeding management are on [[portal-hypertensive-gastropathy]].*
