@@ -3,9 +3,10 @@ title: "I-SEE (Index of Severity for Eosinophilic Esophagitis)"
 category: concept
 tags: [eoe, esophageal, severity, scoring, classification]
 created: 2026-11-11
-updated: 2026-11-13
+updated: 2026-12-13
 sources: [i-see-2022-eoe-severity-index, acg-2025-eoe, asge-2026-eoe-endoscopic-management-part-2]
 quality_reviewed: 2026-11-13
+verified: 2026-12-13
 ---
 
 **I-SEE (Index of Severity for Eosinophilic Esophagitis):** consensus point-based index that grades the severity of established [[eosinophilic-esophagitis|eosinophilic esophagitis (EoE)]] across symptoms, complications, and inflammatory and fibrostenotic activity — three domains, assessed together rather than by eosinophil count alone. Available as a downloadable app ([[asge-2026-eoe-endoscopic-management-part-2|American Society for Gastrointestinal Endoscopy (ASGE) 2026]]).
@@ -36,7 +37,7 @@ Assess at initial diagnosis and **at every subsequent visit, with the recall cov
 | **Complications** | — | Food impaction with emergency-room visit or endoscopy (*≥18 years*) | • Food impaction with emergency-room visit or endoscopy (*<18 years*)<br/>• Hospitalization due to EoE | • Esophageal perforation<br/>• Malnutrition with body mass <5th percentile or decreased growth trajectory<br/>• Persistent inflammation requiring elemental formula, systemic corticosteroid, or immunomodulatory treatment |
 | **Inflammatory — endoscopy** (edema, furrows and/or exudates) | Localized | Diffuse | — | — |
 | **Inflammatory — histology** | 15–60 eos/hpf | >60 eos/hpf | — | — |
-| **Fibrostenotic — endoscopy** (rings, strictures) | Present, endoscope passes easily | Present, but requires dilation **or** a snug fit passing a standard endoscope | — | Cannot pass a standard upper endoscope; repeated dilations (*adult ≥18 years*); **or any dilation** (*child <18 years*) |
+| **Fibrostenotic — endoscopy** (rings, strictures) | Present, endoscope passes easily | Present, but requires dilation **or** a snug fit passing a standard endoscope | — | Cannot pass a standard [[upper-endoscopy\|upper endoscope]]; repeated dilations (*adult ≥18 years*); **or any dilation** (*child <18 years*) |
 | **Fibrostenotic — histology** | — | Basal zone hyperplasia (BZH) **or** lamina propria fibrosis (LPF) — or dyskeratotic epithelial cells (DEC) / surface epithelial alteration (SEA) if no lamina propria | — | — |
 
 **Bands: <1 inactive · 1–6 mild active · 7–14 moderate active · ≥15 severe active.**
@@ -44,7 +45,7 @@ Assess at initial diagnosis and **at every subsequent visit, with the recall cov
 ## Scoring Rules That Decide the Box
 
 - **A single 15-point box makes the patient severe** regardless of the rest of the index.
-- **Endoscopy: score the worst overall finding for the esophagus** — inflammatory and fibrostenotic alike; if a stricture is identified, estimate its diameter.
+- **Endoscopy: score the worst overall finding for the esophagus** — inflammatory and fibrostenotic alike; if a [[esophageal-stricture|stricture]] is identified, estimate its diameter.
 - **No endoscopy or biopsy since the last visit → carry the prior endoscopic and histologic information forward**, and let the severity assessment itself prompt the decision whether a monitoring endoscopy is due.
 
 ### Symptoms and Complications
@@ -58,7 +59,7 @@ Assess at initial diagnosis and **at every subsequent visit, with the recall cov
 
 ### Inflammatory Features
 
-- Endoscopic inflammatory features (edema, furrows, exudates) are assessed with the **EoE Endoscopic Reference Score (EREFS)** ([[eosinophilic-esophagitis#Establishing the Diagnosis|grading table]]), but scored here only as **localized vs diffuse** — current data do not support prespecified EREFS cut-points for severity, and endoscopists do not reliably detect strictures or narrowing.
+- Endoscopic inflammatory features (edema, furrows, exudates) are assessed with the **EoE Endoscopic Reference Score (EREFS)** ([[eosinophilic-esophagitis#Establishing the Diagnosis|grading table]]), but scored here only as **localized vs diffuse** — current data do not support prespecified EREFS cut-points for severity.
 - **Quantify the peak eosinophil count in every case**, for diagnosis and for monitoring; the 15–60 vs >60 eos/hpf split is a scoring band, not a substitute for the number.
 
 ### Fibrostenotic Features
@@ -66,10 +67,10 @@ Assess at initial diagnosis and **at every subsequent visit, with the recall cov
 - **A standard adult upper endoscope is 8–10 mm; "snug fit" means mild resistance passing one, i.e. a 10–14 mm esophagus.** Diameter can instead be established by other methods — see [[esophageal-dilation#Establishing Esophageal Diameter]].
 - **Any dilation in a child or adolescent scores 15**; in an adult only *repeated* dilations do — most pediatric endoscopic features are inflammatory, so a dilation requirement at that age marks severe disease.
 - **If lamina propria is absent or crushed, DEC/SEA substitute for LPF** — but they predict the *presence*, not the severity, of fibrosis.
-- Luminal-diameter ranges were discussed at the consensus conference (normal ≥20 mm, mildly decreased 15–19 mm, moderate 10–14 mm, severe 5–9 mm = failed passage of an adult upper endoscope, critical <5 mm = failed passage of a pediatric upper endoscope) but were deliberately left out of the index in favour of the three endoscope-passage categories.
+- Luminal-diameter ranges were discussed at the consensus conference (normal ≥20 mm, mildly decreased 15–19 mm, moderate 10–14 mm, severe 5–9 mm = failed passage of an adult upper endoscope, critical <5 mm = failed passage of a pediatric upper endoscope) but were deliberately left out of the index in favour of the three endoscope-passage categories — EREFS severity thresholds lack data, and endoscopists do not frequently detect strictures or esophageal narrowing.
 
 > [!pitfall] After a dilation, symptoms no longer measure severity
-> Dysphagia and food impaction cannot be reliably assessed once any patient has been dilated — which is why dilation history, not symptom report, carries the fibrostenotic weight ([[i-see-2022-eoe-severity-index]]). Fibrostenotic grading is itself unvalidated: it ignores the longitudinal extent of disease and the presence of multiple strictures, and dilation practice varies between physicians.
+> Dysphagia and food impaction cannot be reliably assessed once any patient has been dilated ([[i-see-2022-eoe-severity-index]]). Fibrostenotic grading is itself unvalidated: it ignores the longitudinal extent of disease and the presence of multiple strictures, and dilation practice varies between physicians.
 
 ## Reading the Histology Section
 
@@ -109,7 +110,7 @@ The authors' own three cases, with the points each selected box contributes ([[i
 ## What I-SEE Does Not Do
 
 - **No treatment attaches to any band.** The index classifies; linking severity to therapy and monitoring is named as a future goal ([[i-see-2022-eoe-severity-index]]).
-- **It is explicitly unvalidated** — a gap ASGE 2026 restates. Domain weighting, the mild/moderate and moderate/severe boundaries, and whether children and adults need separate indices are all open; so is whether using the index changes treatment or long-term outcomes.
+- **It is explicitly unvalidated** ([[i-see-2022-eoe-severity-index]]); ASGE 2026 lists its utility in clinical practice as a research need. Domain weighting, the mild/moderate and moderate/severe boundaries, and whether children and adults need separate indices are all open; so is whether using the index changes treatment or long-term outcomes.
 
 ---
 

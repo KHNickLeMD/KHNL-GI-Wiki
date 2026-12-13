@@ -3,7 +3,7 @@ title: "Iron Overload and Iron Metabolism"
 category: concept
 tags: [iron, hepcidin, ferroportin, transferrin, ferritin, transferrin-saturation, iron-overload, hemochromatosis]
 created: 2026-05-19
-updated: 2026-11-13
+updated: 2026-12-13
 sources: [acg-2019-hereditary-hemochromatosis, aasld-2011-hemochromatosis, aga-2023-acute-hepatic-porphyria]
 quality_reviewed: 2026-11-13
 ---
@@ -81,11 +81,11 @@ flowchart TD
 | **SF** | intracellular iron-storage protein | **Normal = <200 ng/mL in premenopausal women, <300 ng/mL in men and postmenopausal women.** A normal SF **plus** TS <45% has a **97% negative predictive value** for excluding iron overload — measured in individuals **<35 years of age** ([[aasld-2011-hemochromatosis\|AASLD 2011]]). Excellent predictor of advanced fibrosis; poor specificity as a screening test |
 | **SF >1,000 ng/mL** | — | In C282Y homozygotes, SF **>1,000 ng/mL** *with* elevated aminotransferases *and* a platelet count **<200 × 10⁹/L** predicts [[cirrhosis\|cirrhosis]] in **>80%** — all three together, not any one alone. Neither guideline gives an aminotransferase cut-off beyond "elevated". The [[liver-biopsy\|biopsy]] decision that hangs off this threshold lives on [[hereditary-hemochromatosis]] |
 | **UIBC** | inverse of TS; one-step automated test | **<26 µmol/L** → sensitivity 90%, specificity 90% for C282Y homozygosity; comparable to TS as an alternative screening test |
-| **Hepatic iron concentration (HIC)** | direct measurement on [[liver-biopsy\|liver biopsy]], µmol/g dry weight | **>71 µmol/g** distinguishes homozygous HH from heterozygotes/secondary overload |
+| **Hepatic iron concentration (HIC)** | direct measurement on liver biopsy, µmol/g dry weight | **>71 µmol/g** distinguishes homozygous HH from heterozygotes/secondary overload |
 | **Hepatic iron index (HII)** | HIC ÷ age in years | **≥1.9** distinguishes homozygotes from heterozygotes and secondary overload |
 
 > [!pitfall] A high ferritin is usually not iron overload
-> SF rises without increased iron stores in necroinflammatory liver disease — [[alcohol-associated-liver-disease|alcoholic liver disease]], [[chronic-hepatitis-b|hepatitis B]] and [[hepatitis-c|hepatitis C]], [[nafld-masld|NAFLD]] — in lymphoma and neoplastic disease, and in non-hepatic chronic inflammatory conditions. In the general population, iron overload is **not** the most common cause of an elevated ferritin ([[aasld-2011-hemochromatosis]]).
+> SF rises without increased iron stores in necroinflammatory liver disease — [[alcohol-associated-liver-disease|alcoholic liver disease]], [[chronic-hepatitis-b|hepatitis B]] and [[hepatitis-c|hepatitis C]], NAFLD — in lymphoma and neoplastic disease, and in non-hepatic chronic inflammatory conditions. In the general population, iron overload is **not** the most common cause of an elevated ferritin ([[aasld-2011-hemochromatosis]]).
 
 ### Reference Values
 
@@ -108,7 +108,7 @@ flowchart TD
 - Order both together rather than relying on either alone; confirm an elevated TS with a **second determination**, optionally fasting ([[aasld-2011-hemochromatosis]]).
 - A TS cut-off of 45% is chosen for sensitivity; its specificity and positive predictive value are lower than higher cut-offs, so it also flags minor secondary iron overload and some C282Y heterozygotes ([[aasld-2011-hemochromatosis]]).
 - ACG 2019 writes the screening cut-off as **>45%** in its text and **≥45%** in its algorithm; treat 45% as the action point.
-- Genotype then drives everything downstream — the full algorithm, the [[liver-biopsy|biopsy]] decision and treatment are on [[hereditary-hemochromatosis]].
+- Genotype then drives everything downstream — the full algorithm, the biopsy decision and treatment are on [[hereditary-hemochromatosis]].
 
 ## See Also
 

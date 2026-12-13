@@ -3,7 +3,7 @@ title: "Vonoprazan (PCAB)"
 category: med
 tags: [vonoprazan, pcab, h-pylori, acid-suppression, voquezna, potassium-competitive]
 created: 2026-05-16
-updated: 2026-11-13
+updated: 2026-12-13
 sources: [acg-2024-hp-treatment, aga-2024-pcab]
 quality_reviewed: 2026-11-13
 verified: 2026-12-08

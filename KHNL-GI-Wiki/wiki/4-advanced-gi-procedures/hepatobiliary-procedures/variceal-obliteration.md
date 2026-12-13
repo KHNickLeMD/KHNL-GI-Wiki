@@ -3,9 +3,10 @@ title: "Variceal Obliteration (RTO and ATO)"
 category: advanced-procedure
 tags: [variceal-obliteration, rto, brto, carto, parto, ato, gastric-varices, gastrorenal-shunt, portal-hypertension, variceal-bleeding, interventional-radiology]
 created: 2026-10-31
-updated: 2026-11-16
+updated: 2026-12-13
 sources: [aasld-2024-tips, aga-2021-bleeding-gastric-varices, asge-2026-esophageal-gastric-varices]
 quality_reviewed: 2026-11-16
+verified: 2026-12-13
 ---
 
 *Endovascular obliteration (embolization) of varices by interventional radiology — **retrograde transvenous obliteration (RTO)**, accessed from the systemic veins through a spontaneous shunt (balloon-occluded [BRTO], modified [mBRTO], plug-assisted [PARTO], coil-assisted [CARTO]), and **anterograde transvenous obliteration (ATO)**, accessed through the portal system. The **haemodynamic opposite of a shunt**: they close the varix and its outflow, redirect flow to the liver, and **raise** the portosystemic pressure gradient (PSPG). Evidence below is American Association for the Study of Liver Diseases (AASLD) **Practice Guidance** — consensus guidance statements (GS), **not Grading of Recommendations Assessment, Development and Evaluation (GRADE)-rated** ([[aasld-2024-tips]]) — plus American Gastroenterological Association (AGA) Clinical Practice Update Best Practice Advice and an American Society for Gastrointestinal Endoscopy (ASGE) guideline.*
@@ -39,11 +40,11 @@ quality_reviewed: 2026-11-16
 ## Indications
 
 - **RTO as an alternative to [[tips|transjugular intrahepatic portosystemic shunt (TIPS)]]** for bleeding gastric or ectopic varices with **favorable anatomy** — an accessible and occludable gastrorenal shunt (GRS) (GS 10). Up to **85% of cardiofundal gastric varices** drain through a GRS ([[aga-2021-bleeding-gastric-varices]])
-  - Shunt size is the gating technical criterion, but only the **upper** bound is quantified: the shunt must be smaller than the available plug (**<18 mm**) or coil (**<30 mm**). There must simply be an efferent shunt amenable to catheterization and occlusion — AASLD 2024 states no minimum GRS diameter and no flow or imaging cut-point for "accessible and occludable"
+  - Anatomy to check: an efferent shunt (e.g., GRS) amenable to catheterization and occlusion; a zigzag inferior vena cava (IVC)–renal vein–GRS course (hinders PARTO); and GRS size — only the **upper** bound is quantified: the shunt must be smaller than the available plug (**<18 mm**) or coil (**<30 mm**). AASLD 2024 states no minimum GRS diameter
 - **RTO is the first-line endovascular option** for hemorrhage from gastrofundal varices in patients with **contraindications to TIPS** (GS 27)
 - **High MELD or Child-Turcotte-Pugh score is not a limitation**, in contrast to TIPS; poor liver function may improve with RTO
 - **ATO** — percutaneous transhepatic, trans-splenic, or trans-TIPS — for **esophageal, gastric, or ectopic** variceal hemorrhage with a **large afferent vein or shunt, or high-flow varices** (GS 15). Chosen when no GRS is present (RTO not possible), and often performed together with TIPS
-- **Complete eradication of the entire variceal complex is advisable** to minimize recurrent bleeding; embolic or sclerosing agent chosen by operator experience and availability (GS 16)
+- **ATO: complete eradication of the entire variceal complex is advisable** to minimize recurrent bleeding; embolic or sclerosing agent chosen by operator experience and availability (GS 16)
 - **Not for primary prevention:** neither TIPS nor RTO should be used to prevent a **first** hemorrhage from gastrofundal varices (GS 25)
 - For **high-risk gastric varices**, ASGE 2026 suggests **[[endoscopic-ultrasound|endoscopic ultrasound (EUS)]]-directed injection therapy (EUS-I) over RTO for *initial* management** — Best Practice Advice, *conditional recommendation / very low certainty of evidence*; the head-to-head adverse-event data and the availability caveat are on [[variceal-upper-gi-bleeding]] ([[asge-2026-esophageal-gastric-varices]])
 
@@ -57,7 +58,7 @@ quality_reviewed: 2026-11-16
 | | TIPS | BRTO | PARTO | CARTO | ATO |
 |---|---|---|---|---|---|
 | **What it does** | Creates a portosystemic shunt between portal and hepatic vein | Balloon occlusion of the GRS + retrograde sclerosant injection | GRS occluded with a vascular plug; Gelfoam injected retrograde | GRS occluded with coils; Gelfoam injected retrograde | Transhepatic/trans-splenic embolization of the portomesenteric veins supplying the varices |
-| **Technical limitations** | Difficult with [[portal-vein-thrombosis\|portal vein thrombosis (PVT)]], biliary dilation, hepatic tumors, polycystic liver | Prolonged balloon occlusion (up to 36 h) with intensive care unit (ICU) monitoring; shunt larger than available balloon diameters | Shunt larger than available plugs (**<18 mm**); challenging anatomy such as a very tortuous inferior vena cava (IVC)→renal vein→GRS course (Z-path) | Shunt larger than available coils (**<30 mm**); **no anatomical limitation** otherwise | May fail to embolize multiple collateral veins supplying the varices → early rebleeding from collaterals; more invasive than RTO (direct access through liver or spleen, or through a TIPS) |
+| **Technical limitations** | Difficult with [[portal-vein-thrombosis\|portal vein thrombosis (PVT)]], biliary dilation, hepatic tumors, polycystic liver | Prolonged balloon occlusion (up to 36 h) with intensive care unit (ICU) monitoring; shunt larger than available balloon diameters | Shunt larger than available plugs (**<18 mm**); challenging anatomy such as a very tortuous IVC→renal vein→GRS course (Z-path) | Shunt larger than available coils (**<30 mm**); **no anatomical limitation** otherwise | May fail to embolize multiple collateral veins supplying the varices → early rebleeding from collaterals; more invasive than RTO (direct access through liver or spleen, or through a TIPS) |
 | **Clinical context** | Esophageal, GOV1, gastrofundal or ectopic varices; preemptive, salvage, rescue, secondary prevention | Gastrofundal variceal hemorrhage **with a GRS allowing retrograde access** — acute hemorrhage, prevention of rebleeding, ectopic varices with a large and accessible efferent shunt | Same as BRTO | Same as BRTO | Esophageal, gastric, or ectopic variceal hemorrhage |
 
 *Table — endovascular therapies in variceal hemorrhage ([[aasld-2024-tips]], Table 3). Physiological effects, contraindications and complications in the source table are expanded in the sections above and below.*
@@ -105,7 +106,7 @@ quality_reviewed: 2026-11-16
 |---|---|---|
 | **Absolute** | — | Uncontrolled sepsis |
 | **Relative** | Severe sepsis · uncontrollable esophageal variceal bleeding (would require simultaneous TIPS) · difficult-to-control [[ascites]] — can **worsen** after RTO, and is the one relative contraindication that can be mitigated, by placing a TIPS after the RTO | Coagulopathy, when percutaneous access is used (increased periprocedural access-site hemorrhage) |
-| **Flow/anatomy** | Splenic vein thrombosis and/or PVT (insufficient hepatopetal flow capacity for redirection) · no efferent shunt amenable to catheterization and occlusion · GRS too small for the balloon or plug · zigzag IVC–renal vein–GRS course hinders plug deployment (PARTO) | Splenic vein thrombosis and/or PVT — the collaterals feeding the varices may not be reachable |
+| **Flow/anatomy** | Splenic vein thrombosis and/or PVT (insufficient hepatopetal flow capacity for redirection) · no efferent shunt amenable to catheterization and occlusion · GRS too large for the available balloon or plug (BRTO/PARTO) · zigzag IVC–renal vein–GRS course hinders plug deployment (PARTO) | Splenic vein thrombosis and/or PVT — the collaterals feeding the varices may not be reachable |
 | **Not a contraindication** | High MELD or Child-Turcotte-Pugh score; poor liver function or HE — these may **improve** with RTO | — |
 
 *Table — contraindications to RTO and ATO ([[aasld-2024-tips]], Table 3 and text).*
@@ -115,7 +116,7 @@ quality_reviewed: 2026-11-16
 | | RTO | ATO |
 |---|---|---|
 | **Agent escapes into the systemic or portal circulation** | **BRTO/mBRTO sclerosants** (sodium tetradecyl sulfate, ethanolamine oleate) → portal and/or renal vein thrombosis, and catastrophic **anaphylactic shock, stroke, disseminated intravascular coagulation**; rare — gross hematuria, cardiac arrhythmia, pulmonary embolization, renal failure. **PARTO/CARTO Gelfoam** (rare) → renal vein thrombosis, PVT, pulmonary embolism; plug or coil migration into the renal vein with nontarget embolization | Embolic material (rare) → renal vein thrombosis, PVT, pulmonary embolism; nontarget embolization |
-| **From the rise in PSPG** | New collateral pathways to coexisting esophageal varices in up to **60%**; new or worsening esophageal or ectopic varices **with bleeding in up to 33%**; worsening ascites and/or hepatic hydrothorax in up to **10%**, which may then require TIPS. Esophageal varices **progress in size in 30%–35%** after BRTO ([[aga-2021-bleeding-gastric-varices]]) | Worsened esophageal varices; new or increased ascites and/or hydrothorax |
+| **From the rise in PSPG** | New collateral pathways to coexisting esophageal varices in up to **60%**; new or worsening esophageal or ectopic varices **with bleeding in up to 33%**; worsening ascites and/or hepatic hydrothorax in up to **10%**, which may then require TIPS. Esophageal varices **progress in size in up to 30%–35%** after BRTO ([[aga-2021-bleeding-gastric-varices]]) | Worsened esophageal varices; new or increased ascites and/or hydrothorax |
 | **Other** | — | **Fever and abdominal pain**, usually transient — the main reported complications. Less frequent: bleeding from access sites, hemoperitoneum, PVT, transient bacteremia, renal vein thrombosis |
 
 *Table — complications of RTO and ATO ([[aasld-2024-tips]]); post-BRTO esophageal variceal progression from [[aga-2021-bleeding-gastric-varices]].*

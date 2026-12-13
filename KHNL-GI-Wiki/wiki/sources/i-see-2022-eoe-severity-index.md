@@ -3,9 +3,10 @@ title: "A Clinical Severity Index for Eosinophilic Esophagitis: Development, Con
 category: source
 tags: [eosinophilic-esophagitis, severity-index, i-see, esophagus, endoscopy, histology, consensus]
 created: 2026-10-19
-updated: 2026-10-19
+updated: 2026-12-13
 sources: []
 raw: "GI Guidelines/Other/I-SEE 2022 EoE Clinical Severity Index Consensus (Dellon).pdf"
+verified: 2026-12-13
 ---
 
 ## Bibliographic Info
@@ -47,8 +48,8 @@ Footnotes that change the scoring:
 
 - **Immunomodulatory** medications include biologics, azathioprine/6-mercaptopurine, or other immune-targeted treatments.
 - **The peak eosinophil count must be specifically quantitated** both for diagnosis and to allow monitoring; the table itself uses thresholds and ranges only.
-- "Snug fit" means an endoscope of **10–14 mm** in the esophagus. Esophageal diameter can be measured by balloon-sizing, dilation effect, or barium esophagram.
-- **After esophageal dilation in any patient, symptoms of dysphagia and food impaction cannot be reliably assessed** — a key reason dilation history, not symptom report, carries the fibrostenotic weight.
+- "Snug fit" is seen with a **10–14 mm esophagus** (a standard upper endoscope is 8–10 mm). Esophageal diameter can be measured by balloon-sizing, dilation effect, or barium esophagram.
+- **After esophageal dilation in any patient, symptoms of dysphagia and food impaction cannot be reliably assessed** as a determinant of disease activity.
 - Endoscopic features are best assessed clinically with **EREFS**; the **worst overall finding for the esophagus** should be scored, and if a stricture is identified the diameter should be estimated.
 - If lamina propria is absent or unevaluable, **DEC/SEA can be used to predict LPF** — but points for DEC or SEA predict the *presence*, not the severity, of fibrosis.
 
@@ -77,7 +78,7 @@ Footnotes that change the scoring:
 - **Figure 3 — fibrotic endoscopic findings**, three panels: (A) mild rings where the endoscope passes easily; (B) prominent rings with some narrowing where dilation is required and the endoscope passes with a "snug fit"; (C) severe rings with a focal stricture that precludes passage of a standard upper endoscope — i.e. the three fibrostenotic-endoscopy scoring boxes, illustrated.
 
 ## Relevance to Wiki
-- [[eosinophilic-esophagitis]] — closes the page's stated gap: it carried the I-SEE *name* and the ACG 2025 "could consider" stance but not the components or point values. Now supplies the scoring table, the four bands, the worked examples, and the scoring footnotes (snug fit = 10–14 mm; post-dilation symptoms uninterpretable; any dilation in a child = severe).
+- [[eosinophilic-esophagitis]] — closes the page's stated gap: it carried the I-SEE *name* and the ACG 2025 "could consider" stance but not the components or point values. Now supplies the scoring table, the four bands, the worked examples, and the scoring footnotes (snug fit = a 10–14 mm esophagus; post-dilation symptoms uninterpretable; any dilation in a child = severe).
 - [[upper-endoscopy]] — the endoscopic rows (localized vs diffuse inflammation; the three fibrostenotic passage categories) are what the endoscopist reports; EREFS remains the recommended way to assess the features.
 - [[esophageal-stricture]], [[esophageal-dilation]], [[ingested-foreign-body]] — the dilation-based severity thresholds, and the rule that dysphagia and impaction cannot be reliably assessed after a dilation.
 
