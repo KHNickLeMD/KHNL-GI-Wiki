@@ -6,6 +6,37 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-13] update | Card pass ($6 cap, manual)
+
+**Dedup:** `anki-dupes.mjs` → 0 unjudged candidate pairs; nothing to merge.
+
+**Card queue (verified pages, stale or uncarded):** no unfinished files.
+- `choledocholithiasis` — 13 notes still match the 12-13 verified page (BSG strata removal touched no card); +1 note c5d016 (ASGE 2019 Rec 6: low risk → cholecystectomy without IOC); page_updated → 2026-12-13
+- `portal-hypertensive-gastropathy` — all 9 match; GS 50/51 already owned by portal-hypertension [b10053]; page_updated bumped
+- `gastric-antral-vascular-ectasia` — TIPS-row change already on 7a4102; page_updated bumped
+- `methotrexate` — c70006 Back Extra corrected (Statement 15 names no interval; 1–3 mo is from text/Table 9); page_updated bumped
+- `intrahepatic-cholestasis-of-pregnancy` — all 9 match; UDCA dosing owned by ursodeoxycholic-acid [d2c001]; page_updated bumped
+- `intraductal-ultrasound`, `entamoeba-histolytica-infection` — rewording/link-only changes; all notes match; page_updated bumped
+- Skipped (standing): `peginterferon-alfa-2a`, `li-rads-treatment-response` (not cardable)
+
+**Card quality review (cards_reviewed → 2026-12-13):**
+- `choledocholithiasis` 14 → 14 (+ ASGE risk-strata table on c5d001)
+- `portal-hypertensive-gastropathy` 9 → 9 (+ Baveno III table on 7a4202)
+- `methotrexate` 7 → 7 (+ dosing table on c70001)
+- `intrahepatic-cholestasis-of-pregnancy` 9 → 9; `intraductal-ultrasound` 3 → 3; `small-intestinal-bacterial-overgrowth` 12 → 12; `chicago-classification-v4` 14 → 14; `upper-endoscopy` 13 → 13 — no change needed
+- `terlipressin` 14 → 14 (+ stop-rules table on 7a4006)
+- `alcohol-associated-liver-disease` 13 → 13 (+ ACG 2024 AUD pharmacotherapy table on a1d00b)
+- `chronic-constipation` 13 → 13 — cc0040 Back Extra "CBC in everyone" → "CBC to exclude anemia" (page wording); retired cc0022 re-pointed to final keeper [fdeaca]
+- `endoscope-reprocessing` 12 → 11 — e9000c merged into upper-endoscopy [ed0012] (manufacturer simethicone stance absorbed into its Back Extra)
+- `microscopic-colitis` 12 → 11 — c01ca6 merged into c01ca7 (maintenance: who / dose / consider stopping)
+- `cdiff-antibiotics` 12 → 12 — cab001 cloze cut to the page's rule ("do not escalate the dose"); the AGA day-3–5 response check moved to Back Extra
+- `seronegative-villous-atrophy` 11 → 11 — 5e1009 and 5e1007 restored "can be considered" / "can be ~12 months" force
+- Skipped: `gastroenteropancreatic-neuroendocrine-tumors` (standing NCCN skip), `nitazoxanide` (0 notes)
+
+**Build:** clean for every touched file; remaining problems are the known cards-stale backlog plus celiac-disease [ce1007] bullet length (stale, unverified-for-cards file, left for its pass).
+
+---
+
 ## [2026-12-13] lint | Quality review sweep ($10 cap, manual)
 
 **Skipped:** review-queue top 10 again all cite an NCCN source page (EULA, waiting on Nick) or need large unverified source pages first. This run takes the verify-only tier: reviewed pages, all source pages verified, no NCCN, shortest first.
