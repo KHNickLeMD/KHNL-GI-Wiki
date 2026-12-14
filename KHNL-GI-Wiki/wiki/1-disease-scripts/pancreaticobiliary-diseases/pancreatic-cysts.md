@@ -3,10 +3,10 @@ title: "Pancreatic Cysts"
 category: disease-script
 tags: [pancreatic-cysts, ipmn, mcn, serous-cystadenoma, pseudocyst, spn, pancreas, eus-fna, mrcp, surveillance, pancreatic-cancer]
 created: 2026-05-19
-updated: 2026-11-30
+updated: 2026-12-14
 quality_reviewed: 2026-11-30
-verified: 2026-11-30
-sources: [acg-2018-pancreatic-cysts, colan-hernandez-2020-eus-fna-panc-cyst-antibiotics, asge-2015-antibiotic-prophylaxis, aga-2015-asymptomatic-neoplastic-pancreatic-cysts, iap-2024-kyoto-ipmn, aga-2026-older-adult-cyst-hcc-surveillance]
+verified: 2026-12-14
+sources: [acg-2018-pancreatic-cysts, colan-hernandez-2020-eus-fna-panc-cyst-antibiotics, asge-2015-antibiotic-prophylaxis, aga-2015-asymptomatic-neoplastic-pancreatic-cysts, iap-2024-kyoto-ipmn, aga-2026-older-adult-cyst-hcc-surveillance, acg-2025-eus-quality]
 ---
 
 Heterogeneous lesions, mostly found incidentally on cross-sectional imaging: non-neoplastic (pseudocysts), mucinous neoplasms with malignant potential (intraductal papillary mucinous neoplasms [IPMNs], mucinous cystic neoplasms [MCNs]), and non-mucinous neoplasms (serous cystadenomas [SCAs], solid pseudopapillary neoplasms [SPNs], cystic neuroendocrine tumors). Management = cyst typing + risk stratification ([[acg-2018-pancreatic-cysts]]).
@@ -198,7 +198,7 @@ Three ACG lists for IPMN/MCN overlap but are not the same ([[acg-2018-pancreatic
 > CEA cannot identify HGD or cancer (sensitivity 65%, specificity 66% in 504 patients), and KRAS/GNAS testing has not helped determine cancer risk — send cytology for that ([[acg-2018-pancreatic-cysts]]).
 
 - Other fluid markers (CA 72-4, CA 125, CA 19-9, CA 15-3): less accurate than CEA, not routine. EchoBrush cytology brush: not recommended (variable results, high adverse-event rate in some studies).
-- **Antibiotic prophylaxis:** American Society for Gastrointestinal Endoscopy (ASGE) 2015 *suggests* antibiotics before EUS-FNA of pancreatic or peripancreatic cysts (ASGE Rec 7; Low quality), often continued 3–5 days — this guideline governs the page. A later randomized controlled trial (RCT) ([[colan-hernandez-2020-eus-fna-panc-cyst-antibiotics|Colán-Hernández 2020]], n=226) found placebo non-inferior to ciprofloxacin (infection 0.44%, the one case on placebo). Detail: [[antibiotic-prophylaxis-endoscopy]].
+- **Antibiotic prophylaxis:** American Society for Gastrointestinal Endoscopy (ASGE) 2015 *suggests* antibiotics before EUS-FNA of pancreatic or peripancreatic cysts (ASGE Rec 7; Low quality), often continued 3–5 days. A later randomized controlled trial (RCT) ([[colan-hernandez-2020-eus-fna-panc-cyst-antibiotics|Colán-Hernández 2020]], n=226) found placebo non-inferior to ciprofloxacin (infection 0.44%, the one case on placebo), and the newer [[acg-2025-eus-quality|ACG/ASGE 2025 EUS quality indicators]] rate prophylaxis **not routinely indicated** for pancreatic cystic lesions (Table 4) — consider it in immunosuppressed patients, numerous comorbidities, incompletely aspirated cysts, or ascites. Detail: [[antibiotic-prophylaxis-endoscopy]].
 
 ### Cyst Ablation
 
@@ -333,3 +333,4 @@ Three ACG lists for IPMN/MCN overlap but are not the same ([[acg-2018-pancreatic
 4. [[aga-2015-asymptomatic-neoplastic-pancreatic-cysts|AGA Institute Guideline on the Diagnosis and Management of Asymptomatic Neoplastic Pancreatic Cysts (2015)]]
 5. [[iap-2024-kyoto-ipmn|International Evidence-Based Kyoto Guidelines for the Management of Intraductal Papillary Mucinous Neoplasm of the Pancreas (2024)]]
 6. [[aga-2026-older-adult-cyst-hcc-surveillance|AGA Clinical Practice Update on Surveillance of Pancreatic Cystic Lesions and Hepatocellular Carcinoma in Older Adults: Expert Review (2026)]]
+7. [[acg-2025-eus-quality|ACG/ASGE 2025: Quality Indicators for EUS]]

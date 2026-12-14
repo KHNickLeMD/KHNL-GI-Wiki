@@ -3,9 +3,10 @@ title: "Hemostasis in Cirrhosis"
 category: concept
 tags: [cirrhosis, coagulopathy, hemostasis, inr, platelets, ffp, teg, rotem, pvt, anticoagulation]
 created: 2026-05-21
-updated: 2026-11-17
+updated: 2026-12-14
 sources: [acg-2020-hepatic-mesenteric-circulation, aga-2021-cirrhosis-coagulation, puente-2025-cirroxaban-rivaroxaban-cirrhosis, aasld-easl-2026-aclf-global-consensus]
 quality_reviewed: 2026-11-17
+verified: 2026-12-14
 ---
 
 ## Contents
@@ -26,7 +27,7 @@ quality_reviewed: 2026-11-17
 
 ## Overview
 
-[[cirrhosis|Cirrhosis]] lowers pro- and anti-hemostatic drivers together, so hemostasis is **rebalanced** rather than simply deficient — largely intact but precarious, and tipped either way by sepsis, hypothermia or kidney dysfunction, particularly once decompensated ([[acg-2020-hepatic-mesenteric-circulation]], Key concept 1). Changes in the anticoagulant system can leave a relative hypercoagulability that conventional tests do not detect (Key concept 3). Patients bleed **and** clot.
+[[cirrhosis|Cirrhosis]] lowers pro- and anti-hemostatic drivers together, so hemostasis is **rebalanced** rather than simply deficient — in compensated cirrhosis largely intact but precarious, and tipped either way by sepsis, hypothermia or kidney dysfunction, particularly once decompensated ([[acg-2020-hepatic-mesenteric-circulation]], Key concept 1). Changes in the anticoagulant system can leave a relative hypercoagulability that conventional tests do not detect (Key concept 3). Patients bleed **and** clot.
 
 > [!pitfall] Prothrombin time and platelet count do not grade bleeding risk
 > Prothrombin time/international normalized ratio (PT/INR) was developed to monitor vitamin K antagonists and correlates poorly with thrombin generation and bleeding in cirrhosis ([[acg-2020-hepatic-mesenteric-circulation]], Key concept 4). The AGA review found **no** PT/INR or platelet threshold that predicts procedure-related bleeding ([[aga-2021-cirrhosis-coagulation]]).
@@ -60,7 +61,7 @@ quality_reviewed: 2026-11-17
 
 ## Recommendations
 
-Scope: every [[aga-2021-cirrhosis-coagulation|AGA 2021]] recommendation below applies to **stable** cirrhosis undergoing common gastrointestinal (GI) procedures. Its technical review examined six, which each recommendation names as examples — [[paracentesis]], thoracentesis, variceal banding ([[variceal-upper-gi-bleeding|endoscopic variceal ligation]]), colonic [[polypectomy]], [[ercp|endoscopic retrograde cholangiopancreatography (ERCP)]] and [[liver-biopsy|liver biopsy]].
+Scope: [[aga-2021-cirrhosis-coagulation|AGA 2021]] Recs 1A–2B apply to **stable** cirrhosis undergoing common gastrointestinal (GI) procedures; Rec 3 covers hospitalized patients, Recs 4–6 portal vein thrombosis and atrial fibrillation. Recs 1B and 2A name six procedures as examples — [[paracentesis]], thoracentesis, variceal banding ([[variceal-upper-gi-bleeding|endoscopic variceal ligation]]), colonic [[polypectomy]], [[ercp|endoscopic retrograde cholangiopancreatography (ERCP)]] and [[liver-biopsy|liver biopsy]].
 
 ### Bleeding and Periprocedural Management
 
@@ -76,7 +77,7 @@ Scope: every [[aga-2021-cirrhosis-coagulation|AGA 2021]] recommendation below ap
 | TEG/ROTEM to avoid unnecessary blood-product use before invasive procedures with a prolonged INR | **May be useful**; parameters for blood-product use are not established | Ungraded key concept | ACG 2020 (Key concept 5) |
 
 > [!pitfall] Correcting the INR with plasma can cause the bleed you are preventing
-> A conventional 10 mL/kg dose does not improve thrombin generation, and the 1–2 L that would move the INR raises portal pressure enough to trigger variceal hemorrhage ([[acg-2020-hepatic-mesenteric-circulation]], Rec 1). Reserve plasma for active bleeding with a documented factor deficiency.
+> A conventional 10 mL/kg dose does not improve thrombin generation, and the 1–2 L that would move the INR raises portal pressure enough to trigger variceal hemorrhage ([[acg-2020-hepatic-mesenteric-circulation]], Rec 1).
 
 ### Thrombosis and Anticoagulation
 
@@ -99,7 +100,7 @@ Scope: every [[aga-2021-cirrhosis-coagulation|AGA 2021]] recommendation below ap
 - **No validated transfusion trigger exists.** [[aga-2021-cirrhosis-coagulation]] states the threshold defining severe thrombocytopenia or coagulopathy "could not be clearly defined from the literature and remains a matter of clinical judgment." Reference points, none of them a validated clinical trigger:
   - The AGA 2021 viscoelastic-testing trials typically defined coagulopathy as **INR >1.8 and/or platelets <50,000** (AGA prints the unit as /mL).
   - *In vitro* thrombin generation is adequate at platelets **≥50,000/µL**, and ranges of **50–60,000/µL** are often recommended for high-risk procedures (ACG 2020); AGA 2021 cites *in vitro* data for **>55,000** (printed /mL).
-  - **Fibrinogen >120–150 mg/dL** has been recommended before high-risk procedures, extrapolated from trauma data (ACG 2020).
+  - **Fibrinogen >120–150** (ACG 2020 prints no unit) has been recommended before high-risk procedures, extrapolated from trauma data (ACG 2020).
   - A single adult platelet dose does not improve thrombin generation — in one variceal-banding study it raised the median platelet count from **39,000 to 52,000/µL** with no effect on thrombin generation and only mild ROTEM improvement, and no procedure-related bleeding occurred in any patient (ACG 2020).
 - **Procedure risk strata:** the AGA technical review split procedures into low vs high bleeding risk at a **1.5%** threshold, from literature review and expert interpretation of indirect evidence.
 - **TPO-RA dosing.** Avatrombopag and lusutrombopag are the two agents approved by the US Food and Drug Administration for cirrhosis with a platelet count **<50,000/µL** before an elective medical or dental procedure. Phase 3 trial dosing: avatrombopag **40–60 mg/day for 5 days**; lusutrombopag **3 mg once daily** (ACG 2020).
@@ -107,7 +108,7 @@ Scope: every [[aga-2021-cirrhosis-coagulation|AGA 2021]] recommendation below ap
 - **What does track with bleeding:** progressive decompensation by CTP class (after variceal banding, polypectomy — especially larger polyps — and endoscopic sphincterotomy), [[acute-on-chronic-liver-failure|acute-on-chronic liver failure (ACLF)]] and [[aki-in-cirrhosis|acute kidney injury]]. Lower platelet counts trended with higher bleeding risk without a defined cutoff (AGA 2021).
 - **Other modifiable risk:** control infection, which is associated with release of endogenous heparinoids, and optimize renal function, which affects platelet function and volume (ACG 2020).
 - **VTE risk assessment:** VTE incidence in cirrhosis is typically **0.5–1.9%**. AGA 2021 points to the Padua Prediction Score and the IMPROVE VTE risk-assessment model and advises weighing VTE against bleeding risk; the IMPROVE bleeding model counts liver disease (defined as **INR >1.5**) as a risk factor carrying a relative risk of **2.18**. The guideline prints no components or point values for Padua, IMPROVE or CHA₂DS₂-VASc — score those from the instruments themselves.
-  - **Do not use VET to assess VTE risk or guide thromboprophylaxis in ACLF** — standard clinical risk-assessment tools still decide ([[aasld-easl-2026-aclf-global-consensus]], Statement 51).
+  - **Do not use VET to assess VTE risk or guide thromboprophylaxis in ACLF** — standard clinical risk-assessment tools still decide ([[aasld-easl-2026-aclf-global-consensus]], text after Statement 51; the statement itself says VET may better reflect dynamic hemostasis but needs further validation).
 
 > [!pitfall] A TPO-RA buys platelets and sells thrombosis
 > Thrombotic events ran at approximately **1% at 30 days** for avatrombopag and lusutrombopag ([[aga-2021-cirrhosis-coagulation]]) — that harm, against an uncertain reduction in procedural bleeding, is why routine use is advised against. The thrombosis is particularly PVT ([[acg-2020-hepatic-mesenteric-circulation]]).
@@ -130,7 +131,7 @@ Scope: every [[aga-2021-cirrhosis-coagulation|AGA 2021]] recommendation below ap
 
 - **The excess is minor bleeding, not major bleeding** — the distinction that makes anticoagulation tolerable here.
 - **Liver function grades the risk.** At CTP 7 the arms did not separate (9 events in 6 rivaroxaban patients vs 7 events in 6 placebo patients); at **CTP ≥8**, 14 events in 9 rivaroxaban patients vs 1 event in 1 placebo patient.
-- **Bleeding tracks drug exposure, benefit does not.** Anti-Xa-estimated rivaroxaban levels were **119 ng/mL (range 62–307)** in patients with a bleeding event vs **41 ng/mL (21–85)** in those without (area under the curve 0.823; optimal cut-off **118 ng/mL**), while levels did not differ between patients who did and did not reach the efficacy endpoint. Levels correlate only weakly with CTP score (r = 0.342) — a fixed dose gives higher exposure as liver function worsens.
+- **Bleeding tracks drug exposure, benefit does not.** Anti-Xa-estimated rivaroxaban levels were **119 ng/mL (range 62–307)** in patients with a bleeding event vs **41 ng/mL (21–85)** in those without (area under the curve 0.823; optimal cut-off **118 ng/mL**), while levels did not differ between patients who did and did not reach the efficacy endpoint. Levels correlate only weakly with CTP score (r = 0.342).
 
 ---
 

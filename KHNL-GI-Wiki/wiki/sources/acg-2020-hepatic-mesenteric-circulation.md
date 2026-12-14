@@ -37,7 +37,7 @@ raw: "GI Guidelines/ACG/ACG 2020 Disorders of the Hepatic and Mesenteric Circula
 - INR was developed to monitor vitamin K antagonists (VKAs); poor correlate of thrombin generation in cirrhosis. Viscoelastic tests (thromboelastography [TEG], rotational thromboelastometry [ROTEM]) give a fuller picture but lack validated cutoffs.
 - FFP at 10 mL/kg lowers prothrombin time (PT) without improving thrombin generation; high-volume infusion raises portal pressure (estimated 15–20 mm Hg); paracentesis without FFP shown safe with INR as high as 8.7.
 - In vitro thrombin generation adequate at platelets 50–60,000/µL. Thrombopoietin (TPO)-receptor agonists (avatrombopag, lusutrombopag) approved before elective procedures with platelets <50,000/µL; possible ↑ thromboembolism, especially PVT.
-- Fibrinogen >120–150 mg/dL has been recommended before high-risk procedures (extrapolated from trauma data).
+- Fibrinogen >120–150 (no unit printed) has been recommended before high-risk procedures (extrapolated from trauma data).
 - Hyperfibrinolysis features in up to 30% of hospitalized patients with cirrhosis; clinically evident far less often.
 - Direct oral anticoagulants (DOACs): successful use reported in cirrhosis but generally avoided in Child-Pugh B and C.
 

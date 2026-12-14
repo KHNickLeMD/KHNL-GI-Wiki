@@ -3,9 +3,10 @@ title: "Calcineurin Inhibitors"
 category: med
 tags: [calcineurin-inhibitor, tacrolimus, cyclosporine, immunosuppression, transplant, liver-transplant, nephrotoxicity, basiliximab, induction, cni-minimization]
 created: 2026-05-19
-updated: 2026-11-16
+updated: 2026-12-14
 sources: [aasld-2012-liver-transplant-long-term, aasld-ast-2025-liver-transplant-graft-complications, acg-2025-uc, global-consensus-2025-pregnancy-ibd]
 quality_reviewed: 2026-11-16
+verified: 2026-12-14
 ---
 
 ## Contents
@@ -32,7 +33,7 @@ quality_reviewed: 2026-11-16
 
 Calcineurin inhibitors (CNIs) — [[tacrolimus]] (TAC) and cyclosporine (CSA) — are the backbone of maintenance immunosuppression after [[liver-transplantation|liver transplantation (LT)]], and the rescue drugs in [[ulcerative-colitis|ulcerative colitis (UC)]] that fails intravenous (IV) corticosteroids.
 
-- **Nephrotoxicity is a class effect and the main indication for discontinuing a CNI**; it is the primary driver of chronic kidney disease (CKD) after LT ([[aasld-ast-2025-liver-transplant-graft-complications]]).
+- **Nephrotoxicity is a class effect and the main indication for discontinuing a CNI**; chronic kidney disease (CKD) after LT is multifactorial, with chronic CNI exposure one contributor ([[aasld-2012-liver-transplant-long-term]]; [[aasld-ast-2025-liver-transplant-graft-complications]]).
 - Neither guideline names a preferred CNI. Choice of agent depends on the indication for LT, comorbidities, drug side effects, likelihood of pregnancy, and the rejection, cancer and infection history — **no one regimen can be recommended for every patient** ([[aasld-2012-liver-transplant-long-term]], Rec 6, grade 2, level A).
 - Dosing, trough targets, monitoring intervals and the transplant-pregnancy regimen for TAC live on **[[tacrolimus]]**; the full post-transplant context on **[[liver-transplantation]]**.
 
@@ -57,7 +58,7 @@ Calcineurin inhibitors (CNIs) — [[tacrolimus]] (TAC) and cyclosporine (CSA) �
 
 | Side effect | Attribution as stated in the sources |
 |---|---|
-| Nephrotoxicity | **Class effect** — primary driver of post-LT CKD and the main reason a CNI is stopped (2025 Table 4) |
+| Nephrotoxicity | **Class effect** (2025 Table 4) — the main reason a CNI is stopped (2025 text) |
 | Electrolyte disorders, neurotoxicity, anemia | **Class effects** (2025 Table 4) |
 | Diabetes | **More with TAC** — 2025 Table 4 and text ("TAC increases the risk of de novo" diabetes mellitus [DM]); insulin-resistant DM scored **++** TAC vs **+** cyclosporine (American Association for the Study of Liver Diseases [AASLD] 2012 Table 7) |
 | Systemic hypertension | 2025 text: **CSA** increases the risk of hypertension, hyperlipidemia and metabolic syndrome after LT; 2012 Table 7 scores both agents **++** |
@@ -110,15 +111,15 @@ Voriconazole is marked **contraindicated** with mTOR inhibitors only, not with C
 Not a guideline recommendation — [[acg-2025-uc]] reviews the evidence without issuing a recommendation for it, so cyclosporine remains the named rescue CNI (Rec 51):
 
 - Double-blind placebo-controlled trial, **62 patients**: week-2 clinical response **50% vs 13%** placebo (*P* = 0.003); mucosal healing **44% vs 13%**; **side effects few**.
-- **Target serum trough 10–15 ng/mL** — note this is *higher* than the post-transplant targets on [[tacrolimus]].
+- **Optimal target serum trough "seems to be" 10–15 ng/mL** — note this is *higher* than the post-transplant targets on [[tacrolimus]].
 - Efficacy appears **similar in children**.
-- **Limited long-term outcome and colectomy-rate data** — the reason it is not recommended.
+- **Limited long-term outcome and colectomy-rate data.**
 
 ## In Pregnancy
 
 *Reproductive care in [[inflammatory-bowel-disease|inflammatory bowel disease (IBD)]] — preconception optimization, trimester plan, delivery, the full drug grid: [[ibd-in-pregnancy]].*
 
-- **Cyclosporine and tacrolimus may be initiated or continued in pregnancy with careful monitoring — but only if there are no viable alternate treatment options** ([[global-consensus-2025-pregnancy-ibd]], Consensus Statement 15, ungraded). In IBD that makes the CNI a last-resort salvage agent in the pregnant patient, not an equal alternative: overall safety data favor anti-tumor necrosis factor (anti-TNF) agents, given their effectiveness and safety.
+- **Cyclosporine and tacrolimus may be initiated or continued in pregnancy with careful monitoring — but only if there are no viable alternate treatment options** ([[global-consensus-2025-pregnancy-ibd]], Consensus Statement 15, ungraded). In IBD that makes the CNI a last-resort salvage agent in the pregnant patient, not an equal alternative: overall safety data may favor anti-tumor necrosis factor (anti-TNF) agents, given their effectiveness and safety.
 - Pregnancy data are drawn mainly from transplant rather than IBD populations: **no increase in congenital malformations**, but spontaneous abortion, prematurity, pre-eclampsia and low birth weight have been reported, and disease activity could not be separated from drug effect. Tacrolimus data in pregnant IBD patients amount to a single case report.
 - Otherwise, active disease in pregnancy is started or optimized on **the same therapies as in a nonpregnant patient**, except that [[thiopurines]], [[methotrexate]], [[jak-inhibitors|Janus kinase inhibitors]] and sphingosine-1-phosphate receptor modulators are not *started* in pregnancy (Consensus Statement 12).
 - The consensus's preconception-through-lactation drug grid does not include the calcineurin inhibitors, and it gives **no lactation guidance** for them.
@@ -164,7 +165,7 @@ Not calcineurin inhibitors, but the agents CNI minimization converts to or adds 
 
 - **What changed:** 2012 gave a single whole-blood sirolimus target of **5 ng/mL**; 2025 Table 4 gives **4–10 ng/mL**.
 - **mTOR class adverse effects:** gastrointestinal (GI) intolerance, leukopenia, hyperlipidemia, proteinuria, peripheral edema, impaired wound healing, aphthous stomatitis, interstitial pneumonitis, and hepatic artery thrombosis (sirolimus carries a black box warning for it; a meta-analysis showed no increased risk with everolimus).
-- **Antimetabolite adverse effects:** cytopenias, GI, infections, and malignancy (azathioprine adds hepatic and hypersensitivity reactions; mycophenolate is **teratogenic**).
+- **Antimetabolite adverse effects:** cytopenias, GI effects, infections (2025 Table 4); azathioprine adds hepatic, hypersensitivity and malignancy; mycophenolate is **teratogenic**.
 - **Antimetabolite interactions:** mycophenolate's are on [[mycophenolate-mofetil]]. For azathioprine, [[mesalamine-5-asa|aminosalicylates]] increase levels; cytopenias may increase with angiotensin-converting enzyme inhibitors and ribavirin; azathioprine may inhibit the anticoagulant effect of warfarin.
 
 ### Steroid Minimization vs. CNI Minimization
@@ -173,7 +174,6 @@ Per [[aasld-ast-2025-liver-transplant-graft-complications]] Rec 28:
 
 - Steroid-free IS **cannot be routinely recommended**: higher BPAR (relative risk [RR] 1.33), steroid-resistant rejection (RR 2.14), and decreased GFR — despite similar graft and patient survival (Strong, Level 2).
 - Corticosteroid avoidance or withdrawal reduces hypertension (RR 0.76) and DM (RR 0.81), but these benefits are offset by the higher rejection rates and increased serum creatinine (mean difference 0.11 mg/dL).
-- Long-term steroid use should still be minimized where possible — but abrupt steroid elimination increases rejection risk.
 
 ### Complete IS Withdrawal
 
