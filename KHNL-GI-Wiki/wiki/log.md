@@ -6,6 +6,36 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-14] update | Card pass — dedup, re-carding, card quality review ($6 cap, manual)
+
+**Dedup:** `anki-dupes.mjs` — 0 unjudged candidate pairs; nothing to merge.
+
+**New / re-carded pages (verified only):** only 4 eligible; [[peginterferon-alfa-2a]] and [[li-rads-treatment-response]] are standing non-cardable skips.
+
+- [[prucalopride]] (page 12-13, verified 12-14): 8 → 8 notes. b10004 rewritten (page no longer ranks headache as the single most common adverse effect; now tests first-week onset/few-day resolution). Copies of the 12-14 verification fixes: b10001 Back Extra "no age-based reduction" → "no age-specific dose given"; b10002 re-credited to [[aga-acg-2023-constipation]]. No other copy in deck or wiki. `page_updated: 2026-12-13`.
+- [[intestinal-ultrasound]] (page 11-30, verified 12-14): 11 → 11, all correlate; the newer ECCO/ASGE content is owned elsewhere or a weak stance. `page_updated: 2026-11-30`.
+
+**Card quality review (`review-queue.py --cards`):** GEP-NET, colorectal-cancer, GIST and li-rads card files skipped (NCCN-sourced notes; EULA hold awaiting Nick).
+
+- [[vedolizumab]] 8 → 8, no change
+- [[gastric-premalignant-conditions]] 9 → 9, no change (9d1006 "biopsy-only" confirmed on [[gastric-polyps]], AGA 2026 BPA 13)
+- [[gastric-cancer-screening]] 10 → 10, no change
+- [[ostomy-management]] 10 → 9: e7d002 (early vs chronic cut-off) merged into e7d001 (definition); "H2 blockers" → "H2 agents" to match the page
+- [[nutrition-in-ibd]] 10 → 10: d1b002 Back Extra table recopied from today's corrected Figure 1 table (preop EEN **or PN**; PN row; SBS row); d1b005 answer tightened, PN alternative in Back Extra; d1b007 table first row relabelled ASPEN–ESPEN; d1b00a now albumin **and prealbumin**. `page_updated` left at 11-14 (page unverified, stays stale)
+- [[palliative-care-in-cirrhosis]] 10 → 10, no change
+- [[functional-heartburn]] 13 → 13, no change
+- [[treat-to-target-ibd]] 9 → 9: d7a001 c3 ("clinical response/remission not enough on its own") was not on the page → recut to the long-term targets
+- [[gerd]] 11 → 11, no change
+- [[colonoscopy-quality-indicators]] 16 → 16, no change
+- [[biliary-stricture]] 18 → 18, no change
+- [[anti-tnf-agents]] 19 → 19, no change
+- [[serrated-polyposis-syndrome]] 8 → 8, no change
+- [[functional-dysphagia]] 7 → 7, no change
+
+**Totals:** 0 new notes; 16 files correlated; 1 merge; 6 notes corrected; no visuals added (none earned). Build: only the standing cards-stale backlog. Not committed.
+
+---
+
 ## [2026-12-14] lint | Quality review — release sweep ($10 cap, manual)
 
 **Queue:** `review-queue.py --pages 10` top 8 are NCCN-sourced (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, gastric-adenocarcinoma; EULA hold, skipped). On $10, the cheapest finishable stamps were taken: verify-only pages blocked by one skeleton source page each.
