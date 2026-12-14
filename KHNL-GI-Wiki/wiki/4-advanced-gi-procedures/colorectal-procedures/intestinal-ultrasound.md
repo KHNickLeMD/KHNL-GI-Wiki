@@ -6,6 +6,7 @@ created: 2026-07-19
 updated: 2026-11-30
 sources: [aga-2024-intestinal-ultrasound, asge-2025-ibd-endoscopy-consensus, ecco-esgar-2025-ibd-diagnostics-monitoring-part-1, aga-2023-biomarkers-cd]
 quality_reviewed: 2026-11-12
+verified: 2026-12-14
 ---
 
 ## Contents
@@ -70,7 +71,7 @@ By trained operators, IUS is comparable to **magnetic resonance enterography (MR
 | Setting | IUS target | When measured | What it predicts |
 |---|---|---|---|
 | CD on [[il-23-and-il-12-23-inhibitors\|ustekinumab]], treat-to-target trial | **Sonographic response** = BWT reduction **≥25%**; **transmural healing** = normalization of **all** IUS parameters | wk 48 | Reached by 46.3% and 24.1% respectively |
-| CD on a biologic | **No** sonographic response | wk 4 | Poor wk-48 endoscopic response — negative predictive value (NPV) 73% |
+| CD on ustekinumab, same trial | **No** sonographic response | wk 4 | Poor wk-48 endoscopic response — negative predictive value (NPV) 73% |
 | CD starting [[anti-tnf-agents\|anti–tumor necrosis factor]] therapy | BWT reduction **≥18%** | 4–8 wk after starting | 10× likelier wk-12–32 endoscopic response |
 | CD after resection | Neo-TI or adjacent colon **BWT ≥3 mm** *and* **fecal calprotectin (FC) ≥50 µg/g** | postoperatively | Postoperative recurrence — positive predictive value (PPV) 74%, NPV 71% |
 | UC on tofacitinib | **Absolute BWT <2.8 mm** | wk 8 | Endoscopic remission — sens 73%, spec 100%, area under the receiver operating characteristic curve (AUC) 0.87 |
@@ -105,7 +106,7 @@ From the [[ecco-esgar-2025-ibd-diagnostics-monitoring-part-1|European Crohn's an
 
 ## Special Populations
 
-- **Pregnancy** — preferred monitoring (no radiation/sedation); sensitivity 84%, specificity 98% vs clinical activity/FC; TI + colon visualized in up to 92% in 3rd trimester.
+- **Pregnancy** — effective option for flares and treatment response (avoids CTE radiation and ileocolonoscopy sedation); sensitivity 84%, specificity 98% vs clinical activity/FC; TI + colon visualized in up to 92% in 3rd trimester.
 - **Serious comorbidities** — renal failure / high sedation risk (avoids IV contrast, sedation).
 - **[[obesity|Obesity]]** — image quality may drop but findings not significantly different by weight.
 

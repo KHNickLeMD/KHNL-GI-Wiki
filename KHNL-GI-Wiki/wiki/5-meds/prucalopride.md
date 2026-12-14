@@ -6,6 +6,7 @@ created: 2026-05-19
 updated: 2026-12-13
 sources: [aga-acg-2023-constipation, aga-2025-gastroparesis, aga-2026-refractory-constipation, rome-v-2026-bowel-disorders, aga-2019-opioid-induced-constipation]
 quality_reviewed: 2026-11-13
+verified: 2026-12-14
 ---
 
 ## Contents
@@ -34,7 +35,7 @@ quality_reviewed: 2026-11-13
 |---|---|
 | Adults, normal renal function | **2 mg orally (PO) once daily** — starting dose 1–2 mg daily, titrated to symptom response; **maximum 2 mg daily** |
 | Severe renal impairment — creatinine clearance (CrCl) <30 mL/min | **1 mg daily** |
-| Age ≥65 y | **No reduction** — efficacy comparable to the overall study population |
+| Age ≥65 y | No age-specific dose given; efficacy comparable to the overall study population |
 
 - **Duration:** trials ran **4–24 weeks**; the drug label sets no limit. Can be used as a replacement for, or an adjunct to, over-the-counter (OTC) agents ([[aga-acg-2023-constipation]]).
 - **Why dosing stops at 2 mg:** 1, 2 and 4 mg all relieved constipation in phase 3 randomized controlled trials (RCTs), but **4 mg was not significantly more effective than 2 mg** for most endpoints and caused more GI side effects — so only the 1 mg and 2 mg doses are approved ([[rome-v-2026-bowel-disorders]]).
@@ -90,14 +91,14 @@ Intestinal perforation or obstruction; [[crohns-disease|Crohn's disease]]; [[ulc
 
 ## Adverse Effects
 
-- Headache (most common, often transient), nausea, diarrhea, abdominal pain — typically within the first week, resolving in a few days.
+- Most frequent, generally transient: headache, abdominal pain, nausea, diarrhea — typically within the first week, resolving in a few days.
 - **Diarrhea in 11%–19%** of treated patients vs **3%–5%** on placebo ([[rome-v-2026-bowel-disorders]]).
 - **5%** discontinued prucalopride because of side effects. Serious adverse events were uncommon, but the CI around the estimate was imprecise and included a possible increased risk ([[aga-acg-2023-constipation]]).
-- **No cardiovascular signal:** cardiovascular adverse events were no more common than placebo, and as a selective 5-HT4 agonist prucalopride has **no appreciable cardiac adverse effects**, unlike cisapride and perhaps [[tegaserod]] ([[aga-2025-gastroparesis]]).
+- **No cardiovascular signal:** cardiovascular adverse events were no more common than placebo ([[aga-acg-2023-constipation]]), and as a selective 5-HT4 agonist prucalopride has **no appreciable cardiac adverse effects**, unlike cisapride and perhaps [[tegaserod]] ([[aga-2025-gastroparesis]]).
 - No drug-associated risk of miscarriage, major birth defects, or adverse maternal/fetal outcomes identified ([[aga-acg-2023-constipation]]).
 
 > [!pitfall] Counsel and watch for mood change in the first weeks
-> Reports of new-onset or worsening depression and suicidal thoughts/behavior cluster in the **initial weeks** of treatment, and the label asks clinicians to be alert to unusual changes in mood, behavior, and suicidal ideation — **no causal association has been demonstrated** ([[aga-2025-gastroparesis]]).
+> Reports of new-onset or worsening depression and suicidal thoughts/behavior cluster in the **initial weeks** of treatment — **no causal association has been demonstrated** ([[aga-2025-gastroparesis]]). The label asks clinicians to be alert to unusual changes in mood, behavior, and suicidal ideation ([[aga-acg-2023-constipation]]).
 > The underlying signal: in a safety database of **4,476 subjects, 4 attempted and 2 completed suicides** — both completed suicides had stopped prucalopride **more than 1 month before** the event ([[aga-acg-2023-constipation]]).
 
 ## See Also

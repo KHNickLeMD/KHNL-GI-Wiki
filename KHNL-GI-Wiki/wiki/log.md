@@ -6,6 +6,26 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-14] lint | Quality review — release sweep ($10 cap, manual)
+
+**Queue:** `review-queue.py --pages 10` top 8 are NCCN-sourced (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, gastric-adenocarcinoma; EULA hold, skipped). On $10, the cheapest finishable stamps were taken: verify-only pages blocked by one skeleton source page each.
+
+**Source pages rebuilt + verified (both were skeletons):**
+
+- [[aga-2025-gastroparesis]] — rebuilt from the PDF: all 13 statements (Recs 1–6, 7.1, 7.2, 8–12) with strength/certainty, test-meal cutoffs, doses, refractory and G-POEM criteria, Figure 1 summary (© AGA, not embedded), internal inconsistencies (erythromycin dose Table 1 vs Figure 1; BTI retreatment interval; G-POEM symptom duration). Old skeleton errors: Rec 11 (surgical pyloromyotomy/pyloroplasty) is **no recommendation**, not "suggests against"; CBD Rec 8 has no "first-line" wording. Gate: 2 NOMATCH, both confirmed (statement count, Figure 1 summary). Fresh check: 3 findings fixed — **management:** G-POEM refractory definition is ≥6 months of symptoms in total, having failed ≥3 months of a prokinetic + ≥1 antiemetic (was "≥6 months after failing", p 854); "generally" restored on the 20%-at-4-h criterion; Figure 1 prucalopride branch has no metoclopramide-intolerance condition. `verified: 2026-12-14`. Copy fixed: [[g-poem]] prior-treatment row (same timing wording). Botulinum-toxin/gastroparesis/g-poem already had Rec 11 as no recommendation.
+- [[aga-2023-biomarkers-cd]] — rebuilt: all 13 recommendations (Recs 12–13 no recommendation), implementation intervals, postoperative risk strata, PRO2/PRO3 scenarios, FN/FP table across 7 scenarios, pooled accuracy, CALM, EHI. Old skeleton: nothing wrong, only incomplete. Gate: 0 ABSENT/OTHER/NOMATCH. Fresh check: ~170 claims incl. all 56 table cells, 0 findings. `verified: 2026-12-14`.
+
+**Pages (verify-only):**
+
+- [[prucalopride]] — gate 0 ABSENT/OTHER/NOMATCH. Check (~55 claims): 4 minor fixed — age ≥65 "no reduction" was not in source (now: no age-specific dose given); headache not singled out as most common; placebo cardiovascular comparison and label mood warning re-credited to [[aga-acg-2023-constipation]]. `verified: 2026-12-14`.
+- [[intestinal-ultrasound]] — gate 0 ABSENT/OTHER/NOMATCH. Check (~75 claims): 2 minor fixed — wk-4 non-response NPV 73% is from the ustekinumab trial, not any biologic; pregnancy IUS is an "effective option", not "preferred". `verified: 2026-12-14`.
+
+**Not reached:** every full review+verify page (budget). Cards not touched (`/cards` outside this session); prucalopride and intestinal-ultrasound card files requeue on their new `verified:`.
+
+**Totals:** 2 source pages rebuilt + verified; 2 pages verified; 1 management fix (source page + 1 copy); 0 pages created.
+
+---
+
 ## [2026-12-14] lint | Lint pass — 06:00 ($10 cap)
 
 **Ingest:** nothing qualified. 0 source pages at `ingest: partial`; `git status --untracked-files=all raw` empty (no inbox-sync arrivals). Raw audit against source-page `raw:` lines: the known 13 unreferenced (USMSTF twins ×7, NCCN ×3 — EULA skip, IANS 2024 — no text layer); the AGA/ASGE Barrett's, ACG 2025 Crohn's, AGA 2017 Crohn's and ECCO 2017 files that the first match flagged are ingested (apostrophe in filename). Lectures gated. Backlog mode stays off.
