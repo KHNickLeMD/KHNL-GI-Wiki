@@ -3,7 +3,7 @@ title: "Telemedicine in Gastroenterology"
 category: concept
 tags: [telemedicine, telehealth, practice-management, care-delivery, access, ibd, liver-transplantation]
 created: 2026-10-01
-updated: 2026-11-14
+updated: 2026-12-14
 sources: [aga-2023-telemedicine]
 quality_reviewed: 2026-11-14
 ---
@@ -30,7 +30,7 @@ quality_reviewed: 2026-11-14
 ## Definitions and Scope
 
 - **Telemedicine** (Federation of State Medical Boards) — practice of medicine using electronic communication, information technology, or other means between a physician in one location and a patient in another, with or without an intervening health care provider.
-- **Telemedicine for reimbursement** (Centers for Medicare and Medicaid Services [CMS]) — "two-way, real time interactive communication between the patient and the physician or practitioner at [a] distant site that includes, at minimum, audio and video equipment." Both audio and video are required, so an audio-only encounter does not meet this narrower definition.
+- **Telemedicine for reimbursement** (Centers for Medicare and Medicaid Services [CMS]) — "two-way, real time interactive communication between the patient and the physician or practitioner at [a] distant site that includes, at minimum, audio and video equipment."
 - **Telehealth** — parent term; electronic information and telecommunication technologies used to support long-distance clinical care, patient and professional education, public health, and health administration. Telemedicine is one form of telehealth.
 - **Scope** — outpatient gastroenterology and hepatology. The American Gastroenterological Association (AGA) update places other forms of telehealth outside its scope.
 
@@ -77,16 +77,16 @@ Six formats surround the gastroenterology (GI) provider:
 *IBD = inflammatory bowel disease*
 
 - The AGA update does not define "moderate to severe", nor the broadband speed a video visit requires.
-- **Remote and rural** — a telemedicine clinic was appropriate for 99% of patients with IBD, with >90% eligible for further telemedicine visits; across 88 patients, >44,000 miles of travel and 1100 hours were saved.
-- **Complex care coordination** — pediatric-to-adult IBD transition: a blended in-person/telemedicine program achieved successful transition after 20 weeks with 86% retention. Mental health services have been delivered readily by telemedicine in IBD.
+- **Remote and rural** — Scottish study (2016–2017): a telemedicine clinic was appropriate for 99% of patients with IBD, with >90% eligible for further telemedicine visits; across 88 patients, >44,000 miles of travel and 1100 hours were saved.
+- **Complex care coordination** — pediatric-to-adult IBD transition: small proof-of-concept study of a blended in-person/telemedicine program achieved successful transition after 20 weeks with 86% retention. Mental health services have been delivered readily by telemedicine in IBD.
 - **What in-person still buys** — examination, vital signs, multidisciplinary care, point-of-care diagnostics, vaccination. A joint gastroenterology society statement has emphasized the practicality of a comprehensive virtual physical examination, and these advantages are expected to dissipate as remote diagnostics evolve.
 
 ### In-Person to Virtual Ratio
 
-- Depends on three factors: **practice setting** (regulated vs unregulated space), **geography** (rural vs suburban vs urban), **complexity of care**.
+- Depends on three factors: **practice setting** (regulated vs unregulated space), **geography** (rural vs suburban and urban), **complexity of care**.
 - Hospital-based ambulatory clinics will likely prefer more in-person visits — facility fees are lost with telemedicine.
 - Rural locations will likely shift toward more telemedicine — logistic barriers to in-person visits.
-- No single correct ratio: best practice in one setting may differ from another, and some practices continue to offer telehealth to new patients without inferior care.
+- "Best practice" in one practice or setting may differ from another — some practices continue to offer telehealth visits to new patients successfully without inferior care.
 - The optimal ratio by disease state is an open question the AGA update calls out for further study.
 
 ## Outcomes, Virtual vs In Person
@@ -96,8 +96,8 @@ Six formats surround the gastroenterology (GI) provider:
 > Chronic condition by telemedicine → *less* likely to need subsequent hospitalization.
 > Large cohort of commercially insured United States (US) patients ([[aga-2023-telemedicine]]).
 
-- **IBD** — meta-analysis of 17 randomized controlled trials (n = 2571): higher IBD-specific quality of life and fewer clinic visits per patient vs standard of care; **no difference** in remission rates, disease activity, or self-efficacy. The quality-of-life benefit was seen in adolescents but not adults.
-- **[[liver-transplantation|Liver transplantation]]** — telemedicine shortened time from referral to hepatologist evaluation and to transplant listing. Randomized trial of 106 liver transplant recipients in a telemedicine-based home management program: lower 90-day readmission, improved physical function, and better general health vs standard of care.
+- **IBD** — meta-analysis of 17 randomized controlled trials (n = 2571): higher IBD-specific quality of life and fewer clinic visits per patient vs standard of care; **no difference** in remission rates, disease activity, or self-efficacy. Subgroup analyses: the quality-of-life benefit was considerably different in adolescents but not adults — further work needed to target the right population. A small IBD study found no change in quality-of-care metrics after a telemedicine program started.
+- **[[liver-transplantation|Liver transplantation]]** — in veterans evaluated for transplant, telemedicine shortened time from referral to hepatologist evaluation and to transplant listing. Randomized trial of 106 liver transplant recipients in a telemedicine-based home management program: lower 90-day readmission, improved physical function, and better general health vs standard of care.
 - **Acceptance** — 67% of a national US survey (n = 2080) reported ongoing willingness to use video visits; >80% of GI telemedicine patients said their concerns were addressed and they would do it again; >70% of 509 surveyed gastroenterologists expected telemedicine to remain part of their practice. Telehealth cut work absenteeism in IBD (20.9% vs 60.4% with face-to-face visits).
 - **Overall position** — limited data suggest telemedicine does not result in inferior outcomes vs face-to-face care, but may be better suited for chronic disease management. Long-term outcomes remain unverified.
 
@@ -133,7 +133,7 @@ Named in the text but not in the table: verify the patient is in a **private set
 > Many states require the physician to be licensed in the state the patient resides in — the main barrier to providing care virtually.
 > Requirements were eased early in the COVID-19 pandemic; as the pandemic eased, **the restrictions returned in most states** ([[aga-2023-telemedicine]]).
 
-- Determine the patient's location — a regulatory best practice and a required documentation item.
+- Determine the patient's location — a regulatory best practice and a suggested documentation item.
 - Some practices support their clinicians in obtaining licenses in surrounding states. Broader regulatory compromise is needed so providers are not required to maintain licenses in multiple states.
 
 ### Documentation

@@ -3,7 +3,7 @@ title: "AGA Clinical Practice Update on Telemedicine in Gastroenterology: Commen
 category: source
 tags: [telemedicine, telehealth, practice-management, ibd, liver-transplantation, aga, cpu]
 created: 2026-10-01
-updated: 2026-10-01
+updated: 2026-12-14
 sources: []
 raw: "GI Guidelines/AGA/AGA 2023 CPU Telemedicine in Gastroenterology.pdf"
 ---
@@ -57,7 +57,7 @@ The authors conclude telemedicine is "an integral part of outpatient gastrointes
 - Telemedicine has been used readily to provide mental health services among IBD patients, and can help with complex care coordination such as pediatric-to-adult IBD transition — a proof-of-concept study blending in-person and telemedicine visits achieved successful transition to adult care after 20 weeks with **86% retention**.
 - **Poor candidates for audiovisual visits:** patients with limited ability to access or use technology (smartphone or other device) or with poor to no broadband internet access — "although they may be candidates for audio-only visits." The CPU acknowledges this same population may have difficulty accessing in-person visits as well.
 - **Better served in person:** patients with moderate to severe symptoms and/or a physical symptom that requires an examination. Many practices also require new patients to be seen in person first, to integrate multidisciplinary care and establish better rapport.
-- **Optimal ratio** of telemedicine to in-person visits depends on practice setting (regulated vs unregulated space), geography (rural vs suburban vs urban), and complexity of care. Hospital-based ambulatory clinics will likely prefer more in-person visits due to loss of facility fees; rural locations will likely shift toward more telemedicine. The CPU acknowledges "what is 'best practice' in one practice or setting may be different from other practices or settings" — some practices continue to offer telehealth for new patients without inferior care.
+- **Optimal ratio** of telemedicine to in-person visits depends on practice setting (regulated vs unregulated space), geography (rural vs suburban and urban), and complexity of care. Hospital-based ambulatory clinics will likely prefer more in-person visits due to loss of facility fees; rural locations will likely shift toward more telemedicine. The CPU acknowledges "what is 'best practice' in one practice or setting may be different from other practices or settings" — some practices continue to offer telehealth for new patients without inferior care.
 - In-person visits remain valuable to examine the patient, obtain vital signs, facilitate multidisciplinary care, and offer point-of-care diagnostics and vaccinations — "however, as remote diagnostics evolve, including the ability for remote physical examinations, even those advantages of in-person visits will dissipate." A joint gastroenterology society statement emphasized the practicality of a comprehensive virtual physical examination.
 
 ### Table 1 — Appropriate Uses of Different Telemedicine Formats
@@ -98,6 +98,6 @@ Reproduced on `[[telemedicine-in-gastroenterology]]`; seven categories — regul
 ## Contradictions / Open Questions
 - **No contradictions with existing wiki content.** No other ingested source addresses telemedicine, visit-modality selection, licensure, or telehealth billing.
 - **No graded or numbered advice.** Unlike most AGA CPUs on this wiki, this Commentary issues no numbered Best Practice Advice statements and assigns no evidence grades — every claim is expert commentary supported by cited observational studies, surveys, and one meta-analysis. Weight accordingly against any future graded guideline on virtual care.
-- **Open questions the CPU names explicitly:** long-term outcomes of telemedicine vs in-person care; the optimal ratio of in-person to telemedicine visits by disease state; why the IBD quality-of-life benefit appeared in adolescents but not adults.
+- **Open questions the CPU names explicitly:** long-term outcomes of telemedicine vs in-person care; the optimal ratio of in-person to telemedicine visits by disease state. (The IBD subgroup finding is framed only as needing further work to target telemedicine to the appropriate population.)
 - **Time-sensitive content.** Licensure and reimbursement statements describe the post-COVID-19 US regulatory landscape as of late 2022; the CPU itself anticipates change ("unlikely to remain on par… going forward", "some regulatory compromise is needed").
 - The CPU does not define a threshold for "moderate to severe symptoms" that should trigger an in-person visit, nor does it quantify the broadband speed required for a video visit.

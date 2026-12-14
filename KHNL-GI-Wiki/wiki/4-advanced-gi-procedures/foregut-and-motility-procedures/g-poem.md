@@ -3,7 +3,7 @@ title: "G-POEM (Gastric Peroral Endoscopic Myotomy)"
 category: advanced-procedure
 tags: [gastroparesis, poem, g-poem, pyloromyotomy, third-space-endoscopy, gcsi, gastric-emptying, pyloric-therapy]
 created: 2026-07-23
-updated: 2026-11-14
+updated: 2026-12-14
 sources: [aga-2025-gastroparesis, aga-2023-gpoem-gastroparesis, aga-2021-medically-refractory-gastroparesis, acg-2022-gastroparesis]
 quality_reviewed: 2026-11-14
 ---
@@ -49,7 +49,7 @@ Gastric peroral endoscopic myotomy (G-POEM), also called peroral endoscopic pylo
 | **Obstruction excluded** | — | [[upper-endoscopy\|Esophagogastroduodenoscopy (EGD)]] confirming **no mechanical [[gastric-outlet-obstruction\|gastric-outlet obstruction]]** |
 | **Setting** | Reserved for select patients with medically refractory disease | Decide on the **full clinical picture**, not the emptying study or symptom score alone |
 
-- ⚠ Where the two disagree on prior therapy, **AGA 2025 governs**: a documented trial of other treatments plus 6–12 months of moderate symptoms is required before G-POEM is considered.
+- ⚠ Where the two disagree on prior therapy, **AGA 2025 governs**: a trial of other treatments (prokinetic and antiemetic) plus 6–12 months of moderate symptoms is required before G-POEM is considered.
 - **Operators and center** ([[aga-2021-medically-refractory-gastroparesis|AGA 2022 CPU]] Best Practice Advice (BPA) 8): select refractory patients with **severe** emptying delay (severe = 4-h retention >35%; severity bands on [[gastroparesis]]), using a team approach of motility specialists **and** advanced endoscopists at a center of excellence/tertiary center — *"G-POEM should not be considered first-line therapy."*
 - **Opioids:** wean off whenever possible and **re-evaluate gastric emptying first** — opioids are a common, reversible cause of pyloric dysfunction and gastric stasis.
 - **Special populations:** insufficient evidence in **children**; **post-lung-transplant** severe gastroparesis is an emerging, promising indication.
@@ -63,7 +63,8 @@ Gastric peroral endoscopic myotomy (G-POEM), also called peroral endoscopic pylo
 
 - **Independent predictors of 12-month success** ([[aga-2023-gpoem-gastroparesis]]): baseline **GCSI >2.6** (odds ratio [OR] 3.23) and baseline **4-hour retention >20%** (OR 3.65).
 - ⚠ **Predictor conflict:** in [[acg-2022-gastroparesis|ACG 2022]], a 76-patient series found a **high 4-hour retention rate significantly associated with clinical failure** — the opposite direction to the AGA 2023 CPU finding above. No guideline resolves this.
-- **Pyloric [[flip-panometry|functional lumen imaging probe (FLIP)]]:** ACG 2022 Recommendation 18 — FLIP (EndoFLIP) evaluation **may have a role** in characterizing pyloric function and predicting outcomes after peroral pyloromyotomy (Conditional, very low). AGA 2025: reduced pyloric compliance/diameter on FLIP and prior response to pyloric botulinum toxin are the two predictors commonly used — promising but not validated (supporting studies small, observational, confounded).
+- **Pyloric [[flip-panometry|functional lumen imaging probe (FLIP)]]:** ACG 2022 Recommendation 18 — FLIP (EndoFLIP) evaluation **may have a role** in characterizing pyloric function and predicting outcomes after peroral pyloromyotomy (Conditional, very low). AGA 2023 CPU: pyloric cross-sectional area and distensibility index on impedance planimetry may have a role in selection (data limited).
+- **Prior pyloric therapy as predictor:** AGA 2025 — FLIP of the pylorus (compliance, diameter) and response to pyloric botulinum toxin are the two predictors often used; promising, but need further study and validation (the studies linking botulinum response to G-POEM response were mostly small, observational, confounded). AGA 2023 CPU: published studies do not show whether improvement after botulinum toxin or transpyloric stenting predicts G-POEM success.
 - Repeat pyloric botulinum toxin may scar the pylorus and complicate a later G-POEM ([[aga-2025-gastroparesis]]).
 
 ### Poor Candidates
@@ -106,7 +107,7 @@ Gastric peroral endoscopic myotomy (G-POEM), also called peroral endoscopic pylo
 
 - Clinic follow-up ~**1–3 months**; **repeat solid-phase gastric emptying scan no sooner than 4–8 weeks**; obtain **GCSI before G-POEM and at each visit**.
 - **Clinical success:** total GCSI decrease **≥1**, typically with **>25% decrease in ≥2 subscales** ([[aga-2023-gpoem-gastroparesis]]).
-- **Responder threshold:** AGA 2025 instead scores the **GCSI daily diary (GCSI-DD)**, 0–4, with a minimally important difference of **0.58** on the total — see [[gastroparesis]].
+- **Trial effect thresholds:** AGA 2025 judged treatment effects on the **GCSI daily diary (GCSI-DD)**, 0–4, with a minimally important difference of **0.58** on the total score — see [[gastroparesis]].
 - **Recurrence:** return of symptoms with GCSI back to baseline or **≥3** after an initial response.
 - Desirable signs: relief of nausea/vomiting, larger meals, weight gain.
 
@@ -117,8 +118,8 @@ Gastric peroral endoscopic myotomy (G-POEM), also called peroral endoscopic pylo
 
 - **Sham-controlled randomized controlled trial (RCT; European, 41 patients, terminated early for superiority):** success (GCSI ↓ ≥50% at 6 mo) **71% G-POEM vs 22% sham** (OR 9.0); by GCSI ↓ ≥1, **95% vs 37%**; **diabetic gastroparesis highest (89%)**; 4-h retention 22% → 12%; 75% of sham crossovers succeeded.
 - **Versus sham at 3 months** (same trial, as analyzed by [[aga-2025-gastroparesis]]): nausea/vomiting score **−0.80** (95% confidence interval [CI] −1.35 to −0.25), early satiety/postprandial fullness **−1.28** (−1.78 to −0.78), symptom severity **−1.20** (−1.84 to −0.56); similar at 6 months. Quality of life unchanged at 3 months, possibly improved at 6.
-- **International prospective study (80 patients;** all failed prokinetics, 70% also failed botulinum toxin/stenting; mean 4-h retention 39%): 100% technical success, median 43 min; **12-month clinical success 56%**, GCSI <2 in 68%; GCSI 2.8 → 1.5; success consistent across etiologies; follow-up emptying scan improved in 64%, **normalized in 47%**.
-- Single-center retrospective (97 patients): 81.1% response at 3–6 mo but **loss of response 12.9%/year**. Mexico City retrospective (374 patients): **4-year success 77.5%**, best and most durable in diabetic gastroparesis.
+- **International prospective study (80 patients;** all failed prokinetics, 70% had also tried botulinum toxin and/or stenting; mean 4-h retention 39%): 100% technical success, median 43 min; **12-month clinical success 56%**, GCSI <2 in 68%; GCSI 2.8 → 1.5; success consistent across etiologies; follow-up emptying scan improved in 64%, **normalized in 47%**.
+- Single-center retrospective (97 patients): 81.1% response at 3–6 mo but **loss of response 12.9%/year**. Mexico City retrospective (374 patients; 102 completed 48 mo): **4-year success 77.5%**, best and most durable in diabetic gastroparesis.
 - **Pooled open-label data** (14 studies, 276 patients; [[acg-2022-gastroparesis]]): gastric-emptying normalization **61.3%** (95% CI 51.5%–70.8%), clinical symptom improvement **88.2%** (83.6%–93.1%); GCSI improvement rate by time point below.
 
 ```mermaid
@@ -146,15 +147,16 @@ xychart-beta
 
 - A sizable minority will not respond. **Redo G-POEM is very challenging** (dense fibrosis) with sparse data.
 - Gastric electrical stimulation may be attempted if not already failed (no published guidance).
+- Surgical pyloromyotomy/pyloroplasty cut both circular and longitudinal muscle (G-POEM only the circular), so they may benefit G-POEM non-responders — AGA 2025 discussion; still no recommendation on surgical pyloric interventions (Recommendation 11).
 - **No proven medical or minimally invasive salvage strategy** → set realistic expectations, refine selection; intraprocedural impedance planimetry may gauge myotomy adequacy.
 
 ## Comparison with Alternatives
 
 | Comparator | Finding |
 |---|---|
-| **Pyloric [[botulinum-toxin\|botulinum toxin]] injection** (RCT, 37 patients) | No clinically important difference at **3 or 12 months** in nausea/vomiting, early satiety/postprandial fullness, or symptom severity; GCSI fell in both arms, with a numerically higher clinically relevant success rate for G-POEM ([[aga-2025-gastroparesis]]) |
-| **Laparoscopic pyloroplasty** (propensity-matched, 30 vs 30) | Pyloroplasty: longer stay (4.6 vs 1.4 d), longer operative time (99.3 vs 33.9 min), more AEs (16.7% vs 3.3%) — comparable function, **less morbidity with G-POEM** ([[aga-2023-gpoem-gastroparesis]]) |
-| **Surgical pyloroplasty** (meta-analysis, 332 vs 375) | Clinical success by GCSI **75.8%** (95% CI 68.1%–82.1%) vs **77.3%** (66.4%–85.4%), not significantly different; comparable AEs ([[acg-2022-gastroparesis]]) |
+| **Pyloric [[botulinum-toxin\|botulinum toxin]] injection** (RCT, 40 patients) | No clinically important difference at **3 or 12 months** in nausea/vomiting, early satiety/postprandial fullness, or symptom severity; GCSI fell in both arms, with a numerically higher clinically relevant success rate for G-POEM ([[aga-2025-gastroparesis]]) |
+| **Laparoscopic pyloroplasty** (propensity-matched, 30 vs 30) | Pyloroplasty: longer stay (4.6 vs 1.4 d), longer operative time (99.3 vs 33.9 min), more AEs (16.7% vs 3.3%; P = .086) — comparable function, **less morbidity with G-POEM** ([[aga-2023-gpoem-gastroparesis]]) |
+| **Surgical pyloroplasty** (meta-analysis, 332 vs 375 per ACG 2022; AGA 2023 gives 376) | Clinical success by GCSI **75.8%** (95% CI 68.1%–82.1%) vs **77.3%** (66.4%–85.4%), not significantly different; comparable AEs ([[acg-2022-gastroparesis]]) |
 | **Gastric electrical stimulation** (propensity-matched, 23 vs 23) | G-POEM **better and longer-lasting** response ([[aga-2023-gpoem-gastroparesis]]); AGA 2025 separately advises against routine stimulation |
 
 *Many insurers still consider G-POEM investigational; the 2023 CPU argues its safety and effectiveness are now well supported.*

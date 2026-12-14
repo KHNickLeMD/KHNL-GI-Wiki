@@ -3,7 +3,7 @@ title: "AGA Clinical Practice Update on Diet and Nutritional Therapies in Patien
 category: source
 tags: [ibd, crohns, ulcerative-colitis, diet, nutrition, enteral-nutrition, parenteral-nutrition, cded, malnutrition, mediterranean-diet, cpu]
 created: 2026-07-22
-updated: 2026-11-16
+updated: 2026-12-14
 sources: []
 raw: "GI Guidelines/AGA/AGA 2024 CPU Diet & Nutritional Therapies in IBD.pdf"
 ---
@@ -43,8 +43,8 @@ A **Mediterranean diet** (rich in fresh fruit/vegetables, monounsaturated fats, 
 
 ### Supporting detail
 - **EEN:** entire caloric intake from oral liquid meal replacements (polymeric, no single product superior; eg, Ensure Plus, Jevity, Kate Farms), typically 6–8 wk; first-line steroid-sparing in pediatric CD (remission 60–80%). Product fatigue/adherence limits adult use.
-- **CDED:** whole-foods diet + PEN in 3 phases (phase 1 wk 1–6; phase 2 wk 7–12; phase 3 wk 13+); ~50% calories from formula in phase 1, ~25% in phases 2–3; foods low in fiber, taurine, saturated fat. In children CDED was **better tolerated than EEN and equally effective** for week-6 remission; 1–2 wk EEN → CDED comparable to EEN alone; may salvage biologic loss-of-response.
-- **DINE-CD trial** (Lewis 2021): Mediterranean diet ≈ specific carbohydrate diet for symptomatic remission and calprotectin response in mild–moderate CD.
+- **CDED:** whole-foods diet + PEN in 3 phases (phase 1 wk 1–6; phase 2 wk 7–12; phase 3 wk 13+); ~50% calories from formula in phase 1, ~25% in phases 2–3; foods low in fiber, taurine, saturated fat. In children CDED was **better tolerated than EEN and equally effective** for week-6 remission; 1–2 wk EEN → CDED comparable to EEN alone; may be useful as salvage therapy for pediatric and young adult patients with CD who lose response to biologic therapy (retrospective).
+- **DINE-CD trial** (Lewis 2021): Mediterranean diet ≈ specific carbohydrate diet for symptomatic remission and calprotectin response in adults with mild–moderate CD.
 - **Low–fermentable oligosaccharides, disaccharides, monosaccharides, and polyols (FODMAP):** improves irritable bowel syndrome (IBS)-like symptoms in IBD but reduces butyrate-producing microbiota → short-term use during flares only, not long-term.
 - **No evidence** to avoid gluten in IBD absent celiac disease/gluten sensitivity.
 - **PN indications/thresholds:** intestinal failure; high-output intestinal fistula (>500 mL/24 h); high ostomy output (>2000 mL/24 h); inability to maintain >60% of energy/protein goals orally/EN for 7–10 d; nothing by mouth (NPO) ≥7 d before surgery. EN preferred over PN when gut usable.
@@ -55,7 +55,7 @@ A **Mediterranean diet** (rich in fresh fruit/vegetables, monounsaturated fats, 
 ## Relevance to Wiki
 - Creates/updates [[nutrition-in-ibd]] (concept — home for diet framework, EEN/CDED, PN/SBS detail, malnutrition screening).
 - Updates [[crohns-disease]] (EEN/CDED as induction/steroid-sparing options; preoperative EEN prehabilitation) and [[ulcerative-colitis]] (Mediterranean diet, limited EN role).
-- Touches [[obesity]]/[[semaglutide]] context via GLP-2 vs glucagon-like peptide-1 (GLP-1) distinction (GLP-2 = teduglutide-class for SBS).
+- Touches [[obesity]]/[[semaglutide]] context via GLP-2 vs glucagon-like peptide-1 (GLP-1) distinction
 
 ## Contradictions / Open Questions
 - No head-to-head evidence establishes which Mediterranean-diet components drive benefit; no diet reliably lowers adult flare rates. Adult EEN efficacy is limited by adherence, not necessarily biology.
