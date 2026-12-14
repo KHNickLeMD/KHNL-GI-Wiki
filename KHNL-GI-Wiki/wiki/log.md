@@ -6,6 +6,30 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-14] update | Card pass — dedup, re-card 6 re-verified pages, card quality review ($6 cap, manual)
+
+**Dedup:** `anki-dupes.mjs` listed 0 unjudged pairs. Two duplicates found during review were merged and marked in the ledger: ercp [e7c101] → acute-cholangitis [9d0014] (`{also:ercp}` added), and ercp [2a8c43] → ercp [d7a1c5].
+
+**Re-carded (stale after the 12-14 verify stamps; diffed each page since its `page_updated`):**
+- `cirrhosis-hemostasis`: c17001 Back Extra rewritten to match the page now that the plasma line is gone; new c17009 (ACG 2020 Rec 2: the platelet-transfusion exceptions, creatinine >2.5 mg/dL or sepsis).
+- `antibiotic-prophylaxis-cirrhosis`: a7c103 Back Extra now says "should be considered / should be tailored", replacing "preferred / must" (matches the Baveno VII 6.9 fix).
+- `calcineurin-inhibitors`: ca1105 Back Extra drops "main driver of post-LT CKD" (removed from the page).
+- `antibiotic-prophylaxis-endoscopy`, `pancreatic-cysts`, `small-bowel-motility`: no card change needed. The pancreatic-cyst EUS-FNA prophylaxis fact is already carded on its owner page, endoscopic-ultrasound [e5000d].
+
+**Card quality review (`cards_reviewed: 2026-12-14`):**
+- The 6 RE-CHECK files above: correlated against their verified pages.
+- `endoscopy-credentialing-and-privileging`: 6 → 3 notes. ec9004, ec9005 and ec9007 retired as training/privileging admin, the same call as ec9010/ec9002. ec9003 Back Extra quality wording fixed and a Table 3 Back Extra table added.
+- `small-bowel-obstruction`: 5 → 5. 5b7002 clozes reworded to the page ("obstruction is resolving" / "non-operative management is failing").
+- `ercp`: 43 → 41 (the two merges above). d7a1c5 now holds the LR regimen plus the exclusions.
+- `esophageal-dilation` (31), `ingested-foreign-body` (21), `acute-cholangitis` (20), `liver-biopsy` (20): every note matches the page; no change.
+- `nutrition-in-liver-disease`: 19 → 19. 9e1005 rewritten: its "enteral over parenteral" answer was not on the page, and it now tests ONS first, then EN within 48–72 h (AASLD 2021). 9e100c Back Extra drops the intensive-enteral-feeding claim, which is on no page.
+
+**Skipped (NCCN EULA hold, unstamped):** `gastroenteropancreatic-neuroendocrine-tumors`, `gastrointestinal-stromal-tumor`, `colorectal-cancer`, `li-rads` (each has NCCN-sourced notes).
+
+**Remaining:** next in `review-queue.py --cards` is `anti-tnf-agents`. Build: 34 problems, all "cards stale" backlog.
+
+---
+
 ## [2026-12-14] lint | Quality review — release sweep ($10 cap, manual)
 
 **Queue:** `review-queue.py --pages 10` top 10 all cite NCCN (EULA skip, awaiting Nick) → worked verify-only pages from a frontmatter scan (quality_reviewed set, verified absent, every source page verified, no NCCN; 47 such pages), shortest first.
