@@ -6,6 +6,28 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-14] lint | Lint pass ($10 cap, manual)
+
+**Ingest:** nothing qualified. 0 source pages at `ingest: partial`; `git status --untracked-files=all raw` empty (no inbox-sync arrivals, nothing to commit). Raw audit (each file matched against source-page `raw:` lines): 13 unreferenced = the known set (USMSTF twins ×7 incl. ASGE 2025 bowel prep, NCCN ×3 — EULA skip, IANS 2024 — no text layer, 2 Aloysius PNGs already covered by [[aloysius-2026-ercp-timing-septic-shock-cholangitis]]); lectures gated. Backlog mode stays off. Daily fetch: not a 06:00 pass → not run.
+
+**Health check:** 0 unescaped alias pipes in tables; 0 `.DS_Store`; 0 stubs → *Expand stubs* nothing qualified. **Coverage gaps:** nothing qualified (all 5 queued rows still wait on Nick's scope decisions).
+
+**Stalest pages** (the six oldest cite NCCN — skipped pending Nick's EULA decision; next tier, all `updated: 2026-11-14`, ties picked by size):
+
+- [[colonoscopy]] (unverified) — gate: 0 ABSENT/NOMATCH; OTHER L63 "30 s–2 min" microbreaks confirmed in ASGE 2023 Ergonomics (Rec 2 discussion: "short… movement breaks that lasted from 30 seconds to 2 minutes"); SIGN lines on changed rows read off rendered USMSTF 2020 pp.23–24 by the reviewer. Fixed (management): post-polypectomy perforation risk "right colon highest with EMR/ESD" → cecal location; ESD, size ≥20 mm, male sex, renal disease, warfarin, NSAIDs, steroids (USMSTF 2020 p.24); bleeding risk "large lesions, right colon, antithrombotics" → size ≥10 mm, thick-stalked pedunculated, LSTs, right colon, anticoagulants, cardiovascular/chronic renal disease (p.23); recognized perforation "stable, clean site → close it" → stable + good prep → TTSC/OTSC closure, OTSC/suturing may not reach in a tortuous or unclean colon (AGA 2021 BPA 13/14); ADR exclusions per ASGE-ACG 2024 indicator 4 (positive noncolonoscopy screening test, genetic syndromes, IBD, therapy of known neoplasm). Minor: USPSTF 2021 CIs added to the 3.1 perforation / 14.6 bleed rates; duplicate ≥8 min withdrawal-time bullet merged into the Quality Targets row. Style: inline links to [[fecal-immunochemical-test]] and [[acute-lower-gi-bleeding]] (+ See Also), EMR/ESD/NSAID first-use expansions. No other wiki copies (grep).
+- [[baclofen]] (unverified) — gate: 0 ABSENT/OTHER; NOMATCH L86 is an uncited synthesis line whose three doses (AGA 2026, ACG 2024, AASLD 2020) match the dose-table rows checked on the rendered PDFs. Fixed: capsaicin cough-sensitivity RCT credited to AGA 2018 → [[aga-2023-extraesophageal-gerd]] ("refractory" dropped, PDF p.10); cramps "correct electrolyte abnormalities first" → besides correcting electrolytes, cramps may respond to medications (AASLD 2021 p.1019); unsourced "off-label in every indication" line removed (only AUD is stated). Style: triple-stated safety points consolidated into Safety; HE expansion moved to first use; inline [[albumin]] link. No other wiki copies (grep).
+- [[small-bowel-motility]] (verified) — layout: `## Contents` added, IBS paragraph bulleted, stray escaped pipe outside a table fixed. Attribution precision (independent verifier, both raw PDFs): pearl "rule both societies converge on" → AGA's rule (ACG never states it; AGA Table 3, p.5); "≥1 week" promotility stop now cited [[acg-2020-sibo]] (p.167); methane line → transit slowed in a canine model, in vitro augmented contractility and delayed ileal conduction (ACG p.172). Gate 0 flags. `verified: 2026-12-14`.
+
+**Not checked:** card files for these three pages — `/cards` is outside this session's allowed directories; the card pass will see the bumped `updated:` (colonoscopy perforation/bleeding risk factors and baclofen capsaicin attribution are the facts to re-correlate).
+
+**For triage:** [[colonoscopy]] pitfall and [[endoscopic-management-of-perforation]] quote AGA 2021's "744 colon perforations… sigmoid (310 cases, 63.8%)" as printed, but 310/744 = 41.7% — the source's percentages imply a ~486 denominator (likely perforations with a recorded site). Faithful to the PDF; left as is. [[aga-2018-rumination-syndrome]] (source of baclofen's rumination trial numbers) is unverified.
+
+**Slim long pages / Quality review:** not run — budget went to the three stalest pages and one re-verification.
+
+**Totals:** 0 ingests (nothing qualified); 3 stalest pages reviewed; 1 page re-stamped `verified:`; 0 pages created; 0 downloads.
+
+---
+
 ## [2026-12-13] update | Card pass — dedup, re-card 7 re-verified pages, card quality review ($6 cap, manual)
 
 **Dedup:** 1 candidate — microscopic-colitis `c01ca5` / `c01ca7` (budesonide induction vs maintenance) → distinct, marked.

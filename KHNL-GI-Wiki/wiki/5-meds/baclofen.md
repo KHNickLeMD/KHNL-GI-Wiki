@@ -3,7 +3,7 @@ title: "Baclofen"
 category: med
 tags: [baclofen, gaba-b-agonist, aud, ald, metald, gerd, reflux-inhibitor, belching, rumination-syndrome, muscle-cramps, cirrhosis]
 created: 2026-10-29
-updated: 2026-11-14
+updated: 2026-12-14
 quality_reviewed: 2026-11-14
 sources: [acg-2024-ald, aasld-2020-ald, acg-2021-gerd, aga-2022-personalized-gerd, aga-2018-extraesophageal-gerd, aga-2018-rumination-syndrome, aga-2023-bloating, aasld-2021-ascites-sbp-hrs, aga-2026-metald, aga-2023-extraesophageal-gerd]
 ---
@@ -46,9 +46,8 @@ sources: [acg-2024-ald, aasld-2020-ald, acg-2021-gerd, aga-2022-personalized-ger
 - **Why it leads:** the **only AUD pharmacotherapy tested in a randomized controlled trial (RCT) in alcohol-associated cirrhosis with AUD**, plus two small uncontrolled observational studies ([[aasld-2020-ald]]).
   - 12-week course in compensated *and* decompensated alcohol-associated cirrhosis → **improved total abstinence and less relapse vs control over 1 year**, acceptable safety profile ([[aasld-2020-ald]]).
   - Average duration of use **5.8 months** safely reduced alcohol use in [[alcohol-associated-hepatitis|alcohol-associated hepatitis (AH)]] and increased abstinence rates in ALD cirrhosis ([[acg-2024-ald]]).
-- **Metabolism hepatic (limited); excretion renal** ([[aasld-2020-ald]], [[aga-2026-metald]]).
-- **AGA 2026** lists it among the relapse-prevention options for MetALD and ALD: **no evidence of hepatotoxicity**, tested in randomized trials in ALD, **use with caution in [[hepatic-encephalopathy|hepatic encephalopathy (HE)]]**, and **may require dose adjustment in renal insufficiency** ([[aga-2026-metald]]).
-- **Alcohol withdrawal syndrome (AWS):** benzodiazepines remain the treatment of choice — used cautiously, with careful monitoring for precipitated or worsened HE — but their side effects in advanced liver disease and abuse potential with repeated use have led to baclofen, clonidine, gabapentin and topiramate being *proposed* for AWS in ALD including alcohol-associated cirrhosis. **Efficacy and safety in AH are unknown** — prospective studies are required ([[acg-2024-ald]]).
+- **AGA 2026** lists it among the relapse-prevention options for MetALD and ALD, tested in randomized trials in ALD; liver and renal cautions under [[#Safety and Cautions]] ([[aga-2026-metald]]).
+- **Alcohol withdrawal syndrome (AWS):** benzodiazepines remain the treatment of choice — used cautiously, with careful monitoring for precipitated or worsened [[hepatic-encephalopathy|hepatic encephalopathy (HE)]] — but their side effects in advanced liver disease and abuse potential with repeated use have led to baclofen, clonidine, gabapentin and topiramate being *proposed* for AWS in ALD including alcohol-associated cirrhosis. **Efficacy and safety in AH are unknown** — prospective studies are required ([[acg-2024-ald]]).
 
 > [!pitfall] Avoid baclofen if hepatic encephalopathy is significant
 > Baclofen **may impair mentation**, and that effect may be exacerbated in more advanced liver disease. Patients with HE were **excluded** from the cirrhosis RCT, so its benefit in that group is untested ([[aasld-2020-ald]]).
@@ -60,7 +59,7 @@ sources: [acg-2024-ald, aasld-2020-ald, acg-2021-gerd, aga-2022-personalized-ger
 - Short-term RCTs show symptomatic improvement. An RCT of medical therapy (including baclofen) vs [[antireflux-surgery|antireflux surgery]] for PPI-refractory heartburn found **no significant benefit vs placebo at 1 year**, though it was not powered to detect a small but potentially important effect ([[acg-2021-gerd]]).
 - **AGA 2022 BPA 10** — personalize adjunctive pharmacotherapy to the GERD phenotype rather than using it empirically: baclofen is the agent for **regurgitation- or belch-predominant symptoms**. Effective for belch-predominant symptoms and mild regurgitation, but **often limited by central nervous system (CNS) and gastrointestinal (GI) side effects** ([[aga-2022-personalized-gerd]]).
 - **Belching** ([[aga-2023-bloating]]): **not advocated for supragastric belching alone** — that is a behavioural disorder treated with brain–gut behavioural therapy and speech therapy. It may be considered to prevent LES relaxation in **gastric belching due to GERD**.
-- **Extraesophageal reflux (incl. chronic cough):** **not routinely recommended as primary or adjunctive therapy — the side-effect profile is the limiting factor** ([[aga-2023-extraesophageal-gerd]]). An RCT in suspected reflux-related refractory chronic cough reduced capsaicin cough sensitivity and reflux symptoms with either gabapentin or baclofen, but **no controlled study shows benefit of baclofen in extraesophageal reflux** ([[aga-2018-extraesophageal-gerd]]).
+- **Extraesophageal reflux (incl. chronic cough):** **not routinely recommended as primary or adjunctive therapy — the side-effect profile is the limiting factor**. One RCT in suspected reflux-related chronic cough found capsaicin cough sensitivity and reflux symptoms reduced with either gabapentin or baclofen ([[aga-2023-extraesophageal-gerd]]). AGA 2018: **no controlled studies show benefit of baclofen in extraesophageal reflux** ([[aga-2018-extraesophageal-gerd]]).
   - AGA 2018 called the role **uncertain**; AGA 2023 moved to **not routinely recommended**.
 
 ### Rumination Syndrome
@@ -68,8 +67,8 @@ sources: [acg-2024-ald, aasld-2020-ald, acg-2021-gerd, aga-2022-personalized-ger
 - Evidence: randomized cross-over trial in **22 patients (16 with rumination)** — modest reduction in postprandial flow events, with **symptom improvement in 63% on baclofen vs 26% on placebo**. An open-label 1-week study reduced postprandial rumination events after a 1,000-kcal meal in 12 adults.
 
 ### Muscle Cramps in Cirrhosis
-- Muscle cramps are common in cirrhosis, particularly on diuretics, and hurt quality of life. **Correct electrolyte abnormalities first** (hypokalemia, hypomagnesemia) ([[aasld-2021-ascites-sbp-hrs]]).
-- **AASLD 2021 guidance statement:** human albumin solution (20–40 g/week) **or** baclofen can be considered for **severe** muscle cramps. Orphenadrine, methocarbamol and quinidine have also been proposed.
+- Muscle cramps are common in cirrhosis, particularly on diuretics, and hurt quality of life. Besides **correcting electrolyte alterations** (hypokalemia, hypomagnesemia), cramps may respond to medications ([[aasld-2021-ascites-sbp-hrs]]).
+- **AASLD 2021 guidance statement:** [[albumin|human albumin solution]] (20–40 g/week) **or** baclofen can be considered for **severe** muscle cramps. Orphenadrine, methocarbamol and quinidine have also been proposed.
 
 ## Dosing
 
@@ -86,13 +85,11 @@ sources: [acg-2024-ald, aasld-2020-ald, acg-2021-gerd, aga-2022-personalized-ger
 
 - **Three liver guidelines, three ceilings for AUD.** AGA 2026 (newest) tops out at **20 mg three times daily** (60 mg/day) as an effective dose; ACG 2024 caps at **15 mg three times a day** (45 mg/day); AASLD 2020 tabulates **30–60 mg/day**. Titrate by the AGA 2026 schedule and note that exceeding 15 mg three times a day goes beyond the ACG maximum.
 - **Titration is specified only for AUD (AGA 2026, ACG 2024) and for muscle cramps (AASLD 2021).** The GERD, cough and rumination doses are given as fixed doses or ranges with no escalation schedule.
-- **Renal excretion: dose adjustment may be needed in renal insufficiency, though no guideline prints a specific adjustment** ([[aga-2026-metald]]).
 
 ## Safety and Cautions
-- **GERD/reflux use is limited by side effects: dizziness, somnolence, constipation** ([[acg-2021-gerd]]); AGA 2022 adds that CNS and GI side effects often limit it ([[aga-2022-personalized-gerd]]), and the side-effect profile is why AGA 2023 does not routinely recommend it for extraesophageal symptoms ([[aga-2023-extraesophageal-gerd]]).
-- **No evidence of hepatotoxicity**, but **use with caution in HE** and adjust for renal insufficiency ([[aga-2026-metald]]).
-- **May impair mentation** — the basis for avoiding it when HE is significant (see pitfall above) ([[aasld-2020-ald]]).
-- Off-label in every indication on this page: it is not FDA-approved for AUD, GERD, belching, rumination or cirrhotic muscle cramps.
+- **Side effects limiting reflux use:** dizziness, somnolence, constipation ([[acg-2021-gerd]]).
+- **Liver disease:** **no evidence of hepatotoxicity**; **use with caution in HE** ([[aga-2026-metald]]); may impair mentation — see pitfall above ([[aasld-2020-ald]]).
+- **Kidney:** metabolism hepatic (limited), excretion renal ([[aasld-2020-ald]], [[aga-2026-metald]]); **may require dose adjustment in renal insufficiency** — no specific adjustment is given ([[aga-2026-metald]]).
 
 ## See Also
 

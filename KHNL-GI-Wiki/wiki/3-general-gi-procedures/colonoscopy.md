@@ -3,7 +3,7 @@ title: "Colonoscopy"
 category: general-procedure
 tags: [colonoscopy, crc-screening, polypectomy, surveillance, adenoma, serrated-polyp, colorectal, bowel-prep, split-dose, cecal-intubation, withdrawal-time, technique]
 created: 2026-05-07
-updated: 2026-11-14
+updated: 2026-12-14
 sources: [asge-acg-2024-colonoscopy-quality-indicators, asge-2025-glp1-sglt2-periendoscopic, uspstf-2021-crc-screening, aga-2021-colonoscopy-quality, acg-2021-crc-screening, usmstf-2020-followup-colonoscopy, usmstf-2020-endoscopic-removal, usmstf-2025-bowel-prep, asge-2023-ergonomics, aga-2021-gi-perforations-endoscopic-management, aga-2025-cade-colonoscopy, aga-2024-glp1-endoscopy, aga-2026-therapeutic-endoscopy-ibd, aga-2021-ibd-colorectal-dysplasia]
 quality_reviewed: 2026-11-14
 ---
@@ -29,9 +29,9 @@ quality_reviewed: 2026-11-14
 ## Indications
 
 - [[colorectal-cancer-screening|Colorectal cancer (CRC) screening]] — who, when to start and stop, and the alternatives live there.
-- Positive noninvasive screening test — [[colorectal-cancer-screening#Screening Modalities|fecal immunochemical test (FIT), multitarget stool DNA, computed tomography (CT) colonography]].
+- Positive noninvasive screening test — [[fecal-immunochemical-test|fecal immunochemical test (FIT)]], multitarget stool DNA, computed tomography (CT) colonography ([[colorectal-cancer-screening#Screening Modalities|modalities]]).
 - Surveillance after polypectomy ([[colonoscopy-surveillance]]) or after CRC resection ([[colorectal-cancer#Post-Resection Surveillance|colorectal-cancer]]).
-- Symptoms: rectal bleeding, [[iron-deficiency-anemia|iron-deficiency anemia]], change in bowel habit, weight loss.
+- Symptoms: [[acute-lower-gi-bleeding|rectal bleeding]], [[iron-deficiency-anemia|iron-deficiency anemia]], change in bowel habit, weight loss.
 - [[inflammatory-bowel-disease|Inflammatory bowel disease (IBD)]] dysplasia surveillance — who, how often, and chromoendoscopy technique on [[ulcerative-colitis]] / [[crohns-disease]].
 - Therapeutic endoscopy in IBD — stricture dilation, fistula endotherapy, resection of visible dysplasia → [[crohns-disease#Endoscopic Stricture Dilation|crohns-disease]] ([[aga-2026-therapeutic-endoscopy-ibd]]).
 
@@ -81,9 +81,8 @@ Regimens, timing, salvage, and repeat intervals: [[bowel-preparation]]. The two 
 
 ### Withdrawal and Inspection
 
-- **Average withdrawal time ≥8 min** (appendiceal orifice → completion of rectal retroflexion, normal exam) ([[asge-acg-2024-colonoscopy-quality-indicators]]).
 - **What a high-quality withdrawal actually is:** clean pools of retained stool, fluid and mucus; **probe the proximal sides of folds** systematically; **distend every segment**; **change the patient's position** so the segment being inspected is nondependent ([[asge-acg-2024-colonoscopy-quality-indicators]]).
-- Time is only a surrogate — **low ADR plus a short average withdrawal time signals ineffective withdrawal technique** that needs correction, and lengthening the exam without better inspection does not raise ADR ([[asge-acg-2024-colonoscopy-quality-indicators]], [[aga-2021-colonoscopy-quality]]).
+- Withdrawal-time target: [[#Quality Targets]]. Time is only a surrogate — **low ADR plus a short average withdrawal time signals ineffective withdrawal technique** that needs correction, and lengthening the exam without better inspection does not raise ADR ([[asge-acg-2024-colonoscopy-quality-indicators]], [[aga-2021-colonoscopy-quality]]).
 - **Detection aids:** narrow-band imaging (NBI) on withdrawal (helps with flat lesions); distal-tip attachments (modest ADR gain) ([[aga-2021-colonoscopy-quality]]). Computer-aided detection (CADe): no recommendation for or against ([[aga-2025-cade-colonoscopy]]) → [[artificial-intelligence-endoscopy]].
 - **IBD surveillance:** HD scope with dye-spray or virtual chromoendoscopy ([[aga-2021-ibd-colorectal-dysplasia]]) — dyes, concentrations, and biopsy protocol on [[ulcerative-colitis]].
 
@@ -111,8 +110,8 @@ Current targets ([[asge-acg-2024-colonoscopy-quality-indicators|ASGE/ACG 2024]],
 | Metric | Target | Older figure now superseded ([[aga-2021-colonoscopy-quality\|AGA 2021]]) |
 |---|---|---|
 | Cecal intubation (intact colons, photodocumented) | **≥95%** | ≥90% (aspirational ≥95) |
-| Average withdrawal time (normal exams) | **≥8 min** | ≥6 min (aspirational ≥9) |
-| ADR (age ≥45; screening, surveillance or diagnostic — positive stool test, IBD and polyposis excluded) | **≥35%** | ≥30% (aspirational ≥35; screening only, age 50–75) |
+| Average withdrawal time (normal exams; appendiceal orifice → completion of rectal retroflexion) | **≥8 min** | ≥6 min (aspirational ≥9) |
+| ADR (age ≥45; screening, surveillance or diagnostic — positive noncolonoscopy screening test, genetic syndromes such as polyposis, IBD, and therapy of known neoplasms excluded) | **≥35%** | ≥30% (aspirational ≥35; screening only, age 50–75) |
 | Adenomas per colonoscopy | **≥0.6** | not measured |
 | Sessile serrated lesion detection rate | **≥6%** | ≥7% (aspirational ≥10) |
 | Adequate bowel prep | **≥90%** | ≥90% (aspirational ≥95) |
@@ -129,26 +128,26 @@ Current targets ([[asge-acg-2024-colonoscopy-quality-indicators|ASGE/ACG 2024]],
 | Event | Rate | Notes |
 |---|---|---|
 | Perforation, routine colonoscopy | 0.06% delayed ([[aga-2021-colonoscopy-quality]]); 4 per 10,000 overall ([[acg-2021-crc-screening]]) | Sigmoid is the usual site (see pitfall above); higher with polypectomy and older age |
-| Perforation, polypectomy | **0.08%** (95% confidence interval [CI] 0.06–0.1); **1.5%** (95% CI 1.2–1.7) for resection of **≥20 mm** lesions | Right colon highest with [[endoscopic-mucosal-resection\|endoscopic mucosal resection (EMR)]]/[[colorectal-esd\|endoscopic submucosal dissection (ESD)]] ([[usmstf-2020-endoscopic-removal]]) |
+| Perforation, polypectomy | **0.08%** (95% confidence interval [CI] 0.06–0.1); **1.5%** (95% CI 1.2–1.7) for resection of **≥20 mm** lesions | ↑ cecal location; ↑ with [[colorectal-esd\|endoscopic submucosal dissection (ESD)]], size ≥20 mm, male sex, renal disease, warfarin, nonsteroidal anti-inflammatory drugs (NSAIDs), steroids ([[usmstf-2020-endoscopic-removal]]) |
 | Bleeding, routine colonoscopy | 0.24% delayed ([[aga-2021-colonoscopy-quality]]); 8 per 10,000 overall ([[acg-2021-crc-screening]]) | Higher with polypectomy and older age |
-| Post-polypectomy bleeding | **9.8 per 1000** colonoscopies (95% CI 7.7–12.1); immediate or delayed up to 30 d | ↑ large lesions, right colon, [[anticoagulation-gi-bleeding\|antithrombotics]] ([[usmstf-2020-endoscopic-removal]]); treatment on [[endoscopic-hemostasis]] |
+| Post-polypectomy bleeding | **9.8 per 1000** colonoscopies (95% CI 7.7–12.1); immediate or delayed up to 30 d | ↑ size ≥10 mm, thick-stalked pedunculated lesions, laterally spreading tumors, right colon, [[anticoagulation-gi-bleeding\|anticoagulants]], cardiovascular or chronic renal disease ([[usmstf-2020-endoscopic-removal]]); treatment on [[endoscopic-hemostasis]] |
 | Splenic rupture / adjacent organ injury | Named among the most serious adverse events | [[aga-2021-colonoscopy-quality]] |
 
 **By indication** — the colonoscopy that follows a positive noninvasive test is the **more hazardous** of the two (more biopsies and adenoma removals), so count its harms as part of the stool-test pathway, not separately ([[uspstf-2021-crc-screening]]):
 
 | Indication | Perforations per 10,000 | Serious bleeds per 10,000 |
 |---|---|---|
-| Screening colonoscopy | **3.1** | **14.6** (major bleeding) |
+| Screening colonoscopy | **3.1** (95% CI 2.3–4.0) | **14.6** (95% CI 9.4–19.9) (major bleeding) |
 | Colonoscopy after a positive stool test | **5.4** (95% CI 3.4–7.4) | **17.5** (95% CI 7.6–27.5) |
 
 - **Before discharge:** give the patient the warning symptoms and emergency contact information — **most adverse events occur within 14 days** ([[aga-2021-colonoscopy-quality]]).
-- **Recognized perforation:** stable patient, clean site → close it at the exam; **cecum and right colon → through-the-scope clips only** (an over-the-scope clip or suturing device may not reach) ([[aga-2021-gi-perforations-endoscopic-management]]). Algorithm, device-by-size table, and EMR perforation-prevention steps: [[endoscopic-management-of-perforation]].
+- **Recognized perforation:** stable patient, good prep → may be closed at the exam with through-the-scope clips (TTSCs) or over-the-scope clips (OTSCs); **cecum and right colon → TTSCs only** (an OTSC or suturing device may not reach in a tortuous or unclean colon) ([[aga-2021-gi-perforations-endoscopic-management]]). Algorithm, device-by-size table, and [[endoscopic-mucosal-resection|endoscopic mucosal resection (EMR)]] perforation-prevention steps: [[endoscopic-management-of-perforation]].
 
 ---
 
 ## See Also
 
-[[colorectal-cancer-screening]], [[colorectal-cancer]], [[colonoscopy-quality-indicators]], [[colonoscopy-surveillance]], [[polypectomy]], [[bowel-preparation]], [[endoscopy-sedation]], [[artificial-intelligence-endoscopy]], [[endoscopic-mucosal-resection]], [[colorectal-esd]], [[endoscopic-management-of-perforation]], [[endoscopic-hemostasis]], [[anticoagulation-gi-bleeding]], [[antibiotic-prophylaxis-endoscopy]], [[endoscopy-ergonomics]], [[inflammatory-bowel-disease]], [[ulcerative-colitis]], [[crohns-disease]], [[iron-deficiency-anemia]], [[capsule-endoscopy]], [[endoscope-reprocessing]]
+[[colorectal-cancer-screening]], [[fecal-immunochemical-test]], [[acute-lower-gi-bleeding]], [[colorectal-cancer]], [[colonoscopy-quality-indicators]], [[colonoscopy-surveillance]], [[polypectomy]], [[bowel-preparation]], [[endoscopy-sedation]], [[artificial-intelligence-endoscopy]], [[endoscopic-mucosal-resection]], [[colorectal-esd]], [[endoscopic-management-of-perforation]], [[endoscopic-hemostasis]], [[anticoagulation-gi-bleeding]], [[antibiotic-prophylaxis-endoscopy]], [[endoscopy-ergonomics]], [[inflammatory-bowel-disease]], [[ulcerative-colitis]], [[crohns-disease]], [[iron-deficiency-anemia]], [[capsule-endoscopy]], [[endoscope-reprocessing]]
 
 ---
 
