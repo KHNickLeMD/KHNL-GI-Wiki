@@ -6,6 +6,31 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-15] update | Card pass — dedup, re-carding, card quality review ($6 cap, manual)
+
+**Dedup:** `anki-dupes.mjs` — 0 unjudged candidate pairs; nothing to merge.
+
+**Re-carded (verified pages newer than their card files):**
+- [[rumination-syndrome]] — 13 → 13 active notes: Back Extra drift fixed against the 12-15 verified page (b70d21 taste wording, b70d43 dropped an off-page "clinical hypothesis" line, b70d54 wrong mechanism "gastric content moves into thorax" → Rome V 2 mm Hg gradient, b70da9 "no specialist referral needed" contradicted the page, b70dfd source slug rome-v → aga-2018 and differential table rows rewritten from the page); b70d98 retired (impedance gas-vs-liquid fact no longer on the page); new b70e41 (persistent regurgitation on GERD therapy → rumination; antisecretory drugs may worsen it, BPA 1 + Rome V).
+- [[hereditary-hemochromatosis]] — 21 → 22 notes: fe7019 answer was AUD alone, page says AUD **and** NAFLD; fe700e supplements = vitamin C **and** iron; fe7010 chelation triggers reworded to "intolerant/refractory, or phlebotomy could harm"; fe7017 "under 30 / severe" → page's "atypical — younger, endocrine or cardiac involvement"; fe7018 CPPD claim removed (not on page); fe7005, fe700b, fe700c, fe7013, fe7014 Back Extra aligned with page; Back Extra table cells recopied; new fe701a (compound heterozygote / H63D homozygote → treat cofactors before iron removal).
+- [[iron-overload-and-iron-metabolism]] — 0 notes, deliberately: every actionable fact is owned and carded on hereditary-hemochromatosis. page_updated bumped.
+
+**Card quality review (`review-queue.py --cards 10`):**
+- colorectal-cancer — 13 → 12: cc101a retired ("insufficient evidence" stance), cc1020 lost the <12-nodes bullet (owned by cc101c), c7b103 invented "TAE" abbreviation replaced, surveillance-interval table added to c7b101 Back Extra.
+- gastrointestinal-stromal-tumor — 13 → 12: d10003 merged into d10002 (resect by site).
+- li-rads — 12 → 12: 1f6a8c Back Extra wrongly called GS 22 the only Level 1 Strong statement.
+- chronic-diarrhea — 8 → 8: c91004 exclusion wording matched to page.
+- ercp-quality-indicators — 8 → 8: "ampullary" oedema; fluoroscopy time "may" correlate poorly.
+- hepatitis-c-in-pregnancy — 7 → 7: 7c1003 "vaginal delivery preferred" not on page → "delivery mode does not change risk"; 7c1004 dropped an off-page FDA line.
+- radiofrequency-ablation, functional-dysphagia, sphincter-of-oddi-dysfunction, baclofen, anal-cancer-screening, iron-overload-and-iron-metabolism — no change needed.
+- early-onset-colorectal-cancer — 6 → 6, no change needed.
+- globus — 6 → 6: e40004 Back Extra named gabapentin among the neuromodulators that beat PPIs; page names amitriptyline, paroxetine, flupenthixol/melitracen.
+- Skipped gastroenteropancreatic-neuroendocrine-tumors (NCCN-sourced, pending Nick's EULA decision).
+
+**Build:** `build-anki.mjs` clean for every touched file; remaining problems are the standing cards-stale backlog.
+
+---
+
 ## [2026-12-15] lint | Quality review release sweep ($10 cap, manual)
 
 **Queue:** `review-queue.py --pages 10` top 10 = 9 NCCN-sourced pages (skipped pending Nick's EULA decision) + [[pancreatic-fluid-collection-drainage]] (4,224 words, 2 unverified sources — too large to review *and* verify on $10). Took the cheapest stamps from `--pages 40` instead: verify-only pages whose one unverified source page could be checked first.
