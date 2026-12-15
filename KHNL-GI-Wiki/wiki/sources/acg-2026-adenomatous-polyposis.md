@@ -110,7 +110,7 @@ Extraintestinal surveillance: baseline **thyroid ultrasound by age 18** in FAP/A
 - **Figure 3** — ***APC* genotype–phenotype map** by codon: classic FAP 1250–1464; attenuated FAP 1–157, 311–412 and 1595–2843; desmoid tumors 1400–1493; CHRPE 148–2043; thyroid cancer 140–1309.
 - **Figure 4** — 15 panels of extraintestinal and intestinal manifestations of FAP (desmoid on computed tomography and intraoperatively; mandibular osteomas; CHRPE; epidermoid cyst; SS I/II/III duodenal polyposis; small and large ampullary adenoma; attenuated and classic colorectal polyposis; ileal pouch polyposis).
 - **Figure 5** — 11 panels of **high-risk endoscopic gastric lesions** (white mucosal patch in white light, narrow band imaging and before/after endoscopic submucosal dissection; polypoid mounds; pyloric gland adenoma; carpeting of proximal polyposis). **Captured and embedded on [[familial-adenomatous-polyposis]]** (`raw/assets/fap-2026-high-risk-gastric-lesions-12.png`).
-- **Figure 6** — **endoscopic and thyroid surveillance by syndrome** (FAP · AFAP/MAP · *POLE*/*POLD1*/*NTHL1*/*AXIN2*/*MLH3*/*MSH3*/*MBD4* · CPUE). Rendered as a table on [[familial-adenomatous-polyposis]] and [[colonic-polyposis-of-unknown-etiology]].
+- **Figure 6** — **endoscopic and thyroid surveillance by syndrome** (FAP · AFAP/MAP · *POLE*/*POLD1*/*NTHL1*/*AXIN2*/*MLH3*/*MSH3*/*MBD4* · CPUE). Rendered per syndrome: the *POLE*/*POLD1*/*NTHL1*/*AXIN2*/*MLH3*/*MSH3*/*MBD4* rows on [[polymerase-proofreading-associated-polyposis]], the CPUE rows on [[colonic-polyposis-of-unknown-etiology]].
 
 ### Epidemiology and natural history worth carrying
 

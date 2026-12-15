@@ -3,7 +3,7 @@ title: "Acute Pancreatitis"
 category: disease-script
 tags: [pancreatitis, acute-pancreatitis, hpb, gallstone-pancreatitis, necrotizing-pancreatitis, ercp, bisap, fluid-resuscitation, nutrition]
 created: 2026-05-07
-updated: 2026-12-04
+updated: 2026-12-15
 sources: [ueg-epc-2026-acute-pancreatitis-pain, acg-2024-acute-pancreatitis, asge-2016-pancreatic-fluid-collections, asge-2015-benign-pancreatic-disease, demadaria-2022-waterfall, aga-2024-pregnancy-gi-liver, aga-2022-recurrent-pancreatitis-endoscopy, asge-2023-post-ercp-pancreatitis, aga-2020-cpu-pancreatic-necrosis, aga-2018-initial-management-acute-pancreatitis, bsg-2017-common-bile-duct-stones, idsa-2016-candidiasis, banks-2013-revised-atlanta-classification, wu-2008-bisap-score, sages-2026-walled-off-pancreatic-necrosis, aspen-sccm-2016-critical-care-nutrition, iap-2025-acute-pancreatitis]
 ---
 
@@ -38,29 +38,27 @@ sources: [ueg-epc-2026-acute-pancreatitis-pain, acg-2024-acute-pancreatitis, asg
 
 **Diagnostic criteria — 2 of 3 required** [[acg-2024-acute-pancreatitis]]:
 
-1. Typical abdominal pain (epigastric, often radiating to the back; persistent, severe; worse with eating; nausea/vomiting [N/V])
+1. Typical abdominal pain (epigastric, often radiating to the back; persistent, severe; worse with eating; nausea/vomiting)
 2. Serum lipase or amylase **>3× upper limit of normal (ULN)**
 3. Characteristic imaging findings (computed tomography [CT], magnetic resonance imaging [MRI], or ultrasound [US])
 
-**Lipase preferred over amylase:** more sensitive, longer elevation window (days vs. 24h), higher specificity for pancreatitis; amylase elevated in many non-pancreatic conditions
-
-**CT with contrast is not needed to make the diagnosis** in most cases — reserve it for an uncertain diagnosis, no clinical improvement at 48–72 hours, suspected necrosis or another complication, or to look for an underlying cause (see [[#Imaging]]).
+- Contrast CT is **not needed for the diagnosis** in most cases — when to get it: [[#Imaging]].
 
 **Etiology — workup:**
 
-| Cause | Clue | Test |
+| Cause | Clue / threshold | Test |
 |---|---|---|
-| **Gallstones (40%–70%)** | Prior biliary symptoms | Right upper quadrant (RUQ) ultrasound in **all** patients with acute pancreatitis (AP); **repeat US 1 week later if the initial study is inconclusive** (accuracy is higher on the repeat) — American College of Gastroenterology (ACG) 2024 Rec 1 (conditional, very low) |
-| **Alcohol (25%–35%)** | Do not attribute unless **>5 years** of moderate/heavy use; "heavy" generally **>50 g/day** (likely higher). Clinically evident AP in only **up to 5%** of heavy drinkers | History |
-| **Hypertriglyceridemia** | In the absence of gallstones and significant alcohol history, obtain a fasting triglyceride (TG) — considered causal preferably if **>1,000 mg/dL** (Key concept 2) | Fasting lipid panel |
+| **Gallstones (40%–70%)** | Prior biliary symptoms | Right upper quadrant (RUQ) US in **all** patients with acute pancreatitis (AP); inconclusive → **repeat ~1 week later** (accuracy higher on the repeat) — American College of Gastroenterology (ACG) 2024 Rec 1 (conditional, very low) |
+| **Alcohol (25%–35%)** | Attribute only if **>5 years** of moderate/heavy use; heavy generally **>50 g/day** (likely higher); clinically evident AP in only **up to 5%** of heavy drinkers | History |
+| **Hypertriglyceridemia** | No gallstones and no significant alcohol history → fasting triglyceride (TG); causal preferably if **>1,000 mg/dL** (Key concept 2) | Fasting lipid panel |
 | **Medications** | [[thiopurines\|Azathioprine]], didanosine (DDI), valproate, furosemide, etc. | Medication review |
-| **Post-[[ercp\|endoscopic retrograde cholangiopancreatography (ERCP)]]** | Develops within hours of procedure | Clinical context |
-| **Hypercalcemia** | Hyperparathyroidism | Serum calcium, parathyroid hormone (PTH) |
-| **[[hereditary-pancreatitis\|Genetic]]** | Young, recurrent, family history | PRSS1, SPINK1, CFTR mutation panel |
+| **Post-[[ercp\|endoscopic retrograde cholangiopancreatography (ERCP)]]** | Within hours of the procedure | Clinical context |
+| **Hypercalcemia** | Hyperparathyroidism | Calcium, parathyroid hormone (PTH) |
+| **[[hereditary-pancreatitis\|Genetic]]** | Young, recurrent, family history | PRSS1, SPINK1, CFTR panel |
 | **[[autoimmune-pancreatitis\|Autoimmune pancreatitis (AIP) type 1]]** | Immunoglobulin G4-related disease (IgG4-RD) features; older male; bile duct involvement | IgG4 level; MRI pancreas |
-| **Idiopathic (IAP)** | No etiology after initial labs (incl. lipid and calcium) and imaging (transabdominal US, magnetic resonance cholangiopancreatography [MRCP]). **Age >40 with no etiology → consider a pancreatic tumor** (Key concept 3) | Refer for **repeat outpatient US + TG level** (the inpatient workup often misses gallstones/high TG). Then [[endoscopic-ultrasound\|endoscopic ultrasound (EUS)]] and/or [[mri-mrcp\|MRCP]] (ACG 2024 Rec 2, conditional/very low). **Routine ERCP should NOT be performed** — it raises post-ERCP pancreatitis (PEP) risk |
+| **Idiopathic** | No cause after initial labs (incl. lipid, calcium) and imaging (transabdominal US, magnetic resonance cholangiopancreatography [MRCP]). **Age >40 → consider a pancreatic tumor** (Key concept 3) | **Repeat outpatient US + TG** (inpatient workup often misses gallstones/high TG), then [[endoscopic-ultrasound\|endoscopic ultrasound (EUS)]] and/or [[mri-mrcp\|MRCP]] (ACG 2024 Rec 2, conditional/very low). **No routine ERCP** — raises post-ERCP pancreatitis (PEP) risk |
 
-**Recurrence:** a recurrent attack of AP occurs in **~20%–29%** of patients after an initial attack, even when an etiology has been established; more common in men, smokers, and alcohol-related disease.
+- **Recurrence:** **~20%–29%** after a first attack, even with an established cause; more common in men, smokers, alcohol-related disease.
 
 ### Severity Assessment
 
@@ -88,10 +86,10 @@ sources: [ueg-epc-2026-acute-pancreatitis-pain, acg-2024-acute-pancreatitis, asg
 | Renal — creatinine (µmol/L) | ≤134 | 134–169 | 170–310 | 311–439 | >439 |
 | Cardiovascular — systolic BP (mm Hg), **off inotropes** | >90 | <90, fluid responsive | <90, **not** fluid responsive | <90, pH <7.3 | <90, pH <7.2 |
 
-- **FiO₂ for non-ventilated patients:** room air 21% · 2 L/min 25% · 4 L/min 30% · 6–8 L/min 40% · 9–10 L/min 50%.
-- **Pre-existing chronic renal failure:** score on the **further deterioration from baseline** — no formal correction exists for a baseline creatinine ≥1.4 mg/dL (≥134 µmol/L).
-- **SOFA is preferred** when the patient is managed in critical care, where inotropic and respiratory support are accounted for.
-- **Re-score daily in the early phase** — convenient points are 24 h, 48 h and 7 days. Persistent SIRS means treating the patient as severe until organ failure declares itself.
+- **FiO₂, non-ventilated:** room air 21% · 2 L/min 25% · 4 L/min 30% · 6–8 L/min 40% · 9–10 L/min 50%.
+- **Chronic renal failure:** score the **further deterioration from baseline** (no formal correction for baseline creatinine ≥1.4 mg/dL [≥134 µmol/L]).
+- **SOFA preferred** in critical care (accounts for inotropic and respiratory support).
+- **Re-score daily early** (24 h, 48 h, 7 days); persistent SIRS → treat as severe until organ failure declares itself.
 
 **Morphologic classification:** necrotizing AP (usually synonymous with moderately severe/severe) vs interstitial/edematous AP (usually mild). **Pancreatic necrosis** = diffuse or focal nonviable pancreatic parenchyma **>3 cm in size or >30% of the pancreas**.
 
@@ -117,7 +115,7 @@ sources: [ueg-epc-2026-acute-pancreatitis-pain, acg-2024-acute-pancreatitis, asg
 | **A** | **Age >60 y** |
 | **P** | **Pleural effusion** on chest radiograph or CT |
 
-- Mortality by score (validation): **0–1 → 0.1%–0.5% · 2 → 1.9% · 3 → 5.3% · 4 → 12.7% · 5 → 22.5%**. **≥3 marks the substantially increased-risk group**; ~60% present with <2. No more accurate than APACHE II (area under the curve 0.82 vs 0.83) — its advantage is being computable at 24 h.
+- Mortality by score: **0–1 → 0.1%–0.5% · 2 → 1.9% · 3 → 5.3% · 4 → 12.7% · 5 → 22.5%**; **≥3 = substantially increased risk**; ~60% present with <2. No more accurate than APACHE II — its advantage is being computable at 24 h.
 - **Watch the mild patient through the first 48 hours** (Key concept 8); organ failure and/or SIRS → **monitored bed** (Key concept 6).
 
 ---
@@ -126,13 +124,13 @@ sources: [ueg-epc-2026-acute-pancreatitis-pain, acg-2024-acute-pancreatitis, asg
 
 *Workup of recurrent or unexplained episodes: see [[recurrent-acute-pancreatitis]].*
 
-- **[[peptic-ulcer-disease|Peptic ulcer disease]] / perforation** — perforated duodenal ulcer (DU); free air on upright chest X-ray (CXR) or CT; peritoneal signs
-- **[[acute-cholecystitis|Acute cholecystitis]]** — RUQ pain, Murphy's sign, fever; US shows gallbladder wall thickening; mildly elevated lipase possible
-- **[[acute-mesenteric-ischemia|Mesenteric ischemia]]** — "pain out of proportion to exam"; lactic acidosis; CT angiography
-- **Intestinal obstruction** — colicky pain; distension; air-fluid levels
-- **Aortic aneurysm / dissection** — tearing pain radiating to back; pulsatile mass; hemodynamic instability
-- **ST-elevation myocardial infarction (STEMI; inferior)** — can present with epigastric pain; electrocardiogram (ECG) essential in atypical presentations
-- **Diabetic ketoacidosis (DKA)** — lipase may be modestly elevated in DKA without pancreatitis; clinical context
+- **[[peptic-ulcer-disease|Perforated peptic ulcer]]** — free air on upright chest X-ray or CT; peritoneal signs
+- **[[acute-cholecystitis|Acute cholecystitis]]** — RUQ pain, Murphy's sign, fever; gallbladder wall thickening on US; lipase may be mildly elevated
+- **[[acute-mesenteric-ischemia|Mesenteric ischemia]]** — pain out of proportion to exam; lactic acidosis; CT angiography
+- **Intestinal obstruction** — colicky pain, distension, air-fluid levels
+- **Aortic aneurysm / dissection** — tearing pain to the back; pulsatile mass; instability
+- **Inferior myocardial infarction** — epigastric pain; electrocardiogram in atypical presentations
+- **Diabetic ketoacidosis** — lipase may be modestly elevated without pancreatitis
 
 ---
 
@@ -144,36 +142,23 @@ sources: [ueg-epc-2026-acute-pancreatitis-pain, acg-2024-acute-pancreatitis, asg
 
 | Test | Purpose |
 |---|---|
-| Lipase | Diagnosis — **>3× ULN** confirmatory. ⚠ Once AP is diagnosed, **do not follow serial lipase/amylase** — no relationship to severity, prognosis, refeeding or discharge. Amylase is **normal on admission in up to 1 in 5** and normalizes faster |
-| Liver function tests (LFTs) (alanine aminotransferase [ALT], aspartate aminotransferase [AST], bilirubin, alkaline phosphatase [ALP]) | Elevated **bilirubin** is the signal for a persistent common bile duct (CBD) stone — it drives the ERCP decision |
-| Basic metabolic panel / creatinine | Renal organ failure; severity risk factor |
-| Complete blood count / hematocrit | Severity risk factor; a **falling** HCT is a resuscitation target |
-| BUN | Severity risk factor and the **primary resuscitation target** |
-| Triglycerides, calcium (with PTH) | Etiology — fasting TG, hypercalcemia |
-| CRP | Predictive of moderately severe/severe disease |
+| Lipase | Diagnosis (**>3× ULN**); preferred over amylase — more sensitive and specific, stays elevated days (amylase ~24 h), amylase also rises in many non-pancreatic conditions and is **normal on admission in up to 1 in 5**. ⚠ **No serial lipase/amylase** once diagnosed — no relationship to severity, prognosis, refeeding or discharge |
+| Liver function tests (bilirubin, aminotransferases, alkaline phosphatase) | Elevated **bilirubin** = signal of a persistent common bile duct (CBD) stone — drives the ERCP decision |
+| BUN, HCT, creatinine | Severity risk factors / renal organ failure; **falling BUN and HCT** = resuscitation targets |
+| Triglycerides, calcium (with PTH) | Etiology |
+| CRP | Predicts moderately severe/severe disease |
 | IgG4 | If [[autoimmune-pancreatitis\|autoimmune pancreatitis]] suspected |
 
 ### Imaging
 
-**Ultrasound (right upper quadrant):**
+**CT with intravenous (IV) contrast** ([[acg-2024-acute-pancreatitis]]):
 
-- First-line imaging — **in all patients with AP**, to evaluate for cholelithiasis (ACG 2024 Rec 1, conditional/very low).
-- **Repeat the ultrasound if the first study is inconclusive** — accuracy is higher on a study repeated ~1 week later.
-- Pancreas often not well visualized due to bowel gas.
+- **>90% sensitivity and specificity** for the diagnosis, but **routine admission CT is unwarranted** — reserve for an unclear diagnosis, **no improvement within 48–72 hours** (Key concept 1), suspected necrosis or other complication, or an underlying cause.
+- Severity = Revised Atlanta (organ failure), not a CT index; ACG 2024 gives **no CT Severity Index (CTSI) threshold**.
 
-**CT with intravenous (IV) contrast (CECT):**
+**MRI / MRCP** ([[acg-2024-acute-pancreatitis]]): **comparable to CT** early. Choose it for **contrast allergy or renal insufficiency** (necrosis visible on non-gadolinium T2 images) and for **CBD stones or pancreatic duct disruption**. Costlier, slower, hard if claustrophobic.
 
-- **>90% sensitivity and specificity for the diagnosis** — but **routine early/at-admission CT is unwarranted.** Reserve it for an unclear diagnosis or failure to improve **within 48–72 hours** (Key concept 1).
-- **Severity is graded by the Revised Atlanta Classification (persistent organ failure), not by a CT index** — see [[#Severity Assessment]]. The **CT Severity Index (Balthazar grade + necrosis score)** correlates necrosis and collections with complications, but ACG 2024 gives **no CTSI numeric threshold**; its point values sit in the radiology literature [[acg-2024-acute-pancreatitis]].
-
-**MRI / MRCP** ([[acg-2024-acute-pancreatitis]]):
-
-- **Comparable to CT in early assessment.** Its advantages: usable in **contrast allergy and renal insufficiency** (necrosis is diagnosable on non-gadolinium T2-weighted images), and more accurate for **CBD stones and pancreatic duct disruption**. Costlier, slower, hard in the claustrophobic patient.
-
-**[[endoscopic-ultrasound|EUS]] — the preferred test when the cause is unexplained** ([[aga-2022-recurrent-pancreatitis-endoscopy|American Gastroenterological Association (AGA) 2022]] best practice advice [BPA] 1), after an unrevealing history, medication review, labs (TG, calcium) and noninvasive imaging. Equivalent to [[mri-mrcp|MRCP]] for an initial CBD stone, and therapeutic in the same session via [[ercp|ERCP]].
-
-- ⚠ **Timing: wait 2–6 weeks after the attack resolves** — persistent inflammation obscures subtle lesions. ⚠ **Occult ampullary or pancreatobiliary malignancy in up to 5%** after a single unexplained attack, **12%** with [[recurrent-acute-pancreatitis|recurrent AP]].
-- Diagnostic yield, the EUS-versus-MRCP comparison, the [[pancreas-divisum|pancreas divisum]] and sphincter decisions, and the full algorithm: **[[recurrent-acute-pancreatitis]]**.
+**[[endoscopic-ultrasound|EUS]] — preferred test when the cause is unexplained** after history, medication review, labs (TG, calcium) and noninvasive imaging ([[aga-2022-recurrent-pancreatitis-endoscopy|American Gastroenterological Association (AGA) 2022]] best practice advice [BPA] 1); equals [[mri-mrcp|MRCP]] for an initial CBD stone and can proceed to [[ercp|ERCP]] in the same session. Timing after the attack, occult-malignancy yield and the full algorithm: [[recurrent-acute-pancreatitis]].
 
 ---
 
@@ -191,18 +176,16 @@ sources: [ueg-epc-2026-acute-pancreatitis-pain, acg-2024-acute-pancreatitis, asg
 | **Hypovolemia present** | Bolus **10 mL/kg**, then continue |
 | **Most patients, first 24 h** | Total **3–4 L**, depending on BMI |
 
-- **Monitor** heart rate, blood pressure, urine output, and above all a **falling HCT and falling BUN**; ACG 2024 gives no target number or timing for either. **Reassess within 6 hours and again over 24–48 hours**, aiming to bring the BUN down (Key concept 12). Hydration matters most in the **first 24 hours** (Key concept 11).
-- **Caution with cardiac or renal comorbidity** (Key concept 10) — over-resuscitation causes abdominal compartment syndrome and pulmonary edema.
-  - **Thresholds** (no US guideline defines them; International Association of Pancreatology [IAP] 2025 Q 45–47, [[iap-2025-acute-pancreatitis]]): intra-abdominal hypertension (IAH) = sustained or repeated intra-abdominal pressure **>12 mm Hg**; abdominal compartment syndrome = sustained pressure **>20 mm Hg** (with or without abdominal perfusion pressure <60 mm Hg) **plus new or worsening organ dysfunction**. Measure intra-abdominal pressure in **severe** AP and recheck periodically if >12 mm Hg (Good Practice Statements). IAH → drain ascites/collections percutaneously, relieve pain, decompress with nasogastric or rectal tubes, avoid a positive cumulative fluid balance (Conditional; low quality).
+- **Monitor** heart rate, blood pressure, urine output, and above all a **falling HCT and BUN** (no target number given). **Reassess within 6 hours, then over 24–48 hours** (Key concept 12). Hydration matters most in the **first 24 hours** (Key concept 11).
+- **Caution with cardiac or renal comorbidity** (Key concept 10) — over-resuscitation → abdominal compartment syndrome, pulmonary edema.
+  - Thresholds (no US guideline defines them; International Association of Pancreatology [IAP] 2025 Q 45–47, [[iap-2025-acute-pancreatitis]]): intra-abdominal hypertension (IAH) = sustained/repeated pressure **>12 mm Hg**; abdominal compartment syndrome = sustained **>20 mm Hg** (± abdominal perfusion pressure <60 mm Hg) **plus new/worsening organ dysfunction**. Measure in **severe** AP; recheck periodically if >12 mm Hg (Good Practice Statements). IAH → percutaneous drainage of ascites/collections, analgesia, nasogastric/rectal decompression, avoid positive cumulative fluid balance (Conditional; low quality).
 
 > [!pearl] "Do not miss the goal", not goal-directed therapy
 > The target is negative: **do not let the BUN or HCT rise in the first 24–48 h, and do not let SIRS or renal insufficiency appear.** Once either has happened the window is gone, and mild disease can progress ([[acg-2024-acute-pancreatitis]]).
 
-**Why moderate** — the **WATERFALL** randomized controlled trial (RCT), halted early for safety [[demadaria-2022-waterfall]]: aggressive LR (20 mL/kg bolus → 3 mL/kg/h) versus moderate (≤10 mL/kg → 1.5 mL/kg/h) gave **no reduction** in progression to moderately severe/severe disease (22.1% vs 17.3%) while **roughly tripling fluid overload** (20.5% vs 6.3%; adjusted relative risk 2.85, 95% confidence interval [CI] 1.36–5.94).
-- **Scope limit:** patients already meeting criteria for moderately severe or severe disease at baseline were **excluded**, so the trial does not address resuscitation of established severe AP.
-- **Stop rule:** fluids stopped once oral feeding is tolerated for 8 h — as early as **20 h** after randomization on the moderate protocol.
+**Why moderate** — WATERFALL randomized controlled trial (RCT), stopped early for safety [[demadaria-2022-waterfall]]: aggressive LR (20 mL/kg bolus → 3 mL/kg/h) vs moderate (≤10 mL/kg → 1.5 mL/kg/h) — **no less progression** to moderately severe/severe (22.1% vs 17.3%), **~3× the fluid overload** (20.5% vs 6.3%). Excluded patients already moderately severe/severe at baseline; fluids stopped once oral feeding tolerated for 8 h.
 
-**Do not use hydroxyethyl starch** ([[aga-2018-initial-management-acute-pancreatitis]] Rec 1B — conditional, very low): no mortality benefit, and **significantly more multiple organ failure** in one trial (odds ratio [OR] 3.86; 95% CI 1.24–12.04). AGA 2018's perfusion targets stand (heart rate, mean arterial pressure, central venous pressure, urine output, BUN, hematocrit — Rec 1A), but it made **no recommendation** on rate, volume, duration, or saline versus Ringer's lactate; the newer ACG 2024 rates and LR preference above govern.
+**Do not use hydroxyethyl starch** ([[aga-2018-initial-management-acute-pancreatitis]] Rec 1B — conditional, very low): no mortality benefit, **more multiple organ failure** in one trial (odds ratio [OR] 3.86; 95% confidence interval 1.24–12.04). AGA 2018 perfusion targets (heart rate, mean arterial pressure, central venous pressure, urine output, BUN, HCT — Rec 1A) stand; it made **no recommendation** on rate, volume, duration or fluid type — ACG 2024 governs.
 
 ```mermaid
 flowchart TD
@@ -223,13 +206,9 @@ flowchart TD
 
 ### 2. Pain Management
 
-[[acg-2024-acute-pancreatitis|ACG 2024]] and [[aga-2018-initial-management-acute-pancreatitis|AGA 2018]] make no analgesic recommendation. The guidance below is European — [[ueg-epc-2026-acute-pancreatitis-pain|United European Gastroenterology/European Pancreatic Club (UEG/EPC) 2026]]: 39 of its 41 statements are weak, over half are ungraded good practice statements and the graded evidence is mostly low or very low certainty, and **it gives no drug doses or intervals**. Numbers in brackets are its statement numbers; GPS = ungraded good practice statement.
+[[acg-2024-acute-pancreatitis|ACG 2024]] and [[aga-2018-initial-management-acute-pancreatitis|AGA 2018]] make no analgesic recommendation. Guidance below is European — [[ueg-epc-2026-acute-pancreatitis-pain|United European Gastroenterology/European Pancreatic Club (UEG/EPC) 2026]]: 39 of 41 statements weak, mostly low/very low certainty, **no drug doses or intervals**. Numbers = its statement numbers; GPS = ungraded good practice statement.
 
-**Assess**
-- Unidimensional scale — **numerical rating scale (NRS) preferred** over the visual analogue scale (GPS 3.3)
-- **Reassess every 5–60 min by intensity** (GPS 3.2); from general acute-pain data, every 5–15 min if severe (NRS >6), every 30–60 min if moderate (NRS <7)
-
-**Treat**
+- **Assess:** **numerical rating scale (NRS) preferred** over visual analogue scale (GPS 3.3); **reassess every 5–60 min by intensity** (GPS 3.2) — every 5–15 min if severe (NRS >6), 30–60 min if moderate (NRS <7)
 
 ```mermaid
 flowchart TD
@@ -250,63 +229,62 @@ flowchart TD
 *[[ueg-epc-2026-acute-pancreatitis-pain|UEG/EPC 2026 Pain Management in Acute Pancreatitis]]*
 *NSAIDs = nonsteroidal anti-inflammatory drugs · IV = intravenous · PO = by mouth · NRS = numerical rating scale (0–10) · PAMORAs = peripherally acting μ-opioid receptor antagonists*
 
-- Figure notes: **cyclooxygenase-2 (COX-2)-selective NSAIDs** may give better relief and reduce severity; **epidural can replace strong opioids where available**; neuromodulation = acupuncture and transcutaneous electrical nerve stimulation. Laxative/opioid-antagonist options: [[pamoras]]
-- **Mild–moderate pain:** World Health Organization (WHO) analgesic ladder may suffice. **Severe pain:** opioids may be warranted **from presentation**; a step-down approach may fit better (4.1, weak, very low)
-- **Strong opioids — especially buprenorphine and pentazocine — suggested** over non-opioids: better pain control, less rescue analgesia (4.2, weak, low)
-- NSAIDs do not increase adverse events or worsen severity (underpowered studies); **COX-2 inhibitors (parecoxib with celecoxib or imrecoxib) may reduce progression to severe AP** (4.4, weak, low). Parecoxib lacks approval in many countries; weigh NSAID renal and GI-bleeding risk in patients prone to organ failure
-- **Patient-controlled analgesia (PCA): use with caution** (4.5, weak, very low) — IV hydromorphone PCA vs intramuscular pethidine RCT: more fluid collections and adverse events, halted early
-- **Against unconventional analgesics** (e.g., anticonvulsants, anxiolytics) in routine practice (4.6–4.7, weak, very low)
-- **Local complications** contributing to pain: identify and treat; pain relief from drainage, necrosectomy or ERCP is unproven (GPS 4.8)
-- During refeeding, non-opioids may be preferable (opioid GI effects) (GPS 7.1)
+- Figure notes: **cyclooxygenase-2 (COX-2)-selective NSAIDs** may give better relief and reduce severity; **epidural can replace strong opioids where available**; neuromodulation = acupuncture, transcutaneous electrical nerve stimulation. Laxative/opioid-antagonist options: [[pamoras]]
+
+| Topic | UEG/EPC 2026 | Statement |
+|---|---|---|
+| Ladder | Mild–moderate: World Health Organization (WHO) ladder may suffice. Severe: opioids may be warranted **from presentation**; step-down may fit better | 4.1, weak, very low |
+| Strong opioids | **Suggested** over non-opioids (esp. buprenorphine, pentazocine) — better control, less rescue | 4.2, weak, low |
+| NSAIDs | No more adverse events or severity (underpowered); **COX-2 inhibitors (parecoxib with celecoxib or imrecoxib) may reduce progression to severe AP**. Parecoxib unapproved in many countries; weigh renal and GI-bleeding risk | 4.4, weak, low |
+| Patient-controlled analgesia (PCA) | **Use with caution** (hydromorphone PCA RCT halted early: more collections, adverse events) | 4.5, weak, very low |
+| Unconventional analgesics (anticonvulsants, anxiolytics) | Against, routinely | 4.6–4.7, weak, very low |
+| Local complications | Identify and treat; pain relief from drainage, necrosectomy or ERCP unproven | GPS 4.8 |
+| Refeeding | Non-opioids may be preferable (opioid GI effects) | GPS 7.1 |
 
 > [!pitfall] Opioid-safety worries should not delay analgesia
 > In severe AP pain, safety concerns should not delay timely opioids — evidence suggests opioids may not increase adverse outcomes; associations with worse AP are likely confounded by severity (4.3, weak, low; [[ueg-epc-2026-acute-pancreatitis-pain]]).
 
 **Epidural analgesia — the statements conflict**
-- With standard care, superior relief, particularly in severe AP — "we recommend" where local expertise exists (GPS 5.1, weak)
-- Benefit on complications and hospital outcomes uncertain → **suggest against until better research** (5.2, weak, low)
-- **Safe**, low risk of serious complications (transient hypotension most common) → **may be considered where expertise exists**, with strict aseptic technique and close monitoring (5.3, **strong**, moderate)
-- Anticoagulants and antiplatelets need periprocedural management (median interruption 17 h and 2.5 days in one series)
-- Thoracic epidural: an option in severe AP when opiates are needed for an extended period; in an intensive care unit (ICU) RCT it cut opioid need but lengthened invasive ventilation (7.2 comment)
+- Superior relief with standard care, esp. severe AP — "we recommend" where local expertise exists (GPS 5.1, weak)
+- Benefit on complications/outcomes uncertain → **suggest against until better research** (5.2, weak, low)
+- **Safe** (transient hypotension commonest) → **may be considered where expertise exists**, strict asepsis, close monitoring (5.3, **strong**, moderate); anticoagulants/antiplatelets need periprocedural management
+- Thoracic epidural: option in severe AP needing opiates for an extended period (7.2 comment)
 
-**Pregnancy and children**
-- **Pregnancy: NSAIDs contraindicated in the third trimester**; epidural may relieve pain better than opioid infusions, with similar maternal and foetal outcomes (8.4, weak, very low)
-- **Children:** opioid vs non-opioid does not appear to change stay or ICU admission (8.1, weak, very low); oral feeding does not increase pain and may be considered (8.2, weak, low); multidisciplinary pain management may be considered (GPS 8.3)
+**Special populations**
+- **Pregnancy: NSAIDs contraindicated in the third trimester**; epidural may relieve pain better than opioid infusions, similar maternal and foetal outcomes (8.4, weak, very low)
+- **Children:** opioid vs non-opioid does not appear to change stay or intensive care admission (8.1, weak, very low); oral feeding does not increase pain, may be considered (8.2, weak, low); multidisciplinary pain management (GPS 8.3)
 
 **At discharge**
-- Persistent or recurrent pain in ~20% of discharged patients; no evidence that scheduled visits or scheduled imaging help (GPS 9.1, 9.2, 9.4). Recurrent or escalating pain, or suspected complications → imaging may be indicated (GPS 9.2, 9.4)
-- **Opioids may be considered at discharge in both alcohol- and biliary-etiology AP** (GPS 9.6); recurrent AP may carry a higher risk of needing them (9.7, weak, very low)
-- **When opioids are needed, set a clear follow-up plan** to limit prolonged use; continued use >90 days after discharge is reported, and higher in-hospital and discharge pain scores are risk factors
+- Persistent/recurrent pain in ~20%; scheduled visits or imaging not shown to help; image for recurrent/escalating pain or suspected complications (GPS 9.1, 9.2, 9.4)
+- **Opioids may be considered at discharge** in alcohol- and biliary-etiology AP (GPS 9.6); recurrent AP may need them more (9.7, weak, very low). **Set a clear follow-up plan** to limit prolonged use (>90 days reported; higher pain scores = risk factor)
 
 ### 3. Nutrition
 
 **Mild AP** ([[acg-2024-acute-pancreatitis]]):
 
-- *"We suggest **early oral feeding (within 24–48 hr) as tolerated** compared with the traditional NPO approach"* (Rec 10 — conditional, low quality). Feeding does **not** wait for lipase to normalize or for pain to resolve.
+- *"We suggest **early oral feeding (within 24–48 hr) as tolerated** compared with the traditional NPO approach"* (Rec 10 — conditional, low quality) — not waiting for lipase to normalize or pain to resolve.
 - *"We suggest initial oral feeding with a **low-fat solid diet** rather than a stepwise liquid-to-solid approach"* (Rec 11 — conditional, low quality).
-- Caution: discharging a patient with persistent nausea despite early eating can result in readmission for recurrent AP.
+- Discharging a patient with persistent nausea can mean readmission for recurrent AP.
 
 **Moderately severe / severe AP** ([[acg-2024-acute-pancreatitis]]):
 
-- **Feed enterally — it prevents infectious complications**, and against total parenteral nutrition (TPN) it reduced infection, organ failure **and mortality** (Key concept 18). **[[nutrition-in-hospitalized-patients|Parenteral nutrition]] only when the enteral route is impossible, not tolerated, or not meeting needs** (Key concept 19).
-- **Nasogastric is preferred over nasojejunal** — comparable safety and efficacy (Key concept 20); by tube, **continuous infusion** beats cyclic or bolus, and a small-peptide/medium-chain-TG formula may improve tolerance.
+- **Feed enterally** — vs total parenteral nutrition (TPN) it reduced infection, organ failure **and mortality** (Key concept 18). **[[nutrition-in-hospitalized-patients|Parenteral nutrition]] only if enteral is impossible, not tolerated, or not meeting needs** (Key concept 19).
+- **Nasogastric preferred over nasojejunal** — comparable safety and efficacy (Key concept 20); **continuous infusion** over cyclic/bolus; small-peptide/medium-chain-TG formula may improve tolerance.
 
-**Timing for the patient who cannot eat** ([[aga-2020-cpu-pancreatic-necrosis]]): **start support within 24–72 hours** (a trial of oral food goes ahead **immediately** in anyone without nausea, vomiting, ileus or obstruction). **Nasoenteric feeding not tolerated, or enteral nutrition expected to run >30 days → [[enteral-access|endoscopic feeding tube]]** — gastrostomy if gastric feeds are tolerated, **direct jejunostomy** if they are not or aspiration risk is high.
+**Cannot eat** ([[aga-2020-cpu-pancreatic-necrosis]]): **start support within 24–72 hours** (oral trial **immediately** if no nausea, vomiting, ileus or obstruction). Nasoenteric feeding not tolerated, or enteral nutrition expected **>30 days** → [[enteral-access|endoscopic feeding tube]] — gastrostomy if gastric feeds tolerated, **direct jejunostomy** if not or high aspiration risk.
 
-**Day counts ACG 2024 does not give** (Society of Critical Care Medicine/American Society for Parenteral and Enteral Nutrition [SCCM/ASPEN] 2016, [[aspen-sccm-2016-critical-care-nutrition]]): mild AP with an unexpected complication or no advance to oral diet within **7 days** → consider specialized nutrition therapy (L1b, Very Low); severe AP with enteral nutrition not feasible → consider parenteral nutrition **after 1 week** from onset (L6, expert consensus).
+**Day counts** (Society of Critical Care Medicine/American Society for Parenteral and Enteral Nutrition [SCCM/ASPEN] 2016, [[aspen-sccm-2016-critical-care-nutrition]]): mild AP with an unexpected complication or no oral diet by **7 days** → consider specialized nutrition therapy (L1b, Very Low); severe AP, enteral not feasible → parenteral nutrition **after 1 week** from onset (L6, expert consensus).
 
 ### 4. Antibiotics
 
-- *"We suggest **against prophylactic antibiotics** in patients with severe AP"* ([[acg-2024-acute-pancreatitis]] Rec 8 — conditional, very low quality). Antibiotics should not be used in **sterile** necrosis (Key concept 15).
-- **This extends to mild disease.** AGA says the same for predicted severe and necrotizing AP (Rec 2 — conditional, low quality) and adds that **there is no role in milder AP either** ([[aga-2018-initial-management-acute-pancreatitis]]). The apparent benefit in older trials **disappeared in trials published after 2002**, which is what the panel weighted.
+- *"We suggest **against prophylactic antibiotics** in patients with severe AP"* ([[acg-2024-acute-pancreatitis]] Rec 8 — conditional, very low quality); none in **sterile** necrosis (Key concept 15).
+- **Mild disease too:** AGA — no prophylaxis in predicted severe/necrotizing AP (Rec 2 — conditional, low quality) and **no role in milder AP** ([[aga-2018-initial-management-acute-pancreatitis]]); older-trial benefit **disappeared in trials published after 2002**.
 
-**Indicated for infected pancreatic necrosis:**
+**Infected pancreatic necrosis:**
 
-- **Do NOT confirm with fine-needle aspiration (FNA).** *"We suggest **against FNA** in patients with suspected infected pancreatic necrosis"* (conditional recommendation, very low quality of evidence — ACG 2024 Rec 9). Diagnose infection clinically/radiologically and treat empirically.
-- Clinical signs: fever, hemodynamic instability despite adequate support, rising WBC/CRP
-- CT finding: gas in necrotic collection (pathognomonic)
-- Use antibiotics **that penetrate necrosis — carbapenems, quinolones, cephalosporins, metronidazole** — largely **to buy time past 4 weeks**; some patients avoid drainage altogether because the infection resolves (Key concept 16).
-- **No routine antifungal** alongside prophylactic or therapeutic antibiotics (Key concept 17). ⚠ [[idsa-2016-candidiasis]] disagrees in a narrower setting — it counts necrotizing pancreatitis as a risk factor justifying **empiric** antifungal therapy *when there is clinical evidence of intra-abdominal infection*, with source control part of the treatment. ACG 2024 is newer and is the gastroenterology society, so **no routine antifungal** is this page's position.
+- *"We suggest **against FNA** [fine-needle aspiration] in patients with suspected infected pancreatic necrosis"* (ACG 2024 Rec 9 — conditional, very low quality). Diagnose clinically/radiologically — fever, instability despite support, rising white blood cell count/CRP; **gas in the collection on CT is pathognomonic** — and treat empirically.
+- Antibiotics **that penetrate necrosis — carbapenems, quinolones, cephalosporins, metronidazole** — mainly **to buy time past 4 weeks**; some avoid drainage as the infection resolves (Key concept 16).
+- **No routine antifungal** (Key concept 17). ⚠ [[idsa-2016-candidiasis]] counts necrotizing pancreatitis as a risk factor justifying **empiric** antifungal therapy *with clinical evidence of intra-abdominal infection*, source control part of treatment; ACG 2024 is newer and the gastroenterology society → **no routine antifungal** here.
 
 ### 5. ERCP
 
@@ -318,20 +296,20 @@ flowchart TD
 | **Acute biliary pancreatitis *without* cholangitis** | *"We suggest **medical therapy over early (within the first 72 hr) ERCP**"* — i.e. **do not** rush to ERCP | **Rec 5 — conditional, low quality** |
 | **No cholangitis and/or [[jaundice\|jaundice]], CBD stone suspected** | Screen with **[[mri-mrcp\|MRCP]] or [[endoscopic-ultrasound\|EUS]] before ERCP**; **diagnostic ERCP should be avoided** | Key concept 14 (ungraded) |
 
-- **The threshold that triggers urgent ERCP absent cholangitis.** In predicted-severe gallstone AP (APACHE >8, Imrie >3, or CRP >150 mg/dL), early (<24 h) ERCP did **not** reduce complications or mortality, though it reduced readmission for recurrent AP/cholangitis. ACG 2024's conclusion: **urgent ERCP is indicated only for cholangitis, or for progressive cholestasis defined by a *rising* bilirubin >3–5 mg/dL in the setting of severe or moderately severe AP.** A single elevated bilirubin that is falling is not the trigger — the trajectory is.
-- Risk of post-ERCP pancreatitis is **higher in the patient with a normal-caliber CBD and normal bilirubin (OR 3.4)** than in the jaundiced patient with a dilated CBD (OR 0.2) — which is exactly why MRCP/EUS is used first in that group.
-- **ERCP with sphincterotomy** does not benefit AP without concurrent biliary obstruction or cholangitis — multiple RCTs.
+- **Urgent ERCP absent cholangitis — the trigger:** **progressive cholestasis = a *rising* bilirubin >3–5 mg/dL in moderately severe or severe AP** (ACG 2024). A single elevated, falling bilirubin is not it — the trajectory is. In predicted-severe gallstone AP (APACHE >8, Imrie >3, or CRP >150 mg/dL), early (<24 h) ERCP did **not** reduce complications or mortality, though it reduced readmission for recurrent AP/cholangitis.
+- PEP risk is **higher with a normal-caliber CBD and normal bilirubin (OR 3.4)** than with jaundice and a dilated CBD (OR 0.2) — hence MRCP/EUS first in that group.
+- **Sphincterotomy** does not benefit AP without biliary obstruction or cholangitis (multiple RCTs).
 
-**Idiopathic AP — what ERCP is and is not for** [[asge-2015-benign-pancreatic-disease]]:
+**Idiopathic AP** [[asge-2015-benign-pancreatic-disease]]:
 
-- **No diagnostic ERCP after a single episode** (Moderate) — the diagnostic yield does not justify the PEP risk. **EUS is the preferred next test in patients >40 y** when history, exam, labs and CT/MRI are unrevealing (Low).
-- In idiopathic recurrent AP with normal EUS/MRCP, ERCP with sphincter of Oddi manometry **may** be considered (Low); **ERCP must not be used** to evaluate **type 3 sphincter of Oddi dysfunction, i.e. pain alone** (**High**). Type criteria, manometry and the EPISOD trial: [[sphincter-of-oddi-dysfunction]].
+- **No diagnostic ERCP after a single episode** (Moderate) — yield does not justify PEP risk; **EUS preferred next test if >40 y** with unrevealing history, exam, labs and CT/MRI (Low).
+- Idiopathic recurrent AP, normal EUS/MRCP: ERCP with sphincter of Oddi manometry **may** be considered (Low); **never ERCP for type 3 sphincter of Oddi dysfunction (pain alone)** (**High**) — [[sphincter-of-oddi-dysfunction]].
 
-**PEP prophylaxis** ([[acg-2024-acute-pancreatitis]]): **rectal indomethacin** for anyone at high risk (Rec 6 — **strong**, moderate quality), plus a **pancreatic duct stent** in high-risk patients **who are already receiving indomethacin** (Rec 7 — conditional, low quality). Baseline PEP incidence spans **1%–30%**; risk factors and the full algorithm: [[asge-2023-post-ercp-pancreatitis]].
+**PEP prophylaxis** ([[acg-2024-acute-pancreatitis]]): **rectal indomethacin** if high risk (Rec 6 — **strong**, moderate quality), plus a **pancreatic duct stent** in high-risk patients **already receiving indomethacin** (Rec 7 — conditional, low quality). Baseline PEP **1%–30%**; risk factors and algorithm: [[asge-2023-post-ercp-pancreatitis]].
 
 ### 6. Necrotizing Pancreatitis (Step-Up Approach)
 
-**Why this section carries the mortality:** necrosis of the gland, peripancreatic tissue, or both complicates **10%–20%** of AP, and mortality reaches **20%–30% once the necrotic collection becomes infected** ([[aga-2020-cpu-pancreatic-necrosis]]).
+Necrosis (gland, peripancreatic tissue, or both) complicates **10%–20%** of AP; mortality **20%–30% once infected** ([[aga-2020-cpu-pancreatic-necrosis]]).
 
 **Step-up approach** (preferred over primary surgery) [[acg-2024-acute-pancreatitis]]:
 
@@ -341,10 +319,10 @@ flowchart TD
 
 **Key principles** ([[acg-2024-acute-pancreatitis]]):
 
-- **Delay any intervention — surgical, radiologic or endoscopic — in a stable patient, preferably 4 weeks**, so the wall of the collection matures (Key concept 23); waiting to **~30 days** on antibiotics is associated with lower mortality.
-- **Infected necrosis in a stable patient: 2–4 weeks of antibiotics first.** In one series **16 of 28** so treated avoided surgery altogether, with similar mortality either way.
-- **Minimally invasive beats open** for debridement in a stable patient with symptomatic necrosis (Key concept 22) — open surgery carried higher mortality both emergently (**78%**) and when planned (**30%**). **Percutaneous drainage without necrosectomy** is the commonest minimally invasive route and avoids surgery about **half** the time; **endoscopic necrosectomy appeared superior to surgical** in a recent RCT.
-- **No intervention may be necessary** — many with sterile necrosis and some with infected necrosis simply improve. Individualize, and refer to a center of expertise.
+- **Stable patient: delay any intervention (surgical, radiologic, endoscopic), preferably 4 weeks**, for the wall to mature (Key concept 23); waiting **~30 days** on antibiotics is associated with lower mortality.
+- **Stable infected necrosis: 2–4 weeks of antibiotics first** — some avoid surgery altogether, with similar mortality.
+- **Minimally invasive beats open** debridement for stable symptomatic necrosis (Key concept 22; open carried higher mortality). **Percutaneous drainage alone** is the commonest route and avoids surgery ~**half** the time; **endoscopic necrosectomy appeared superior to surgical** in a recent RCT.
+- **No intervention may be needed** — many sterile and some infected necroses improve. Individualize; refer to a center of expertise.
 
 ```mermaid
 flowchart TD
@@ -362,13 +340,12 @@ flowchart TD
 
 **Local complications — the four Atlanta collections.** Before 4 weeks they are unwalled (acute peripancreatic fluid collection if interstitial, acute necrotic collection if necrotizing); after ~4 weeks they encapsulate into a **pseudocyst** (no necrosis) or **walled-off necrosis (WON)**. Full radiologic definitions and which ones can be drained: [[pancreatic-fluid-collection-drainage]].
 
-**Choosing the operation when debridement is needed** ([[aga-2020-cpu-pancreatic-necrosis]] — an AGA *expert review*; its Best Practice Advice statements carry **no Grading of Recommendations Assessment, Development and Evaluation (GRADE) strength or evidence quality**. Where it overlaps ACG 2024 above — prophylactic antibiotics, FNA, the 4-week delay, step-up sequencing — **ACG 2024 governs**):
+**Choosing the operation** ([[aga-2020-cpu-pancreatic-necrosis]] — expert review; BPAs carry **no graded strength or quality**; where it overlaps ACG 2024, **ACG 2024 governs**):
 
-- **The anatomy picks the operation** (BPA 12). **Video-assisted retroperitoneal debridement (VARD)** suits **central necrosis extending into the *left* paracolic gutter** (accessed through the left flank) and can be **ineffective at reaching necrosis right of the mesenteric vessels**. **Transgastric** approaches (laparoscopic or open) suit **centrally located** necrosis, and **extension into *either* paracolic gutter can leave the debridement incomplete**. Otherwise choose by patient physiology, team expertise and available resources.
-- **Open debridement still has a role** (BPA 13) — for disease **not amenable to a less invasive endoscopic or surgical approach**, typically a large burden of necrosis distributed diffusely through the abdomen.
-- **Disconnected left pancreatic remnant** after mid-body necrosis: AGA 2020 calls for **distal pancreatectomy** in a reasonable operative candidate and transmural stenting only as a temporizing measure — ⚠ **a newer (2025) consensus reverses that emphasis.** Definitions, diagnostic modalities, stent strategy and the two resection windows: [[disconnected-pancreatic-duct-syndrome|disconnected pancreatic duct (DPD/DPDS)]].
-- **Open surgery is the gold standard in the unstable patient, including septic shock** ([[sages-2026-walled-off-pancreatic-necrosis]] — expert opinion). It is also where a **"hostile abdomen" or multiple prior abdominal operations** rules out a minimally invasive approach.
-- **Drainage route, drain caliber, stents, necrosectomy technique, after-care and adverse events — plus the graded [[asge-2016-pancreatic-fluid-collections|ASGE 2016]] indication set and the SAGES 2026 head-to-head modality comparison — live on [[pancreatic-fluid-collection-drainage]].** Drain before you debride; **endoscopic transmural drainage is preferred to image-guided drainage where the collection abuts the gut and endoscopic expertise is available**, and routine FNA is not needed to call a collection infected.
+- **Anatomy picks the operation** (BPA 12): **VARD** suits **central necrosis extending into the *left* paracolic gutter** (left-flank access) but may **not reach necrosis right of the mesenteric vessels**; **transgastric** (laparoscopic or open) suits **central** necrosis, but **extension into *either* paracolic gutter can leave debridement incomplete**. Otherwise choose by physiology, expertise, resources.
+- **Open debridement** (BPA 13) — disease **not amenable to less invasive approaches**, typically diffuse large-burden necrosis.
+- **Disconnected left remnant:** AGA 2020 favors **distal pancreatectomy** in an operative candidate (stenting only temporizing) — ⚠ **a newer (2025) consensus reverses that emphasis**: [[disconnected-pancreatic-duct-syndrome|disconnected pancreatic duct (DPD/DPDS)]].
+- Unstable patient (open surgery), hostile abdomen, drainage route and caliber, stents, necrosectomy technique, after-care, adverse events, and the [[asge-2016-pancreatic-fluid-collections|ASGE 2016]] / [[sages-2026-walled-off-pancreatic-necrosis|SAGES 2026]] recommendations: [[pancreatic-fluid-collection-drainage]].
 
 ### 7. Gallstone Pancreatitis — Definitive Management
 
@@ -379,20 +356,15 @@ flowchart TD
 | **Second episode of AP with no identifiable cause**, patient fit for surgery | Cholecystectomy suggested, to reduce recurrent episodes. Key concept 4 |
 | **Cannot undergo surgery** | ERCP with sphincterotomy (reduces recurrence risk) |
 
-- **[[choledocholithiasis|Choledocholithiasis]]:** in most gallstone AP the CBD stone passes spontaneously. **Routine ERCP is not appropriate** unless a persistent CBD stone is strongly suspected, i.e. an **elevated bilirubin**. Mild AP with a **normal bilirubin** → laparoscopic cholecystectomy with **intraoperative cholangiography**, residual duct stones handled intra- or post-operatively.
-- **Why same-admission, and it is a Strong recommendation** (Rec 7, [[aga-2018-initial-management-acute-pancreatitis]], moderate quality, from the **PONCHO** RCT): same-admission cholecystectomy cut the composite of death plus gallstone complications, and readmission for recurrent pancreatitis (odds ratios ≈0.24–0.25). Among 998 patients discharged instead, **18% were readmitted for a biliary event versus 0%**, including recurrent biliary pancreatitis in 8%.
-- **The "operate later, operate more safely" argument does not hold** — same-admission surgery was no different in conversion to open or in surgical difficulty.
-- **Sphincterotomy is only a partial substitute.** It significantly reduces recurrent pancreatitis but is **less effective than cholecystectomy**, especially against *other* biliary complications; **the greatest risk reduction comes from having both**. ⚠ **Do not sphincterotomize everyone merely awaiting cholecystectomy** — insufficient evidence. Reserve elective [[ercp|ERCP]] with sphincterotomy, in a patient who did not need ERCP acutely, for a **retained duct stone on imaging** or someone **unfit for cholecystectomy** ([[bsg-2017-common-bile-duct-stones]]).
-  - *⚠ On timing, [[bsg-2017-common-bile-duct-stones|BSG 2017]] allows cholecystectomy **within 2 weeks of presentation, preferably the same admission** (Moderate; weak) for mild gallstone pancreatitis. The table above follows the newer and stronger US recommendations — same admission.*
+- **[[choledocholithiasis|Choledocholithiasis]]:** most CBD stones in gallstone AP pass spontaneously. **No routine ERCP** unless a persistent stone is strongly suspected (**elevated bilirubin**). Mild AP, **normal bilirubin** → laparoscopic cholecystectomy with **intraoperative cholangiography**; residual stones handled intra- or post-operatively.
+- **Same admission is a Strong recommendation** (Rec 7, [[aga-2018-initial-management-acute-pancreatitis]], moderate quality): it cut death plus gallstone complications and readmission for recurrent pancreatitis. Of 998 patients discharged instead, **18% were readmitted for a biliary event vs 0%**, recurrent biliary pancreatitis in 8%. Same-admission surgery was **no different in conversion to open or difficulty**.
+- **Sphincterotomy is a partial substitute** — reduces recurrent pancreatitis but **less effective than cholecystectomy**, esp. against other biliary complications; **greatest risk reduction with both**. ⚠ **Not routinely for everyone awaiting cholecystectomy** (insufficient evidence); reserve elective [[ercp|ERCP]] with sphincterotomy (no acute indication) for a **retained duct stone on imaging** or **unfitness for cholecystectomy** ([[bsg-2017-common-bile-duct-stones]]).
+  - *⚠ [[bsg-2017-common-bile-duct-stones|BSG 2017]] allows cholecystectomy **within 2 weeks of presentation, preferably the same admission** (Moderate; weak) for mild gallstone pancreatitis; the table follows the newer, stronger US recommendations.*
+- **Pregnancy** ([[aga-2024-pregnancy-gi-liver]]; [[liver-disease-in-pregnancy]]): urgent ERCP indications and timing — [[choledocholithiasis]] (BPA 8). **Laparoscopic cholecystectomy is safe in any trimester (ideally 2nd)**, preferred over conservative management; in biliary pancreatitis, **skipping index cholecystectomy → 30-day readmission 33.7% vs 5.3%** (P < .01), no significant difference in premature delivery or abortion (BPA 9).
 
 ### 8. Alcohol Intervention
 
-- **Deliver a brief alcohol intervention during the admission** in acute alcoholic pancreatitis ([[aga-2018-initial-management-acute-pancreatitis]] Rec 8 — **strong, moderate quality**). **One intervention at the index hospitalization is enough** — repeated counselling every 6 months for 2 years showed only a trend toward fewer admissions. Pharmacotherapy and the alcohol-use-disorder workup: [[alcohol-associated-liver-disease]].
-
-**Gallstone pancreatitis in pregnancy** ([[aga-2024-pregnancy-gi-liver]]; full context [[liver-disease-in-pregnancy]]):
-
-- **[[ercp|ERCP]]** for urgent indications — cholangitis or acute biliary pancreatitis with a retained CBD stone; ideally 2nd trimester, with fetal-radiation minimization (see [[ercp]]). BPA 8.
-- **Laparoscopic cholecystectomy is safe in any trimester (ideally 2nd)** and preferred over conservative management; in biliary pancreatitis in pregnancy, **skipping index cholecystectomy carried a 30-day readmission rate of 33.7% vs 5.3%** (P < .01), with no significant difference in premature delivery or abortion (BPA 9; see [[acute-cholecystitis]]).
+- **Brief alcohol intervention during the admission** in acute alcoholic pancreatitis ([[aga-2018-initial-management-acute-pancreatitis]] Rec 8 — **strong, moderate quality**). **One intervention at the index hospitalization is enough** — counselling every 6 months for 2 years showed only a trend toward fewer admissions. Pharmacotherapy and alcohol-use-disorder workup: [[alcohol-associated-liver-disease]].
 
 ### 9. Hypertriglyceridemia-Associated AP
 

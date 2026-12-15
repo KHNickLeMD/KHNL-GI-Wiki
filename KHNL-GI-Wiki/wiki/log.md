@@ -6,6 +6,30 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-15] lint | Lint pass — 06:00 ($10 cap)
+
+**Ingest:** nothing qualified. 0 source pages at `ingest: partial`; `git status` clean (no untracked `raw/` files from the inbox sync, nothing to commit). Raw audit against source-page `raw:` lines: 13 unreferenced = the known set (USMSTF/ASGE twins ×7, NCCN ×3 — EULA skip, IANS 2024 — no text layer, 2 Aloysius DDW PNGs already covered by [[aloysius-2026-ercp-timing-septic-shock-cholangitis]]); lectures gated. Backlog mode stays off.
+
+**Daily fetch:** nothing qualified — every download-list row is 🔒 or 🌐; the *In `raw/`* rows are NCCN (EULA skip) and the figure rows need no download. 0 downloads.
+
+**Health check:** 0 unescaped alias pipes in tables; 0 `.DS_Store`; 0 broken `[[links]]`; 0 stubs → *Expand stubs* nothing qualified. **Coverage gaps:** nothing qualified — every *Fillable now* row carries a ⚠ scope decision for Nick (volume check / split decision).
+
+**Stalest pages** (six oldest cite NCCN — skipped pending Nick's EULA decision; next tier `updated: 2026-11-15`, all three already `verified:`):
+
+- [[campylobacter-infection]] — decision gap filled from ACG 2016 Table 4 (rendered p.9): ciprofloxacin 750 mg PO single dose or 500 mg PO 3-day course (row had no dose); azithromycin 3-day course = ACG's preferred regimen for dysentery/febrile diarrhea (footnote d). Repeats removed (Whom-to-treat restatements, re-linked *Salmonella*/*Shigella*/STEC, FQ-susceptibility sentence duplicated from *Agent*). Independent check: 1 minor — "IDSA Table 6 alternative — in travelers only…" misattributed the traveler condition to the table → now "in travelers, only if FQ susceptibility is confirmed (IDSA text)" (IDSA p.e69). Gate: 0 ABSENT/OTHER; NOMATCH L62 = ACG Rec 4 (strong, very low), confirmed in the PDF text. Re-stamped `verified:`. Card re-correlate: ciprofloxacin dose (owner = drug/[[acute-diarrhea]] table).
+- [[polymerase-proofreading-associated-polyposis]] — decision gap: page cited KC 14 but never said when to do the first colectomy → pointer to ACG 2026 Table 8 (adenomatous polyposis generally; on [[familial-adenomatous-polyposis#Surgical Management]]). Rec 1/Rec 2 numbers and grades added to the MGPT bullets; "managed by Spigelman stage" removed (source supports surveillance interval only). Links: CRC, FAP, MAP, colonoscopy, duodenal adenoma, pancreatic cancer, polypectomy; schema link left only atop DDx. Independent check: 0 errors (KC 14 "after colorectal surgery" framing supported by its heading, p.20). Gate: 0 ABSENT/OTHER/NOMATCH. Re-stamped `verified:`. *Fix every copy:* [[acg-2026-adenomatous-polyposis]] Figure 6 note named FAP and CPUE as the table's homes — FAP has none; now names the PPAP and CPUE pages.
+- [[intestinal-methanogen-overgrowth]] — no claim added. Breath-test prep/substrate doses (all on [[small-intestinal-bacterial-overgrowth]]) replaced by a link; duplicate rationale and repeat links removed; AGA expanded; maintainer note "This page is the home for the IMO regimens" removed. Independent check of the 3 reworded lines: 0 errors. Gate: 0 ABSENT/OTHER/NOMATCH. Re-stamped `verified:`.
+
+**Slim long pages:** [[acute-pancreatitis]] 5,594 → 4,609 body words (subagent; one file; page has no `verified:`; no heading renamed, all tables/flowcharts kept, every active card note's fact checked still on the page). Cut: trial narrative (WATERFALL RR/CI, PONCHO name + ORs, "16 of 28", open-surgery 78%/30%, APACHE AUCs, anticoagulation 17 h/2.5 d); ultrasound subsection (repeated the etiology table); duplicate lipase bullet. Replaced by links where the owner page already states the same numbers: EUS 2–6 wk / occult malignancy 5%/12% → [[recurrent-acute-pancreatitis]]; type 3 SOD detail → [[sphincter-of-oddi-dysfunction]]; SAGES/ASGE drainage content → [[pancreatic-fluid-collection-drainage]]; ERCP in pregnancy (BPA 8) → [[choledocholithiasis]]. UEG/EPC pain statements 4.1–4.8/7.1 → table. Gate before/after: ABSENT 1 · OTHER 4 unchanged (pre-existing), NOMATCH 5 → 4. Still over the ceiling: further cuts need new owner pages (candidates: AP pain management for UEG/EPC 2026, hypertriglyceridemia-associated pancreatitis for the IAP 2025 table) — Nick's call. Card pass: 5 Back Extra facts were already absent from the page before this edit (ac3009 Ranson/Imrie/APACHE 48 h; ac3013 "line-related"; ac301e collection management; ac300b "mass or ductal dilation"; ac3016 "higher-quality studies") — re-correlate.
+
+**Quality review:** separate step; not run in this pass.
+
+**Totals:** 0 ingests (nothing qualified); 0 downloads; 3 stalest pages reviewed (2 decision gaps filled; 1 minor attribution fix from the independent check; 3 `verified:` re-stamped 2026-12-15); 1 page slimmed; 1 source-page copy fixed; 0 pages created.
+
+**For triage:** [[rifaximin]] (lines ~62, 99–100) repeats the whole IMO regimen comparison (87/33/28%, n=74) — owner is [[intestinal-methanogen-overgrowth]]; trim to the dose row + link on rifaximin's next review. [[early-onset-colorectal-cancer]] L96 writes "PAPP" (every other page "PPAP") — check against its source before changing. [[campylobacter-infection]] links [[acute-diarrhea]] six more times as "see" pointers (schema-link rule says once) — left, they replace copied content.
+
+---
+
 ## [2026-12-15] update | Card pass — dedup, re-carding, card quality review ($6 cap, manual)
 
 **Dedup:** `anki-dupes.mjs` — 0 unjudged candidate pairs; nothing to merge.

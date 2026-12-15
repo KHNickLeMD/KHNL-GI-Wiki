@@ -3,10 +3,10 @@ title: "Campylobacter Infection"
 category: disease-script
 tags: [campylobacter, bacterial-gastroenteritis, diarrhea, travelers-diarrhea, dysentery, fluoroquinolone-resistance, guillain-barre]
 created: 2026-05-19
-updated: 2026-11-15
+updated: 2026-12-15
 sources: [acg-2016-acute-diarrhea, idsa-2017-infectious-diarrhea]
 quality_reviewed: 2026-11-15
-verified: 2026-12-12
+verified: 2026-12-15
 ---
 
 *Campylobacter* is an invasive enteric pathogen causing abdominal pain and often grossly bloody diarrhea, and one of the enteropathogens for which antimicrobial agents may confer clinical benefit — so it is specifically looked for in fever or bloody diarrhea ([[idsa-2017-infectious-diarrhea]], Rec 3). It is also a major traveler's diarrhea (TD) pathogen: its high prevalence in Thailand is why azithromycin outperformed ciprofloxacin for TD there, and **fluoroquinolone (FQ) resistance drives nearly every treatment decision**. [[acg-2016-acute-diarrhea]]
@@ -37,7 +37,7 @@ verified: 2026-12-12
 ### Severity Assessment
 
 - Grade illness activity with the American College of Gastroenterology (ACG) mild / moderate / severe definitions — see [[acute-diarrhea]].
-- **Most infections are self-limited** — symptoms resolved without therapy in every case in the treatment trials. "Particularly prolonged or severe disease" is the presentation that makes treatment worthwhile (see *Whom to treat*).
+- **Most infections are self-limited** — symptoms resolved without therapy in every case in the treatment trials. Severity and host status decide treatment (see *Whom to treat*).
 - **Immunocompromise is the risk marker.** Fatal *Campylobacter* infection remains rare but is **more common in severely immunocompromised hosts**; in human immunodeficiency virus (HIV) infection it is more likely to be **severe or recurrent** ([[hiv-aids-related-diarrhea]]).
 - **Persistent diarrhea in severe immunocompromise**, including acquired immunodeficiency syndrome (AIDS): *Campylobacter* is one of the conventional pathogens that may **persist**, so it stays on the differential well past the acute window. [[idsa-2017-infectious-diarrhea]]
 
@@ -47,8 +47,8 @@ verified: 2026-12-12
 
 *Workup: see [[acute-diarrhea]].*
 
-- Other inflammatory bacterial enteritides — [[salmonella-infection]], [[shigellosis]], *Yersinia enterocolitica*
-- **[[shiga-toxin-producing-e-coli|Shiga toxin–producing *E. coli* (STEC)]]** — bloody diarrhea ± hemolytic uremic syndrome (HUS); **antimicrobials are to be avoided**, unlike *Campylobacter*. Not the same organism as [[enterotoxigenic-e-coli|enterotoxigenic *E. coli* (ETEC)]] (watery, noninvasive).
+- Other inflammatory bacterial enteritides — *Salmonella*, *Shigella*, *Yersinia enterocolitica*
+- **STEC** — bloody diarrhea ± hemolytic uremic syndrome (HUS); **antimicrobials are to be avoided**, unlike *Campylobacter*. Not the same organism as [[enterotoxigenic-e-coli|enterotoxigenic *E. coli* (ETEC)]] (watery, noninvasive).
 - Amebic dysentery — *E. histolytica*; microscopy — and some enzyme immunoassays (EIA) and immunofluorescence stains — may not distinguish it from non-pathogenic *E. dispar*. [[acg-2016-acute-diarrhea]]
 - [[clostridioides-difficile|*C. difficile*]] colitis
 - Viral gastroenteritis — [[norovirus]], [[rotavirus]], adenovirus; watery and non-bloody, and the reason antibiotics are discouraged for community-acquired diarrhea *(ACG Rec 10, strong/very low)*. [[acg-2016-acute-diarrhea]]
@@ -59,7 +59,7 @@ verified: 2026-12-12
 ## Diagnostics
 
 - **Stool:** routine enteric pathogen culture **or** NAAT (IDSA Table 5). Culture is what supports subtyping, susceptibility testing and proof-of-clearance testing; multiplex panels detect nucleic acid, **not necessarily viable organisms** *(Rec 14, strong/low)*.
-- **FQ susceptibility is the one result that changes the prescription** — azithromycin is first-line for *Campylobacter* in travelers **unless FQ susceptibility is confirmed** (FQ resistance remains low in US and Canadian patients without international travel). IDSA says susceptibility testing should be considered when selecting an agent; ACG 2016 does not recommend routine antibiotic sensitivity testing for managing the individual patient *(ACG Rec 4, strong/very low)* — the newer, pathogen-specific guidance governs here.
+- **FQ susceptibility is the one result that changes the prescription** (see *Agent*). IDSA says susceptibility testing should be considered when selecting an agent; ACG 2016 does not recommend routine antibiotic sensitivity testing for managing the individual patient *(ACG Rec 4, strong/very low)* — the newer, pathogen-specific guidance governs here.
 - **Blood cultures** per the general indications (sepsis signs, systemic manifestations, immunocompromise) — see [[acute-diarrhea]].
 
 ---
@@ -70,9 +70,9 @@ verified: 2026-12-12
 
 | Situation | Treat? |
 |---|---|
-| Immunocompetent, uncomplicated | Not routinely — IDSA calls treatment reasonable only for particularly prolonged or severe disease |
+| Immunocompetent, uncomplicated | Not routinely |
 | Particularly **prolonged or severe** disease | **Yes** — reasonable |
-| **Immunocompromised**, even with otherwise uncomplicated gastroenteritis | **Yes** — reasonable, despite the lack of evidence; fatal infection is rare but more common in severe immunocompromise |
+| **Immunocompromised**, even with otherwise uncomplicated gastroenteritis | **Yes** — reasonable, despite the lack of evidence |
 | Empiric, before the organism is known | Only per the [[acute-diarrhea]] empiric carve-outs ([[fever-returning-traveler\|recent international travel]] with temperature ≥38.5 °C and/or sepsis signs; presumptive bacillary dysentery; infants <3 months; immunocompromised with severe bloody diarrhea) |
 | Once the organism is identified | **Modify or discontinue** the antimicrobial *(Rec 38, strong/high)* |
 
@@ -81,18 +81,18 @@ verified: 2026-12-12
 > [!pearl] Treat early or the benefit is gone
 > Meta-analysis found an average of **1 day shorter illness** with a fluoroquinolone or macrolide vs placebo, and the effect was **largest in patients treated early** in the illness course ([[idsa-2017-infectious-diarrhea]]).
 
-Unlike [[salmonella-infection|nontyphoidal *Salmonella*]], there is **no evidence that antimicrobial therapy prolongs the carrier state or provokes clinical relapse** in campylobacteriosis, so the risk of treating is relatively small. Quinolone resistance may develop during therapy, but person-to-person spread of drug-resistant *Campylobacter* is not thought to be common. [[idsa-2017-infectious-diarrhea]]
+Unlike nontyphoidal *Salmonella*, there is **no evidence that antimicrobial therapy prolongs the carrier state or provokes clinical relapse** in campylobacteriosis, so the risk of treating is relatively small. Quinolone resistance may develop during therapy, but person-to-person spread of drug-resistant *Campylobacter* is not thought to be common. [[idsa-2017-infectious-diarrhea]]
 
 ### Agent
 
 | Line | Agent | Notes |
 |---|---|---|
 | **First choice** | **Azithromycin** — **1,000 mg by mouth (PO) single dose** OR **500 mg PO once daily** (ACG Table 4 regimens — see [[acute-diarrhea]]) | IDSA Table 6 first choice. Active against FQ-resistant strains; ACG's empiric first line in Southeast Asia and India to cover FQ-resistant *Campylobacter* |
-| **Alternative** | **Ciprofloxacin** | IDSA Table 6 alternative — in travelers only where FQ susceptibility is confirmed; FQ dosing in the ACG Table 4 regimens |
+| **Alternative** | **Ciprofloxacin** — **750 mg PO single dose** OR **500 mg PO, 3-day course** (ACG Table 4) | IDSA Table 6 alternative; in travelers, only if FQ susceptibility is confirmed (IDSA text) |
 | Not advised | trimethoprim-sulfamethoxazole (TMP-SMX), tetracyclines | May work in individual isolates, but resistance rates are considerably higher and there is **no advantage over azithromycin** [[idsa-2017-infectious-diarrhea]] |
 | Never | [[rifaximin\|Rifaximin]] | Non-absorbable — **do not use** when *Campylobacter* or another invasive cause is suspected [[acg-2016-acute-diarrhea]] |
 
-**Resistance drives the choice** [[idsa-2017-infectious-diarrhea]]:
+**Resistance patterns** [[idsa-2017-infectious-diarrhea]]:
 
 - FQ resistance is **low** in US and Canadian patients **without** international travel, but significantly higher in many commonly visited countries — **56% in Mexico to >92% in Thailand**.
 - Macrolide resistance remains **<5%** among US human isolates → azithromycin is the primary treatment for TD acquired in Thailand (randomized trial data) and **first-line for *Campylobacter* in travelers to any other location unless FQ susceptibility is confirmed**.
@@ -102,7 +102,7 @@ Unlike [[salmonella-infection|nontyphoidal *Salmonella*]], there is **no evidenc
 
 | Scenario | Course |
 |---|---|
-| **Fever or dysentery** — the usual *Campylobacter* picture | **3 days** |
+| **Fever or dysentery** — the usual *Campylobacter* picture | **3 days**; the azithromycin 3-day course is ACG's preferred regimen for dysentery or febrile diarrhea (Table 4 footnote d) |
 | Single dose has not resolved symptoms by **24 h** | Complete a **3-day** course |
 | Single-dose therapy | As effective as 3 days only for **noninvasive** TD pathogens — not this one |
 
