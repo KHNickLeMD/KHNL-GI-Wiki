@@ -3,9 +3,10 @@ title: "Ostomy Management"
 category: concept
 tags: [ostomy, ileostomy, colostomy, nutrition]
 created: 2026-07-23
-updated: 2026-11-16
+updated: 2026-12-15
 sources: [aga-2023-ostomies, asge-2025-ibd-endoscopy-consensus]
 quality_reviewed: 2026-11-16
+verified: 2026-12-15
 ---
 
 Care of the adult with an **enteral stoma** (colostomy or ileostomy) **beyond the immediate perioperative period** — the gap the American Gastroenterological Association (AGA) 2023 Clinical Practice Update addresses. Covers stoma types and configurations, expected output, high ostomy output, short- and long-term complications, and perioperative wound ostomy continence (WOC) care.
@@ -18,7 +19,7 @@ Care of the adult with an **enteral stoma** (colostomy or ileostomy) **beyond th
   - [[#Definitions]]
   - [[#Early HOO]]
   - [[#Chronic (Late) HOO]]
-  - [[#Treatment Ladder]]
+  - [[#Treatment Options]]
 - [[#Short-Term Complications]]
 - [[#Peristomal Skin & Long-Term Complications]]
 - [[#Perioperative & WOC Care]]
@@ -68,8 +69,8 @@ Care of the adult with an **enteral stoma** (colostomy or ileostomy) **beyond th
 - **Most important treatment: hydration to prevent renal failure.** Repletion volumes are large → typically **intravenous (IV)**, requiring hospital admission or long-term IV access for home health care.
 - Persistent early HOO → consider **early stoma reversal**.
 
-> [!pitfall] Don't reverse inside 6 weeks
-> Reversal of the stoma **before 6 weeks** from the index surgery is associated with an increased risk of complications — hydrate through the window rather than reversing early ([[aga-2023-ostomies]]).
+> [!pitfall] Early reversal carries more risk inside 6 weeks
+> Reversal of the stoma **before 6 weeks** from the index surgery is associated with an increased risk of complications — weigh this when considering early reversal ([[aga-2023-ostomies]]).
 
 ### Chronic (Late) HOO
 
@@ -78,7 +79,7 @@ Care of the adult with an **enteral stoma** (colostomy or ileostomy) **beyond th
 - Etiologies: infection; structural problems (stomal stricture or dysfunction, intestinal obstruction, ileus, enteric fistula); recurrent Crohn's disease; other common adult diarrhea etiologies ([[microscopic-colitis|microscopic colitis]], [[bile-acid-diarrhea|bile acid diarrhea]]).
 - Parenteral nutrition thresholds for high ostomy output: see [[nutrition-in-ibd]].
 
-### Treatment Ladder
+### Treatment Options
 
 *Medical treatments for both early and chronic HOO (Table 1).*
 

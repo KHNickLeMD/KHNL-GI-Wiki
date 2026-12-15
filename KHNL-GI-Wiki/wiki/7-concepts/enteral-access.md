@@ -3,9 +3,10 @@ title: "Enteral Access"
 category: concept
 tags: [enteral-nutrition, peg, peg-j, nutrition, nasoenteric, dpej, buried-bumper]
 created: 2026-07-23
-updated: 2026-11-16
+updated: 2026-12-15
 sources: [aga-2025-endoscopic-enteral-access, asge-2025-gastrostomy-tubes, asge-2011-enteral-feeding]
 quality_reviewed: 2026-11-16
+verified: 2026-12-15
 ---
 
 ## Contents
@@ -78,7 +79,7 @@ quality_reviewed: 2026-11-16
 ### Gastric vs Small-Bowel Feeding
 
 - **Gastric feeding preferred** — more physiologic; allows intermittent bolus OR continuous pump feeding.
-- Meta-analyses (mostly critical care): small-bowel feeding reduces aspiration pneumonia vs gastric, but small-bowel access is more technically complex.
+- Meta-analyses (mostly critical care): small-bowel feeding reduces aspiration pneumonia vs gastric, but small-bowel access is more technically complex. Older [[asge-2011-enteral-feeding|ASGE 2011]] guidance found the data insufficient to show less aspiration or pneumonia with small-bowel feeds.
 - Before converting gastric → small-bowel for aspiration concerns, first try:
   - Prokinetics
   - Reduce bowel-slowing agents
@@ -128,13 +129,13 @@ quality_reviewed: 2026-11-16
   - **Single dose of a first-generation cephalosporin immediately before** access — [[asge-2025-gastrostomy-tubes]] best practice advice names **cefazolin**, given at the time of the procedure or **30 min before**.
   - Not required if already on systemic antibiotics.
   - Cephalosporin allergy → **clindamycin or vancomycin**.
-  - **Where methicillin-resistant *Staphylococcus aureus* (MRSA) is endemic:** screening and decolonization before placement may further reduce peristomal MRSA infection — in addition to, not instead of, the single prophylactic dose ([[asge-2011-enteral-feeding]]).
+  - **Where methicillin-resistant *Staphylococcus aureus* (MRSA) is endemic:** screening and decolonization before placement may further reduce peristomal MRSA infection ([[asge-2011-enteral-feeding]]).
 - **[[anticoagulation-gi-bleeding|Antithrombotics]]** ([[asge-2025-gastrostomy-tubes]]) — antiplatelets and anticoagulants are handled differently:
   - **Antiplatelets, including dual-antiplatelet therapy (DAPT) — suggests AGAINST routine withholding** before PEG (**Recommendation 2a; conditional, very low quality of evidence**). No excess bleeding on aspirin, clopidogrel or DAPT; events were non–life-threatening, while holding risks cardiovascular events and delay.
   - **Anticoagulants — periprocedural management is based on a multidisciplinary discussion including the patient**, weighing bleeding against cardiovascular risk (**Recommendation 2b; conditional, very low quality of evidence**). Data on direct oral anticoagulants (DOACs) were too limited to be included in that guideline.
   - Same multidisciplinary-discussion route for anyone on antithrombotics who is at high bleeding risk or cannot receive blood products (antibodies, religious beliefs).
-  - If antithrombotics held, resume as soon as possible considering indication, in consultation with initiating service.
-- **Laboratory thresholds:** platelets **>50,000/µL**; international normalized ratio (INR) **<1.5** — [[preprocedure-testing|preprocedural workup]] is full blood count + coagulation testing ([[aga-2025-endoscopic-enteral-access]]).
+  - If antithrombotics held, resume as soon as possible considering indication, in consultation with initiating service ([[aga-2025-endoscopic-enteral-access]]).
+- **Laboratory thresholds:** platelets **>50,000/µL**; international normalized ratio (INR) **<1.5** — [[preprocedure-testing|preprocedural workup]] is full blood count + coagulation testing ([[aga-2025-endoscopic-enteral-access]]); older [[asge-2011-enteral-feeding|ASGE 2011]] guidance called routine laboratory testing before endoscopy not indicated, tests chosen selectively.
   - **Unfractionated heparin:** hold for percutaneous placement; can give **2–6 h after** procedure.
   - **DOACs:** hold for placement; resume with the **evening dose** after placement ([[aga-2025-endoscopic-enteral-access]]).
 
@@ -161,7 +162,7 @@ quality_reviewed: 2026-11-16
 - Second-look endoscopy to confirm bumper position is **not mandatory** — only if position is in doubt ([[asge-2011-enteral-feeding]]).
 
 > [!pitfall] All three checks, every time, before the trocar
-> Transillumination, 1-to-1 indentation and the safe-track needle with air aspiration are what keep the colon out of the tract — [[asge-2025-gastrostomy-tubes]] best practice advice. Air aspirated before the needle is seen inside the stomach means interposed bowel.
+> Transillumination, 1-to-1 indentation and the safe-track needle with air aspiration are what keep the colon out of the tract — [[asge-2025-gastrostomy-tubes]] best practice advice. Safe-track = aspirate air while the needle is seen within the stomach.
 
 **PEGJ:**
 - Place PEG directed toward/closer to the pylorus.

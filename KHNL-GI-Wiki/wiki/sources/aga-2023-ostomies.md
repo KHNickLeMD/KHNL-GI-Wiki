@@ -3,7 +3,8 @@ title: "AGA 2023 Clinical Practice Update on Management of Ostomies"
 category: source
 tags: [ostomy, stoma, colostomy, ileostomy, high-ostomy-output, parastomal-hernia, stomal-prolapse, peristomal-skin, dehydration, wound-ostomy-continence]
 created: 2026-07-23
-updated: 2026-11-16
+updated: 2026-12-15
+verified: 2026-12-15
 sources: []
 raw: "GI Guidelines/AGA/AGA 2023 CPU Ostomies.pdf"
 ---
@@ -25,7 +26,7 @@ raw: "GI Guidelines/AGA/AGA 2023 CPU Ostomies.pdf"
 
 Expert commentary on managing patients with an enteral stoma (colostomy or ileostomy) beyond the immediate perioperative period — a gap area, despite ~750,000 Americans living with an ostomy and ~130,000 new ostomy surgeries/year in the US. Adequate stomal care improves outcomes and reduces hospitalizations.
 
-The update reviews stoma types and configurations (end vs loop vs mucus fistula vs continent ileostomy/Kock pouch), output expectations (colostomy: formed stool ~once daily, appliance change q6–7 days; ileostomy: liquid effluent emptied 3–4×/day, wafer change ~q4 days), and complications by time course. **Early high ostomy output (HOO)** — output exceeding fluid intake, typically **>1.5 L/d**, within 3 weeks of stoma formation — is the key early ileostomy complication; the most important treatment is **hydration to prevent renal failure**, usually intravenous (IV). **Chronic HOO** (>3 weeks) prompts a search for infection, structural problems, recurrent [[crohns-disease|Crohn's disease]], or other diarrhea etiologies, plus a stepwise medical ladder (bulking → antimotility → antisecretory → anti-inflammatory → glucagon-like peptide-2 (GLP-2) analogues → surgical reversal). Long-term complications covered: peristomal dermatoses (leak-related excoriation, appliance allergy, fungal rash, folliculitis, peristomal pyoderma gangrenosum, peristomal varices), parastomal hernia (up to 50% at 5 years), and stomal prolapse (5%–10%). Preoperative wound ostomy continence (WOC) consultation with stoma site marking improves quality of life and reduces peristomal skin/pouching complications.
+The update reviews stoma types and configurations (end vs loop vs mucus fistula vs continent ileostomy/Kock pouch), output expectations (colostomy: formed stool ~once daily, appliance change q6–7 days; ileostomy: liquid effluent emptied 3–4×/day, wafer change ~q4 days), and complications by time course. **Early high ostomy output (HOO)** — output exceeding fluid intake, typically **>1.5 L/d**, within 3 weeks of stoma formation — is the key early ileostomy complication; the most important treatment is **hydration to prevent renal failure**, usually intravenous (IV). **Chronic HOO** (>3 weeks) prompts a search for infection, structural problems, recurrent [[crohns-disease|Crohn's disease]], or other diarrhea etiologies; the update lists treatment types for early and chronic HOO in Table 1 (bulking, antimotility, antisecretory, anti-inflammatory if from recurrent Crohn's disease, adaptation-promoting glucagon-like peptide-2 (GLP-2) analogues, surgical reversal) without ordering them. Long-term complications covered: peristomal dermatoses (leak-related excoriation, appliance allergy, fungal rash, folliculitis, peristomal pyoderma gangrenosum, peristomal varices), parastomal hernia (up to 50% at 5 years), and stomal prolapse (5%–10%). Preoperative wound ostomy continence (WOC) consultation with stoma site marking improves quality of life and reduces peristomal skin/pouching complications.
 
 ---
 
@@ -83,7 +84,7 @@ The update reviews stoma types and configurations (end vs loop vs mucus fistula 
 
 ## Relevance to Wiki
 
-- Creates the concept page [[ostomy-management]] (ostomy types/configurations, output expectations, HOO definitions + treatment ladder, complications and their management, perioperative WOC care).
+- Creates the concept page [[ostomy-management]] (ostomy types/configurations, output expectations, HOO definitions + Table 1 treatment types, complications and their management, perioperative WOC care).
 - Cross-links to [[crohns-disease]], [[ulcerative-colitis]], [[inflammatory-bowel-disease]], [[colorectal-cancer]], [[fecal-incontinence]], [[clostridioides-difficile]], [[microscopic-colitis]], [[bile-acid-diarrhea]], [[loperamide]], [[pouchitis]].
 
 ---

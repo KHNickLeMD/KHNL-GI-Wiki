@@ -6,6 +6,28 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-15] lint | Quality review — release sweep ($10 cap, manual)
+
+**Queue:** `review-queue.py --pages 10` top 10 = 9 pages citing an NCCN source page (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, gastric-adenocarcinoma, cholangiocarcinoma) — skipped, NCCN EULA bars LLM use, still awaiting Nick's call; 10th (pancreatic-fluid-collection-drainage, 4,224 words, 5 sources) too large for a full review + check on a $10 cap. Worked verify-only pages (reviewed, unstamped, no NCCN source) instead.
+
+**Source pages verified:**
+
+- [[aga-2023-ostomies]] — 74/75 supported; Summary's "stepwise medical ladder" for chronic HOO rewritten as the unordered Table 1 treatment types (the CPU orders nothing); same fix on its `index.md` row. Stamped `verified:`.
+- [[aga-2024-diet-nutrition-ibd]] — all 12 BPAs present, numbered and forced as printed; 42/46 supported, 4 minor fixed (preoperative EEN "may reduce" complications; CDED pediatric data = mild–moderate CD; iron q6–12 mo "remission or mild disease"; adult EEN evidence gap = recruitment/adherence, not efficacy). Stamped `verified:`.
+
+**Pages (verify-only — fidelity-check + independent check, stamped `verified:`):**
+
+- [[endoscopy-quality-indicators]] — ~117/120 supported. Fixed: high thromboembolic risk reads "AF with another cardiac condition **or a history of thromboembolism**" (page had prior thromboembolism as a stand-alone criterion); removed an unsourced numerator/denominator definition; credentialing "not simply procedure counts".
+- [[ercp-quality-indicators]] — ~76/78 supported. **Management fix:** post-liver-transplant antibiotic prophylaxis now carries ASGE's move from universal to conditional (anticipated incomplete drainage only); removed an invented causal link for the 30-day window (source says the task force disagreed). Copies on [[antibiotic-prophylaxis-endoscopy]], the source page and card `ae7055` already carried the conditional rule.
+- [[enteral-access]] — 107/110 supported. Fixed: antithrombotic-resumption line re-credited to AGA 2025; dropped unsourced "in addition to, not instead of" (MRSA decolonization) and "air before needle = interposed bowel" inference (also fixed in card `enteral-access` Back Extra); surfaced two ASGE 2011 contradictions inline (aspiration with small-bowel feeds; routine pre-endoscopy labs) — AGA 2025 still wins.
+- [[ostomy-management]] — 64/65 supported. **Management fix:** pitfall callout "Don't reverse inside 6 weeks / hydrate through the window" contradicted the CPU (persistent early HOO → consider early reversal; <6 weeks only carries more complications) — callout rewritten; card `e7d003` front/cloze reworded the same way. Heading "Treatment Ladder" → "Treatment Options" (source gives no order); card `e7d004` `{at:}` and front updated.
+- [[nutrition-in-ibd]] — ~79/85 supported, 6 minor hedges restored (CDED "may be effective", preop PN "may be used", gluten = "no consistent evidence", low-FODMAP effect = improved IBD symptoms + fewer certain organisms/less butyrate, adult EEN data gap, abridged PG-SGA "patient-completed" removed). Same FODMAP/adult-EEN wording fixed in card file `nutrition-in-ibd` Back Extra and on the source page.
+- [[serrated-polyposis-syndrome]] — ~79/85 supported. **Management fix:** ACG 2015 "consider MUTYH testing with concurrent adenomas" now marked superseded by USMSTF 2026 Rec 2 (germline testing only when non-serrated polyps are an established indication, e.g., >10 conventional adenomas). Minor: extracolonic-risk series restated as the source gives it (relatives' CRC/pancreas risk reported; no pancreatic cancer in 115 patients); clearance "may require" ≥2 exams; TAP no longer called "non-genetic" and the page-made CPUE assignment removed; "WHO 2010" → "previous WHO" (no source dates it); unsourced "formerly sessile serrated adenomas" dropped. No card copies found.
+
+**Not done (budget):** pancreatic-fluid-collection-drainage and the NCCN-cited queue pages; remaining reviewed-unstamped pages with all sources verified: baclofen, rifaximin, chronic-diarrhea, tips, hepatic-encephalopathy (shortest first). Card files edited in place (`page_updated:` not bumped): ostomy-management `e7d003`/`e7d004`, enteral-access, nutrition-in-ibd.
+
+---
+
 ## [2026-12-15] lint | Lint pass — 06:00 ($10 cap)
 
 **Ingest:** nothing qualified. 0 source pages at `ingest: partial`; `git status` clean (no untracked `raw/` files from the inbox sync, nothing to commit). Raw audit against source-page `raw:` lines: 13 unreferenced = the known set (USMSTF/ASGE twins ×7, NCCN ×3 — EULA skip, IANS 2024 — no text layer, 2 Aloysius DDW PNGs already covered by [[aloysius-2026-ercp-timing-septic-shock-cholangitis]]); lectures gated. Backlog mode stays off.

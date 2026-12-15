@@ -3,9 +3,10 @@ title: "Diet and Nutritional Therapy in IBD"
 category: concept
 tags: [ibd, crohns, ulcerative-colitis, diet, nutrition, enteral-nutrition, parenteral-nutrition, cded, een, malnutrition, mediterranean-diet, short-bowel-syndrome]
 created: 2026-07-22
-updated: 2026-12-14
+updated: 2026-12-15
 sources: [aga-2024-diet-nutrition-ibd]
 quality_reviewed: 2026-11-14
+verified: 2026-12-15
 ---
 
 Framework for diet and nutritional therapy across the [[inflammatory-bowel-disease|inflammatory bowel disease (IBD)]] spectrum — background/maintenance diet, enteral therapies for active [[crohns-disease|Crohn's disease (CD)]], parenteral nutrition for intestinal failure, and malnutrition screening. Home page for the [[aga-2024-diet-nutrition-ibd|American Gastroenterological Association (AGA) 2024 Clinical Practice Update (CPU) on Diet and Nutritional Therapies in IBD]].
@@ -34,7 +35,7 @@ Framework for diet and nutritional therapy across the [[inflammatory-bowel-disea
 | Symptomatic stricture | Texture modification — soluble fiber; cooked/steamed, peeled, mashed/blended produce; chew well (applesauce vs unpeeled raw apple). Avoid roughage (indigestible fiber), unpeeled apples, broccoli, lettuce, corn |
 | Inflamed CD — induction | Exclusive enteral nutrition ([[#EEN]]; oral or tube feeds), or Crohn's disease exclusion diet ([[#CDED (Partial Enteral Nutrition)]]; mild–moderate CD of relatively short duration) → clinical and endoscopic remission |
 | Malnourished CD before elective surgery (unable to tolerate regular diet) | [[#Preoperative EEN]] ("prehabilitation") or parenteral nutrition (PN) → surgery |
-| Intra-abdominal abscess and/or phlegmon limiting nutrition via the gut | Nil per os (NPO) + short-term PN for preoperative bowel rest — decreases infection and inflammation as a bridge to definitive surgery |
+| Intra-abdominal abscess and/or phlegmon limiting nutrition via the gut | Nil per os (NPO) + short-term PN may be used for preoperative bowel rest — to decrease infection and inflammation as a bridge to definitive surgery |
 | High-output fistula, prolonged ileus, [[short-bowel-syndrome\|short bowel syndrome (SBS)]], severe malnutrition when oral and enteral nutrition have failed or enteral access is not feasible/contraindicated | PN ([[#Parenteral Nutrition & Short Bowel Syndrome]]) |
 | SBS + IBD, long term | Transition from PN to intravenous fluids, oral intake when possible, ± [[glp-2-agonists\|glucagon-like peptide-2 (GLP-2) agonists]] |
 
@@ -48,8 +49,8 @@ Framework for diet and nutritional therapy across the [[inflammatory-bowel-disea
 - Benefits beyond IBD — reduced cardiovascular disease, metabolic syndrome, cancer; may improve gut microbiome and metabolome diversity. Which components drive the IBD benefit is unknown.
 - **No diet consistently lowers the flare rate in adults.** Low red/processed meat may reduce UC flares, but has not been shown to reduce CD relapse.
 - High ultraprocessed-food intake → implicated in IBD (**CD strongest association**); sugar-sweetened beverages → linked to IBD risk and a more severe multiyear course; low fruit/vegetable fiber intake → higher risk of developing CD.
-- **No** gluten avoidance absent [[celiac-disease|celiac disease]] or suspected gluten sensitivity.
-- **Low-FODMAP:** improves [[irritable-bowel-syndrome|irritable bowel syndrome (IBS)]]-like symptoms but depletes butyrate-producing organisms — the same organisms whose abundance tracks with endoscopic and clinical remission → **short-term flare use only**.
+- **No consistent evidence** for gluten avoidance absent [[celiac-disease|celiac disease]] or suspected gluten sensitivity.
+- **Low-FODMAP:** improved symptoms in IBD in a randomized trial (tried for [[irritable-bowel-syndrome|irritable bowel syndrome (IBS)]]-like symptoms) but reduces certain fecal organisms and butyrate generation — organisms whose abundance tracks with endoscopic and clinical remission → **short-term flare use only**.
 - **Breastfeeding** associated with lower risk of childhood-diagnosed IBD; protection strongest with ≥12 mo.
 
 > [!pearl] Fiber restriction is for strictures and flares, not for life
@@ -69,11 +70,11 @@ Framework for diet and nutritional therapy across the [[inflammatory-bowel-disea
 ### EEN
 - Entire caloric intake from commercially available oral liquid meal replacements, **all other food excluded**, typically **6–8 wk**; usually taken by mouth.
 - Effective induction of **clinical remission and endoscopic response** in CD — **stronger evidence in children than adults**. Routinely offered as **first-line steroid-sparing therapy in pediatric CD**, remission **60–80%** (similar to corticosteroids).
-- Adults: may be considered a **steroid-sparing bridge**; effective when tolerated. Limited uptake reflects product fatigue and poor adherence, plus difficulty recruiting to trials.
+- Adults: may be considered a **steroid-sparing bridge**; may induce clinical and biochemical remission when tolerated. Definitive adult data are lacking — trial recruitment is difficult and adherence to EEN poor.
 - Standard **polymeric** formulas, generally well tolerated; **no evidence favors any one product** (eg, Ensure Plus, Kate Farms, Jevity). Choose for nutritional balance and individualize calories.
 
 ### CDED (Partial Enteral Nutrition)
-- Whole-foods diet plus PEN; effective induction for **mild–moderate CD of relatively short duration**. Required foods are low in fiber, taurine, and saturated fat.
+- Whole-foods diet plus PEN; may be effective induction for **mild–moderate CD of relatively short duration**. Required foods are low in fiber, taurine, and saturated fat.
 - **Phase 1 (wk 1–6) — 50% of calories from formula:** mandatory fish, chicken breast, eggs; allows rice, cooled potatoes, tomatoes, onion, garlic, ginger, olive and canola oil; limited quantities of cucumber, carrots, spinach, lettuce, banana, apple, avocado, strawberry, melon, citrus juice.
 - **Phase 2 (wk 7–12) — 25% of calories from PEN:** adds tuna, whole-grain bread, oats, yams, red peppers; certain vegetables, beans, peas, turnips, parsnips after wk 10.
 - **Phase 3 (wk 13 onward) — maintenance, 25% from PEN:** adds more seafood, eggs, cocoa, coffee, grains, some dairy, alcohol if tolerated.
@@ -112,7 +113,7 @@ Framework for diet and nutritional therapy across the [[inflammatory-bowel-disea
 | ASPEN–ESPEN international consensus (etiology-based) | **≥2 of 6:** clinically significant weight loss · reduced energy intake · loss of lean mass · loss of subcutaneous fat mass · fluid accumulation · diminished functional status on formal grip-strength testing |
 | Global Leadership Initiative on Malnutrition (GLIM) | **≥1 phenotypic criterion** (clinically significant weight loss, low body mass index [BMI], reduced muscle mass) **plus ≥1 etiologic criterion** (reduced food consumption, impaired assimilation of nutrients, inflammation) |
 | ESPEN | **BMI <18.5 kg/m²** |
-| Abridged patient-generated subjective global assessment (PG-SGA) | Validated IBD-specific malnutrition **screening** tool (patient-completed) |
+| Abridged patient-generated subjective global assessment (PG-SGA) | Validated IBD-specific malnutrition **screening** tool |
 
 Generic inpatient screening tools (Nutritional Risk Screening 2002, Malnutrition Universal Screening Tool) and their cut-points are on [[nutrition-in-hospitalized-patients]].
 

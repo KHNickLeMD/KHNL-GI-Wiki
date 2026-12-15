@@ -3,9 +3,10 @@ title: "Endoscopy Quality Indicators (Common to All Procedures)"
 category: concept
 tags: [quality, quality-indicators, endoscopy, sedation, antithrombotics, informed-consent, photodocumentation, adverse-events, specimen-handling]
 created: 2026-10-25
-updated: 2026-12-12
+updated: 2026-12-15
 sources: [asge-acg-2024-common-endoscopy-quality-indicators, asge-2026-endoscopic-research-quality]
 quality_reviewed: 2026-11-16
+verified: 2026-12-15
 ---
 
 *The base layer of the quality series: what applies to **every** gastrointestinal (GI) endoscopic procedure, whichever one it is. Procedure-specific sets sit on top — [[colonoscopy-quality-indicators|colonoscopy]], [[ercp-quality-indicators|endoscopic retrograde cholangiopancreatography (ERCP)]], and the [[upper-endoscopy|upper endoscopy]] and [[endoscopic-ultrasound|endoscopic ultrasound (EUS)]] documents. The task force calls these the "building blocks" the others stand on. Quality measures for endoscopic **research** (study design, conduct, reporting), not patient care, are a separate ASGE document: [[asge-2026-endoscopic-research-quality]].*
@@ -34,7 +35,7 @@ quality_reviewed: 2026-11-16
 
 ## The 19 Common Indicators
 
-*American Society for Gastrointestinal Endoscopy (ASGE) / American College of Gastroenterology (ACG) Task Force on Quality in Endoscopy, 2024 — third iteration after 2006 and 2015 ([[asge-acg-2024-common-endoscopy-quality-indicators]]). Strength, measure type and target exactly as the document's Table 1 gives them. **Priority indicators ★.** Every indicator is a frequency: the numerator is the cases in which the activity was done and documented, the denominator all endoscopies in scope.*
+*American Society for Gastrointestinal Endoscopy (ASGE) / American College of Gastroenterology (ACG) Task Force on Quality in Endoscopy, 2024 — third iteration after 2006 and 2015 ([[asge-acg-2024-common-endoscopy-quality-indicators]]). Strength, measure type and target exactly as the document's Table 1 gives them. **Priority indicators ★.***
 
 | # | Indicator | Strength | Measure | Target |
 |---|---|---|---|---|
@@ -127,13 +128,13 @@ Agent-specific timing lives on [[anticoagulation-gi-bleeding]]; the quality-rele
 - **Most high-bleeding-risk therapeutic cases require anticoagulant cessation**, absent extenuating circumstances.
 - **Some traditional interruptions may be unnecessary** — notably **cold snare resection of small polyps on clopidogrel**.
 - **Almost all endoscopy is safe on 81–325 mg daily aspirin**, and current guidance is **against interrupting aspirin taken for secondary cardiovascular prevention**. Aspirin is **frequently stopped inappropriately**, and education fixes it — a ready quality-improvement target for a unit.
-- **High thromboembolic risk** (may need bridging, deferral or specialist input): **atrial fibrillation with another cardiac condition** (heart failure, valvular disease) · **prior thromboembolism** · **mechanical mitral valve** · **coronary stent within a year** · **acute coronary syndrome** · **nonstented percutaneous coronary intervention after myocardial infarction**.
+- **High thromboembolic risk** (may need bridging, deferral or specialist input): **atrial fibrillation with another cardiac condition** (heart failure, valvular disease) **or a history of thromboembolism** · **mechanical mitral valve** · **coronary stent within a year** · **acute coronary syndrome** · **nonstented percutaneous coronary intervention after myocardial infarction**.
 - **Resume immediately after most nontherapeutic procedures.** After a high-bleeding-risk intervention, individualize on the therapy performed and the thromboembolic risk.
 
 ### Team Pause and Credentialing
 
 - **Team pause (timeout) before any procedure requiring sedation or anesthesia** — mandated by the Centers for Medicare & Medicaid Services and several accrediting organizations. Done **before sedation, or before scope insertion**, per institutional policy. Confirms **correct patient and correct procedure** and that report and images attach to the right patient; also the moment to **reassess clinical, laboratory or radiologic data** and flag planned deviations or special equipment.
-- **Credentialing:** define competency by **objective criteria and direct observation, not procedure counts**. Measures should be **universal, not specialty-specific**; **competence in one procedure does not imply competence in another**; competence requires the **minimum therapeutic maneuvers of that procedure** — standard [[polypectomy]] for [[colonoscopy]], distal biliary stent placement for ERCP. Pathways and proctoring: [[endoscopy-credentialing-and-privileging]].
+- **Credentialing:** define competency by **objective criteria and direct observation, not simply procedure counts**. Measures should be **universal, not specialty-specific**; **competence in one procedure does not imply competence in another**; competence requires the **minimum therapeutic maneuvers of that procedure** — standard [[polypectomy]] for [[colonoscopy]], distal biliary stent placement for ERCP. Pathways and proctoring: [[endoscopy-credentialing-and-privileging]].
 
 ## Intraprocedure
 

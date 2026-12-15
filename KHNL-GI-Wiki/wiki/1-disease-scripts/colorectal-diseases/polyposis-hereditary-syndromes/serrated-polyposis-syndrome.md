@@ -3,9 +3,10 @@ title: "Serrated Polyposis Syndrome"
 category: disease-script
 tags: [serrated-polyposis, sps, hyperplastic-polyposis, sessile-serrated, colorectal-cancer, polyposis, mutyh]
 created: 2026-05-19
-updated: 2026-11-16
+updated: 2026-12-15
 sources: [usmstf-2026-serrated-polyposis-syndrome, acg-2026-adenomatous-polyposis, acg-2015-hereditary-gi-cancer, usmstf-2020-followup-colonoscopy, asge-2020-fap]
 quality_reviewed: 2026-11-16
+verified: 2026-12-15
 ---
 
 ## Contents
@@ -40,9 +41,9 @@ quality_reviewed: 2026-11-16
 - **Either type qualifies**; both may be met in the same patient
 - **Counting is cumulative over a lifetime** — total the serrated lesions resected over **all** of the patient's colonoscopies. One exam often suffices; otherwise the sum across exams makes the diagnosis
 
-**Changed from the WHO 2010 criteria** — still quoted by [[acg-2015-hereditary-gi-cancer|ACG 2015]] and [[asge-2020-fap|ASGE 2020]], so readers carrying the old version will miscount:
+**Changed from the previous WHO criteria** — still quoted by [[acg-2015-hereditary-gi-cancer|ACG 2015]] and [[asge-2020-fap|ASGE 2020]], so readers carrying the old version will miscount:
 
-| WHO 2010 | 2019 change |
+| Previous WHO | 2019 change |
 |---|---|
 | Counting landmark = proximal to the **sigmoid** | Moved to proximal to the **rectum** — sigmoid polyps now count |
 | ≥5 SPs proximal to the sigmoid, ≥2 of them >10 mm | Adds a **≥5 mm floor** on every polyp counted (Type 1) |
@@ -56,7 +57,7 @@ quality_reviewed: 2026-11-16
 
 **Polyp spectrum:**
 
-- Original criteria counted hyperplastic polyps only; the current name reflects inclusion of SSLs (formerly sessile serrated adenomas/polyps) and TSAs
+- Original criteria counted hyperplastic polyps only; the current name reflects inclusion of SSLs and TSAs
 - Overwhelming majority of serrated polyps in SPS are hyperplastic polyps and SSLs, **not TSAs** — most patients reach the diagnosis on those counts
 - Both hyperplastic polyps and SSLs count, in part because **pathologic SSL-vs-hyperplastic-polyp differentiation varies substantially between observers**; hyperplastic polyps **≥10 mm may be managed as SSLs**
 
@@ -134,10 +135,10 @@ Imaging-technique detail ([[usmstf-2026-serrated-polyposis-syndrome]]):
   - **concurrent non-serrated polyps** independently meet an established testing indication — e.g. **>10 conventional adenomas** in a lifetime, or **>2 hamartomatous polyps**; **or**
   - **family history suggests a hereditary gastrointestinal cancer syndrome**
 - **SPS by itself is not an indication for germline testing** ([[usmstf-2026-serrated-polyposis-syndrome]])
-- Consider **MUTYH** germline testing when adenomas are concurrently present and/or there is a family history of adenomas ([[acg-2015-hereditary-gi-cancer]])
+- Older [[acg-2015-hereditary-gi-cancer|ACG 2015]] said **MUTYH** testing may be considered with concurrent adenomas and/or a family history of adenomas — **superseded by [[usmstf-2026-serrated-polyposis-syndrome|USMSTF 2026]] Rec 2**: germline testing only when concurrent non-serrated polyps are an established indication (e.g., personal lifetime history of >10 conventional adenomas)
 - **Count the adenomas separately, and apply the adenomatous-polyposis testing rule if they add up.** Adenomas, including advanced adenomas, are detected in up to **80%** of SPS patients, and **10%** have **>10 cumulative lifetime adenomas**. Germline **multigene panel testing** for an adenomatous polyposis syndrome is warranted at **≥10–20 cumulative lifetime colorectal adenomas** ([[acg-2026-adenomatous-polyposis]]); the thresholds and the minimum gene panel are on [[colorectal-polyposis]]
-- **Therapy-associated polyposis (TAP)** — survivors of childhood and young-adult cancer treated with alkylating agents and/or radiotherapy — is the other non-genetic polyposis overlapping this space; **53% of 34 TAP patients with negative panel testing had ≥10 cumulative adenomas**. A negative panel with ≥10 cumulative adenomas, in either setting, makes the patient [[colonic-polyposis-of-unknown-etiology|colonic polyposis of unknown etiology (CPUE)]], with its own surveillance
-- **Extracolonic surveillance — none.** [[acg-2015-hereditary-gi-cancer|ACG 2015]] Rec 21 *(Conditional, Very Low)*: no evidence supports extracolonic cancer surveillance in SPS. Data are insufficient; in the two largest series (115 patients, and 105 patients with 341 FDRs) no excess extracolonic malignancy was seen in patients or relatives
+- **Therapy-associated polyposis (TAP)** — survivors of childhood and young-adult cancer treated with alkylating agents and/or radiotherapy — is, with SPS, one of two colorectal nonadenomatous polyposis syndromes that may yield >10 adenomas and overlap with [[colonic-polyposis-of-unknown-etiology|colonic polyposis of unknown etiology (CPUE)]]; **53% of 34 TAP patients with negative panel testing had ≥10 cumulative adenomas**
+- **Extracolonic surveillance — none.** [[acg-2015-hereditary-gi-cancer|ACG 2015]] Rec 21 *(Conditional, Very Low)*: no evidence supports extracolonic cancer surveillance in SPS. Data are insufficient: one series reported increased colorectal and pancreatic cancer risk in relatives, but pancreatic cancer was found in none of 115 patients with SPS
 
 ---
 
@@ -172,7 +173,7 @@ flowchart TD
 - **Rec 9** *(Strong, Oxford Level 3)*: **clearance phase at 3–6-month intervals**, then a **surveillance phase of 1–2 years**
 - **Rec 10** *(Weak, Oxford Level 5)*: patients with **greatly reduced polyp burdens** at surveillance **can be considered for 3-year intervals**. No substantial evidence supports extending beyond 3 years
 - **Target lesions** (the asterisk in the algorithm): **all conventional adenomas throughout the colon**, **all serrated lesions proximal to the sigmoid**, and **all rectosigmoid serrated polyps ≥5 mm** (some programs ≥3 mm) — the rectosigmoid ≥5 mm floor is the minimum that must come out
-- **Clearance endpoint** = a colonoscopy at which **all visualized lesions ≥5 mm are resected**; usually takes **≥2 colonoscopies**
+- **Clearance endpoint** = a colonoscopy at which **all visualized lesions ≥5 mm are resected**; may require **≥2 colonoscopies**
 - Intervals assume **cecal intubation, adequate bowel preparation, and a measured high-detection endoscopist**
 - The algorithm does not account for concurrent conventional adenomas: because advanced conventional adenomas raise CRC risk in SPS, **concurrent advanced conventional adenomas generally warrant surveillance at ≤1 year**, and multiple nonadvanced adenomas may reasonably shorten the interval
 - Volume to expect: **10–16 polypectomies per colonoscopy in the clearance phase**, **5–7 in surveillance**; in one study **5% of patients needed >100 total resections** to clear

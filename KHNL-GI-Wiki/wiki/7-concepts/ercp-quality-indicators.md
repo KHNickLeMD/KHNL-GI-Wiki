@@ -3,9 +3,10 @@ title: "ERCP Quality Indicators"
 category: concept
 tags: [ercp, quality, quality-indicators, cannulation, post-ercp-pancreatitis, rectal-nsaid, pancreatic-stent, radiation, adverse-events, pancreaticobiliary]
 created: 2026-10-25
-updated: 2026-11-16
+updated: 2026-12-15
 sources: [acg-asge-2026-ercp-quality-indicators, asge-2015-ercp-benign-biliary, asge-2023-post-ercp-pancreatitis]
 quality_reviewed: 2026-11-16
+verified: 2026-12-15
 ---
 
 *The measured-performance layer for [[ercp|endoscopic retrograde cholangiopancreatography (ERCP)]]. The procedure itself — indications, technique, complications — is on [[ercp]]; this page owns the numbers you are audited against.*
@@ -88,7 +89,7 @@ Denominator = the **three scenarios the literature most strongly supports**, whe
 
 1. Complete relief of biliary obstruction **not anticipated** (e.g., [[primary-sclerosing-cholangitis|primary sclerosing cholangitis (PSC)]], biliary cyst) **or not achieved**.
 2. [[cholangioscopy|Cholangioscopy]].
-3. Prior **orthotopic liver transplantation**.
+3. Prior **orthotopic liver transplantation** — but ASGE has since moved from universal to **conditional** prophylaxis here: antibiotics only for **anticipated incomplete drainage** (ischemic cholangiopathy, multiple intrahepatic strictures, contrast injection without stent placement), given low post-transplant infection rates.
 
 - **No data support routine prophylaxis for pancreatoscopy** — individualize.
 - **Avoiding antibiotics where no benefit is likely is equally part of this indicator** — inappropriate use drives resistance and drug adverse events.
@@ -146,7 +147,7 @@ Both indicators run to **30 days** and target **<15%**.
 - **Unplanned hospital visit (#9)** counts ERCP-specific adverse events, other physician-defined adverse events, and other morbidity such as postprocedure pain or nausea. Reported rates across the commonest indications in the US and other Western countries are typically **<15%**.
 - **Greater-than-expected rates** reflect one or more of: suboptimal **preprocedure evaluation** (case selection or optimization), **technical performance**, or **inadequate ambulatory infrastructure** for the recovery period.
 - **Unplanned biliary intervention (#10)** = repeat ERCP, salvage percutaneous transhepatic cholangiography, or a pivot to EUS-guided drainage at a *subsequent* procedure. It captures technical **and** clinical failure in one measurable metric.
-- Interpret your own number against your case list: some indications — **benign bile duct stricture** — legitimately need **at least 2 ERCPs per patient**, which is why the window is 30 days rather than any repeat intervention at any time.
+- Interpret your own number against your case list: some indications — **benign bile duct stricture** — legitimately need **at least 2 ERCPs per patient** (the task force disagreed on the 30-day timeline).
 
 ## Adverse-Event Benchmarks
 
