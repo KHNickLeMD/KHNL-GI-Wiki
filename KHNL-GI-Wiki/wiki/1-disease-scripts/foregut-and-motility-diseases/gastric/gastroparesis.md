@@ -3,7 +3,7 @@ title: "Gastroparesis"
 category: disease-script
 tags: [gastroparesis, gastric-motility, prokinetics, g-poem, gastric-emptying, foregut]
 created: 2026-05-15
-updated: 2026-11-14
+updated: 2026-12-15
 sources: [acg-2022-gastroparesis, aga-2025-gastroparesis, rome-v-2026-gastroduodenal-disorders, aga-2021-medically-refractory-gastroparesis, surjanhata-2025-constipation-gastroparesis]
 ---
 
@@ -38,21 +38,22 @@ sources: [acg-2022-gastroparesis, aga-2025-gastroparesis, rome-v-2026-gastroduod
 
 ### Establishing the Diagnosis
 
-- **Definition:** gastroparesis (GP) = delayed gastric emptying (GE) of solids **without mechanical obstruction** + symptoms; exclude obstruction first ([[upper-endoscopy|upper endoscopy]] or radiology)
-- **Cardinal symptoms:** postprandial fullness/early satiety, nausea, vomiting, upper abdominal pain/bloating
-- **Exclude drug causes:** opioids (incl. tramadol, tapentadol), cannabinoids, cardiovascular agents, acid suppressants
-- **Retained food on endoscopy ≠ diagnosis:** positive predictive value (PPV) 55% for delayed GE (32% without risk factors, 79% in type 1 diabetes mellitus [DM])
+- **Definition:** gastroparesis (GP) = measurable delay in gastric emptying (GE) of solids **without mechanical obstruction** + upper gastrointestinal (GI) symptoms ([[aga-2025-gastroparesis|American Gastroenterological Association (AGA) 2025]], [[acg-2022-gastroparesis|American College of Gastroenterology (ACG) 2022]])
+- **Cardinal symptoms:** nausea, vomiting, early satiety, postprandial fullness; also abdominal pain, bloating
+- **Exclude obstruction first:** [[upper-endoscopy|upper endoscopy]] or radiology
+- **Rule out alternative/coexisting causes first**, especially when abdominal pain predominates (AGA 2025 Rec 1)
+- **Drug causes:** opioids (incl. tramadol, tapentadol), [[glp-1-receptor-agonists|glucagon-like peptide-1 (GLP-1) receptor agonists]] ([[acg-2022-gastroparesis]], [[aga-2021-medically-refractory-gastroparesis]])
+- **Retained food on endoscopy ≠ diagnosis:** positive predictive value (PPV) for delayed GE 55% (32% without risk factors, 79% in type 1 diabetes); opioids, cardiovascular drugs and acid suppressants confound it ([[acg-2022-gastroparesis]])
 
 #### Rome V vs US guidelines — what counts as gastroparesis
 
 > [!pitfall] Delayed emptying alone does not make it gastroparesis under Rome V
-> Rome V **reserves the term for predominant nausea or recurrent vomiting**. A patient whose predominant symptoms are early satiation and postprandial fullness, with delayed emptying, is labelled **"PDS with delayed gastric emptying"** — not gastroparesis ([[rome-v-2026-gastroduodenal-disorders]]).
+> Rome V **reserves the term for predominant nausea or recurrent vomiting**. Predominant early satiation/postprandial fullness with delayed emptying = **"postprandial distress syndrome (PDS) with delayed gastric emptying"** ([[rome-v-2026-gastroduodenal-disorders]]).
 
-- Same patient, two labels: **ACG 2022 / AGA 2025 define gastroparesis by delayed emptying + compatible symptoms**, so postprandial distress syndrome (PDS) symptoms with a delayed scan qualify. **Rome V requires the symptom profile to be nausea/vomiting-predominant.** Rome V is the newer document; the **US guidelines remain the operative definition for US practice** and for every therapeutic gate on this page.
-- Why it matters: the Rome V second-line prokinetics (**prucalopride, erythromycin**) are the agents studied specifically in delayed emptying, and Rome V reaches them only after dietary advice, a first-line agent, and a neuromodulator or brain–gut behavior therapy have failed. **Stop medications that affect gastric emptying before the emptying test.**
-- Conversely, **predominant nausea or persistent vomiting with delayed emptying should prompt a diagnosis of gastroparesis** rather than chronic nausea vomiting syndrome ([[nausea-and-vomiting]]), and it **excludes** both PDS and epigastric pain syndrome (EPS).
+- **US guidelines (ACG 2022, AGA 2025) govern:** delayed emptying + compatible symptoms = GP, so PDS symptoms with a delayed scan qualify
+- Rome V: predominant nausea/persistent vomiting + delayed emptying → GP, not chronic nausea vomiting syndrome; its PDS algorithm reaches second-line prokinetics ([[prucalopride]], erythromycin) only after diet, a first-line agent and a neuromodulator or brain–gut behavior therapy
 
-**Exam — findings that name a mimic** ([[aga-2021-medically-refractory-gastroparesis|American Gastroenterological Association (AGA) 2022 refractory clinical practice update (CPU)]] best practice advice [BPA] 1):
+**Exam — findings that name a mimic** ([[aga-2021-medically-refractory-gastroparesis|AGA 2022 refractory clinical practice update (CPU)]] best practice advice [BPA] 1):
 
 | Finding | Suggests |
 |---|---|
@@ -66,40 +67,19 @@ sources: [acg-2022-gastroparesis, aga-2025-gastroparesis, rome-v-2026-gastroduod
 
 ### Severity Assessment (GCSI, symptom domains)
 
-**Gastroparesis Cardinal Symptom Index (GCSI)** — 3 subscales: nausea/vomiting, postprandial fullness/early satiety, bloating/distention; standard trial endpoint. Items and averaging rule: see [[g-poem|gastric per-oral endoscopic myotomy (G-POEM)]].
+- **Gastroparesis Cardinal Symptom Index (GCSI)** — subscales nausea/vomiting, postprandial fullness/early satiety, bloating/distention; overlap with [[functional-dyspepsia|functional dyspepsia (FD)]] makes it less reliable (CPU). Items: see [[g-poem|gastric per-oral endoscopic myotomy (G-POEM)]]
+- AGA 2025 judges treatment effects on the **daily diary (GCSI-DD)** — worst severity over last 24 h, 0 (none)–4 (very severe) — against **minimally important differences (MIDs)**: total **0.58**; nausea/vomiting 0.44; early satiety/postprandial fullness 0.62; abdominal pain 0.24 (not the later-proposed 1-point change)
 
-- [[aga-2025-gastroparesis|AGA 2025]] uses the **daily diary (GCSI-DD)**: worst severity over last 24 h, 0 (none)–4 (very severe); **minimum important difference (MID)** per outcome:
-
-| Outcome | MID |
-|---|---|
-| **GCSI-DD total** | **0.58** |
-| Nausea/vomiting | 0.44 |
-| Early satiety/postprandial fullness | 0.62 |
-| Abdominal pain | 0.24 |
-
-**Severity by 4-h scintigraphic retention** ([[aga-2021-medically-refractory-gastroparesis|AGA 2022 CPU]] BPA 3 — with symptoms, not scan alone):
-
-| Severity | 4-h retention |
-|---|---|
-| Mild | 10%–15% |
-| Moderate | 15%–35% |
-| Severe | >35% |
-
-- Not validated prospectively; bands overlap at 15% as printed; severity ≠ symptom burden — describes delay, not a hard gate
-
-> [!pitfall] "≥1-point GCSI drop" is not the guideline MID
-> The 1-point responder definition came from a single tradipitant randomized controlled trial (RCT); AGA 2025 declined it — use **0.58** on the GCSI-DD total ([[aga-2025-gastroparesis]], [[acg-2022-gastroparesis]]).
-
-**Nutritional staging:** mild = oral intake maintained with diet · moderate = needs jejunal feeding · severe = jejunostomy/parenteral nutrition–dependent, refractory
+- **Severity by 4-h scintigraphic retention** (CPU BPA 3; classify on symptoms **and** scan): mild **10%–15%** · moderate **15%–35%** · severe **>35%** — not validated prospectively; bands overlap at 15% as printed
 
 ### Classification / Typing
 
-| Type | Etiology | Key features |
+| Type | Features | Prokinetic response ([[acg-2022-gastroparesis\|ACG 2022]]) |
 |---|---|---|
-| **Idiopathic (IG)** | ~30–50% | Often young women; may follow viral illness; poorer drug response if pain + abuse history dominate |
-| **Diabetic (DG)** | Type 1 > type 2 DM; autonomic neuropathy | Hemoglobin A1c (HbA1c) associated with 4-h retention |
-| **Post-surgical (PSG)** | Vagotomy, [[antireflux-surgery\|fundoplication]], [[bariatric-surgery\|bariatric]], esophagectomy | Vagal injury; pyloromyotomy data strongest here |
-| **Other** | Parkinson's, scleroderma, hypothyroidism, medications, post-infectious | Parkinson's and dyspeptic IG respond better to prokinetics; connective tissue disease responds poorly |
+| **Idiopathic (IG)** | Largest etiologic group (CPU) | Good in viral and dyspeptic subgroups; poorer when abdominal pain and physical/sexual abuse history dominate |
+| **Diabetic (DG)** | ~25% of cases (CPU); hemoglobin A1c (HbA1c) associated with 4-h retention | Good in most; poorer with vagal neuropathy |
+| **Postsurgical (PSG)** | e.g. postvagotomy | Poorer after vagotomy |
+| **Other** | Medications (opioids, GLP-1 agonists), vascular, connective tissue disorders (CPU); Parkinson disease | Good in Parkinson disease; poorer in connective tissue disease |
 
 ---
 
@@ -107,18 +87,17 @@ sources: [acg-2022-gastroparesis, aga-2025-gastroparesis, rome-v-2026-gastroduod
 
 *Workup: see [[nausea-and-vomiting]].*
 
-- **Functional [[dyspepsia]] (FD)** — big overlap; on repeat scintigraphic gastric emptying (SGE), 42% of GP reclassified and 37% of FD reclassified as GP; FD has better prognosis ([[disorders-of-gut-brain-interaction]]). Rome V narrows the boundary further — see [[#Rome V vs US guidelines — what counts as gastroparesis]]
-- **Mechanical [[gastric-outlet-obstruction|gastric outlet obstruction]]** — peptic stricture, malignancy, bezoar
-- **[[gerd|Gastroesophageal reflux disease (GERD)]]** — nausea, postprandial discomfort overlap
-- **[[rumination-syndrome|Rumination syndrome]]** — effortless regurgitation soon after meals; manometry/impedance
-- **[[cyclic-vomiting-syndrome|Cyclic vomiting syndrome]]** — stereotyped episodes, symptom-free intervals
-- **[[cannabinoid-hyperemesis-syndrome|Cannabinoid hyperemesis syndrome]]** — heavy cannabis use, hot bathing
-- **Superior mesenteric artery syndrome** — positional; duodenal compression on imaging
-- **Medication-induced delay** — opioids, [[glp-1-receptor-agonists|glucagon-like peptide-1 (GLP-1) receptor agonists]], anticholinergics, tricyclic antidepressants (TCAs)
-- **Eating disorders** (avoidant/restrictive food intake disorder [ARFID], anorexia) — frequent comorbidity; screen all
+- **FD** — on repeat emptying study, 42% of GP reclassified as FD and 37% of FD as GP within a year; FD has better prognosis ([[disorders-of-gut-brain-interaction]])
+- **Mechanical gastric outlet obstruction** — endoscopy/imaging
+- **Superior mesenteric artery syndrome** — small bowel follow-through or computed tomography (CT) enterography (CPU)
+- **Intestinal pseudo-obstruction** — symptoms, labs, imaging (CPU)
+- **[[cyclic-vomiting-syndrome|Cyclic vomiting syndrome]]**, **[[cannabinoid-hyperemesis-syndrome|cannabinoid hyperemesis syndrome]]** — must be separated "in particular" from nausea/vomiting-predominant GP (CPU)
+- **[[rumination-syndrome|Rumination syndrome]]** — effortless regurgitation not preceded by retching or nausea ([[rome-v-2026-gastroduodenal-disorders|Rome V]])
+- **[[narcotic-bowel-syndrome|Narcotic bowel syndrome]]**, medication-induced delay (opioids, GLP-1 agonists)
+- **Eating disorders** (avoidant/restrictive food intake disorder [ARFID]) — frequent in GP; consider ([[acg-2022-gastroparesis]])
 
 > [!pearl] Repeat the emptying study when the label is uncertain
-> GP and FD reclassify in both directions on repeat SGE — one study does not fix the diagnosis ([[acg-2022-gastroparesis]]).
+> GP and FD reclassify in both directions on repeat testing — one study does not fix the diagnosis ([[acg-2022-gastroparesis]]).
 
 ---
 
@@ -126,26 +105,29 @@ sources: [acg-2022-gastroparesis, aga-2025-gastroparesis, rome-v-2026-gastroduod
 
 ### Scintigraphic Gastric Emptying (SGE) — Gold Standard
 
-- **4-h study, never ≤2-h** ([[aga-2025-gastroparesis|AGA 2025]] Rec 1) — some normal at 2 h are delayed at 4 h; measure 4 h directly, no extrapolation (scintigraphy and breath test)
-- **Delayed = >10% retention at 4 h** — no guideline 2-h cutoff exists
-- Protocol ([[acg-2022-gastroparesis|American College of Gastroenterology (ACG) 2022]]): solid Tc-99m meal; images 0, 1, 2, 4 h; may stop at 3 h if >90% emptied
-- **Remove confounders** (AGA 2025): hyperglycemia; GE-altering drugs — opioids, GLP-1 agonists (e.g. [[semaglutide]]), prokinetics
-- **Hold 48 h** (ACG 2022): opioids, cannabinoids, prokinetics, antiemetics, GE-active neuromodulators
-- **Meals with 4-h norms** ([[aga-2025-gastroparesis]]): **Eggbeaters** egg-white meal (250 kcal, 2% fat; most used; ACG 255 kcal) · **real eggs** (320 kcal, 30% fat; best validated) · **¹³C-spirulina** breath-test meal (230 kcal, 30% fat)
+- **SGE = standard test** — solid meal, **≥3 h** (ACG Rec 2, Strong, Moderate); ideally 4 h unless >90% emptied at 3 h
+- **4-h study, never ≤2 h** (AGA 2025 Rec 1, Conditional, Low): 2-h test sensitivity 0.57, specificity 0.94 vs 4 h; 4-h testing ↑ GP diagnoses by 25%
+- Measure directly at 4 h — no extrapolation; 4-h threshold applies to scintigraphy **and** breath test. Images at 0, 1, 2, 4 h
+- **Test off confounders:** hyperglycemia; opioids, GLP-1 agonists (e.g. [[semaglutide]]), prokinetics (AGA 2025). ACG: hold **48 h** — opioids, cannabinoids, prokinetics, antiemetics, neuromodulators
+
+| Meal ([[aga-2025-gastroparesis\|AGA 2025]]) | Composition | 4-h cutoffs |
+|---|---|---|
+| **Eggbeaters** (most used) | Liquid egg white, bread, jam, water; 250 kcal, 2% fat (ACG: 255 kcal) | **Delayed:** >90% retained at 1 h, >60% at 2 h, **>10% at 4 h** |
+| **Real eggs** (best validated) | 2 whole eggs, bread, skim milk; 320 kcal, 30% fat | **Normal:** <75% retained at 2 h, <25% at 4 h, half-life <175 min |
 
 ### Alternative and Adjunct Tests
 
-| Test | Role (ACG 2022 grade) | Key data |
+| Test | Role | Key data |
 |---|---|---|
-| **Wireless motility capsule (WMC)** | Alternative to SGE (Conditional, Low) | ~76% agreement with SGE; finds extragastric delay in 45.6% ([[small-bowel-motility\|small bowel]], colon) |
-| **¹³C-spirulina breath test** | Alternative to SGE (Conditional, Low); Food and Drug Administration (FDA)–approved | 150 + 180 min samples 89% sensitive for delay at 80% specificity; no radiation, office-based |
-| **Radiopaque markers** | **Not** for GP (Conditional, Very low) | Sensitivity 34%, specificity 97% vs SGE |
+| **¹³C-spirulina breath test** | Reliable for GP (ACG Rec 5, Conditional, Low); 4-h test | 230 kcal, 30% fat; 150 + 180 min samples 89% sensitive for delay at 80% specificity; no radiation; pitfalls: malabsorption (e.g. celiac disease), liver or lung disease |
+| **Wireless motility capsule (WMC)** | Alternative to SGE (ACG Rec 4, Conditional, Low); CPU prefers a meal-based test first-line | ~76% agreement with SGE; extragastric delay in 45.6% ([[small-bowel-motility\|small bowel]], colon) |
+| **Radiopaque markers** | **Not** for GP (ACG Rec 3, Conditional, Very low) | Sensitivity 34%, specificity 97% |
 | **Electrogastrography; full-thickness biopsy** | Research only | — |
 
 ### EndoFLIP / Pyloric Assessment
 
-- [[flip-panometry|Endoluminal functional lumen imaging probe (EndoFLIP)]] pyloric distensibility index (DI) — characterizes pylorus, may predict G-POEM outcome (Conditional, Very low) ([[acg-2022-gastroparesis]])
-- Reduced pyloric distensibility ↔ more retention (no cutoff given); **DI <10 mm²/mm Hg** selected intrapyloric botulinum toxin responders in one study (19/35); DI 9.2 mm²/mm Hg: 100% specificity, 72.2% sensitivity for G-POEM success (single center)
+- [[flip-panometry|Endoluminal functional lumen imaging probe (EndoFLIP)]] — may characterize pylorus and predict G-POEM outcome (ACG Rec 18, Conditional, Very low)
+- Reduced distensibility ↔ more retention (no cutoff given); **distensibility index (DI) <10 mm²/mm Hg** selected intrapyloric botulinum toxin responders in one study (19/35); DI 9.2 mm²/mm Hg: 100% specificity, 72.2% sensitivity for G-POEM success (single study)
 
 ---
 
@@ -153,103 +135,115 @@ sources: [acg-2022-gastroparesis, aga-2025-gastroparesis, rome-v-2026-gastroduod
 
 ```mermaid
 flowchart TD
-    A(["Symptoms of gastroparesis: chronic nausea,<br/>vomiting, postprandial fullness, bloating,<br/>upper abdominal discomfort"]) --> X(["Exclude iatrogenic disease,<br/>e.g. opiate use"])
-    A --> D["Diagnosis:<br/>exclude mechanical obstruction: EGD, radiology ·<br/>4 h solid GE or ¹³C-spirulina breath test ·<br/>measurement of extra-gastric dysmotility,<br/>e.g. WMC, pan-GI scintigraphy"]
-    D --> DM(["Dietary modification:<br/>small particle, low fat,<br/>low non-digestible food"])
-    DM --> PH(["Pharmacological treatment:<br/>prokinetics: metoclopramide, erythromycin,<br/>domperidone, others ·<br/>antiemetics: histamine H1 or 5-HT3 antagonists ·<br/>pain/other symptom relief avoiding opioids,<br/>e.g. central neuromodulators"])
-    PH --> NS(["Nutritional support:<br/>enteral, rarely parenteral"])
-    NS --> NP["Non-pharmacological treatment"]
-    NP --> T1(["Pyloric injection<br/>botulinum toxin"])
-    NP --> T2(["G-POEM or<br/>laparoscopic pyloroplasty"])
-    NP --> T3(["GES"])
-    NP --> T4(["Venting gastrostomy<br/>Feeding jejunostomy"])
-    NP --> T5(["Partial gastrectomy<br/>Sleeve gastrectomy"])
+    A(["Suspected gastroparesis: chronic nausea, vomiting,<br/>early satiety and/or postprandial fullness ·<br/>no obstruction on upper endoscopy · no alternative etiology"]) --> B["4-hour gastric emptying study"]
+    B -- "No delay" --> N(["Low likelihood of gastroparesis"])
+    B -- "Delayed" --> I(["Initial treatments: optimize glycemic control ·<br/>eliminate motility-altering drugs ·<br/>small-particle, low-fat, low-residue diet ·<br/>as-needed antiemetics · treat concurrent conditions"])
+    I -- "No improvement" --> M(["Metoclopramide or erythromycin"])
+    M --> R["Reassess response and side effects at 4–8 weeks"]
+    R -- "No improvement or side effects" --> S(["Shared decision: domperidone, prucalopride,<br/>aprepitant, nortriptyline, buspirone or cannabidiol"])
+    S -- "No improvement despite different<br/>antiemetic and prokinetic agents" --> W["Refractory workup: alternative or concurrent conditions ·<br/>confirm diagnosis · nutrition · multidisciplinary evaluation"]
+    W --> P(["Select refractory patients, shared decision:<br/>pyloric botulinum toxin, G-POEM or<br/>gastric electrical stimulation — not routine"])
+    P --> Q(["No recommendation: surgical pyloroplasty or pyloromyotomy"])
     class A start
-    class D,NP test
-    class X,DM,PH,NS,T1,T2,T3,T4,T5 act
+    class B,R,W test
+    class I,M,S,P act
+    class N,Q stop
 ```
-*Gastroparesis management algorithm (updated from the 2013 ACG guideline)*
-*Source: redrawn from the ACG 2022 gastroparesis management algorithm*
-*[[acg-2022-gastroparesis|ACG 2022 Gastroparesis Guideline]]*
-*EGD = esophagogastroduodenoscopy · GE = gastric emptying · ¹³C = carbon-13 · WMC = wireless motility capsule · GI = gastrointestinal · H1 = histamine type 1 receptor · 5-HT3 = serotonin type 3 receptor · G-POEM = gastric per-oral endoscopic myotomy · GES = gastric electrical stimulation · ACG = American College of Gastroenterology*
+*Gastroparesis evaluation and treatment pathway*
+*Source: redrawn from the AGA 2025 Clinical Decision Support Tool (Figure 1)*
+*[[aga-2025-gastroparesis|AGA 2025 Gastroparesis Guideline]]*
+*G-POEM = gastric per-oral endoscopic myotomy*
 
 ### AGA 2025 Recommendations — What Is Actually Suggested
 
-Newest, more restrictive than ACG 2022 — **AGA 2025 governs** where they differ ([[aga-2025-gastroparesis]]).
+Newest US guideline, more restrictive than ACG 2022 — **AGA 2025 governs** where they differ.
 
-| # | AGA 2025 (all conditional) | Certainty |
-|---|---|---|
-| 1 | Against ≤2-h emptying study (use 4-h) | Low |
-| 2 | **For metoclopramide** | Low |
-| 3 | **For erythromycin** | Very low |
-| 4, 5 | Against domperidone, [[prucalopride]] first-line | Very low |
-| 6 | Against aprepitant first-line | Low |
-| 7 | Against nortriptyline, buspirone first-line | Low |
-| 8 | Against cannabidiol outside trials | Very low |
-| 9 | Against routine pyloric [[botulinum-toxin\|botulinum toxin]] | Very low |
-| 10 | Against routine [[g-poem\|G-POEM]] | Low |
-| 11 | No recommendation: surgical pyloromyotomy/pyloroplasty | Knowledge gap |
-| 12 | Against routine GES | Very low |
+| Rec | AGA 2025 | Strength | Certainty |
+|---|---|---|---|
+| 1 | Against ≤2-h emptying study (use 4-h) | Conditional | Low |
+| 2 | **For metoclopramide** | Conditional | Low |
+| 3 | **For erythromycin** | Conditional | Very low |
+| 4 | Against domperidone first-line | Conditional | Very low |
+| 5 | Against [[prucalopride]] first-line | Conditional | Very low |
+| 6 | Against aprepitant first-line | Conditional | Low |
+| 7.1 | Against nortriptyline first-line | Conditional | Low |
+| 7.2 | Against buspirone first-line | Conditional | Very low |
+| 8 | Against cannabidiol except in a clinical trial | Conditional | Low |
+| 9 | Refractory: against routine pyloric [[botulinum-toxin\|botulinum toxin]] injection (BTI) | Conditional | Very low |
+| 10 | Refractory: against routine G-POEM | Conditional | Low |
+| 11 | Refractory: **no recommendation** on surgical pyloromyotomy/pyloroplasty | None | Knowledge gap |
+| 12 | Refractory: against routine gastric electrical stimulation (GES) | Conditional | Very low |
 
 - "Against first-line" ≠ "do not use" — shared decision-making for patients valuing symptom relief over adverse-event risk
 - **Reassess any drug at 4–8 weeks** — continue or adjust
+- **ACG 2022 differs:** suggests metoclopramide (Rec 8), domperidone where approved (Rec 9), serotonin type 4 (5-HT4) agonists (Rec 10) and pyloromyotomy for refractory GP (Rec 20) — all Conditional, Low; **against central neuromodulators** (Rec 12, Strong, Moderate)
+
+**Second-line choice by predominant symptom** (AGA 2025 Figure 1):
+
+| Predominant symptom | Agent |
+|---|---|
+| Nausea, vomiting, early satiety + metoclopramide intolerance | Domperidone (if available) |
+| Nausea, vomiting, early satiety + constipation | Prucalopride |
+| Nausea and vomiting | Aprepitant |
+| Abdominal pain, or concomitant [[irritable-bowel-syndrome\|irritable bowel syndrome (IBS)]]/FD | Nortriptyline |
+| Early satiety and postprandial fullness | Buspirone |
 
 ### Defining "Refractory to Medical Therapy" — the Gate for Every Procedure
 
-Recs 9–12 apply only to refractory disease; the CPU adds trial durations and the drug exclusion:
-
 | | [[aga-2025-gastroparesis\|AGA 2025]] (governs) | [[aga-2021-medically-refractory-gastroparesis\|AGA 2022 CPU]] |
 |---|---|---|
-| Symptoms + test | Cardinal symptoms **predominant**; delayed GE, no alternative explanation | Persistent symptoms; confirmed delay |
+| Symptoms + test | Cardinal symptoms **predominant**; delayed GE; no alternative explanation | Persistent symptoms; confirmed delay |
 | Must have failed | **≥2 medical treatments incl. a prokinetic *and* an antiemetic** | Diet **and** metoclopramide |
-| Trial length | For G-POEM candidacy: symptoms **≥6 mo**, having failed **≥3 mo of a prokinetic** (e.g. metoclopramide) **and ≥1 antiemetic** | **Small-particle, reduced-fat diet ≥4 wk**; **metoclopramide ≥10 mg three times daily before meals + bedtime ≥4 wk** |
+| Trial length | For G-POEM (panel experts): symptoms **≥6 mo**, having failed **≥3 mo of a prokinetic** (e.g. metoclopramide) **and ≥1 antiemetic** | **Small-particle, reduced-fat diet ≥4 wk**; **metoclopramide ≥10 mg three times daily before meals + bedtime ≥4 wk** |
 | Exclusion | Not specified | Not medication induced (opioids, GLP-1 agonists) |
 
-- Before labelling refractory: reconfirm diagnosis, seek coexisting drivers, assess nutrition; multidisciplinary team ([[aga-2025-gastroparesis]])
+- Before labelling refractory: reconfirm diagnosis, seek coexisting causes, assess nutrition; multidisciplinary team incl. dietitian (AGA 2025)
 
 > [!pitfall] Not refractory while on opioids or a GLP-1 agonist
 > Address the drug first — and hold each first-line trial to **≥4 weeks**, or "failed metoclopramide" can mean a few days ([[aga-2021-medically-refractory-gastroparesis]]).
 
 ### 1. Dietary Modification (First-Line)
 
-- **Small-particle, low-fat (AGA 2025: + low-residue) diet** before or with drugs (ACG Conditional, Low)
-- 4–6 small meals/day; avoid fat, indigestible fiber, carbonation, large boluses
+- **Small-particle, low-fat, low-residue diet** before or with drugs (AGA 2025)
+- ACG Rec 6 (Conditional, Low): small particle diet → symptom relief and better GE vs normal diet (randomized controlled trial [RCT])
 
 ### 2. Glycemic Control (Diabetic GP)
 
-- Optimize glucose (Conditional, Low) — hyperglycemia delays GE; insulin pump + continuous glucose monitoring improved symptoms (24-wk RCT), but tight control alone didn't speed GE
+- Optimal glucose control to reduce future GP aggravation (ACG Rec 1, Conditional, Low)
+- Subcutaneous insulin infusion + continuous glucose monitoring improved symptoms at 24 wk (45 patients); intensive therapy lowered HbA1c but not GE half-time ([[acg-2022-gastroparesis]])
 
 ### 3. Nutritional Support
 
-- Stepwise: small-particle oral diet → **jejunal feeding** (nasojejunal or percutaneous endoscopic gastrostomy with jejunal extension [PEG-J]) when intake inadequate → parenteral nutrition (PN) if refractory ([[enteral-access]])
-- PEG-J has fewest symptoms of enteral routes; keep some oral intake — oral + PN outlives PN alone (68% 15-y survival on long-term PN)
+- Oral preferred → enteral → parenteral nutrition (PN) rarely (serious infections, blood clots) (AGA 2025)
+- Enteral tube **beyond the pylorus** (CPU) → [[enteral-access]]; percutaneous endoscopic gastrostomy with jejunal extension (PEG-J) has fewest symptoms of enteral routes (ACG); venting gastrostomy also an option (ACG Figure 1)
+- Long-term PN: 68% 15-y survival, higher with oral intake + PN (ACG)
 
 ### 4. Prokinetic Agents
 
 | Agent | Dose | Key cautions |
 |---|---|---|
-| **Metoclopramide** (dopamine D2 antagonist) — **only FDA-approved GP drug** | Oral **5 mg before meals → up to 10 mg before meals**; intranasal **15 mg before meals + bedtime** (AGA 2025) | Boxed warning: tardive dyskinesia (TD); FDA limit <12 wk; restrictions >10 mg 3–4×/day and age ≥65 |
-| **Erythromycin** (motilin agonist) | **40–150 mg orally 30 min before meals** (ethylsuccinate suspension; 250–500 mg → adverse effects); **intravenous (IV) 200 mg** acute/inpatient | Tachyphylaxis → holidays (e.g. 3 wk on/1 wk off); QT prolongation, CYP3A interactions, antibiotic resistance |
-| **Domperidone** (peripheral D2 antagonist; ACG conditional where available) | 20 mg four times daily (≤80 mg/day in studies) | US: FDA expanded-access Investigational New Drug only (supplier exiting); **baseline + on-treatment K⁺, Mg²⁺, electrocardiogram (ECG) for corrected QT (QTc)**; prolactin rise |
-| **[[prucalopride\|Prucalopride]]** (5-HT4 agonist) | Drug page | No antiemetic effect; best fit **idiopathic GP** or coexisting [[chronic-idiopathic-constipation\|chronic idiopathic constipation]] |
+| **Metoclopramide** (dopamine D2 antagonist) — **only Food and Drug Administration (FDA)–approved GP drug** | Oral **5 mg before meals → up to 10 mg before meals**; intranasal **15 mg before meals + bedtime** (AGA 2025) | Boxed warning: tardive dyskinesia (TD); oral doses >10 mg 3–4×/day restricted to **<12 wk and age <65 y** (ACG); higher discontinuation risk with psychotropics, older age |
+| **Erythromycin** (motilin agonist; off-label) | **40–150 mg orally 30 min before meals** (ethylsuccinate suspension; Figure 1: 40–250 mg three times daily); intravenous (IV) **3 mg/kg** over 45 min to clear the stomach in hospitalized acute GP (AGA 2025) | Tachyphylaxis → holidays (e.g. 3 wk on/1 wk off); QT prolongation, CYP3A4 interactions, antibiotic resistance |
+| **Domperidone** (peripheral D2 antagonist) | CPU: start **10 mg three times daily**; >10 mg three times daily not recommended (QT); trials used up to 20 mg four times daily (ACG) | US: FDA expanded-access investigational new drug (IND) only (supplier exiting); **baseline + each-visit K⁺, Mg²⁺, electrocardiogram (ECG) for corrected QT (QTc)**; risk higher with age >60 y, higher doses, QT-prolonging drugs, CYP3A4 inhibitors |
+| **[[prucalopride\|Prucalopride]]** (5-HT4 agonist) | Drug page | No antiemetic effect; fits **idiopathic GP** or coexisting [[chronic-idiopathic-constipation\|chronic idiopathic constipation]]; DG/connective tissue GP may respond less; monitor depression/suicidality |
 
-- **Metoclopramide:** start low; **holidays 1–4 wk every 8–12 wk**; check efficacy + movement effects at **4–8 wk**, then throughout. TD ~0.1% per 1,000 patient-years (not the 1%–10% regulators cited); higher in elderly women, diabetics, liver/kidney failure, antipsychotic use. Intranasal works in women, not men
-- **Domperidone:** for metoclopramide neurologic effects, movement disorders (e.g. Parkinson's), or patients declining metoclopramide
-- **Erythromycin:** prokinetic, not antiemetic; azithromycin equivalent IV, possibly less QTc risk; macrolide meta-analysis — no ↑ arrhythmia or cardiovascular death
+- **Metoclopramide:** start low; **holidays 1–4 wk every 8–12 wk**; check efficacy + movement disorders at **4–8 wk**, then throughout. TD ~0.1% per 1,000 patient-years (not the 1%–10% regulators cited); higher in elderly women, diabetics, liver/kidney failure, antipsychotic use. Intranasal helped women, not men
+- **Domperidone:** for metoclopramide neurologic effects, movement disorders (e.g. Parkinson disease), or declined metoclopramide
+- **Erythromycin:** prokinetic, not antiemetic; azithromycin carries similar QT risk; macrolides not linked to ↑ arrhythmia or cardiovascular death (meta-analysis)
 
 ### 5. Antiemetics
 
-- Relieve nausea/vomiting, **don't speed GE** (ACG Conditional, Low); as needed: 5-HT3 antagonists (ondansetron, granisetron), promethazine, prochlorperazine
-- **Neurokinin-1 (NK1) antagonists:** aprepitant when others fail; tradipitant 85 mg twice daily ↓ nausea (not FDA-approved for GP). Help regardless of GE — response doesn't confirm GP
+- Relieve nausea/vomiting, **don't speed GE** (ACG Rec 11, Conditional, Low); as needed: serotonin type 3 (5-HT3) antagonists (ondansetron, granisetron), histamine H1 antagonists (promethazine), D2 antagonists (prochlorperazine)
+- **Neurokinin-1 (NK1) antagonists:** aprepitant when other antiemetics fail; tradipitant 85 mg twice daily ↓ nausea. Help regardless of GE — response doesn't confirm GP
 
-**Off-label antiemetic doses** ([[aga-2021-medically-refractory-gastroparesis|AGA 2022 CPU]] Table 1):
+**Off-label antiemetic doses** (CPU Table 1):
 
 | Agent | Dose |
 |---|---|
-| Ondansetron | 4–8 mg bid or tid |
+| Ondansetron | 4–8 mg twice (bid) or three times daily (tid) |
 | Granisetron | 1 mg bid |
 | Granisetron patch | 34.3 mg patch weekly (delivers 3.1 mg/24 h) |
-| Prochlorperazine | 5–10 mg qid |
+| Prochlorperazine | 5–10 mg four times daily (qid) |
 | Chlorpromazine | 10–25 mg tid or qid |
 | Meclizine | 12.5–25 mg tid |
 | Scopolamine | 1.5 mg patch every 3 days |
@@ -259,74 +253,77 @@ Recs 9–12 apply only to refractory disease; the CPU adds trial durations and t
 | Aprepitant | 80 mg/day ⚠ |
 | Ginger | 1 g bid |
 
-- ⚠ Aprepitant: source text gives the RCT dose as 125 mg/day
-- 5-HT3 agents equivalent → choose on price/route; transdermal granisetron ↓ symptom scores 50%. Phenothiazines, scopolamine, ginger unstudied in GP
+- ⚠ Aprepitant: the RCT dose in the same source is 125 mg/day
+- 5-HT3 agents equivalent → choose on price/route; transdermal granisetron ↓ symptom scores 50%. Phenothiazines, scopolamine, ginger not studied in GP
 
 ### 5b. Abdominal Pain — Neuromodulators, and the Opioid Prohibition
 
-**BPA 6: neuromodulators for GP pain; never opioids** ([[aga-2021-medically-refractory-gastroparesis|AGA 2022 CPU]]). Noradrenaline reuptake inhibition (TCAs, serotonin–norepinephrine reuptake inhibitors [SNRIs]) is the presumed analgesic mechanism; selective serotonin reuptake inhibitors only treat coexisting anxiety/depression.
+- **Guidelines conflict:** CPU BPA 6 — consider neuromodulators for pain, never opioids; ACG Rec 12 — central neuromodulators not recommended (Strong, Moderate); **AGA 2025 (governs)** — nortriptyline not first-line, reasonable for overlapping IBS, FD or significant pain; start **10–25 mg at night**, increase slowly, frame as **peripheral neuromodulator**
+- Noradrenaline reuptake inhibition (tricyclic antidepressants [TCAs], serotonin–norepinephrine reuptake inhibitors [SNRIs]) = main analgesic mechanism; selective serotonin reuptake inhibitors only treat coexisting anxiety/depression
 
-| Agent | Dose | Notes |
+| Agent (CPU Table 1) | Dose | Notes |
 |---|---|---|
-| Amitriptyline | 25–100 mg/day | Tertiary amine; helped FD without slowing GE |
+| Amitriptyline | 25–100 mg/day | Tertiary amine (more side effects); helped FD without slowing GE |
 | Imipramine | 25–100 mg/day | Tertiary amine |
-| Desipramine | 25–75 mg/day | Secondary amine — fewer side effects |
-| Nortriptyline | 25–100 mg/day | ⚠ = placebo in idiopathic GP (NORIG RCT, to 75 mg); ACG against (Strong). Only for overlapping [[irritable-bowel-syndrome\|irritable bowel syndrome]], [[functional-dyspepsia\|functional dyspepsia]], or prominent pain — start low, frame as **peripheral neuromodulator** |
+| Desipramine | 25–75 mg/day | Secondary amine |
+| Nortriptyline | 25–100 mg/day | ⚠ = placebo in idiopathic GP (NORIG RCT, up to 75 mg) |
 | Duloxetine (SNRI) | 60–120 mg/day | May cause/worsen nausea, constipation |
-| Gabapentin | >1200 mg/day divided | Weaker neuropathic-pain evidence |
+| Gabapentin | >1200 mg/day divided | — |
 | Pregabalin | 100–300 mg/day divided | Dizziness, somnolence, weight gain, edema |
-| Mirtazapine | 7.5–30 mg/day | Also eased refractory nausea/vomiting (small cohort) |
+| Mirtazapine | 7.5–30 mg/day | Eased refractory nausea/vomiting (30-patient cohort) |
 
-- Tertiary-amine preference is extrapolated from FD, not GP data
+- CPU's tertiary-amine preference is extrapolated from FD, not GP data
 
 > [!pitfall] Opioids worsen gastroparesis
-> They further delay emptying, invalidate the emptying study, risk [[narcotic-bowel-syndrome|narcotic bowel syndrome]], and **contraindicate gastric electrical stimulation** ([[aga-2021-medically-refractory-gastroparesis]], [[acg-2022-gastroparesis]]).
+> They further delay emptying, invalidate the emptying study, risk narcotic bowel syndrome, and **contraindicate gastric electrical stimulation** ([[aga-2021-medically-refractory-gastroparesis]], [[acg-2022-gastroparesis]]).
 
 ### 6. Agents NOT Recommended
 
 | Agent | Position | Who may still use it / why |
 |---|---|---|
-| Buspirone | AGA first-line against | Early satiety + bloating predominant |
-| Cannabidiol | AGA trials only | Retail products unregulated; tetrahydrocannabinol → hyperemesis risk |
-| Relamorelin (ghrelin agonist) | ACG 2022 not supported (Strong) | Failed phase 3; worsens glycemia |
-| Haloperidol, routine | ACG 2022 not supported (Conditional) | Single emergency-department dose eases acute pain/nausea only |
-| Rikkunshito, STW5 (Iberogast) | ACG 2022 not recommended (Conditional) | Insufficient evidence; STW5 data mainly FD |
+| Buspirone | AGA 2025 not first-line | Early satiety + bloating predominant |
+| Cannabidiol | AGA 2025 trials only | Positive trial used pharmaceutical-grade product; retail products unregulated; tetrahydrocannabinol → hyperemesis risk |
+| Relamorelin (ghrelin agonist) | ACG Rec 13 not supported (Strong, Moderate) | Vomiting not ↓ vs placebo (393-patient RCT); impaired glycemic control |
+| Haloperidol | ACG Rec 14 not supported (Conditional, Low) | Single emergency-department dose ↓ acute pain/nausea only |
+| Rikkunshito, STW5 (Iberogast) | ACG Rec 17 not recommended (Conditional, Low) | Insufficient evidence |
 
 ### 7. Pyloric Therapies
 
-- **Guidelines differ:** [[acg-2022-gastroparesis|ACG 2022]] suggests pyloromyotomy over no treatment in refractory GP (Conditional, Low); AGA 2025 (governs) — against **routine** G-POEM, no recommendation on surgery → selected patients only
-- **G-POEM:** AGA 2025 candidacy = refractory + 4-h study with **≥ moderate delay (~20% retention, Eggbeaters)** + **≥6–12 mo moderate cardinal symptoms**; selection, setting, outcomes → [[g-poem]]
-- **Surgical pyloromyotomy / pyloroplasty:** AGA 2025 makes **no recommendation** (Rec 11, knowledge gap). Its commentary notes these cut both the circular *and* longitudinal pyloric muscle where G-POEM cuts only the circular, so there **may be** a benefit in patients who do not respond to G-POEM, and that a pyloric therapy can be added when intra-abdominal surgery is already being done (gastric electrical stimulator placement, fundoplication); the same refractoriness criteria as G-POEM apply. Heineke-Mikulicz pyloroplasty: GE improved in 90% (n=177); morbidity ~6.8% (leaks, reoperation)
-- **Transpyloric stent:** investigational — no sham-controlled data, migration ([[aga-2021-medically-refractory-gastroparesis|AGA 2022 CPU]])
-- **Intrapyloric botulinum toxin:** ACG 2022 against (Strong, Moderate; 2 negative RCTs) → [[botulinum-toxin]]
+- **Guidelines differ:** ACG Rec 20 suggests pyloromyotomy over no treatment in refractory GP (Conditional, Low); AGA 2025 (governs) — against **routine** G-POEM, no recommendation on surgery → selected patients only
+- **G-POEM:** AGA 2025 candidates = medically refractory + appropriately done 4-h study with **≥ moderate delay (20% retention, Eggbeaters)** + **≥6–12 mo moderate cardinal symptoms** + prior prokinetic and antiemetic trials; >20% at 4 h predicted response (75 patients). Details → [[g-poem]]
+- **Surgical pyloromyotomy / pyloroplasty:** AGA 2025 **no recommendation** (Rec 11, knowledge gap); cuts circular *and* longitudinal muscle → possible role after G-POEM failure or during other abdominal surgery; G-POEM criteria apply. Laparoscopic pyloroplasty: GE improved in 90% (n=177); morbidity 6.8% (ACG)
+- **Transpyloric stent:** investigational (CPU)
+- **Intrapyloric botulinum toxin:** ACG Rec 19 against (Strong, Moderate; 2 negative RCTs); CPU — trials only; AGA 2025 — not routine; 100 or 200 units → [[botulinum-toxin]]
 
 > [!pitfall] Repeated pyloric botulinum toxin can scar the pylorus
 > Retreatment may be needed as often as every 3 months, and the scarring can complicate a later G-POEM ([[aga-2025-gastroparesis]]).
 
 ### 8. Gastric Electrical Stimulation (GES)
 
-- Select refractory patients only (AGA 2025 governs over CPU "can consider"); FDA humanitarian-use device (DG, IG); treats **nausea/vomiting, not pain**; **does not accelerate GE**
+- AGA 2025 (governs over CPU "can consider"): select refractory patients only; aims at **nausea/vomiting, not pain**; ~7% serious adverse events (infection, obstruction from wires); 15.3% needed additional procedures
+- FDA humanitarian-use device (DG, IG); **does not accelerate GE** (CPU)
 
-**Selection — all four** ([[aga-2021-medically-refractory-gastroparesis|AGA 2022 CPU]] BPA 7):
+**Selection — all four** (CPU BPA 7):
 1. Refractory nausea and vomiting
 2. Failed standard therapy
 3. **Not on opioids** (contraindication)
 4. **Pain not predominant** — persistent abdominal pain is not an indication
 
-- ↓ vomiting (RCT, n=172), but total symptom score no different on vs off ([[acg-2022-gastroparesis]])
-- Better response: diabetic (ACG; "controversial" per CPU), worse baseline vomiting, **shorter symptom duration**; temporary stimulation predicts response if available
+- ↓ vomiting (RCT, n=172), but total symptom score no different on vs off in randomized trials ([[acg-2022-gastroparesis]])
+- Better response with **shorter symptom duration**; temporary stimulation predicts response — offer if available (CPU)
 
 ### 9. Other Therapies
 
-- **Immunotherapy:** investigational — IV immunoglobulin 400 mg/kg weekly × 12 wk (9/14 improved; autoimmune-positive, refractory)
-- **Acupuncture:** conditional, **DG only** (Very low); not for IG or PSG
-- **Coexisting slow colonic transit:** treating constipation improved GCSI (P = 0.007), mainly with delayed GE; no benefit if colonic transit normal → evaluate the whole gut ([[surjanhata-2025-constipation-gastroparesis]])
+- **Immunotherapy:** investigational — IV immunoglobulin 400 mg/kg weekly × 12 wk (9/14 responders with immunologic abnormality) (ACG)
+- **Acupuncture:** may help **DG only** (ACG Rec 16, Conditional, Very low)
+- **Gastrectomy:** rarely required; dumping risk; only after all therapies exhausted (CPU)
+- **Coexisting slow colonic transit:** constipation therapy improved GCSI (P = 0.007), driven by delayed-GE patients; no benefit with normal colonic transit (56-patient cohort) ([[surjanhata-2025-constipation-gastroparesis]])
 
 ---
 
 ## See Also
 
-[[disorders-of-gut-brain-interaction]], [[gerd]], [[dyspepsia]], [[irritable-bowel-syndrome]], [[rumination-syndrome]], [[cyclic-vomiting-syndrome]], [[cannabinoid-hyperemesis-syndrome]], [[chronic-idiopathic-constipation]], [[gastric-outlet-obstruction]], [[small-bowel-motility]], [[flip-panometry]], [[g-poem]], [[poem]], [[antireflux-surgery]], [[bariatric-surgery]], [[prucalopride]], [[semaglutide]], [[glp-1-receptor-agonists]], [[enteral-access]], [[botulinum-toxin]], [[upper-endoscopy]], [[nausea-and-vomiting]]
+[[disorders-of-gut-brain-interaction]], [[dyspepsia]], [[functional-dyspepsia]], [[gerd]], [[irritable-bowel-syndrome]], [[rumination-syndrome]], [[cyclic-vomiting-syndrome]], [[cannabinoid-hyperemesis-syndrome]], [[narcotic-bowel-syndrome]], [[chronic-idiopathic-constipation]], [[gastric-outlet-obstruction]], [[small-bowel-motility]], [[flip-panometry]], [[g-poem]], [[poem]], [[antireflux-surgery]], [[bariatric-surgery]], [[prucalopride]], [[semaglutide]], [[glp-1-receptor-agonists]], [[enteral-access]], [[botulinum-toxin]], [[upper-endoscopy]], [[nausea-and-vomiting]]
 
 ---
 
