@@ -3,9 +3,10 @@ title: "AASLD Practice Guideline: Diagnosis and Management of Hemochromatosis (2
 category: source
 tags: [hemochromatosis, iron-overload, hfe, c282y, phlebotomy, ferritin, transferrin-saturation, liver-biopsy, hcc]
 created: 2026-06-10
-updated: 2026-10-08
+updated: 2026-12-15
 sources: []
 raw: "GI Guidelines/AASLD/AASLD 2011 Hemochromatosis Dx Management.pdf"
+verified: 2026-12-15
 ---
 
 > ⚠ **Superseded for current practice.** The wiki's primary source for [[hereditary-hemochromatosis|hereditary hemochromatosis (HH)]] is the newer [[acg-2019-hereditary-hemochromatosis|American College of Gastroenterology (ACG) 2019: Hereditary Hemochromatosis]]. Where the two differ, follow ACG 2019; this American Association for the Study of Liver Diseases (AASLD) 2011 edition is additive. It remains the more detailed source on the phlebotomy regimen and on chelation for secondary iron overload.
@@ -41,7 +42,7 @@ The guideline uses the GRADE classification with minor modifications, as adopted
 | Quality of evidence | Criteria |
 |---|---|
 | High (A) | Further research is unlikely to change confidence in the estimate of the clinical effect |
-| Moderate (B) | Further research is likely to have an impact on confidence in the estimate of the clinical effect |
+| Moderate (B) | Further research may change confidence in the estimate of the clinical effect |
 | Low (C) | Further research is very likely to impact confidence on the estimate of clinical effect |
 
 ---
@@ -67,7 +68,7 @@ All 16 recommendations, numbered 1–16 **by the document itself**, near-verbati
 15. Iron chelation with either deferoxamine mesylate or deferasirox is recommended in iron-overloaded patients with dyserythropoietic syndromes or chronic hemolytic anemia. (1A)
 16. Average-risk population screening for HH is not recommended. (1B)
 
-**Ungraded statements.** Two further positions are stated in the narrative without a GRADE rating: patients with HH and cirrhosis should be screened regularly for HCC per AASLD HCC guidance, and **screening for non–*HFE*-related HH is not recommended**.
+**Ungraded statements.** Two further positions are stated in the narrative without a GRADE rating: patients with HH and advanced fibrosis or cirrhosis should be screened regularly for HCC per AASLD guidelines, and **screening for non–*HFE*-related HH is not recommended**.
 
 ---
 
@@ -84,6 +85,7 @@ flowchart TD
     S1 --> E["TS ≥45% and/or<br/>elevated ferritin"]
     D --> F["No further evaluation"]
     E --> G["Step 2 — HFE genotype"]
+    C --> G
     G --> H["C282Y/C282Y"]
     G --> I["Compound heterozygote C282Y/H63D,<br/>C282Y heterozygote, or non-C282Y"]
     H --> J["Ferritin <1000 µg/L and<br/>normal liver enzymes"]

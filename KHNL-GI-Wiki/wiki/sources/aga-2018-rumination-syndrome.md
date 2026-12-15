@@ -3,9 +3,10 @@ title: "AGA Clinical Practice Update on the Diagnosis and Treatment of Ruminatio
 category: source
 tags: [rumination-syndrome, regurgitation, diaphragmatic-breathing, biofeedback, baclofen, hrim, dgbi, gastroduodenal, aga, clinical-practice-update]
 created: 2026-10-26
-updated: 2026-10-26
+updated: 2026-12-15
 sources: []
 raw: "GI Guidelines/AGA/AGA 2018 CPU Rumination Syndrome (Halland).pdf"
+verified: 2026-12-15
 ---
 
 ## Bibliographic Info
@@ -48,8 +49,9 @@ The diagnostic message is the one a general gastroenterologist most needs: **con
 - **Effortless, often repetitive regurgitation of recently ingested food into the mouth**, either re-chewed and reswallowed or expectorated. **Not preceded by nausea or retching**, and **not selective for liquids or solids** — though patients typically describe it as vomiting.
 - **Timing: typically 10–15 minutes after a meal.**
 - **Mechanism:** a **voluntary but unperceived and unintentional contraction of the abdominal wall musculature** raises intragastric pressure; when it overcomes lower esophageal sphincter pressure, gastric content flows freely into the esophagus and mouth. Three coordinated components — **thoracic suction, abdominal thrust and hiatal opening** — make the manoeuvre brief and smooth enough to pass unnoticed by the patient.
-- **Accommodation abnormalities in 50%** of patients; **gastric emptying is normal in the majority**; **anxiety and depression are more common** than in the population.
-- Clinical impact ranges from **minor social inconvenience to disabling nutritional impairment**. Epidemiology is essentially unknown.
+- **Gastric accommodation: studies conflict** — no difference from controls by single-photon emission computed tomography (SPECT); an earlier barostat study found abnormalities in 50%. **Gastric emptying is normal in the majority**; **anxiety and depression are more common** than in the population.
+- **An underlying eating disorder is reported in up to 20%** → the update recommends **considering potential psychiatric diagnoses in all patients with consistent postprandial regurgitation** (ungraded, unnumbered).
+- Clinical impact ranges from **minor social inconvenience to disabling nutritional impairment**. Epidemiologic data are very limited: adult prevalence **0.8% and 0.9%** in 2 population-based studies.
 
 ### Rome IV criteria as the document prints them (Table 1)
 
@@ -60,7 +62,8 @@ The diagnostic message is the one a general gastroenterologist most needs: **con
 
 ### Objective testing
 
-- **Postprandial high-resolution impedance manometry (HRIM)** supports the diagnosis (BPA 6); ⚠ **limited by expertise and the absence of standardized protocols**.
+- Most patients can be diagnosed clinically, but the update recommends a **low threshold for further evaluation in clinically diagnosed cases, particularly if there is no response to treatment** (ungraded, unnumbered).
+- **Postprandial high-resolution impedance manometry (HRIM)** supports the diagnosis (BPA 6): **gastric pressurization events exceeding 30 mm Hg** are associated with rumination events and differentiate rumination from gastroesophageal reflux disease. ⚠ **Limited by expertise and the absence of standardized protocols**.
 - **Electromyography (EMG) of the anterior abdominal wall and intercostal muscles** is **both diagnostic and therapeutic** — regurgitation episodes carry a characteristic pattern: an **abrupt (0.6 s) simultaneous rise** in intercostal activity (thoracic suction) and anterior abdominal wall activity (abdominal compression). ⚠ **Typically available only at select expert centres.**
 
 ### Figure 4 — approach to postprandial regurgitation or vomiting
@@ -69,6 +72,7 @@ A suggested approach with "a key, but not an exhaustive" differential. Recreated
 
 ### Diaphragmatic breathing — the technique
 
+- **Who teaches it:** the update recommends referral to a **behavioral psychologist, physiotherapist, or even a yoga instructor**, depending on local resources.
 - **Learning it:** one hand on the chest, one on the abdomen; **only the abdominal hand moves outward with inspiration** while the chest stays still.
 - **Doing it:** inhale **slowly through the nose** while protruding the abdomen and keeping the chest stationary; exhale **slowly through the mouth**, letting the abdomen retract. **Each inhalation and exhalation slow and complete, aiming for 6–8 respirations per minute.**
 - **Dose:** **15 minutes after each meal**, or longer if the sensation of impending rumination remains; **also practised away from meals** to become expert at it.

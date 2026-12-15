@@ -6,6 +6,7 @@ created: 2026-06-08
 updated: 2026-12-15
 sources: [rome-v-2026-gastroduodenal-disorders, aga-2018-rumination-syndrome, rome-v-2026-dgbi, acg-2020-esophageal-physiologic-testing]
 quality_reviewed: 2026-11-14
+verified: 2026-12-15
 ---
 
 ## Contents
@@ -46,11 +47,11 @@ Classified in **Rome V among the gastroduodenal [[disorders-of-gut-brain-interac
 > *Supportive criteria:* regurgitated material contains recognizable food that might have a pleasant taste · the process tends to cease when the regurgitated material becomes acidic · **the presence of heartburn may help differentiate regurgitation in [[gerd|gastroesophageal reflux disease (GERD)]] from rumination** · combined manometry and impedance monitoring can establish an objective diagnosis.
 
 - **Changed from Rome IV:** "not preceded by nausea" was **moved out of the supportive criteria into diagnostic criterion 2** — the committee judged it diagnostically relevant. A new supportive remark underlines that objective diagnosis by esophageal impedance monitoring with concurrent manometry is available, and a supportive criterion was added to separate reflux disease from rumination. The American Gastroenterological Association (AGA) 2018 update still prints the Rome IV version (criterion 2 = not preceded by retching; nausea only supportive).
-- **Three event types:** most begin with an **intra-abdominal pressure rise from voluntary abdominal contraction** (classic/primary); in **secondary (reflux) rumination**, gastric contents enter the esophagus *before* straining, so the patient strains in response to a perceived reflux episode; a third type is **immediately preceded by a supragastric belch** ([[rome-v-2026-gastroduodenal-disorders]]). Whether the patterns are useful in management is unknown ([[aga-2018-rumination-syndrome]]), so they do not drive therapy.
+- **Three event types:** most begin with an **intra-abdominal pressure rise from voluntary abdominal contraction**; in **secondary (reflux) rumination**, gastric contents enter the esophagus *before* straining, so the patient strains in response to a perceived reflux episode; a third type is **immediately preceded by a supragastric belch** ([[rome-v-2026-gastroduodenal-disorders]]). Whether the patterns are useful in management is unknown ([[aga-2018-rumination-syndrome]]), so they do not drive therapy.
 - **Timing:** regurgitation typically begins **10–15 min after a meal** and can persist **up to 1–2 hours**; it diminishes once the refluxate turns acidic and **does not occur during sleep**. Ingesting liquids facilitates rumination of solid food ([[aga-2018-rumination-syndrome]]).
 - **Strongly consider it in anyone with consistent postprandial regurgitation** (AGA Best Practice Advice (BPA) 1) — these patients are often labelled refractory reflux or vomiting, and visit an average of 5 physicians over 2.7–4.9 y before the diagnosis is made. Diagnose **primarily on the Rome criteria after an appropriate medical work-up** (BPA 3; the 2018 update cites Rome IV) ([[aga-2018-rumination-syndrome]]).
 - **Consider potential psychiatric diagnoses in all patients with consistent postprandial regurgitation** — an underlying eating disorder is reported in up to 20%; anxiety and depression are more common than in the general population ([[aga-2018-rumination-syndrome]]).
-- Prevalence **3.1%**, more common in women (54.5% vs 45.5%), mean age 44.5 y — **up to 12.8%** among patients evaluated for gastric symptoms. **Commonly misdiagnosed as GERD, [[gastroparesis]], unexplained vomiting, or an eating disorder** ([[rome-v-2026-gastroduodenal-disorders]]).
+- Prevalence **3.1%**, more common in women (54.5% vs 45.5%), mean age 44.5 y — **up to 12.8%** among patients evaluated for gastric symptoms. **May be misdiagnosed as GERD, [[gastroparesis]], unexplained vomiting, or an eating disorder** ([[rome-v-2026-gastroduodenal-disorders]]).
 
 > [!pearl] Atypical features make it less likely — they don't exclude it
 > **Nocturnal regurgitation, dysphagia, nausea, or symptoms away from meals do not exclude rumination syndrome** (BPA 2). Neither do heartburn, bloating, belching, abdominal pain or discomfort, diarrhea — nor erosive esophagitis, which is usually absent but compatible when found ([[aga-2018-rumination-syndrome]]). Pathologic reflux on ambulatory pH testing does not exclude it either ([[rome-v-2026-gastroduodenal-disorders]]).
@@ -152,7 +153,7 @@ flowchart TD
 
 ### Diaphragmatic Breathing — First Line in All Cases
 
-**BPA 4: diaphragmatic breathing, with or without biofeedback, is first-line therapy in *all* cases.** **BPA 5: instructions can be given by speech therapists, psychologists, gastroenterologists and other health practitioners familiar with the technique.** The update suggests referral to a behavioral psychologist, physiotherapist or even a yoga instructor, depending on local resources; many patients learn it in a single office session with a motivated physician.
+**BPA 4: diaphragmatic breathing, with or without biofeedback, is first-line therapy in *all* cases.** **BPA 5: instructions can be given by speech therapists, psychologists, gastroenterologists and other health practitioners familiar with the technique.** The update recommends referral to a behavioral psychologist, physiotherapist or even a yoga instructor, depending on local resources; many patients learn it in a single office session with a motivated physician.
 
 > [!howto] Teaching diaphragmatic breathing
 > 1. **Learn the movement:** one hand on the chest, one on the abdomen — **only the abdominal hand moves outward** with inspiration; the chest stays in position.

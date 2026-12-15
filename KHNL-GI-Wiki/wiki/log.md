@@ -6,6 +6,27 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-15] lint | Quality review release sweep ($10 cap, manual)
+
+**Queue:** `review-queue.py --pages 10` top 10 = 9 NCCN-sourced pages (skipped pending Nick's EULA decision) + [[pancreatic-fluid-collection-drainage]] (4,224 words, 2 unverified sources — too large to review *and* verify on $10). Took the cheapest stamps from `--pages 40` instead: verify-only pages whose one unverified source page could be checked first.
+
+**Source pages verified first:**
+
+- [[aasld-2011-hemochromatosis]] — `verified: 2026-12-15`. All 16 recs and grades matched. Fixed 3 minor: Table 1 Moderate (B) definition ("may change confidence"); ungraded HCC-screening statement now "advanced fibrosis or cirrhosis" (was cirrhosis only, contradicting the page's own later line); Figure 3 redraw gained the relative → *HFE* genotype bypass arrow seen on the rendered figure.
+- [[aga-2018-rumination-syndrome]] — `verified: 2026-12-15`. All 7 BPAs matched. Fixed: accommodation "abnormal in 50%" → studies conflict; "epidemiology essentially unknown" → very limited, adult prevalence 0.8%/0.9%; added the CPU's unnumbered recommendations (consider psychiatric diagnoses — eating disorder in up to 20%; low threshold for further evaluation; referral to psychologist/physiotherapist/yoga instructor) and the HRIM >30 mm Hg gastric-pressurization criterion.
+
+**Pages (verify-only — `verified: 2026-12-15`):**
+
+- [[hereditary-hemochromatosis]] — fixed 2 management: removed the unsourced Monitoring lines (SF/TS every 3–6 months → annually; MCP radiographs, testosterone/LH/FSH, glucose/HbA1c, ECG/echo for SF >1,000 — no source recommends them); maintenance-row monitoring cell now says ACG 2019 gives no interval. Minor: removed "any one alone does not" (cirrhosis pearl), "non-C282Y with elevated HIC" as a biopsy indication (HIC is the biopsy's result; Fig 4 sends it to phlebotomy), MRI "not validated for fibrosis staging" (ACG says that of transient elastography), chelation "off-label" (ACG says only FDA-approved for secondary overload); hemojuvelin + TFR2 frequency and "younger patient with endocrine or cardiac involvement" scope; deferasirox >10% applies to the side-effect list; ≤500 mL no-volume-expansion rule needs "no comorbidities". **Card copies fixed** (`hereditary-hemochromatosis` card file, `page_updated:` left so it requeues): [fe700d] dropped the 3–6-month monitoring cloze and "annually" Back Extra; [fe7010] "off-label" → FDA-approved for secondary overload; [fe7018] re-anchored to Establishing the Diagnosis and reworded to ACG's CPPD-distinguishing finding.
+- [[iron-overload-and-iron-metabolism]] — fixed 1 management: primary-overload line listed H63D and S65C as causes → now C282Y causative, H63D a cofactor, S65C a polymorphism, neither causes pathologic overload (ACG 2019). Minor: removed unsourced "mechanistic reason TS is the screening test"; HIC/HII thresholds separate homozygotes from *compound* heterozygotes; AASLD Rec 3 population qualifier added; "not any one alone" clause removed (copy of the HH error).
+- [[rumination-syndrome]] — 3 minor: "classic/primary" label wrongly credited to Rome V removed; "commonly misdiagnosed" → "may be misdiagnosed"; AGA referral wording "suggests" → "recommends". Figure 4 flowchart confirmed branch-for-branch.
+
+**Copy greps:** each distinctive wrong phrase grepped across `wiki/` and the card files — only the copies listed above existed.
+
+**Not done:** no review+verify page fitted the remaining budget (each non-NCCN candidate needs 1–9 unverified source pages checked first).
+
+---
+
 ## [2026-12-15] lint | Lint pass ($10 cap, manual)
 
 **Ingest:** nothing qualified. 0 source pages at `ingest: partial`; `git status --untracked-files=all raw` empty (no inbox-sync arrivals, nothing to commit). Raw audit against source-page `raw:` lines: 11 unreferenced = the known set (USMSTF twins ×7 incl. ASGE 2025 bowel prep, NCCN ×3 — EULA skip, IANS 2024 — no text layer); lectures gated. Backlog mode stays off. Daily fetch: not a 06:00 pass → not run.

@@ -3,9 +3,10 @@ title: "Hereditary Hemochromatosis"
 category: disease-script
 tags: [hemochromatosis, iron-overload, hfe, c282y, phlebotomy, liver, hpb, genetics, ferritin, transferrin-saturation, cirrhosis, hcc, arthropathy, cardiomyopathy, endocrine]
 created: 2026-05-19
-updated: 2026-11-14
+updated: 2026-12-15
 sources: [acg-2019-hereditary-hemochromatosis, acg-2017-liver-chemistries, aasld-2011-hemochromatosis]
 quality_reviewed: 2026-11-14
+verified: 2026-12-15
 ---
 
 ## Contents
@@ -74,7 +75,7 @@ quality_reviewed: 2026-11-14
 - SF is a more accurate predictor of fibrosis than hepatic iron concentration (HIC). [[liver-stiffness-measurement|Transient elastography]] is not validated in HH — readings did not correlate with SF
 
 > [!pearl] Three findings together, not one, predict cirrhosis
-> In C282Y homozygotes, SF >1,000 ng/mL **plus** elevated aminotransferases **plus** a low platelet count predicts cirrhosis in **>80%**; any one alone does not ([[acg-2019-hereditary-hemochromatosis]]). [[aasld-2011-hemochromatosis]] gives the platelet cutoff as <200 × 10⁹/L.
+> In C282Y homozygotes, SF >1,000 ng/mL **plus** elevated aminotransferases **plus** a low platelet count predicts cirrhosis in **>80%** ([[acg-2019-hereditary-hemochromatosis]]). [[aasld-2011-hemochromatosis]] gives the platelet cutoff as <200 × 10⁹/L.
 
 **Histologic criteria for type 1 HH** (hematoxylin and eosin [H&E] + Masson's trichrome + Perls' Prussian blue):
 
@@ -99,7 +100,7 @@ quality_reviewed: 2026-11-14
 | 4B | *SLC40A1*, resistance to hepcidin | AD | Fatigue, joint pain |
 
 - **H63D or S65C without C282Y does not cause pathologic iron overload** — counsel accordingly ([[acg-2019-hereditary-hemochromatosis]], Rec 3, conditional/very low)
-- Non-*HFE* disease is very rare (hemojuvelin iron overload ~1 in 5–6 million) — consider at age <30 y or with endocrine/cardiac presentation and no *HFE* mutation
+- Non-*HFE* disease is very rare (hemojuvelin and TFR2 iron overload together ~1 in 5–6 million) — consider in atypical cases, such as a younger patient with endocrine or cardiac involvement
 
 ## Differential Diagnosis
 
@@ -177,7 +178,6 @@ flowchart TD
 - C282Y homozygote with SF >1,000 ng/mL — stage fibrosis and exclude concurrent liver disease
 - Clinical features of advanced fibrosis on exam, labs, or imaging at any SF
 - Compound heterozygote or H63D homozygote, particularly with SF >1,000 ng/mL — rule out secondary liver disorders, measure HIC and fibrosis stage
-- Non-C282Y homozygote with elevated HIC + SF >1,000 ng/mL
 - Preferred over MRI whenever fibrosis staging or evaluation for alternate liver disease is also needed
 
 > [!pitfall] A normal hepatic iron index does not exclude hemochromatosis
@@ -188,7 +188,6 @@ flowchart TD
 - Non-contrast MRI T2* with HIC-estimation software for non-invasive HIC measurement in the **non-C282Y homozygote** when liver biopsy is not otherwise required (Rec 5, conditional/low)
 - Distinguishes *HFE*-related HH from ferroportin disease and secondary iron overload by splenic iron
 - Better at ruling out than confirming iron overload — NPV 0.83–0.88 vs positive predictive value (PPV) 0.74–0.81 (meta-analysis, 20 studies, n=819)
-- Not validated for fibrosis staging
 
 ### HCC Surveillance
 
@@ -218,7 +217,7 @@ First-line treatment for C282Y homozygotes and C282Y/H63D compound heterozygotes
 | Phase | Regimen | Monitoring | Target |
 |---|---|---|---|
 | Induction | 500 mL whole blood weekly; up to **1,000 mL** if tolerated to expedite iron removal; smaller volume or longer interval if not tolerated (lengthens treatment) | Hemoglobin before and during treatment — keep **>11 g/dL**; SF **monthly** | SF **50–100 ng/mL** |
-| Maintenance | **3–4 phlebotomies/year** | See [[#Monitoring]] | SF near **50 ng/mL** |
+| Maintenance | **3–4 phlebotomies/year** | SF (ACG 2019 gives no monitoring interval) | SF near **50 ng/mL** |
 
 - [[aasld-2011-hemochromatosis]] adds: one 500 mL unit removes ~200–250 mg of iron, so stores >30 g may need **2–3 years** of induction; keep the hematocrit/hemoglobin from falling >20% below the prior level; individualise maintenance (monthly to 1–2 units/year — not every patient reaccumulates iron); do not drive the patient to iron deficiency
 - **No dietary iron restriction needed** — eliminating red meat is unnecessary, though a systematic review suggested dietary iron restriction may reduce the blood removed by 0.5–1.5 L
@@ -238,13 +237,13 @@ First-line treatment for C282Y homozygotes and C282Y/H63D compound heterozygotes
 
 - **Against** chelation as first-line therapy for HH (Rec 7, strong/low)
 - **For** chelation when the patient is intolerant or refractory to phlebotomy, or when phlebotomy has potential for harm — severe anemia, congestive heart failure (Rec 8, strong/low)
-- All three agents are approved for **secondary** iron overload; use in HH is **off-label**
+- All three agents are US Food and Drug Administration (FDA)–approved for **secondary** iron overload
 
 | Agent | Route | Dose | Notable toxicity |
 |---|---|---|---|
 | Deferoxamine | Subcutaneous or intravenous infusion | 20–60 mg/kg over 8–24 h, 5–7×/week | Retinopathy, auditory toxicity |
 | Deferiprone | Oral | 75–100 mg/kg/d in 3 divided doses | Neutropenia, agranulocytosis |
-| Deferasirox | Oral | 5–15 mg/kg/d in the HH trials | Gastrointestinal (GI) upset, rash, aminotransferase elevation, renal toxicity (>10%) |
+| Deferasirox | Oral | 5–15 mg/kg/d in the HH trials | Gastrointestinal (GI) upset, rash, aminotransferase elevation, renal toxicity — together in >10% of patients |
 
 - Deferasirox dose-ranging trial (n=49): SF fell 63.5%, 74.8% and 74.1% at 48 weeks on 5, 10 and 15 mg/kg/d, with more aminotransferase and creatinine elevation at 15 mg/kg/d
 
@@ -253,7 +252,7 @@ First-line treatment for C282Y homozygotes and C282Y/H63D compound heterozygotes
 - Returns plasma proteins, clotting factors and platelets — particularly useful with hypoproteinemia or thrombocytopenia
 - Removes up to **1,000 mL of RBCs per procedure** vs 200–250 mL with phlebotomy; RBC volume removed usually **350–800 mL**
 - **Every 2–3 weeks**, depending on hemoglobin; minimum targeted post-procedure hemoglobin **≥10 g/dL**
-- Removed RBC volume ≤500 mL → no volume expansion; above that, replace **30% of the removed RBC volume with isotonic saline** during the first procedure
+- No comorbidities and removed RBC volume ≤500 mL → no volume expansion; above that, replace **30% of the removed RBC volume with isotonic saline** during the first procedure
 - In maintenance it is equally effective, with fewer procedures (**1.9 vs 3.3**/year) but higher cost
 - Adverse reactions relate to the citrate anticoagulant — muscle cramps, paresthesias, nausea
 
@@ -277,11 +276,7 @@ First-line treatment for C282Y homozygotes and C282Y/H63D compound heterozygotes
 
 ### Monitoring
 
-- **Maintenance:** SF and TS every 3–6 months; once stable, can extend to annually
 - **Liver:** US ± AFP every 6 months once cirrhotic, continued indefinitely
-- **Joints:** radiographs of the 2nd/3rd MCP joints (hook-shaped osteophyte); symptoms may progress despite treatment
-- **Endocrine:** testosterone / luteinizing hormone / follicle-stimulating hormone if hypogonadism is suspected; glucose and hemoglobin A1c for diabetes
-- **Cardiac:** electrocardiography/echocardiography for symptoms or SF >1,000 ng/mL — cardiovascular deaths occurred predominantly above that level
 
 ### Prognosis
 
