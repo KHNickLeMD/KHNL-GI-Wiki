@@ -3,7 +3,8 @@ title: "Acute Hepatic Porphyria"
 category: disease-script
 tags: [porphyria, acute-hepatic-porphyria, aip, hcp, vp, alad, hepatology, metabolic, givosiran, hemin]
 created: 2026-07-20
-updated: 2026-12-15
+updated: 2026-12-16
+verified: 2026-12-16
 sources: [aga-2023-acute-hepatic-porphyria, givlaari-2025-givosiran-label]
 quality_reviewed: 2026-11-14
 ---
@@ -66,7 +67,7 @@ Typing is by the deficient enzyme and its gene, confirmed by sequencing. What ch
 
 ## Differential Diagnosis
 
-*Workup: see [[nausea-and-vomiting]].* AHP is considered only once an initial workup leaves recurrent severe abdominal pain unexplained.
+*Workup: see [[nausea-and-vomiting]].* Consider AHP in the evaluation of any patient with recurrent severe abdominal pain not ascribable to common causes.
 
 - **Common causes of acute or recurrent abdominal pain** — AHP is suspected when severe pain occurs **without peritoneal signs or cross-sectional imaging abnormalities** and is not ascribable to a common etiology.
 - **Lead poisoning and hereditary tyrosinemia** — if **only ALA is elevated**, check a **lead level and urine organic acids** to rule these out.
@@ -114,7 +115,7 @@ Typing is by the deficient enzyme and its gene, confirmed by sequencing. What ch
 ### Acute Attack Management
 - **IV [[hemin]] (BPA 4)** for attacks severe enough to require hospital admission:
   - **3–4 mg/kg body weight, once daily, typically 4 days** (the update's summary gives 3–5 days).
-  - Give into a **high-flow central vein** — peripherally inserted central catheter (PICC) or central port — because of potential thrombophlebitis. **Heme bound to human serum albumin** is preferred (heme stabilization, less venous irritation).
+  - Give **preferably** into a **high-flow central vein** — peripherally inserted central catheter (PICC) or central port — because of potential thrombophlebitis. **Heme bound to human serum albumin** is preferred (heme stabilization, less venous irritation).
   - Rapidly down-regulates hepatic aminolevulinate synthase 1 (ALAS1) → falling ALA and PBG. **Symptom relief typically takes 48–72 h**; neurologic recovery varies. Timely hemin normalizes ALA/PBG, improves symptoms, and lowers the risk of long-term neurologic complications.
 - **Supportive care (BPA 5):**
   - **Stop cytochrome P450 (CYP450)–inducing precipitants** — they directly up-regulate ALAS1 messenger RNA.
@@ -165,7 +166,7 @@ Typing is by the deficient enzyme and its gene, confirmed by sequencing. What ch
 - **On prophylactic hemin at least monthly** (hemin is 9% iron by weight → secondary iron overload with liver fibrosis): **ferritin and iron every 3–6 months**; **ferritin >1000 ng/mL → consider therapeutic phlebotomy.**
 - **On [[givosiran]]:** alanine aminotransferase (ALT) elevation **>3× ULN** has been reported in the **first 3–6 months** → **monitor liver enzymes monthly** through that window, then taper to twice yearly if normal. The product label asks for liver tests before the first dose and monthly for the first 6 months ([[givlaari-2025-givosiran-label]]).
 - **[[hcc-surveillance|HCC surveillance]] (BPA 10):** risk of HCC (and [[cholangiocarcinoma]]) **1.5%–1.8%** → **liver ultrasound every 6 months beginning at age 50 y, regardless of symptom severity.** Female predominance 2.5×; HCC may occur **without fibrosis or cirrhosis**, and has been reported in asymptomatic patients. The role of **AFP** is unclear — it is not routinely elevated even with high tumor burden.
-- **Chronic kidney disease (BPA 11):** **serum creatinine and eGFR at least annually**, and more frequently on givosiran. Chronic kidney disease (CKD) was reported in 29% and hypertension in 43% in the US Porphyrias Consortium; porphyria-associated kidney disease occurs in up to 59% of symptomatic AIP, with eGFR falling ~1 mL/min/1.73 m²/year. **Optimize control of systemic arterial hypertension.** Kidney transplantation is the treatment of choice for end-stage renal disease (ESRD) — ALA and PBG rise significantly between dialysis sessions, and transplant improves AIP symptoms through increased clearance.
+- **Chronic kidney disease:** **serum creatinine and eGFR annually** in patients on treatment (BPA 11); commentary extends this to all patients with AHP **at least annually**, more frequently on givosiran. Chronic kidney disease (CKD) was reported in 29% and hypertension in 43% in the US Porphyrias Consortium; porphyria-associated kidney disease occurs in up to 59% of symptomatic AIP, with eGFR falling ~1 mL/min/1.73 m²/year. **Optimize control of systemic arterial hypertension.** Kidney transplantation is the treatment of choice for end-stage renal disease (ESRD) — ALA and PBG rise significantly between dialysis sessions, and transplant improves AIP symptoms through increased clearance.
 - **Counseling (BPA 12):** cover neuropathy, CKD, hypertension, HCC and the need for long-term monitoring — including asymptomatic high excretors.
 
 ## See Also

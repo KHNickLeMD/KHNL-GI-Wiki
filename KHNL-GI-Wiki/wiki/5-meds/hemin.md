@@ -3,7 +3,7 @@ title: "Hemin (Heme Therapy)"
 category: med
 tags: [porphyria, acute-hepatic-porphyria, heme]
 created: 2026-07-20
-updated: 2026-12-11
+updated: 2026-12-16
 verified: 2026-12-08
 sources: [aga-2023-acute-hepatic-porphyria]
 quality_reviewed: 2026-11-12
@@ -38,7 +38,7 @@ AGA 2023 is an Expert Review: its Best Practice Advice statements carry **no for
 |---|---|
 | **Dose (acute attack)** | **3–4 mg/kg body weight IV, once daily** |
 | **Duration** | **Typically 4 days** (the update's own conclusion restates the regimen as 3–5 days) |
-| **Route** | **High-flow central vein** — peripherally inserted central catheter (PICC) or central port — because of potential thrombophlebitis |
+| **Route** | **Preferably a high-flow central vein** — peripherally inserted central catheter (PICC) or central port — because of potential thrombophlebitis |
 | **Preparation** | **Heme bound to human serum albumin is preferred** — heme stabilization, less irritation to veins |
 | **Expected response** | Symptom relief depends on elimination of excess ALA and PBG and typically takes **48–72 h**; recovery from neurologic symptoms varies significantly |
 | **Prophylactic dose and interval** | Not given by AGA 2023; its monitoring advice addresses patients receiving prophylactic hemin **at least monthly** |
@@ -52,7 +52,7 @@ AGA 2023 is an Expert Review: its Best Practice Advice statements carry **no for
 ## Adverse Effects and Cautions
 
 - **Secondary iron overload with liver fibrosis** — hemin is **9% iron by weight**; the risk is from chronic administration ([[iron-overload-and-iron-metabolism|iron overload]]).
-- **Thrombophlebitis** — dictates the central route and the albumin-bound preparation above.
+- **Thrombophlebitis** — the reason a central route is preferred and the albumin-bound preparation above.
 - **Chronic prophylactic use** also brings the need for **indwelling central venous catheters** and **infections**. Effectiveness at *preventing* recurrent attacks is less established than effectiveness at stopping an acute attack.
 - AGA 2023 gives no contraindications, no renal or hepatic dose adjustment, and no pregnancy guidance for hemin.
 
