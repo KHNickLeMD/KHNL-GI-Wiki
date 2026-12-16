@@ -3,7 +3,7 @@ title: "Autoimmune Hepatitis"
 category: disease-script
 tags: [aih, autoimmune, hepatitis, liver, hpb, igg, immunosuppression, pregnancy, azathioprine, budesonide, mycophenolate-mofetil, mmf, tacrolimus, overlap-syndrome, pbc, psc, cirrhosis, liver-transplant]
 created: 2026-05-16
-updated: 2026-12-11
+updated: 2026-12-16
 sources: [acg-2017-liver-chemistries, acg-2016-liver-disease-pregnancy, easl-2025-autoimmune-hepatitis, aasld-2020-autoimmune-hepatitis, aasld-2018-pbc, de-martin-2021-surfasa-acute-severe-aih, hennes-2008-simplified-aih-criteria, alvarez-1999-iaihg-revised-criteria, gerussi-2026-pbc-aih-delphi, ecco-2024-eim-ibd, aasld-ast-2025-liver-transplant-graft-complications]
 ---
 
@@ -66,12 +66,11 @@ Autoimmune hepatitis (AIH): immune-mediated hepatitis — elevated aminotransfer
 |---|---|---|
 | Sensitivity | 100% | 95% |
 | Specificity | 73% | 90% |
-| Accuracy | 82% | 92% |
 | Best for | complex / unusual features | typical patients |
 
-- In children, simplified criteria: sensitivity 77%, specificity 95%; ~17% false negatives, associated with seronegative AIH
-- Reassess with the **revised** system whenever the simplified system yields a low score
-- **Neither system should be used to assess overlap syndromes**; both lack prospective validation and are inaccurate in concurrent [[primary-sclerosing-cholangitis|primary sclerosing cholangitis (PSC)]]/[[primary-biliary-cholangitis|primary biliary cholangitis (PBC)]]/[[nafld-masld|metabolic dysfunction-associated steatotic liver disease/steatohepatitis (MASLD-MASH)]], after liver transplantation (LT), or fulminant failure
+- Children, simplified: ~17% false negatives (seronegative AIH)
+- **Low simplified score → reassess with the revised system**
+- **Neither for overlap syndromes**; inaccurate in concurrent [[primary-sclerosing-cholangitis|primary sclerosing cholangitis (PSC)]]/[[primary-biliary-cholangitis|primary biliary cholangitis (PBC)]]/[[nafld-masld|metabolic dysfunction-associated steatotic liver disease/steatohepatitis (MASLD-MASH)]], after liver transplantation (LT), or fulminant failure
 
 **Simplified score (2008), point values** ([[hennes-2008-simplified-aih-criteria]]):
 
@@ -86,10 +85,12 @@ Autoimmune hepatitis (AIH): immune-mediated hepatitis — elevated aminotransfer
 | Absence of viral hepatitis | Yes | 2 |
 
 - **≥6 = probable AIH · ≥7 = definite AIH** (maximum 8).
-- **EASL 2025 updates the autoantibody row for modern assays** (*LoE 3, weak*): the 2008 cut-offs apply **only to indirect immunofluorescence testing (IFT) on rodent tissue sections**. Where HEp-2 cells or ELISA are used, score **1 point for "positive"** (IFT ≥1:40 on tissue sections, **≥1:80 or 1:160 for ANA on HEp-2**, ELISA at locally established cut-offs) and **2 points for "strongly positive"** (IFT ≥1:80 on tissue sections, **≥1:160 or 1:320 for ANA on HEp-2**), with anti-LKM ≥1:40 or anti-SLA/LP positive still scoring 2. **The IAHPG likely/possible categories may be substituted for *typical*/*compatible* histology** (*LoE 3, weak*). [[easl-2025-autoimmune-hepatitis]]
-- **Apply any score with caution** in acute AIH, variant syndromes, concurrent liver disease and drug-induced autoimmune-like hepatitis (DI-ALH) (*LoE 3, strong*) [[easl-2025-autoimmune-hepatitis]]
-- **Autoantibody points cap at 2**, however many are positive
-- **Histologic hepatitis is a necessary condition.** *Typical* = **all three** of interface hepatitis, emperipolesis, rosettes; *compatible* = chronic hepatitis with lymphocytic infiltration lacking the triad
+- **EASL 2025 modern-assay update** (*LoE 3, weak*) — 2008 cut-offs apply **only to indirect immunofluorescence testing (IFT) on rodent tissue sections**; with HEp-2 or ELISA [[easl-2025-autoimmune-hepatitis]]:
+  - **1 point "positive":** IFT ≥1:40 on tissue sections, **≥1:80 or 1:160 for ANA on HEp-2**, ELISA at locally established cut-offs
+  - **2 points "strongly positive":** IFT ≥1:80 on tissue sections, **≥1:160 or 1:320 for ANA on HEp-2**; anti-LKM ≥1:40 or anti-SLA/LP positive still 2
+  - **IAHPG likely/possible may replace *typical*/*compatible* histology** (*LoE 3, weak*)
+- **Use any score with caution** in acute AIH, variant syndromes, concurrent liver disease, drug-induced autoimmune-like hepatitis (DI-ALH) (*LoE 3, strong*) [[easl-2025-autoimmune-hepatitis]]
+- **Autoantibody points cap at 2**; **histologic hepatitis is a necessary condition** — *typical* = **all three** of interface hepatitis, emperipolesis, rosettes; *compatible* = chronic hepatitis with lymphocytic infiltration lacking the triad
 
 > [!pitfall] The antibody titre you score depends on the assay
 > **ANA on HEp-2 cells reads higher than on tissue sections — halve a HEp-2 result before scoring it.** ELISA for ANA and SMA is not standardised enough to use with this score, and **anti-LKM should not be scored in a patient with [[hepatitis-c|hepatitis C]]**, where it occurs without AIH. ([[hennes-2008-simplified-aih-criteria]])
@@ -121,9 +122,8 @@ Autoimmune hepatitis (AIH): immune-mediated hepatitis — elevated aminotransfer
 > [!pitfall] The ALP:AST line is a ratio of elevations, not of raw values
 > Score **(ALP ÷ ULN ALP) ÷ (AST ÷ ULN AST)**. Using raw IU/L misassigns the commonest parameter on the sheet. Titres assume indirect immunofluorescence on rodent tissue (HEp-2 for ANA); **lower titres, especially anti-LKM-1, are significant in children and score at least +1**. ([[alvarez-1999-iaihg-revised-criteria]])
 
-- ⚠ **Research score, validated only at *initial presentation*** — not for suspected recurrence after [[liver-transplantation|liver transplantation]] or long-standing disease; point values "to some extent arbitrary"; descriptive criteria suffice in routine practice ([[alvarez-1999-iaihg-revised-criteria]])
-- **Definite AIH should not be diagnosed without liver histology**; **no morphological feature is pathognomonic** ([[alvarez-1999-iaihg-revised-criteria]]; AASLD 2020 agrees no single finding is specific, [[aasld-2020-autoimmune-hepatitis]])
-- In AIH with acute liver failure (ALF), features predominate in the centrilobular zone [[aasld-2020-autoimmune-hepatitis]]
+- ⚠ **Research score, validated only at *initial presentation*** — not for suspected recurrence after [[liver-transplantation|liver transplantation]] or long-standing disease ([[alvarez-1999-iaihg-revised-criteria]])
+- **No definite AIH without liver histology**; **no morphological feature is pathognomonic** ([[alvarez-1999-iaihg-revised-criteria]]; [[aasld-2020-autoimmune-hepatitis]])
 
 ### Severity Assessment
 
@@ -138,24 +138,23 @@ Both definitions additionally require **no previously recognized liver disease**
 | Biopsy | no chronic lesions | — |
 | Action | steroid trial, **reassess at days 3–7** | evaluate directly for liver transplantation; see [[acute-liver-failure]] |
 
-- ⚠ **Two numbers differ between the guidelines; this page uses the newer EASL ones.** EASL 2025 sets the acute severe threshold at **INR ≥1.5** (AASLD 2020: >1.5) and times ALF encephalopathy to **within 8 weeks of onset** (AASLD 2020: within 26 weeks). EASL also adds *no chronic lesions on liver biopsy* to the acute severe definition. [[easl-2025-autoimmune-hepatitis]]
-- In **children**, ALF is defined as elevated ALT with **INR >1.5 plus encephalopathy, or INR >2.0 regardless of encephalopathy** [[easl-2025-autoimmune-hepatitis]]
+- ⚠ **Page uses EASL 2025:** acute severe **INR ≥1.5** (AASLD 2020: >1.5); ALF encephalopathy **within 8 weeks of onset** (AASLD 2020: within 26 weeks); EASL adds *no chronic lesions on biopsy* [[easl-2025-autoimmune-hepatitis]]
+- **Children:** ALF = elevated ALT with **INR >1.5 plus encephalopathy, or INR >2.0 regardless of encephalopathy** [[easl-2025-autoimmune-hepatitis]]
 
-**EASL presentation categories** — the label decides the pathway, so assign one at presentation ([[easl-2025-autoimmune-hepatitis]]):
+**EASL presentation categories** — assign at presentation; label decides the pathway ([[easl-2025-autoimmune-hepatitis]]):
 
 | Category | Definition |
 |---|---|
-| Asymptomatic | No symptoms, only abnormal liver biochemistry |
-| Chronic | **>6 months** from onset of abnormal biochemistry or symptoms |
-| Acute | **<30 days** from symptom onset — jaundice, fatigue, drowsiness, fever |
-| Acute exacerbation of chronic AIH | Acute injury on underlying, often unrecognised, chronic disease (about one third have cirrhosis at diagnosis) |
-| Acute severe AIH | As in the table above |
-| [[acute-on-chronic-liver-failure\|ACLF]] | Acute injury in a patient with often unrecognised cirrhosis **plus extrahepatic organ failure** |
-| ALF | As in the table above |
+| Asymptomatic | Abnormal liver biochemistry only |
+| Chronic | **>6 months** from onset |
+| Acute | **<30 days** from symptom onset |
+| Acute exacerbation of chronic AIH | Acute injury on often unrecognised chronic disease (~one third cirrhotic) |
+| [[acute-on-chronic-liver-failure\|ACLF]] | Acute injury on often unrecognised cirrhosis **plus extrahepatic organ failure** |
+| Acute severe AIH / ALF | Table above |
 
-**Fibrosis staging:** Scheuer/Batts-Ludwig is the system derived for viral and autoimmune hepatitis — stage definitions on [[liver-biopsy]]. Model for End-Stage Liver Disease (MELD) for decompensated AIH: [[cirrhosis]]
+**Fibrosis staging:** Scheuer/Batts-Ludwig — [[liver-biopsy]]. Model for End-Stage Liver Disease (MELD): [[cirrhosis]]
 
-**Response endpoints — the definitions every treatment decision below is keyed to** ([[easl-2025-autoimmune-hepatitis]], from the IAIHG endpoint set):
+**Response endpoints** ([[easl-2025-autoimmune-hepatitis]], IAIHG endpoint set):
 
 | Endpoint | Definition |
 |---|---|
@@ -166,8 +165,7 @@ Both definitions additionally require **no previously recognized liver disease**
 | **Intolerance** | Any adverse event attributable to the regimen that leads to drug cessation |
 
 - Before calling insufficient response, confirm **predniso(lo)ne ≥0.5 mg/kg/day start, maintenance up to 10 mg/day, plus an adequately dosed immunomodulator**, and adherence
-- 6–12-month window because **17% who miss CBR at 6 months reach it at 12 months**, with prognostic significance
-- 4-week non-response cut-off probably too early — **≥80% fall at 8 weeks** predicted normalisation better
+- **17% who miss CBR at 6 months reach it at 12 months**; 4-week non-response cut-off probably too early — **≥80% fall at 8 weeks** predicted better
 
 ### Classification / Typing
 
@@ -179,7 +177,7 @@ Both definitions additionally require **no previously recognized liver disease**
 *Table: [[aasld-2020-autoimmune-hepatitis]].*
 
 - **Anti-SLA/LP:** 7–22% of type 1; specificity 99%; severe disease, poor outcome, relapse after withdrawal [[aasld-2020-autoimmune-hepatitis]]
-- ⚠ **EASL 2025 no longer recommends subclassifying adults by autoantibody profile** (*LoE 3, weak*) — subtype does not change severity, response or prognosis; table kept because the terms are in wide use. Prognostic signal that survives: **anti-SLA/LP** (may mandate permanent immunosuppression) [[easl-2025-autoimmune-hepatitis]]
+- ⚠ **EASL 2025 no longer subclassifies adults by autoantibody profile** (*LoE 3, weak*) — no effect on severity, response or prognosis; signal that survives: **anti-SLA/LP** (may mandate permanent immunosuppression) [[easl-2025-autoimmune-hepatitis]]
 
 ---
 
@@ -187,14 +185,16 @@ Both definitions additionally require **no previously recognized liver disease**
 
 *Workup: see [[abnormal-liver-chemistries]].*
 
-- [[drug-induced-liver-injury]] — drug-induced liver injury (DILI) with an autoimmune phenotype is **DI-ALH, not AIH**; separated by treatment response and course, not serology or biopsy. Criteria, culprit drugs and pathway: [[drug-induced-liver-injury#Drug-Induced Autoimmune-Like Hepatitis (DI-ALH)|DI-ALH]]
-- [[alcohol-associated-liver-disease]] — AST:ALT ratio ≥2:1; gamma-glutamyltransferase (GGT) elevated; history of significant alcohol use
-- [[wilson-disease]] — young patient (<40 years); Kayser-Fleischer rings; low ceruloplasmin; elevated 24h urine copper; may cause acute hepatitis mimicking AIH
-- Viral hepatitis ([[chronic-hepatitis-b|hepatitis B virus (HBV)]], hepatitis C virus (HCV), hepatitis E virus [HEV]) — serology; HEV can mimic acute AIH in endemic regions; HCV may induce low-titer ANA/SMA
-- [[primary-biliary-cholangitis]] — antimitochondrial antibody (AMA) positive (≥1:40); cholestatic pattern (alkaline phosphatase [ALP]/GGT dominant); can coexist as overlap syndrome
-- [[primary-sclerosing-cholangitis]] — [[mri-mrcp|magnetic resonance cholangiopancreatography (MRCP)]]/[[ercp|endoscopic retrograde cholangiopancreatography (ERCP)]] with biliary stricturing; cholangiographic findings diagnostic
-- [[celiac-disease|Celiac]]-related hepatitis — tissue transglutaminase (TTG)-IgA; modest transaminase elevation; resolves with gluten-free diet
-- [[hereditary-hemochromatosis]] — elevated ferritin; transferrin saturation; HFE mutation
+| Differential | Distinguishing features |
+|---|---|
+| [[drug-induced-liver-injury\|Drug-induced liver injury (DILI)]] | Autoimmune phenotype = **DI-ALH, not AIH**; separated by treatment response and course, not serology or biopsy — [[drug-induced-liver-injury#Drug-Induced Autoimmune-Like Hepatitis (DI-ALH)\|DI-ALH]] |
+| [[alcohol-associated-liver-disease]] | AST:ALT ≥2:1; gamma-glutamyltransferase (GGT) elevated; significant alcohol use |
+| [[wilson-disease]] | <40 years; Kayser-Fleischer rings; low ceruloplasmin; elevated 24h urine copper |
+| Viral hepatitis ([[chronic-hepatitis-b\|hepatitis B virus (HBV)]], hepatitis C virus (HCV), hepatitis E virus [HEV]) | Serology; HEV can mimic acute AIH; HCV may induce low-titer ANA/SMA |
+| [[primary-biliary-cholangitis]] | Antimitochondrial antibody (AMA) ≥1:40; alkaline phosphatase (ALP)/GGT-dominant; can coexist |
+| [[primary-sclerosing-cholangitis]] | Biliary stricturing on [[mri-mrcp\|magnetic resonance cholangiopancreatography (MRCP)]]/[[ercp\|endoscopic retrograde cholangiopancreatography (ERCP)]] |
+| [[celiac-disease\|Celiac]]-related hepatitis | Tissue transglutaminase (TTG)-IgA; resolves with gluten-free diet |
+| [[hereditary-hemochromatosis]] | Ferritin, transferrin saturation, HFE mutation |
 
 ---
 
@@ -203,13 +203,12 @@ Both definitions additionally require **no previously recognized liver disease**
 ### Laboratory
 
 - Aminotransferases — typically markedly elevated; pattern not unique [[acg-2017-liver-chemistries]]
-- **Autoantibody panel — order and method matter** [[easl-2025-autoimmune-hepatitis]]: first screen **ANA, SMA, anti-LKM1, anti-LC1 by IFT on triple rodent tissue sections (liver, kidney, stomach)**, *in parallel* with **anti-SLA/LP by solid-phase assay** (anti-SLA/LP is not detectable by IFT). Starting dilution 1:40–1:80 in adults (higher on HEp-2), **1:10–1:20 in children**
-  - **Negative IFT despite suspicion → re-test at a lower dilution (1:40 adults, 1:10 children)** and refer to a reference laboratory for non-standard antibodies; extremely high IgG can cause a false-negative pro-zone effect, so also retest at *higher* serial dilutions
-  - **pANNA (atypical perinuclear ANCA) only after ANA, SMA and anti-SLA/LP are negative** — isolated pANNA reactivity is rare
-  - Antibodies are found in **>95%** when methods follow the guideline; **monitoring titres is not recommended in adults** (no prognostic value) but may matter in children and adolescents
-  - Anti-dsDNA is positive in ~30% of AIH and up to 60% of AIH/PBC — **ANA + anti-dsDNA is not by itself SLE**
-- ALP, GGT — predominant elevation suggests overlap with PBC/PSC; AMA positive in PBC overlap, negative in isolated AIH
-- INR, albumin, bilirubin (synthetic function); complete blood count (CBC) (cytopenias with [[portal-hypertension|portal hypertension]])
+- **Autoantibody panel** [[easl-2025-autoimmune-hepatitis]]: **ANA, SMA, anti-LKM1, anti-LC1 by IFT on triple rodent tissue sections (liver, kidney, stomach)** *in parallel* with **anti-SLA/LP by solid-phase assay** (not detectable by IFT); start 1:40–1:80 in adults (higher on HEp-2), **1:10–1:20 in children**
+  - **Negative IFT despite suspicion → re-test at a lower dilution (1:40 adults, 1:10 children)** + reference laboratory; very high IgG → pro-zone false negative, so also retest at *higher* dilutions
+  - **pANNA (atypical perinuclear ANCA) only after ANA, SMA and anti-SLA/LP are negative**
+  - **Monitoring titres not recommended in adults**; may matter in children and adolescents
+  - Anti-dsDNA in ~30% of AIH — **ANA + anti-dsDNA is not by itself SLE**
+- ALP, GGT predominant → suspect PBC/PSC overlap; INR, albumin, bilirubin; complete blood count (CBC)
 - Exclusion panel: hepatitis B surface antigen (HBsAg), anti-hepatitis B core (anti-HBc), HBV DNA, anti-HCV, HCV RNA, anti-hepatitis A virus (HAV) IgM, anti-HEV IgM
 - **Autoimmune thyroid and coeliac screening mandatory in every patient at diagnosis** (EASL *LoE 2, strong*) — thyroid-stimulating hormone (TSH), T4, anti-thyroid and coeliac-related antibodies [[easl-2025-autoimmune-hepatitis]] [[aasld-2020-autoimmune-hepatitis]]
 - 25-hydroxyvitamin D — baseline and annually on glucocorticoids [[aasld-2020-autoimmune-hepatitis]]
@@ -217,9 +216,9 @@ Both definitions additionally require **no previously recognized liver disease**
 ### Pretreatment Evaluation
 
 - **Thiopurine methyltransferase (TPMT) genotype or phenotype** before azathioprine (AZA) — poor metabolizers risk severe myelosuppression [[aasld-2020-autoimmune-hepatitis]]
-- **HBsAg + anti-HBc total** — prior HBV + high-dose glucocorticoids or other immune modulators (especially B cell–depleting) → moderate reactivation risk; consider preemptive antiviral (AASLD 2020 G22, [[aasld-2020-autoimmune-hepatitis]]). Tiers, agents, duration: [[chronic-hepatitis-b|chronic hepatitis B → HBV Reactivation on Immunosuppression]]
-- **Dual-energy X-ray absorptiometry (DEXA)** — **all adults at treatment initiation** (EASL *LoE 3, strong*) and in follow-up; q2–3 years on glucocorticoids [[easl-2025-autoimmune-hepatitis]] [[aasld-2020-autoimmune-hepatitis]]
-- **Baseline intraocular pressure + periodic ophthalmic review** on corticosteroids — two-thirds of children on long-term oral steroids had raised pressure [[easl-2025-autoimmune-hepatitis]]
+- **HBsAg + anti-HBc total** — prior HBV + high-dose glucocorticoids or other immune modulators (especially B cell–depleting) → moderate reactivation risk; consider preemptive antiviral (AASLD 2020 G22, [[aasld-2020-autoimmune-hepatitis]]); details: [[chronic-hepatitis-b|chronic hepatitis B → HBV Reactivation on Immunosuppression]]
+- **Dual-energy X-ray absorptiometry (DEXA)** — **all adults at treatment initiation** (EASL *LoE 3, strong*); q2–3 years on glucocorticoids [[easl-2025-autoimmune-hepatitis]] [[aasld-2020-autoimmune-hepatitis]]
+- **Baseline intraocular pressure + periodic ophthalmic review** on corticosteroids [[easl-2025-autoimmune-hepatitis]]
 - **Vaccinations** before immunosuppression: HAV, HBV, influenza, pneumococcal, tetanus-diphtheria-acellular pertussis (Tdap), coronavirus disease 2019 (COVID-19)
 - Extrahepatic autoimmune screening: thyroid, rheumatoid arthritis, [[inflammatory-bowel-disease|inflammatory bowel disease (IBD)]], Sjogren's, antineutrophil cytoplasmic antibody (ANCA) vasculitis, celiac
 
@@ -242,8 +241,7 @@ Both definitions additionally require **no previously recognized liver disease**
 
 - **All patients with active disease, including advanced fibrosis and compensated [[cirrhosis]]** (*LoE 1, strong*); goal = complete biochemical, clinical **and histological** remission (*LoE 2, strong*)
 - **May withhold, with close follow-up:** **elderly asymptomatic, mild activity, no advanced fibrosis** (watch-and-wait, *LoE 4, strong*); burnt-out cirrhosis without activity; steroid contraindication (uncontrolled diabetes, severe osteoporosis, morbid obesity/metabolic syndrome) → aminotransferases + IgG **every 3–6 months**, re-biopsy if they rise or fluctuate
-- **Elderly with at least moderate activity → standard immunosuppression** (*LoE 3, strong*); ≥65 y reach CBR at the same rate and relapse **less**
-- **Taper steroids rapidly in the elderly** (*LoE 5, strong*) — osteoporosis, cardiovascular risk
+- **Elderly with at least moderate activity → standard immunosuppression** (*LoE 3, strong*); **taper steroids rapidly** (*LoE 5, strong*)
 
 ### First-Line Treatment
 
@@ -251,19 +249,18 @@ Both definitions additionally require **no previously recognized liver disease**
 
 | Drug | Start | Final dose | Timing / caveats |
 |---|---|---|---|
-| **Predniso(lo)ne** | **≥0.5 mg/kg/day**; **up to 1 mg/kg/day** in more severe or advanced disease | Taper by response | Higher dose = higher response but more adverse events (meta-analysis, 25 studies, 3,305 patients) |
-| **[[thiopurines\|Azathioprine]] (AZA)** | **50 mg/day** | **1–2 mg/kg/day** (reached ~week 4) | Add **only when bilirubin <6 mg/dl**, ideally **2 weeks after** the steroid — avoids confusing non-response with AZA hepatotoxicity. **Never as monotherapy for induction** (high mortality). Avoid in acute severe AIH and decompensated cirrhosis; caution in TPMT deficiency, pregnancy, cytopenias, malignancy |
-| **[[mycophenolate-mofetil\|MMF]]** | **1,000 mg/day**, started with the steroid on day 1 | **1.5–2 g/day** (0.75–1 g twice daily), reached at **week 2** | **Teratogenic — counsel women *and* men.** Contraception rules and drug monitoring: [[mycophenolate-mofetil]] |
+| **Predniso(lo)ne** | **≥0.5 mg/kg/day**; **up to 1 mg/kg/day** in more severe or advanced disease | Taper by response | Higher dose = higher response, more adverse events |
+| **[[thiopurines\|Azathioprine]] (AZA)** | **50 mg/day** | **1–2 mg/kg/day** (reached ~week 4) | Add **only when bilirubin <6 mg/dl**, ideally **2 weeks after** the steroid (separates non-response from AZA hepatotoxicity). **Never induction monotherapy.** Avoid in acute severe AIH and decompensated cirrhosis; caution in TPMT deficiency, pregnancy, cytopenias, malignancy |
+| **[[mycophenolate-mofetil\|MMF]]** | **1,000 mg/day**, with the steroid from day 1 | **1.5–2 g/day** (0.75–1 g twice daily), reached at **week 2** | **Teratogenic — counsel women *and* men** ([[mycophenolate-mofetil]]) |
 
 - **Taper individualised to CBR status** (*LoE 4, strong*); rapid taper (**5–10 mg every 1–2 weeks**) desirable but must follow response
 - Efficacy check: **ALT and IgG at weeks 4, 12 and 24**
-- MMF promotion rests on CAMARO (randomised controlled trial [RCT]): **CBR at 6 months 72.2% MMF vs 32.3% AZA**
-- ⚠ **[[aasld-2020-autoimmune-hepatitis|AASLD 2020]] differs**: prednisone **40–60 mg/day alone or 20–40 mg/day with AZA**; MMF second-line only. Page follows EASL; regimens not interchangeable
+- ⚠ **[[aasld-2020-autoimmune-hepatitis|AASLD 2020]] differs**: prednisone **40–60 mg/day alone or 20–40 mg/day with AZA**; MMF second-line only. Regimens not interchangeable
 - On AZA: yearly dermatologic screening (nonmelanoma skin cancer), sun avoidance
 
-**Budesonide — demoted.** **Not recommended as first-line; contraindicated in cirrhosis** (*LoE 2, strong recommendation, consensus*) — portal-systemic shunting abolishes first-pass advantage; high [[portal-vein-thrombosis|portal vein thrombosis]] risk. **Switch may be suggested for steroid side effects in non-cirrhotic, predniso(lo)ne-dependent patients** (*LoE 3, weak*); dose **3 mg three times daily**. Not in acute severe AIH or ALF. [[easl-2025-autoimmune-hepatitis]]
+**Budesonide** — **not recommended first-line; contraindicated in cirrhosis** (*LoE 2, strong recommendation, consensus*) — shunting abolishes first-pass advantage; [[portal-vein-thrombosis|portal vein thrombosis]] risk. **Switch may be suggested for steroid side effects in non-cirrhotic, predniso(lo)ne-dependent patients** (*LoE 3, weak*): **3 mg three times daily**. Not in acute severe AIH or ALF. [[easl-2025-autoimmune-hepatitis]]
 
-- ⚠ **Reverses [[aasld-2020-autoimmune-hepatitis|AASLD 2020]]**, which made budesonide + AZA an equivalent first-line option in non-cirrhotics; the positive RCT was not replicated (381 treatment-naive patients: normalisation at 6 months **52% predniso(lo)ne vs 37% budesonide**)
+- ⚠ **Reverses [[aasld-2020-autoimmune-hepatitis|AASLD 2020]]** (budesonide + AZA equivalent first-line in non-cirrhotics); normalisation at 6 months **52% predniso(lo)ne vs 37% budesonide**
 
 ### Monitoring on Treatment
 
@@ -278,32 +275,26 @@ Both definitions additionally require **no previously recognized liver disease**
 | Fibrosis | **[[liver-stiffness-measurement\|Transient elastography]] ~every 12 months** (*LoE 3, strong*) — reliable from **6 months** after starting immunosuppression; **≥9 kPa** severe fibrosis, **12.5–16 kPa** cirrhosis |
 
 - **Calcium intake and vitamin D supplementation** on long-term corticosteroids (*LoE 3, strong*); low-carbohydrate, low-salt diet
-- Apply **routine general-population cancer screening** — extrahepatic cancer occurs in up to 5% (nonmelanoma skin and haematological most common)
+- **Routine general-population cancer screening** (extrahepatic cancer up to 5%)
 
 ### Maintenance Therapy
 
 - **Azathioprine or MMF as monotherapy, or with low-dose predniso(lo)ne ≤5 mg/day**, dose adapted to sustain stable CBR (*LoE 2, strong*) [[easl-2025-autoimmune-hepatitis]]
 - **Total duration at least 4 years, with at least the last 2 years in sustained CBR**
 - **Low-dose predniso(lo)ne monotherapy only** in mild disease with CBR and intolerance to **both** AZA and MMF (*LoE 3, weak*)
-- Steroids beyond **3 months after ALT normalises** gave no better outcomes — taper off to steroid-sparing monotherapy
-- AZA alone at **2 mg/kg/day**: 0% relapse at 12 months, 17% at 5 years
-
-**Adherence — investigate before changing the regimen** ([[easl-2025-autoimmune-hepatitis]], *LoE 2–3, strong*):
-
-- **Patient-centred consultation** — screen for anxiety/depression; assess **capability, opportunity and motivation**
-- **Start maintenance early** so steroids can be withdrawn (steroid burden drives non-adherence)
-- **[[thiopurines|Thiopurine]] metabolites to assess adherence** — low/undetectable 6-thioguanine nucleotides (6-TGN) *and* 6-methylmercaptopurine (6-MMP) = not taken → discussion, not dose increase
+- Steroids beyond **3 months after ALT normalises** gave no better outcomes — taper to steroid-sparing monotherapy
+- **Adherence — investigate before changing the regimen** (*LoE 2–3, strong*): screen for anxiety/depression; start maintenance early so steroids can be withdrawn; **[[thiopurines|thiopurine]] metabolites** — low/undetectable 6-thioguanine nucleotides (6-TGN) *and* 6-methylmercaptopurine (6-MMP) = not taken → discussion, not dose increase
 
 ### Intolerance, Insufficient Response and Rescue
 
-**Intolerance to thiopurines** — **MMF is the second-line agent of choice** (*LoE 2, strong*); **mercaptopurine (MP) or thioguanine (TG) can be used** (*LoE 4, weak*). AZA stopped for adverse effects in ~15% in year 1. [[easl-2025-autoimmune-hepatitis]]
+**Intolerance to thiopurines** — **MMF is the second-line agent of choice** (*LoE 2, strong*); **mercaptopurine (MP) or thioguanine (TG) can be used** (*LoE 4, weak*). [[easl-2025-autoimmune-hepatitis]]
 
 | Agent | Dose in AZA intolerance | Complete response |
 |---|---|---|
-| **MMF** | 1.5–2.0 g/day | 62–92% (pooled 82%, 95% CI 77–87%); discontinuation 0–8% |
-| **MP** | 0.5 mg/kg/day → **1–1.5 mg/kg/day** or metabolite-guided | 40% (8/20) |
-| **TG** | **20 mg/day** | 66.7% (22/33) |
-| **[[tacrolimus\|Tacrolimus]]** | 1 mg twice daily *or* 2 mg once daily; trough **≤5 ng/ml** | 94% (32/34) in one retrospective series — narrow therapeutic window, watch renal function and blood pressure |
+| **MMF** | 1.5–2.0 g/day | 62–92% |
+| **MP** | 0.5 mg/kg/day → **1–1.5 mg/kg/day** or metabolite-guided | 40% |
+| **TG** | **20 mg/day** | 66.7% |
+| **[[tacrolimus\|Tacrolimus]]** | 1 mg twice daily *or* 2 mg once daily; trough **≤5 ng/ml** | 94% (one retrospective series); watch renal function, blood pressure |
 
 **Insufficient response — work the thiopurine metabolites before changing drug** [[easl-2025-autoimmune-hepatitis]]:
 
@@ -314,12 +305,11 @@ Both definitions additionally require **no previously recognized liver disease**
 | **>223** | high | **Exclude another cause** (Epstein-Barr virus, cytomegalovirus, steroid-related MASLD/MASH, supplement-related DILI) before reducing the AZA dose |
 | **>223** | low | No change |
 
-- Therapeutic window **6-TGN 225–450 pmol/8×10⁸ erythrocytes**; "appropriately low" 6-MMP is **<5,700 pmol/0.2 ml**
-- ⚠ AASLD 2020 gave 100–300 pmol/8×10⁸ RBCs for children only; EASL 2025's window governs
+- Therapeutic window **6-TGN 225–450 pmol/8×10⁸ erythrocytes**; "appropriately low" 6-MMP **<5,700 pmol/0.2 ml** (AASLD 2020's 100–300 pmol/8×10⁸ RBCs was for children only)
 - **Try MMF before third-line therapy** after AZA optimisation fails (*LoE 2, weak*; rescues **32–68%**); insufficient response to first-line MMF → **switch to a thiopurine** before escalating
 - Repeated relapses on adequate, adhered-to maintenance = insufficient response
 
-**Third-line rescue — expert centres only** (*LoE 4, weak*), after latent-infection screening and vaccination; assess opportunistic infection risk and prophylaxis in every patient (*LoE 3, strong*). [[easl-2025-autoimmune-hepatitis]]
+**Third-line rescue — expert centres only** (*LoE 4, weak*), after latent-infection screening and vaccination; assess opportunistic infection risk and prophylaxis (*LoE 3, strong*). [[easl-2025-autoimmune-hepatitis]]
 
 | Drug | Dose |
 |---|---|
@@ -329,36 +319,28 @@ Both definitions additionally require **no previously recognized liver disease**
 | Belimumab | 10 mg/kg on days 0, 14, 28, then every 1–2 months |
 
 - ⚠ **[[aasld-2020-autoimmune-hepatitis|AASLD 2020]] suggests MMF over tacrolimus as the initial second-line agent (Rec 4, conditional, very low certainty)**; EASL 2025 moves tacrolimus to third line (trough 6 ng/ml; AASLD set no trough). Both: second-line agents work far better for *intolerance* than *treatment failure*
-- ⚠ **MMF is teratogenic — withdraw ≥3 months before conception** (*LoE 2, strong*), longer than [[aasld-2020-autoimmune-hepatitis|AASLD 2020]]'s negative pregnancy test within 1 week of starting plus contraception from 4 weeks before to 6 weeks after; **follow the longer EASL interval**. Counselling: [[mycophenolate-mofetil#Teratogenicity and Contraception]]
+- ⚠ **MMF is teratogenic — withdraw ≥3 months before conception** (*LoE 2, strong*); longer than [[aasld-2020-autoimmune-hepatitis|AASLD 2020]] (negative pregnancy test within 1 week of starting, contraception 4 weeks before to 6 weeks after) — **follow EASL**. [[mycophenolate-mofetil#Teratogenicity and Contraception]]
 
 ### Relapse and Flares
 
-[[easl-2025-autoimmune-hepatitis]] — **relapse** = recurrence after CBR and treatment withdrawal; **flare** = loss of/failure to hold CBR during steroid tapering or maintenance.
+[[easl-2025-autoimmune-hepatitis]] — **relapse** = recurrence after CBR and withdrawal; **flare** = loss of/failure to hold CBR during taper or maintenance.
 
 - **Trigger: ALT >2–3× ULN and/or IgG above ULN** (IgG usually rises first)
 - First: recheck, **assess adherence** (*LoE 1, strong*), exclude ALD, DILI, viral hepatitis, MASLD, hepatic or portal vein thrombosis, biliary disease
-- **Short course of corticosteroids + adjust maintenance** (*LoE 2, strong*)
-- **Re-biopsy can be done** to exclude other causes (*LoE 2, weak*) — not routinely
-- Repeated flares/relapses drive fibrosis, LT and liver death
+- **Short course of corticosteroids + adjust maintenance** (*LoE 2, strong*); **re-biopsy can be done** to exclude other causes (*LoE 2, weak*)
 
 ### Acute Severe AIH and ALF Management
 
-**Acute severe AIH (INR >1.5 and <2.0, no hepatic encephalopathy [HE]):** [[aasld-2020-autoimmune-hepatitis]]
+**Acute severe AIH (no hepatic encephalopathy [HE]):** [[aasld-2020-autoimmune-hepatitis]]
 
-- Glucocorticoid **monotherapy**: predniso(lo)ne **0.5–1 mg/kg/day**, or **IV methylprednisolone at an equivalent dose**, in adults; up to 2 mg/kg daily in children. **EASL prefers 0.5 mg/kg/day pragmatically** — most published patients got 1 mg/kg/day IV, but the lower dose balances response against infection risk (*LoE 3, strong*) [[easl-2025-autoimmune-hepatitis]]
-- ⚠ **EASL calls the stop at days 3–7, not 1–2 weeks: failure to improve after 3–7 days of steroids should trigger referral to an LT centre** (*LoE 3, strong*). Transplant-free survival with steroids in acute severe AIH without ALF is 52–95.2% [[easl-2025-autoimmune-hepatitis]]
-- **With ALF or ACLF → discuss directly with an LT centre** (*LoE 3, strong*); corticosteroid response there is only **8–41%**. If steroids are given anyway, **strict infection surveillance and close efficacy monitoring** (*LoE 2, strong*) [[easl-2025-autoimmune-hepatitis]]
+- Glucocorticoid **monotherapy**: predniso(lo)ne **0.5–1 mg/kg/day**, or **IV methylprednisolone at an equivalent dose**, in adults; up to 2 mg/kg daily in children. **EASL prefers 0.5 mg/kg/day** — balances response against infection risk (*LoE 3, strong*) [[easl-2025-autoimmune-hepatitis]]
+- ⚠ **EASL: failure to improve after 3–7 days of steroids → referral to an LT centre** (*LoE 3, strong*) [[easl-2025-autoimmune-hepatitis]]; AASLD: **abandon ineffective treatment within 1–2 weeks** — failure of *any* inflammation/function test to improve (especially bilirubin), clinical deterioration or new HE → immediate LT consideration [[aasld-2020-autoimmune-hepatitis]]
+- **With ALF or ACLF → discuss directly with an LT centre** (*LoE 3, strong*); steroid response only **8–41%**; if given, **strict infection surveillance and close efficacy monitoring** (*LoE 2, strong*) [[easl-2025-autoimmune-hepatitis]]
 - Do NOT use budesonide (or AZA) here
-- AASLD: **abandon ineffective treatment within 1–2 weeks** — failure of *any* inflammation/function test to improve (especially bilirubin), clinical deterioration or new HE → immediate LT consideration; the harms are infection and **delay of LT** [[aasld-2020-autoimmune-hepatitis]]
-- **SURFASA score** (baseline INR + *change* in INR and bilirubin over the first 3 days of steroids): **>1.75 → 85–100%** risk of death or LT [[easl-2025-autoimmune-hepatitis]]. ⚠ EASL prints the constant as **6.80**, the derivation paper as **−6.80** [[de-martin-2021-surfasa-acute-severe-aih]]. Formula and all bands: [[acute-liver-failure#Etiology-Specific Treatments|acute liver failure]]
-- **Do not judge response by transaminases** in acute severe AIH — response did not correlate with them [[de-martin-2021-surfasa-acute-severe-aih]]
-- **Autoantibodies often unimpressive** (ANA ≥1:80 in 61%, SMA ≥1:80 in 50%) — **histology is the anchor** [[de-martin-2021-surfasa-acute-severe-aih]]
+- **SURFASA score** (baseline INR + *change* in INR and bilirubin over the first 3 days of steroids): **>1.75 → 85–100%** risk of death or LT [[easl-2025-autoimmune-hepatitis]]. ⚠ EASL prints the constant as **6.80**, the derivation paper as **−6.80** [[de-martin-2021-surfasa-acute-severe-aih]]. Formula and bands: [[acute-liver-failure#Etiology-Specific Treatments|acute liver failure]]
+- **Do not judge response by transaminases**; autoantibodies often unimpressive — **histology is the anchor** [[de-martin-2021-surfasa-acute-severe-aih]]
 
-**AIH-related ALF (INR ≥2.0 + HE within 26 weeks):**
-
-- HE at presentation is what defines ALF; **LT is more likely to improve survival than protracted glucocorticoid treatment** — evaluate directly for LT
-- Glucocorticoids have **not** improved overall survival in AIH-ALF, and survival was **worse** in treated patients with **MELD >40**; steroids may be deleterious in severe decompensation
-- See [[acute-liver-failure]] for full management protocol
+**AIH-related ALF:** **LT more likely to improve survival than protracted glucocorticoids** — evaluate directly for LT; steroids have **not** improved survival, and survival was **worse** in treated patients with **MELD >40**. Full protocol: [[acute-liver-failure]]
 
 ### Decompensated Cirrhosis
 
@@ -366,31 +348,29 @@ Both definitions additionally require **no previously recognized liver disease**
 
 - **[[hepatic-encephalopathy|Hepatic encephalopathy]] grade 3–4 → straight to LT evaluation** — treatment benefit is limited
 - **No encephalopathy or grade 1–2 → 60% LT-free survival** on treatment; stratify by **MELD-Na: ≤28 does significantly better than >28**
-- **Fall in MELD-Na at 4 weeks** is the strongest survival predictor; even in the favourable group one third died or needed LT, mostly from infection ([[spontaneous-bacterial-peritonitis|spontaneous bacterial peritonitis]], pneumonia)
+- **Fall in MELD-Na at 4 weeks** = strongest survival predictor; deaths mostly from infection ([[spontaneous-bacterial-peritonitis|spontaneous bacterial peritonitis]], pneumonia)
 
 ### Treatment Withdrawal
 
-**EASL 2025 criteria** [[easl-2025-autoimmune-hepatitis]]: most patients need **long-term, often lifelong** immunosuppression (*LoE 2, strong*). Attempt withdrawal only if **low-dose monotherapy has held stable CBR for ≥2 years** (*LoE 2, strong*), with total treatment ≥4 years. Reduce **stepwise** — flares during reduction are frequent (*LoE 3, strong*). **Patient priorities belong in the decision** (*LoE 5, strong*).
+**EASL 2025** [[easl-2025-autoimmune-hepatitis]]: most need **long-term, often lifelong** immunosuppression (*LoE 2, strong*). Withdraw only if **low-dose monotherapy has held stable CBR for ≥2 years** (*LoE 2, strong*), total treatment ≥4 years; reduce **stepwise** (*LoE 3, strong*); **patient priorities belong in the decision** (*LoE 5, strong*).
 
 - **Favourable predictors:** **ALT below half the ULN**, **IgG <12 g/L (<1,200 mg/dl)**, CBR ≥24 months, **CBR attained quickly (e.g. <6 months)**, treatment ≥4 years, no prior relapse, **anti-SLA/LP negative**, **no cirrhosis, no extrahepatic autoimmunity**, DI-ALH or virus-associated aetiology
 - **Monotherapy first** — withdrawal from dual therapy relapsed **twice as often** in year 1
 - **Biopsy before withdrawal: no general recommendation.** Advised **at least in cirrhosis** (AST and IgG can be normal despite interface activity); if stopping regardless → **biopsy not justified**, use serial elastography
 - **Taper:** steroids off over **6–8 weeks to 3–4 months**; immunomodulator stopped gradually or in one step
 - **After stopping:** aminotransferases + IgG **every 3–4 weeks for 3 months**, 3-monthly to 1 year, **every 3–6 months for the next 3 years**, then annually indefinitely (*LoE 3, strong*)
-- **Relapse after first withdrawal → do not try again** (*LoE 2, strong*)
-- Transient rises (often <2× ULN) common — repeat and exclude other causes before calling relapse; up to 75% get myalgia/arthralgia ≤12 months
+- **Relapse after first withdrawal → do not try again** (*LoE 2, strong*); transient rises (often <2× ULN) common — repeat and exclude other causes before calling relapse
 
 **AASLD 2020 (older):** [[aasld-2020-autoimmune-hepatitis]]
 
-- Prerequisite: normal AST, ALT **and** IgG for **≥2 years** on immunosuppression; cirrhosis with chronically elevated IgG does **not** exclude withdrawal if other tests normal ≥2 years
+- Prerequisite: normal AST, ALT **and** IgG for **≥2 years**; cirrhosis with chronically elevated IgG does **not** exclude withdrawal if other tests normal ≥2 years
 - [[liver-biopsy|Liver biopsy]] preferred (not mandatory in adults); normal tissue cuts relapse risk to 28%; strongly advised in **children**
-- Treatment-free remission in only **19–40%** at ≥3 years
-- Relapse after withdrawal: adults 50–87%, children 60–80%; **50% within the first 3 months**, 90% within 28 months
-- Relapse → prompt reinstitution of the original regimen; **adults treated long-term after first relapse** — repeated relapse raises cirrhosis (38% vs 10%) and liver death/LT (20% vs 3%)
+- Treatment-free remission only **19–40%**; relapse **50% within the first 3 months**, 90% within 28 months
+- Relapse → prompt reinstitution of the original regimen; **adults treated long-term after first relapse** (repeated relapse raises cirrhosis and liver death/LT)
 
 ### Surveillance in AIH Cirrhosis
 
-- **[[hcc-surveillance|HCC surveillance]]:** ultrasound ± alpha-fetoprotein (AFP) **every 6 months** (*LoE 3, strong*) — although AIH-cirrhosis HCC incidence (1.44/1,000 patient-years) is **below the 0.5%/year** cost-effectiveness threshold, so personalised strategies may be used. Extra risk: obesity, age ≥50 y, alcohol ≥25 g/day, AIH/PSC variant. Manage HCC per HCC guidelines (*LoE 2, strong*); **immunotherapy can be considered if AIH is well controlled** (*LoE 4, weak*) [[easl-2025-autoimmune-hepatitis]]
+- **[[hcc-surveillance|HCC surveillance]]:** ultrasound ± alpha-fetoprotein (AFP) **every 6 months** (*LoE 3, strong*); incidence below the cost-effectiveness threshold, so personalised strategies may be used. Extra risk: obesity, age ≥50 y, alcohol ≥25 g/day, AIH/PSC variant. **Immunotherapy for HCC can be considered if AIH is well controlled** (*LoE 4, weak*) [[easl-2025-autoimmune-hepatitis]]
 - **Varices:** [[upper-endoscopy|upper GI endoscopy]] to screen for varices needing treatment if **[[liver-stiffness-measurement|LSM]] ≥20 kPa or platelets ≤150 × 10⁹/L**, and also with **lower LSM but indirect signs of [[portal-hypertension|portal hypertension]]** (splenomegaly, widened portal vein, collaterals) (*LoE 3, strong*) [[easl-2025-autoimmune-hepatitis]]
 
 > [!pitfall] Baveno VII elastography cut-offs are not validated in AIH
@@ -412,47 +392,40 @@ Each component is treated. All [[easl-2025-autoimmune-hepatitis]].
 
 | Variant | Initial regimen |
 |---|---|
-| **AIH/PBC, moderate or severe hepatitis** | Standard immunosuppression **+ [[ursodeoxycholic-acid\|UDCA]] 13–15 mg/kg/day** (*LoE 4, weak*) |
+| **AIH/PBC, moderate or severe hepatitis** | Standard immunosuppression **+ [[ursodeoxycholic-acid\|ursodeoxycholic acid (UDCA)]] 13–15 mg/kg/day** (*LoE 4, weak*) |
 | **AIH/PBC, mild hepatitis** | **UDCA monotherapy**, adding immunosuppression if CBR is not reached (*LoE 4, weak*) |
 | **AIH/PSC (adults and children)** | Immunosuppression **± UDCA** (*LoE 4, weak*); combination if simplified score >5 and mHAI >3 — predniso(lo)ne **0.5 mg/kg/day tapered to 10–15 mg/day** with UDCA **13–15 mg/kg/day** improved survival and reduced LT vs classic PSC |
 
 - **A biopsy showing moderate and/or severe hepatitis is mandatory whichever diagnostic score is used**
 - **Every child with AIH gets magnetic resonance cholangiography at diagnosis**, regardless of cholestatic enzymes, repeated if activity or cholestasis persists (*LoE 2–3, strong*); not needed under age 6 if GGT is normal. Failure to reach CBR is itself a reason to look for sclerosing cholangitis
-- Refer to experienced centres / the ERN RARE-LIVER platform
 
-**AIH-PBC overlap (Paris criteria):** [[aasld-2020-autoimmune-hepatitis]]
-
-Requires **2 of the 3 PBC criteria**, plus — on a background of **interface hepatitis** — **both** AIH criteria:
+**AIH-PBC overlap (Paris criteria)** [[aasld-2020-autoimmune-hepatitis]] — **2 of the 3 PBC criteria** plus, on a background of **interface hepatitis**, **both** AIH criteria:
 
 | | Criteria |
 |---|---|
 | **PBC (2 of 3)** | ALP ≥2× ULN **or** GGT ≥5× ULN · AMA present · florid bile duct lesions on histology |
 | **AIH (both, in addition to interface hepatitis)** | ALT ≥5× ULN · IgG ≥2× ULN **or** SMA present |
 
-*This is the single home for the Paris criteria; [[primary-biliary-cholangitis]] links here rather than restating them.*
+*Single home for the Paris criteria; [[primary-biliary-cholangitis]] links here.*
 
-- ⚠ **[[aasld-2018-pbc]] frames Paris differently** — from established PBC, **2 of 3 *AIH* criteria**, counting moderate/severe interface hepatitis as the third (ALT >5× ULN; IgG ≥2× ULN **and/or** SMA+; interface hepatitis). Under it, interface hepatitis + IgG ≥2× ULN qualifies **without** ALT >5× ULN; under the newer AASLD 2020 framing (table) it does not. Page follows 2020
-- Paris: sensitivity 92%, specificity 97% (single-centre), never independently validated; **misses** patients with milder cholestatic labs, who can still improve on AIH immunosuppression
-- Treatment (AASLD): consider adding [[ursodeoxycholic-acid|ursodeoxycholic acid (UDCA)]] to predniso(lo)ne + AZA; in Paris-positive patients, predniso(lo)ne 30 mg/day tapered over 4 weeks to 10 mg/day + UDCA 13–15 mg/kg/day beat either alone
+- ⚠ **[[aasld-2018-pbc]] frames Paris differently** — from established PBC, **2 of 3 *AIH* criteria**, interface hepatitis counting as the third (ALT >5× ULN; IgG ≥2× ULN **and/or** SMA+; interface hepatitis) → interface hepatitis + IgG ≥2× ULN qualifies **without** ALT >5× ULN. Page follows 2020
+- Paris never independently validated; **misses** milder cholestatic labs, who can still improve on AIH immunosuppression
+- Treatment (AASLD): consider adding UDCA to predniso(lo)ne + AZA; Paris-positive: predniso(lo)ne 30 mg/day tapered over 4 weeks to 10 mg/day + UDCA 13–15 mg/kg/day
 
-**AIH patient who looks cholestatic** ([[gerussi-2026-pbc-aih-delphi]], Delphi, ≥80% agreement) — renames it **"PBC–AIH" variant**; ⚠ **panel did not endorse Paris** (diagnosis rests on lab, serology *and* histology together, 95.1%). Framing: [[primary-biliary-cholangitis#PBC-AIH Variant]].
+**AIH patient who looks cholestatic** ([[gerussi-2026-pbc-aih-delphi]], Delphi) — **"PBC–AIH" variant**; ⚠ **panel did not endorse Paris** (lab, serology *and* histology together). Framing: [[primary-biliary-cholangitis#PBC-AIH Variant]].
 
 - **Suspect a PBC component**: AMA, anti-glycoprotein 210 (gp210) or anti-sp100 positive + disproportionate ALP, at any point in the course
-- ⚠ **Reassess the original biopsy before ordering a new one (87.8%)**
-- New biopsy: **florid bile duct lesions** and **portal granulomas** supportive, *not required* (81.7%)
-- **GGT a poor discriminator** (drugs, alcohol, steatosis); biliary abnormalities also occur in acute AIH — judge longitudinally
-- **Re-evaluate over time (85.4%)** — features can appear sequentially
+- ⚠ **Reassess the original biopsy before ordering a new one**; on a new biopsy, **florid bile duct lesions** and **portal granulomas** supportive, *not required*
+- **GGT a poor discriminator** (drugs, alcohol, steatosis); **re-evaluate over time** — features can appear sequentially
 
-**AIH-PSC overlap** ([[aasld-2020-autoimmune-hepatitis]]; see [[primary-sclerosing-cholangitis]]):
+**AIH-PSC overlap** ([[aasld-2020-autoimmune-hepatitis]]; [[primary-sclerosing-cholangitis]]):
 
 - AIH features + **no AMA** + large-duct PSC on cholangiogram (MRCP/ERCP), **or small-duct PSC on histology**
-- Consider in AIH with chronic [[ulcerative-colitis|ulcerative colitis (UC)]], unexplained cholestatic labs, or steroid nonresponse
-- Vs AIH alone: lab resolution 22% vs 64%, treatment failure 33% vs 10%, liver death/LT 33% vs 8%
+- Consider in AIH with chronic [[ulcerative-colitis|ulcerative colitis (UC)]], unexplained cholestatic labs, or steroid nonresponse; worse outcomes than AIH alone
 
-**AIH with IBD** ([[ecco-2024-eim-ibd]] Statement 12; broader picture on [[extraintestinal-manifestations-ibd]]):
+**AIH with IBD** ([[ecco-2024-eim-ibd]] Statement 12; [[extraintestinal-manifestations-ibd]]):
 
-- Prevalence **<0.5%** in adult IBD, higher in children *[EL2]*; adolescent odds ratio **8 in UC**, **4 in [[crohns-disease|Crohn's disease]]**
-- **Coexisting AIH + IBD → high-quality MRCP for sclerosing cholangitis** *[EL3]* — concurrent PSC in **2–7%**, PSC features in **up to 10%** of adult AIH
+- **High-quality MRCP for sclerosing cholangitis** *[EL3]* — concurrent PSC in **2–7%** of AIH
 - **Maintenance: [[thiopurines]] first-line** *[EL2]*
 - ⚠ AIH scores not validated in IBD (autoantibodies common in IBD itself)
 
@@ -461,7 +434,7 @@ Requires **2 of the 3 PBC criteria**, plus — on a background of **interface he
 *Full pregnancy pathway: [[liver-disease-in-pregnancy]].*
 
 - Increased prematurity and fetal loss, especially with poor control [[acg-2016-liver-disease-pregnancy]]
-- **Flares: 13% in pregnancy, 41% postpartum** (median 11 weeks after delivery) — monitor through both; **CBR at conception and through pregnancy reduces flares and prematurity** [[easl-2025-autoimmune-hepatitis]]
+- **Flares: 13% in pregnancy, 41% postpartum** — monitor through both; **CBR at conception and through pregnancy reduces flares and prematurity** [[easl-2025-autoimmune-hepatitis]]
 - First presentation in pregnancy: differentiate from [[acute-fatty-liver-of-pregnancy|acute fatty liver of pregnancy (AFLP)]], preeclampsia; **standard regimens excluding MMF** (*LoE 2, strong*) [[easl-2025-autoimmune-hepatitis]]
 - **Cirrhosis → multidisciplinary obstetric–hepatology monitoring** (*LoE 2, strong*) [[easl-2025-autoimmune-hepatitis]]
 - **Continue corticosteroids and/or AZA throughout pregnancy** (American College of Gastroenterology [ACG] 2016 Rec 31 — Strong, Very Low evidence); stopping risks decompensation/ALF [[acg-2016-liver-disease-pregnancy]]
@@ -469,22 +442,22 @@ Requires **2 of the 3 PBC criteria**, plus — on a background of **interface he
 
 ### Paediatric AIH
 
-**Treatment follows the adult guidance with one change — predniso(lo)ne is weaned to a maintenance dose of 2.5–5 mg/day** to avoid corticosteroid side effects including **growth failure** (*LoE 2, strong*). [[easl-2025-autoimmune-hepatitis]]
+**Adult guidance with one change — predniso(lo)ne weaned to maintenance 2.5–5 mg/day** (avoids **growth failure**; *LoE 2, strong*). [[easl-2025-autoimmune-hepatitis]]
 
 | Line | Drug | Dose | Notes |
 |---|---|---|---|
-| First | Predniso(lo)ne | **1–2 mg/kg/day, max 60 mg daily** | Taper to maintenance **2.5–5 mg/day**; paediatric budesonide experience is limited |
-| First | [[thiopurines\|Azathioprine]] | **1 mg/kg/day**, titrate up to max **2–2.5 mg/kg/day** | Start **after 2 weeks**, or second-line for insufficient response to predniso(lo)ne. Caution if jaundiced (hepatotoxic); TPMT levels can be checked before starting; monitor the 6-MMP/6-TGN ratio |
-| Second | [[mycophenolate-mofetil\|MMF]] | Weight-based twice daily — [[mycophenolate-mofetil#Children\|doses on the drug page]] | Replaces azathioprine in refractory AIH; adverse events ≈48%; **teratogenic** |
-| Third | [[tacrolimus\|Tacrolimus]] | **0.05 mg/kg/day** in 2 divided doses; trough ≈**5 ng/ml** | Rarely used second-line; adverse events ≈42%; nephrotoxicity and diabetes risk |
-| Third | Cyclosporine ([[calcineurin-inhibitors\|calcineurin inhibitor]]) | **4 mg/kg/day** in 2 divided doses; trough **200–250 ng/ml**, decreasing after remission | Occasional induction use; adverse events ≈78%; cosmetic side effects, nephrotoxicity |
+| First | Predniso(lo)ne | **1–2 mg/kg/day, max 60 mg daily** | Taper to **2.5–5 mg/day** |
+| First | [[thiopurines\|Azathioprine]] | **1 mg/kg/day**, titrate up to max **2–2.5 mg/kg/day** | Start **after 2 weeks**, or second-line for insufficient response to predniso(lo)ne. Caution if jaundiced; TPMT can be checked first; monitor 6-MMP/6-TGN ratio |
+| Second | [[mycophenolate-mofetil\|MMF]] | [[mycophenolate-mofetil#Children\|Weight-based twice daily]] | Replaces AZA in refractory AIH; **teratogenic** |
+| Third | [[tacrolimus\|Tacrolimus]] | **0.05 mg/kg/day** in 2 divided doses; trough ≈**5 ng/ml** | Nephrotoxicity, diabetes |
+| Third | Cyclosporine ([[calcineurin-inhibitors\|calcineurin inhibitor]]) | **4 mg/kg/day** in 2 divided doses; trough **200–250 ng/ml**, decreasing after remission | Cosmetic side effects, nephrotoxicity |
 
-- **MMF and calcineurin inhibitors for treatment-refractory cases** (*LoE 3, strong*) — MMF preferred; monitor closely incl. teratogenicity
+- **MMF and calcineurin inhibitors for treatment-refractory cases** (*LoE 3, strong*) — MMF preferred
 - **Dispersible tablets and syrups** in younger children or developmental delay (*LoE 2, strong*)
-- **Vaccination:** HAV and HBV if not in the national programme; **live vaccines only cautiously, after team discussion** (*LoE 3, strong*); complete *before* treatment unless ALF — then once immunosuppression is tapered
-- Screen for cholangiopathy (magnetic resonance cholangiography rule: [[#Overlap / Variant Syndromes]]) — add [[ursodeoxycholic-acid|UDCA]] if AIH/PSC
+- **Vaccination:** HAV and HBV if not in the national programme; **live vaccines only cautiously, after team discussion** (*LoE 3, strong*); complete *before* treatment unless ALF
+- Cholangiography rule: [[#Overlap / Variant Syndromes]] — add UDCA if AIH/PSC
 
-**ESPGHAN 2018 paediatric score** — may be used in children (*LoE 3, weak*); it scores the AIH and the AIH/PSC variant in parallel, and **cholangiography is what separates them**. [[easl-2025-autoimmune-hepatitis]]
+**ESPGHAN 2018 paediatric score** — may be used in children (*LoE 3, weak*); scores AIH and AIH/PSC in parallel; **cholangiography separates them**. [[easl-2025-autoimmune-hepatitis]]
 
 | Characteristic | Cut-off | AIH points | AIH/PSC points |
 |---|---|---|---|
@@ -506,37 +479,34 @@ Requires **2 of the 3 PBC criteria**, plus — on a background of **interface he
 | Cholangiography | Abnormal | **−2** | 2 |
 
 - **≥7 = probable · ≥8 = definite**, for AIH and for AIH/PSC alike
-- Autoantibodies are measured by immunofluorescence on composite rodent substrate (kidney, liver, stomach), and the **autoantibody points cap at 2** however many are positive — as in the adult simplified score
-- The **2022 IAHPG criteria may be substituted for the histology line**, expected to raise sensitivity in children too (acute onset, predominantly lobular inflammation)
-- The IgG thresholds matter here because **IgG is physiologically lower before age 10**
+- Immunofluorescence on composite rodent substrate (kidney, liver, stomach); **autoantibody points cap at 2**
+- **2022 IAHPG criteria may replace the histology line**
+- **IgG is physiologically lower before age 10**
 
-**Withdrawal in children** (ESPGHAN, via [[easl-2025-autoimmune-hepatitis]]): treat **≥3 years**; withdraw only if aminotransferases and IgG persistently normal and autoantibodies negative **for ≥1 year**; **biopsy before withdrawal strongly advised** (reaffirmed). Best predictors of success without biopsy: **deep-normal aminotransferases, prothrombin ratio ≥70%**. **6-TGN:6-MMP ratio <4** may optimise remission with allopurinol.
+**Withdrawal in children** (ESPGHAN, via [[easl-2025-autoimmune-hepatitis]]): treat **≥3 years**; withdraw only if aminotransferases and IgG persistently normal and autoantibodies negative **for ≥1 year**; **biopsy before withdrawal strongly advised**. Best predictors without biopsy: **deep-normal aminotransferases, prothrombin ratio ≥70%**. **6-TGN:6-MMP ratio <4** may optimise remission with allopurinol.
 
-**Transition and wellbeing** ([[easl-2025-autoimmune-hepatitis]], all *LoE 2, strong*):
-
-- **Ages 16–25: specialised multidisciplinary care**; transition not by age alone — paediatric and adult services collaborate with parents/carers
-- **Assess mental health and quality of life routinely** in all patients; **consider steroid dose reduction or withdrawal when appropriate**
+**Transition and wellbeing** (*LoE 2, strong*): **ages 16–25 specialised multidisciplinary care**, transition not by age alone; **assess mental health and quality of life routinely**; **consider steroid dose reduction or withdrawal when appropriate** [[easl-2025-autoimmune-hepatitis]]
 
 ### Post-Liver Transplant AIH
 
 *Broader post-LT context: [[liver-transplantation]].*
 
-- **Outcomes after LT for AIH:** recipient survival **79% / 71% / 60%** at 5 / 10 / 15 years; more fatal infection and rejection than other indications [[easl-2025-autoimmune-hepatitis]]; chronic rejection 14–17% vs 2% in alcohol-associated cirrhosis [[aasld-2020-autoimmune-hepatitis]]
+- **After LT for AIH:** recipient survival **79% / 71% / 60%** at 5 / 10 / 15 years; more fatal infection and rejection than other indications [[easl-2025-autoimmune-hepatitis]]
 - **Preventing recurrence:** adult recipients **should not be maintained on long-term corticosteroids to prevent recurrent AIH** ([[aasld-ast-2025-liver-transplant-graft-complications]] Rec 67; *Strong, Level 3*) — supersedes 2012 AASLD long-term low-dose advice; AASLD 2020: gradual withdrawal per centre protocol (*Conditional, Very Low*) [[aasld-2020-autoimmune-hepatitis]]
   - ⚠ **Conflict (non-US):** [[easl-2025-autoimmune-hepatitis|EASL 2025]] — **low-dose predniso(lo)ne + a [[calcineurin-inhibitors|calcineurin inhibitor]] (mainly [[tacrolimus]]) can be used as maintenance** (*LoE 4, weak*). US position governs
 
 **Recurrent AIH** [[easl-2025-autoimmune-hepatitis]]:
 
-- **Rate 17–42%**; IAIHG cohort **20% at 5 years, 31% at 10 years** (⚠ AASLD 2020: 8–12% in year 1, 36–68% after 5 years — page uses EASL)
+- **Rate 17–42%**; **20% at 5 years, 31% at 10 years** (AASLD 2020: 36–68% after 5 years)
 - **Risk factors:** age at LT **≤42 years**, **[[mycophenolate-mofetil|MMF]] in the first year after LT**, donor/recipient mismatch, cytomegalovirus status mismatch, high pre-LT IgG
-- **Diagnosis mainly on histology** (serology unreliable after LT): interface hepatitis with lymphocytic infiltrate ± plasma cells, lobular hepatitis ± central vein endotheliitis, other causes of graft dysfunction excluded
+- **Diagnosis mainly on histology** (serology unreliable after LT): interface hepatitis with lymphocytic infiltrate ± plasma cells, lobular hepatitis ± central vein endotheliitis, other causes excluded
 - **Treat with predniso(lo)ne at non-transplant AIH doses** (*LoE 4, strong*). AASLD empiric schedule: predniso(lo)ne **30 mg daily** + AZA 1–2 mg/kg daily, predniso(lo)ne reduced to 5–10 mg daily over 4–8 weeks, then predniso(lo)ne + AZA maintenance; continue the calcineurin inhibitor [[aasld-2020-autoimmune-hepatitis]]
 
-**[[plasma-cell-rich-rejection|Plasma cell-rich rejection hepatitis]]** (formerly "de novo AIH"; transplanted for a disease **other than** AIH) — criteria, incidence and management on its page. Details not stated there:
+**[[plasma-cell-rich-rejection|Plasma cell-rich rejection hepatitis]]** (formerly "de novo AIH"; transplanted for another disease) — criteria and management on its page. Also [[easl-2025-autoimmune-hepatitis]]:
 
-- Banff criteria also accept **lymphocytic cholangitis** as an alternative to plasma cell-rich (>30%) infiltrates [[easl-2025-autoimmune-hepatitis]]
-- Risk factors: **female graft**, **older donors**, donor/recipient **glutathione-S-transferase T1 mismatch** [[easl-2025-autoimmune-hepatitis]]
-- Treatment may include adding [[thiopurines|azathioprine]] (*LoE 4, strong*) [[easl-2025-autoimmune-hepatitis]]; children: predniso(lo)ne 1–2 mg/kg (<60 mg daily) + AZA 1–2 mg/kg daily — remission 86% [[aasld-2020-autoimmune-hepatitis]]
+- Banff also accepts **lymphocytic cholangitis** in place of plasma cell-rich (>30%) infiltrates
+- Risk factors: **female graft**, **older donors**, donor/recipient **glutathione-S-transferase T1 mismatch**
+- Treatment may include adding [[thiopurines|azathioprine]] (*LoE 4, strong*); children: predniso(lo)ne 1–2 mg/kg (<60 mg daily) + AZA 1–2 mg/kg daily [[aasld-2020-autoimmune-hepatitis]]
 
 ### Long-Term Outcomes
 

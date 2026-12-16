@@ -31,6 +31,12 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 **Not done / triage:** [[chronic-pancreatitis]] L142 still lists PDAC as "new stricture/mass; … new diabetes + weight loss" — page has more sources than were checked here; check on its next review.
 
+**Slim long pages:** [[autoimmune-hepatitis]] 6,745 → ~5,740 body words (subagent; one file; page has no `verified:`; no heading renamed or removed; no claim added; every score/criteria/dose table kept). Cut: trial/meta-analysis narrative (CAMARO, AZA-withdrawal relapse study, CIs/fractions/pooled rates in the rescue table), outcome statistics (transplant-free survival, HCC incidence, AIH-PSC outcomes, Delphi agreement %, pediatric AE %), scoring-table "Accuracy" row, prose DDx → two-column table, repeated EASL-difference notes condensed. Gate before/after: ABSENT 3 → 3 (same pre-existing "8 ULN" lines), OTHER 2 → 1, NOMATCH 2 → 1. Every active/draft card note's tested fact still on the page; card pass: several Back Extra details (Delphi %, transplant-free survival, relapse %, AE rates) are now off the page → re-correlate. Still over the ceiling: what remains is decision-critical tables (IAHPG, simplified 2008 / revised 1999 scores, ESPGHAN, 6-TGN/6-MMP, third-line dosing, Paris) and AASLD-vs-EASL notes — further cuts need an owner-page split (e.g. pediatric AIH, AIH variant syndromes) — Nick's call.
+
+**Expand stubs:** nothing qualified (0 stubs). **Coverage gaps:** nothing qualified — every *Fillable now* row still carries a ⚠ scope decision for Nick. **Quality review:** separate step; not run in this pass. **Index:** no new pages; no row change needed.
+
+**Totals:** 0 ingests (nothing qualified); 2 source pages verified (`givlaari-2025-givosiran-label`, `acg-2024-acute-pancreatitis`); 2 stalest pages verified and stamped (2 management fixes: givosiran-label pregnancy conflict surfaced, hereditary-pancreatitis BRCA/PALB2 rule superseded); 1 page slimmed; 2 triage items closed; 0 pages created; 0 card edits.
+
 ---
 
 ## [2026-12-15] lint | Quality review — release sweep ($10 cap, manual)
