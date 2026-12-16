@@ -138,7 +138,8 @@ Endoscopic sampling is what enables **antibiotic susceptibility testing**, which
 
 ## Therapeutics
 
-> **2024 paradigm shift** [[acg-2024-hp-treatment]]: **optimized [[bismuth-quadruple-therapy|bismuth quadruple therapy (BQT)]] for 14 days is the only Strong first-line recommendation.** Every other first-line option — rifabutin triple, [[vonoprazan|vonoprazan]] dual, vonoprazan triple — is **Conditional**. Empiric PPI-clarithromycin triple therapy is displaced by rising US clarithromycin resistance: **22.2%** in a US/European randomized controlled trial (RCT) and a pooled **31.5%** across US isolates 2011–2021.
+> [!pearl] Optimized BQT is the only Strong first-line option
+> [[acg-2024-hp-treatment]]: **optimized [[bismuth-quadruple-therapy|bismuth quadruple therapy (BQT)]] for 14 days is the only Strong first-line recommendation.** Every other first-line option — rifabutin triple, [[vonoprazan|vonoprazan]] dual, vonoprazan triple — is **Conditional**. Empiric PPI-clarithromycin triple therapy is displaced by rising US clarithromycin resistance: **22.2%** in a US/European randomized controlled trial (RCT) and a pooled **31.5%** across US isolates 2011–2021.
 
 ### First-Line Eradication Regimens
 
@@ -192,9 +193,8 @@ flowchart TD
 **Vonoprazan (P-CAB) rationale:**
 
 - Potassium-competitive acid blocker; faster onset, deeper, more sustained acid suppression than PPIs (pH >6 for longer duration)
-- With unknown clarithromycin susceptibility, **PCAB-clarithromycin triple is suggested over PPI-clarithromycin triple** (Rec 4). In the 14-day US/European RCT, vonoprazan triple was noninferior to lansoprazole triple in clarithromycin-sensitive strains and superior in resistant strains (66% vs 32%) and overall (81% vs 69%, modified intention-to-treat)
-- Vonoprazan dual therapy avoids clarithromycin entirely; FDA-approved 2022 (Voquezna). Same RCT: noninferior in clarithromycin-sensitive strains (79% vs 79%), superior in resistant strains (70% vs 32%) and overall (77% vs 69%) [[acg-2024-hp-treatment]]
-- **American Gastroenterological Association (AGA) 2024 P-CAB clinical practice update (CPU)** ([[aga-2024-pcab]]) — best practice advice (BPA) 7: **use P-CABs in place of PPIs in eradication regimens for most patients**; pooled first-line eradication 92% vs 80% (P-CAB vs PPI), largest benefit in **clarithromycin-resistant** strains; short *H. pylori* course blunts P-CAB cost/safety concerns. Concordant with 2022 Maastricht VI (100% agreement)
+- 14-day US/European RCT vs lansoprazole triple: vonoprazan triple superior in clarithromycin-resistant strains (66% vs 32%) and overall (81% vs 69%, modified intention-to-treat); vonoprazan dual superior in resistant strains (70% vs 32%) and overall (77% vs 69%) [[acg-2024-hp-treatment]]
+- **American Gastroenterological Association (AGA) 2024 P-CAB clinical practice update (CPU)** ([[aga-2024-pcab]]) — best practice advice (BPA) 7: **use P-CABs in place of PPIs in eradication regimens for most patients**; pooled first-line eradication 92% vs 80% (P-CAB vs PPI), largest benefit in **clarithromycin-resistant** strains
 
 **Susceptibility testing — when, per ACG 2024 Key Concepts 3 and 6:**
 
@@ -215,7 +215,8 @@ flowchart TD
 - **one or more *completed* courses** of a current guideline-recommended **first-line** therapy, and
 - **off any medication that could impair test sensitivity** (e.g. [[proton-pump-inhibitors|PPIs]])
 
-⚠ **Refractory ≠ recurrent.** *Recurrent* infection = a non-serologic test that was **initially negative** after eradication and **subsequently positive**. Recurrence may reflect **ongoing intrafamilial exposure** — the action is to **test household members and treat those who test positive**, not to escalate the regimen.
+> [!pitfall] Refractory is not recurrent
+> *Recurrent* infection = a non-serologic test **initially negative** after eradication, **subsequently positive**. May reflect **ongoing intrafamilial exposure** → **test household members and treat those positive**, not escalate the regimen ([[aga-2021-refractory-h-pylori]]).
 
 **Before choosing another regimen, work the three causes of failure** (BPA 1 — resistance is the usual cause, but not the only one):
 
@@ -247,7 +248,7 @@ flowchart TD
 | Nitroimidazole (metronidazole) | **2.5×** (95% CI 1.8–3.5) — relatively less clinical impact |
 
 - **Secondary (post-treatment) resistance rates** are far higher than primary: clarithromycin **15%–67%**, levofloxacin **19%–30%**, metronidazole **30%–65%**; amoxicillin and tetracycline stay **<5%**, rifabutin low.
-- **Metronidazole resistance is the exception that can be overridden by dose.** Adequate dosing — **1.5–2 g daily in divided doses with concomitant bismuth** — may improve eradication **irrespective of observed in-vitro metronidazole resistance** (BPA 5). Nitroimidazole resistance has no single point mutation suitable for molecular profiling and phenotypic testing is poorly standardized, which is why the in-vitro result predicts outcome poorly.
+- **Metronidazole resistance may be overcome by dose.** Adequate dosing — **1.5–2 g daily in divided doses with concomitant bismuth** — may improve eradication **irrespective of observed in-vitro metronidazole resistance** (BPA 5). Nitroimidazole resistance has no single point mutation suitable for molecular profiling and phenotypic testing is poorly standardized, which is why the in-vitro result predicts outcome poorly.
 - **Immigrants from endemic countries may carry the resistance pattern of their country of origin**, not the host country — infection is usually acquired in childhood.
 
 **Other refractory-specific advice** [[aga-2021-refractory-h-pylori]]:
@@ -257,6 +258,7 @@ flowchart TD
 - **After 2 failed therapies with confirmed adherence, consider susceptibility testing** (BPA 10). ⚠ **Threshold differs from [[acg-2024-hp-treatment|ACG 2024]]** Key Concept 6, which triggers testing whenever the choice of therapy remains unclear — which may be sooner or later than two failures. **ACG 2024 governs** (newer); the AGA threshold is recorded as the alternative framing.
 - **Shared decision making about *whether to keep trying*** (BPA 9): weigh the benefit of eradication against repeated antibiotic and high-dose acid-suppression exposure, **particularly in the elderly and other vulnerable populations**.
 - **After a failed bismuth quadruple first-line** (BPA 4): shared decision making between (a) **levofloxacin- or rifabutin-based triple with high-dose dual PPI + amoxicillin**, and (b) an **alternative bismuth-containing quadruple** regimen.
+- **Levofloxacin — conflict.** The AGA 2021 algorithm (redrawn on [[aga-2021-refractory-h-pylori]]) allows levofloxacin when the strain is known sensitive **or population levofloxacin resistance is known to be <15%**; [[acg-2024-hp-treatment|ACG 2024]] requires demonstrated susceptibility and **governs** (newer).
 - **Adjunctive [[probiotics]] are experimental** for refractory infection — unproven benefit (BPA 12). Concordant with ACG 2024's "insufficient evidence."
 - Compile **local eradication-rate data** by regimen with patient demographics and prior antibiotic exposure, and make it publicly available to guide local regimen choice (BPA 11) — US resistance surveillance registries do not exist.
 
@@ -302,7 +304,6 @@ Lists of treatments present appropriate options, **not** a treatment hierarchy. 
 - **Rifabutin dosing differs between first-line and salvage.** The optimal salvage strategy is unclear and 50 mg tablets are not commercially available; Talicia's 50 mg t.i.d. has **not** been evaluated as salvage. When prescribing the components separately, the Table 6 footnote suggests **rifabutin 150 mg b.i.d. or 300 mg q.d.**; the Rec 8 text instead suggests **50 mg t.i.d., or 150 mg b.i.d. if Talicia is unavailable** (150 mg once daily performed worse; higher doses carry dose-dependent myelosuppression risk).
 - **Levofloxacin carries a black-box warning** (tendonitis, tendon rupture) and is suggested **only** with confirmed levofloxacin sensitivity. In **true penicillin allergy**, substitute **metronidazole 500 mg b.i.d. for amoxicillin**.
 - **No recommendation either way (evidence gap):** PCAB-clarithromycin triple (Voquezna TriplePak) and **high-dose dual therapy** (high-dose PPI or vonoprazan + high-dose amoxicillin) as salvage — neither has been evaluated in treatment-experienced patients, and North American evidence is insufficient. If PCAB triple is used it must not be given after previous macrolide exposure or without a demonstrated clarithromycin-sensitive strain.
-- **Clarithromycin- and levofloxacin-containing regimens should be avoided absent demonstrated macrolide/quinolone susceptibility** — their empiric salvage success rates are unacceptably low.
 - *Do not repeat a previously failed regimen* — with the noted exception that optimized BQT may follow a non-optimized bismuth course.
 
 ### Post-Treatment Confirmation

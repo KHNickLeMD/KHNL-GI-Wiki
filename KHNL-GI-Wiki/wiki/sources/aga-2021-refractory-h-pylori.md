@@ -3,7 +3,8 @@ title: "AGA 2021 Clinical Practice Update: Management of Refractory Helicobacter
 category: source
 tags: [h-pylori, refractory, antibiotic-resistance, eradication, cyp2c19, adherence, aga]
 created: 2026-09-05
-updated: 2026-09-05
+updated: 2026-12-16
+verified: 2026-12-16
 sources: []
 raw: "GI Guidelines/AGA/AGA 2021 CPU Refractory Helicobacter pylori.pdf"
 ---
@@ -98,6 +99,36 @@ Reproduced from the source's Table 1 footnote. **"PPI" means standard dose unles
 
 **Standard PPI doses as defined by this source:** pantoprazole 40 mg, lansoprazole 30 mg, omeprazole 20 mg, esomeprazole 20 mg, dexlansoprazole 30 mg, rabeprazole 20 mg.
 
+### Proposed treatment algorithm (Figure 2)
+
+```mermaid
+flowchart TD
+    A(["Failure after clarithromycin triple (PAC or PMC)<br/>or concomitant therapy (PAMC)"]) --> B(["PBMT"])
+    B -- "If fails" --> C["True penicillin allergy?<br/>(allergy testing, if appropriate)"]
+    A2(["Failure after PBMT"]) --> C
+    C -- "No" --> D(["PAR"])
+    C -- "No" --> E["Population levofloxacin resistance <15%,<br/>or known levofloxacin-sensitive strain"]
+    C -- "Yes (limited evidence)" --> E
+    C -- "Yes (limited evidence)" --> F["Population levofloxacin resistance ≥15%,<br/>or known levofloxacin-resistant strain"]
+    E --> G(["PAL or PBLA"])
+    E --> H(["PBLT or PBLM"])
+    F --> I(["PBMT (high-dose metronidazole)<br/>or PBCT (clarithromycin-sensitive only)"])
+    D & G & H & I -- "If fails" --> J["Sensitivity testing before any further treatment"]
+    J --> K(["Options: PAR, high-dose dual PA,<br/>PBLT or PBLM, or repeat PBMT"])
+    class A,A2 start
+    class C,E,F,J test
+    class B,D,G,H,I,K act
+```
+*AGA 2021 treatment algorithm for refractory H. pylori infection*
+*Source: redrawn from Figure 2 of AGA 2021 (journal p. 1836)*
+*[[aga-2021-refractory-h-pylori|AGA 2021 CPU Refractory H. pylori]]*
+*P = PPI · A = amoxicillin · B = bismuth · C = clarithromycin · L = levofloxacin · M = metronidazole · R = rifabutin · T = tetracycline · PPI = proton pump inhibitor*
+
+- Figure footnotes: PAR and PAL use **high-dose or high-potency PPI + amoxicillin 750 mg t.i.d.**; high-dose metronidazole = **1.5–2 g divided**; high-dose dual PA = **amoxicillin 2–3 g daily in 3–4 divided doses + high-dose PPI b.i.d.** (PA in place of PAR may be considered; not directly compared in refractory infection).
+- Text (journal p. 1835): **levofloxacin should not be considered unless the strain is known sensitive or population levofloxacin resistance is known to be <15%**. Rifabutin may be used in a triple regimen **without prior sensitivity testing** (rifabutin and amoxicillin resistance rare). **PBMT is the only FDA-approved regimen for refractory infection.** Concomitant, sequential and hybrid regimens left out of the algorithm (extremely limited refractory data).
+- BPA 5 practicalities (journal p. 1838): metronidazole in divided doses **3–4 times daily with food**; **avoid alcohol** for the course (disulfiram-like reaction).
+- BPA 8 text: **a 14-day duration should be used** for refractory infection. BPA 10 text: the Maastricht strategy of **susceptibility testing after 2 unsuccessful therapies** should be considered in most cases.
+
 ### What four international guidelines advised as second-line (source's Table 1)
 
 | First-line failure | Maastricht V/Florence 2016 | Toronto 2016 | ACG 2017 | Chinese National 2018 |
@@ -124,10 +155,10 @@ Reproduced from the source's Table 1 footnote. **"PPI" means standard dose unles
 
 ## Relevance to Wiki
 
-- [[helicobacter-pylori-infection]] — supplies what the ACG-2024-based page lacked: the **operative definition of refractory infection** and its distinction from recurrent infection, the **causes-of-failure framework** (BPA 1), the **prior-antibiotic-exposure review** rule (BPA 2), **penicillin allergy delabelling** and the amoxicillin ≥2 g/day trough rule (BPA 6), **acid-suppression optimisation** with its pH/half-life mechanism (BPA 7), **metronidazole 1.5–2 g daily with bismuth overriding in-vitro resistance** (BPA 5), **duration** (BPA 8), **susceptibility testing after 2 failures** (BPA 10), and **shared decision making about stopping** (BPA 9).
+- [[helicobacter-pylori-infection]] — supplies what the ACG-2024-based page lacked: the **operative definition of refractory infection** and its distinction from recurrent infection, the **causes-of-failure framework** (BPA 1), the **prior-antibiotic-exposure review** rule (BPA 2), **penicillin allergy delabelling** and the amoxicillin ≥2 g/day trough rule (BPA 6), **acid-suppression optimisation** with its pH/half-life mechanism (BPA 7), **metronidazole 1.5–2 g daily with bismuth, which may improve eradication irrespective of in-vitro resistance** (BPA 5), **duration** (BPA 8), **susceptibility testing after 2 failures** (BPA 10), and **shared decision making about stopping** (BPA 9).
 - [[proton-pump-inhibitors]] — CYP2C19 metabolism and the pH-dependence of antibiotic half-life explain why PPI choice and potency matter for eradication.
 - [[potassium-competitive-acid-blockers]] / [[vonoprazan]] — BPA 7 names potassium-competitive acid blockers (PCABs) as an option for inadequate acid suppression in refractory infection.
-- [[bismuth-quadruple-therapy]] — BPA 5's metronidazole dose and the bismuth-overrides-resistance claim.
+- [[bismuth-quadruple-therapy]] — BPA 5's metronidazole dose and the possible benefit with bismuth despite in-vitro resistance.
 - [[probiotics]] — BPA 12 classifies adjunctive probiotics as **experimental** for refractory infection.
 
 ## Contradictions / Open Questions
