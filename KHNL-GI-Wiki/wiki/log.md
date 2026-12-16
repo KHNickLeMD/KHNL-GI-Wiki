@@ -6,6 +6,30 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-16] lint | Lint pass ($10 cap, manual)
+
+**Ingest:** nothing qualified. 0 source pages at `ingest: partial`; `git status` clean (no untracked `raw/` files from the inbox sync, nothing to commit). Raw audit against source-page `raw:` lines: 11 unreferenced non-lecture files = the known set (USMSTF/ASGE twins ×7, NCCN ×3 — EULA skip, IANS 2024 — no text layer); 60 lectures gated. Backlog mode stays off.
+
+**Daily fetch:** not run (06:00 cron pass only).
+
+**Health check:** 0 unescaped alias pipes in tables; 0 `.DS_Store`; 0 broken `[[links]]` outside `log.md` history; 0 stubs → *Expand stubs* nothing qualified.
+
+**Triage carried from 12-15:**
+
+- [[rifaximin]] — IMO subsection repeated the whole regimen comparison (87/33/28%, n=74, ≥3 vs ≥10 ppm caveat) owned by [[intestinal-methanogen-overgrowth]] → one-line pointer to its *Antibiotic Regimens* section (dose row kept). No claim added; page has no `verified:`; card file has no copy.
+- [[early-onset-colorectal-cancer]] — "PAPP" is the AGA 2020 CPU's own abbreviation (abbreviation list + p. text) → kept; the row now links [[polymerase-proofreading-associated-polyposis]].
+
+**Source pages verified** (fresh subagent per page; gate re-run after fixes):
+
+- [[givlaari-2025-givosiran-label]] — 58/63 supported; every label number correct. Fixed (all in the AGA-side framing): **management** — Contradictions said "no contradiction with AGA 2023", but AGA says givosiran should not be used in pregnancy while label §8.1 says weigh benefits/risks → conflict now surfaced (AGA governs); Summary said AGA "recommends" givosiran (BPA 7 = "should be considered", ungraded, + biochemical *and* genetic confirmation) and credited the interrupt-for-transaminase rule to AGA (label §5.2 only); unsourced "which is what the monitoring window is built around" removed; re-escalation "may be increased" (label §2.1); "5 cm **diameter** circle"; EMA ≥12 y re-credited to AGA. Gate: 0 ABSENT; OTHER ×2 = lines citing both sources. Stamped `verified:`.
+- [[acg-2024-acute-pancreatitis]] — ~144/145 supported; all 11 Recs (Table 2) and 23 Key Concepts (Table 3) present, numbered and graded as printed. Minor: SIRS temperature row now notes Table 4 prints ">36 °C" (apparent misprint) beside the page's <36 °C. Guideline's own inconsistencies surfaced under *Contradictions* (Rec 2 "suggest" in Table 2 vs "recommend" in the box, both conditional; 30-day vs 2–4-week antibiotics before necrosectomy). Gate: ABSENT ×2 (12,000 in Table 4; "4–6 weeks" in Figure 2 artwork — both read off rendered pages by the verifier); NOMATCH ×2 = wiki-framing lines. Stamped `verified:` — unblocks verify-only for every page citing it.
+
+**Stalest pages** (six oldest cite NCCN — skipped pending Nick's EULA decision; next tier `updated: 2026-11-15`):
+
+- [[givosiran]] — verify-only + stale review (structure, links, abbreviations already sound). Independent check 60/63; 3 minor fixed: Mermaid re-escalation node now "Dose may be increased back to 2.5 mg/kg" (label §2.1 is permissive); pancreatitis pitfall rewritten to label §5.6 (dropped unsourced "presenting symptom of an AHP attack … rather than treating every episode as an attack"); EMA ≥12 y comparison removed from the Pediatric bullet (label never names EMA; stated once under *Class / Mechanism* from AGA). Pregnancy bullet now carries the label's benefit-risk wording beside AGA's "do not use" (AGA governs). Re-check of changed lines: 5/5 supported, 1 minor citation added. Gate: 0 ABSENT; OTHER L134 = row citing both sources. Stamped `verified:`. Card file `givosiran` matches the page — no edit. *Fix every copy:* no other copies in `wiki/` or the deck.
+
+---
+
 ## [2026-12-15] lint | Quality review — release sweep ($10 cap, manual)
 
 **Queue:** `review-queue.py --pages 10` top 10 = 9 pages citing an NCCN source page (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, gastric-adenocarcinoma, cholangiocarcinoma) — skipped, NCCN EULA bars LLM use, still awaiting Nick's call; 10th (pancreatic-fluid-collection-drainage, 4,224 words, 5 sources) too large for a full review + check on a $10 cap. Worked verify-only pages (reviewed, unstamped, no NCCN source) instead.

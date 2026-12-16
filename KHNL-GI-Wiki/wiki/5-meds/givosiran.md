@@ -3,9 +3,10 @@ title: "Givosiran"
 category: med
 tags: [porphyria, acute-hepatic-porphyria, sirna, alas1]
 created: 2026-07-20
-updated: 2026-11-15
+updated: 2026-12-16
 sources: [aga-2023-acute-hepatic-porphyria, givlaari-2025-givosiran-label]
 quality_reviewed: 2026-11-15
+verified: 2026-12-16
 ---
 
 ## Contents
@@ -29,7 +30,7 @@ quality_reviewed: 2026-11-15
 - **Aminolevulinate synthase 1 (ALAS1)-directed small interfering RNA (siRNA)**, covalently linked to a ligand containing three **N-acetylgalactosamine (GalNAc)** residues to deliver the siRNA to hepatocytes ([[givlaari-2025-givosiran-label]]).
 - Taken up selectively by hepatocytes via the asialoglycoprotein receptor; processed by Dicer into ~20-base-pair single strands that bind **ALAS1 messenger RNA** and target it for destruction → reduced ALAS1 translation, and lower circulating **aminolevulinic acid (ALA)** and **porphobilinogen (PBG)** — the neurotoxic intermediates associated with attacks ([[aga-2023-acute-hepatic-porphyria]], [[givlaari-2025-givosiran-label]]).
 - **Biochemical response:** median urinary ALA and PBG fall **83.7%** and **75.1%** 14 days after the first dose; maximal around **month 3** (**93.8%** ALA, **94.5%** PBG) and sustained with repeated monthly dosing ([[givlaari-2025-givosiran-label]]).
-- **Approvals:** Food and Drug Administration (FDA) — **adults** (initial US approval 2019); European Medicines Agency (EMA) — persons **≥12 years** (European Union) ([[aga-2023-acute-hepatic-porphyria]]).
+- **Approvals:** Food and Drug Administration (FDA) — **adults** (initial US approval 2019, [[givlaari-2025-givosiran-label]]); European Medicines Agency (EMA) — persons **≥12 years** (European Union) ([[aga-2023-acute-hepatic-porphyria]]).
 
 ## Indication and Patient Selection
 
@@ -84,7 +85,7 @@ flowchart TD
     B -- "No severe or clinically significant transaminase elevation (5.2)" --> C(["Continue 2.5 mg/kg once monthly; liver tests as clinically indicated thereafter (5.2)"])
     B -- "Severe or clinically significant transaminase elevation (5.2)" --> D["Interrupt or discontinue treatment (5.2)"]
     D -- "Dose interruption and subsequent improvement (2.1)" --> E(["Reduce to 1.25 mg/kg once monthly (2.1)"])
-    E -- "No recurrence of severe or clinically significant transaminase elevation (2.1)" --> F(["Increase back to 2.5 mg/kg once monthly (2.1)"])
+    E -- "No recurrence of severe or clinically significant transaminase elevation (2.1)" --> F(["Dose may be increased back to 2.5 mg/kg once monthly (2.1)"])
     class A start
     class B,D test
     class C,E,F act
@@ -142,17 +143,17 @@ flowchart TD
 *[[givlaari-2025-givosiran-label|GIVLAARI (Givosiran) Injection — FDA Prescribing Information]]*
 *ALT = alanine aminotransferase · ULN = upper limit of normal · eGFR = estimated glomerular filtration rate · CKD = chronic kidney disease*
 
-> [!pitfall] Upper abdominal pain may be pancreatitis, not an attack
-> Acute upper abdominal pain in a patient on givosiran is the presenting symptom of an AHP attack **and** of [[acute-pancreatitis|acute pancreatitis]]. Consider the latter when there is clinically significant elevation of pancreatic enzymes and/or imaging findings, rather than treating every episode as an attack ([[givlaari-2025-givosiran-label]]).
+> [!pitfall] Think pancreatitis on givosiran
+> Consider [[acute-pancreatitis|acute pancreatitis]] in a patient on givosiran with acute upper abdominal pain, clinically significant elevation of pancreatic enzymes and/or imaging findings ([[givlaari-2025-givosiran-label]]).
 
 ## Contraindications and Special Populations
 
 - **Contraindication:** known **severe hypersensitivity to givosiran** — reactions have included anaphylaxis ([[givlaari-2025-givosiran-label]]).
 - **Renal impairment:** no clinically meaningful difference in givosiran pharmacokinetics or pharmacodynamics (percent reduction in urinary ALA and PBG) across **mild, moderate or severe impairment (eGFR ≥15 to <89 mL/min/1.73 m², Modification of Diet in Renal Disease formula)**; the label gives no dose adjustment. Effect of **end-stage renal disease (eGFR <15 mL/min/1.73 m²)** is unknown ([[givlaari-2025-givosiran-label]]).
 - **Hepatic impairment:** likewise no clinically meaningful difference in **mild impairment** (bilirubin ≤1× ULN with aspartate aminotransferase (AST) >1× ULN, or bilirubin >1× to 1.5× ULN); effect of **moderate to severe impairment** is unknown ([[givlaari-2025-givosiran-label]]).
-- **Pregnancy:** AGA 2023 — because of limited safety data, do **not** use in women who are pregnant or planning a pregnancy. The label has **no human data**; adverse developmental outcomes occurred in pregnant rabbits at maternally toxic doses. The competing disease-side risk of untreated AHP in pregnancy is on [[acute-hepatic-porphyria]].
+- **Pregnancy:** AGA 2023 — because of limited safety data, do **not** use in women who are pregnant or planning a pregnancy ([[aga-2023-acute-hepatic-porphyria]]). The label has **no human data** (adverse developmental outcomes in pregnant rabbits at maternally toxic doses) and asks the prescriber to weigh benefits and risks — less restrictive than AGA, whose stance (higher-priority source) governs here ([[givlaari-2025-givosiran-label]]). The competing disease-side risk of untreated AHP in pregnancy is on [[acute-hepatic-porphyria]].
 - **Lactation:** no data on presence in human milk, effects on the breastfed child, or milk production ([[givlaari-2025-givosiran-label]]).
-- **Pediatric:** safety and effectiveness **not established** in the US label, which is narrower than the EMA's ≥12 years ([[givlaari-2025-givosiran-label]]).
+- **Pediatric:** safety and effectiveness **not established** in the US label ([[givlaari-2025-givosiran-label]]); EMA approval scope is under *Class / Mechanism*.
 - **Geriatric:** too few patients aged ≥65 y studied to know whether response differs ([[givlaari-2025-givosiran-label]]).
 
 ## Drug Interactions

@@ -93,7 +93,7 @@ Staging itself is TNM — see [[colorectal-cancer]]. What differs in young onset
 | **FAP, attenuated** | *APC*; autosomal dominant | **<100 polyps**; lower risk for, and later age of onset of, CRC |
 | **[[mutyh-associated-polyposis\|MYH-associated polyposis (MAP)]]** | *MUTYH*; autosomal **recessive** | Clinically resembles attenuated FAP — homozygous base-excision-repair loss may lead to *APC* mutations |
 | **NTHL1-associated polyposis (NAP)** | *NTHL1*; autosomal recessive | Polyp onset typically **in the 40s**, burden generally **under 50 polyps**, but cancer risk significantly increased with **most CRC arising under 60 years of age** |
-| **Polymerase proofreading–associated polyposis (PAPP)** | *POLE*, *POLD1*; autosomal dominant | Young adult–onset CRC and polyposis — **may arise even in the absence of polyposis** |
+| **[[polymerase-proofreading-associated-polyposis\|Polymerase proofreading–associated polyposis (PAPP)]]** | *POLE*, *POLD1*; autosomal dominant | Young adult–onset CRC and polyposis — **may arise even in the absence of polyposis** |
 | **Familial CRC syndrome X** | none identified | Meets Amsterdam or Bethesda criteria but **no germline MMR mutation**. ⚠ In one young adult–onset series meeting **Amsterdam II** criteria without Lynch syndrome, **60% had germline *[[brca-pathogenic-variants\|BRCA2]]* mutations** |
 
 ---

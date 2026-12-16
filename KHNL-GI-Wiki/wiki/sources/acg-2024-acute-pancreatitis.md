@@ -3,8 +3,9 @@ title: "American College of Gastroenterology Guidelines: Management of Acute Pan
 category: source
 tags: [pancreatitis, acute-pancreatitis, hpb, gallstone-pancreatitis, necrotizing-pancreatitis, fluid-resuscitation, ercp, post-ercp-pancreatitis, nutrition]
 created: 2026-05-07
-updated: 2026-09-26
+updated: 2026-12-16
 sources: [acg-2024-acute-pancreatitis]
+verified: 2026-12-16
 raw: "GI Guidelines/ACG/ACG 2024 Management of Acute Pancreatitis.pdf"
 ---
 
@@ -107,7 +108,7 @@ Defining criteria as given by the guideline (citing the 2012 revision of the cla
 | Domain | Findings |
 |---|---|
 | Patient characteristics | Age >55 · Obesity (body mass index [BMI] >30 kg/m²) · Altered mental status · Comorbid disease |
-| Systemic inflammatory response syndrome (SIRS) — defined by the presence of **>2** of the following | Pulse >90 beats per minute · Respirations >20 per minute or PaCO₂ <32 mm Hg · Temperature >38 °C or <36 °C · White blood cell (WBC) count >12,000 or <4,000 cells/mm³ or >10% immature neutrophils (bands) |
+| Systemic inflammatory response syndrome (SIRS) — defined by the presence of **>2** of the following | Pulse >90 beats per minute · Respirations >20 per minute or PaCO₂ <32 mm Hg · Temperature >38 °C or <36 °C (Table 4 prints the second sign as ">36 °C", an apparent misprint) · White blood cell (WBC) count >12,000 or <4,000 cells/mm³ or >10% immature neutrophils (bands) |
 | Laboratory findings | Blood urea nitrogen (BUN) >20 · Rising BUN · Hematocrit (HCT) >44 · Rising HCT · Elevated creatinine |
 | Radiology findings | Pleural effusions · Pulmonary infiltrates · Multiple or extensive extrapancreatic collections |
 
@@ -280,6 +281,7 @@ Ungraded statements — not amenable to the GRADE process or limited by the avai
 - **Goal-directed hydration.** Other experts and guidelines advocate the term; this guideline finds insufficient evidence that goal-directed therapy improves outcomes, and notes clinicians often miss the goal, failing to provide adequate hydration during the initial 24 hours.
 - **Timing of enteral feeding in predicted severe AP** remains controversial; more recent studies suggest early (within the first 24 hours) initiation is not beneficial.
 - **Cholecystectomy timing after AP complicated by pancreatic necrosis** is not given a numeric interval — only "a later course in the typically prolonged hospitalization" and/or after discharge.
+- **The guideline is internally inconsistent in two places.** Rec 2 reads "we suggest" in Table 2 (p. 421) but "we recommend" in its recommendation box (p. 423); both carry conditional, very low quality — the conditional grade governs. Antibiotics before necrosectomy in stable infected necrosis: "a 30-day course" (p. 430) vs "a 2- to 4-week course" (p. 432).
 - **Prediction of severity** — the guideline declines to endorse any scoring system and does not print the components or cut-points of Ranson, Imrie, APACHE-II, the Bedside Index for Severity Scoring System, or any CT severity index.
 
 ## See Also

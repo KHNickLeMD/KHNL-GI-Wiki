@@ -3,7 +3,7 @@ title: "Rifaximin"
 category: med
 tags: [rifaximin, antibiotic, sibo, ibs, hepatic-encephalopathy, nonabsorbable, gut-selective]
 created: 2026-05-19
-updated: 2026-11-15
+updated: 2026-12-16
 sources: [acg-2026-hepatic-encephalopathy, acg-2026-preventive-care-cirrhosis, baveno-viii-2026-portal-hypertension, baveno-vii-2022-portal-hypertension, aasld-2024-tips, aasld-easl-2014-hepatic-encephalopathy, aga-2022-ibs-d, acg-2020-ibs, aga-2020-sibo, acg-2020-sibo, acg-2026-diverticulitis, aga-2021-colonic-diverticulitis, acg-2016-acute-diarrhea]
 quality_reviewed: 2026-11-15
 ---
@@ -96,8 +96,7 @@ quality_reviewed: 2026-11-15
 
 ### Intestinal Methanogen Overgrowth
 
-- **The combination is what works, not either drug alone.** Retrospective chart review (n=74, IMO by lactulose breath test) treating 10 days: methane reduced to undetectable (<3 ppm) in **87% with both agents** vs **33% with neomycin alone** and **28% with rifaximin alone** ([[acg-2020-sibo]]).
-- Both neomycin studies defined methane positivity as **≥3 ppm**, not the **≥10 ppm** more recently recommended by the North American Consensus ([[acg-2020-sibo]]).
+- Given **with neomycin**, not alone (dose in the table above); regimen comparison, response rates and the methane-threshold caveat: [[intestinal-methanogen-overgrowth#Antibiotic Regimens]].
 
 ### Traveler's Diarrhea
 
