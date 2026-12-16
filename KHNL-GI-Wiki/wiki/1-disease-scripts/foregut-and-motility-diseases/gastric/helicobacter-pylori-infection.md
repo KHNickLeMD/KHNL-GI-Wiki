@@ -3,8 +3,10 @@ title: "Helicobacter pylori Infection"
 category: disease-script
 tags: [h-pylori, peptic-ulcer, gastric-cancer, malt-lymphoma, eradication, dyspepsia, gastric, foregut]
 created: 2026-05-07
-updated: 2026-12-07
+updated: 2026-12-16
 sources: [acg-2024-hp-treatment, aga-2024-pcab, aga-2021-refractory-h-pylori, taipei-ii-2025-h-pylori-screening]
+quality_reviewed: 2026-12-16
+verified: 2026-12-16
 ---
 
 ## Contents
@@ -54,26 +56,14 @@ sources: [acg-2024-hp-treatment, aga-2024-pcab, aga-2021-refractory-h-pylori, ta
 - **Treat everyone who tests positive** by a non-serological test, absent contraindications [[acg-2024-hp-treatment]]
 - **Serological testing is not recommended in low-prevalence populations** without a high pre-test probability (e.g. peptic ulcer) [[acg-2024-hp-treatment]]
 
-**Clinical presentation:**
-
-- Most patients are **asymptomatic**
-- Epigastric pain/discomfort, bloating, nausea, dyspepsia
-- Peptic ulcer disease (gastric or duodenal)
-- [[upper-gi-bleeding|gastrointestinal (GI) bleeding]] (hematemesis, melena) — when ulcer complicated
-- Extraintestinal: iron deficiency anemia, ITP (less established)
-
-**Pathogenesis (key virulence factors):**
-
-- **Urease** — neutralizes gastric acid; basis for urea breath test
-- **CagA** — injected via type IV secretion system; promotes inflammation and carcinogenesis; marker of virulent strains
-- **VacA** — induces epithelial vacuolation, disrupts tight junctions, promotes apoptosis
+- **Most infections are asymptomatic**; the clinical associations are the indications in the table above [[acg-2024-hp-treatment]]
 
 ### Severity Assessment
 
 | Complication | Features |
 |---|---|
-| Peptic ulcer disease | Gastric or duodenal; risk of bleeding, perforation, obstruction |
-| Gastric MALT lymphoma | Low-grade B-cell lymphoma; eradication alone → remission in ~75% |
+| Peptic ulcer disease | Gastric or duodenal |
+| Gastric MALT lymphoma | Early stage: complete remission in **75.2%** after successful eradication (meta-analysis); eradication is primary treatment for early-stage disease |
 | Gastric adenocarcinoma | Via the **Correa cascade**: chronic gastritis → atrophy → metaplasia → dysplasia → cancer |
 
 *H. pylori* eradication reduces but does not eliminate cancer risk once atrophy/metaplasia is established.
@@ -86,26 +76,16 @@ sources: [acg-2024-hp-treatment, aga-2024-pcab, aga-2021-refractory-h-pylori, ta
 
 ### For dyspepsia presentation
 
-- Functional dyspepsia (Rome IV criteria)
-- NSAID/aspirin-induced gastropathy
-- [[gerd|gastroesophageal reflux disease (GERD)]] / esophagitis
-- [[gastroparesis|Gastroparesis]]
-- Gastric malignancy — **age ≥60 is the threshold that takes a dyspeptic patient out of [[test-and-treat|test-and-treat]] and into [[upper-endoscopy|esophagogastroduodenoscopy (EGD)]]** ([[acg-2024-hp-treatment|ACG 2024]] caps test-and-treat at **<60 y**, and at **45–50 y** in populations at high gastric-cancer risk). Alarm features ([[dysphagia|dysphagia]], weight loss, anemia, bleeding, early satiety) have **low positive predictive value (PPV) under 60** and are not an automatic scope — the pooled operating characteristics are on [[dyspepsia]]
+- Functional dyspepsia (Rome IV)
+- Gastric malignancy — [[acg-2024-hp-treatment|ACG 2024]] caps [[test-and-treat|test-and-treat]] at **<60 y** (lower threshold of 50 y may be appropriate in populations at higher gastric-cancer risk). Dyspepsia **with alarm features, or risk factors for peptic ulcer (aspirin/NSAID use) or gastric cancer (family history, immigration from a high-incidence region)** → most, but not all, guidelines recommend **prompt [[upper-endoscopy|esophagogastroduodenoscopy (EGD)]]**
 
 ### For peptic ulcer disease
 
-- NSAID/aspirin use (most common cause after H. pylori)
-- Zollinger-Ellison syndrome (refractory, multiple, or ectopic ulcers; fasting gastrin >1000 pg/mL)
-- Stress ulcers (intensive care unit [ICU] setting)
-- [[crohns-disease|Crohn's disease]] (gastroduodenal involvement)
-- Idiopathic ulcers (H. pylori-negative, NSAID-negative)
+- [[peptic-ulcer-disease|Peptic ulcer disease]] from aspirin/NSAID use
 
 ### For gastritis
 
-- [[atrophic-gastritis|Autoimmune gastritis]] (type A; fundus-predominant; anti-parietal cell antibodies; B12 deficiency)
-- Eosinophilic gastritis
-- Lymphocytic gastritis
-- Cytomegalovirus (CMV) gastritis (immunocompromised)
+- [[atrophic-gastritis|Autoimmune gastritis]] — corpus-predominant, antrum-sparing; autoantibody destruction of parietal cells; iron deficiency
 
 ---
 
@@ -125,11 +105,11 @@ sources: [acg-2024-hp-treatment, aga-2024-pcab, aga-2021-refractory-h-pylori, ta
 
 ### Invasive Tests (Endoscopy-Based)
 
-Endoscopic sampling is what enables **antibiotic susceptibility testing**, which drives regimen choice (see [[#Therapeutics]]) [[acg-2024-hp-treatment]]:
+Gastric biopsies (or stool, for molecular tests) allow **antibiotic susceptibility testing**, which drives regimen choice (see [[#Therapeutics]]) [[acg-2024-hp-treatment]]:
 
 | Test | Notes |
 |---|---|
-| Rapid urease test (RUT) | Biopsy urease test; usable for test of cure when endoscopy is needed anyway — sensitivity reduced by recent PPI (possibly PCAB), bismuth, or antibiotics |
+| Rapid urease test (RUT) | Biopsy urease test; sensitivity reduced by recent PPI (possibly PCAB), bismuth, or antibiotics. Positive may be adequate to identify ongoing infection; **a negative result without corroboration by other post-treatment testing is not definitive proof of eradication** |
 | Histology | Hematoxylin & eosin staining of gastric biopsies; also shows gastritis pattern, atrophy, metaplasia. Usable for test of cure, with the same drug-hold caveat |
 | Culture | Phenotypic susceptibility testing on gastric biopsies; available in the US but **not widely used** — workflow complexity, low culture success rates, uncertain incremental value; no universally accepted gold standard |
 | Molecular (polymerase chain reaction [PCR] / next-generation sequencing [NGS]) | Best suited to **clarithromycin and levofloxacin**, where a few specific mutations explain almost all resistance; PCR on gastric biopsies **or stool**; stool NGS 92% concordant with biopsy NGS; increasingly available in the US |
@@ -179,7 +159,7 @@ flowchart TD
 - **Vonoprazan dual therapy is NOT b.i.d. amoxicillin** — vonoprazan 20 mg b.i.d. with amoxicillin 1,000 mg **three times daily**.
 
 > [!pitfall] Check the med list before rifabutin, clarithromycin or levofloxacin
-> **Rifabutin triple is CONTRAINDICATED with voriconazole, delavirdine and rilpivirine** — omeprazole and rifabutin act synergistically on the same CYP450 isozymes. **Clarithromycin** raises the risk of simvastatin/lovastatin rhabdomyolysis, colchicine toxicity and GI bleeding on [[anticoagulation-gi-bleeding|dabigatran, apixaban or rivaroxaban]], and must not be combined with other QT-prolonging drugs. **Levofloxacin** likewise prolongs QT and reduces excretion of clozapine, erlotinib, ibrutinib, ropinirole, tizanidine and theophylline ([[acg-2024-hp-treatment]] Supplementary Table 1).
+> **Rifabutin triple is CONTRAINDICATED with voriconazole, delavirdine and rilpivirine** — omeprazole and rifabutin act synergistically on the same CYP450 isozymes. **Clarithromycin** raises the risk of simvastatin/lovastatin rhabdomyolysis, colchicine toxicity and gastrointestinal (GI) bleeding on [[anticoagulation-gi-bleeding|dabigatran, apixaban or rivaroxaban]], and must not be combined with other QT-prolonging drugs. **Levofloxacin** likewise prolongs QT and reduces excretion of clozapine, erlotinib, ibrutinib, ropinirole, tizanidine and theophylline ([[acg-2024-hp-treatment]] Supplementary Table 1).
 
 - **Pregnancy narrows the choices:** tetracycline is **contraindicated**, and metronidazole, clarithromycin and levofloxacin are all **to be avoided**. Clarithromycin and levofloxacin are also to be avoided in **myasthenia gravis**, levofloxacin in **children**, and clarithromycin after **cholestatic jaundice** ([[acg-2024-hp-treatment]] Supplementary Table 1). Per-component detail for the bismuth quadruple components is on [[bismuth-quadruple-therapy]].
 
@@ -194,7 +174,7 @@ flowchart TD
 
 - Potassium-competitive acid blocker; faster onset, deeper, more sustained acid suppression than PPIs (pH >6 for longer duration)
 - 14-day US/European RCT vs lansoprazole triple: vonoprazan triple superior in clarithromycin-resistant strains (66% vs 32%) and overall (81% vs 69%, modified intention-to-treat); vonoprazan dual superior in resistant strains (70% vs 32%) and overall (77% vs 69%) [[acg-2024-hp-treatment]]
-- **American Gastroenterological Association (AGA) 2024 P-CAB clinical practice update (CPU)** ([[aga-2024-pcab]]) — best practice advice (BPA) 7: **use P-CABs in place of PPIs in eradication regimens for most patients**; pooled first-line eradication 92% vs 80% (P-CAB vs PPI), largest benefit in **clarithromycin-resistant** strains
+- **American Gastroenterological Association (AGA) 2024 P-CAB clinical practice update (CPU)** ([[aga-2024-pcab]]) — best practice advice (BPA) 7: **use P-CABs in place of PPIs in eradication regimens for most patients**; pooled first-line eradication 92% vs 80% (P-CAB vs PPI) in a review of 7 Asian RCTs (not superior at some doses studied), largest benefit in **clarithromycin-resistant** strains
 
 **Susceptibility testing — when, per ACG 2024 Key Concepts 3 and 6:**
 
@@ -303,7 +283,7 @@ Lists of treatments present appropriate options, **not** a treatment hierarchy. 
 
 - **Rifabutin dosing differs between first-line and salvage.** The optimal salvage strategy is unclear and 50 mg tablets are not commercially available; Talicia's 50 mg t.i.d. has **not** been evaluated as salvage. When prescribing the components separately, the Table 6 footnote suggests **rifabutin 150 mg b.i.d. or 300 mg q.d.**; the Rec 8 text instead suggests **50 mg t.i.d., or 150 mg b.i.d. if Talicia is unavailable** (150 mg once daily performed worse; higher doses carry dose-dependent myelosuppression risk).
 - **Levofloxacin carries a black-box warning** (tendonitis, tendon rupture) and is suggested **only** with confirmed levofloxacin sensitivity. In **true penicillin allergy**, substitute **metronidazole 500 mg b.i.d. for amoxicillin**.
-- **No recommendation either way (evidence gap):** PCAB-clarithromycin triple (Voquezna TriplePak) and **high-dose dual therapy** (high-dose PPI or vonoprazan + high-dose amoxicillin) as salvage — neither has been evaluated in treatment-experienced patients, and North American evidence is insufficient. If PCAB triple is used it must not be given after previous macrolide exposure or without a demonstrated clarithromycin-sensitive strain.
+- **No recommendation either way (evidence gap):** PCAB-clarithromycin triple (Voquezna TriplePak) and **high-dose dual therapy** (high-dose PPI or vonoprazan + high-dose amoxicillin) as salvage — the PCAB-based versions have not been evaluated in treatment-experienced patients, and North American evidence is insufficient. If PCAB triple is used it must not be given after previous macrolide exposure or without a demonstrated clarithromycin-sensitive strain.
 - *Do not repeat a previously failed regimen* — with the noted exception that optimized BQT may follow a non-optimized bismuth course.
 
 ### Post-Treatment Confirmation
@@ -315,14 +295,11 @@ Lists of treatments present appropriate options, **not** a treatment hierarchy. 
 - **Avoid bismuth and antibiotics for at least 4 weeks** before the test of cure
 - Standard-dose **H2RAs and antacids do not** affect accuracy — they need not be held
 - Serology: NOT for post-treatment confirmation — antibody levels remain detectable for months to years after successful eradication
-- When endoscopy is needed shortly after treatment anyway (large gastric ulcer, [[gastric-malt-lymphoma|gastric MALT lymphoma]]), **histology and/or biopsy urease test** can confirm status — but their sensitivity is likewise reduced by recent PPI (and possibly PCAB), bismuth, or antibiotic use
-- Document eradication in the medical record
+- When endoscopy is needed shortly after treatment anyway (large gastric ulcer, [[gastric-malt-lymphoma|gastric MALT lymphoma]]), **histology and/or biopsy urease test** can confirm status — but their sensitivity is likewise reduced by recent PPI (and possibly PCAB), bismuth, or antibiotic use, and a negative urease test alone is not definitive (see *Invasive Tests*)
 
 ### Monitoring / Follow-Up
 
-- **Gastric ulcer:** repeat [[upper-endoscopy|endoscopy]] 8–12 weeks post-eradication to confirm healing and exclude malignancy
-- **MALT lymphoma:** endoscopic surveillance after eradication (regression expected in ~75% with eradication alone for low-grade)
-- **Gastric cancer risk:** ongoing surveillance endoscopy if atrophy/[[gastric-intestinal-metaplasia|intestinal metaplasia]] present at index endoscopy
+- **Gastric premalignant conditions:** eradication alone is not enough for **high-risk GPMC** — endoscopic surveillance is indicated because these lesions can still progress. High risk = **corpus-extended or incomplete [[gastric-intestinal-metaplasia|intestinal metaplasia]], or dysplasia**, or specific clinical risk factors; mild-to-moderate atrophic gastritis may reverse after eradication. Intervals: [[gastric-premalignant-conditions]] [[acg-2024-hp-treatment]]
 
 ---
 
