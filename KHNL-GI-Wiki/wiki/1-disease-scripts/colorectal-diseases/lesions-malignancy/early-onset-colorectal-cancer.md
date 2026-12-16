@@ -3,11 +3,13 @@ title: "Early-Onset (Young Adult–Onset) Colorectal Cancer"
 category: disease-script
 tags: [crc, colorectal-cancer, early-onset-crc, young-onset-crc, germline-testing, lynch-syndrome, msi, mmr, fertility-preservation, survivorship]
 created: 2026-09-07
-updated: 2026-12-06
+updated: 2026-12-16
 sources: [aga-2020-young-adult-onset-crc, acs-2018-crc-screening]
+quality_reviewed: 2026-12-16
+verified: 2026-12-16
 ---
 
-*Defined by [[aga-2020-young-adult-onset-crc|American Gastroenterological Association (AGA) 2020]] as **colorectal cancer (CRC) diagnosed in individuals 18 – <50 years of age**. This page carries only what is **specific to young onset**: the symptom-triggered diagnostic rule, the germline-testing yield and timing, fertility preservation, and the surveillance de-escalation. Shared staging, oncologic therapy, and post-resection surveillance intervals live on [[colorectal-cancer]]; the average-risk **screening start age** is a separate question, settled on [[colorectal-cancer-screening]].*
+*Defined by [[aga-2020-young-adult-onset-crc|American Gastroenterological Association (AGA) 2020]] as **colorectal cancer (CRC) diagnosed in individuals 18 – <50 years of age**. Shared staging, oncologic therapy and post-resection surveillance: [[colorectal-cancer]]; average-risk screening start age: [[colorectal-cancer-screening]].*
 
 ## Contents
 - [[#Assessment]]
@@ -30,7 +32,6 @@ sources: [aga-2020-young-adult-onset-crc, acs-2018-crc-screening]
   - [[#Incidence]]
   - [[#Racial and Ethnic Differences]]
   - [[#Risk Factors]]
-- [[#Operator Caveats]]
 - [[#See Also]]
 - [[#Sources]]
 
@@ -58,7 +59,8 @@ The clinical practice update (CPU) states the principle plainly: *"The signs and
 - **Diagnosis is delayed an average of 6 months** vs older patients. Contributors named by the CPU: low patient awareness of alarm symptoms; **low clinical suspicion by health care providers**; inadequate or absent health care access.
 - CRC is *"often clinically silent in its earliest stages"* regardless of age of onset.
 
-> ⚠ **Do not read BPA 1 as a screening statement.** It governs the **symptomatic** young adult. Screening of *asymptomatic* adults under 50 was, at the time of this CPU, not recommended in the US outside known hereditary syndromes — and the 45-vs-50 start age is settled by newer guidelines on [[colorectal-cancer-screening]], not here.
+> [!pitfall] BPA 1 is not a screening statement
+> It governs the **symptomatic** young adult. Screening of *asymptomatic* adults under 50 was, at the time of this CPU, not recommended in the US outside known hereditary syndromes, except by the American Cancer Society (ACS), which recommended starting at 45; the 45-vs-50 start age lives on [[colorectal-cancer-screening]] ([[aga-2020-young-adult-onset-crc]]).
 
 ### Severity Assessment
 
@@ -68,11 +70,9 @@ Staging itself is TNM — see [[colorectal-cancer]]. What differs in young onset
 |---|---|---|
 | **Stage III or IV at presentation**, patients <50 y | **61%** | ~50% |
 | **Stage III or IV at presentation**, patients <30 y | **76%** | ~50% |
-| **Signet ring cell histology** | at least **3%–13%** ⚠ | **<1%** of all CRC |
+| **Signet ring cell histology** | at least **3%–13%**; most likely in patients **≤30 years of age** | **<1%** of all CRC |
 | Differentiation | More likely **poorly differentiated** | — |
 | Site | More likely **distal colon and rectum** | — |
-
-- Signet ring cell histology is most likely to be present in the **youngest** patients (the CPU's age qualifier is **30 years of age**, with the comparison operator lost in text extraction — see [[#Operator Caveats]]).
 
 ### Classification / Typing
 
@@ -82,7 +82,7 @@ Staging itself is TNM — see [[colorectal-cancer]]. What differs in young onset
 |---|---|---|
 | **Germline pathogenic mutation** (hereditary) | **~20%** — *"roughly 1 in 5"* | Syndrome-specific surgery; syndrome-specific CRC **and** extracolonic surveillance |
 | — of which **[[lynch-syndrome\|Lynch syndrome]]** | **about half** of the germline-positive group | Most common hereditary cause |
-| **Sporadic** | **~80%** | Standard oncologic surgery; **surveillance identical to older-onset CRC** |
+| **Sporadic** | the remainder | Standard oncologic surgery; **surveillance identical to older-onset CRC** |
 
 **Hereditary syndromes that cause young adult–onset CRC** (as characterized in this CPU; gene-specific lifetime cancer risks, surveillance ages/intervals and prophylactic-surgery options are tabulated once, on [[aga-2020-young-adult-onset-crc|the source page's Table 1]] — not repeated here):
 
@@ -104,8 +104,7 @@ Staging itself is TNM — see [[colorectal-cancer]]. What differs in young onset
 
 - [[colorectal-cancer|Older adult–onset CRC]] — same tumour, different pre-test probability, different surveillance obligations (BPA 6)
 - [[lynch-syndrome]] and the polyposis syndromes above — must be actively excluded, not assumed absent
-- [[inflammatory-bowel-disease|inflammatory bowel disease (IBD)]] — both a **risk factor** for young adult–onset CRC and a cause of overlapping symptoms (rectal bleeding, change in bowel habit)
-- [[hemorrhoids]] — the benign attribution that drives the 6-month diagnostic delay when rectal bleeding in a young adult is not investigated
+- [[inflammatory-bowel-disease|inflammatory bowel disease (IBD)]] — a **risk factor** for young adult–onset CRC
 
 ---
 
@@ -115,7 +114,6 @@ Staging itself is TNM — see [[colorectal-cancer]]. What differs in young onset
 
 - **Tumor testing for MSI, or immunohistochemistry (IHC) for MLH1, MSH2, MSH6 and PMS2, should be done on all young adult–onset CRC** as a screen for [[lynch-syndrome|Lynch syndrome]].
 - The CPU extends the same requirement to **all CRC regardless of age of onset**; that statement and its two rationales (prognostic in stage I–II, predictive of immunotherapy response in stage IV) are held once, on [[colorectal-cancer]] → *Universal Lynch Syndrome Testing*.
-- **Nothing about being under 50 relaxes this** — the 20% germline yield below is the reason it matters most here.
 
 ### Family History (BPA 2)
 
@@ -127,9 +125,9 @@ Staging itself is TNM — see [[colorectal-cancer]]. What differs in young onset
 - **Who: all of them.** BPA 2 asks clinicians to discuss genetic evaluation with germline genetic testing **regardless of family history** — justified by the 20% germline yield.
 - **Which route — two acceptable options, and the CPU does not pick one:**
 
-| Route | Basis for selection | Best suited to |
+| Route | Basis for selection | CPU says it is better for |
 |---|---|---|
-| **Targeted** genes by phenotype | National Comprehensive Cancer Network (NCCN)-outlined features: family history of hereditary CRC, other cancer syndromes, the patient's **polyp burden and histology** | Patients who clearly fit one syndrome |
+| **Targeted** genes by phenotype | National Comprehensive Cancer Network (NCCN)-outlined features: family history of hereditary CRC, other cancer syndromes, the patient's **polyp burden and histology** | — |
 | **Multiplex gene panel** (direct germline testing) | No phenotypic gating | Patients who **do not fit clinical criteria for one** hereditary syndrome, whose criteria **fit more than one** syndrome, or who have **no or a limited family history** of cancer |
 
   - ⚠ **The trade-off is explicit:** testing more genes increases the chance of finding **variants of unknown significance**, or a pathogenic variant with **no clear management guideline** — which *"may lead to confusion for the patient and the provider."* Hence *"early integration of genetic counselors and genetic specialists."*
@@ -140,15 +138,16 @@ Staging itself is TNM — see [[colorectal-cancer]]. What differs in young onset
 
 - Compared with older adult–onset distal colon and rectal cancers (350-tumor series), young adult–onset tumors showed **high frequencies of somatic mutations in histone modifier genes**, **higher tumor mutation burden**, and a **greater proportion of MSI**.
 - **Deficient MMR** arises either from germline mutation in *MLH1*, *MSH2*, *MSH6* or *PMS2* (= Lynch syndrome) or from **promoter hypermethylation — most commonly *MLH1* — seen in up to 20% of sporadic colon cancers**.
-- **MACS** (microsatellite and chromosome stable) — deficient-MMR tumours are typically chromosomally stable; of microsatellite-stable CRCs, roughly half are chromosomally unstable and half are MACS. MACS tumours often arise in the **distal colon and rectum** and are **less immunogenic** (fewer tumour-infiltrating lymphocytes). Young adults with MACS CRC **may be more likely to have a family history of CRC** without an identified genetic cause.
+- **Microsatellite and chromosome stable (MACS)** — about half of microsatellite-stable CRCs; often **distal colon and rectum**, **less immunogenic**. Young adults with MACS CRC **may be more likely to have a family history of CRC** without an identified genetic cause.
 - **Less frequent** in young adult–onset CRC: **BRAF V600E** and **APC** mutations. **More frequent**: somatic *MYCBP2*, *BRCA2*, *PHLPP1*, *TOPORS*, *ATR*; and **LINE-1 hypomethylation**.
-- **Consensus molecular subtyping (CMS)** — patients **40 years of age** and under ⚠ are more likely to have **CMS1 (MSI/immune)** or **CMS2 (canonical APC/β-catenin)** than CMS3 (metabolic) or CMS4 (mesenchymal). CMS is prognostic for overall and progression-free survival and **predictive of chemotherapy response and survival benefit in stage III**.
+- **Consensus molecular subtyping (CMS)** — patients **≤40 years of age** are more likely to have **CMS1 (MSI/immune)** or **CMS2 (canonical APC/β-catenin)** than CMS3 (metabolic) or CMS4 (mesenchymal). CMS is prognostic for overall and progression-free survival and **predictive of chemotherapy response and survival benefit in stage III**.
 
 ---
 
 ## Therapeutics
 
-> **There are no consensus guidelines** for the surgical and chemotherapeutic management of young adult–onset CRC arising **outside** a known hereditary condition. The CPU says so directly — recommendations *"vary, and there are no consensus guidelines currently available."* Treat any young-onset-specific protocol claim as unsupported.
+> [!pearl] No consensus protocol for sporadic young-onset CRC
+> Surgical and chemotherapy recommendations outside a known hereditary condition *"vary, and there are no consensus guidelines currently available"* ([[aga-2020-young-adult-onset-crc]]).
 
 ```mermaid
 flowchart TD
@@ -185,7 +184,7 @@ flowchart TD
 | **Adjuvant chemo for MSI stage II?** | **Recommended against.** Multiple studies show a more favourable prognosis for MSI tumours among stage II and III cases; *"this recommendation still applies to young-onset CRC patients"* |
 | **Oxaliplatin duration** | Classical **6 months** limited to **larger primaries (T4)** and **abundant nodal involvement (N2)**; **3 months** for the rest of stage III, because of **high rates of neuropathy** |
 | **More intensive chemotherapy generally?** | **Not recommended** — risk of overtreatment. Side effects weigh more heavily in a young population with *"potential longer impacts upon their quality of life"* |
-| **Role of genetic results** | **BPA 5** — use **germline *and* somatic** genetic testing results to inform chemotherapeutic strategy; choice of chemotherapy is influenced by somatic mutations characteristic of some hereditary syndromes |
+| **Role of genetic results** | **BPA 5** — consider using **germline *and* somatic** genetic testing results to inform chemotherapeutic strategy; choice of chemotherapy is influenced by somatic mutations characteristic of some hereditary syndromes |
 
 - ⚠ **Countervailing data, reported in the same CPU:** another study found young adult–onset patients were more likely to have **>12 lymph nodes examined**, to **receive systemic therapy (chemotherapy or immunotherapy) within 6 months of diagnosis**, and to have a **reduced risk of CRC-specific death** compared with older-onset CRC. The CPU presents both findings without reconciling them.
 
@@ -229,12 +228,12 @@ flowchart TD
 ### Incidence
 
 - **US incidence rose 51%** in people **18 to <50 years of age** over the past 30 years; over the same period incidence in **older-onset CRC fell 20%** and its **mortality fell 34%**.
-- Young adult–onset CRC incidence **9.2–12.2 per 100,000**, vs **40 per 100,000** for people **50 years of age** and over ⚠.
+- Young adult–onset CRC incidence **9.2–12.2 per 100,000**, vs **40 per 100,000** for people **≥50 years of age**.
 - **11% of colon cancers and 18% of rectal cancers** occur in young adults; projected to **1 in 10 colon and 1 in 5 rectal cancers by 2030**.
 - **75% of young adult–onset CRC currently arises in people 40 to <50 years of age** — even though projections put the steepest *future* increases in ages **18–34**.
 - Significantly more likely to arise in the **rectum and distal colon** than the proximal colon; **rectal and distal colon tumours account for the overall rise**.
 - The **inflection point** — young rising, old falling — occurred in the **1990s**, coincident with adoption of average-risk CRC screening.
-- **It is a birth-cohort effect, so it travels with the cohort as it ages** — adults born **around 1990 have twice the risk of colon cancer and four times the risk of rectal cancer** of adults born around 1950 (the lowest-risk cohort). This is why the rise is not treated as a transient epidemiological blip, and it is the reasoning that moved the screening start age to 45 ([[acs-2018-crc-screening]]; start age: [[colorectal-cancer-screening]]).
+- **Birth-cohort effect** — adults born **around 1990 have twice the risk of colon cancer and four times the risk of rectal cancer** of adults born around 1950 (the lowest-risk cohort) ([[acs-2018-crc-screening]]; start age: [[colorectal-cancer-screening]]).
 - **Global.** Across 36 countries (2008–2012) incidence rose in **19** (range **3.5/100,000 in India to 12.9/100,000 in Korea**) and fell in only **3** — Italy, Austria, Lithuania — **2 of which endorse CRC screening beginning in the fourth decade** (**44 years of age in Italy**, **40 years of age in Austria**).
 
 ### Racial and Ethnic Differences
@@ -244,8 +243,8 @@ flowchart TD
 | Group | Finding |
 |---|---|
 | **Non-Hispanic White (NHW)** | **Largest relative increase** in incidence 2000–2014 (**47%**), largely attributable to rectal cancer (**2.7 → 4.5 per 100,000**, 2000–2010) |
-| **African American (AA), not classified by Hispanic ethnicity** | **Highest overall incidence (12.7 per 100,000** vs **11.0** for NHW) and highest incidence of **both distal and proximal** colon cancer; rectal cancer rose only **3.4 → 4 per 100,000**. In the **40 to <50 y** band: **29 vs 23 per 100,000** (AA vs NHW) |
-| **AA survival** | Lower overall survival, higher cancer-specific death — **hazard ratio (HR) 1.35 colon**, **1.51 rectal/rectosigmoid**. Proximal colon survival improved for NHW (**50%** in 1992–1996 → **70%** in 2010–2014) but **stayed at 55% and did not improve** for AA individuals. Stage IV overall survival poorer in AA individuals. Young-onset **rectal** cancer survival was *similar* between AA and NHW, due to significant survival gains in both Hispanic and non-Hispanic AA individuals |
+| **African American (AA), not classified by Hispanic ethnicity** | **Highest overall incidence (12.7 per 100,000** vs **11.0** for NHW) and highest incidence of **both distal and proximal** colon cancer; rectal cancer rose only **3.4 → 4 per 100,000**. In the **40 to <50 y** band: **29 vs 23 per 100,000** (non-Hispanic AA vs NHW) |
+| **Non-Hispanic AA survival** | Lower overall survival, higher cancer-specific death — **hazard ratio (HR) 1.35 colon**, **1.51 rectal/rectosigmoid**. Proximal colon survival improved for NHW (**50%** in 1992–1996 → **70%** in 2010–2014) but **stayed at 55% and did not improve** for AA individuals. Stage IV overall survival poorer in AA individuals. Young-onset **rectal** cancer survival was *similar* between AA and NHW, due to significant survival gains in both Hispanic and non-Hispanic AA individuals |
 | **Hispanic** | Incidence rising **15% annually** in the **20–29 y** band; present on average **10 years earlier** than NHW individuals; overall survival **not significantly different** from NHW |
 
 ### Risk Factors
@@ -274,27 +273,9 @@ flowchart TD
 
 ---
 
-## Operator Caveats
-
-Three comparison operators in the source are marked ⚠ above because the exact operator could not be confirmed from the article text; the intended operator is inferred from context. Verify against the published article before relying on the exact operator:
-
-| Location on this page | As read | Almost certainly |
-|---|---|---|
-| Signet ring cell histology, age qualifier | `CRC patients 30 years of age` | `≤30 years of age` |
-| CMS1/CMS2 subtype association, age qualifier | `CRC patients 40 years of age` | `≤40 years of age` |
-| Comparator incidence denominator | `40 per 100,000 for people 50 years of age` | `≥50 years of age` |
-
-The inference is grammatical: each affected phrase is incomplete without an operator (*"most likely to be present in CRC patients __ 30 years of age"*), while `<` appears intact elsewhere (`<50`, `<30`, `<1%`, `<100 polyps`).
-
-The signet-ring proportion is rendered here as **3%–13%**; two cells of the source's Table 1 carry the same uncertainty — see [[aga-2020-young-adult-onset-crc|the source page]].
-
-The **definition itself** is not in doubt: *"CRC diagnosed in individuals 18 - <50 years of age."*
-
----
-
 ## See Also
 
-[[colorectal-cancer]], [[colorectal-cancer-screening]], [[lynch-syndrome]], [[familial-adenomatous-polyposis]], [[mutyh-associated-polyposis]], [[peutz-jeghers-syndrome]], [[juvenile-polyposis-syndrome]], [[serrated-polyposis-syndrome]], [[colorectal-polyposis]], [[brca-pathogenic-variants]], [[colonoscopy]], [[colonoscopy-surveillance]], [[acute-lower-gi-bleeding]], [[iron-deficiency-anemia]], [[inflammatory-bowel-disease]], [[hemorrhoids]]
+[[colorectal-cancer]], [[colorectal-cancer-screening]], [[lynch-syndrome]], [[familial-adenomatous-polyposis]], [[mutyh-associated-polyposis]], [[peutz-jeghers-syndrome]], [[juvenile-polyposis-syndrome]], [[serrated-polyposis-syndrome]], [[colorectal-polyposis]], [[brca-pathogenic-variants]], [[colonoscopy]], [[colonoscopy-surveillance]], [[acute-lower-gi-bleeding]], [[iron-deficiency-anemia]], [[inflammatory-bowel-disease]]
 
 ---
 

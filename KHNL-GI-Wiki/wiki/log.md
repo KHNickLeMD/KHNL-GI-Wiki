@@ -6,6 +6,16 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-16] lint | Quality review — release sweep ($10 cap, manual)
+
+**Queue:** top 10 of `review-queue.py --pages 10` all cite NCCN source pages (EULA bars LLM use) → skipped; worked the first non-NCCN rows with already-verified sources.
+
+**Pages reviewed:**
+
+- [[early-onset-colorectal-cancer]] — review + verify (both sources already verified). Three ⚠ operators read off rendered AGA pp. 2416–2417 (signet ring ≤30 y, CMS ≤40 y, comparator ≥50 y) → maintainer-note *Operator Caveats* section deleted; two "~80% sporadic"/commentary lines not in source cut; intro, MACS and birth-cohort bullets condensed; two plain blockquotes → pitfall/pearl callouts. Verifier (~115 claims, 0 management): 6 minor fixed — ACS-45 exception restored to BPA 1 pitfall, IBD symptom-overlap and hemorrhoid-delay DDx lines (not in source) cut, targeted-testing "best suited" cell (inferred) blanked, BPA 5 "use" → "consider using", AA survival HRs + 40–<50 y incidence relabelled **non-Hispanic** AA. Mermaid Figure 1 redraw confirmed node-by-node (AGA figure not CC → stays redrawn). Copy grep: [[aga-2020-young-adult-onset-crc]] carried both population slips → fixed, re-stamped `verified:`; card file had no copies.
+
+---
+
 ## [2026-12-16] lint | Lint pass ($10 cap, manual)
 
 **Ingest:** nothing qualified. 0 source pages at `ingest: partial`; `git status` clean (no untracked `raw/` files from the inbox sync, nothing to commit). Raw audit against source-page `raw:` lines: 11 unreferenced non-lecture files = the known set (USMSTF/ASGE twins ×7, NCCN ×3 — EULA skip, IANS 2024 — no text layer); 60 lectures gated. Backlog mode stays off.

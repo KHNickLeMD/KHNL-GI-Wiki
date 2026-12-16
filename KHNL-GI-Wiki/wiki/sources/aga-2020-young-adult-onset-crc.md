@@ -3,10 +3,10 @@ title: "AGA 2020 Clinical Practice Update: Young Adult–Onset Colorectal Cancer
 category: source
 tags: [colorectal-cancer, young-onset-crc, early-onset-crc, lynch-syndrome, fap, germline-testing, fertility-preservation, msi, mmr, aga]
 created: 2026-09-07
-updated: 2026-12-06
+updated: 2026-12-16
 sources: []
 raw: "GI Guidelines/AGA/AGA 2020 CPU Young Adult-Onset CRC.pdf"
-verified: 2026-12-06
+verified: 2026-12-16
 ---
 
 ## Bibliographic Info
@@ -87,8 +87,8 @@ The CPU carries one decision figure — **Figure 1, *"Management of young adult�
 | Group | Finding |
 |---|---|
 | Non-Hispanic White (NHW) | **Largest relative increase** in incidence 2000–2014 (**47%**), driven by rectal cancer (2.7 → 4.5 per 100,000, 2000–2010) |
-| African American (not classified by Hispanic ethnicity) | **Highest overall incidence** (**12.7 per 100,000** vs 11.0 for NHW); highest incidence of both distal and proximal colon cancer; in the 40 to <50 age band, **29 vs 23 per 100,000** |
-| African American vs NHW survival | **Lower overall survival, higher cancer-specific death** — hazard ratio (HR) **1.35** colon, **1.51** rectal/rectosigmoid. Proximal colon survival improved for NHW (50% in 1992–1996 → 70% in 2010–2014) but **stayed at 55% and did not improve** for African American (AA) individuals. Stage IV overall survival poorer in AA individuals |
+| African American (not classified by Hispanic ethnicity) | **Highest overall incidence** (**12.7 per 100,000** vs 11.0 for NHW); highest incidence of both distal and proximal colon cancer; in the 40 to <50 age band, **29 vs 23 per 100,000** (non-Hispanic AA vs NHW) |
+| Non-Hispanic African American vs NHW survival | **Lower overall survival, higher cancer-specific death** — hazard ratio (HR) **1.35** colon, **1.51** rectal/rectosigmoid. Proximal colon survival improved for NHW (50% in 1992–1996 → 70% in 2010–2014) but **stayed at 55% and did not improve** for African American (AA) individuals. Stage IV overall survival poorer in AA individuals |
 | Hispanic | Incidence rising **15% annually** in the 20–29 age band; present on average **10 years earlier** than NHW individuals; overall survival not significantly different from NHW |
 
 ### Presentation — why the diagnosis is late
