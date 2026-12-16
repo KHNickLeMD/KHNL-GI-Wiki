@@ -3,12 +3,13 @@ title: "GLP-2 Agonists (Teduglutide)"
 category: med
 tags: [glp-2, teduglutide, short-bowel-syndrome, intestinal-failure, parenteral-nutrition, high-ostomy-output]
 created: 2026-07-22
-updated: 2026-11-21
+updated: 2026-12-16
+verified: 2026-12-16
 sources: [aga-2024-diet-nutrition-ibd, aga-2023-ostomies, aga-2022-short-bowel-syndrome, gattex-2025-teduglutide-label, jeppesen-2012-steps-teduglutide]
 quality_reviewed: 2026-11-12
 ---
 
-Glucagon-like peptide-2 (GLP-2) agonists are **intestinotrophic** peptides used to enhance **intestinal adaptation** and facilitate weaning from long-term **[[nutrition-in-hospitalized-patients|parenteral nutrition (PN)]]** in **[[short-bowel-syndrome|short bowel syndrome]] (SBS) / intestinal failure**, including [[inflammatory-bowel-disease|inflammatory bowel disease (IBD)]]-associated (typically post-resection [[crohns-disease|Crohn's]]) intestinal failure. Distinct from **[[glp-1-receptor-agonists|glucagon-like peptide-1 (GLP-1) agonists]]** (e.g. [[semaglutide]]), which are used for weight/glycemic management — GLP-2 is trophic to the gut, not an incretin weight-loss agent.
+Glucagon-like peptide-2 (GLP-2) agonists are **intestinotrophic** peptides used to enhance **intestinal adaptation** and facilitate weaning from long-term **[[nutrition-in-hospitalized-patients|parenteral nutrition (PN)]]** in **[[short-bowel-syndrome|short bowel syndrome]] (SBS) / intestinal failure**, including [[inflammatory-bowel-disease|inflammatory bowel disease (IBD)]]-associated intestinal failure after extensive resection. Distinct from **[[glp-1-receptor-agonists|glucagon-like peptide-1 (GLP-1) agonists]]** (e.g. [[semaglutide]]), which are used for weight/glycemic management — GLP-2 is trophic to the gut, not an incretin weight-loss agent.
 
 ## Contents
 - [[#Mechanism]]
@@ -78,7 +79,7 @@ Teduglutide is intestinotrophic, so the label builds an endoscopic and laborator
 ### Adverse Reactions
 
 > [!pitfall] Obstruction and fluid overload are the two that change management
-> **Intestinal or stomal obstruction** → temporarily hold teduglutide while the patient is clinically managed; it may be restarted when the obstruction resolves, if clinically indicated. **Fluid overload / congestive heart failure** follows from the enhanced absorption the drug is given for → **adjust parenteral support** and reassess the drug rather than reflexively stopping, especially with underlying cardiovascular disease. ([[gattex-2025-teduglutide-label]])
+> **Intestinal or stomal obstruction** → temporarily hold teduglutide while the patient is clinically managed; it may be restarted when the obstruction resolves, if clinically indicated. **Fluid overload / congestive heart failure** follows from the enhanced absorption the drug is given for → **adjust parenteral support** and reassess the drug, especially with underlying cardiovascular disease; significant cardiac deterioration → reassess the need to continue it. ([[gattex-2025-teduglutide-label]])
 
 Adults, reactions ≥10% on teduglutide in the two 24-wk placebo-controlled trials:
 
@@ -98,7 +99,7 @@ Adults, reactions ≥10% on teduglutide in the two 24-wk placebo-controlled tria
 - **Congestive heart failure:** 2 cases (3%) on teduglutide, 1 serious.
 - **Biliary and pancreatic disease:** cholecystitis, cholelithiasis, cholangitis, pancreatitis — the reason for the 6-monthly labs.
 - **Enhanced absorption of concomitant oral drugs** — monitor any oral drug requiring titration or with a narrow therapeutic index and consider reducing *its* dose. One patient on prazepam deteriorated to coma during the first week of teduglutide (prazepam level >300 mcg/L), resolving 5 days after both drugs were stopped.
-- **Anti-teduglutide antibodies** reach **48% by month 30** in adults (**54% at month 12** in children), with no association with loss of efficacy, adverse events or altered pharmacokinetics — a rising titre is not itself a reason to stop.
+- **Anti-teduglutide antibodies** reach **48% by month 30** in adults (**54% at month 12** in children), with no association with loss of efficacy, adverse events or altered pharmacokinetics (adults).
 - **Breastfeeding is not recommended.** Pregnancy: available data identify no drug-associated risk, set against the real malnutrition risk of untreated SBS.
 
 ## Prescribing and Consent

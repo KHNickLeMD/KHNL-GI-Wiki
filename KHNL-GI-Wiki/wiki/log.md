@@ -6,6 +6,19 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-16] lint | Quality review — release sweep 2 ($10 cap, manual)
+
+**Skipped (NCCN EULA, awaiting Nick):** gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, gastroenteropancreatic-neuroendocrine-tumors, colorectal-cancer, hereditary-diffuse-gastric-cancer, li-rads, gastric-adenocarcinoma, cholangiocarcinoma — each cites an NCCN source page that cannot be verified.
+
+**Order:** verify-only pages whose source pages are all verified first (budget sizing: a review+verify page with unverified source pages does not fit $10).
+
+**Pages:**
+
+- [[glp-2-agonists]] — verify-only. fidelity-check: 0 ABSENT/OTHER/NOMATCH, 2 FAR (76 kg vial threshold, 0% placebo obstruction — both confirmed by verifier), 16 SIGN read off rendered pages by verifier. Verifier (~110 claims, all 5 raw PDFs read as rendered pages): 0 management, 3 minor fixed — fluid-overload callout no longer says "rather than reflexively stopping" (label: adjust PS + reassess; significant cardiac deterioration → reassess continuing); antibody line drops unsourced "rising titre is not a reason to stop"; IBD intestinal failure no longer "typically post-resection Crohn's" (AGA 2024: after extensive resection). No other wiki/card copies. `verified:` set.
+- [[baclofen]] — verify-only. fidelity-check: 1 NOMATCH + 4 FAR on the three-guideline AUD dose line (doses confirmed by verifier). Verifier (~55 claims): 2 management + 2 minor fixed — pitfall title "Avoid baclofen if HE is significant" → "Use with caution in HE" (AASLD 2020: HE excluded from RCT; AGA 2026 Table 4: use with caution); AUD dose line dropped the unsourced "titrate by the AGA 2026 schedule" instruction (AGA 2026 gives effective 10–20 mg TID, no maximum; ACG 2024 max 15 mg TID; no source reconciles); AGA 2022 "may be effective" hedge restored; AGA 2018 cough dose labelled as a single 8-week study regimen (no controlled studies). AGA 2026 BPA 8 row scoped to MetALD (Table 4 covers MetALD + ALD). Card copies fixed in place in `cards/5-meds/baclofen.md` (page_updated unbumped): ba0005 (front said "avoid in significant HE" → group excluded from the RCT), ba0001 Back Extra (titrate-by-newest instruction removed), ba0006 Back Extra (hedge). `verified:` set.
+
+---
+
 ## [2026-12-16] lint | Lint pass — 06:00 ($10 cap)
 
 **Ingest:** nothing qualified. 0 source pages at `ingest: partial`; `git status` clean (no untracked `raw/` files from the inbox sync, nothing to commit). Unreferenced non-lecture raw files are the known set (USMSTF/ASGE twins, NCCN ×3 — EULA skip, IANS 2024 — no text layer); lectures gated. Not in backlog mode.
