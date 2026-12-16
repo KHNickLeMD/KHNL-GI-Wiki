@@ -3,9 +3,10 @@ title: "Hereditary Pancreatitis"
 category: disease-script
 tags: [pancreas, genetics, pancreatitis, prss1, spink1, cftr, ctrc, hereditary-cancer, pancreatic-cancer, tigar-o]
 created: 2026-06-04
-updated: 2026-11-15
+updated: 2026-12-16
 sources: [asge-2022-pancreatic-cancer-screening, acg-2020-chronic-pancreatitis, acg-2015-hereditary-gi-cancer, acg-2024-acute-pancreatitis]
 quality_reviewed: 2026-11-15
+verified: 2026-12-16
 ---
 
 Inherited cause of recurrent [[acute-pancreatitis|acute]] and [[chronic-pancreatitis|chronic pancreatitis]]. Classic form is **autosomal-dominant PRSS1** (cationic trypsinogen) disease; sits in the **G (Genetic)** arm of the TIGAR-O (toxic-metabolic, idiopathic, genetic, autoimmune, recurrent and severe acute pancreatitis, obstructive) v2.0 checklist ([[chronic-pancreatitis|see chronic pancreatitis]]). Carries the **highest relative risk of [[pancreatic-cancer|pancreatic ductal adenocarcinoma]] of any hereditary pancreatic-cancer condition except [[peutz-jeghers-syndrome|Peutz-Jeghers]]** ([[acg-2015-hereditary-gi-cancer]]).
@@ -85,10 +86,10 @@ Pathogenic genes implicated in CP, grouped as the guideline groups them ([[acg-2
 *Workup: see [[recurrent-acute-pancreatitis]].*
 
 - [[chronic-pancreatitis|Chronic pancreatitis]] of other TIGAR-O etiology — toxic-metabolic (alcohol, smoking, hypercalcemia, hypertriglyceridemia), autoimmune ([[autoimmune-pancreatitis|autoimmune pancreatitis (AIP)]] type 1/2), obstructive ([[pancreas-divisum|pancreas divisum]], ampullary stenosis).
-- **Idiopathic early-onset CP (<35 yr)** — the principal alternative in a young patient; distinguished only by genetic testing.
+- **Idiopathic early-onset CP (<35 yr)** — TIGAR-O idiopathic arm ([[acg-2020-chronic-pancreatitis]], Table 5).
 - Recurrent acute pancreatitis from biliary, post-[[ercp|endoscopic retrograde cholangiopancreatography (ERCP)]], or traumatic causes.
-- [[pancreatic-cancer|Pancreatic adenocarcinoma]] — must be considered with any new stricture/mass, new diabetes, or weight loss.
-- [[pancreatic-cysts|Intraductal papillary mucinous neoplasm (IPMN)]] — ductal dilation can mimic CP.
+- [[pancreatic-cancer|Pancreatic adenocarcinoma]] — new-onset diabetes mellitus **with** weight loss is a potential indicator ([[acg-2020-chronic-pancreatitis]]).
+- [[pancreatic-cysts|Intraductal papillary mucinous neoplasm (IPMN)]] — listed in the CP differential ([[acg-2020-chronic-pancreatitis]]).
 
 ## Diagnostics
 
@@ -109,9 +110,9 @@ Pathogenic genes implicated in CP, grouped as the guideline groups them ([[acg-2
 > [!pitfall] No "10 years earlier" shortcut in hereditary pancreatitis
 > Autosomal-dominant hereditary pancreatitis is the only condition in the ASGE 2022 start-age list given a flat age — **40** — with no "or 10 years earlier than the youngest relative with pancreatic cancer" modifier that the other eight conditions carry ([[asge-2022-pancreatic-cancer-screening]], Rec 6i).
 
-- **Who qualifies without an affected relative:** HP, PJS and FAMMM carriers are offered surveillance as known mutation carriers. For BRCA1, BRCA2, PALB2, ATM and Lynch — lower RR — ACG 2015 limits surveillance to carriers with a **first- or second-degree relative affected with pancreatic cancer** (Rec 22, conditional / very low quality).
+- **Who qualifies without an affected relative:** HP, PJS and FAMMM carriers are offered surveillance as known mutation carriers. ACG 2015 limited BRCA1, BRCA2, PALB2, ATM and Lynch carriers to those with a **first- or second-degree relative affected with pancreatic cancer** (Rec 22, conditional / very low quality — [[acg-2015-hereditary-gi-cancer]]); **ASGE 2022 drops that requirement for BRCA1, BRCA2 and PALB2** (Recs 3a/3b; Rec 6a–c) and keeps it only for ATM and Lynch (Rec 6g–h) — ASGE 2022 governs ([[asge-2022-pancreatic-cancer-screening]]).
 - **Positive surveillance finding:** a pancreatic cystic lesion found on surveillance of a hereditary pancreatic-cancer-prone family member requires evaluation by centers experienced with these high-risk individuals; when surgery is required is best individualized after multidisciplinary assessment ([[acg-2015-hereditary-gi-cancer]], Rec 24, conditional / low quality).
-- Counsel on **harms before enrolling**: across screened cohorts, low-yield pancreatic surgery occurred in 2.8% of all screened but **46.6% of those operated**, with a **19.9% perioperative adverse-event rate** among operated patients. No adverse events from screening EUS or MRI. See [[pancreatic-cancer-screening]] for the full framework.
+- Counsel on **harms before enrolling**: across screened cohorts, low-yield pancreatic surgery occurred in 2.8% of all screened but **46.6% of those operated**, with a **19.9% perioperative adverse-event rate** among operated patients. No adverse events from screening EUS or MRI ([[asge-2022-pancreatic-cancer-screening]]). See [[pancreatic-cancer-screening]] for the full framework.
 
 **Sources differ on the start age and on whether to screen at all:**
 
