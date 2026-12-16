@@ -3,7 +3,7 @@ title: "Operational Tolerance (Transplant)"
 category: concept
 tags: [operational-tolerance, immunosuppression, liver-transplant, is-withdrawal, tolerance]
 created: 2026-05-19
-updated: 2026-11-15
+updated: 2026-12-16
 sources: [aasld-2012-liver-transplant-long-term, aasld-ast-2025-liver-transplant-graft-complications]
 quality_reviewed: 2026-11-15
 verified: 2026-12-08
@@ -15,6 +15,8 @@ verified: 2026-12-08
 - [[#Frequency, Timing, and Predictors]]
 - [[#Candidate Selection]]
 - [[#Guideline Recommendations]]
+- [[#See Also]]
+- [[#Sources]]
 
 ## Definition
 

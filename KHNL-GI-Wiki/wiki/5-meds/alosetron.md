@@ -3,7 +3,7 @@ title: "Alosetron"
 category: med
 tags: [ibs, ibs-d, 5-ht3-antagonist, serotonin]
 created: 2026-07-26
-updated: 2026-11-15
+updated: 2026-12-16
 sources: [acg-2020-ibs, aga-2022-ibs-d, rome-v-2026-bowel-disorders]
 quality_reviewed: 2026-11-15
 verified: 2026-12-06
@@ -73,6 +73,8 @@ The REMS caps prescribing at **0.5–1.0 mg twice daily**, which [[acg-2020-ibs|
 - Superior to placebo for **global symptoms** (relative risk [RR] 0.60; 95% confidence interval [CI] 0.54–0.67) and **IBS pain and discomfort** (RR 0.83; 0.79–0.88); individual studies also showed improved **urgency, stool consistency and IBS quality of life (IBS-QOL)** ([[aga-2022-ibs-d|AGA 2022]]).
 - Pooled **RR of symptom persistence 0.79** (0.69–0.90) across 8 RCTs, **number needed to treat (NNT) 7.5** ([[acg-2020-ibs|ACG 2020]]).
 - Overall certainty in the evidence: **moderate** ([[aga-2022-ibs-d|AGA 2022]]).
+
+---
 
 ## See Also
 

@@ -3,9 +3,10 @@ title: "Linaclotide"
 category: med
 tags: [linaclotide, gc-c-agonist, secretagogue, ibs-c, cic, constipation]
 created: 2026-05-19
-updated: 2026-11-15
+updated: 2026-12-16
 sources: [acg-2020-ibs, aga-acg-2023-constipation, aga-2022-ibs-c, aga-2026-refractory-constipation, linzess-2026-linaclotide-label]
-quality_reviewed: 2026-11-15
+quality_reviewed: 2026-12-16
+verified: 2026-12-16
 ---
 
 ## Contents
@@ -43,7 +44,7 @@ Guanylate cyclase-C (GC-C) agonist; intestinal secretagogue — ↑cyclic guanos
 
 *All from [[linzess-2026-linaclotide-label]].*
 
-- **Empty stomach, ≥30 min before the first meal of the day, at about the same time each day.**
+- **Empty stomach, ≥30 min before a meal, at about the same time each day.** Taken immediately after a high-fat breakfast it gave looser stools and more frequent stools than fasted dosing.
 - **Missed dose → skip it**; never two doses at once.
 - **Swallow whole** — do not crush or chew the capsule or its beads.
 - **Can't swallow capsules, or has a nasogastric (NG) / gastrostomy tube** → open the capsule:
@@ -65,7 +66,7 @@ Guanylate cyclase-C (GC-C) agonist; intestinal secretagogue — ↑cyclic guanos
 
 ## Adverse Effects
 
-**Diarrhea is the most common adverse reaction in every population studied, and the majority of cases start within the first 2 weeks of treatment** ([[linzess-2026-linaclotide-label]]).
+**Diarrhea is the most common adverse reaction in the adult IBS-C and CIC trials and in children 6–17 y, and the majority of cases start within the first 2 weeks of treatment** ([[linzess-2026-linaclotide-label]]).
 
 | Adverse reaction | IBS-C, 290 µg (n=807) | Placebo (n=798) | CIC, 145 µg (n=430) | Placebo (n=423) |
 |---|---|---|---|---|
@@ -85,7 +86,7 @@ Guanylate cyclase-C (GC-C) agonist; intestinal secretagogue — ↑cyclic guanos
 
 - A separate adult CIC trial (Trial 5; 72 µg vs 145 µg vs placebo, n=411/411/401) reported diarrhea in **19% / 22% / 7%** ([[linzess-2026-linaclotide-label]]).
 - **Severe diarrhea is dose-stratified:** **2%** on 145 µg or 290 µg, **<1%** on 72 µg, vs <1% on placebo.
-- **Action rule: severe diarrhea → suspend dosing and rehydrate** — not blind dose reduction. Post-marketing reports include severe diarrhea with dizziness, syncope, hypotension and **hypokalemia or hyponatremia** needing hospitalization or intravenous fluids.
+- **Action rule: severe diarrhea → suspend dosing and rehydrate.** Post-marketing reports include severe diarrhea with dizziness, syncope, hypotension and **hypokalemia or hyponatremia** needing hospitalization or intravenous fluids.
 - **Discontinuation for adverse reactions:** IBS-C **9%** vs 3% on placebo (diarrhea 5%, abdominal pain 1%); CIC **3%** on 72 µg and **5%–8%** on 145 µg, vs <1%–4% on placebo ([[linzess-2026-linaclotide-label]]). Pooled across CIC trials, diarrhea leading to discontinuation is ~3× more likely than placebo (relative risk [RR] 3.35, 95% confidence interval [CI] 2.09–5.36; 83 more per 1,000), though in one study only **4.7%** stopped for diarrhea ([[aga-acg-2023-constipation]]).
 - Over the **first year** of treatment the commonest reasons for stopping were **loss of efficacy and insurance/refill barriers**, not adverse events ([[aga-acg-2023-constipation]]).
 - **Long-term tolerability is the real limit:** at 290 µg daily for up to 18 months, **29%** of 2,147 IBS-C and **27%** of 1,129 CIC patients had the dose reduced or suspended for adverse reactions, mostly diarrhea or other GI reactions.
@@ -97,7 +98,7 @@ Guanylate cyclase-C (GC-C) agonist; intestinal secretagogue — ↑cyclic guanos
 ## Contraindications and Adjustments
 
 - **Only two contraindications** ([[linzess-2026-linaclotide-label]]): **age <2 y**, and known or suspected **mechanical GI obstruction** — the latter also stated by [[aga-acg-2023-constipation]].
-- **No renal or hepatic dose adjustment** — and none is expected: linaclotide is metabolized within the gut lumen and plasma concentrations are below the limit of quantitation at every approved dose, so area under the curve, maximum concentration and half-life cannot be calculated.
+- **No renal or hepatic dose adjustment is specified**, and impairment is not expected to affect clearance: linaclotide is metabolized within the gut lumen and plasma concentrations are below the limit of quantitation at every approved dose, so area under the curve, maximum concentration and half-life cannot be calculated.
 - **No drug interactions and no laboratory monitoring are specified anywhere on the label.**
 - **Pregnancy:** negligible absorption means maternal use is not expected to expose the fetus; human data are insufficient to inform risk. **Lactation:** linaclotide and its active metabolite were undetectable in breast milk (<0.25 ng/mL and <1 ng/mL) after 3 days of dosing.
 - **Elderly:** no dose adjustment given; the label advises cautious dose selection.

@@ -6,6 +6,32 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-16] lint | Lint pass — 06:00 ($10 cap)
+
+**Ingest:** nothing qualified. 0 source pages at `ingest: partial`; `git status` clean (no untracked `raw/` files from the inbox sync, nothing to commit). Unreferenced non-lecture raw files are the known set (USMSTF/ASGE twins, NCCN ×3 — EULA skip, IANS 2024 — no text layer); lectures gated. Not in backlog mode.
+
+**Daily fetch:** nothing qualified — every `needed-sources.md` row is 🔒, 🌐, a figure/image request for a file already in `raw/`, an NCCN file already in `raw/` (EULA), or an unnamed resource with no specific citation. Downloaded nothing.
+
+**Health check:** 0 unescaped alias pipes in tables; 0 `.DS_Store`; 0 stubs → *Expand stubs* nothing qualified.
+
+**Source pages verified** (fresh subagent; gate re-run after fixes):
+
+- [[linzess-2026-linaclotide-label]] — ~78 claims, 72 supported; all numbers, doses, Tables 1–2 cells and signs correct (SIGN lines on pp. 3–5 and 13 also read off rendered pages). 6 minor fixed: food effect is pharmacodynamic (§12.2 — looser stools after a high-fat breakfast), not "none"; "first-2-weeks onset" scoped to the trials that state it (not the FC 2–5 y trial); renal/hepatic wording now "no adjustment specified, clearance not expected to be affected" (§12.3); "not to dose-reduce blindly" gloss and an unsupported "recent additions" inference removed; AGA-strength claim credited to the label removed; maintainer-history lines cut from Summary/Relevance/Contradictions.
+
+**Stalest pages** (six oldest cite NCCN — skipped pending Nick's EULA decision; next tier `updated: 2026-11-15`):
+
+- [[linaclotide]] — review + verify (all 5 source pages now verified). Independent check ~62 claims, 59 supported; 3 minor fixed: "≥30 min before the *first* meal of the day" was AGA-ACG 2023 wording under an "all from the label" heading → label wording, plus the §12.2 food effect; diarrhea "most common in every population" scoped to adult trials + children 6–17 y; "not blind dose reduction" gloss removed. Copy fixed from the source-page check: renal/hepatic line. Changed lines re-checked by the verifier — all supported. `quality_reviewed:` + `verified:` 2026-12-16. Card file unaffected (carded facts unchanged); requeues for card review via the new `verified:`.
+- [[alosetron]] — stale review only (verified 12-06; structure, abbreviations, decision content sound): `---` separator before See Also. No clinical change.
+- [[operational-tolerance]] — stale review only (verified 12-08; sound): `## Contents` now lists See Also and Sources. No clinical change.
+
+**Slim long pages:** [[polypectomy]] ~5,780 → ~5,000 body words (subagent; page has no `verified:`; no heading renamed or removed; no claim added; all tables, both flowcharts, figures and every odds ratio kept). Cut: Kudo VN pooled sens/spec, AGA 2024 complete-resection rates, WEO "cured 100%" outcome, "61% in one series" 0-IIc figure, "45% of LVI had LNM", RCT noninferiority aside; prose condensed throughout. Attribution fix: large-pedunculated coagulation-predominant preference now credited to AGA 2026 BPA 6 commentary (was beside BPA 5), per the verified source page. Card copies: two `polypectomy` Back Extra lines carrying the cut numbers (Kudo VN sens/spec; complete-resection rates) removed so the card tests only the page.
+
+**Expand stubs:** nothing qualified (0 stubs). **Coverage gaps:** nothing qualified — every *Fillable now* row still carries a ⚠ scope decision for Nick. **Index:** no new pages; no row change needed.
+
+**Totals:** 0 ingests (nothing qualified); 0 downloads (nothing qualified); 1 source page verified; 1 page reviewed + verified (0 management errors, 3 minor); 2 verified pages stale-checked (layout only); 1 page slimmed; 2 card Back Extra lines trimmed.
+
+---
+
 ## [2026-12-16] lint | Quality review — release sweep ($10 cap, manual)
 
 **Queue:** top 10 of `review-queue.py --pages 10` all cite NCCN source pages (EULA bars LLM use) → skipped; worked the first non-NCCN rows with already-verified sources.
