@@ -6,6 +6,36 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-16] update | Card pass — dedup, stale re-carding, card quality review ($6 cap, manual)
+
+**Dedup:** 1 candidate pair — early-onset CRC [ec5007] ↔ lynch-syndrome [7a0011], same AGA 2020 fact → merged (keeper ec5007 `{also:lynch-syndrome}`; 7a0011 retired). Verdict marked in ledger.
+
+**Re-carded (verified pages, stale card files; no new notes — every new guideline fact was already owned/carded elsewhere or label-sourced):**
+- `linaclotide` — 1a2004 re-sourced acg-2020-ibs → aga-acg-2023-constipation (page credits diarrhea/discontinuation data there); adult dose table added to 1a2001 Back Extra
+- `acute-hepatic-porphyria` — a47001 "consider for screening" (BPA 1 wording); a4700a AFP Back Extra matched to page ("role unclear")
+- `baclofen`, `alosetron`, `operational-tolerance`, `glp-2-agonists`, `hemin` — notes already matched the verified wording; page_updated stamped
+- Standing skips: peginterferon, li-rads-treatment-response (not cardable)
+
+**Card quality review (notes before → after; all files kept their count):**
+- linaclotide 3→3, glp-2-agonists 0→0, acute-hepatic-porphyria 13→13, baclofen 7→7 (RE-CHECK rows, corrected above)
+- fecal-incontinence 21→21 — f10021 Back Extra: "start with loperamide" credited to AGA 2017 as on the page
+- perianal-fistulizing-crohns-disease 19→19 — cf0004: AGA rec 11 scope "fistula without abscess" restored
+- hcc-surveillance 19→19 — 5f1006 life-expectancy qualifier ("no transplant or therapy remedies") restored; 5f1008 GS 11a softened to "may be considered"; AGA 2017 F3 advice "superseded" (not "withdrawn")
+- eosinophilic-esophagitis 18→18 — ee010c overstated "go to manometry" → "motility testing may be warranted"; ee0118 unsupported "strictures in ~25% of adults" removed; ee0116 dilation-timing wording matched to page
+- corticosteroids-ibd 16→16, intraductal-papillary-mucinous-neoplasm 10→10, gastric-outlet-obstruction 7→7 — no change needed
+- ambulatory-reflux-monitoring 15→15 — c0d003 neuromodulators "complement", not "replace", acid suppression
+- nausea-and-vomiting 6→6 — eb2005 recut: the obstruction-history list was on no page section; now tests the page's clues + imaging
+- rifaximin 5→5 — c4a101 unsupported "pooled eradication ~70%" removed
+- bile-acid-diarrhea 3→3 — e7c001 evidence grade moved out of the cloze answer
+- mri-mrcp 3→3 — 0e1003 stricture accuracy figures credited to ASGE 2023
+- Skipped (NCCN, awaiting Nick): gastroenteropancreatic-neuroendocrine-tumors, cholangiocarcinoma, gastric-adenocarcinoma
+
+**Fix every copy:** deck grepped for each removed claim — no other copies.
+
+**Build:** 5172 notes; remaining problems are other pages' "cards stale" backlog only.
+
+---
+
 ## [2026-12-16] lint | Quality review — release sweep 2 ($10 cap, manual)
 
 **Skipped (NCCN EULA, awaiting Nick):** gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, gastroenteropancreatic-neuroendocrine-tumors, colorectal-cancer, hereditary-diffuse-gastric-cancer, li-rads, gastric-adenocarcinoma, cholangiocarcinoma — each cites an NCCN source page that cannot be verified.
