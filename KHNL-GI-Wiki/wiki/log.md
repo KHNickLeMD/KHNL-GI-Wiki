@@ -6,6 +6,34 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-17] update | Anki card pass — dedup, re-card verified pages, card quality review ($6 cap)
+
+**Dedup:** `anki-dupes.mjs` → 0 unjudged candidate pairs; nothing to merge.
+
+**Re-carded (verified pages with stale cards; correlated every note, `page_updated` → 2026-12-17):**
+- `hepatic-encephalopathy` — 30 → 30 notes: West Haven grade 3 Back Extra gained "≥3 wrong"; precipitant orders matched to page (unsupported "esp. SBP" cut); LT note Back Extra "HE usually improves after LT" → page's cumulative-impairment wording; [a10016] recut (asked for 3 of 8 Table 5 conditions — no single answer) to the isolated delayed-memory/sleep-complaint signal + Table 5 Back Extra table; [a10017] "limited" → "targeted"; [a10028] front dropped unsourced "reduces frailty". No new notes — remaining facts owned by lactulose / rifaximin / tips / acute-on-chronic-liver-failure cards
+- `bile-acid-diarrhea` — 3 → 3: Crohn's Back Extra "or resection" cut (page says ileal disease). Rome V 4-week empiric trial already carded on functional-diarrhea [fd1003]
+- `anal-fissure` — 18 → 19: [af1003] "defer anoscopy" was not on the page (page defers colonoscopy, carded in af1004) → recut to exam position only; [af1009] ACG botulinum stance corrected ("where a CCB fails or as an alternative", not "only after"); [af100f] "predicted to fail" → "less likely"; new [af1013] fissure + abscess/fistula = exception to initial medical therapy
+- `gastric-cancer-screening` — 10 → 11: all notes matched; new [9cc011] second-look EGD timing for nonvisible dysplasia (IND/LGD within 6 months, HGD as soon as possible)
+- `anal-cancer-screening` — 7 → 8: [7f2e60] Back Extra attribution neutralised; new [ac5e01] normal screen → repeat in 1–3 years (Figure 1, added at 12-17 verification)
+- `endoscopy-credentialing-and-privileging` — 3 → 3, no change needed
+- Not carded (standing skips): `peginterferon-alfa-2a`, `li-rads-treatment-response`
+
+**Card quality review (`review-queue.py --cards`):**
+- The six files above (RE-CHECK rows) — `cards_reviewed` 2026-12-17
+- `esophageal-adenocarcinoma` — 3 → 3; [ea1002] depth/LN-risk Back Extra table added, depth thresholds credited to ACG 2022
+- `confocal-laser-endomicroscopy` — 2 → 2; Miami/Paris criteria Back Extra converted to the page's table
+- `artificial-intelligence-endoscopy` — 1 → 1; ">80% of polyps" Back Extra corrected to the page's groups
+- `endoscopic-oncology` — 0 notes, stamped
+- `autoimmune-hepatitis` — 35 → 34: Back Extra numbers no longer on the slimmed page cut (type 2 "acute in ~40%", "80-kg week 24", MMF "pooled 82%", relapse 50–87%/38% vs 10%/20% vs 3%, Paris 92%/97%, Delphi 87.8% + pathologist-only features, ECCO "up to 10%", budesonide "381 patients"); [a11020] dropped its surveillance cloze (schedule not on page); [a1103b] plasma cell-rich rejection moved to its owner page as `plasma-cell-rich-rejection` [c4c004]
+- `portal-vein-thrombosis` — 31 → 31; every card number found on the verified page; [f10031] force corrected to the page's "may be continued" (Baveno VIII 9.9)
+- `acute-on-chronic-liver-failure` — 29 → 29; all card numbers on the verified page; [f40010] front "head CT actually indicated" → "could be considered (not routine)", matching GS 10
+- Skipped: GEP-NETs, cholangiocarcinoma, gastric-adenocarcinoma, gallbladder-cancer card files — NCCN-sourced notes, awaiting Nick's EULA decision
+
+**For triage:** `autoimmune-hepatitis` page (unverified) still asserts EASL 2025's budesonide stance ("not first-line") over AASLD 2020 (budesonide + AZA equivalent first-line in non-cirrhotics) — conflicts with US-beats-non-US; card [a11038] follows the page until the page is re-sourced.
+
+---
+
 ## [2026-12-17] lint | Quality review — release sweep ($10 cap, manual)
 
 **Queue:** `review-queue.py --pages 10` top 10 = 9 NCCN-sourced pages (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, gastric-adenocarcinoma, cholangiocarcinoma — skipped, EULA, awaiting Nick) + pancreatic-fluid-collection-drainage (~4,200 words + unverified SAGES 2026 source — too large for review + check on $10). Worked the cheapest verify-only stamps further down the queue instead.
