@@ -17,6 +17,9 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 - [[chronic-diarrhea]] — verify-only: 1 management + 8 minor fixes. Management: unsourced stool osmotic-gap cut-points (<50 / >75 mOsm/kg) and formula removed (no ingested source gives them). Minor: definition now BSG 2018 Bristol 5–7 + frequency >4 wk (was uncited Bristol 6–7); EGD trigger restored to ASGE 2010 Rec 4 wording (suspected malabsorption *and* inconclusive colonoscopy); UEG 2025 / BSG 2018 disagreement on SIBO breath testing surfaced; ESR "few settings" not "no role"; history list trimmed to Rome V Figure 3; endocrine panel to BSG (chromogranin A/calcitonin removed); SSRI association, "most common overall" and imaging-for-alarm-features removed as unsourced. `verified:` set. No card copies.
 - [[tips]] — verify-only: 3 minor fixes (heart-failure stage no longer labelled ACC/AHA — source names no system; rifaximin GS 6 scoped to elective TIPS for prevention of variceal rebleeding; 1–4-week Doppler scoped to variceal-hemorrhage TIPS). `verified:` set. Card copy fixed: `cards/…/tips.md` (2 lines, ACC/AHA label removed; `page_updated:` left).
 - [[rifaximin]] — verify-only: 4 minor fixes (removed unsourced "best-studied", "most US prescriptions", "14-day course is common practice"; ACG 2016 high-risk traveler description restored). `verified:` set. No card copies.
+- [[endoscopic-oncology]] — verify-only (unlocked by the asge-2023-esd verify above): 17/17 claims supported, no change needed. `verified:` set.
+
+**Not reached (budget):** colonoscopy (now all sources verified), artificial-intelligence-endoscopy, mri-mrcp, gastric-intestinal-metaplasia; queue top 10 still NCCN + pancreatic-fluid-collection-drainage.
 
 ---
 

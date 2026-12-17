@@ -6,6 +6,7 @@ created: 2026-05-15
 updated: 2026-12-12
 sources: [asge-2017-privileging-credentialing, chang-2024-endoscopic-oncologist, asge-2023-esd, acg-2025-eus-quality]
 quality_reviewed: 2026-11-12
+verified: 2026-12-17
 ---
 
 ## Contents
