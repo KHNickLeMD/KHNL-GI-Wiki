@@ -3,9 +3,10 @@ title: "Bristol Stool Form Scale"
 category: concept
 tags: [bristol-stool-form-scale, stool-form, intestinal-transit, constipation, diarrhea, ibs, classification]
 created: 2026-10-27
-updated: 2026-11-15
+updated: 2026-12-17
 sources: [lewis-1997-bristol-stool-form-scale, acg-2020-ibs, aga-2022-ibs-c, rome-v-2026-bowel-disorders, acg-2021-anorectal-disorders, acg-2026-hepatic-encephalopathy, aga-2026-refractory-constipation]
 quality_reviewed: 2026-11-15
+verified: 2026-12-17
 ---
 
 A **seven-point description of stool consistency**, scored by the patient, that serves as a **proxy for intestinal transit time**. It is the instrument behind irritable bowel syndrome (IBS) subtyping, lactulose titration and several trial-entry criteria; the cut-points that act on it are routed below to the page that carries each rule.
@@ -64,10 +65,10 @@ A **seven-point description of stool consistency**, scored by the patient, that 
 |---|---|---|
 | **IBS subtyping** — which drug table applies | [[irritable-bowel-syndrome]] | [[rome-v-2026-bowel-disorders]], [[acg-2020-ibs]] |
 | Lumpy/hard-stool criterion in the Rome V constipation criteria | [[chronic-constipation]], [[opioid-induced-constipation]] | [[rome-v-2026-bowel-disorders]] |
-| Consistency score that gates entry to the refractory-constipation algorithm, and the normative average score by sex | [[chronic-constipation]], [[chronic-idiopathic-constipation]] | [[aga-2026-refractory-constipation]] |
-| Defining diarrhea by consistency rather than frequency | [[functional-diarrhea]], [[chronic-diarrhea]], [[bile-acid-diarrhea]] | [[rome-v-2026-bowel-disorders]] |
+| Consistency score that is one of the alternative criteria defining refractory constipation, and the normative average score by sex | [[chronic-constipation]], [[chronic-idiopathic-constipation]] | [[aga-2026-refractory-constipation]] |
+| Functional diarrhea criteria built on stool consistency (loose or watery stools) | [[functional-diarrhea]], [[chronic-diarrhea]], [[bile-acid-diarrhea]] | [[rome-v-2026-bowel-disorders]] |
 | **Lactulose titration target**, and the score that says to cut back or switch agent | [[lactulose]], [[hepatic-encephalopathy]], [[rifaximin]] | [[acg-2026-hepatic-encephalopathy]] |
-| Characterizing stool before anorectal testing or neuromodulation | [[fecal-incontinence]], [[defecation-disorders]], [[sacral-nerve-stimulation]] | [[acg-2021-anorectal-disorders]] |
+| Characterizing bowel habits in the fecal incontinence assessment — stool-form pictures and diaries predict colonic transit better than self-reported frequency | [[fecal-incontinence]] | [[acg-2021-anorectal-disorders]] |
 | Trial entry criteria and consistency endpoints for IBS drugs | [[tenapanor]], [[plecanatide]], [[eluxadoline]] | [[aga-2022-ibs-c]], [[acg-2020-ibs]] |
 
 ## Pitfalls

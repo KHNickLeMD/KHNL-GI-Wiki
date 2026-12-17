@@ -3,9 +3,10 @@ title: "Device-Assisted Enteroscopy (Deep Enteroscopy)"
 category: advanced-procedure
 tags: [deep-enteroscopy, dbe, sbe, spiral-enteroscopy, balloon-enteroscopy, small-bowel, gi-bleeding, device-assisted-enteroscopy]
 created: 2026-05-19
-updated: 2026-11-15
+updated: 2026-12-17
 sources: [acg-2015-small-bowel-bleeding, asge-2017-small-bowel-bleeding, asge-2015-deep-enteroscopy, asge-2020-fap, asge-2025-ibd-endoscopy-consensus]
 quality_reviewed: 2026-11-15
+verified: 2026-12-17
 ---
 
 ## Contents
@@ -34,9 +35,9 @@ Device-assisted enteroscopy (DAE), also called deep enteroscopy (DE), is the tec
 
 | Platform | How it advances | Routes | Depth of insertion ([[asge-2015-deep-enteroscopy\|ASGE 2015]]) | Total enteroscopy rate ([[asge-2015-deep-enteroscopy\|ASGE 2015]]) | Mean antegrade procedure time ([[acg-2015-small-bowel-bleeding\|ACG 2015]]) |
 |---|---|---|---|---|---|
-| **Double-balloon enteroscopy (DBE)** | Balloon on both scope tip and overtube; push-and-pull advancement cycles | Antegrade + retrograde | 240–360 cm past the ligament of Treitz; 102–140 cm past the ileocecal valve | **0%–86%** across series (highest in Asian populations); pooled **44%** | **79 ± 15 min** (10 studies) |
+| **Double-balloon enteroscopy (DBE)** | Balloon on both scope tip and overtube; push-and-pull advancement cycles | Antegrade + retrograde | 240–360 cm past the ligament of Treitz; 102–140 cm past the ileocecal valve | **0%–86%** across series (highest in Asian populations; ACG 2015 gives 16%–86%); pooled **44%** | **79 ± 15 min** (10 studies) |
 | **Single-balloon enteroscopy (SBE)** | Silicone balloon on the overtube only; the scope tip hooks a fold during reduction | Antegrade + retrograde | 133–256 cm past the ligament of Treitz; 73–163 cm past the ileocecal valve | **15%–25%** | **65 ± 16 min** (5 studies) |
-| **Spiral enteroscopy (SE)** | Raised spiral ridge on the overtube; clockwise rotation draws the scope forward; needs an enteroscope <9.4 mm in diameter | Antegrade (a retrograde overtube exists, for limited ileoscopy) | Mean 176–250 cm | **Very low** — the main limitation, from difficult retrograde passage | **35 ± 6 min** (4 trials) |
+| **Spiral enteroscopy (SE)** | Raised spiral ridge on the overtube; clockwise rotation draws the scope forward; needs an enteroscope <9.4 mm in diameter (ACG 2015; ASGE 2015 Table 3 lists 9.4-mm scopes as compatible with the overtube) | Antegrade (a retrograde overtube exists, for limited ileoscopy) | Mean 176–250 cm | **Very low** — the main limitation, from difficult retrograde passage | **35 ± 6 min** (4 trials) |
 
 - **Any method of DAE can be used** when endoscopic evaluation and therapy are required, based on similar diagnostic yields *(ACG 2015: strong recommendation, high level of evidence)* [[acg-2015-small-bowel-bleeding]].
 - **DE is an effective and safe technique** for small-bowel examination *(ASGE 2015: recommend; High)*.
@@ -84,7 +85,7 @@ Indications for DBE in suspected small-bowel bleeding ([[acg-2015-small-bowel-bl
 ### Crohn's Disease
 
 - DE when imaging shows abnormalities **within reach of the enteroscope** — allows endoscopic and histologic evaluation plus therapeutics (hemostasis, stricture dilation, foreign-body retrieval) *(ASGE 2015: suggest; Low)*. Therapeutic DE can delay or prevent surgery in [[crohns-disease|Crohn's disease]] with small-bowel strictures.
-- The 2025 ASGE interventional inflammatory bowel disease consensus **could not agree** on a statement recommending push or device-assisted enteroscopy in suspected small-bowel Crohn's disease when ileocolonoscopy and small-bowel imaging are not feasible or inconclusive ([[asge-2025-ibd-endoscopy-consensus]]).
+- The 2025 ASGE adult inflammatory bowel disease endoscopy consensus **could not agree** on a statement recommending push or device-assisted enteroscopy in suspected small-bowel Crohn's disease when ileocolonoscopy and small-bowel imaging are not feasible or inconclusive ([[asge-2025-ibd-endoscopy-consensus]]).
 
 ### Polyposis Syndromes
 
@@ -94,7 +95,7 @@ Indications for DBE in suspected small-bowel bleeding ([[acg-2015-small-bowel-bl
 ### Beyond the Reach of Enteroscopy
 
 - **Fixed small bowel from prior resections, or large polyps** → laparoscopy-assisted DBE resects multiple polyps in one session, reducing small-bowel resections and the risk of [[short-bowel-syndrome|short bowel syndrome]] ([[asge-2015-deep-enteroscopy]]).
-- **Lesion beyond maximal insertion depth, or DAE impossible without lysis of adhesions** → intraoperative enteroscopy, which is highly sensitive but invasive; its use should be limited to scenarios where enteroscopy cannot be performed, such as prior surgeries and intestinal adhesions *(ACG 2015: strong recommendation, low level of evidence)*.
+- **Lesion beyond maximal insertion depth, or DAE impossible without lysis of adhesions** → intraoperative enteroscopy, which is highly sensitive but invasive; its use should be limited to scenarios where enteroscopy cannot be performed, such as prior surgeries and intestinal adhesions *(ACG 2015: strong recommendation, low level of evidence)*; ASGE 2015 adds small-bowel tumors beyond the maximal insertion depth of DE ([[asge-2015-deep-enteroscopy]]).
 
 See [[small-bowel-bleeding]] for the full small-bowel bleeding algorithm.
 
@@ -117,7 +118,7 @@ For comparison, ACG 2015 puts push enteroscopy at **90–150 cm** and ileoscopy 
 **Total enteroscopy** = intubation of the entire small bowel by one or both routes ([[asge-2015-deep-enteroscopy]]).
 
 - **Attempt total deep enteroscopy if there is a strong suspicion of a small-bowel lesion based on clinical presentation** *(ACG 2015: strong recommendation, moderate level of evidence)*.
-- Also indicated for multiple small-bowel lesions, a negative initial DBE, or high clinical suspicion after a nondiagnostic VCE ([[asge-2015-deep-enteroscopy]]).
+- Also useful for multiple small-bowel lesions, a negative initial DBE, or high clinical suspicion after a nondiagnostic VCE ([[asge-2015-deep-enteroscopy]]).
 - Pooled DBE total-enteroscopy rate **44%** by combined antegrade-plus-retrograde or antegrade-only approach (systematic review, 66 articles / 12,823 DBE procedures; overall diagnostic yield 68.1%, vascular lesions the most common finding at 66%) ([[asge-2015-deep-enteroscopy]]).
 
 ---
@@ -156,7 +157,7 @@ What makes DAE worth doing rather than repeating imaging — it is the only moda
 - Biopsy, mucosal injection, and tattoo placement
 - **[[polypectomy]]** and endoscopic mucosal resection
 - **Stricture dilation** (eg, Crohn's strictures within reach)
-- **Hemostasis** — [[argon-plasma-coagulation|argon plasma coagulation (APC)]], electrocoagulation, hemoclips (used for small-bowel angiectasias)
+- **Hemostasis** — [[argon-plasma-coagulation|argon plasma coagulation (APC)]], electrocoagulation, hemoclips
 - **Palliative stenting** (for small-bowel tumors)
 - **Foreign-body / retained-capsule retrieval**
 
@@ -171,13 +172,13 @@ What makes DAE worth doing rather than repeating imaging — it is the only moda
 | DBE, overall (large prospective database) | **1.2%** | [[acg-2015-small-bowel-bleeding\|ACG 2015]] |
 | DBE, severe adverse events (AEs) with therapeutic DBE | **3%–4%** (overall DBE AE rate ~1%) | [[asge-2015-deep-enteroscopy\|ASGE 2015]] |
 | DBE, mortality | **0.05%** | [[asge-2015-deep-enteroscopy\|ASGE 2015]] |
-| [[acute-pancreatitis\|Pancreatitis]] — most common complication of **peroral diagnostic** DBE | at least **0.3%** | [[acg-2015-small-bowel-bleeding\|ACG 2015]] |
+| [[acute-pancreatitis\|Pancreatitis]] — most common complication of **peroral diagnostic** DBE | at least **0.3%** (ASGE 2015: the *most severe* diagnostic-DBE event, up to 0.3% of antegrade DBE) | [[acg-2015-small-bowel-bleeding\|ACG 2015]] |
 | SBE, diagnostic | ~**1%**, equivalent to diagnostic DBE | [[asge-2015-deep-enteroscopy\|ASGE 2015]] |
 | SE — severe AEs / small-bowel perforation | **0.34%** / **0.27%** (retrospective registry, 1750 patients) | [[acg-2015-small-bowel-bleeding\|ACG 2015]] |
-| Deep enteroscopy, all indications — **minor** / **major** AEs | **9.1%** / **0.72%** (systematic review, 12,823 DBE procedures) | [[asge-2015-deep-enteroscopy\|ASGE 2015]] |
+| Diagnostic DBE, all indications — **minor** / **major** AEs | **9.1%** / **0.72%** (systematic review, 12,823 DBE procedures) | [[asge-2015-deep-enteroscopy\|ASGE 2015]] |
 
 - Main DBE complications: **ileus, pancreatitis, and perforation**, the last usually associated with large polypectomies ([[acg-2015-small-bowel-bleeding]]).
-- Adding therapy multiplies the DBE complication rate severalfold (0.8% → up to 4%) — a reason to have a VCE-localized target before booking the procedure.
+- Adding therapy multiplies the DBE complication rate severalfold (0.8% → up to 4%).
 
 ---
 

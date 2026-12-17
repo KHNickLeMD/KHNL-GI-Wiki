@@ -6,6 +6,27 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-17] lint | Lint pass — 06:00 ($10 cap)
+
+**Ingest:** nothing qualified. 0 source pages at `ingest: partial`; `git status` clean (no untracked `raw/` files from the inbox sync, nothing to commit). Unreferenced non-lecture raw files = the known set (USMSTF/ASGE twins ×7, NCCN ×3 — EULA skip, IANS 2024 — no text layer); lectures gated. Not in backlog mode.
+
+**Daily fetch:** nothing qualified — every `needed-sources.md` row is 🔒, 🌐, a figure/image request for a file already in `raw/`, or an NCCN file already in `raw/` (EULA). Downloaded nothing.
+
+**Health check:** 0 unescaped alias pipes in tables; 0 `.DS_Store`; 0 stubs → *Expand stubs* nothing qualified.
+
+**Stalest pages** (six oldest cite NCCN — skipped pending Nick's EULA decision; crohns-disease / ulcerative-colitis / mesalamine-5-asa need full review + verify and do not fit $10; took the next two `updated: 2026-11-15` pages, verifying their unverified source pages first):
+
+- [[lewis-1997-bristol-stool-form-scale]] (source) — verified (fresh subagent, all 6 PDF pages; ~46 claims; every correlation, P value, Table IV median and CV read off rendered pages). fidelity-check: 1 FAR + 6 SIGN, all confirmed. 0 management, 2 minor fixed: Summary said the paper "puts the BSFS into the literature" — the scale predates it (paper cites earlier work; "has proved acceptable") → reframed as its transit validation; "the version still in use" cut (not in a 1997 paper). Maintainer wording (`raw/` mentions) removed from Summary and Relevance. `verified:` set.
+- [[bristol-stool-form-scale]] — stale review + verify-only (reviewed 11-15; structure, Contents, abbreviations, callouts sound). fidelity-check clean (8 SIGN, all within the verifier's rendered-page pass). Verifier (~45 claims across all 7 raw files): 0 management, 3 minor fixed in the routing table — AGA 2026 Bristol <3 is one of five alternative criteria defining refractory constipation, not an entry gate; diarrhea row → Rome V functional-diarrhea criteria built on loose/watery stools (the "rather than frequency" point is ACG 2021's, now on the FI row); FI row drops the unsourced neuromodulation / [[sacral-nerve-stimulation]] link — ACG 2021 uses the scale only in the FI assessment. No copies elsewhere; page has no card file (standing skip). `verified:` set.
+- [[asge-2015-deep-enteroscopy]] (source) — verified (fresh subagent, all 8 pages rendered; 35 claims; all 7 Recs present, numbered as printed, ⊕ grades correct). 1 management fixed: Summary said DE is "reserved for" positive VCE findings etc. — source also indicates secondary DE when high suspicion of small-bowel bleeding remains after a negative VCE (p.603) → restored, plus tumors despite negative testing. 2 minor fixed: 9.1%/0.72% pooled AE rates are from a systematic review of *diagnostic DBE*, not all DE (registry ~1% overall, pancreatitis up to 0.3%, therapeutic DBE 3%–4% added from p.602); "OGIB terminology since refined" claim not in a 2015 file → points to the newer ingested bleeding guidelines. Copy fixed: [[device-assisted-enteroscopy]] AE table row → "Diagnostic DBE"; card `device-assisted-enteroscopy` Back Extra fixed in place (`page_updated:` unbumped). `verified:` set.
+- [[device-assisted-enteroscopy]] — stale review + verify-only (reviewed 11-15; Contents, ADDT-free procedure layout with `## Technique`, See Also/Sources sound). Verifier (~70 claims, all 5 raw files read as rendered pages; every platform-table number, Rec grade, yield and AE rate supported): 0 management, 6 minor fixed — ASGE 2025 document is the adult IBD endoscopy consensus, not an "interventional IBD" one; intraoperative-enteroscopy line credits ASGE 2015 for the beyond-insertion-depth tumor trigger (ACG Rec 9 covers adhesions only); total enteroscopy "useful", not "indicated", for multiple lesions / negative DBE; hemoclips "for angiectasias" qualifier cut; "VCE-localized target before booking" inference cut (also from the card Back Extra, fixed in place). Contradictions surfaced inline: SE scope <9.4 mm (ACG) vs ASGE Table 3 listing 9.4-mm scopes as compatible; DBE total-enteroscopy range ASGE 0%–86% vs ACG 16%–86%; pancreatitis "most common, at least 0.3%" (ACG) vs "most severe, up to 0.3% of antegrade" (ASGE). fidelity-check: 1 ABSENT (ACG Rec 9 grade on a line now also linking ASGE) — grade confirmed against ACG by the verifier. No wiki copies elsewhere. `verified:` set.
+
+**Not reached (budget):** next stalest non-NCCN pages crohns-disease / ulcerative-colitis / mesalamine-5-asa (full review + verify; UC also over the slim ceiling), confocal-laser-endomicroscopy (6 unverified source pages). *Slim long pages*, *Coverage gaps*: not reached (budget) — every *Fillable now* coverage-gap row still carries a ⚠ scope decision for Nick.
+
+**Totals:** 0 ingests (nothing qualified); 0 downloads (nothing qualified); 2 source pages verified (1 management, 4 minor fixed); 2 topic pages verified (0 management, 9 minor fixed); 2 card Back Extra lines fixed in place; 2 index rows corrected (asge-2015 DE indication, lewis-1997 framing).
+
+---
+
 ## [2026-12-17] update | Anki card pass — dedup, re-card verified pages, card quality review ($6 cap)
 
 **Dedup:** `anki-dupes.mjs` → 0 unjudged candidate pairs; nothing to merge.

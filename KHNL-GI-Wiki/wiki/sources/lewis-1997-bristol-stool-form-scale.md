@@ -3,9 +3,10 @@ title: "Stool Form Scale as a Useful Guide to Intestinal Transit Time (Bristol S
 category: source
 tags: [bristol-stool-form-scale, stool-form, intestinal-transit, constipation, diarrhea, ibs, score-derivation]
 created: 2026-10-27
-updated: 2026-10-27
+updated: 2026-12-17
 sources: []
 raw: "GI Other Studies/Lewis 1997 Bristol Stool Form Scale.pdf"
+verified: 2026-12-17
 ---
 
 ## Bibliographic Info
@@ -19,9 +20,9 @@ raw: "GI Other Studies/Lewis 1997 Bristol Stool Form Scale.pdf"
 
 ## Summary
 
-The paper that puts the **Bristol Stool Form Scale (BSFS)** into the literature as a usable instrument, and the only document in `raw/` that prints its **seven type descriptions**. The guidelines across the wiki subtype irritable bowel syndrome (IBS) by it, titrate lactulose by it and gate entry to refractory-constipation algorithms by it, but none reproduces the scale.
+Validation of the **Bristol Stool Form Scale (BSFS)** as a guide to transit — the scale itself was already in use (the paper cites earlier work for it, and notes it "has proved acceptable" in surveys and clinics) — and the wiki's source for its **seven type descriptions**. The guidelines across the wiki subtype irritable bowel syndrome (IBS) by it, titrate lactulose by it and gate entry to refractory-constipation algorithms by it, but none reproduces the scale.
 
-The scale was built deliberately for clinical use: an earlier 8-point scale correlated almost perfectly with transit time (r = 0.93) but was **too complicated for untrained observers**, and some of its descriptions applied only to stools seen on a flat dry surface rather than under water in the toilet bowl. The authors devised a simpler, **water-closet-relevant seven-item scale in everyday language** — the version still in use.
+The scale was built deliberately for clinical use: an earlier 8-point scale correlated almost perfectly with transit time (r = 0.93) but was **too complicated for untrained observers**, and some of its descriptions applied only to stools seen on a flat dry surface rather than under water in the toilet bowl. The authors devised a simpler, **water-closet-relevant seven-item scale in everyday language**.
 
 What this study adds beyond the scale itself is **responsiveness**: it shows the score tracks *change* in transit, not just a static correlation. In 66 healthy women, whole-gut transit time (WGTT) was measured with radiopaque marker pellets, then deliberately altered with senna (n = 44) or loperamide (n = 43). At baseline, WGTT correlated with defecatory frequency (r = 0.35, P = 0.005) and stool output (r = −0.41), but **best with stool form (r = −0.54, P < 0.001)**. Change in WGTT likewise correlated best with **change in stool form (r = −0.65, P < 0.001)** — better than change in frequency (r = 0.41) or stool output (r = −0.54). Senna cut median WGTT from 67 to 41 h and raised the stool form score from 3.6 to 4.6; loperamide moved every measure the opposite way (52 → 72 h, 3.9 → 2.8).
 
@@ -75,7 +76,7 @@ Stool form was also the **least variable** of the measures on repeated baseline 
 
 ## Relevance to Wiki
 
-- **[[bristol-stool-form-scale]]** — new page; this source is the only one in `raw/` that prints the seven types, and the scale is load-bearing on at least six pages that each said so in their own text.
+- **[[bristol-stool-form-scale]]** — seven type descriptions, transit correlations and limitations; the scale drives decisions on several guideline-sourced pages.
 - **[[irritable-bowel-syndrome]]** — IBS subtyping runs entirely on BSFS 1–2 versus 6–7; the page's subtype table can now point at the definitions instead of noting their absence.
 - **[[chronic-idiopathic-constipation]]**, **[[chronic-constipation]]**, **[[chronic-diarrhea]]**, **[[bile-acid-diarrhea]]**, **[[defecation-disorders]]**, **[[fecal-incontinence]]** — all characterize stool by Bristol type.
 - **[[hepatic-encephalopathy]]**, **[[lactulose]]**, **[[rifaximin]]** — lactulose is titrated to a Bristol target, and a Bristol threshold triggers cutting back or switching.
