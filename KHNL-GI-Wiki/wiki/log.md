@@ -6,6 +6,21 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-17] lint | Lint pass ($10 cap, manual)
+
+**Ingest:** nothing qualified. 0 source pages at `ingest: partial`; `git status` clean (no untracked `raw/` files from the inbox sync, nothing to commit). Unreferenced non-lecture raw files = the known set (USMSTF/ASGE twins ×7, NCCN ×3 — EULA skip, IANS 2024 — no text layer); the two Aloysius 2026 DDW PNGs are already ingested ([[aloysius-2026-ercp-timing-septic-shock-cholangitis]]). Lectures gated. Not in backlog mode.
+
+**Daily fetch:** not run (manual pass, not the 06:00 cron).
+
+**Health check:** 0 unescaped alias pipes in tables; 0 `.DS_Store`; 0 stubs → *Expand stubs* nothing qualified.
+
+**Stalest pages** (oldest six cite NCCN — skipped pending Nick's EULA decision; next tier `updated: 2026-11-15`, ties picked by verify-only status):
+
+- [[asccp-2024-anal-cancer-screening]] (source, for the page below) — verified (fresh subagent, all 6 PDF pages rendered; ~46 claims, every risk-table sign/cell and start trigger supported; fidelity-check ABSENT/NOMATCH/SIGN lines all confirmed by the verifier). 0 management, 3 minor fixed: "ANCHOR trial" name not in source → Palefsky *NEJM* 2022; unsourced description of what the IANS consensus contains cut; Figure 1 "normal → repeat screening in 1–3 years" and Category B "chronic systemic steroid therapy" added. Copy fix: Summary "reconciles and endorses" → "acknowledges" (p.4), also on its `index.md` row. Text ("at least 17") vs Figure 1 (">17") wording difference noted under Contradictions. `verified:` set.
+- [[anal-cancer-screening]] — stale review + verify-only (reviewed 11-15). Structure, Contents, callouts, abbreviations sound. fidelity-check: 2 ABSENT + 1 NOMATCH (1-year vulvar trigger, 1–3-year repeat) and 13 SIGN — all confirmed on rendered pp. 1, 5, 6. Verifier (~46 claims): 0 management, 4 minor fixed — ASCCP "endorses and reconciles" → "acknowledges"; NIH/CDC/IDSA "not concordant on how" → the only stated difference is primary hrHPV; "(not lab-based screening)" for symptomatic <35 cut; IANS-content claim in Open Questions cut; ANCHOR trial name → citation. Card copy fixed in place: `7-concepts/anal-cancer-screening.md` 9d5f27 front dropped "instead of lab-based screening" (`page_updated:` left unbumped → requeues). `verified:` set.
+
+---
+
 ## [2026-12-16] update | Card pass — dedup, stale re-carding, card quality review ($6 cap, manual)
 
 **Dedup:** 1 candidate pair — early-onset CRC [ec5007] ↔ lynch-syndrome [7a0011], same AGA 2020 fact → merged (keeper ec5007 `{also:lynch-syndrome}`; 7a0011 retired). Verdict marked in ledger.

@@ -3,12 +3,13 @@ title: "Anal Cancer Screening"
 category: concept
 tags: [anal-cancer, anal-hsil, hpv, screening, hra, dare, anoscopy, hiv, anorectal]
 created: 2026-09-03
-updated: 2026-11-15
+updated: 2026-12-17
 sources: [asccp-2024-anal-cancer-screening]
 quality_reviewed: 2026-11-15
+verified: 2026-12-17
 ---
 
-Screening defined high-risk populations for **anal high-grade squamous intraepithelial lesion (HSIL)** — the treatable precursor — rather than for anal cancer itself. Directly parallel to cervical cancer prevention: both cancers are human papillomavirus (HPV)-mediated, and both screening programs triage to a magnified examination of the epithelium. Framework here is [[asccp-2024-anal-cancer-screening|American Society for Colposcopy and Cervical Pathology (ASCCP) 2024]], which endorses and reconciles the International Anal Neoplasia Society (IANS) 2024 consensus and the 2024 National Institutes of Health (NIH)/Centers for Disease Control and Prevention (CDC)/Infectious Diseases Society of America (IDSA) guidelines for people with human immunodeficiency virus (HIV).
+Screening defined high-risk populations for **anal high-grade squamous intraepithelial lesion (HSIL)** — the treatable precursor — rather than for anal cancer itself. Directly parallel to cervical cancer prevention: both cancers are human papillomavirus (HPV)-mediated, and both screening programs triage to a magnified examination of the epithelium. Framework here is [[asccp-2024-anal-cancer-screening|American Society for Colposcopy and Cervical Pathology (ASCCP) 2024]], which acknowledges the International Anal Neoplasia Society (IANS) 2024 consensus and the 2024 National Institutes of Health (NIH)/Centers for Disease Control and Prevention (CDC)/Infectious Diseases Society of America (IDSA) guidelines for people with human immunodeficiency virus (HIV).
 
 ## Contents
 - [[#Why Screen]]
@@ -27,7 +28,7 @@ Screening defined high-risk populations for **anal high-grade squamous intraepit
 ## Why Screen
 
 - Anal cancer is **HPV-mediated**, like other lower genital tract cancers.
-- **Target of screening = anal HSIL**, not cancer. Treating anal HSIL cut anal cancer incidence in people with HIV by **almost 60%** (ANCHOR trial, cited by [[asccp-2024-anal-cancer-screening|ASCCP 2024]]).
+- **Target of screening = anal HSIL**, not cancer. Treating anal HSIL cut anal cancer incidence in people with HIV by **almost 60%** (Palefsky *NEJM* 2022, cited by [[asccp-2024-anal-cancer-screening|ASCCP 2024]]).
 - General US population incidence is only **1.7 per 100,000 person-years (p-y)** — too low to screen broadly. Hence risk-group–restricted screening.
 - Risk groups are sorted by **incidence rate relative to that 1.7/100,000 baseline**.
 
@@ -91,10 +92,10 @@ flowchart TD
 
 ### People with HIV (NIH/CDC/IDSA)
 
-Concordant with IANS on *whom* to screen, but not on *how*:
+Agree with IANS on which people with HIV to screen; the stated difference is primary hrHPV testing:
 
 - **All at-risk adults with HIV:** assess **at least annually** for anal symptoms (pain, burning, masses) **+ DARE**.
-- **Age <35, symptomatic or with signs of anal cancer:** **DARE + at least standard anoscopy** (not lab-based screening).
+- **Age <35, symptomatic or with signs of anal cancer:** **DARE + at least standard anoscopy**.
 - **Asymptomatic MSM and transgender women with HIV:** begin **lab-based screening** — cytology alone, or cytology + hrHPV co-testing — at age **35**.
 - **All other people with HIV:** begin at age **45**.
 - **Symptoms or abnormal screening at any age:** refer for **HRA**.
@@ -120,7 +121,7 @@ ASCCP adds no new criteria; its own recommendation is the implementable floor:
 ## Open Questions
 
 - **Primary hrHPV in people with HIV — the two 2024 guidelines disagree.** IANS accepts primary hrHPV testing as a standalone strategy; the NIH/CDC/IDSA panel explicitly did not recommend it in persons with HIV. Same year, same tier — neither supersedes the other. [[asccp-2024-anal-cancer-screening|ASCCP]] reports both without adjudicating.
-- **Management after HRA is not covered** by the ASCCP advisory — what is done with biopsy-proven anal HSIL (ablation, topical therapy, surveillance interval) is in the IANS consensus itself.
+- **Management after HRA is not covered** by the ASCCP advisory — it does not state what is done with biopsy-proven anal HSIL.
 - The ASCCP advisory is a narrative endorsement and attaches **no evidence grades** to its statements.
 
 ## See Also
