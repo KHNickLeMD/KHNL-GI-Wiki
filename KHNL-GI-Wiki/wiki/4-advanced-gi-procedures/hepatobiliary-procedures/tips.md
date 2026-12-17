@@ -3,8 +3,9 @@ title: "TIPS (Transjugular Intrahepatic Portosystemic Shunt)"
 category: advanced-procedure
 tags: [tips, portal-hypertension, variceal-bleeding, refractory-ascites, hepatic-encephalopathy, pspg, ptfe-stent, rto, brto, interventional-radiology]
 created: 2026-07-16
-updated: 2026-12-01
+updated: 2026-12-17
 quality_reviewed: 2026-11-15
+verified: 2026-12-17
 sources: [aasld-2024-tips, baveno-viii-2026-portal-hypertension, aasld-2021-ascites-sbp-hrs, aga-2025-ascites-cirrhosis, aasld-2021-vascular-pvt, wang-2026-eus-ppg-delphi-consensus, baveno-vii-2022-portal-hypertension, aga-2021-bleeding-gastric-varices, ilts-2016-hps-poph, acg-2025-perioperative-cirrhosis]
 ---
 
@@ -96,7 +97,7 @@ sources: [aasld-2024-tips, baveno-viii-2026-portal-hypertension, aasld-2021-asci
 
 | Absolute | Relative | Technically difficult |
 |---|---|---|
-| Congestive heart failure (**American College of Cardiology (ACC)/American Heart Association (AHA) stage C or D**, or **ejection fraction (EF) <50%**) — *the ACC/AHA stage definitions are not given in [[aasld-2024-tips]]; take the stage from the cardiology assessment* | Untreated biliary obstruction | Polycystic liver disease ([[hepatic-cysts]]) |
+| Congestive heart failure (**stage C or D**, or **ejection fraction (EF) <50%**) — *[[aasld-2024-tips]] does not name the staging system or define the stages; take the stage from the cardiology assessment* | Untreated biliary obstruction | Polycystic liver disease ([[hepatic-cysts]]) |
 | Severe pulmonary arterial hypertension (**mean pulmonary arterial pressure [mPAP] >45 mm Hg**) — see [[hepatopulmonary-syndrome-portopulmonary-hypertension]] | **Moderate portopulmonary hypertension (35 ≤ mPAP < 45 mm Hg)** ([[ilts-2016-hps-poph\|ILTS 2016]]) · Uncorrectable severe coagulopathy — see [[cirrhosis-hemostasis]] | Hepatic or portal vein occlusion |
 | Severe **uncontrolled** hepatic encephalopathy | | Intrahepatic tumors |
 | Systemic infection or sepsis | | |
@@ -183,7 +184,7 @@ flowchart TD
 - Risk factors: previous HE, older age, advanced liver dysfunction, [[aki-in-cirrhosis|kidney dysfunction]], hyponatremia, sarcopenia, and a **post-TIPS low PSPG**
 - 8-mm stents (higher post-TIPS PSPG) → lower HE than 10-mm, with similar efficacy against rebleeding and similar patency
 - **Management:** [[lactulose]] + [[rifaximin|rifaximin]] controls the vast majority; refractory → shunt reduction per the algorithm above. **Baveno VIII 6.17** frames the options as **spontaneous shunt embolisation and/or reduction or occlusion of the TIPS**, after precipitants are removed and medical treatment has failed. Refractory overt HE may be a reason to **prioritise [[liver-transplantation|liver transplantation]]** (5.34)
-- **Prophylaxis:** rifaximin **550 mg twice daily started ≤14 days before elective TIPS and continued 6 months** (GS 6) reduced overt HE in a double-blind multicenter trial — 81% of those enrolled had TIPS for ascites and 86% alcohol-related cirrhosis, so extrapolation to bleeding indications and other etiologies is uncertain. **Baveno VIII 6.16 broadens it to *any* elective-TIPS candidate** (LoE 2, strong); Baveno VII 4.9 restricted it to prior overt HE
+- **Prophylaxis:** rifaximin **550 mg twice daily started ≤14 days before elective TIPS for prevention of variceal rebleeding and continued 6 months** (GS 6) reduced overt HE in a double-blind multicenter trial — 81% of those enrolled had TIPS for ascites and 86% alcohol-related cirrhosis, so extrapolation to bleeding indications and other etiologies is uncertain. **Baveno VIII 6.16 broadens it to *any* elective-TIPS candidate** (LoE 2, strong); Baveno VII 4.9 restricted it to prior overt HE
 - **Assess HE history and HE medications before elective TIPS** (6.14) — prior overt HE is **not** an absolute contraindication; individualise (6.15)
 - Concurrent **embolization of large spontaneous portosystemic shunts** decreased overt HE in a randomized trial (GS 5); Baveno VIII 6.12 recommends it for recurrent/persistent HE despite optimal pharmacological therapy, alongside an LT discussion, **particularly when liver function is preserved**
 
@@ -197,7 +198,7 @@ flowchart TD
 
 - **TIPS dysfunction** = loss of portal venous decompression (**PSPG >12 mm Hg**) from thrombosis or stenosis; presents as recurrent variceal bleeding, ascites or hepatic hydrothorax
 - Far more likely with bare metallic stents; with PTFE stent-grafts the usual site of lost patency is the **unstented native hepatic vein** — hence precise placement to the ostium. **PTFE patency >90% at 1 year, 75% at 3 years**
-- **Doppler ultrasound:** first study **1–4 weeks** (usual practice, any indication), then 3 months, 6 months, then every 6 months; **after TIPS for variceal hemorrhage GS 8 narrows the first study to 1 week** (practice description vs scoped recommendation, not a disagreement). Not a routine study — may require tertiary referral
+- **Doppler ultrasound:** after TIPS for prevention or treatment of variceal hemorrhage, first study **1–4 weeks** (usual practice), then 3 months, 6 months, then every 6 months; **after TIPS for variceal hemorrhage GS 8 narrows the first study to 1 week** (practice description vs scoped recommendation, not a disagreement). Not a routine study — may require tertiary referral
 - **Dysfunction prediction rule** (GS 9) — mean maximum portal vein velocity (mVPmax) **<28 cm/s if hepatofugal**, **<39 cm/s if hepatopetal** → venography and pressure measurement; 90% sensitivity, 45% specificity, negative likelihood ratio 0.23; better with clinical parameters (e.g. ascites) added
 - Endovascular evaluation/therapy for Doppler stenosis or occlusion; a **negative Doppler does not preclude** catheter venography when portal-hypertensive signs recur
 - **Ascites recurring after initial clearance → TIPS venogram**, revise if stenosis is found, then periodic Doppler surveillance ([[aasld-2021-ascites-sbp-hrs]])

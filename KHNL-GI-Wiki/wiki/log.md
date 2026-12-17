@@ -6,6 +6,20 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-17] lint | Quality review — release sweep ($10 cap, manual, run 2)
+
+**Queue:** top 10 = 9 NCCN-sourced pages (EULA skip) + `pancreatic-fluid-collection-drainage` (4,224 words — too large for a $10 run with its check). Worked verify-only pages (reviewed, all sources verified) and single-source unlocks instead.
+
+**Pages finished:**
+
+- `sources/aga-2025-cade-colonoscopy` — source-page verify: 3 minor fixes (ADR gain reworded to "may increase", low certainty, Table 2 CI noted; shared-decision line had reversed the panel's rationale; title/citation to printed form). `verified:` set. AI-endoscopy page copy already correct.
+- `sources/asge-2023-esd` — source-page verify: Table 1 rebuilt as a table (management: expanded criterion lost its "<500 µm" submucosal-invasion qualifier, absolute criteria lost "intestinal type ≤2 cm", criterion 7 dropped); curative-resection criteria added; internal abstract/box-vs-Table 2 inconsistencies now listed for all three cancers incl. ulceration in GAC 20–30 mm; citation/authors to printed form. `verified:` set. ESD page copy (line 101) already had the qualifier. Remaining (omission, not error): post-resection surveillance intervals in Figures 1–3 not yet captured on the source page.
+- [[chronic-diarrhea]] — verify-only: 1 management + 8 minor fixes. Management: unsourced stool osmotic-gap cut-points (<50 / >75 mOsm/kg) and formula removed (no ingested source gives them). Minor: definition now BSG 2018 Bristol 5–7 + frequency >4 wk (was uncited Bristol 6–7); EGD trigger restored to ASGE 2010 Rec 4 wording (suspected malabsorption *and* inconclusive colonoscopy); UEG 2025 / BSG 2018 disagreement on SIBO breath testing surfaced; ESR "few settings" not "no role"; history list trimmed to Rome V Figure 3; endocrine panel to BSG (chromogranin A/calcitonin removed); SSRI association, "most common overall" and imaging-for-alarm-features removed as unsourced. `verified:` set. No card copies.
+- [[tips]] — verify-only: 3 minor fixes (heart-failure stage no longer labelled ACC/AHA — source names no system; rifaximin GS 6 scoped to elective TIPS for prevention of variceal rebleeding; 1–4-week Doppler scoped to variceal-hemorrhage TIPS). `verified:` set. Card copy fixed: `cards/…/tips.md` (2 lines, ACC/AHA label removed; `page_updated:` left).
+- [[rifaximin]] — verify-only: 4 minor fixes (removed unsourced "best-studied", "most US prescriptions", "14-day course is common practice"; ACG 2016 high-risk traveler description restored). `verified:` set. No card copies.
+
+---
+
 ## [2026-12-17] lint | Lint pass — 06:00 ($10 cap)
 
 **Ingest:** nothing qualified. 0 source pages at `ingest: partial`; `git status` clean (no untracked `raw/` files from the inbox sync, nothing to commit). Unreferenced non-lecture raw files = the known set (USMSTF/ASGE twins ×7, NCCN ×3 — EULA skip, IANS 2024 — no text layer); lectures gated. Not in backlog mode.

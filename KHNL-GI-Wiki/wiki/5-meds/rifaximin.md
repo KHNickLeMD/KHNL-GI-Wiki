@@ -3,9 +3,10 @@ title: "Rifaximin"
 category: med
 tags: [rifaximin, antibiotic, sibo, ibs, hepatic-encephalopathy, nonabsorbable, gut-selective]
 created: 2026-05-19
-updated: 2026-12-16
+updated: 2026-12-17
 sources: [acg-2026-hepatic-encephalopathy, acg-2026-preventive-care-cirrhosis, baveno-viii-2026-portal-hypertension, baveno-vii-2022-portal-hypertension, aasld-2024-tips, aasld-easl-2014-hepatic-encephalopathy, aga-2022-ibs-d, acg-2020-ibs, aga-2020-sibo, acg-2020-sibo, acg-2026-diverticulitis, aga-2021-colonic-diverticulitis, acg-2016-acute-diarrhea]
 quality_reviewed: 2026-11-15
+verified: 2026-12-17
 ---
 
 ## Contents
@@ -45,7 +46,7 @@ quality_reviewed: 2026-11-15
 | Global IBS-D symptoms | Recommended (Rec 20) | **Strong / moderate** | [[acg-2020-ibs\|ACG 2020]] |
 | IBS-D, initial treatment | Suggested (Rec 2a) | Conditional / moderate | [[aga-2022-ibs-d\|AGA 2022]] |
 | IBS-D, **recurrent symptoms after an initial response** | Retreatment suggested (Rec 2b) | Conditional / moderate | [[aga-2022-ibs-d\|AGA 2022]] |
-| Symptomatic SIBO | Antibiotics to eradicate overgrowth and resolve symptoms; rifaximin is the **best-studied non-absorbable** agent | Conditional / low (antibiotics); rifaximin point is guideline text, ungraded | [[acg-2020-sibo\|ACG 2020]] |
+| Symptomatic SIBO | Antibiotics to eradicate overgrowth and resolve symptoms; rifaximin is the **non-absorbable** option listed (Table 5) | Conditional / low (antibiotics); rifaximin point is guideline text, ungraded | [[acg-2020-sibo\|ACG 2020]] |
 | [[intestinal-methanogen-overgrowth\|Intestinal methanogen overgrowth (IMO)]] | Rifaximin **+ neomycin** more effective than either alone (one retrospective chart review) | Guideline text, ungraded | [[acg-2020-sibo\|ACG 2020]] |
 | Traveler's diarrhea | One of the empiric antibiotic regimens (Table 4) | — | [[acg-2016-acute-diarrhea\|ACG 2016]] |
 | Traveler's diarrhea — chemoprophylaxis | Antibiotic chemoprophylaxis has moderate-to-good effectiveness and **may be considered in high-risk groups for short-term use** (Rec 18) | **Strong / high** | [[acg-2016-acute-diarrhea\|ACG 2016]] |
@@ -62,7 +63,7 @@ quality_reviewed: 2026-11-15
 | IMO | **Rifaximin 400 mg t.i.d. + neomycin 500 mg b.i.d.** | **10 d** | [[acg-2020-sibo\|ACG 2020]] |
 | Traveler's diarrhea | **200 mg t.i.d.** | **3 d** | [[acg-2016-acute-diarrhea\|ACG 2016]] |
 
-**The two tier-1 SIBO doses differ.** [[aga-2020-sibo]] (Gastroenterology, October 2020) is the later 2020 publication, so this page follows its 800–1,200 mg/d regimen; the ACG dose is stated alongside because it is the one most US prescriptions are written for. ACG 2016 gives no rifaximin dose for chemoprophylaxis of traveler's diarrhea.
+**The two tier-1 SIBO doses differ.** [[aga-2020-sibo]] (Gastroenterology, October 2020) is the later 2020 publication, so this page follows its 800–1,200 mg/d regimen; the ACG dose is stated alongside. ACG 2016 gives no rifaximin dose for chemoprophylaxis of traveler's diarrhea.
 
 ## Clinical Use by Indication
 
@@ -88,7 +89,7 @@ quality_reviewed: 2026-11-15
 ### Small Intestinal Bacterial Overgrowth
 
 - The goal is **not eradication** of the small intestinal microbiota but modulation that produces symptomatic improvement; therapy is empiric, and the regimen should cover both aerobic and anaerobic enteric bacteria ([[aga-2020-sibo]]).
-- **A single 7- to 10-day course** improves symptoms for up to several months in **46%–90%** of patients and renders breath tests negative in **20%–75%** ([[aga-2020-sibo]]). A 14-day course is common practice but is stated by neither society for SIBO.
+- **A single 7- to 10-day course** improves symptoms for up to several months in **46%–90%** of patients and renders breath tests negative in **20%–75%** ([[aga-2020-sibo]]).
 - Efficacy: meta-analysis of **32 trials** (7 RCTs, 24 cohort studies, 1 randomized crossover; n=1,331; **only 1 was placebo-controlled**) — intention-to-treat success **70.8%** (confidence interval [CI] 61.4–78.2). Pooled doses ranged **600–1,600 mg/d for 5–28 days** ([[acg-2020-sibo]]). ACG quotes rifaximin efficacy as **61%–78%**.
 - **Recurrence is the rule:** 12.6% at 3 months, 27.5% at 6 months, **43.7% at 9 months** ([[acg-2020-sibo]]) — more likely with **older age, prior appendectomy, or chronic [[proton-pump-inhibitors|proton pump inhibitor (PPI)]] use** ([[aga-2020-sibo]]).
 - **Retreatment has no validated protocol.** For recurrent symptoms, [[aga-2020-sibo]] describes **monthly pulses (first 5–10 days of each month) or continuous therapy with rotating regimens** to limit resistance — expert opinion, no trial support. [[acg-2020-sibo]] likewise reports no universally accepted retreatment protocol.
@@ -102,7 +103,7 @@ quality_reviewed: 2026-11-15
 
 - Effective against diarrheagenic *Escherichia coli*; antibiotic regimens may be combined with [[loperamide]] 4 mg first dose, then 2 mg after each loose stool, **not exceeding 16 mg/24 h** ([[acg-2016-acute-diarrhea]]).
 - **Do not use when invasive diarrhea is suspected** — [[campylobacter-infection|*Campylobacter*]], [[salmonella-infection|*Salmonella*]], [[shigellosis|*Shigella*]] or other invasive causes ([[acg-2016-acute-diarrhea]], Table 4 footnote).
-- Chemoprophylaxis: pooled **relative risk 0.33 (95% CI 0.24–0.45)** = **67% protective efficacy**; attack rate reduced by 22.1% absolute, **NNT ≈ 4.5**. Fluoroquinolones give higher pooled protective efficacy (88%) but a less favorable safety and resistance profile ([[acg-2016-acute-diarrhea]]). ACG 2016 does not define which groups count as high risk.
+- Chemoprophylaxis: pooled **relative risk 0.33 (95% CI 0.24–0.45)** = **67% protective efficacy**; attack rate reduced by 22.1% absolute, **NNT ≈ 4.5**. Fluoroquinolones give higher pooled protective efficacy (88%) but a less favorable safety and resistance profile ([[acg-2016-acute-diarrhea]]). ACG 2016 does not list specific high-risk groups; it says travelers at high risk for traveler's diarrhea and susceptible to serious health consequences, or whose illness may critically impact the purpose of travel, may benefit from chemoprophylaxis.
 
 ## Where Rifaximin Is Not Indicated
 

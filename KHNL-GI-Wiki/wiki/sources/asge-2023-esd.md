@@ -3,17 +3,18 @@ title: "ASGE Guideline: ESD for Early Esophageal and Gastric Cancer (2023)"
 category: source
 tags: [esd, emr, esophageal-cancer, gastric-adenocarcinoma, endoscopic-resection, guideline, asge]
 created: 2026-06-04
-updated: 2026-09-06
+updated: 2026-12-17
 sources: []
 raw: "GI Guidelines/ASGE/ASGE 2023 ESD for Early Esophageal & Gastric Cancer.pdf"
+verified: 2026-12-17
 ---
 
 # ASGE Guideline: Endoscopic Submucosal Dissection (ESD) for Early Esophageal & Gastric Cancer (2023)
 
 ## Bibliographic Info
 
-- **Article:** [ASGE Standards of Practice Committee. ASGE Guideline: ESD for Early Esophageal and Gastric Cancer (2023). Gastrointestinal Endoscopy.](https://doi.org/10.1016/j.gie.2023.03.015)
-- **Authors:** ASGE Standards of Practice Committee
+- **Article:** [Forbes N, Elhanafi SE, Al-Haddad MA, et al.; ASGE Standards of Practice Committee. American Society for Gastrointestinal Endoscopy guideline on endoscopic submucosal dissection for the management of early esophageal and gastric cancers: summary and recommendations. Gastrointest Endosc 2023;98:271-84.](https://doi.org/10.1016/j.gie.2023.03.015)
+- **Authors:** Forbes N, Elhanafi SE, Al-Haddad MA, et al., for the ASGE Standards of Practice Committee
 - **Year:** 2023
 - **Journal:** Gastrointestinal Endoscopy
 - **DOI:** [10.1016/j.gie.2023.03.015](https://doi.org/10.1016/j.gie.2023.03.015)
@@ -45,9 +46,17 @@ This guideline positions **endoscopic submucosal dissection (ESD)** versus endos
 
 > ⚠ **Read the size thresholds from the table, not from a summary.** The guideline **makes no recommendation** for GAC <20 mm or ESCC ≤15 mm (they are not "either ESD or EMR"), prefers ESD in the **GAC 20–30 mm** band, and splits EAC at **>20 mm / ≤20 mm** (Table 2). The EAC threshold is the one that matters clinically — it is what divides American Society for Gastrointestinal Endoscopy (ASGE) 2023 from [[aga-2024-barretts-eet]], which selects by morphology and prior failure rather than by size (see [[barretts-esophagus]]).
 >
-> **Abstract vs Table 2 wording differ within the source itself.** The abstract says that for ESCC "similar lesions ≤15 mm, the ASGE suggests **either ESD or EMR**," while Table 2 says the ASGE "**does not make a recommendation** for or against either." Both are reproduced here; the table is the formal recommendation set.
+> **Abstract / question boxes vs Table 2 wording differ within the source itself.** For the small-lesion bands (ESCC ≤15 mm, EAC ≤20 mm, GAC <20 mm) the abstract and question boxes say the ASGE "suggests **either ESD or EMR**," while Table 2 says it "**does not make a recommendation** for or against either." For GAC 20–30 mm, Table 2 says nonulcerated, but the Question 3a box says "with or without ulceration." For surgery in GAC, Table 2 says "under 30 mm"; the Question 3b box says ≤3 cm. All are reproduced here; the table is the formal recommendation set.
 
-**Also in the source:** absolute and expanded ESD criteria for gastric lesions (Table 1) — mucosal adenocarcinoma / high-grade dysplasia, intestinal type G1–G2 any size without ulceration, submucosally invasive intestinal type G1–G2, intestinal type G1–G2 ≤3 cm with ulceration, and diffuse type G3–G4 ≤2 cm without ulceration. Clinical care algorithms are Figures 1–3 (ESCC, EAC, GAC).
+**Table 1 — gastric ESD criteria and curative resection (ungraded definitions):**
+
+| Term | Definition (Table 1) |
+|---|---|
+| Absolute criteria (gastric) | Mucosal adenocarcinoma (and lesions with high-grade dysplasia), G1 or G2 differentiation; **must be intestinal type measuring ≤2 cm** |
+| Expanded criteria (gastric) | Mucosal adenocarcinoma / high-grade dysplasia G1–G2 · intestinal type G1–G2, **any size, without ulceration** · intestinal type G1–G2, **submucosally invasive (<500 µm)** · intestinal type G1–G2, **≤3 cm, with ulceration** · diffuse type G3–G4, **≤2 cm, without ulceration** · en-bloc resection for lesions at risk for submucosally invasive cancer |
+| Curative resection (clinical success) | All of: R0 margins · well (G1) or moderate (G2) differentiation · no lymphovascular invasion · no deep invasion beyond the submucosa |
+
+Clinical care algorithms (including post-resection surveillance) are Figures 1–3 (ESCC, EAC, GAC).
 
 ---
 

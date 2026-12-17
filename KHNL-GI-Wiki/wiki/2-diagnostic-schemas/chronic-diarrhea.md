@@ -3,9 +3,10 @@ title: "Chronic Diarrhea"
 category: diagnostic-schema
 tags: [diarrhea, chronic, malabsorption, secretory, osmotic, inflammatory, steatorrhea, ibs]
 created: 2026-06-04
-updated: 2026-11-29
+updated: 2026-12-17
 sources: [asge-2010-diarrhea, acg-2016-acute-diarrhea, aga-2020-sibo, aga-2019-lab-evaluation-functional-diarrhea-ibs-d, aga-2023-alpha-gal-syndrome, rome-v-2026-bowel-disorders, lenti-2025-ueg-malabsorption-part-1, bsg-2018-chronic-diarrhoea]
 quality_reviewed: 2026-11-16
+verified: 2026-12-17
 ---
 
 ## Contents
@@ -29,7 +30,7 @@ quality_reviewed: 2026-11-16
 
 ## Definition / Scope
 
-- **Definition:** decreased stool consistency (loose or watery) lasting **>4 weeks**. Defined by **stool consistency** ([[bristol-stool-form-scale|Bristol]] 6–7), not frequency alone.
+- **Definition:** persistent alteration from the norm with stool consistency between [[bristol-stool-form-scale|Bristol]] types **5 and 7** and increased frequency, for **>4 weeks** (non-US British Society of Gastroenterology [BSG] 2018, [[bsg-2018-chronic-diarrhoea]]).
 - **Diarrhea in adults** — abnormal stool weight **>200 g/day**, loose or liquid consistency, and/or frequency **>3 times/day** ([[asge-2010-diarrhea]]).
 - **Why the duration matters:** it separates chronic diarrhea from [[acute-diarrhea]] (<14 days) and persistent diarrhea (14–30 days), and shifts the differential away from infection toward non-infectious causes.
 - **Must be distinguished from:**
@@ -56,17 +57,15 @@ The framework below classifies by **stool character** — watery, inflammatory, 
 
 ### Mechanistic Classification
 
-*The guidelines cited on this page do not define the secretory/osmotic/inflammatory/fatty scheme, give the stool osmotic-gap formula, or set its cut-points, and none prints a numeric Bristol cut-off for diarrhea. Use the table to organise the differential, not as a decision rule.*
+*The guidelines cited on this page do not define the secretory/osmotic/inflammatory/fatty scheme, give the stool osmotic-gap formula, or set its cut-points. Use the table to organise the differential, not as a decision rule.*
 
 | Type | Mechanism | Stool osmotic gap | Fasting response |
 |---|---|---|---|
-| **Secretory** | Net ion/fluid secretion | **Low** (<50 mOsm/kg) | Persists with fasting |
-| **Osmotic** | Unabsorbed osmotically active solute | **High** (>75 mOsm/kg) | Improves with fasting |
+| **Secretory** | Net ion/fluid secretion | Low | Persists with fasting |
+| **Osmotic** | Unabsorbed osmotically active solute | High | Improves with fasting |
 | **Inflammatory** | Mucosal injury/exudation | Variable; blood/leukocytes | Persists |
 | **Fatty (malabsorptive)** | Fat maldigestion/malabsorption | High; ↑ fecal fat | Improves with fasting |
 | **Dysmotility** | Altered transit (e.g. IBS, hyperthyroidism) | Variable | Variable |
-
-**Stool osmotic gap** = 290 − 2 × (stool Na⁺ + stool K⁺).
 
 ---
 
@@ -74,9 +73,9 @@ The framework below classifies by **stool character** — watery, inflammatory, 
 
 ### Watery — Secretory
 
-- **[[microscopic-colitis|Microscopic colitis]]** — collagenous and lymphocytic; older women; normal-appearing [[colonoscopy]] requiring random biopsies; nonsteroidal anti-inflammatory drug (NSAID) / [[proton-pump-inhibitors|proton pump inhibitor (PPI)]] / selective serotonin reuptake inhibitor (SSRI) association
+- **[[microscopic-colitis|Microscopic colitis]]** — collagenous and lymphocytic; older women; normal-appearing [[colonoscopy]] requiring random biopsies; nonsteroidal anti-inflammatory drug (NSAID) / [[proton-pump-inhibitors|proton pump inhibitor (PPI)]] association ([[rome-v-2026-bowel-disorders]])
 - **[[bile-acid-diarrhea|Bile acid diarrhea]]** — post-cholecystectomy, ileal disease/resection ([[crohns-disease]]), or idiopathic (overlaps IBS with predominant diarrhea [IBS-D])
-- **[[irritable-bowel-syndrome|IBS-D]]** — a positive Rome IV/V diagnosis, not pure exclusion; most common overall
+- **[[irritable-bowel-syndrome|IBS-D]]** — a positive Rome IV/V diagnosis, not pure exclusion
 - **[[postinfectious-ibs|Post-infectious IBS]]** — new-onset IBS-D following an episode of infectious gastroenteritis
 - **[[functional-diarrhea|Functional diarrhea]]** — loose/watery stools in >25% of stools *without* predominant abdominal pain; the formal exclusion from IBS-D ([[rome-v-2026-bowel-disorders]])
 - Endocrine — hyperthyroidism, **[[gastroenteropancreatic-neuroendocrine-tumors|carcinoid syndrome]]**, VIPoma, gastrinoma ([[peptic-ulcer-disease|Zollinger-Ellison]]), Addison's disease, medullary thyroid carcinoma
@@ -135,13 +134,13 @@ flowchart TD
 What the flowchart cannot carry:
 
 1. **Confirm true diarrhea** — exclude [[fecal-incontinence|fecal incontinence]], pseudodiarrhea and overflow from constipation.
-2. **History and medication review** — onset and duration; whether symptoms began after infection, antibiotic use, surgery, or acute/chronic stress; travel; family history; dietary carbohydrates and sugar alcohols; laxatives; alcohol; systemic symptoms ([[rome-v-2026-bowel-disorders]]).
+2. **History and medication review** — onset and duration; whether symptoms began after infection, antibiotic use, surgery, or acute/chronic stress, trauma or travel; diet (FODMAPs); alcohol ([[rome-v-2026-bowel-disorders]]).
 3. **Route by stool category** once the initial tests return:
    - **Inflammatory** (raised calprotectin, blood) → [[colonoscopy]] with biopsies for IBD; biopsy even when the mucosa looks normal, to catch [[microscopic-colitis]].
-   - **Fatty** (raised fecal fat) → confirm celiac disease, **fecal elastase** for [[exocrine-pancreatic-insufficiency|exocrine pancreatic insufficiency (EPI)]], small-bowel imaging/biopsy, consider SIBO breath testing.
-   - **Watery, secretory** → bile acid sequestrant trial ([[bile-acid-diarrhea]]), microscopic colitis biopsies, endocrine workup (chromogranin A, gastrin, vasoactive intestinal peptide (VIP), urinary 5-hydroxyindoleacetic acid (5-HIAA)) if features suggest.
+   - **Fatty** (raised fecal fat) → confirm celiac disease, **fecal elastase** for [[exocrine-pancreatic-insufficiency|exocrine pancreatic insufficiency (EPI)]], small-bowel imaging/biopsy, consider SIBO testing (see below).
+   - **Watery, secretory** → bile acid sequestrant trial ([[bile-acid-diarrhea]]), microscopic colitis biopsies, endocrine workup (fasting gut hormone profile incl. gastrin and vasoactive intestinal peptide [VIP]; urinary 5-hydroxyindoleacetic acid [5-HIAA]) if features suggest ([[bsg-2018-chronic-diarrhoea]]).
    - **Watery, osmotic** → dietary elimination (lactose, fructose, sorbitol), screen for surreptitious laxatives (stool magnesium/phosphate).
-     - **Suspected factitious diarrhea** (non-US British Society of Gastroenterology [BSG] 2018; level 5, weak): laxative screen — **urine** anthraquinones, bisacodyl, phenolphthalein; **stool** magnesium and phosphate; **repeat** it (laxatives may be taken intermittently); Figure 1 adds: consider in-patient observation. Stool alkalinisation assays are insufficiently sensitive and should be abandoned ([[bsg-2018-chronic-diarrhoea]]).
+     - **Suspected factitious diarrhea** (non-US BSG 2018; level 5, weak): laxative screen — **urine** anthraquinones, bisacodyl, phenolphthalein; **stool** magnesium and phosphate; **repeat** it (laxatives may be taken intermittently); Figure 1 adds: consider in-patient observation. Stool alkalinisation assays are insufficiently sensitive and should be abandoned ([[bsg-2018-chronic-diarrhoea]]).
 4. **Make a positive diagnosis** when [[irritable-bowel-syndrome|IBS with predominant diarrhea]] or [[functional-diarrhea|functional diarrhea]] criteria are met with a normal alarm screen, calprotectin and celiac serology. IBS is **not a diagnosis of exclusion**, and negative tests do not reliably reassure ([[rome-v-2026-bowel-disorders]]).
 
 ---
@@ -180,21 +179,20 @@ What the flowchart cannot carry:
 > AGA 2019 sets **50 µg/g** to maximise sensitivity for IBD (sensitivity [Sn] 0.81, specificity [Sp] 0.87) and warns that **100–164 µg/g** markedly decreases sensitivity without meaningfully improving specificity. Rome V 2026 reads the same test in bands — **<100 normal, ≥250 abnormal** — and reports that **≤50 µg/g** carries a **99.8% negative predictive value (NPV) but only 9% positive predictive value** for IBD vs IBS. Rome V is the newer document and the one this page follows; a result between the two is not an answer either way ([[rome-v-2026-bowel-disorders]], [[aga-2019-lab-evaluation-functional-diarrhea-ibs-d]]).
 
 - **Lactoferrin and ESR are rated differently by the two guidelines.** AGA 2019 offers lactoferrin (4.0–7.25 µg/g: Sn 0.79, Sp 0.93, wide confidence interval [CI] 0.63–0.99) as an equal alternative to calprotectin; Rome V 2026 reports that **ESR and fecal lactoferrin add little** to differentiating IBS from IBD, and that **CRP <0.5 mg/dL** carries a **<1% probability of IBD**. Calprotectin is the marker to send.
-- **CRP's one legitimate use:** when calprotectin/lactoferrin are unavailable or not covered by insurance, CRP (Sn 0.73, Sp 0.78) is a reasonable fallback IBD screen. ESR has essentially no such role — it performed worse than CRP.
+- **CRP's one legitimate use:** when calprotectin/lactoferrin are unavailable or not covered by insurance, CRP (Sn 0.73, Sp 0.78) is a reasonable fallback IBD screen. There are few settings where ESR is an appropriate IBD screen — it performed worse than CRP.
 - **Why only *Giardia* survives the stool-parasite cull:** antigen and PCR assays reach **>95% sensitivity and specificity** and treatment is straightforward. Routine O&P outside a travel context is "highly unlikely to identify important causes of chronic watery diarrhea."
 - **Celiac positives still need tissue.** A positive serology warrants duodenal biopsy; in adults, confirm by small-bowel biopsy **before** committing the patient to a gluten-free diet. IgA-deficiency cover = quantitative IgA level (normal confirms the negative), or immunoglobulin G (IgG)-tTG / IgG or IgA deaminated gliadin peptides.
 - **The anti-CdtB/anti-vinculin verdict is a gap, not a veto.** Specificity ~90%, sensitivity only **20–40%** — a positive is informative, a negative is not. AGA takes no position either way; Rome V says do not order it routinely.
 
 ### Individual tests
 
-- **Stool electrolytes & osmotic gap** — secretory (<50) vs. osmotic (>75 mOsm/kg).
 - **Fecal fat** (qualitative Sudan stain / quantitative 72-h) — confirms steatorrhea/malabsorption.
 - **Fecal elastase-1** — low in [[exocrine-pancreatic-insufficiency|exocrine pancreatic insufficiency]]; the cutoffs that make the call (**<100 µg/g** = EPI, **100–200 µg/g** = indeterminate, and the semi-solid-stool requirement) live on that page. Commonly secondary to [[chronic-pancreatitis]].
 - **Fecal alpha-1 antitrypsin** — resists digestion; raised stool concentration is consistent with **protein-losing enteropathy**. Fecal steatocrit (random spot stool) is a semiquantitative alternative to quantitative fecal fat ([[lenti-2025-ueg-malabsorption-part-1]]).
 - **[[clostridioides-difficile|C. difficile]] testing** and **[[giardiasis|Giardia]] / [[cryptosporidiosis|Cryptosporidium]] antigen** — chronic infectious causes. Broad O&P only with travel/immigration history (see table above).
 - **Bile acid testing** — availability, not accuracy, picks the test; the assay menu and its limits live on [[bile-acid-diarrhea]]. None is widely available or Food and Drug Administration (FDA)-approved, so an **empiric trial of a bile acid binder** is reasonable, with clinical response taken as support for the diagnosis ([[aga-2019-lab-evaluation-functional-diarrhea-ibs-d]]).
-- **Endocrine panel** — TSH; chromogranin A, gastrin, VIP, calcitonin, urinary 5-HIAA when a neuroendocrine secretory cause is suspected.
-- **SIBO breath testing** ([[small-intestinal-bacterial-overgrowth]]) and small-bowel imaging (computed tomography enterography [CTE]/magnetic resonance enterography [MRE]) in malabsorptive/post-surgical patients. Interpret cautiously: [[aga-2020-sibo]] gives **no positivity threshold**, notes "wide discrepancies in thresholds," and reports that **lactulose yields more positives than glucose or culture**. Aspirate culture threshold **>10³ colony-forming units (CFU)/mL coliforms on fresh aspirate**.
+- **Endocrine panel** — TSH; fasting gut hormone profile (gastrin, VIP) and urinary 5-HIAA when a neuroendocrine secretory cause is suspected ([[bsg-2018-chronic-diarrhoea]]).
+- **SIBO breath testing** ([[small-intestinal-bacterial-overgrowth]]) and small-bowel imaging (computed tomography enterography [CTE]/magnetic resonance enterography [MRE]) in malabsorptive/post-surgical patients. Interpret cautiously: [[aga-2020-sibo]] gives **no positivity threshold**, notes "wide discrepancies in thresholds," and reports that **lactulose yields more positives than glucose or culture**. Aspirate culture threshold **>10³ colony-forming units (CFU)/mL coliforms on fresh aspirate**. Non-US guidance disagrees on breath testing: United European Gastroenterology (UEG) 2025 (Statement 4.2.4) finds the evidence does not support it for diagnosing SIBO ([[lenti-2025-ueg-malabsorption-part-1]]), and BSG 2018 recommends an empirical antibiotic trial rather than routine hydrogen/methane breath testing (level 3, strong) ([[bsg-2018-chronic-diarrhoea]]); AGA 2020, the US source, governs here.
 - **Fecal calprotectin does not detect SIBO** — [[aga-2020-sibo]] **best practice advice (BPA) 3**: insufficient evidence to use inflammatory markers for that purpose. It remains valid for separating inflammatory from functional causes above.
 
 ### Role of Endoscopy
@@ -208,14 +206,14 @@ What the flowchart cannot carry:
   - **Flexible sigmoidoscopy is the reasonable first test in three situations** — pregnancy, significant comorbidity, or predominantly left-sided symptoms (tenesmus, urgency) — but may miss right-sided organic disease ([[asge-2010-diarrhea]]).
   - **Escalate to full colonoscopy for any of:** inconclusive findings, persistent symptoms, large-volume blood loss, or suspected inflammatory bowel disease or colorectal cancer ([[asge-2010-diarrhea]]).
 - **Intubate the terminal ileum (TI)** during colonoscopy. On routine biopsy of a normal-appearing TI, ASGE 2010 makes **no recommendation either way** — the data are insufficient to decide, and the yield is likely low (0%–4.2%).
-- **EGD + small-bowel biopsy** when colonoscopy is inconclusive, malabsorption is suspected, or [[celiac-disease|celiac]] serology is positive; obtain **≥4 duodenal biopsies** for suspected celiac (even if endoscopically normal).
+- **EGD + small-bowel biopsy** for chronic diarrhea or suspected malabsorption **with an inconclusive colonoscopy with biopsy**, or with positive [[celiac-disease|celiac]] serology (ASGE 2010); obtain **≥4 duodenal biopsies** for suspected celiac (even if endoscopically normal).
 - **Capsule endoscopy and enteroscopy are NOT recommended** for routine chronic-diarrhea evaluation (modest yield, no tissue, retention risk); reserve [[device-assisted-enteroscopy|enteroscopy]] for nondiagnostic small-bowel disease.
 
 ---
 
 ## Red Flags / Alarm Features
 
-Any of these takes the patient out of the selective-testing pathway above and prompts structural evaluation (colonoscopy ± cross-sectional imaging). Their predictive value for organic disease is **modest**, partly because features such as nocturnal symptoms are imprecisely defined ([[rome-v-2026-bowel-disorders]]):
+Any of these takes the patient out of the selective-testing pathway above and prompts structural evaluation. Their predictive value for organic disease is **modest**, partly because features such as nocturnal symptoms are imprecisely defined ([[rome-v-2026-bowel-disorders]]):
 
 - **Anemia** (see [[iron-deficiency-anemia]])
 - **Rectal bleeding** — clarify the pattern: blood mixed with stool vs only on the toilet paper
