@@ -3,12 +3,13 @@ title: "Hepatic Encephalopathy"
 category: disease-script
 tags: [hepatic-encephalopathy, HE, cirrhosis, ammonia, lactulose, rifaximin, TIPS, portal-hypertension, ACLF, minimal-HE, covert-HE, overt-HE, portosystemic-shunting, brain-dysfunction, west-haven, bristol-stool-scale, sarcopenia]
 created: 2026-05-28
-updated: 2026-11-15
+updated: 2026-12-17
 quality_reviewed: 2026-11-15
+verified: 2026-12-17
 sources: [aasld-easl-2026-aclf-global-consensus, acg-2026-hepatic-encephalopathy, acg-2026-preventive-care-cirrhosis, baveno-viii-2026-portal-hypertension, aasld-easl-2014-hepatic-encephalopathy, baveno-vii-2022-portal-hypertension, ishen-2013-nutrition-hepatic-encephalopathy, aasld-2024-aclf]
 ---
 
-Hepatic encephalopathy (HE) is **brain dysfunction caused by liver insufficiency and/or portosystemic shunting** — a continuum from subclinical change to coma, not a single entity ([[aasld-easl-2014-hepatic-encephalopathy]]). It occurs without [[cirrhosis]] when simple shunting is present. The American College of Gastroenterology (ACG) 2026 reframes HE as a [[disorders-of-gut-brain-interaction|disorder of gut–brain interaction]] and de-emphasizes ammonia throughout ([[acg-2026-hepatic-encephalopathy]]).
+Hepatic encephalopathy (HE) is **brain dysfunction caused by liver insufficiency and/or portosystemic shunting** — a continuum from subclinical change to coma, not a single entity ([[aasld-easl-2014-hepatic-encephalopathy]]). It occurs without [[cirrhosis]] when simple shunting is present. The American College of Gastroenterology (ACG) 2026 reframes HE as a multiorgan disorder of the gut–brain axis and de-emphasizes ammonia throughout ([[acg-2026-hepatic-encephalopathy]]).
 
 ## Contents
 - [[#Assessment]]
@@ -60,7 +61,7 @@ Hepatic encephalopathy (HE) is **brain dysfunction caused by liver insufficiency
 | Minimal | Covert HE | Psychometric/neurophysiological abnormalities only | Abnormal testing; no clinical HE |
 | Grade 1 | Covert HE | Trivial lack of awareness; euphoria/anxiety; shortened attention span; altered sleep rhythm; impaired addition/subtraction | Oriented; cognitive/behavioral decay perceived by caregivers |
 | Grade 2 | Overt HE | Lethargy/apathy; disorientation for time; personality change; dyspraxia; asterixis | Disoriented for time (≥3 of: day of month, day of week, month, season, year) |
-| Grade 3 | Overt HE | Somnolence to semistupor, responsive to stimuli; confusion; bizarre behavior; gross disorientation | Disoriented for space (country, state, city, or place) |
+| Grade 3 | Overt HE | Somnolence to semistupor, responsive to stimuli; confusion; bizarre behavior; gross disorientation | Disoriented for space (≥3 wrong: country, state, city, or place) |
 | Grade 4 | Overt HE | Coma | No response even to painful stimuli |
 
 - Grade on presentation **and throughout the hospital course**; add the Glasgow Coma Scale (GCS) where consciousness is significantly impaired (ACG 2026).
@@ -83,7 +84,7 @@ Characterize **every bout along all five axes** — the 2014 four axes plus a fi
 
 - **Episodic precipitants, by decreasing frequency:** infections > [[upper-gi-bleeding|gastrointestinal (GI) bleeding]] > diuretic overdose > electrolyte disorder > constipation > unidentified.
 - **Recurrent:** electrolyte disorder > infections > unidentified > constipation > diuretic overdose > GI bleeding.
-- *Infections dominate, but only unpublished case series support that ranking (Table 3, [[aasld-easl-2014-hepatic-encephalopathy]]).*
+- *Ranking modified from a 1998 study; more recent unpublished case series confirm the dominant role of infections (Table 3, [[aasld-easl-2014-hepatic-encephalopathy]]).*
 
 ---
 
@@ -99,7 +100,7 @@ Characterize **every bout along all five axes** — the 2014 four axes plus a fi
 - **Metabolic** — hypoglycemia, ketoacidosis, hyperosmolar states, lactic acidosis, uremic encephalopathy, hypoxic/hypercapnic encephalopathy
 - **Electrolyte** — hyponatremia (independent HE risk factor), hypercalcemia; hyponatremia, hyperglycemia and sepsis can each cause encephalopathy *or* precipitate HE
 - **Toxic** — alcohol intoxication/withdrawal; benzodiazepines, neuroleptics, opioids; carbon monoxide, heavy metals
-- **Wernicke encephalopathy** — ataxia, confusion, memory loss occur in **both**; **nystagmus, ptosis, paralysis of lateral conjugate gaze** point to Wernicke's. Parenteral thiamine is mandatory when suspected and precedes intravenous (IV) glucose; suspect deficiency in [[alcohol-associated-liver-disease|alcohol-associated liver disease]] and end-stage cirrhosis of any cause ([[ishen-2013-nutrition-hepatic-encephalopathy|ISHEN 2013]])
+- **Wernicke encephalopathy** — ataxia, confusion, memory loss occur in **both**; **nystagmus, ptosis, paralysis of lateral conjugate gaze** point to Wernicke's. Parenteral thiamine is mandatory when suspected ([[ishen-2013-nutrition-hepatic-encephalopathy|ISHEN 2013]]); in any doubt, give thiamine intravenously (IV) before glucose-containing solutions — deficiency also occurs with malnutrition in end-stage cirrhosis of any cause, not only [[alcohol-associated-liver-disease|alcohol-associated liver disease]] ([[aasld-easl-2014-hepatic-encephalopathy]])
 - **Neurological** — intracranial bleed, stroke, head trauma/falls, neuroinfection, malignancy, nonconvulsive seizures (electroencephalography [EEG])
 - **Endocrine** — thyroid disease, adrenal insufficiency, panhypopituitarism
 - **Psychiatric** — acute psychosis, dementia; **severe metabolic stress** — organ failure, systemic inflammation
@@ -133,7 +134,7 @@ Initial evaluation answers three questions (ACG 2026): **how severe** (sets leve
 ### Diagnosing Minimal and Covert HE
 
 - **Single-test strategy, not a 2-test combination** (Rec 1, *conditional, very low*) — supersedes the 2014 advice to use ≥2 modalities.
-- **Who to prioritize for testing** (Key concept 3) — cirrhosis plus ≥1 of: hypoalbuminemia · decompensation ([[ascites]], [[variceal-upper-gi-bleeding|variceal bleeding]] or [[jaundice]]) · clinically significant [[portal-hypertension|portal hypertension]] or portosystemic shunts · cognitive complaints, poor concentration, impaired quality of life (QoL), navigation problems/traffic violations, falls · operating heavy machinery · commercial drivers and pilots. *2014 Rec 8 (Grade III, B, 2) likewise limited testing to impaired QoL or employment/public-safety implications.*
+- **Who to prioritize for testing** (Key concept 3) — cirrhosis plus ≥1 of: hypoalbuminemia · decompensation ([[ascites]], [[variceal-upper-gi-bleeding|variceal bleeding]] or [[jaundice]]) · clinically significant [[portal-hypertension|portal hypertension]] or portosystemic shunts · cognitive complaints, poor concentration, impaired quality of life (QoL), navigation problems/traffic violations, falls · operating heavy machinery · commercial drivers and pilots. *2014 Rec 8 (Grade III, B, 2) likewise targeted testing at those who would most benefit, such as impaired QoL or employment/public-safety implications.*
 - **Choose by local expertise and available norms** (Key concept 6):
 
 | Test | Resources / time | Domains | Reported MHE/CHE prevalence | Utility / caveats |
@@ -143,7 +144,7 @@ Initial evaluation answers three questions (ACG 2026): **how severe** (sets leve
 | **Animal naming test** | None; 1 min | Memory, verbal retrieval, recall self-monitoring | 30%–40% | Predicts OHE and death; transcultural but **not specific** |
 | **Critical flicker frequency** | Viewing chamber, or smartphone + light source | Visual tract integrity, reaction time | 40%–55% | Predicts OHE and death; **invalid if visual acuity impaired** |
 
-*Table 4, [[acg-2026-hepatic-encephalopathy]].* Also acceptable (Key concept 6; [[aasld-easl-2014-hepatic-encephalopathy]]): the psychometric hepatic encephalopathy score (most widely used, validated in many countries), the inhibitory control test (needs highly functional patients), continuous reaction time, the SCAN test, and EEG (sensitive but nonspecific).
+*Table 4, [[acg-2026-hepatic-encephalopathy]].* Also acceptable (Key concept 6; [[aasld-easl-2014-hepatic-encephalopathy]]): the psychometric hepatic encephalopathy score (developed in Germany, translated for use in many countries), the inhibitory control test (needs highly functional patients), continuous reaction time, the SCAN test, and EEG (sensitive but nonspecific).
 
 - **Do not substitute the MMSE or MoCA.** Both can be abnormal in CHE and **no threshold separates the CHE spectrum from delirium or dementia**; they add nothing to CHE-dedicated testing. Refer when mild cognitive impairment, dementia or delirium is suspected.
 
@@ -162,7 +163,7 @@ Initial evaluation answers three questions (ACG 2026): **how severe** (sets leve
 Improvement is expected within **24–48 h**. Delirium persisting **beyond 48–72 h** despite adequate bowel movements and reversed precipitants (Key concept 12) → three tracks:
 
 1. **Alternative diagnosis** — recheck ammonia (normal/low argues against HE); recent head trauma, falls, seizures, surgery.
-2. **Undiagnosed precipitant** — electrolytes, [[aki-in-cirrhosis|renal failure]], centrally acting or recreational drugs (urine drug screen, phosphatidylethanol), overt GI bleeding, and above all **infection** (pan-culture, paracentesis, chest x-ray) — OHE will not improve until the infection is treated.
+2. **Undiagnosed precipitant** — electrolytes, [[aki-in-cirrhosis|renal failure]], centrally acting or recreational drugs (urine drug screen, phosphatidylethanolamine testing as printed by ACG), overt GI bleeding, and above all **infection** (pan-culture, paracentesis, chest x-ray) — OHE will not improve until the infection is treated.
 3. **Shunts** — **cross-sectional imaging** for a prior transjugular intrahepatic portosystemic shunt (TIPS) vs **spontaneous portosystemic shunts (SPSS)**; SPSS are present in **46%–71%** of medically refractory HE vs 14% without.
 
 ---
@@ -198,7 +199,7 @@ Adjusting treatment early prevents progression and aspiration pneumonia.
 Four elements, started together ([[aasld-easl-2014-hepatic-encephalopathy]], Recs 14–17, Grade II-2, A, 1): care for altered consciousness · treat alternative causes · correct precipitants (**nearly 90% respond to precipitant correction alone**) · start empirical HE therapy.
 
 - **[[lactulose]] first-line** (Rec 7, *strong, moderate*; 2014 Rec 19, Grade II-1, B, 1): **10–20 g (15–30 mL) every 2 h** until 2 soft bowel movements (BMs), then **2–4× daily** for 2–3 BMs/day. Grade 3–4, unable to swallow or aspiration risk → nasogastric dosing or enema; **impaired GI motility → rectal route may be preferable** (2026 consensus). Enema recipe, overuse harms, ICU titration: [[lactulose]].
-- **Add [[rifaximin]] 550 mg twice daily** (Rec 9, *conditional, low*) — combination gave higher complete reversal, shorter stay and lower mortality than lactulose alone.
+- **Add [[rifaximin]]** (Rec 9, *conditional, low*; ACG gives no acute-treatment dose — 550 mg twice daily is the FDA-approved dose for reducing recurrence risk) — combination gave higher complete reversal, shorter stay and lower mortality than lactulose alone.
 - **Critically ill already on broad-spectrum antibiotics: no routine rifaximin add-on** (2026 consensus; ACG 2026) — a double-blind trial found similar OHE reversal with antibiotics alone.
 - **Grade 3–4: IV L-ornithine L-aspartate (LOLA) added to lactulose + rifaximin** lowered HE grade, shortened recovery and reduced 28-day mortality (2026 consensus, ungraded); unavailable in many countries.
 - **Intubated: short-acting sedation (propofol, dexmedetomidine), avoid benzodiazepines** (Statement 42, B1) — minimum dose, interrupted regularly for neurological reassessment.
@@ -210,7 +211,7 @@ Four elements, started together ([[aasld-easl-2014-hepatic-encephalopathy]], Rec
 - **Lactulose titrated to 2–3 soft BMs daily is outpatient first-line** (Rec 10, *strong, high*; 2014 Rec 25, Grade II-1, A, 1).
 - **Titrate with the [[bristol-stool-form-scale|Bristol Stool Scale (BSS)]] plus BM frequency** to reduce readmissions (Rec 11, *conditional, very low*). **BSS ≥5 → cut lactulose back, or add rifaximin if already on it. BSS ≥5 *before* starting lactulose → consider a non-laxative therapy de novo.**
 - Breakthrough HE on lactulose is usually **nonadherence or dehydration**.
-- **Outpatient rifaximin to prevent recurrence** (Rec 12, *conditional, low*; 2014 Rec 20, Grade I, A, 1); **recurrent episodes on lactulose maintenance → add rifaximin** (Rec 13, *strong, high*; 2014 Rec 26 placed this after the second episode). Trial data: [[rifaximin]].
+- **Outpatient rifaximin to prevent recurrence** (Rec 12, *conditional, low*; 2014 Rec 20, Grade I, A, 1, was for rifaximin as add-on to lactulose — 2014: no solid data for rifaximin alone); **recurrent episodes on lactulose maintenance → add rifaximin** (Rec 13, *strong, high*; 2014 Rec 26 placed this after the second episode). Trial data: [[rifaximin]].
 - **Combination beats monotherapy** where dual therapy is tolerated. Cost drives adherence — brief lapses in rifaximin are associated with readmission; assess affordability per patient.
 - **Deprescribe** (Key concept 15) agents that affect mental-status assessment or HE risk: **opiates** (also slow transit → more ammonia absorption), **benzodiazepines**, **gabapentin/pregabalin**, **sleep aids (zolpidem, zaleplon, eszopiclone)**, **[[proton-pump-inhibitors|proton pump inhibitors]]** (risk likely via acid-suppression microbiota change). Multidisciplinary, with the patient.
 
@@ -225,11 +226,11 @@ Four elements, started together ([[aasld-easl-2014-hepatic-encephalopathy]], Rec
 | l-carnitine | Key concept 7 — second-line for MHE/CHE | When skeletal muscle cramps coexist |
 | Neomycin | 2014 Rec 23 (Grade II-1, B, 2) | Ototoxicity/nephrotoxicity long term |
 | Metronidazole | 2014 Rec 24 (Grade II-3, B, 2) — short term only | Neurotoxicity/nephrotoxicity |
-| [[probiotics\|Probiotics]] | Not routinely recommended (case-by-case) | Limited high-quality RCT data |
+| [[probiotics\|Probiotics]] | Not approved for HE (ACG Table 7); 2014: difficult to recommend | Prevented readmissions (ACG); open-label, heterogeneous trials (2014) |
 | [[fmt\|Fecal microbiota transplant]] | **Clinical trials only** | Phase 1/2a trials safe with reduced recurrence; route/dose not contributory |
 | Flumazenil | Not routinely recommended | Transient benefit, no survival effect; temporizes in benzodiazepine toxicity |
 | [[albumin\|Albumin (IV)]] | Role unclear | Limited data suggest higher reversal rate and lower mortality as an adjunct |
-| Glycerol phenylbutyrate | Investigational | Reduces episodes; needs validation |
+| Glycerol phenylbutyrate | Not being developed further | Phase 2 successful except in patients also on rifaximin |
 | Renal replacement, plasma exchange, albumin dialysis | **Not supported in cirrhosis** | Ammonia is dialyzable (a role in acute liver failure and urea-cycle disorders), but data in cirrhosis are insufficient |
 | Health-information-technology tools | Rec 15 (*conditional, very low*) | Patient Buddy App, electronic order sets/reminders — 30-day readmissions fell ~40% in one study |
 
@@ -265,7 +266,7 @@ Four elements, started together ([[aasld-easl-2014-hepatic-encephalopathy]], Rec
 
 ### Liver Transplantation
 
-- **Recurrent intractable OHE together with liver failure is an indication for LT** (2014 Rec 13, Grade I); HE alone is not, unless liver function is poor or QoL severely impaired.
+- **Recurrent intractable OHE together with liver failure is an indication for LT** (2014 Rec 13, Grade I); HE alone is not, unless liver function is poor or HE severely compromises QoL and cannot be improved despite maximal medical therapy.
 - MELD and MELD 3.0 give HE **no extra allocation priority**; **adding 4–5 MELD points** (any iteration) better reflects 90-day mortality of inpatient OHE and outpatient CHE (Key concept 26).
 - **Evaluate early** with high MELD 3.0, severe HE (grades III–IV) or frequent episodes (Key concept 28) — repeated episodes cause cumulative cognitive impairment that may not fully recover after LT (Key concept 27).
 - **Multiple HE episodes with MELD <15 → assess candidacy for living-donor LT** (Rec 24, *conditional, low*).
@@ -290,7 +291,7 @@ Four elements, started together ([[aasld-easl-2014-hepatic-encephalopathy]], Rec
 
 ## See Also
 
-[[acute-liver-failure]], [[acute-on-chronic-liver-failure]], [[cirrhosis]], [[portal-hypertension]], [[tips]], [[aki-in-cirrhosis]], [[spontaneous-bacterial-peritonitis]], [[ascites]], [[variceal-upper-gi-bleeding]], [[upper-gi-bleeding]], [[liver-transplantation]], [[lactulose]], [[rifaximin]], [[albumin]], [[probiotics]], [[fmt]], [[proton-pump-inhibitors]], [[bristol-stool-form-scale]], [[paracentesis]], [[alcohol-associated-liver-disease]], [[nutrition-in-liver-disease]], [[disorders-of-gut-brain-interaction]], [[jaundice]]
+[[acute-liver-failure]], [[acute-on-chronic-liver-failure]], [[cirrhosis]], [[portal-hypertension]], [[tips]], [[aki-in-cirrhosis]], [[spontaneous-bacterial-peritonitis]], [[ascites]], [[variceal-upper-gi-bleeding]], [[upper-gi-bleeding]], [[liver-transplantation]], [[lactulose]], [[rifaximin]], [[albumin]], [[probiotics]], [[fmt]], [[proton-pump-inhibitors]], [[bristol-stool-form-scale]], [[paracentesis]], [[alcohol-associated-liver-disease]], [[nutrition-in-liver-disease]], [[jaundice]]
 
 ---
 
