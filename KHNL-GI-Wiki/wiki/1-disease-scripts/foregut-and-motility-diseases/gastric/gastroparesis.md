@@ -3,7 +3,7 @@ title: "Gastroparesis"
 category: disease-script
 tags: [gastroparesis, gastric-motility, prokinetics, g-poem, gastric-emptying, foregut]
 created: 2026-05-15
-updated: 2026-12-15
+updated: 2026-12-17
 sources: [acg-2022-gastroparesis, aga-2025-gastroparesis, rome-v-2026-gastroduodenal-disorders, aga-2021-medically-refractory-gastroparesis, surjanhata-2025-constipation-gastroparesis]
 ---
 
@@ -223,7 +223,7 @@ Newest US guideline, more restrictive than ACG 2022 — **AGA 2025 governs** whe
 | Agent | Dose | Key cautions |
 |---|---|---|
 | **Metoclopramide** (dopamine D2 antagonist) — **only Food and Drug Administration (FDA)–approved GP drug** | Oral **5 mg before meals → up to 10 mg before meals**; intranasal **15 mg before meals + bedtime** (AGA 2025) | Boxed warning: tardive dyskinesia (TD); oral doses >10 mg 3–4×/day restricted to **<12 wk and age <65 y** (ACG); higher discontinuation risk with psychotropics, older age |
-| **Erythromycin** (motilin agonist; off-label) | **40–150 mg orally 30 min before meals** (ethylsuccinate suspension; Figure 1: 40–250 mg three times daily); intravenous (IV) **3 mg/kg** over 45 min to clear the stomach in hospitalized acute GP (AGA 2025) | Tachyphylaxis → holidays (e.g. 3 wk on/1 wk off); QT prolongation, CYP3A4 interactions, antibiotic resistance |
+| **Erythromycin** (motilin agonist; off-label) | **40–150 mg orally 30 min before meals** — low dose to avoid the adverse effects of higher doses (250–500 mg) (ethylsuccinate suspension; Figure 1: 40–250 mg three times daily); intravenous (IV) **3 mg/kg** over 45 min to clear the stomach in hospitalized acute GP (AGA 2025) | Tachyphylaxis → holidays (e.g. 3 wk on/1 wk off); QT prolongation, CYP3A4 interactions, antibiotic resistance |
 | **Domperidone** (peripheral D2 antagonist) | CPU: start **10 mg three times daily**; >10 mg three times daily not recommended (QT); trials used up to 20 mg four times daily (ACG) | US: FDA expanded-access investigational new drug (IND) only (supplier exiting); **baseline + each-visit K⁺, Mg²⁺, electrocardiogram (ECG) for corrected QT (QTc)**; risk higher with age >60 y, higher doses, QT-prolonging drugs, CYP3A4 inhibitors |
 | **[[prucalopride\|Prucalopride]]** (5-HT4 agonist) | Drug page | No antiemetic effect; fits **idiopathic GP** or coexisting [[chronic-idiopathic-constipation\|chronic idiopathic constipation]]; DG/connective tissue GP may respond less; monitor depression/suicidality |
 

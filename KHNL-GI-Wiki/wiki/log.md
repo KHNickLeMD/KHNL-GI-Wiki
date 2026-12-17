@@ -6,6 +6,31 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-17] update | Anki card pass — dedup, re-card verified pages, card quality review ($6 cap, run 2)
+
+**Dedup:** 3 candidate pairs, all marked distinct — gastric-premalignant-conditions [9d1001] vs gastric-cancer-screening [9cc011] (ACG 2025 vs AGA 2025, different intervals); gastric-cancer-screening [9cc009] vs [9cc011] (after vs before second-look EGD); anal-cancer-screening [d61b35] vs [ac5e01] (primary hrHPV vs normal DARE/cytology). Rebuild clean apart from the standing "cards stale" backlog.
+
+**Re-carded verified pages (page_updated → 2026-12-17; no new notes — every new or changed fact was already carded here or on its owner page):**
+
+- `rifaximin` — carded facts unchanged; IBS-D and pre-TIPS doses owned by the IBS and TIPS card files
+- `tips` — [52ba97] front narrowed to elective TIPS for prevention of variceal rebleeding (AASLD GS 6 scope); [a20018] Back Extra adds the US scope beside Baveno VIII's broader one
+- `chronic-diarrhea` — [c91008] EGD + small-bowel biopsy: "malabsorption suspected" no longer a standalone trigger (now tied to an inconclusive colonoscopy with biopsy, per page)
+- `device-assisted-enteroscopy` — [d4e005] "indicated" → "useful"; [d4e003] Back Extra grades re-credited (ASGE vs ACG); [d4e001] adds ASGE "proximal two-thirds"; [d4e002] insertion-depth table added (rule 12)
+- Not cardable, skipped as before: bristol-stool-form-scale, peginterferon-alfa-2a, li-rads-treatment-response
+
+**Card quality review (cards_reviewed → 2026-12-17):**
+
+- RE-CHECK files rifaximin, tips, chronic-diarrhea, device-assisted-enteroscopy — corrected above; notes 5/38/8/12 unchanged in count
+- `gastroenteropancreatic-neuroendocrine-tumors` — skipped (NCCN-sourced; standing skip)
+- `cholangiocarcinoma` (7), `gastric-adenocarcinoma` (4), `gallbladder-cancer` (4), `celiac-disease` (24), `lynch-syndrome` (22) — all notes supported by the current page, no change
+- `proton-pump-inhibitors` (25) — [1df223] gastric NET answer corrected: "rarely metastasize" → "metastasize far less than sporadic type 3 gNETs and are treated endoscopically" (page wording); no other copies
+- `endoscopic-ultrasound` (25) — [e50012] Back Extra carried the EUS "sens 86–96% / spec 30–99%" figure already logged as fabricated on [[acg-2018-pancreatic-cysts]]; replaced with the verified source row "accurate 65–96%". **Copy fixed on [[endoscopic-ultrasound]]** (line 178); no other copies in wiki or deck
+- `gastroparesis` (17) — [9a000a] rewritten: IV erythromycin was given as 200 mg (source: 3 mg/kg over 45 min); "250–500 mg" restored to [[gastroparesis]] dose row from the verified [[aga-2025-gastroparesis]] source row; [9a000c] unsupported "raises prolactin" dropped; [9a0011] "4 to 6 meals a day" (not on page) dropped and eating-disorder line matched to page
+
+**Pages edited:** [[endoscopic-ultrasound]], [[gastroparesis]] — updated: 2026-12-17; fidelity-check passes on edited lines. Pre-existing on endoscopic-ultrasound: ABSENT L83 grade "weak / low" (ACG 2025 EUS quality p.5) — for the next quality review.
+
+---
+
 ## [2026-12-17] lint | Quality review — release sweep ($10 cap, manual, run 2)
 
 **Queue:** top 10 = 9 NCCN-sourced pages (EULA skip) + `pancreatic-fluid-collection-drainage` (4,224 words — too large for a $10 run with its check). Worked verify-only pages (reviewed, all sources verified) and single-source unlocks instead.

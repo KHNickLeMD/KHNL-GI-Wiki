@@ -3,7 +3,7 @@ title: "Endoscopic Ultrasound (EUS)"
 category: advanced-procedure
 tags: [eus, endoscopic-ultrasound, fna, fnb, pancreatic-mass, pancreatic-cysts, ipmn, mcn, biliary-drainage, eus-guided-drainage, quality-indicators, gastroenterostomy]
 created: 2026-05-07
-updated: 2026-11-27
+updated: 2026-12-17
 sources: [asge-2023-ergonomics, acg-2025-eus-quality, acg-2018-pancreatic-cysts, asge-2024-solid-pancreatic-masses, asge-2011-eus-mediastinal-adenopathy, aga-2022-recurrent-pancreatitis-endoscopy, colan-hernandez-2020-eus-fna-panc-cyst-antibiotics, wang-2026-eus-ppg-delphi-consensus, apa-2014-chronic-pancreatitis, catalano-2009-rosemont-classification, chavan-2023-linear-eus-pancreas-anatomy]
 ---
 
@@ -175,7 +175,7 @@ From [[acg-2018-pancreatic-cysts]]:
 
 - EUS is NOT first-line for small, clearly benign cysts (classic serous cystadenoma (SCA) with microcystic/honeycomb appearance, asymptomatic pseudocyst in appropriate clinical context)
 - EUS is preferred when: (1) diagnosis is unclear, (2) high-risk features are present, (3) FNA/fluid analysis is needed to alter management
-- EUS alone (without FNA): sensitivity 86–96%, specificity 30–99% for malignant vs. benign cysts
+- EUS imaging alone (without cyst fluid evaluation): accurate for benign vs. malignant **65–96%** of the time — similar to MRI and CT ([[acg-2018-pancreatic-cysts]])
 - Adding EUS±FNA to CT or magnetic resonance imaging (MRI) increases overall diagnostic accuracy for cystic neoplasms by 36% and 54%, respectively
 - Contrast-enhanced EUS can differentiate true mural nodule from mucin (true nodule: ill-defined borders, isoechoic/hyperechoic; mucin: smooth hyperechoic rim with hypoechoic center) — not FDA-approved for this indication
 
