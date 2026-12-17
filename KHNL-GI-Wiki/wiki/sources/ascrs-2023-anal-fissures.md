@@ -3,7 +3,8 @@ title: "ASCRS 2023 Clinical Practice Guidelines for the Management of Anal Fissu
 category: source
 tags: [anal-fissure, anorectal, sphincterotomy, lis, botulinum-toxin, diltiazem, nitroglycerin, anocutaneous-flap, fecal-incontinence, ascrs, guideline]
 created: 2026-10-26
-updated: 2026-10-26
+updated: 2026-12-17
+verified: 2026-12-17
 sources: []
 raw: "GI Guidelines/Other/ASCRS 2023 Management of Anal Fissures (Davids).pdf"
 ---
@@ -58,7 +59,7 @@ GRADE as adapted from Guyatt et al.: **1A/1B/1C** = strong recommendation on hig
 - **Pathogenesis of chronic fissure:** internal anal sphincter hypertonicity → local ischemia → impaired wound healing.
 - **Location:** **posterior midline 73%**; anterior midline in **13% of women and 8% of men**; **2.6% simultaneously anterior and posterior**.
 - **Lateral or multiple fissures are atypical** and require more comprehensive evaluation, for association with **HIV infection, Crohn's disease, syphilis, tuberculosis, and hematologic malignancies**.
-- No population-level incidence data exist.
+- Population-level incidence data are scarce.
 
 ### Recommendation 1 — acute fissure, nonoperative
 
@@ -84,7 +85,7 @@ GRADE as adapted from Guyatt et al.: **1A/1B/1C** = strong recommendation on hig
 
 - ⚠ **No consensus protocol for dose, injection site or number of injections**, and the trials are heterogeneous on all three.
 - Meta-analysis of 1,577 patients: **no dose dependency** for healing (range **33%–96%**) or complications; **5% overall transient FI**.
-- Meta-analysis of 1,158 patients, 18 trials: **lower doses did slightly better** — per unit increase, healing fell 0.34% (0%–0.68%), incontinence **RR 1.02 (1.0002–1.049)** and recurrence **RR 1.04 (1.02–1.06)**.
+- Meta-analysis of 1,158 patients, 18 trials: **lower doses did slightly better** — with increasing dosage, healing fell 0.34% (0%–0.68%), incontinence **RR 1.02 (1.0002–1.049)** and recurrence **RR 1.04 (1.02–1.06)**.
 - **Doses used in comparative trials: 20–60 units** (healing 67%, vs 71% for topical therapy); **20 units vs topical 2% diltiazem both healed 43%** at 3 months, with ≥50% pain reduction in 82% vs 78% (*p* = 0.142).
 - 2014 multicentre randomized study: botulinum toxin beat topical nitroglycerin on healing (**67% vs 33%**, *p* = 0.01); the 1-year recurrence difference (28% vs 50%) did **not** reach significance.
 - **Combination with nitroglycerin** beat botulinum toxin alone in a 30-patient trial: **60% vs 20%** healing (*p* = 0.025).
@@ -95,17 +96,17 @@ GRADE as adapted from Guyatt et al.: **1A/1B/1C** = strong recommendation on hig
 - LIS is superior to nitrates, CCBs and botulinum toxin across multiple randomized trials: **healing 88%–100%**, **FI 8%–30%** depending on follow-up out to 6 years.
 - ⚠ **Part of LIS's advantage is compliance, not biology** — long-term medical therapy is poorly adhered to, and patients with **symptoms exceeding 1 year** respond less well to medical therapy.
 - **LIS may be excluded as first-line therapy in:** women with prior obstetrical injuries · patients with IBD · patients with previous anorectal operations · patients with a documented anal sphincter injury.
-- **Open vs closed (Rec 7):** no significant outcome difference; healing **90%–100% open** and **85%–100% closed**, minor FI **5%–25%**. One study found delayed healing at 1 year in the open group vs none closed (*p* = 0.08).
+- **Open vs closed (Rec 7):** no significant outcome difference; healing **90%–100% open** and **85%–100% closed**, minor FI **5%–25% open** and **2.5%–25% closed**. One study found delayed healing at 1 year in the open group vs none closed (*p* = 0.08).
 - **Tailored LIS (Rec 8)** = sphincterotomy limited to **the apex of the fissure**, versus conventional LIS **transecting internal sphincter up to the dentate line**.
   - 287-patient retrospective series over 30 years: **1.4% flatus incontinence, no stool incontinence**.
   - 31 women after tailored LIS, grouped by endoanal ultrasound: mean **Wexner score 1 when <25% of sphincter length was divided vs 3 when ≥25%** (*p* = 0.004).
-  - Comparative trials: postoperative Wexner scores rose significantly from baseline in the conventional arm (0.58 → 0.16, *p* = 0.02) but not in the tailored arm; a third trial found slightly higher tailored-arm scores that were not significant (0.8 vs 0.2, *p* = 0.37).
+  - Three randomized trials, 259 patients: **equivalent healing (95%–100%) in both arms**. One found more incontinence with traditional vs tailored LIS (**11% vs 2%**, *p* = 0.04); another found a small significant rise in mean incontinence scores from baseline in the conventional arm (0.58 vs 0.16, *p* = 0.02) but not the tailored arm (0.42 vs 0.29, *p* = 0.13); a third trial found slightly higher tailored-arm scores that were not significant (0.8 vs 0.2, *p* = 0.37).
 
 ### Recommendation 9 — the fissure that recurs after LIS
 
 - **Repeat contralateral tailored LIS**, 57 patients, single study: **98% healing, 4% minor FI** at 12.5 years mean follow-up.
 - **Botulinum toxin into the internal anal sphincter after failed LIS**, 80 patients: **74% healing, 10% temporary flatus incontinence**.
-- Both rest on one study each; the grade is 2C for that reason.
+- Each rests on a single study; the document asks for larger studies with longer follow-up.
 
 ### Recommendations 10–11 — anocutaneous flap
 
@@ -123,9 +124,9 @@ GRADE as adapted from Guyatt et al.: **1A/1B/1C** = strong recommendation on hig
 
 ## Contradictions / Open Questions
 
-- ⚠ **Internal to the document:** Recommendation 8's grade is **1A in Table 1 and 1B in the body**. Both printed above; neither chosen.
+- ⚠ **Internal to the document:** Recommendation 8's grade is **1A in Table 1 and 1B in the body**; the body's own wording ("strong recommendation based on high-quality evidence") matches 1A. Both printed above; neither chosen.
 - ⚠ **First-line sequencing — ASCRS 2023 vs [[acg-2021-anorectal-disorders]].** ACG 2021 recommends topical **CCB as *the* initial medical treatment**, nitrates second, botulinum toxin of uncertain role, LIS after medical failure. ASCRS 2023 makes **nitrates, CCBs and botulinum toxin each a first-line option** (CCBs preferred on side-effect profile, not efficacy) and adds **LIS as a first-line option in pharmacologically naive patients without baseline FI (1A)** — which ACG does not offer at all. **ASCRS 2023 is the newer tier-1 document and governs the page**, with ACG's sequence kept visible, because the two agree on the one thing that drives the choice: CCB beats nitrate on headache, not on healing.
-- ⚠ **Acute/chronic cut-point.** ASCRS 2023: **acute = <6 weeks**. [[acg-2021-anorectal-disorders]]: acute <8 weeks, chronic >8–12 weeks. Newer tier-1 wins on the page; both printed, because the practical consequence is the same (duration is a continuum and healing falls steadily with it — 100% at <1 month vs 33.3% at >6 months).
+- ⚠ **Acute/chronic cut-point.** ASCRS 2023: **acute = <6 weeks**. [[acg-2021-anorectal-disorders]]: chronic = lasting more than 8–12 weeks (no duration given for acute). Newer tier-1 wins on the page; both printed, because the practical consequence is the same (duration is a continuum and healing falls steadily with it — 100% at <1 month vs 33.3% at >6 months).
 - ⚠ **Fissure location percentages.** ASCRS 2023 gives **73% posterior, 13% of women / 8% of men anterior, 2.6% both**. The page carried "almost 90% posterior" from ACG 2021 and "anterior 19%" from [[asge-2010-anorectal-disorders]], with a note that ACG gives no anterior figure and no sex split. **ASCRS supersedes both** and supplies the sex split that was missing.
 - **The page's standing gap note is only partly closed.** ASCRS 2023 **does not** give an examination-under-anesthesia rule, a biopsy rule for the non-healing fissure, or an age threshold for colonoscopy at first presentation. It says only that **lateral or multiple fissures are atypical and warrant more comprehensive evaluation** for HIV, Crohn's disease, syphilis, tuberculosis and hematologic malignancy. The narrowed gap stays flagged.
-- **Open:** the document gives **no botulinum toxin dosing protocol** and says explicitly that no consensus one exists — so the wiki still cannot state a recommended dose, only the 20–60 unit range used in trials and the signal that lower is better.
+- **Open:** the document gives **no botulinum toxin dosing protocol** and says explicitly that no consensus one exists — so the wiki still cannot state a recommended dose, only the 20–60 unit range used in trials, the signal that lower is better, and that 100 units was used combined with fissurectomy (95% healing).

@@ -3,7 +3,8 @@ title: "Endoscopy Credentialing, Privileging, and Proctoring"
 category: concept
 tags: [credentialing, privileging, proctoring, competency, training, case-volume, quality, endoscopy-unit]
 created: 2026-11-06
-updated: 2026-11-16
+updated: 2026-12-17
+verified: 2026-12-17
 sources: [asge-2017-privileging-credentialing]
 quality_reviewed: 2026-11-16
 ---
@@ -24,7 +25,7 @@ quality_reviewed: 2026-11-16
 ## The Governing Rule
 
 > [!pearl] The numbers are floors, not finish lines
-> **Performance of a specific number of procedures does not guarantee competency.** Competence is determined by **objective criteria and direct observation**, with validated assessment tools where applicable, **once the trainee has reached the threshold**. Minimum numbers exist only as the point **below which competency cannot be assessed** — and an evidence-based threshold **should not be assessed below** ([[asge-2017-privileging-credentialing]], Recommendation 2, high-quality evidence).
+> **Performance of a specific number of procedures does not guarantee competency.** **Whenever possible**, competence is determined by **objective criteria and direct observation**, with validated assessment tools where applicable, **once the trainee has reached the threshold**. Minimum numbers exist only as the point **below which competency cannot be assessed** — and an evidence-based threshold **should not be assessed below** ([[asge-2017-privileging-credentialing]], Recommendation 2, high-quality evidence).
 
 - **Training must be adequate for each major category of endoscopy for which privileges are requested** (Recommendation 1, high-quality evidence).
 - **Privileges are granted independently for each major category of endoscopy.** Performing one procedure well **does not imply competency in others**; skills considered integral to a category may be required before privileges for that category are granted.
@@ -42,7 +43,7 @@ flowchart TD
     D -- "every 2 to 3 years" --> E["Recredentialing on quality benchmark data, outcome and adverse event rates"]
     E -- "continued competence documented" --> D
     E -- "minimal competency cannot be assured" --> F["Proctoring, continuing medical education, retraining, or limitation of privileges"]
-    F -- "national and institutional requirements still not met" --> G(["Decredentialing"])
+    E -- "fails national and institutional requirements" --> G(["Decredentialing may be required"])
     class A start
     class B,C,E test
     class D,F act
@@ -73,8 +74,8 @@ Minimum to be performed **before assessment of competency** ([[asge-2017-privile
 | Enteral stent placement | **10** | very low |
 | [[enteral-access\|Enteral feeding tube placement]] | **20** | very low |
 
-> [!pitfall] Four skills have no number at all
-> **Ablative techniques** (radiofrequency ablation, cryotherapy, argon plasma coagulation) have **no published minimum threshold criteria for competency in any of them** — the esophageal figure of 30 above is for Barrett's ablation specifically. **Enteral stent placement has no standardized minimum**, and there are **no established guidelines for percutaneous endoscopic gastrostomy (PEG) with jejunal extension or direct percutaneous endoscopic jejunostomy** ([[asge-2017-privileging-credentialing]]).
+> [!pitfall] Ablation and stent numbers conflict within the guideline
+> Table 3 lists **Barrett's ablation 30** and **enteral stent placement 10**, yet the text says there are **no published minimum threshold criteria for ablative techniques** (radiofrequency ablation, cryotherapy, argon plasma coagulation; esophagus) and **no standardized minimum for luminal stent placement**. Both are the guideline's; treat the table figures as floors, not validated thresholds. There is **no guideline minimum number for percutaneous endoscopic gastrostomy (PEG) with jejunal extension or direct percutaneous endoscopic jejunostomy** ([[asge-2017-privileging-credentialing]]).
 
 ## Procedure-Specific Competency Detail
 
@@ -83,12 +84,12 @@ Minimum to be performed **before assessment of competency** ([[asge-2017-privile
 | **Upper endoscopy** | The 130 includes **25 for nonvariceal hemorrhage and 20 for variceal hemorrhage**. Target: **esophagus and pylorus intubated in >95%**. Expected skills beyond inspection and biopsy — control of variceal and nonvariceal bleeding, [[esophageal-dilation\|esophageal dilation]], snare polypectomy, PEG placement. **Separate credentialing** for pneumatic balloon dilation, stent placement, radiofrequency ablation, complex polypectomy, cap- or band-assisted EMR, endoscopic submucosal dissection and [[poem\|per-oral endoscopic myotomy]] |
 | **Colonoscopy** | Target: **cecum reached in >90%**, with a **retroflexed rectal view** and an [[colonoscopy-quality-indicators\|adenoma detection rate]] above recommended thresholds. Many endoscopists do not reach technical competency at 275, and **some suggest 500 may be needed for consistent 90% cecal intubation in some trainees**. **Cecal intubation rate alone may be an inadequate marker** — it says nothing about examination quality. Stricture dilation, stent placement and endoscopic submucosal dissection need separate credentialing |
 | **Flexible sigmoidoscopy** | Full left-colon examination, retroflexed rectal view, targeted biopsy. For those **not routinely performing colonoscopy, ≥20 of the 30 under direct supervision**, with **consistent insertion beyond 50 cm**. **Competency in colonoscopy implies competency in flexible sigmoidoscopy.** Providers should complete a formal training program, or document the nature and procedure volume of any alternative training. Hemorrhoidal banding and stent placement need further training and separate credentialing |
-| **ERCP** | The 200 are **supervised independent** procedures, plus **≥80 independent sphincterotomies and ≥60 biliary stent placements**. Target: **selective cannulation in ≥90%**, with accurate image interpretation and successful sphincterotomy and stenting when needed. **Consistent cannulation of the native papilla may not be reached before the end of a 3-year fellowship, or even after a year of advanced endoscopy training** |
+| **ERCP** | The 200 are **supervised independent** procedures, plus **≥80 independent sphincterotomies and ≥60 biliary stent placements**. Target: **selective cannulation in ≥90%**, with accurate image interpretation and successful sphincterotomy and stenting when needed. **At least 1 study suggests consistent cannulation of the native papilla may not occur before the end of a 3-year fellowship, or even after a year of advanced endoscopy training** |
 | **EUS** | Training guidelines recommend **≥150 supervised procedures**, to include **≥50 EUS-guided fine-needle aspirations, 75 pancreaticobiliary cases, 75 mucosal cancer staging cases, and 40 subepithelial lesion evaluations**. One study found 150 might be inadequate and recommended **≥225 hands-on cases** — the figure in the table above |
 | **Capsule endoscopy** | 20 supervised studies; substantial prior experience recognising and managing endoscopic findings, plus familiarity with hardware and software. Reasonable to expect a **formalized in-service examination, or ≥90% correlation of significant findings with a credentialed provider** |
 | **Deep enteroscopy** | **No validated means of determining competency**; complete formal upper endoscopy and colonoscopy training first. Expect competence in argon plasma coagulation, injection sclerotherapy, tattooing, polypectomy and hydrostatic dilation. Expert learning curves show measurable improvement after **10 upper and 20 retrograde double-balloon cases** for stable overtube intubation of the ileum |
 | **EMR** | **>20 upper gastrointestinal resections** for competency, a figure limited to Barrett's neoplasia. **Similar data for colonic EMR are lacking**, but **competency with colonoscopy and snare polypectomy of smaller lesions is required before training in advanced polypectomy**. Must understand adverse-event management, specimen retrieval, defect closure, when further staging is needed, and the trade-offs between injection, cap-assisted and ligation-assisted technique |
-| **Esophageal ablation** | No threshold criteria. Volume data only: among 7 endoscopists, higher radiofrequency ablation volume correlated with **higher complete eradication of intestinal metaplasia**; a multicenter registry found ablation in **up to 30 patients reduced sessions per patient** to complete eradication |
+| **Esophageal ablation** | Text: no published threshold criteria (Table 3 nevertheless lists 30 for Barrett's ablation). Volume data: among 7 endoscopists, higher radiofrequency ablation volume correlated with **higher complete eradication of intestinal metaplasia**; a multicenter registry found ablation in **up to 30 patients reduced sessions per patient** to complete eradication |
 | **Enteral stents** | Knowledge of available self-expandable metal stents and **basic use and interpretation of fluoroscopy** — institutions may require **separate fluoroscopy credentialing**. Must manage bleeding, perforation, migration, and occlusion by tissue or tumor ingrowth/overgrowth, and be able to dilate strictures, ablate tissue, place additional stents and retrieve or reposition migrated stents |
 | **Feeding tubes** | 20 supervised PEG tubes. **Direct percutaneous endoscopic jejunostomy is technically harder, with more adverse events and lower technical success** than PEG. PEG with jejunal extension may need fluoroscopy, so fluoroscopy competency and credentialing are recommended |
 | **Moderate sedation** | 20. Direct observation of technical skill and airway management, plus web-based cognitive assessment. Follow **site-of-service or state requirements**; **Basic Life Support and Advanced Cardiac Life Support** documentation may be required |
@@ -143,7 +144,7 @@ Minimum to be performed **before assessment of competency** ([[asge-2017-privile
 > 3. **Report only to the institution or regulatory body being represented** — unless substandard care harmful to the patient is witnessed.
 > 4. If it is: **contact an appropriate superior and ask the endoscopist to stop** if possible.
 > 5. **Intervene directly only as a last resort** — and then **documentation is imperative**.
-> 6. Where the proctored endoscopist has a privileged associate, **ask the associate to be present and assist**, so the proctor never has to intervene.
+> 6. Where the proctored endoscopist has a privileged associate, it **may be appropriate to ask the associate to be present and assist**, to potentially avoid any need for the proctor to intervene.
 
 - **Any direct patient intervention by the proctor must be disclosed in the patient's chart** and in a confidential report to the credentials committee. Presence of a proctor **may or may not be discussed during informed consent**, and the proctor may not be present when consent is obtained. **Peer-review immunity varies by state** — consult legal counsel.
 - A **confidential written report** goes to the institution afterwards; the applicant **retains all rights of appeal**.

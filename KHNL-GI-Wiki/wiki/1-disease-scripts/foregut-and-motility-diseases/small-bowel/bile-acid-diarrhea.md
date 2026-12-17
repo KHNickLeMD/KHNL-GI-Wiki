@@ -3,7 +3,8 @@ title: "Bile Acid Diarrhea"
 category: disease-script
 tags: [small-bowel, chronic-diarrhea, bile-acid-malabsorption, secretory-diarrhea, ibs-d, sehcat, bile-acid-sequestrant]
 created: 2026-06-04
-updated: 2026-11-29
+updated: 2026-12-17
+verified: 2026-12-17
 quality_reviewed: 2026-11-17
 sources: [acg-2020-ibs, aga-2019-lab-evaluation-functional-diarrhea-ibs-d, acg-2021-anorectal-disorders, aga-2023-epi, aga-2023-ostomies, aga-2018-functional-gi-symptoms-ibd, rome-v-2026-bowel-disorders, bsg-2018-chronic-diarrhoea]
 ---
@@ -26,7 +27,7 @@ sources: [acg-2020-ibs, aga-2019-lab-evaluation-functional-diarrhea-ibs-d, acg-2
 - **Definition:** bile acid malabsorption (BAM) = inability to reabsorb sufficient bile acids in the **terminal ileum**. Excess bile acids reaching the colon are exposed to colonic flora → **secondary bile acids** → increased colonic fluid secretion → diarrhea. [[acg-2020-ibs]]
 - Presents as **watery (secretory) [[chronic-diarrhea|chronic diarrhea]]**; overlaps heavily with [[irritable-bowel-syndrome|diarrhea-predominant irritable bowel syndrome (IBS-D)]] — bile acid diarrhea is thought to contribute to symptoms in a **subset** of IBS-D patients. [[acg-2020-ibs]]
 - **No pathognomonic finding; the diagnosis is made by testing or by response to treatment** (see [[#Diagnostics]], [[#Therapeutics]]). Testing for BAM in the United States "remains limited and incompletely validated," no study has compared testing against empiric therapy, and an **empiric bile acid sequestrant trial is a reasonable course of action if BAM is suspected** (American College of Gastroenterology [ACG]). [[acg-2020-ibs]]
-- **How common in IBS-D:** pooled data from **6 studies using 23-seleno-25-homotaurocholic acid (SeHCAT) testing — 28.1% (confidence interval [CI] 22.6%–34%)** of IBS-D patients met the studies' predefined SeHCAT threshold for BAM (random-effects model; significant heterogeneity, I² 72.1%). [[acg-2020-ibs]]
+- **How common in IBS-D:** pooled data from **6 studies using selenium-75-tauroselcholic acid (SeHCAT) testing — 28.1% (confidence interval [CI] 22.6%–34%)** of IBS-D patients met the studies' predefined SeHCAT threshold for BAM (random-effects model; significant heterogeneity, I² 72.1%). [[acg-2020-ibs]]
 - **Settings that should raise the question:** post-ileal-resection, post-cholecystectomy, and idiopathic (see [[#Classification / Typing]]); also an ostomate with **chronic (late) high ostomy output**, where bile acid diarrhea sits on the etiology list beside infection, stomal stricture/obstruction/fistula, recurrent [[crohns-disease|Crohn's disease]] and [[microscopic-colitis|microscopic colitis]] — definitions and output thresholds on [[ostomy-management]]. [[aga-2023-ostomies]]
 
 ### Severity Assessment
@@ -43,7 +44,7 @@ sources: [acg-2020-ibs, aga-2019-lab-evaluation-functional-diarrhea-ibs-d, acg-2
 | **Altered timing of bile delivery** | **Cholecystectomy** changes the timing of bile delivery to the small intestine — a potentially important cause of worsening irritable bowel syndrome (IBS) symptoms, since IBS carries an increased risk of cholecystectomy (**odds ratio [OR] 2.09, CI 1.89–2.31**) |
 | **Idiopathic** | Differential potential for bile acid reabsorption between individuals |
 
-- **In [[inflammatory-bowel-disease|inflammatory bowel disease (IBD)]]:** bile acid diarrhea arises from altered small-bowel structure or function — above all in Crohn's disease with **ileal disease or ileal resection** — and is a named cause of diarrhea persisting despite controlled inflammation. Outside IBD it is a common cause of [[functional-diarrhea|functional diarrhea]] and IBS-D. Treatment is a **bile salt sequestrant**. [[aga-2018-functional-gi-symptoms-ibd]]
+- **In [[inflammatory-bowel-disease|inflammatory bowel disease (IBD)]]:** bile acid diarrhea arises from altered small-bowel structure or function — above all in Crohn's disease with **ileal disease** — and is a named cause of diarrhea persisting despite controlled inflammation. Outside IBD it is a common cause of [[functional-diarrhea|functional diarrhea]] and IBS-D. Treatment is a **bile salt sequestrant**. [[aga-2018-functional-gi-symptoms-ibd]]
 
 *ACG 2020 describes these three mechanisms but does not use the Type 1 / Type 2 / Type 3 nomenclature often applied to them.*
 
@@ -75,14 +76,14 @@ flowchart TD
 ```
 
 *Testing route in suspected bile acid diarrhea*
-*Source: built from AGA 2019 Recommendation 6, its Comment and the accompanying text (the guideline has no flowchart)*
+*Source: built from AGA 2019 Recommendation 6, its Comment and the accompanying text*
 *[[aga-2019-lab-evaluation-functional-diarrhea-ibs-d|AGA 2019 Clinical Practice Guidelines on the Laboratory Evaluation of Functional Diarrhea and IBS-D]]*
 *FGF-19 = fibroblast growth factor 19*
 
 | Test | Result that suggests bile acid diarrhea | Availability | Notes |
 |---|---|---|---|
 | **SeHCAT retention** | Retention below the study-defined threshold | Used in **Europe**; **not available in North America** | Nuclear-medicine test, **moderate diagnostic efficiency**; the most common test where it exists. ACG cites a "predefined threshold" but states no % retention cut-off |
-| **48-hour total fecal bile acids** | Increased fecal bile acids | Available in the **United States** | **Reasonable diagnostic yield** compared with SeHCAT retention — the practical first test where SeHCAT is unavailable. Higher stool bile acids also predicted higher stool wet weight (healthy subjects vs IBS-D vs IBS-C) |
+| **48-hour total fecal bile acids** | Increased fecal bile acids | Available in the **United States** | **Reasonable diagnostic yield** compared with SeHCAT retention. Higher stool bile acids also predicted higher stool wet weight (healthy subjects vs IBS-D vs IBS-C) |
 | **Serum FGF-19** | **Low** FGF-19 | Available in the **United States** | Measures defective feedback of bile acid synthesis; **further clinical validation required** before it stands alone |
 | **Serum 7α-hydroxy-4-cholesten-3-one (C4)** | **High** C4 | **Now available at some institutions** (ACG 2020); AGA 2019 called it "a test that is not yet available" | Marker of bile acid synthesis; higher in IBS-D than constipation-predominant IBS (IBS-C) and healthy subjects, and correlates with stool bile acids. **Further clinical validation required** |
 | **Empiric bile acid binder trial** | Symptom response | — | Reasonable because no assay is widely available or Food and Drug Administration approved; response supports excess bile acids as the cause (see [[#Therapeutics]]) |
@@ -108,6 +109,7 @@ flowchart TD
 > The recommendation is about treating **global IBS-D symptoms** — not the patient in whom BAM is suspected or documented, for whom an empiric sequestrant trial is reasonable. Absent widely accessible, reliable testing and controlled trials, use of these agents **"should be at the discretion of the clinician"** ([[acg-2020-ibs]]).
 
 - **Empiric trial, when testing is unavailable:** a bile acid sequestrant — **cholestyramine, colesevelam or colestipol** — for a **minimum of 4 weeks**. [[rome-v-2026-bowel-disorders]]
+  - BSG differs: **test and treat rather than blind empirical therapy unless no diagnostic test is available** (level 1, strong) — non-response to cholestyramine does not exclude bile acid diarrhea. The US guidance (AGA 2019) governs where assays are limited. [[bsg-2018-chronic-diarrhoea]]
 
 | Agent | Dose in the cited study | Result |
 |---|---|---|
@@ -115,8 +117,8 @@ flowchart TD
 | **Colesevelam** | **1,875 mg daily**, open-label, n = 12 | Increased bile acid retrieval from stool; **modest reduction in Bristol Stool Score (P = 0.043)** |
 | **Cholestyramine** | Dose not stated in the guidelines | Named (with colesevelam) as a **bile salt–binding agent** among the drugs used to manage diarrhea in [[fecal-incontinence\|fecal incontinence with diarrhea]] [[acg-2021-anorectal-disorders]] |
 
-- **In ostomates:** bile acid diarrhea is one of the causes of chronic high ostomy output to identify before escalating antimotility/antisecretory therapy. [[aga-2023-ostomies]]
-- **Evidence quality caveat:** the sequestrant data above are **open-label, single-centre, and small**; ACG explicitly calls for methodologically rigorous, adequately powered trials.
+- **In ostomates:** bile acid diarrhea is one of the named causes of late high ostomy output. [[aga-2023-ostomies]]
+- **Evidence quality caveat:** the sequestrant data above are **open-label and small** (the colesevelam trial single-centre); ACG explicitly calls for methodologically rigorous, adequately powered trials.
 - **No sequestrant dose, titration schedule or monitoring plan for bile acid diarrhea itself** — and no drug-interaction spacing interval — is given in the sources below; the only printed doses are the trial doses in the table.
 
 ## See Also

@@ -3,7 +3,8 @@ title: "AGA 2025 Clinical Practice Update: Screening and Surveillance in Individ
 category: source
 tags: [gastric-cancer, gastric-cancer-screening, surveillance, gastric-intestinal-metaplasia, atrophic-gastritis, gastric-premalignant-conditions, h-pylori, esd, foregut, gastric]
 created: 2026-07-21
-updated: 2026-11-16
+updated: 2026-12-17
+verified: 2026-12-17
 sources: []
 raw: "GI Guidelines/AGA/AGA 2025 CPU Gastric Cancer Screening & Surveillance.pdf"
 ---
@@ -84,7 +85,7 @@ US 5-year GC survival is a dismal 32% (<25% diagnosed early); contrast Japan/Sou
 
 **ESD vs EMR, and resection yield (text):** lesions with confirmed or suspected HGD, and lesions that are **depressed, ulcerated, and/or ≥20 mm**, should be resected by ESD rather than EMR — more likely to harbor carcinoma. Counsel before resection that surgery may follow if cancer is diagnosed (depends on grade, stage, patient factors). Nearly **25% of lesions read as LGD on biopsy were upstaged after complete endoscopic resection — 17% to HGD, 7% to carcinoma**. ~40% of IND may be reclassified on re-review by an experienced GI pathologist.
 
-**Post-resection detail (BPA 12 text):** suggested intervals depend on lesion histology and whether R0 resection was achieved; endoscopic surveillance should continue **indefinitely** after previously resected HGD or GC unless health status or preference dictates otherwise (metachronous/recurrent neoplasia risk stays elevated years after curative resection). Also applies after partial gastrectomy for gastric neoplasia.
+**Post-resection detail (BPA 12 text):** suggested intervals depend on lesion histology and whether R0 resection was achieved; endoscopic surveillance should continue **indefinitely** after previously resected HGD or GC unless health status or preference dictates otherwise (metachronous/recurrent neoplasia risk stays elevated years after curative resection). The CPU refers readers to the separate AGA CPU on post-resection surveillance of gastric neoplasia, which also applies after partial gastrectomy for gastric neoplasia.
 
 **Normal index EGD — hereditary syndromes (text):** in individuals with an established or suspected hereditary syndrome associated with increased GC risk, endoscopic surveillance should continue at regular intervals determined by the syndrome.
 
@@ -122,7 +123,7 @@ US 5-year GC survival is a dismal 32% (<25% diagnosed early); contrast Japan/Sou
 
 - Type I gastric neuroendocrine tumors (gNETs) account for 70%–80% of all gNETs; typically small (<1 cm), benign, low mitotic/Ki67 indices; arise in corpus atrophy → hypergastrinemia (parietal cell loss–mediated achlorhydria)
 - Serum gastrin (elevated vs normal), surrounding mucosa histology, anatomic location, and focality determine type (I/II/III)
-- <1 cm: may consider resecting. 1–2 cm: endoscopically resect (by endoscopist with resection expertise; endoscopic ultrasound [EUS] for larger). >2 cm or unfavorable histology (World Health Organization [WHO] grade ≥II): risk of metastasis → EUS + cross-sectional imaging + multidisciplinary tumor board; surgical resection if submucosa/lymph node invasion. Type II (Zollinger-Ellison) and type III gNETs out of scope.
+- <1 cm: may consider resecting. 1–2 cm: endoscopically resect (by endoscopist with resection expertise; endoscopic ultrasound [EUS] should be considered for larger). >2 cm or unfavorable histology (World Health Organization [WHO] grade ≥II): risk of metastasis → EUS + cross-sectional imaging + multidisciplinary tumor board; surgical resection in medically appropriate patients with gNETs >2 cm, invasion past the submucosa, and/or lymph node metastasis. Type II (Zollinger-Ellison) and type III gNETs out of scope.
 
 **Health equity (BPA 15 text):** GC mortality is **43% higher** in US counties under a persistent-poverty designation (vs a 17.7% differential for CRC and 12.3% for all cancers combined). Modifiable risk factors named: H pylori infection, persistent living in poverty, tobacco use, diets high in salt and processed foods and low in fresh produce, barriers to accessing and paying for high-quality care.
 
@@ -133,7 +134,7 @@ US 5-year GC survival is a dismal 32% (<25% diagnosed early); contrast Japan/Sou
 - Creates the new concept page [[gastric-cancer-screening]] — the who/how/when framework for GC screening & surveillance, tying together AG, GIM, and dysplasia intervals.
 - Third major US guidance on this Correa-cascade cluster alongside [[aga-2020-gastric-intestinal-metaplasia]], [[aga-2021-atrophic-gastritis]], and [[acg-2025-gastric-premalignant]] — this CPU is the **screening/case-finding** framework (who enters surveillance at all), whereas the others focus on managing an established lesion.
 - Directly relevant to [[gastric-intestinal-metaplasia]], [[atrophic-gastritis]], [[gastric-premalignant-conditions]], [[helicobacter-pylori-infection]], [[gastric-adenocarcinoma]], and [[upper-endoscopy]].
-- Notable **shift vs AGA 2020 GIM:** AGA 2020 recommended *against* routine GIM surveillance (favoring shared decision-making); this 2025 CPU explicitly endorses surveillance q3y for individuals with confirmed AG/GIM who are risk-stratified as high-risk (severe AG and/or multifocal/incomplete GIM), aligning AGA more closely with American College of Gastroenterology (ACG) 2025 gastric premalignant conditions (GPMC) guidance and the European Society of Gastrointestinal Endoscopy (ESGE).
+- This 2025 CPU endorses surveillance every 3 years for individuals with confirmed AG/GIM risk-stratified as high-risk (severe AG and/or multifocal/incomplete GIM); a full discussion of AG/GIM surveillance is left to the US and international guidance documents it cites.
 
 ## Contradictions / Open Questions
 
@@ -141,7 +142,7 @@ US 5-year GC survival is a dismal 32% (<25% diagnosed early); contrast Japan/Sou
 - **Optimal screening initiation age not established** for the diverse US population (45 proposed but not evidence-established); optimal H pylori screening age for US likewise unknown.
 - **Intervals "not well defined"** is a recurring caveat: screening intervals when index EGD is normal but risk factors present (BPA 8); surveillance <3y for multiple risk factors / extensive severe GIM (BPA 9); post-resection surveillance (BPA 12); type I carcinoid surveillance (BPA 13) — all stated as not well defined.
 - **Artificial intelligence (AI) tools** for early gastric neoplasia detection: promising but data too preliminary for routine use (BPA 6).
-- **Biennial EGD** (South Korea/Japan population strategy) is being re-evaluated in the context of declining H pylori prevalence; a risk-stratified approach is now favored over uniform biennial screening.
+- **Biennial EGD** (South Korea/Japan population strategy) is being re-evaluated in the context of declining H pylori prevalence; a risk-stratified approach is now being discussed.
 - **Convergence vs prior AGA 2020 GIM stance** on surveillance (see Relevance) — this CPU moves AGA toward endorsing risk-stratified surveillance of GIM/GPMC.
 
 ## See Also

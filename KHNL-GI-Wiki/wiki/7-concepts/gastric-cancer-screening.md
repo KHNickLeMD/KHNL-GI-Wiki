@@ -3,7 +3,8 @@ title: "Gastric Cancer Screening"
 category: concept
 tags: [gastric-cancer, gastric-cancer-screening, surveillance, gastric-intestinal-metaplasia, atrophic-gastritis, h-pylori, screening, egd, foregut, gastric]
 created: 2026-07-21
-updated: 2026-11-16
+updated: 2026-12-17
+verified: 2026-12-17
 sources: [aga-2025-gastric-cancer-screening]
 quality_reviewed: 2026-11-16
 ---
@@ -55,7 +56,7 @@ Per [[aga-2025-gastric-cancer-screening]], no universal screening — a **person
 
 - H. pylori is the most common infectious carcinogen (~90% of global GC burden). Eradication → **46% ↓ GC incidence** (RR 0.54; number needed to treat [NNT] 72) and **39% ↓ GC mortality** (RR 0.61; NNT 135) in non-US randomized controlled trial (RCT) meta-analysis.
 - **Opportunistic screening** for H. pylori in individuals at increased GC risk (nonserologic testing). **All** adults who test positive warrant eradication regardless of symptoms (barring contraindications/limited life expectancy). Confirm eradication ≥4 weeks after treatment.
-- **Familial-based testing:** screen adult household members of anyone who tests positive — whole-family [[test-and-treat]] had 3-fold higher eradication success and ~70% lower recurrence.
+- **Familial-based testing:** screening adult household members of anyone who tests positive should also be considered — whole-family [[test-and-treat]] had 3-fold higher eradication success and ~70% lower recurrence.
 - Benefit is greatest **before** precancerous change: 63% ↓ GC risk when eradicated with no gastric precancer at baseline vs 43% ↓ overall irrespective of histology (non-US RCT, ~27 y of endoscopic follow-up).
 
 > [!pitfall] Eradication does not close out surveillance
@@ -84,10 +85,10 @@ The index finding sets the interval — after a high-quality EGD with systematic
 ```mermaid
 flowchart TD
     A(["High-quality EGD with systematic<br/>and targeted gastric biopsies"]) --> B["Treat active H. pylori<br/>and confirm eradication"]
-    B -- "No AG, GIM or neoplasia; or mild AG and/or focal complete-type GIM" --> C["Family history of GC in a first-degree relative, or persistent H. pylori?"]
-    C -- "Yes" --> D(["Screening EGD every 3–5 years"])
+    B -- "No AG, GIM or neoplasia; or mild AG and/or focal complete-type GIM" --> C["Family history of GC in a first-degree relative, or H. pylori persisting despite eradication attempts?"]
+    C -- "Yes" --> D(["Consider screening EGD every 3–5 years"])
     C -- "No" --> E(["Further EGD for GC screening not advised"])
-    B -- "Moderate-to-severe AG and/or multifocal or incomplete-type GIM" --> F(["Surveillance EGD every 3 years"])
+    B -- "Moderate-to-severe AG and/or multifocal or incomplete-type GIM" --> F(["Consider surveillance EGD every 3 years"])
     B -- "Visible or nonvisible dysplasia or early GC" --> G["Confirm with GI pathologist<br/>and refer to an expert center"]
     G -- "IND or LGD" --> H(["Repeat EGD in 6 months"])
     G -- "HGD or early GC" --> I(["Repeat EGD as soon as possible"])
@@ -116,7 +117,7 @@ flowchart TD
 
 - **Confirm all dysplasia with an experienced GI pathologist** — ~40% of IND is reclassified on re-review (to negative, or upgraded to LGD or HGD). Refer visible *and* nonvisible dysplasia to an endoscopist or center with expertise in gastric neoplasia.
 - **IND/LGD with H. pylori:** treat and confirm eradication, then repeat endoscopy with biopsies — visual and histologic discernment improve once inflammation subsides. For HGD/EGC eradication is essential but **must not delay** intervention.
-- **Visible dysplasia or EGC → en bloc, R0 endoscopic resection.** Use [[endoscopic-submucosal-dissection|endoscopic submucosal dissection (ESD)]] rather than [[endoscopic-mucosal-resection|endoscopic mucosal resection (EMR)]] for confirmed or suspected HGD and for lesions that are **depressed, ulcerated, and/or ≥20 mm** (more likely to harbor carcinoma); EMR only in select scenarios — lesions <1 cm or confirmed IND histology. Counsel beforehand that surgery may follow if cancer is found.
+- **Visible dysplasia or EGC → en bloc, R0 endoscopic resection.** Use [[endoscopic-submucosal-dissection|endoscopic submucosal dissection (ESD)]] rather than [[endoscopic-mucosal-resection|endoscopic mucosal resection (EMR)]] for confirmed or suspected HGD and for lesions that are **depressed, ulcerated, and/or ≥20 mm** (more likely to harbor carcinoma); en bloc EMR can be considered in select scenarios, such as lesions <1 cm or confirmed IND histology. Counsel beforehand that surgery may follow if cancer is found.
 - **Post-resection (BPA 12):** all resected gastric dysplasia or cancer gets ongoing surveillance; suggested intervals depend on lesion histology and whether R0 was achieved, and surveillance continues **indefinitely** after resected HGD or GC unless health status or preference dictates otherwise (US data limited). Post-curative-ESD intervals: see the AGA CPU on ESD.
 
 > [!pearl] Biopsy grade under-calls a quarter of dysplastic lesions
@@ -143,7 +144,7 @@ Type I [[gastroenteropancreatic-neuroendocrine-tumors|gastric neuroendocrine tum
 |---|---|
 | <1 cm | May consider endoscopic resection |
 | 1–2 cm | Endoscopically resect (endoscopist with resection expertise); [[endoscopic-ultrasound\|endoscopic ultrasound (EUS)]] for larger lesions to assess depth and local metastasis |
-| >2 cm, **or** unfavorable histology (World Health Organization grade II or higher) | Metastasis risk → EUS + cross-sectional imaging + multidisciplinary tumor board; surgical resection if >2 cm, invasion past the submucosa, and/or lymph node metastasis |
+| >2 cm, **or** unfavorable histology (World Health Organization grade II or higher) | Metastasis risk → EUS + cross-sectional imaging + multidisciplinary tumor board; surgical resection in medically appropriate patients if >2 cm, invasion past the submucosa, and/or lymph node metastasis |
 
 Type is assigned by serum gastrin (elevated vs normal), surrounding mucosa (atrophic vs nonatrophic), anatomic location, and focality — type II (gastrinoma-driven) and type III gNETs are out of scope for this CPU. Surveillance is advised but intervals are not well defined; lesion-level management detail lives on the neuroendocrine tumor and atrophic gastritis pages.
 

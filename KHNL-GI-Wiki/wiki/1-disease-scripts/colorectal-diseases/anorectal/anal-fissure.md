@@ -3,7 +3,8 @@ title: "Anal Fissure"
 category: disease-script
 tags: [anal-fissure, anorectal, lis, sphincterotomy, botulinum, colorectal]
 created: 2026-05-16
-updated: 2026-11-16
+updated: 2026-12-17
+verified: 2026-12-17
 sources: [ascrs-2023-anal-fissures, acg-2021-anorectal-disorders, asge-2010-anorectal-disorders, aga-2026-hemorrhoids]
 quality_reviewed: 2026-11-16
 ---
@@ -25,11 +26,11 @@ quality_reviewed: 2026-11-16
 
 ### Establishing the Diagnosis
 
-- **Anal fissure** = ulcer-like longitudinal tear in the **midline of the anal canal, distal to the dentate line**, extending toward the anal verge; pain and bleeding with defecation. **Clinical diagnosis** from history and inspection. [[acg-2021-anorectal-disorders]]
+- **Anal fissure** = ulcer-like longitudinal tear in the **midline of the anal canal, distal to the dentate line**, extending toward the anal verge; pain and bleeding with defecation. [[acg-2021-anorectal-disorders]] Diagnosis is **suggested by the history** — characteristic tearing pain with bowel movements. [[asge-2010-anorectal-disorders]]
 - **Clinical hallmark:** **tearing sensation** ("passing glass") on passing a hard stool or with diarrhea, sharp and often lasting hours after defecation; bleeding **usually limited to minimal bright red blood on toilet tissue**.
 - **Causes:** local trauma from hard stool, hypertension of the internal anal sphincter, multiparity, or previous surgery; ischemia contributes to pathogenesis. Also associated with [[crohns-disease|Crohn's disease]]. [[asge-2010-anorectal-disorders]]
 - **Treatment target follows the pathophysiology:** soften stool and reduce sphincter spasm to improve perfusion to the fissure. [[acg-2021-anorectal-disorders]]
-- **Examination:** best visualized in the **lateral knee-to-chest position, distracting the buttocks**. Anoscopy is often too painful acutely; defer it. [[asge-2010-anorectal-disorders]]
+- **Examination:** best visualized in the **lateral knee-to-chest position, distracting the buttocks**. Temporarily deferring colonoscopy until after initial fissure treatment may avoid the discomfort of bowel preparation and colonoscopy. [[asge-2010-anorectal-disorders]]
 - **Location:** **posterior midline 73%** · **anterior midline in 13% of women and 8% of men** · **both simultaneously 2.6%** ([[ascrs-2023-anal-fissures]]). These supersede American College of Gastroenterology (ACG) 2021's "almost 90% posterior" and [[asge-2010-anorectal-disorders]]'s anterior 19%.
 - **Lateral or multiple fissures are an atypical presentation → more comprehensive evaluation** for human immunodeficiency virus (HIV) infection, Crohn's disease, syphilis, tuberculosis and hematologic malignancies ([[ascrs-2023-anal-fissures]]); also dermatologic conditions (e.g. psoriasis) and [[anal-cancer-screening|anal carcinoma]] ([[acg-2021-anorectal-disorders]]).
 
@@ -39,10 +40,10 @@ quality_reviewed: 2026-11-16
 
 | | Acute fissure | Chronic fissure |
 |---|---|---|
-| **Duration** | **<6 weeks** ([[ascrs-2023-anal-fissures]]); <8 weeks ([[acg-2021-anorectal-disorders]]) | **>6 weeks** ([[ascrs-2023-anal-fissures]]); >8–12 weeks ([[acg-2021-anorectal-disorders]]) |
+| **Duration** | **<6 weeks** ([[ascrs-2023-anal-fissures]]); no duration given by [[acg-2021-anorectal-disorders]] | **>6 weeks** ([[ascrs-2023-anal-fissures]]); >8–12 weeks ([[acg-2021-anorectal-disorders]]) |
 | **Appearance** | Longitudinal tear / laceration | **≥1 stigma of chronicity: hypertrophied anal papilla proximally · sentinel tag distally · exposed internal anal sphincter in the fissure base.** Also a linear white-based lesion with horizontally oriented fibers; overhanging edges, edema, fibrosis |
 
-- **Duration is a continuum and healing falls steadily with it** — conservative therapy heals **100%** at **<1 month** of symptoms vs **33.3% at >6 months**, and symptoms beyond **1 year** predict failure of medical therapy altogether.
+- **Duration is a continuum and healing falls steadily with it** — conservative therapy heals **100%** at **<1 month** of symptoms vs **33.3% at >6 months**, and symptoms beyond **1 year** make response to medical therapy less likely.
 - **Pathogenesis of the chronic fissure:** internal anal sphincter hypertonicity → local ischemia → impaired wound healing. ([[ascrs-2023-anal-fissures]])
 
 ---
@@ -80,7 +81,7 @@ The acute fissure is treated conservatively; in the chronic fissure the route tu
 flowchart TD
     A(["Chronic anal fissure"]) --> B["Baseline FI, prior obstetric injury, IBD,<br/>previous anorectal operation or<br/>documented anal sphincter injury?"]
     B -- "No, and pharmacologically naive (Recs 5, 6)" --> C(["Lateral internal sphincterotomy (LIS),<br/>tailored to the fissure apex"])
-    B -- "Yes, any one — LIS not first-line (Rec 5)" --> D(["Topical calcium channel blocker,<br/>topical nitrate or botulinum toxin (Recs 2-4)"])
+    B -- "Yes, any one — LIS may be excluded as first-line (Rec 5)" --> D(["Topical calcium channel blocker,<br/>topical nitrate or botulinum toxin (Recs 2-4)"])
     D -- "Fissure persists, no baseline FI (Rec 6)" --> C
     D -- "Fissure persists, baseline FI or high risk of FI after LIS (Recs 6, 10)" --> E(["Anocutaneous V-Y or house flap"])
     C -- "Fissure recurs after LIS (Rec 9)" --> F(["Repeat contralateral tailored LIS, or<br/>botulinum toxin into the internal anal sphincter"])
@@ -104,13 +105,13 @@ flowchart TD
 
 ### Chronic Fissure — Medical Management (First Line)
 
-**Which agent first — the two guidelines differ, and the newer one is flatter.** [[ascrs-2023-anal-fissures]] grades **topical nitrates (Rec 2)**, **topical calcium channel blockers (CCBs, Rec 3)** and **[[botulinum-toxin|botulinum toxin]] (Rec 4)** each **Strong / moderate-quality (1B)** — all three first-line, CCBs preferred over nitrates on **side-effect profile, not efficacy**. [[acg-2021-anorectal-disorders]] sequences CCB → nitrate → botulinum toxin. Either way the first move is the same:
+**Which agent first — the two guidelines differ, and the newer one is flatter.** [[ascrs-2023-anal-fissures]] grades **topical nitrates (Rec 2)**, **topical calcium channel blockers (CCBs, Rec 3)** and **[[botulinum-toxin|botulinum toxin]] (Rec 4)** each **Strong / moderate-quality (1B)** — all three first-line, CCBs preferred over nitrates on **side-effect profile, not efficacy**. [[acg-2021-anorectal-disorders]] puts a topical CCB first, with botulinum toxin where a CCB fails or as an alternative to it. Either way the first move is the same:
 
 > *"We recommend that local application of a calcium channel blocker should be the initial medical treatment of chronic anal fissure."* — [[acg-2021-anorectal-disorders]] Table 9, Strong recommendation / low quality, consensus score 27
 
 | Agent | Strength studied | Healing | Recurrence | Main adverse effect |
 |---|---|---|---|---|
-| **Topical CCB** — diltiazem **2%**, nifedipine **0.2–0.5%** | no dose escalation reported; **no application frequency or duration given** | **67–90%**; long-term **~70%** | **12%** | headache **~20%**; **~10% stop** treatment for it |
+| **Topical CCB** — diltiazem **2%**, nifedipine **0.5%** (0.2% in [[ascrs-2023-anal-fissures]] and ASGE 2010) | no dose escalation reported; **no application frequency or duration given** | **67–90%**; long-term **~70%** | **12%** | headache **~20%**; **~10% stop** treatment for it |
 | **Topical nitroglycerin** | **0.1–0.4%**, **twice daily × 8 weeks** | **~50%** (Cochrane **48.9%** vs **35.5%** placebo) | **32%** | headache **6–20%**, dose-related |
 | **Botulinum toxin A** into internal anal sphincter | **5–100 units**; **no consensus** protocol | **60–80%** (series range **37–92%**) | **up to 42%** | temporary incontinence — flatus **up to 18%**, stool **5%** |
 | Placebo, same head-to-head trial | — | **33%** | **50%** | — |
@@ -120,7 +121,7 @@ flowchart TD
 **Topical calcium channel blocker:**
 
 - **Diltiazem 2% is preferred to nitroglycerin** on adverse effects. Head-to-head healing **91.7% vs nitroglycerine 0.2% 60%** *(same study: headache 0% with diltiazem vs 100% with glyceryl trinitrate (GTN) — ACG calls a 0% rate "implausible", so read the healing figure, not the safety figure)*; nifedipine **80%** vs GTN 0.2% **73%** vs placebo **33%**. [[acg-2021-anorectal-disorders]]
-- **Use the topical route.** Systemic side effects **4.3% topical vs 38.0% oral** (*p* < 0.0001), and one randomized trial healed **73.3% topical vs 49.5% oral** (*p* < 0.05) while another found the routes equal ([[ascrs-2023-anal-fissures]]) — oral is a fallback when topical is impractical, not an equal option. ACG 2021 is more permissive (healing **90% topical vs 76% oral**, oral side effects not significantly increased); the newer guideline governs.
+- **Use the topical route.** Systemic side effects **4.3% topical vs 38.0% oral** (*p* < 0.0001), and one randomized trial healed **73.3% topical vs 49.5% oral** (*p* < 0.05) while another found the routes equal ([[ascrs-2023-anal-fissures]]) — topical delivery is preferred. ACG 2021 is more permissive (healing **90% topical vs 76% oral**, oral side effects not significantly increased); the newer guideline governs.
 - **Caveat:** given the paucity of randomized controlled trials (RCTs), ACG states there are **insufficient data to conclude that CCBs are superior to placebo** for healing — the first-line position rests on consensus and the headache advantage over nitrates.
 
 **Topical nitroglycerin — concentration changes the headache, not the healing:**
@@ -149,7 +150,7 @@ flowchart TD
 > [!pearl] Surgery does not have to wait for medical failure
 > **LIS may be offered in selected pharmacologically naive patients** — [[ascrs-2023-anal-fissures]] Rec 5, **Strong / high-quality (1A)** — and is **the treatment of choice in selected patients without baseline FI** (Rec 6, 1A). Across multiple randomized trials it heals **88%–100%** with FI **8%–30%** at follow-up to 6 years. Part of the reason is compliance, not biology: long-term topical therapy is poorly adhered to, and symptoms beyond 1 year predict medical failure. [[acg-2021-anorectal-disorders]] does not offer this route at all.
 
-**Who should *not* get LIS as first-line** ([[ascrs-2023-anal-fissures]] Rec 5) — any one closes the door: women with **prior obstetric injury** · **IBD** · **previous anorectal operations** · **documented anal sphincter injury**. **Baseline FI** excludes it as well (Rec 6).
+**Who should *not* get LIS as first-line** ([[ascrs-2023-anal-fissures]] Rec 5) — LIS may be excluded as first-line therapy in any of: women with **prior obstetric injury** · **IBD** · **previous anorectal operations** · **documented anal sphincter injury**. **Baseline FI** excludes it as well (Rec 6).
 
 **How far to cut — tailored vs conventional** (Rec 8; ⚠ the document prints this grade as **1A in its "what's new" table and 1B in the body text**):
 
@@ -157,7 +158,7 @@ flowchart TD
 |---|---|---|
 | Extent | Internal sphincter divided **up to the dentate line** | Divided **only to the apex of the fissure** |
 | Healing | **95%–100%** | **95%–100%** — equivalent (3 randomized trials, 259 patients) |
-| FI | **11%**; mean Wexner incontinence score rose vs baseline (**0.58 vs 0.16**, *p* = 0.02) | **2%** (*p* = 0.04); no significant rise vs baseline (0.42 vs 0.29, *p* = 0.13); 287-patient series **1.4% flatus incontinence, no stool incontinence** |
+| FI | One trial **11%**; another: mean incontinence score rose vs baseline (**0.58 vs 0.16**, *p* = 0.02) | Same trial **2%** (*p* = 0.04); no significant rise vs baseline (0.42 vs 0.29, *p* = 0.13); a third trial found slightly higher, non-significant tailored-arm scores (0.8 vs 0.2); 287-patient series **1.4% flatus incontinence, no stool incontinence** |
 
 - **The quantitative anchor:** in 31 women studied by endoanal ultrasound after tailored LIS, mean **Wexner score was 1 when <25% of sphincter length was divided vs 3 when ≥25%** (*p* = 0.004). **25% of sphincter length is the number to stay under.**
 - **Open vs closed technique: equivalent** (Rec 7, 1A) — healing **90%–100% open** vs **85%–100% closed**, minor FI **5%–25%** vs **2.5%–25%**. ACG prefers a **minimal-incision approach** since outcomes do not differ.
