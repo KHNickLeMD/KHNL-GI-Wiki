@@ -6,6 +6,40 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-18] update | Anki card pass (2) — dedup, re-card verified pages, card quality review ($6 cap)
+
+**Dedup:** 1 candidate pair — choledocholithiasis [c5d003] vs sphincter-of-oddi-dysfunction [50d10f] → distinct (ASGE risk-stratification cut-points vs Rome V upper limits of normal; post-cholecystectomy 8 vs 9 mm).
+
+**Build fix:** cirrhosis [d10011] bullet over the 12-word cap → shortened.
+
+**Re-carded verified pages (page_updated → 2026-12-18):**
+
+- palliative-care-in-cirrhosis — only change since cards was AASLD Statement 63 hospice score aid; added to [9a1001] Back Extra (source's own and/or inconsistency stated, so not clozed)
+- endoscopic-submucosal-dissection — verification edits (ESCC scoping, BPA numbers) already matched [a1c0fe]/[a1c102]; no note change
+- meckels-diverticulum, hereditary-mixed-polyposis-syndrome, nitazoxanide — date-only page bumps; no note change
+- No other verified page eligible (bristol, peginterferon, li-rads-treatment-response, telemedicine are standing skips) → no new cards
+
+**Card quality review (cards_reviewed → 2026-12-18):**
+
+- palliative-care-in-cirrhosis (RE-CHECK) — 10 → 10, all correlate
+- endoscopic-submucosal-dissection (RE-CHECK) — 30 → 30, all correlate
+- transoral-incisionless-fundoplication — 12 → 12; routing table added to [bf2001] Back Extra
+- focal-nodular-hyperplasia — 10 → 9; [b0d008] merged into [b0d007] (OCP / pregnancy / men)
+- post-transplant-lymphoproliferative-disorder — 7 → 7; [d7c005] c2 recut to a decision unit; therapeutics table added to [d7c006]
+- pancreas-divisum — 2 → 2; [c46d01] anchor → adverse-events, adverse-event table added
+- drug-induced-liver-injury — 20 → 20, all correlate
+- plasma-cell-rich-rejection — 3 → 2; [c4c004] merged into [c4c002] (same diagnosis tested from the reverse angle)
+- lean-nafld — 9 → 9; [1a5007] Back Extra drug list restored to page wording
+- acute-cholecystitis — 15 → 15; off-topic pancreatitis sentence dropped from [9c0008]
+- noninvasive-liver-disease-assessment — 15 → 15; [2e70d5] recut to serial-monitoring only (removed FLI/HSI abbreviations not on the page)
+- chronic-pancreatitis — 12 → 12, all correlate
+- ibd-endoscopic-scoring — 11 → 11, all correlate
+- hepatic-cysts — 34 → 33; [e4c011] merged into [e4c024] (mucinous cystic neoplasm: avoid / resect / surveillance fallback)
+
+**Skipped:** gastroenteropancreatic-neuroendocrine-tumors (NCCN-sourced, standing skip).
+
+---
+
 ## [2026-12-18] lint | Quality review — release sweep (manual, $10 cap)
 
 **Scope:** *Quality review* step only. Queue top 10 = 9 pages citing NCCN (EULA — skipped pending Nick's decision) + [[pancreatic-fluid-collection-drainage]] (4,224 words, too large for a $10 review+verify); worked the verify-only rows unlockable by one source-page check instead.
