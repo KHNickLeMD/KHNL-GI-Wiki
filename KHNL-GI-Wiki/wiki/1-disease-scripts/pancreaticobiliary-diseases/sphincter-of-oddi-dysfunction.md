@@ -3,9 +3,10 @@ title: "Sphincter of Oddi Dysfunction"
 category: disease-script
 tags: [sphincter-of-oddi, biliary, pancreatic, ercp, manometry, sphincterotomy, post-cholecystectomy-pain, idiopathic-recurrent-pancreatitis, episod]
 created: 2026-07-17
-updated: 2026-11-16
+updated: 2026-12-18
 sources: [rome-v-2026-gallbladder-sphincter-of-oddi, acg-asge-2026-ercp-quality-indicators, asge-2015-ercp-benign-biliary, asge-2015-benign-pancreatic-disease, asge-2023-post-ercp-pancreatitis, rome-v-2026-dgbi]
 quality_reviewed: 2026-11-16
+verified: 2026-12-18
 ---
 
 ## Contents
@@ -24,7 +25,7 @@ quality_reviewed: 2026-11-16
 ## Assessment
 
 - **Sphincter of Oddi (SO) disorder (SOD)** = abnormality of the SO associated with — and possibly causing — episodes of biliary pain, elevated liver enzymes, bile duct dilation, and attacks of pancreatitis. ([[rome-v-2026-gallbladder-sphincter-of-oddi]])
-- The sphincter complex has three parts: a **biliary sphincter**, a **pancreatic sphincter**, and a **common sphincter** — SOD may present with biliary and/or pancreatic signs and symptoms. ([[asge-2015-ercp-benign-biliary]])
+- The sphincter complex has three parts: a **biliary sphincter**, a **pancreatic sphincter**, and a **common sphincter** — SOD may present with biliary and/or pancreatic signs and symptoms. ([[asge-2015-benign-pancreatic-disease]], [[asge-2015-ercp-benign-biliary]])
 - Presents as **typical biliary pain**, classically **post-cholecystectomy**, or as **idiopathic [[recurrent-acute-pancreatitis|recurrent acute pancreatitis (RAP)]]**.
 - **Two phenotypes, not mutually exclusive** ([[rome-v-2026-gallbladder-sphincter-of-oddi]]):
   - **SO stenosis** (*ampullary stenosis*) — an organic condition from fibrosis and/or inflammation causing **static** obstruction: unequivocal, persistent liver-test elevation with a dilated biliary system. Treatment by biliary drainage is **not controversial**.
@@ -61,7 +62,7 @@ quality_reviewed: 2026-11-16
 | **Post-cholecystectomy, <65 y** | 9 mm | 13 mm |
 | **Post-cholecystectomy, >65 y** | 9 mm | 14 mm |
 
-Rome V reports the age-dependent reference range but states it needs replication and prospective validation. The difference is not academic: a 75-year-old with biliary pain, normal liver tests, prior cholecystectomy and an **11 mm** duct **meets no criteria** under the new standard, yet would have been labelled SOD II under the old one. A duct also dilates without obstruction with **increasing age, cholecystectomy and opioid use** ([[acg-asge-2026-ercp-quality-indicators]]).
+Rome V reports the age-dependent reference range but states it needs replication and prospective validation. The difference is not academic: a 75-year-old with biliary pain, normal liver tests, prior cholecystectomy and an **11 mm** duct **meets no criteria** under the new standard, yet would have been labelled SOD II under the old one ([[rome-v-2026-gallbladder-sphincter-of-oddi]]). A duct also dilates without obstruction with **increasing age, cholecystectomy and opioid use** ([[acg-asge-2026-ercp-quality-indicators]]).
 
 > [!pitfall] A dilated duct on opioids is not biliary SOD
 > **Chronic opioid use is a common cause of bile duct dilation with no pain and normal liver enzymes.** Evaluate with EUS or MRCP to exclude occult choledocholithiasis or neoplasm, but invoke biliary SOD **only if the patient has typical biliary pain** ([[rome-v-2026-gallbladder-sphincter-of-oddi]]).
@@ -72,7 +73,7 @@ Rome V reports the age-dependent reference range but states it needs replication
 
 | Old subtype (modified Milwaukee / Rome III) | What it required | Rome V position |
 |---|---|---|
-| **Type I** | Biliary pain **+** liver enzyme elevation **>1.1× the upper limit of normal** **+** biliary dilatation **>9 mm** | Folded into **biliary SOD**; this is the group most likely to be **SO stenosis**, where drainage is uncontroversial |
+| **Type I** | Biliary pain **+** liver enzyme elevation **>1.1× the upper limit of normal** **+** biliary dilatation **>9 mm** | Folded into **biliary SOD** |
 | **Type II** | Biliary pain **+ one** of those two abnormalities | Also **biliary SOD** — the type I/II split has **fallen out of favor**, because subtype does not correlate strongly with outcome |
 | **Type III** | Biliary pain **alone**, nothing objective | **Abandoned.** These patients likely have **another [[disorders-of-gut-brain-interaction\|disorder of gut–brain interaction (DGBI)]]** and are managed as such (Evaluating Predictors and Interventions in Sphincter of Oddi Dysfunction [EPISOD] trial) |
 
@@ -99,7 +100,7 @@ Rome V reports the age-dependent reference range but states it needs replication
 
 - **Noninvasive first:** cross-sectional imaging, [[mri-mrcp|MRCP]], and [[endoscopic-ultrasound|EUS]] to exclude stones, sludge, strictures, [[chronic-pancreatitis|CP]], and malignancy. **EUS is the preferred low-risk test** for interrogating idiopathic disease, especially in older patients where occult malignancy must be excluded. ([[asge-2015-benign-pancreatic-disease]])
 - **Exclusion of alternative etiologies is driven by the clinical presentation** and may include laboratory evaluation, imaging (ultrasound, computed tomography [CT], MRI), endoscopy ([[upper-endoscopy|esophagogastroduodenoscopy (EGD)]]/EUS), a gastric emptying study, and **reassessment of medications**. Ultrasound or CT first; if inconclusive, MRCP and/or EUS give the complete pancreaticobiliary picture, with a **low threshold for EGD**. ([[rome-v-2026-gallbladder-sphincter-of-oddi]])
-- **EUS is the principal test for unexplained RAP** — yield ~**30%–90%**; most often finds occult biliary stone disease, but detects ampullary or pancreaticobiliary malignancy in up to **5% after one episode** and **12%** with RAP. MRCP is a reasonable complementary or alternative test, better for [[pancreas-divisum|pancreas divisum]] and anomalous pancreaticobiliary union. ([[rome-v-2026-gallbladder-sphincter-of-oddi]])
+- **EUS is the principal test for unexplained RAP** — yield ~**30%–90%**; most often finds occult biliary stone disease, but detects ampullary or pancreaticobiliary malignancy in up to **5% after one episode** and **12%** with RAP. MRCP is a reasonable complementary or alternative test, particularly helpful for pancreatic ductal causes such as [[pancreas-divisum|pancreas divisum]] and anomalous pancreaticobiliary union. ([[rome-v-2026-gallbladder-sphincter-of-oddi]])
 - **Sphincter of Oddi manometry (SOM) has been essentially abandoned** — on performance as well as logistics and safety ([[rome-v-2026-gallbladder-sphincter-of-oddi]]):
   - A brief measurement cannot capture **intermittent** spasm, so sensitivity is inherently limited.
   - Repeat manometry is abnormal in **40%–60%** of persistently symptomatic patients whose first study was normal.
@@ -137,10 +138,11 @@ flowchart TD
 *[[rome-v-2026-gallbladder-sphincter-of-oddi|Rome V (2026): Gallbladder and Sphincter of Oddi Disorders]]*
 *SOD = sphincter of Oddi disorder · DGBI = disorder of gut–brain interaction · ERCP = endoscopic retrograde cholangiopancreatography*
 
-- **What moves a case from "medium to low" toward "high":** degree of liver-test elevation · degree of bile duct dilation · **liver tests and duct size changing in step with the pain episodes** · absence of chronic opioid use · absence of evidence of somatization.
+- **Factors Figure 5 has you weigh when grading the evidence:** degree of liver-test elevation · degree of bile duct dilation · **liver tests and duct size changing in step with the pain episodes** · chronic opioid use (ERCP unlikely to help) · evidence of somatization.
 - **Endoscopic biliary sphincterotomy remains the primary treatment** for suspected SO stenosis and spasm. Manometry-era studies reported pain relief in **>90%** of patients with the old type I phenotype regardless of documented hypertension; **the evidence in patients with less concrete obstruction is not strong** — mostly retrospective, open-label, subjective outcomes. ([[rome-v-2026-gallbladder-sphincter-of-oddi]])
 - **Predictors of response**, where reported: better with **intermittent rather than continuous pain**, pain **accompanied by nausea and vomiting**, and a **pain-free interval of ≥1 year after cholecystectomy**; worse with **daily opioid use**, **delayed gastric emptying**, normal pancreatic manometry, and **age <40 y**. ⚠ RESPOnD (213 patients, prospective multicenter) found **no association between SOD subtype and response to ERCP**.
-- **Medical therapy directed at the sphincter or enteric nervous system has no primary role.** Nifedipine, nitrates, trimebutine and duloxetine have signals only in small or uncontrolled studies, and **slow-release nifedipine gave no benefit and more cardiovascular adverse effects**. ([[rome-v-2026-gallbladder-sphincter-of-oddi]])
+- **Medical therapy directed at the sphincter or enteric nervous system has no primary role.** Nifedipine (short-term placebo-controlled crossover studies), nitrates and trimebutine have only limited signals, and **slow-release nifedipine gave no benefit and more cardiovascular adverse effects**.
+- Patients with a DGBI-type picture may benefit from **neuromodulation and/or antispasmodic therapy more than from sphincter-directed therapy** — mostly type III patients responded promisingly to a 12-week trial of duloxetine. ([[rome-v-2026-gallbladder-sphincter-of-oddi]]) ([[rome-v-2026-gallbladder-sphincter-of-oddi]])
 - **If biliary sphincterotomy fails, the likeliest explanation is that the pain was never pancreaticobiliary.** Repeat ERCP after a prior biliary sphincterotomy carries a lower post-ERCP pancreatitis risk and is justified where there was a significant prior response, though outcomes have not been rigorously studied.
 - ⚠ **Superseded:** [[asge-2015-ercp-benign-biliary]] graded sphincterotomy by subtype — ERCP with sphincterotomy for **type I**, manometry unnecessary there (Moderate); manometry to select **type II** patients, sphincterotomy for those with abnormal biliary manometry; **against ERCP for the evaluation or treatment of type III** (High). The type III prohibition stands; the type I/II framing does not.
 
@@ -153,12 +155,12 @@ flowchart TD
 
 - **Conservative management and watchful waiting are always reasonable** in a patient whose RAP has not yet shown an aggressive clinical course — the evidence supporting ERCP here is weak and the procedure is risky. ([[rome-v-2026-gallbladder-sphincter-of-oddi]])
 - **Sphincterotomy prevents further attacks in 60%–80%** in observational series, and a small open-label randomized trial found **pancreatic duct stent placement cut RAP from 53% to 11% (P < .02)**. ⚠ **RESPOnD found recurrent-pancreatitis rates after sphincterotomy similar to historical controls who had no intervention** — the contradiction is unresolved.
-- **Do the biliary sphincterotomy alone first.** Many endoscopists now perform empiric biliary sphincterotomy at the first ERCP and consider pancreatic endotherapy only for inadequate response, because pancreatic sphincterotomy carries higher acute and long-term risk — notably **papillary restenosis, which can be significantly worse than the original problem**. A biliary sphincterotomy also ablates the common sphincter and so lowers pancreatic sphincter pressure. ([[rome-v-2026-gallbladder-sphincter-of-oddi]], [[asge-2015-benign-pancreatic-disease]])
-- In [[recurrent-acute-pancreatitis|idiopathic RAP]], a randomized trial found biliary sphincterotomy alone (**51.5%**) prevented recurrent attacks as well as combined biliary **+** pancreatic sphincterotomy (**52.8%**; *P* = 1.0). ([[asge-2015-benign-pancreatic-disease]])
+- **Do the biliary sphincterotomy alone first.** Many endoscopists now perform empiric biliary sphincterotomy at the first ERCP and consider pancreatic endotherapy only for inadequate response, because pancreatic sphincterotomy carries higher acute and long-term risk — notably **papillary restenosis, which can occasionally follow a relentless course significantly worse than the original problem**. A biliary sphincterotomy also ablates the common sphincter and so lowers pancreatic sphincter pressure. ([[rome-v-2026-gallbladder-sphincter-of-oddi]], [[asge-2015-benign-pancreatic-disease]])
+- In a randomized trial in [[recurrent-acute-pancreatitis|idiopathic RAP]], patients with pancreatic SOD responded as well to biliary sphincterotomy alone (**51.5%**) as to combined biliary **+** pancreatic sphincterotomy (**52.8%**; *P* = 1.0). ([[asge-2015-benign-pancreatic-disease]])
 - **Pancreas divisum is not a sphincter disorder**, and the **SHARP (Sphincterotomy for Acute Recurrent Pancreatitis) trial** — international, multicenter, randomized, **sham-controlled** — found **no benefit from minor papilla sphincterotomy** for RAP with [[pancreas-divisum|pancreas divisum]]. ([[rome-v-2026-gallbladder-sphincter-of-oddi]])
 - **No randomized trial has yet established whether sphincterotomy works for pancreatic SOD at all**, or which approach — biliary, pancreatic or dual — is preferred. Proceed by individualized decision weighing disease burden against iatrogenic risk; offer ERCP **only after the rest of the evaluation is negative** and only after an explicit discussion of the possible lack of benefit and the risk of severe adverse events. ([[rome-v-2026-gallbladder-sphincter-of-oddi]], [[acg-asge-2026-ercp-quality-indicators]])
 - **Do NOT use ERCP** to evaluate recurrent or chronic abdominal pain interpreted as type 3 SOD (**High**). ([[asge-2015-benign-pancreatic-disease]], [[rome-v-2026-gallbladder-sphincter-of-oddi]])
-- ⚠ **Superseded:** [[asge-2015-benign-pancreatic-disease]] also suggested ERCP with manometry for idiopathic RAP (suspected type 2 pancreatic SOD) when EUS and/or MRCP were normal (Low), and sphincterotomy for type 1 or manometry-confirmed type 2 (Moderate). Rome V removes manometry and the subtypes.
+- ⚠ **Superseded:** [[asge-2015-benign-pancreatic-disease]] also suggested ERCP with manometry for idiopathic RAP (suspected type 2 pancreatic SOD) when EUS and/or MRCP were normal (Low), and recommended sphincterotomy for type 1 or manometry-confirmed type 2 (Moderate). Rome V removes manometry and the subtypes.
 
 ### Post-ERCP Pancreatitis Prophylaxis
 

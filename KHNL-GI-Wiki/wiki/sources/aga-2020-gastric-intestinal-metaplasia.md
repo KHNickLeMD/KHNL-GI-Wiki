@@ -3,9 +3,10 @@ title: "AGA Clinical Practice Guidelines on Management of Gastric Intestinal Met
 category: source
 tags: [gastric-intestinal-metaplasia, gim, gastric-cancer, h-pylori, surveillance, foregut, gastric]
 created: 2026-05-16
-updated: 2026-10-01
+updated: 2026-12-18
 sources: []
 raw: "GI Guidelines/AGA/AGA 2020 Management of Gastric Intestinal Metaplasia.pdf"
+verified: 2026-12-18
 ---
 
 ## Contents
@@ -179,15 +180,21 @@ Scope is deliberately narrow: GIM found incidentally at upper endoscopy done in 
 
 ```mermaid
 flowchart TD
-    A["GIM found incidentally<br/>at upper endoscopy"] --> B["Rec 1: Test for H pylori;<br/>eradicate if positive, then confirm cure<br/>(Strong, moderate)"]
-    B --> C{"Higher risk for gastric cancer?"}
-    C -->|"No"| D["Rec 2: No routine surveillance<br/>Rec 3: No routine repeat endoscopy <1 y<br/>(both Conditional, very low)"]
-    C -->|"GIM-specific: incomplete type,<br/>extensive, family history —<br/>or overall increased risk:<br/>racial/ethnic minority, immigrant<br/>from high-incidence region"| E["Shared decision-making"]
-    E --> F["May reasonably elect surveillance:<br/>upper endoscopy in 3-5 y, careful<br/>mucosal visualization + biopsies of<br/>antrum and body + concerning lesions"]
-    E --> G["May reasonably elect repeat<br/>endoscopy within 1 y: targeted bx of<br/>visible lesions + untargeted antrum and<br/>body in separate jars"]
+    A(["GIM found incidentally<br/>at upper endoscopy"]) --> B["Rec 1: Test for H pylori;<br/>eradicate if positive<br/>(Strong, moderate)"]
+    B --> D["Rec 2: No routine surveillance<br/>Rec 3: No routine repeat endoscopy <1 y<br/>(both Conditional, very low)"]
+    D -- "Higher risk: incomplete type, extensive,<br/>family history, or overall increased risk<br/>(racial/ethnic minority, immigrant<br/>from high-incidence region)" --> F(["May reasonably elect surveillance:<br/>upper endoscopy in 3-5 y, careful<br/>mucosal visualization + biopsies of<br/>antrum and body + concerning lesions"])
+    D -- "High-risk stigmata, concern about<br/>completeness of baseline endoscopy,<br/>and/or overall increased risk" --> G(["May reasonably elect repeat<br/>endoscopy within 1 y: targeted bx of<br/>visible lesions + untargeted antrum and<br/>body in separate jars"])
+    class A start
+    class B,D test
+    class F,G act
 ```
 
-*Decision pathway as stated in Recommendations 1–3 and their comments. ([[aga-2020-gastric-intestinal-metaplasia]])*
+*GIM management under AGA 2020 — Recs 2 and 3 apply to all patients with GIM; higher-risk patients may reasonably elect otherwise*
+*Source: built from Recommendations 1–3 and their comments (the guideline has no flowchart)*
+*[[aga-2020-gastric-intestinal-metaplasia|AGA 2020 Management of Gastric Intestinal Metaplasia]]*
+*GIM = gastric intestinal metaplasia · bx = biopsy · H pylori = Helicobacter pylori*
+
+- Confirming eradication after Rec 1 treatment is advised in the Rec 1 rationale (high eradication-failure rates), not in the recommendation statement.
 
 ## GRADE Framework Used
 

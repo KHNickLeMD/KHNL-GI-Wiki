@@ -3,9 +3,10 @@ title: "Artificial Intelligence in Endoscopy"
 category: concept
 tags: [artificial-intelligence, cade, cadx, colonoscopy, adenoma-detection, optical-diagnosis, resect-and-discard, quality]
 created: 2026-07-30
-updated: 2026-11-16
+updated: 2026-12-18
 sources: [aga-2023-ai-colon-polyp, aga-2025-cade-colonoscopy]
 quality_reviewed: 2026-11-16
+verified: 2026-12-18
 ---
 
 Framework for artificial intelligence (AI) computer-vision tools in gastrointestinal (GI) endoscopy, focused on [[colonoscopy]]. Bottom line: **computer-aided detection (CADe)** raises detection metrics (**adenoma detection rate (ADR) +8 absolute points**, adenoma miss rate −19 points) but its effect on [[colorectal-cancer|colorectal cancer (CRC)]] incidence and mortality is very uncertain, and it drives **635 more surveillance colonoscopies per 10,000 people over 10 y** — so [[aga-2025-cade-colonoscopy|American Gastroenterological Association (AGA) 2025]] makes **no recommendation** for or against routine CADe.
@@ -100,8 +101,8 @@ Population: adults undergoing colonoscopy for screening, surveillance, or follow
 - Proposed explanations: **ceiling effect** in high performers; unconscious **degradation of mucosal exposure** from a false sense of security; **unblinded endoscopists** → performance bias favoring CADe in RCTs.
 - Gains are not purely non-neoplastic — a US multicenter RCT (677 routine vs 682 CADe) found **APC 0.83 → 1.05** with **no decrease in true-histology rate** (proportion of resections with clinically significant histology).
 
-> [!pitfall] The quoted 1.43 risk ratio overstates the gain
-> The 2023 Clinical Practice Update (CPU) cited a meta-analysis of 10 RCTs / 6629 patients giving an ADR RR of **1.43**. The operative figure is the 2025 guideline's larger, newer, guideline-tier pooled estimate — **RR 1.22 (1.16–1.29)** ([[aga-2025-cade-colonoscopy]]).
+> [!pitfall] Quote the 1.22 ADR RR, not 1.43
+> The 2023 Clinical Practice Update (CPU) cited a meta-analysis of 10 RCTs / 6629 patients giving an ADR RR of **1.43** ([[aga-2023-ai-colon-polyp]]). The operative figure is the 2025 guideline's larger, newer pooled estimate — **RR 1.22 (1.16–1.29)** ([[aga-2025-cade-colonoscopy]]).
 
 ### Downstream Burden
 - **Dominant undesirable effect:** 635 more surveillance colonoscopies per 10,000 people over 10 y (see table) — driven by detection of diminutive and small adenomas of low malignant potential, plus more resection of non-neoplastic polyps, which carries unnecessary cost. This is **overdiagnosis**: detection of polyps that would not have progressed to clinical CRC during a lifetime.
@@ -136,7 +137,7 @@ American Society for Gastrointestinal Endoscopy (ASGE) "Preservation and Incorpo
   - **NPV 97.6%** for rectosigmoid lesions <5 mm — **clears the ≥90% PIVI bar in white light**.
   - 242/295 (82%) amenable to leave-in-situ; 212/544 (39%) amenable to resect-and-discard, with **95.9% agreement** with histology-based surveillance intervals per US guidelines.
   - Projected effect: **44.4% fewer polypectomies**; adding resect-and-discard would cut pathology to **17%** of detected lesions.
-- A CADx tool requiring a ×520 magnifying colonoscope **did not increase diagnostic sensitivity**, but raised high-confidence endoscopist diagnosis from **74.2% → 92.6%**. Confidence, not accuracy, may be the rate-limiting step for adoption.
+- A CADx tool requiring a ×520 magnifying colonoscope **did not increase diagnostic sensitivity**, but raised high-confidence endoscopist diagnosis from **74.2% → 92.6%**. Raising endoscopist confidence may be an important step toward leave-in-situ and resect-and-discard adoption.
 
 ## Quality Assessment
 - Missed adenomas arise from **cognitive errors** (lesion visualized but not recognized) and **exposure errors** (blind spots and incomplete mucosal exposure — withdrawal speed, endoscopist skill, [[bowel-preparation|degree of bowel cleansing]]).

@@ -3,9 +3,10 @@ title: "ASGE Guideline: The Role of Endoscopy in Benign Pancreatic Disease (2015
 category: source
 tags: [acute-pancreatitis, idiopathic-pancreatitis, chronic-pancreatitis, sphincter-of-oddi, autoimmune-pancreatitis, pancreatic-duct-leak, ercp, eus, eswl, post-ercp-pancreatitis, asge]
 created: 2026-06-29
-updated: 2026-10-20
+updated: 2026-12-18
 sources: []
 raw: "GI Guidelines/ASGE/ASGE 2015 Endoscopy in Benign Pancreatic Disease.pdf"
+verified: 2026-12-18
 ---
 
 ## Bibliographic Info
@@ -18,9 +19,9 @@ raw: "GI Guidelines/ASGE/ASGE 2015 Endoscopy in Benign Pancreatic Disease.pdf"
 
 ## Summary
 
-American Society for Gastrointestinal Endoscopy (ASGE) Standards of Practice statement (Grading of Recommendations Assessment, Development and Evaluation [GRADE]) on the endoscopic evaluation and treatment of benign pancreatic disease — idiopathic [[acute-pancreatitis]] (including idiopathic recurrent acute pancreatitis [IRAP]), sphincter of Oddi dysfunction (SOD), autoimmune pancreatitis (AIP), and [[chronic-pancreatitis|chronic pancreatitis (CP)]] (dominant duct strictures, pancreatolithiasis, pancreatic-duct leaks).
+American Society for Gastrointestinal Endoscopy (ASGE) Standards of Practice statement (Grading of Recommendations Assessment, Development and Evaluation [GRADE]) on the endoscopic evaluation and treatment of benign pancreatic disease — idiopathic [[acute-pancreatitis]] (including idiopathic recurrent acute pancreatitis [IRAP]), sphincter of Oddi dysfunction (SOD), autoimmune pancreatitis (AIP), and [[chronic-pancreatitis|chronic pancreatitis (CP)]] (dominant duct strictures, pancreatolithiasis), and pancreatic-duct leaks (from AP, CP, trauma or surgical injury).
 
-Key themes: endoscopic retrograde cholangiopancreatography (ERCP) is **not** a diagnostic test for a single episode of acute pancreatitis (AP); endoscopic ultrasound (EUS) is the preferred low-risk tool to interrogate idiopathic disease, especially in older patients in whom occult malignancy must be excluded. The landmark practice point is that **ERCP must not be used to evaluate type 3 SOD** (recurrent/chronic pain alone) — a high-quality recommendation rooted in the harm/no-benefit signal later confirmed by EPISOD. Post-ERCP pancreatitis prophylaxis (rectal indomethacin and/or pancreatic-duct stenting in high-risk patients) is strongly recommended. In chronic pancreatitis, endoscopic therapy (endoscopic retrograde pancreatography [ERP] with dilation/stenting, extracorporeal shock wave lithotripsy [ESWL] for refractory stones, stenting for pancreatic duct [PD] leaks) is appropriate within a multidisciplinary framework.
+Key themes: endoscopic retrograde cholangiopancreatography (ERCP) is **not** a diagnostic test for a single episode of acute pancreatitis (AP); endoscopic ultrasound (EUS) is the preferred low-risk tool to interrogate idiopathic disease, especially in older patients in whom occult malignancy must be excluded. The landmark practice point is that **ERCP must not be used to evaluate type 3 SOD** (recurrent/chronic pain alone) — a high-quality recommendation the guideline bases on the EPISOD randomized multicenter trial (no diagnostic or predictive benefit of manometry and no therapeutic benefit of sphincterotomy over sham in type 3 SOD). Post-ERCP pancreatitis prophylaxis (rectal indomethacin and/or pancreatic-duct stenting in high-risk patients) is strongly recommended. In chronic pancreatitis, endoscopic therapy (endoscopic retrograde pancreatography [ERP] with dilation/stenting, extracorporeal shock wave lithotripsy [ESWL] for refractory stones, stenting for pancreatic duct [PD] leaks) is appropriate within a multidisciplinary framework.
 
 ## Key Findings / Claims
 
@@ -41,11 +42,12 @@ Key themes: endoscopic retrograde cholangiopancreatography (ERCP) is **not** a d
 **Other points:**
 - EUS criteria can diagnose early CP not seen on cross-sectional imaging.
 - For suspected AIP, core-tissue devices (not just FNA) may be needed to confirm; FNA's main role is to exclude malignancy in older patients.
+- Recs 3–5 use the modified Milwaukee pancreatic SOD types (type 1 / 2 / 3) — criteria on [[sphincter-of-oddi-dysfunction]]. Rec 8's EUS criteria are the Rosemont criteria (Table 2) — on [[chronic-pancreatitis]].
 
 ## Relevance to Wiki
-- Updates [[acute-pancreatitis]] — no diagnostic ERCP for a single episode; EUS for unexplained AP in patients >40 with negative workup; SOD typing (treat type 1, manometry-confirmed type 2; do NOT scope type 3); rectal indomethacin ± PD stent for post-ERCP pancreatitis prophylaxis.
+- Updates [[acute-pancreatitis]] — no diagnostic ERCP for a single episode; EUS for unexplained AP in patients >40 with negative workup; SOD typing (treat type 1, manometry-confirmed type 2; no ERCP to evaluate type 3); rectal indomethacin and/or PD stent for post-ERCP pancreatitis prophylaxis.
 - Updates [[chronic-pancreatitis]] — EUS/ePFT for imaging-occult CP; ERP dilation/stenting for dominant PD strictures; adjunctive ESWL for refractory pancreatolithiasis; ERP+stent first-line for PD leaks.
 - Cross-links [[ercp]] and [[endoscopic-ultrasound]] (diagnostic and therapeutic roles).
 
 ## Contradictions / Open Questions
-- Older (2015) than [[asge-2023-post-ercp-pancreatitis|ASGE 2023 post-ERCP pancreatitis prevention]] and [[asge-2024-chronic-pancreatitis-endoscopy|ASGE 2024 chronic pancreatitis endoscopy]]; for detailed post-ERCP pancreatitis prophylaxis algorithms and CP endotherapy the newer ASGE documents govern. This source contributes the type-3-SOD prohibition and the idiopathic-AP/IRAP evaluation framework. Its type-2 SOD manometry recommendation predates the EPISOD trial's negative findings for SOD type III — the type-3 prohibition (rec 5) aligns with EPISOD; the type-2 manometry pathway is now applied selectively.
+- Older (2015) than [[asge-2023-post-ercp-pancreatitis|ASGE 2023 post-ERCP pancreatitis prevention]] and [[asge-2024-chronic-pancreatitis-endoscopy|ASGE 2024 chronic pancreatitis endoscopy]]; for detailed post-ERCP pancreatitis prophylaxis algorithms and CP endotherapy the newer ASGE documents govern. This source contributes the type-3-SOD prohibition and the idiopathic-AP/IRAP evaluation framework. The guideline already cites EPISOD (2014; post-cholecystectomy pain attributed to type 3 SOD) as the basis of its type-3 prohibition (Rec 5).
