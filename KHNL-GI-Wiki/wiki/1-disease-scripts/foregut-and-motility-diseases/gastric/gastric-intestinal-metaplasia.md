@@ -3,9 +3,10 @@ title: "Gastric Intestinal Metaplasia"
 category: disease-script
 tags: [gastric-intestinal-metaplasia, gim, gastric-cancer, h-pylori, correa-cascade, premalignant, foregut, gastric]
 created: 2026-05-16
-updated: 2026-11-16
+updated: 2026-12-18
 sources: [aga-2020-gastric-intestinal-metaplasia, acg-2025-gastric-premalignant, aga-2021-atrophic-gastritis, aga-2026-gastric-polyps]
 quality_reviewed: 2026-11-16
+verified: 2026-12-18
 ---
 
 ## Contents
@@ -31,9 +32,9 @@ quality_reviewed: 2026-11-16
 
 ### Establishing the Diagnosis
 
-**Gastric intestinal metaplasia (GIM)** = replacement of normal gastric epithelium by intestinal-type epithelium (goblet cells, absorptive cells, Paneth cells) at any location in the stomach. GIM is a premalignant lesion in the [[gastric-premalignant-conditions|Correa cascade]]: [[helicobacter-pylori-infection|H. pylori]] gastritis → [[atrophic-gastritis|atrophic gastritis (AG)]] → GIM → dysplasia → [[gastric-adenocarcinoma|gastric adenocarcinoma]].
+**Gastric intestinal metaplasia (GIM)** = replacement of gastric glands by intestinal-type (metaplastic) epithelium. GIM is a premalignant lesion in the [[gastric-premalignant-conditions|Correa cascade]]: [[helicobacter-pylori-infection|H. pylori]] gastritis → [[atrophic-gastritis|atrophic gastritis (AG)]] → GIM → dysplasia → [[gastric-adenocarcinoma|gastric adenocarcinoma]].
 
-- **Diagnosis is histologic** — goblet-cell metaplasia on gastric biopsies taken by the updated Sydney protocol (see [[#Biopsy Protocol]]). Endoscopic appearance alone may be inaccurate and should be confirmed with a standardized biopsy protocol ([[acg-2025-gastric-premalignant]]).
+- **Diagnosis is histologic** — on gastric biopsies taken by the updated Sydney protocol (see [[#Biopsy Protocol]]). For the companion lesion, ACG 2025 notes that diagnosing gastric atrophy by endoscopy alone may be inaccurate and should be confirmed, and its extent evaluated, with a standardized biopsy protocol ([[acg-2025-gastric-premalignant]]).
 - **High-quality endoscopy is the prerequisite** (American College of Gastroenterology [ACG] 2025, Strong/Low) — the five components of an adequate gastric examination are listed on [[gastric-premalignant-conditions#Endoscopic Evaluation (Required)|gastric premalignant conditions]]; a 2–3 minute upper endoscopy falls short of the standard of care in these patients.
 - **Usually incidental** on [[upper-endoscopy|esophagogastroduodenoscopy (EGD)]] done for another indication. Pooled prevalence among 897,371 people undergoing gastric biopsy was **4.8% (95% confidence interval [CI] 4.8%–4.9%)** — a yield among biopsied patients, not a population estimate ([[aga-2020-gastric-intestinal-metaplasia]]).
 
@@ -100,7 +101,6 @@ ACG 2025 frames the same picture as a **2.0- to 20-fold** higher risk of progres
 | Condition | Key Features |
 |-----------|-------------|
 | [[atrophic-gastritis\|Atrophic gastritis]] (without GIM) | Gastric gland atrophy on biopsy; precedes GIM in the Correa cascade; test for H. pylori |
-| Reactive (chemical) gastropathy | Nonsteroidal anti-inflammatory drug (NSAID)/bile reflux injury; foveolar hyperplasia, smooth muscle proliferation; no goblet cells |
 | [[atrophic-gastritis\|Autoimmune gastritis]] | Corpus-predominant atrophy with antral sparing unless concomitant H. pylori atrophic gastritis; anti-parietal cell antibodies |
 | [[gastric-premalignant-conditions#Dysplasia Management\|Gastric dysplasia]] | Architectural and cytologic atypia; endoscopic resection when a visible lesion is present; not just metaplasia |
 | [[gastric-adenocarcinoma\|Gastric adenocarcinoma]] | Early GC may look benign; ulcerated lesions often mean invasive disease — any nodularity, ulceration or irregularity → targeted biopsies |
@@ -157,7 +157,7 @@ On high-definition white-light endoscopy (HDWLE), GIM is **irregular, patchy, wh
 
 - Eradication in individuals **with or without GIM** → incident GC **RR 0.68 (95% CI 0.48–0.96)**, a 32% reduction; GC mortality **RR 0.67 (95% CI 0.38–1.17)**.
 - Restricted to **confirmed GIM**, the effect is directionally similar but not significant — **RR 0.76 (95% CI 0.36–1.61)**; mortality data in confirmed GIM were insufficient. This is why the evidence is graded moderate rather than high.
-- Confirm eradication (failure rates with current therapies are high); regimens: [[helicobacter-pylori-infection]], usually optimized [[bismuth-quadruple-therapy|bismuth quadruple therapy]].
+- Confirm eradication (failure rates with current therapies are high); regimens: [[helicobacter-pylori-infection]].
 - **Does established GIM regress?** Unsettled. Non-US cohorts show improvement or regression particularly after eradication in patients with **less severe baseline histology**; other data show persistence or progression. AGA 2020 reports the conflicting evidence and takes no position.
 
 > [!pearl] Eradication is an adjunct, not a substitute for surveillance
@@ -170,7 +170,7 @@ On high-definition white-light endoscopy (HDWLE), GIM is **irregular, patchy, wh
 | **ACG 2025 GPMC** | Surveillance **every 3 years for high-risk GIM** (Rec 9) and for **severe** GIM or AG in antrum or corpus (Rec 10); **against** surveillance for low-risk GIM or mild AG (Rec 11). All three Conditional/Very low |
 | **AGA 2020 GIM** | **Against routine surveillance** (Conditional/Very low); shared decision-making for higher-risk patients, and if surveillance is elected, repeat EGD in **3–5 years** with careful mucosal visualization and biopsies of antrum and body plus any concerning lesion. Also **against routine short-interval (<1 y) repeat endoscopy** for risk stratification (Conditional/Very low) — reasonable by shared decision-making where there are high-risk stigmata (e.g. nodularity), concern about completeness of the baseline exam, or overall increased GC risk. Separates **GIM-specific** risk (incomplete type, extensive, family history) from **overall** GC risk (racial/ethnic minorities, immigrants from high-incidence regions); does not use OLGA/OLGIM |
 | **AGA 2021 Atrophic Gastritis** | Interval not well defined — individual risk plus shared decision-making; **every 3 years should be considered for advanced AG**, defined by anatomic extent and histologic grade (risk highest at OLGA/OLGIM III/IV). AIG: individualized |
-| **European Society of Gastrointestinal Endoscopy (ESGE) 2019** *(as summarized in [[aga-2020-gastric-intestinal-metaplasia]])* | **Every 3 years** for severe gastric atrophy or GIM in **both antrum and body** and/or OLGA/OLGIM III–IV (strong, low quality). GIM at a **single location plus** family history of GC, incomplete GIM, or persistent H. pylori gastritis: 3 years may be considered (weak, low). Advanced AG **plus** family history: **1–2 years** may benefit (weak, low). GIM at a single location alone does **not** justify surveillance in most cases (strong, moderate) |
+| **European Society of Gastrointestinal Endoscopy (ESGE) 2019** *(as summarized in [[aga-2020-gastric-intestinal-metaplasia]])* | **Every 3 years** for severe gastric atrophy or GIM in **both antrum and body** and/or OLGA/OLGIM III–IV (strong, low quality). GIM at a **single location plus** family history of GC, incomplete GIM, or persistent H. pylori gastritis: 3 years may be considered (weak, low). Severe atrophy or GIM in both antrum and body **plus** family history: **1–2 years** may benefit (weak, low). GIM at a single location alone does **not** justify surveillance in most cases (strong, moderate) |
 | **AGA 2026 [[gastric-polyps\|Gastric Polyps]]** | In patients with gastric polyps: targeted biopsies **every 3 years** are considered for persistent H. pylori infection, advanced AG when **incomplete** GIM is detected, or **mild/focal GIM *with* family history of GC**. Surveillance frequency should **not** be altered for ethnicity or family history alone |
 
 > [!pitfall] Demography alone — the guidelines disagree
@@ -200,7 +200,7 @@ Dysplasia is the next step of the Correa cascade and is managed off this page. T
 
 ### 4. Chemoprevention
 
-- ACG 2025 **does not suggest** aspirin, NSAIDs, cyclooxygenase-2 (COX-2) inhibitors, or antioxidants for GC chemoprevention in patients with GPMC (Conditional/Very low).
+- ACG 2025 **does not suggest** aspirin, nonsteroidal anti-inflammatory drugs (NSAIDs), cyclooxygenase-2 (COX-2) inhibitors, or antioxidants for GC chemoprevention in patients with GPMC (Conditional/Very low).
 - Apart from H. pylori eradication, no chemopreventive agent is recommended: prospective trials with GC incidence and mortality as primary endpoints are lacking.
 
 ---
