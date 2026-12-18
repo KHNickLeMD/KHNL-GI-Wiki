@@ -6,6 +6,30 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-18] lint | Lint pass — 06:00 ($10 cap)
+
+**Ingest:** nothing qualified. 0 source pages at `ingest: partial`; `git status` clean (no untracked `raw/` files from the inbox sync, nothing to commit). Not in backlog mode.
+
+**Daily fetch:** nothing qualified — every `needed-sources.md` row is 🔒, 🌐, a figure request for a file already in `raw/`, or an NCCN file already in `raw/` (EULA). Downloaded nothing.
+
+**Raw audit:** 13 non-lecture `raw/` files named in no `raw:` line = the known set (USMSTF/ASGE twins ×7, NCCN ×3 — EULA skip, IANS 2024 — no text layer, 2 Aloysius DDW PNGs covered by [[aloysius-2026-ercp-timing-septic-shock-cholangitis]]); lectures gated.
+
+**Re-ingest (Verified ingest, full sequence):**
+
+- [[aasld-2022-palliative-cirrhosis]] — the old source page was a 283-word summary with no authors and none of the guidance statements (memory-written). Rebuilt by a fresh extraction subagent from the PDF (PMC author manuscript, 60 pp.): all **66 numbered, ungraded statements** as printed, Tables 1–7 recreated (symptom drugs with doses, CMS hospice criteria), Figures 1–3 described (VitalTalk, all rights reserved — no capture). Six internal inconsistencies of the document surfaced on the page (vitamin E 200 vs 300 mg tid; baclofen titration; Statement 63 MELD >21 **and** Child-Pugh >12 vs text **or** ≥12; "RIF" = rifaximin in HE text but rifampicin in the abbreviation list; three hydromorphone starting doses; ≤6 vs <6 months). fidelity-check: 1 ABSENT (">5 s" parsed as "5 ml" — confirmed p.60), 2 NOMATCH (page framing), 4 FAR (supported), 23 SIGN — all read off rendered pages by the verifier. Verifier (fresh subagent, ~250 claims, 19 pages rendered incl. all tables): 0 management, 6 minor fixed — Table 2/3/4 page locators; low-flow pumps "insufficient data to recommend" (not "not recommended"); Figure 3 mnemonic is **NURSES** (6th element Silence — confirmed on rendered p.51); Bailey 2017 self-efficacy gain in patients and caregivers (not "both groups"). AGA comparison lines checked by main thread against the AGA raw file (BPA 10, PHQ-2, prevalence ranges). `verified:` set; `ingest: partial` removed.
+- **Propagated (from the verified rows):** [[cirrhosis]] *Palliative Care* section rewritten — it repeated the old summary (incl. unsourced "avoid hepatotoxic/renally-cleared agents"); now Statements 1–3, 9, 15, 5–6, 22, 30–32 and 63 with the and/or discrepancy. [[palliative-care-in-cirrhosis]] gained Statement 63 (MELD/Child-Pugh hospice aid) under the CMS table (table itself matched Table 7 cell by cell). fidelity-check on both edited regions: clean apart from one SIGN, read off rendered p.27. Changed-line verifier (fresh subagent, 14 claims): 0 findings. Neither page carries `verified:` (cirrhosis cites NCCN; palliative page has an unverified AGA 2020 source) — no stamp set or lost.
+- **Copies fixed:** card `cirrhosis` [d10011] rewritten in place from Statements 1/2/3/9/22 (old front "early and concurrently" and Back Extra "renally cleared drugs" were the unsourced summary; `page_updated:` unbumped so it requeues). No other wiki copies. [[index]] row rewritten. Card file `palliative-care-in-cirrhosis` dose notes left for the card pass (page unverified).
+
+**Pancreas divisum follow-up (from the 12-18 card pass):** [[pancreas-divisum]] already reports SHARP's negative sham-controlled result beside AGA 2022 BPA 2, and card [c46d02] already carries it in Back Extra — no change needed.
+
+**Stalest pages** (six oldest cite NCCN — skipped pending Nick's EULA decision; confocal-laser-endomicroscopy / mesalamine-5-asa / crohns-disease / ulcerative-colitis need full review + verify — not within $10): [[nitazoxanide]], [[meckels-diverticulum]], [[hereditary-mixed-polyposis-syndrome]] (all verified 11-16) — checked against both guides: ADDT/med layout, Contents, abbreviations, schema pointer atop DDx, See Also/Sources format, callout count sound; no linkable unlinked entities (no Dieulafoy, small-bowel lymphoma, metronidazole/tinidazole pages exist). No change needed; `updated:` bumped.
+
+**Not reached (budget):** [[aga-2020-palliative-care-cirrhosis]] verify (would unlock a verify-only of [[palliative-care-in-cirrhosis]]); *Slim long pages*, *Expand stubs* (0 stubs), *Coverage gaps*.
+
+**Totals:** 1 source page re-ingested and verified (0 management, 6 minor fixed); 2 topic pages updated from it (0 findings on changed lines); 1 card note fixed in place; 3 stale pages reviewed, no change needed; 0 downloads.
+
+---
+
 ## [2026-12-18] update | Anki card pass — dedup, re-card verified pages, card quality review ($6 cap)
 
 **Dedup:** `anki-dupes.mjs` — 0 unjudged candidate pairs; nothing to merge.

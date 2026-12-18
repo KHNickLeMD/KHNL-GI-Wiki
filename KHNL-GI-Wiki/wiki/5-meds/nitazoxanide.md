@@ -3,7 +3,7 @@ title: "Nitazoxanide"
 category: med
 tags: [nitazoxanide, antiparasitic, antiprotozoal, cryptosporidium, giardia, cyclospora, cystoisospora]
 created: 2026-07-07
-updated: 2026-11-16
+updated: 2026-12-18
 sources: [acg-2016-acute-diarrhea, idsa-2017-infectious-diarrhea]
 quality_reviewed: 2026-11-14
 verified: 2026-11-16

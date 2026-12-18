@@ -3,7 +3,7 @@ title: "Palliative Care in Cirrhosis"
 category: concept
 tags: [cirrhosis, palliative-care, hospice, advance-care-planning, goals-of-care, prognostication, caregiver-burden, symptom-assessment, quality-of-life]
 created: 2026-09-19
-updated: 2026-11-16
+updated: 2026-12-18
 sources: [aga-2020-palliative-care-cirrhosis, aasld-2022-palliative-cirrhosis, aasld-2024-aclf, aasld-easl-2026-aclf-global-consensus]
 quality_reviewed: 2026-11-16
 ---
@@ -191,6 +191,8 @@ The **Supportive and Palliative Care Indicators Tool (SPICT)** may guide referra
 | **3** | Supporting documentation | Progressive malnutrition · muscle wasting with reduced strength and endurance · continued active alcoholism (>80 g ethanol/day) · [[hepatocellular-carcinoma\|HCC]] · hepatitis B surface antigen (HBsAg) positive · hepatitis C refractory to interferon treatment |
 
 Patients awaiting liver transplantation who otherwise meet these criteria may be certified for the Medicare hospice benefit, but **are discharged from hospice if a donor organ is procured**.
+
+- **Score aid (AASLD Statement 63):** in addition to the CMS criteria, hepatology teams **may consider MELD >21 and Child-Pugh >12** to judge whether a patient is prognostically appropriate for hospice (estimated survival ≤6 months). The text on the same page instead links **MELD >21 *or* Child-Pugh ≥12** to ~6-month life expectancy ([[aasld-2022-palliative-cirrhosis]]). This is the newer US position; the AGA caution about individual-level prognostication above still applies.
 
 ---
 

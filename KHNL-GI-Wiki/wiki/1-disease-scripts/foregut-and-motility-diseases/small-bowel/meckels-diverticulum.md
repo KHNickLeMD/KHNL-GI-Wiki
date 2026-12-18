@@ -3,7 +3,7 @@ title: "Meckel's Diverticulum"
 category: disease-script
 tags: [meckels-diverticulum, small-bowel, gi-bleeding, ectopic-gastric-mucosa, pediatric]
 created: 2026-05-19
-updated: 2026-11-16
+updated: 2026-12-18
 sources: [acg-2015-small-bowel-bleeding, asge-2017-small-bowel-bleeding, asge-2026-lgib]
 quality_reviewed: 2026-11-12
 verified: 2026-11-16

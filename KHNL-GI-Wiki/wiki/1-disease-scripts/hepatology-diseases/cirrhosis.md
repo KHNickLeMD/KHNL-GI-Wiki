@@ -3,7 +3,7 @@ title: "Cirrhosis"
 category: disease-script
 tags: [cirrhosis, liver, hpb, decompensation, compensated, meld, child-pugh, vocal-penn, csph, portal-hypertension, fibrosis, f4, nilda, fib-4, elastography, perioperative, frailty, palliative-care, liver-transplant, preventive-care, vaccination, osteoporosis]
 created: 2026-07-16
-updated: 2026-11-08
+updated: 2026-12-18
 sources: [aasld-2023-portal-hypertension, aasld-2024-nilda-blood, aasld-2024-nilda-portal-htn, acg-2025-perioperative-cirrhosis, acg-2026-preventive-care-cirrhosis, aasld-2021-ascites-sbp-hrs, aasld-2021-malnutrition-cirrhosis, aasld-2024-aclf, aga-2021-cirrhosis-coagulation, aasld-2022-palliative-cirrhosis, nccn-2026-hcc, baveno-viii-2026-portal-hypertension, baveno-vii-2022-portal-hypertension, aasld-ast-2025-liver-transplant-candidate-evaluation]
 ---
 
@@ -334,13 +334,15 @@ Malnutrition, sarcopenia, and frailty are **very common and potentially modifiab
 
 ### Palliative Care
 
-*Anchored to [[aasld-2022-palliative-cirrhosis]].*
+*Anchored to [[aasld-2022-palliative-cirrhosis]] (statements numbered, ungraded); full symptom drug tables and hospice criteria live on [[palliative-care-in-cirrhosis]].*
 
-- **Introduce palliative care early and concurrently**, at any disease stage, **including in transplant candidates** — not reserved for end of life
-- Symptom-based management of the cirrhosis symptom burden: pain (avoid hepatotoxic/renally-cleared agents and nonsteroidal anti-inflammatory drugs [NSAIDs]), pruritus, [[hepatic-encephalopathy|HE]], muscle cramps, ascites-related discomfort, dyspnea, depression/anxiety, poor sleep
-- **Advance care planning**, goals-of-care discussions, and caregiver support are core components
-- Use both **primary palliative care** (delivered by the hepatology team) and **specialty palliative care** referral for complex needs
-- Disease-directed care such as transplant evaluation and listing **does not preclude** palliative care delivery or specialty consultation [[aasld-2024-aclf]]
+- Palliative care **can be provided at any stage** of decompensated cirrhosis (Statement 1) and **does not preclude disease-directed or even curative treatment** (Statement 3)
+- **Primary palliative care** by any member of the care team; **specialty palliative care** for more-complex cases (Statement 2)
+- Transplant evaluation and listing **do not preclude** palliative care or specialty palliative consultation (Statement 9; [[aasld-2024-aclf]])
+- **Advance care planning** should **start with a diagnosis of cirrhosis**, preferably before decompensation and loss of decision-making capacity (Statement 15); caregiver support across the course of the disease (Statements 5–6)
+- **Systematically evaluate symptoms** and address those most important to the patient (Statement 22 — "we recommend")
+- Pain: **acetaminophen 500 mg every 6 h, maximum 2 g/d** first line (Statement 30); **avoid systemic nonsteroidal anti-inflammatory drugs (NSAIDs)** (Statement 31); avoid opioids for chronic pain when possible (Statement 32)
+- Hospice: in addition to the Centers for Medicare & Medicaid Services criteria, teams **may consider MELD >21 and Child-Pugh >12** to judge hospice appropriateness (estimated survival ≤6 months) (Statement 63); the text on the same page instead links **MELD >21 *or* Child-Pugh ≥12** to ~6-month life expectancy
 
 ### Liver Transplantation
 

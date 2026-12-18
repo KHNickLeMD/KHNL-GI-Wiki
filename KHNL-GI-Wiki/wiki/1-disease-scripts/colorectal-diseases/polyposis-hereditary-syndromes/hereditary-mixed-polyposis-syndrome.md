@@ -3,7 +3,7 @@ title: "Hereditary Mixed Polyposis Syndrome (HMPS)"
 category: disease-script
 tags: [hmps, grem1, mixed-polyposis, hereditary-crc, colorectal-cancer, polyposis, genetic-testing]
 created: 2026-08-27
-updated: 2026-11-16
+updated: 2026-12-18
 sources: [acg-2015-hereditary-gi-cancer, aga-2022-hamartomatous-polyposis, acg-2026-adenomatous-polyposis]
 quality_reviewed: 2026-11-11
 verified: 2026-11-16
