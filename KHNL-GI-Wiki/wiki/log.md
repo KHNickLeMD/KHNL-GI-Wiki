@@ -6,6 +6,30 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-18] update | Anki card pass — dedup, re-card verified pages, card quality review ($6 cap)
+
+**Dedup:** `anki-dupes.mjs` — 0 unjudged candidate pairs; nothing to merge.
+
+**Re-carded verified pages (stale card files, all page `updated:` 2026-12-18):**
+- `sphincter-of-oddi-dysfunction` — 7 → 12 active notes: Rome V Figure 5 next step by evidence of obstruction, conventional bile-duct upper limits (Back Extra table of both reference standards), opioid-dilated duct, DGBI-type therapy, pancreatic SOD conservative option + ERCP preconditions.
+- `colonoscopy` — Back Extra corrected to the 12-14 page (post-polypectomy bleeding and perforation risk factors; "may not raise ADR"); 14-word bullet fixed; an unsourced "50 studies / 6779 lesions" line dropped.
+- `gastric-intestinal-metaplasia`, `artificial-intelligence-endoscopy`, `mri-mrcp`, `g-poem` — page diffs since carding touch no carded fact; `page_updated:` bumped only.
+- Remaining verified pages without cards (`bristol-stool-form-scale`, `peginterferon-alfa-2a`, `li-rads-treatment-response`) are the standing not-cardable skips — nothing else eligible.
+
+**Card quality review (`cards_reviewed:` 2026-12-18):**
+- The six RE-CHECK files above, correlated against their verified pages. `colonoscopy` 5 → 4 active: [b4c1c2] polypectomy perforation incidence retired (fails high-yield test).
+- `gastroenteropancreatic-neuroendocrine-tumors` — skipped (NCCN-sourced, standing skip).
+- `familial-adenomatous-polyposis` — 19 → 19 active; 11 notes corrected to the page. Back Extra lines the page does not state were removed ("before colectomy" EGD start, "up to 43%" CMC thyroid, "MUTYH no longer gets thyroid surveillance", "marginal" pouch benefit, papilla "prognostic information"). Hepatoblastoma 0%–17.6% fixed. [fa9002] now tests the ACG 2026 hepatoblastoma-screening stance in place of the superseded ASGE infant-testing rationale. [fa900c] gained the gastric-interval table.
+- `eus-guided-biliary-drainage` — 15 → 14 active: [e5b007] (ESGE primary EUS-BD conditions) merged into [e5b001] (JGES "not standard yet"), with the US ACG/ASGE 2025 view added to Back Extra.
+- `pancreatic-fluid-collection-drainage` — 17 → 17 active. [da4009] metal stent "within weeks" → "not left long-term" (page wording). [da4006] 48–72 h trigger marked as ungraded ASGE text.
+- `reflux-testing` — 14 → 14, no change needed; every number re-checked against the verified page. The Back Extra figure `egj-integrity-2022-insufflation-sequence-06.png` (and the page's two AFS figures) name no CC licence in their captions → left for the licence sweep.
+- `gastric-malt-lymphoma` — 5 → 5, no change needed.
+- `abnormal-liver-chemistries` — 16 → 16, no change needed (page unchanged since its 12-04 verification; numbers re-checked).
+
+**For a later lint (not a card fix):** `pancreas-divisum` card [c46d02] says "consider" minor papilla endotherapy for recurrent pancreatitis. `sphincter-of-oddi-dysfunction` now cites the sham-controlled SHARP trial (Rome V 2026) showing no benefit. Check the pancreas-divisum page against Rome V.
+
+---
+
 ## [2026-12-18] lint | Quality review — release sweep ($10 cap, manual)
 
 **Queue:** `review-queue.py --pages 10` top 10 — 9 cite NCCN (skipped pending Nick's EULA decision); the 10th is a long full review that don't fit $10 with their check. Took the cheapest eligible pages instead: reviewed-but-unverified pages whose sources are all verified, or one/two verifies away.
