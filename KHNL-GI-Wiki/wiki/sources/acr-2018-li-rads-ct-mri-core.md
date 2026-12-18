@@ -3,7 +3,8 @@ title: "ACR CT/MRI LI-RADS v2018 Core"
 category: source
 tags: [li-rads, hcc, hepatocellular-carcinoma, liver-imaging, ct, mri, acr, surveillance]
 created: 2026-10-27
-updated: 2026-10-27
+updated: 2026-12-18
+verified: 2026-12-18
 sources: []
 raw: "GI Guidelines/Other/ACR LI-RADS CT-MRI v2018 Core.pdf"
 ---
@@ -18,7 +19,7 @@ raw: "GI Guidelines/Other/ACR LI-RADS CT-MRI v2018 Core.pdf"
 
 ## Summary
 
-The **CT/MRI Liver Imaging Reporting and Data System (LI-RADS) v2018 Core** is the primary document of the system. It applies to an **untreated observation without pathologic proof in a patient at high risk for hepatocellular carcinoma (HCC)**; that scope line is the first criterion — LI-RADS is not applied to the general population, nor to an observation already proven at pathology.
+The **CT/MRI Liver Imaging Reporting and Data System (LI-RADS) v2018 Core** is the primary document of the system. It applies to an **untreated observation without pathologic proof in a patient at high risk for hepatocellular carcinoma (HCC)**; that scope line is the first criterion — LI-RADS is not applied to the general population, nor to path-proven malignancies or path-proven benign lesions of non-hepatocellular origin (e.g., hemangiomas).
 
 Categorization runs in **four steps**: (1) take the categories that are assigned *before* the diagnostic table — **LR-NC, LR-TIV, LR-1, LR-2, LR-M** — and only *otherwise* go to the table, which assigns **LR-3, LR-4, LR-5** from **arterial phase hyperenhancement (APHE)**, **observation size** and a count of the other major features; (2) optionally adjust by **ancillary features**; (3) apply **tiebreaking rules**; (4) sanity-check the category.
 
@@ -98,13 +99,16 @@ After steps 1–3, ask whether the assigned category seems reasonable and approp
 | Category | Management |
 |---|---|
 | **LR-1** | Return to surveillance in **6 months** |
-| **LR-2** | Return to surveillance in **6 months** |
-| **LR-3** | Consider repeat diagnostic imaging in **≤6 months** |
-| **LR-4** | Repeat or alternative diagnostic imaging in **3–6 months** |
-| **LR-5** | **HCC confirmed** |
-| **LR-M** | **Multidisciplinary discussion for tailored workup** |
-| **LR-TIV** | **Multidisciplinary discussion for tailored workup** |
+| **LR-2** | Return to surveillance in **6 months**; consider repeat diagnostic imaging in **≤6 months** |
+| **LR-3** | Repeat or alternative diagnostic imaging in **3–6 months** |
+| **LR-4** | **Multidisciplinary discussion for tailored workup**; may include biopsy |
+| **LR-5** | **HCC confirmed**; multidisciplinary discussion for consensus management |
+| **LR-M** | **Multidisciplinary discussion for tailored workup**; often includes biopsy |
+| **LR-TIV** | **Multidisciplinary discussion for tailored workup**; may include biopsy |
 | **LR-NC** | Repeat or alternative diagnostic imaging in **≤3 months** |
+| Negative (no observation) | Return to surveillance in **6 months** |
+
+*Suggested management by AASLD and LI-RADS in consensus (Core p.14). Treated observations: LR-TR Nonevaluable, Nonviable or Equivocal → continue monitoring in ≤3 months (same or different modality); LR-TR Viable → multidisciplinary discussion for consensus management, often including retreatment.*
 
 - **LR-M and LR-TIV should be reported** — they may affect pretransplant workup.
 - **Most LR-TIV observations are HCC**, but some are intrahepatic cholangiocarcinoma or another malignancy; **report the likely etiology**.
@@ -115,7 +119,7 @@ After steps 1–3, ask whether the assigned category seems reasonable and approp
 - **[[hepatocellular-carcinoma]] / [[hcc-surveillance]]** — the threshold-growth definition (**≥50% in ≤6 months**, now shared with AASLD and OPTN) and the per-category management intervals.
 
 ## Contradictions / Open Questions
-- **No contradiction with [[aasld-2023-hcc]]** — v2018 deliberately harmonized threshold growth with AASLD and OPTN, and the LR-3/4/5 table on the wiki came from AASLD 2023 Figure 6, which reproduces this one.
-- **The ultrasound visualization score (A/B/C) is not in this document** — it belongs to the **US LI-RADS Surveillance Core**, a separate ACR publication, which remains uningested.
+- **No contradiction with [[aasld-2023-hcc]]** — v2018 deliberately harmonized threshold growth with AASLD and OPTN.
+- **The ultrasound visualization score (A/B/C) is not in this document** — it belongs to the **US LI-RADS Surveillance Core**, a separate ACR publication ([[acr-2024-li-rads-us-surveillance-core]]).
 - **Several LR-M sub-features defer to a manual that was pending at publication** (marked diffusion restriction, necrosis or severe ischemia, "other feature in the radiologist's judgment"). The Core names them but does not define them, and the document says so.
-- **The system is a radiology instrument.** It assigns a category and a management interval; it does not stage, and the treatment decisions on the HCC pages come from the hepatology and oncology sources.
+- **The system is a radiology instrument.** Its CT/MRI Diagnostic algorithm is for diagnosis and staging of HCC (incl. transplant candidates); the treatment decisions on the HCC pages come from the hepatology and oncology sources.

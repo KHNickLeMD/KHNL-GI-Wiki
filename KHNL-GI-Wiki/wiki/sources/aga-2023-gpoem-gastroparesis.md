@@ -3,7 +3,8 @@ title: "AGA 2023 Clinical Practice Update on Gastric Peroral Endoscopic Myotomy 
 category: source
 tags: [g-poem, gastroparesis, pyloromyotomy, third-space-endoscopy, gcsi, gastric-emptying, pyloric-therapy]
 created: 2026-07-23
-updated: 2026-12-14
+updated: 2026-12-18
+verified: 2026-12-18
 sources: []
 raw: "GI Guidelines/AGA/AGA 2023 CPU G-POEM for Gastroparesis.pdf"
 ---
@@ -60,7 +61,7 @@ The core selection advice: offer G-POEM to adults with refractory gastroparesis 
 
 **Procedural considerations:**
 
-- G-POEM should **only be performed by interventional endoscopists with expertise or training in third-space endoscopy**; ESD experience not mandatory but shortens the learning curve; esophageal POEM (E-POEM) + ESD expertise immensely beneficial.
+- G-POEM should **only be performed by interventional endoscopists with expertise or training in third-space endoscopy**; ESD experience not mandatory but likely shortens the learning curve; esophageal POEM (E-POEM) + ESD expertise immensely beneficial.
 - Prep: **liquid diet ≥24 hours** pre-procedure; **periprocedural antibiotics** with efficacy against enteric pathogens; **general anesthesia**, supine or left-lateral (authors favor **supine** — easier examination for capnoperitoneum; tension pneumoperitoneum managed with percutaneous needle decompression).
 - Equipment: high-definition gastroscope with waterjet + clear distal cap; **low-flow CO₂ insufflation required — room air completely avoided**; modern electrosurgical generator modulating power by tissue resistance/impedance.
 - Steps: submucosal bleb **4–5 cm proximal to the pylorus**, typically **greater curvature** (saline + ~0.25% indigo carmine/methylene blue) → longitudinal or transverse **1.5–2 cm mucosal incision** → submucosal tunnel by repeated injection/dissection until the **pyloric ring is exposed** (blended-cutting current for incision, blended-coagulation for tunnel; hemostatic forceps for large vascular complexes; intermittent stomach deflation reduces looping) → **single myotomy** extended **1–3 cm proximally into the antrum**; insulated-tip knife may increase the safety margin (difficult situations / early learning curve). **At minimum incise the inner circular muscularis; authors advise full-thickness pyloromyotomy of the circular and oblique bundles with preservation of the serosa** (do not breach serosa) → close mucosal incision with **endoscopic clips or suturing**. Fluoroscopy optional, not mandatory.
@@ -84,7 +85,7 @@ The core selection advice: offer G-POEM to adults with refractory gastroparesis 
 - Pooled meta-analyses (largely short-term): clinical success **71%–82%**; recent meta-analysis: **1-year pooled clinical success only 61%**; French multicenter retrospective: **66% at 1 year**; long-term retrospective (4–5 y): only **50% sustained efficacy**. Durable clinical success is in the **50%–60% range** — still a major benefit given the paucity of effective gastroparesis therapies.
 - **International prospective study (n=80,** all failed prokinetics, 70% had also tried intrapyloric botulinum toxin and/or transpyloric stenting; mean 4-h retention 39%; etiology idiopathic 41%, postsurgical 35%, diabetic 24%**):** greater-curve G-POEM, **100% technical success**, median 43 min; at 12 months clinical success **56%**, GCSI <2 in 68%; total GCSI 2.8 → 1.5 (P < .001); success consistent across etiologic subtypes. Follow-up GES (66% of pts, 3 mo): improved 64%, **normalized 47%**. Multivariable **independent predictors of 12-month success: baseline GCSI >2.6 (odds ratio [OR] 3.23; P = .04) and baseline 4-h retention >20% (OR 3.65; P = .029)**.
 - Single-center retrospective (n=97): 81.1% response at 3–6 months but **loss of response 12.9% per year**.
-- **Sham-controlled RCT** (European, single-blinded, n=41: 17 diabetic, 13 post-surgical, 11 idiopathic; terminated early for G-POEM superiority): success (GCSI decrease ≥50% at 6 mo) **71% G-POEM vs 22% sham** (P = .001; OR 9.0 favoring G-POEM, P = .005); by GCSI decrease ≥1 definition, **95% vs 37%**. **Diabetic gastroparesis had the highest success (89%)**. 4-h retention fell 22% → 12% after G-POEM (no change post-sham). 12 sham patients crossed over; 75% achieved success.
+- **Sham-controlled RCT** (European, single-blinded, n=41: 17 diabetic, 13 post-surgical, 11 idiopathic; terminated early for the considerable superiority of G-POEM and the general-anesthesia risk to sham patients): success (GCSI decrease ≥50% at 6 mo) **71% G-POEM vs 22% sham** (P = .001; OR 9.0 favoring G-POEM, P = .005); by GCSI decrease ≥1 definition, **95% vs 37%**. **Diabetic gastroparesis had the highest success (89%)**. 4-h retention fell 22% → 12% after G-POEM (no change post-sham). 12 sham patients crossed over; 75% achieved success.
 - Mexico City retrospective (n=374; 102 completed 48 months): **4-year clinical success 77.5%**; diabetic gastroparesis had the best long-term outcomes and fewest recurrences.
 - A US sham-controlled trial (NCT04869670) in diabetic/idiopathic gastroparesis is planned.
 

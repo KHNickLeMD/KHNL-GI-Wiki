@@ -3,9 +3,10 @@ title: "G-POEM (Gastric Peroral Endoscopic Myotomy)"
 category: advanced-procedure
 tags: [gastroparesis, poem, g-poem, pyloromyotomy, third-space-endoscopy, gcsi, gastric-emptying, pyloric-therapy]
 created: 2026-07-23
-updated: 2026-12-14
+updated: 2026-12-18
 sources: [aga-2025-gastroparesis, aga-2023-gpoem-gastroparesis, aga-2021-medically-refractory-gastroparesis, acg-2022-gastroparesis]
 quality_reviewed: 2026-11-14
+verified: 2026-12-18
 ---
 
 # G-POEM (Gastric Peroral Endoscopic Myotomy)
@@ -75,7 +76,7 @@ Gastric peroral endoscopic myotomy (G-POEM), also called peroral endoscopic pylo
 
 ## Technique
 
-- **Operator:** interventional endoscopists with expertise/training in **third-space endoscopy**. ESD experience is not mandatory but shortens the learning curve; combined esophageal POEM + ESD expertise is immensely beneficial.
+- **Operator:** interventional endoscopists with expertise/training in **third-space endoscopy**. ESD experience is not mandatory but likely shortens the learning curve; combined esophageal POEM + ESD expertise is immensely beneficial.
 - **Prep:** liquid diet ≥24 h; [[antibiotic-prophylaxis-endoscopy|periprocedural antibiotics]] active against enteric pathogens; general anesthesia, **supine preferred** (easier detection of capnoperitoneum; tension pneumoperitoneum → percutaneous needle decompression).
 - **Equipment:** high-definition gastroscope with waterjet + clear distal cap; **low-flow CO₂ insufflation required — room air completely avoided**; impedance-modulating [[electrosurgery|electrosurgical generator]].
 

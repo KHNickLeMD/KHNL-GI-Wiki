@@ -3,7 +3,8 @@ title: "AGA Clinical Practice Update on Management of Medically Refractory Gastr
 category: source
 tags: [gastroparesis, refractory-gastroparesis, gastric-emptying, prokinetics, antiemetics, neuromodulators, g-poem, gastric-electrical-stimulation, functional-dyspepsia, aga]
 created: 2026-09-08
-updated: 2026-09-29
+updated: 2026-12-18
+verified: 2026-12-18
 sources: []
 raw: "GI Guidelines/AGA/AGA 2021 CPU Medically Refractory Gastroparesis.pdf"
 ---
@@ -190,7 +191,7 @@ Rationale for symptom-first rather than physiology-first: *"Because there are no
 ### BPA 6 — neuromodulators for pain; opioids prohibited
 
 - **Mechanism basis:** tricyclic antidepressants (TCAs) and serotonin-norepinephrine reuptake inhibitors (SNRIs) reduce pain perception at different levels of the brain–gut axis. **Noradrenaline reuptake inhibition, as provided by TCAs and SNRIs, is considered the main mechanism for controlling visceral pain.**
-- ⚠ **The direct evidence in gastroparesis is negative.** High-quality evidence is limited to a **single placebo-controlled RCT — the NORIG trial** of **nortriptyline** (a secondary tricyclic amine). Using a strict primary outcome of **50% reduction in 2 consecutive GCSI assessments** vs baseline, **there was no difference** between tailored nortriptyline (adjusted at 3-week intervals up to 75 mg at 2 weeks) and placebo.
+- ⚠ **The direct evidence in gastroparesis is negative.** High-quality evidence is limited to a **single placebo-controlled RCT — the NORIG trial** of **nortriptyline** (a secondary tricyclic amine). Using a strict primary outcome of **≥50% reduction in 2 consecutive GCSI assessments** vs baseline, **there was no difference** between tailored nortriptyline (adjusted at 3-week intervals up to 75 mg at 2 weeks) and placebo.
 - The argument for trying **tertiary** amines anyway: because of the gastroparesis–FD overlap, **amitriptyline and imipramine "may potentially provide greater benefits, particularly in diabetic gastroparesis,"** though **prospective RCT data in gastroparesis are lacking**. In the FD treatment trial, **amitriptyline improved FD patients without slowing gastric emptying** and was **more effective than escitalopram**, especially when **epigastric pain was a relevant symptom and when gastric emptying was normal**.
 - **Selective serotonin reuptake inhibitors (SSRIs)** may improve coexisting anxiety and depression but are **unlikely to directly improve visceral pain**, because they do not block reuptake of norepinephrine.
 - **Duloxetine** — improved diabetic polyneuropathic pain vs placebo at **60–120 mg daily over 12 weeks** in RCTs; **nausea or constipation can develop or worsen.**
@@ -272,7 +273,7 @@ The update contains **two figures**:
 
 | Passage | As printed | Note |
 |---|---|---|
-| NORIG trial primary outcome | *"a strict primary outcome of **50%** reduction in 2 consecutive GCSI score assessments"* | Read as a ≥50% threshold |
+| NORIG trial primary outcome | *"a strict primary outcome of **≥50%** reduction in 2 consecutive GCSI score assessments"* | Printed as ≥50% |
 | Gabapentin systematic review | *"achieved at least **>50%** reduction in pain"* | Reproduced above as **"at least 50%"** |
 | Severity bands | mild `10%–15%`, moderate `15%–35%` | **Overlap at 15%** is present in the source as printed; which band 15% belongs to is **not stated** |
 
@@ -297,7 +298,7 @@ The update contains **two figures**:
 - **Nortriptyline:** BPA 6 endorses neuromodulators for pain while the only RCT of a neuromodulator in gastroparesis (NORIG, nortriptyline) was **negative**, and Table 1's own footnote says nortriptyline *"was not found to be effective in idiopathic gastroparesis."* The update resolves this by arguing for **tertiary** amines on FD-overlap grounds — an explicitly **extrapolated** rationale with no gastroparesis RCT behind it. Flag as low-quality evidence wherever the page recommends a TCA for pain.
 - **Severity banding is unvalidated.** The mild/moderate/severe retention bands are attributed to *"some investigators"* and are *"not validated in large, prospective studies"* — yet BPA 3 asks clinicians to classify and BPA 8 conditions on "severe delay." Reproduce with that caveat attached.
 - **Aprepitant dose** conflicts within the source itself (Table 1: 80 mg/day; text: 125 mg/day RCT dose).
-- **"GES" is used for two different things in the source.** Its abbreviation key defines GES as gastric electrical stimulation, which is the meaning everywhere in the treatment sections; the Summary sentence about acting "on the basis of a single GES" means the gastric emptying study. Read the abbreviation from the surrounding sentence.
+- **"GES" is used for two different things in the source.** Its page-1 abbreviation list defines GES as gastric electrical stimulation, the meaning in the treatment sections; the Figure 2 key defines GES as gastric emptying study, the meaning in the Summary sentence about acting "on the basis of a single GES". Read the abbreviation from the surrounding sentence.
 - **No grades exist.** No formal rating was performed, so this source carries no GRADE strength or certainty level.
 
 ---

@@ -3,9 +3,10 @@ title: "Colonoscopy"
 category: general-procedure
 tags: [colonoscopy, crc-screening, polypectomy, surveillance, adenoma, serrated-polyp, colorectal, bowel-prep, split-dose, cecal-intubation, withdrawal-time, technique]
 created: 2026-05-07
-updated: 2026-12-14
+updated: 2026-12-18
 sources: [asge-acg-2024-colonoscopy-quality-indicators, asge-2025-glp1-sglt2-periendoscopic, uspstf-2021-crc-screening, aga-2021-colonoscopy-quality, acg-2021-crc-screening, usmstf-2020-followup-colonoscopy, usmstf-2020-endoscopic-removal, usmstf-2025-bowel-prep, asge-2023-ergonomics, aga-2021-gi-perforations-endoscopic-management, aga-2025-cade-colonoscopy, aga-2024-glp1-endoscopy, aga-2026-therapeutic-endoscopy-ibd, aga-2021-ibd-colorectal-dysplasia]
 quality_reviewed: 2026-11-14
+verified: 2026-12-18
 ---
 
 # Colonoscopy
@@ -74,7 +75,7 @@ Regimens, timing, salvage, and repeat intervals: [[bowel-preparation]]. The two 
 - **Cecal intubation = tip passed into the caput.** Photograph the **appendiceal orifice and ileocecal valve** (terminal ileum if intubated) ([[acg-2021-crc-screening]], [[aga-2021-colonoscopy-quality]]).
 
 > [!pitfall] Don't push through resistance in the sigmoid
-> The sigmoid accounts for **63.8% of 744 colon perforations**, from direct trauma during **forceful scope advancement** ([[aga-2021-gi-perforations-endoscopic-management]]).
+> The sigmoid is the most common site in a review of **744 colon perforations** (**310 cases, 63.8%**), from direct trauma during **forceful scope advancement** ([[aga-2021-gi-perforations-endoscopic-management]]).
 
 > [!pearl] Most "inadequate" preps can be rescued on the table
 > **75%** of preps rated poor or fair at insertion became good or excellent with concerted washing and suctioning ([[usmstf-2025-bowel-prep]]).
@@ -82,7 +83,7 @@ Regimens, timing, salvage, and repeat intervals: [[bowel-preparation]]. The two 
 ### Withdrawal and Inspection
 
 - **What a high-quality withdrawal actually is:** clean pools of retained stool, fluid and mucus; **probe the proximal sides of folds** systematically; **distend every segment**; **change the patient's position** so the segment being inspected is nondependent ([[asge-acg-2024-colonoscopy-quality-indicators]]).
-- Withdrawal-time target: [[#Quality Targets]]. Time is only a surrogate — **low ADR plus a short average withdrawal time signals ineffective withdrawal technique** that needs correction, and lengthening the exam without better inspection does not raise ADR ([[asge-acg-2024-colonoscopy-quality-indicators]], [[aga-2021-colonoscopy-quality]]).
+- Withdrawal-time target: [[#Quality Targets]]. Time is only a surrogate — **low ADR plus a short average withdrawal time signals ineffective withdrawal technique** that needs correction ([[asge-acg-2024-colonoscopy-quality-indicators]]); simply lengthening the exam without better inspection may not raise ADR ([[aga-2021-colonoscopy-quality]]).
 - **Detection aids:** narrow-band imaging (NBI) on withdrawal (helps with flat lesions); distal-tip attachments (modest ADR gain) ([[aga-2021-colonoscopy-quality]]). Computer-aided detection (CADe): no recommendation for or against ([[aga-2025-cade-colonoscopy]]) → [[artificial-intelligence-endoscopy]].
 - **IBD surveillance:** HD scope with dye-spray or virtual chromoendoscopy ([[aga-2021-ibd-colorectal-dysplasia]]) — dyes, concentrations, and biopsy protocol on [[ulcerative-colitis]].
 
