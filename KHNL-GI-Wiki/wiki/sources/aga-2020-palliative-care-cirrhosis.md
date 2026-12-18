@@ -3,7 +3,8 @@ title: "AGA Clinical Practice Update on Palliative Care Management in Cirrhosis:
 category: source
 tags: [cirrhosis, palliative-care, hospice, advance-care-planning, goals-of-care, prognostication, caregiver-burden, symptom-assessment, quality-of-life, aga, clinical-practice-update]
 created: 2026-09-19
-updated: 2026-09-19
+updated: 2026-12-18
+verified: 2026-12-18
 sources: []
 raw: "GI Guidelines/AGA/AGA 2020 CPU Palliative Care in Cirrhosis.pdf"
 ---
@@ -36,7 +37,7 @@ raw: "GI Guidelines/AGA/AGA 2020 CPU Palliative Care in Cirrhosis.pdf"
 
 - **Article:** [Tandon P, Walling A, Patton H, Taddei T. AGA Clinical Practice Update on Palliative Care Management in Cirrhosis: Expert Review. Clin Gastroenterol Hepatol. 2021;19(4):646–656.](https://doi.org/10.1016/j.cgh.2020.11.027)
 - **Authors:** Puneeta Tandon, Anne Walling, Heather Patton, Tamar Taddei
-- **Year:** 2021 (available online 2020)
+- **Year:** 2021
 - **Journal/Publisher:** Clinical Gastroenterology and Hepatology (AGA Institute)
 - **DOI:** [10.1016/j.cgh.2020.11.027](https://doi.org/10.1016/j.cgh.2020.11.027)
 - **Type:** Clinical practice update (expert review)
@@ -182,7 +183,7 @@ Additional conversation openers given in the body text (Serious Illness Conversa
 - Reimbursement trends are beginning to reflect PC's value, with codes for **chronic care management, ACP, and transitional care management**.
 - Practical efficiency levers (BPA 8): validated screening surveys administered by **ancillary clinic staff**; embedding **advance practice providers with PC training**; multidisciplinary delivery "shouldered by a group rather than an individual."
 - **Referral triggers (BPA 9):** clear, locally agreed triggers and pathways should be established with the local specialist PC team. Needs appropriate for **specialty** PC referral include difficult ACP and goals-of-care discussions, management of refractory symptoms, complex care coordination, challenging family and treatment team dynamics, and referrals to hospice that involve conflict. Tools including the **Supportive and Palliative Care Indicators Tool (SPICT)** can be used to guide referral, though evidence for this in cirrhosis is limited.
-- **Hospice referral (BPA 10):** appropriate when prognosis is estimated to be **≤6 months** and goals are comfort-oriented. Insurance coverage of hospice benefits **usually requires comfort-focused care without pursuit of further curative treatments**. Referral should not come within days of death or as a surprise; it should follow preceding ACP and goals-of-care discussions.
+- **Hospice referral (BPA 10):** appropriate when prognosis is estimated to be **6 months or less** (BPA 10; the body text says **less than 6 months**) and goals are comfort-oriented. Insurance coverage of hospice benefits **usually requires comfort-focused care without pursuit of further curative treatments**. Referral should not come within days of death or as a surprise; it should ideally follow preceding ACP and goals-of-care discussions.
 - Barriers to receiving PC/hospice in cirrhosis relate to **ethnicity, geography, and comorbid medical and psychiatric conditions**.
 - In non-cirrhosis populations, PC is associated with better quality of life, less aggressive treatment at the end of life, lower costs of care, improved communication between healthcare professionals, and better caregiver outcomes; in advanced cancer, ACP and goals-of-care conversations were associated with improved quality of life, less intensive end-of-life treatment, earlier hospice enrollment, and better bereavement adjustment in family members.
 
@@ -263,7 +264,7 @@ Additional conversation openers given in the body text (Serious Illness Conversa
 - [[palliative-care-in-cirrhosis]] — home page for this framework; carries all ten BPAs, the primary PC toolkit, sentinel events, symptom-prevalence table, caregiver-burden screening, and the referral/hospice triggers
 - [[cirrhosis]] — Palliative Care section: sentinel events for prognostic re-evaluation and repeat goals-of-care discussions; the ≤6-month hospice trigger; the compensated-disease point (Child-Pugh A patients also have unmet PC needs)
 - [[hepatic-encephalopathy]] — overt and minimal hepatic encephalopathy both drive measurable caregiver burden; cognitive performance correlates with caregiver burden
-- [[liver-transplantation]] — PC is not mutually exclusive with transplant listing; caregiver strain before and after transplant predominantly impairs role quality of life; goals-of-care discussion is indicated **after determination of transplant eligibility**
+- [[liver-transplantation]] — PC is not mutually exclusive with transplant listing; caregiver strain before and after transplant predominantly impairs mental (rather than physical) quality of life; goals-of-care discussion is indicated **after determination of transplant eligibility**
 - [[nutrition-in-liver-disease]] / frailty — functional decline and frailty indices (Liver Frailty Index, Karnofsky) supplement MELD/Child-Pugh for prognostication
 
 ---

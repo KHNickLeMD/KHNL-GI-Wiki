@@ -3,7 +3,8 @@ title: "AGA Clinical Practice Update on Telemedicine in Gastroenterology: Commen
 category: source
 tags: [telemedicine, telehealth, practice-management, ibd, liver-transplantation, aga, cpu]
 created: 2026-10-01
-updated: 2026-12-14
+updated: 2026-12-18
+verified: 2026-12-18
 sources: []
 raw: "GI Guidelines/AGA/AGA 2023 CPU Telemedicine in Gastroenterology.pdf"
 ---
@@ -18,9 +19,9 @@ raw: "GI Guidelines/AGA/AGA 2023 CPU Telemedicine in Gastroenterology.pdf"
 
 ## Summary
 
-Tier-1 AGA Institute Clinical Practice Update. The page-1 DESCRIPTION states the purpose is "to review the available evidence and provide expert advice regarding best practices for use of telemedicine in gastroenterology and hepatology." METHODS: "This CPU was commissioned and approved by the AGA Institute Clinical Practice Updates Committee (CPUC) and the AGA Governing Board to provide timely guidance on a topic of high clinical importance to the AGA membership and underwent internal peer review through standard procedures of *Gastroenterology*. This expert commentary incorporates important, as well as recently published, studies in this field, and it reflects the experiences of the authors who are active gastroenterologists and hepatologists with extensive experience using telemedicine in clinical practice."
+Tier-1 AGA Institute Clinical Practice Update. The page-1 DESCRIPTION states the purpose is "to review the available evidence and provide expert advice regarding best practices for use of telemedicine in gastroenterology and hepatology." METHODS: "This CPU was commissioned and approved by the AGA Institute Clinical Practice Updates Committee (CPUC) and the AGA Governing Board to provide timely guidance on a topic of high clinical importance to the AGA membership and underwent internal peer review by the CPUC and external peer review through standard procedures of *Gastroenterology*. This expert commentary incorporates important, as well as recently published, studies in this field, and it reflects the experiences of the authors who are active gastroenterologists and hepatologists with extensive experience using telemedicine in clinical practice."
 
-**Format note — no numbered Best Practice Advice.** This is a CPU *Commentary*, not a Best Practice Advice CPU or Expert Review. The document contains **no numbered recommendations and no GRADE or evidence grades of any kind**. Its operative guidance is carried by two tables (Table 1, appropriate uses of each telemedicine format; Table 2, best practices for telemedicine), one bulleted documentation list, and the narrative under four question headings. Scope is **outpatient** gastroenterology; non-telemedicine forms of telehealth are explicitly out of scope.
+**Format note — no numbered Best Practice Advice.** This is a CPU *Commentary*, not a Best Practice Advice CPU or Expert Review. The document contains **no numbered recommendations and no GRADE or evidence grades of any kind**. Its operative guidance is carried by two tables (Table 1, appropriate uses of each telemedicine format; Table 2, best practices for telemedicine), one bulleted documentation list, and the narrative under five question headings. Scope is **outpatient** gastroenterology; non-telemedicine forms of telehealth are explicitly out of scope.
 
 Content covers: definitions (Federation of State Medical Boards vs Centers for Medicare and Medicaid Services); patient and provider preferences, including race-, age-, income-, and insurance-based disparities in uptake of video vs telephone visits; comparative outcomes data suggesting telemedicine suits stable chronic disease better than new acute presentations; which gastroenterology patients are best and least suited to virtual visits; and the regulatory, licensure, documentation, billing, trainee-supervision, and clinic-workflow infrastructure required to deliver it.
 

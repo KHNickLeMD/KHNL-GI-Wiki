@@ -3,9 +3,10 @@ title: "Endoscopic Submucosal Dissection (Esophagogastric)"
 category: advanced-procedure
 tags: [esd, endoscopic-resection, emr, early-gastric-cancer, early-esophageal-cancer, en-bloc, r0-resection, pathology, training, duodenal]
 created: 2026-06-27
-updated: 2026-11-25
+updated: 2026-12-18
 sources: [asge-2023-esd, aga-2026-electrosurgery, aga-2018-esd-united-states, aga-2021-post-esd-surveillance, aga-2019-esd-t1b-esophageal-cancer, khalaf-2026-esd-pathology-reporting]
 quality_reviewed: 2026-11-16
+verified: 2026-12-18
 ---
 
 En-bloc endoscopic resection of early gastrointestinal (GI) neoplasia using electrosurgical knives rather than a snare: it circumvents the size limit of [[endoscopic-mucosal-resection|endoscopic mucosal resection (EMR)]], removes lesions far larger than a snare allows in one piece, and so permits accurate R0 assessment and a low recurrence rate ([[asge-2023-esd]]). First-line over surgery for many early-stage esophageal and gastric cancers. The principles below are generic to endoscopic submucosal dissection (ESD); **colorectal indications, hybrid ESD and early-T1 colorectal cancer (CRC) resection are on [[colorectal-esd]]** — the colon has a narrower indication set and a thinner wall.
@@ -174,7 +175,7 @@ Per [[aga-2021-post-esd-surveillance]]:
 
 ## Outcomes vs EMR
 
-Meta-analysis of 8 observational studies (821 ESD vs 1306 EMR), [[asge-2023-esd]]:
+**ESCC and squamous dysplasia only** — meta-analysis of 8 observational studies (821 ESD vs 1306 EMR; clinical success from 6 studies, 1067 patients), [[asge-2023-esd]] Question 1a. Gastric and adenocarcinoma figures differ (see [[asge-2023-esd]]):
 
 | Outcome | ESD | EMR |
 |---|---|---|
@@ -210,10 +211,10 @@ Schedules proposed by the [[asge-2023-esd]] panel (algorithm figures); comparati
 
 - **Which lesion to start on:** well-established indications of **lowest technical complexity**, in patients **at least fair surgical candidates**. US first lesions are typically **rectal** (early gastric cancer is uncommon) — **colorectal ESD is safe without previous gastric ESD experience**, unlike Japanese practice.
 - **Educational model:** the master–apprentice pathway does not transfer; the stepwise US approach is **didactic self-study → courses of increasing complexity → animal models → observation of expert live cases**.
-- **Quality metrics** to track: **en-bloc, R0 and curative resection rates** plus acceptable adverse-event rates; Asian benchmarks may not transfer. ([[aga-2018-esd-united-states]] BPA 9, 14–16)
+- **Quality metrics** to track: **en-bloc, R0 and curative resection rates** plus acceptable adverse-event rates; Asian benchmarks may not transfer. ([[aga-2018-esd-united-states]], text)
 
 > [!pitfall] Three referral habits that make the lesion unresectable
-> Tattooing beneath or immediately adjacent to a lesion (tattoo away from it), extensive biopsies, and partial snare resection for histopathology all induce submucosal fibrosis. **Refer large complex colorectal polyps** to a high-volume specialized center instead of sampling or partially resecting them ([[aga-2018-esd-united-states]] BPA 16).
+> Tattooing beneath or immediately adjacent to a lesion (tattoo away from it), extensive biopsies, and partial snare resection for histopathology all induce submucosal fibrosis. **Refer large complex colorectal polyps** to a high-volume specialized center instead of sampling or partially resecting them ([[aga-2018-esd-united-states]] BPA 9 and 16).
 
 ---
 

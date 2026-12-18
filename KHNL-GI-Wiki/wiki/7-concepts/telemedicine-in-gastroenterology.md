@@ -6,6 +6,7 @@ created: 2026-10-01
 updated: 2026-12-14
 sources: [aga-2023-telemedicine]
 quality_reviewed: 2026-11-14
+verified: 2026-12-18
 ---
 
 ## Contents

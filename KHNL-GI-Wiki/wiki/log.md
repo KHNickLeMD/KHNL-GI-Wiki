@@ -6,6 +6,28 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-18] lint | Quality review — release sweep (manual, $10 cap)
+
+**Scope:** *Quality review* step only. Queue top 10 = 9 pages citing NCCN (EULA — skipped pending Nick's decision) + [[pancreatic-fluid-collection-drainage]] (4,224 words, too large for a $10 review+verify); worked the verify-only rows unlockable by one source-page check instead.
+
+**Source pages verified:**
+
+- [[aga-2019-esd-t1b-esophageal-cancer]] — fresh verifier (~78 claims, all 6 Recommendations-section items, Tables 1–2 off the rendered pages): 0 management, 3 minor fixed — esophagectomy is the mainstay for T1b cancer as a whole (not only "outside the ideal profile"); the 4.2% LNM figure is for **T1b** well-differentiated EAC <2 cm; evidence-base lines claimed "small and retrospective" series the paper never calls so (ESD + RFA data include a prospective trial) → reworded. No copies elsewhere. `verified:` set.
+- [[aga-2020-palliative-care-cirrhosis]] — fresh verifier (~150 claims, all 10 BPAs, Tables 1–3, Figure 1, Supplementary Tables 1–2): 0 management, 3 minor fixed — caregiver strain impairs **mental** (not "role") quality of life (Relevance line contradicted the page's own body); hospice prognosis now gives both BPA 10's "6 months or less" and the body's "less than 6 months", with "ideally" restored; dropped an unprinted "available online 2020". No copies elsewhere. `verified:` set.
+- [[aga-2023-telemedicine]] — fresh verifier (~60 claims, all 6 pp., every sign off the rendered pages; no numbered BPAs, as the page says): 0 management, 2 minor fixed — METHODS quote restored to "internal peer review by the CPUC and external peer review"; the narrative has **five** question headings, not four. No copies. `verified:` set.
+
+**Pages verified:**
+
+- [[telemedicine-in-gastroenterology]] (verify-only) — fresh verifier against the AGA 2023 raw file (~120 claims, Figure 1 and Table 1 off the rendered pages, every Table 2 row): 0 findings; the >80% / >70% signs on PDF p.1 confirmed on the rendered page by the main thread. `verified:` set (page stays uncarded by design).
+- [[palliative-care-in-cirrhosis]] (verify-only; unlocked by the AGA 2020 source check above) — fidelity-check: 1 ABSENT (">5 s" parsed as "5 ml" — known false positive, p.60). Fresh verifier against all 4 raw files (~120 claims, every dose and Table 5–7 cell, Statement 63 and/or both readings): 0 management, 4 minor fixed — opioid row: prophylactic lactulose "should be considered" (was "start"); HRQoL scores are prognostic at **baseline** (source has no data on "worsening"); ACLF ICU line narrowed to Statement 52's scope (non-transplant candidates with severe multiorgan failure, case by case, ideally time-limited, *may* include palliative care); the ~30% / 18% functional decline is in the **patients**, not caregivers. **Copy fixed:** card `palliative-care-in-cirrhosis` opioid note Back Extra (lactulose "start" → "consider"; `page_updated:` unbumped). `verified:` set.
+- [[endoscopic-submucosal-dissection]] (verify-only; unlocked by the AGA 2019 source check above) — fidelity-check: 1 ABSENT ("4 weeks" split across a line break — supported, AGA 2021 p.4), 1 OTHER (~5% correctly credited to ASGE 2023), 2 NOMATCH (page framing; covered by the check). Fresh verifier against all 6 raw files (~110 claims; ASGE Table 1 / Figures 1–3, AGA 2018 Table 2, AGA 2021 Figure 1 / Table 2 off rendered pages): 0 management, 2 minor fixed — *Outcomes vs EMR* table is the ASGE 2023 Question 1a **ESCC-only** meta-analysis (clinical success from 6 studies / 1067 patients; confirmed p.3), now labelled and pointing to the source page for the gastric and adenocarcinoma figures; AGA 2018 citation numbers (referral advice is **BPA 9**, quality metrics are body text, not BPAs). **Copy fixed:** card `endoscopic-submucosal-dissection` [a1c0fe] front narrowed from "early esophagogastric cancer" to squamous dysplasia / early ESCC, Back Extra labelled (`page_updated:` unbumped). `verified:` set.
+
+**Not reached (budget):** queue top 10 still = 9 NCCN-citing pages (EULA, need Nick's decision) + [[pancreatic-fluid-collection-drainage]] (needs [[sages-2026-walled-off-pancreatic-necrosis]] verify + full review). Remaining verify-only rows are blocked by unverified Barrett's sources ([[aga-2024-barretts-eet]] and [[aasld-2024-nilda-imaging]] are ~330-word skeletons that need a rebuild, not just a check).
+
+**Totals:** 3 source pages verified (8 minor fixes); 3 verify-only pages stamped (6 minor fixes, 0 management); 2 card notes fixed in place; 0 full reviews.
+
+---
+
 ## [2026-12-18] lint | Lint pass — 06:00 ($10 cap)
 
 **Ingest:** nothing qualified. 0 source pages at `ingest: partial`; `git status` clean (no untracked `raw/` files from the inbox sync, nothing to commit). Not in backlog mode.

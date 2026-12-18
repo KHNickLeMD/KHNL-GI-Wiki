@@ -3,7 +3,8 @@ title: "AGA Clinical Practice Update on the Utility of Endoscopic Submucosal Dis
 category: source
 tags: [esophageal-cancer, esophageal-adenocarcinoma, squamous-cell-carcinoma, t1b, esd, emr, lymph-node-metastasis, staging, aga, cpu]
 created: 2026-10-21
-updated: 2026-10-21
+updated: 2026-12-18
+verified: 2026-12-18
 sources: []
 raw: "GI Guidelines/AGA/AGA 2019 CPU ESD in T1b Esophageal Cancer.pdf"
 ---
@@ -24,7 +25,7 @@ The document's substance is **depth-of-invasion anatomy and nodal risk**, not a 
 
 On staging it is deflationary. Endoscopic ultrasound (EUS) **overstages**: in a meta-analysis of 11 studies in Barrett's esophagus the pooled false-positive rate was **35.85%** (95% CI 25.3%–47.8%) — about a third of patients called T1b by EUS turn out to have low-grade dysplasia, high-grade dysplasia or T1a disease. Narrow-band imaging (NBI) with magnification beat EUS for separating mucosal from SM1 squamous disease, but magnifying endoscopy is not widely available in the US. Positron emission tomography (PET)/computed tomography (CT) is judged unnecessary in early-stage disease and a source of confounding benign findings that delay therapy.
 
-The authors' position is permissive but narrow: endoscopic resection is for submucosal cancers with **low metastatic potential**, and the ideal candidate is a **well-differentiated T1b lesion under 2 cm, limited to SM1, without lymphovascular invasion (LVI) on the resected specimen**. Outside that profile esophagectomy remains the mainstay, with adjuvant chemoradiation (CRT) after endoscopic resection as an option for patients who decline or cannot have surgery. The supporting series for ESD ± CRT and ESD + radiofrequency ablation (RFA) are small and retrospective, and the paper says so.
+The authors' position is permissive but narrow: endoscopic resection is for submucosal cancers with **low metastatic potential**, and the ideal candidate is a **well-differentiated T1b lesion under 2 cm, limited to SM1, without lymphovascular invasion (LVI) on the resected specimen**. For T1b esophageal cancer as a whole, esophagectomy remains the mainstay treatment because nodal risk is not negligible, with adjuvant chemoradiation (CRT) after endoscopic resection as an option for patients who decline or cannot have surgery. The supporting data for ESD ± CRT and ESD + radiofrequency ablation (RFA) are limited series (one prospective single-centre trial for ESD + RFA).
 
 ## Key Findings / Claims
 
@@ -71,7 +72,7 @@ The authors' position is permissive but narrow: endoscopic resection is for subm
 | **SM3** | **55%** | **58%** |
 
 - Other depth-specific figures given in the text: mucosal ESCC limited to epithelium (**M1**) or lamina propria (**M2**) has **negligible** LNM risk; deep muscularis mucosae (**M3**) ≈ **10%**; ESCC **SM1 8%–26.5%**, ESCC **SM2 up to 60%**.
-- **EAC, well-differentiated and <2 cm: LNM 4.2%** (782 US esophagectomy patients); poorly differentiated and/or >2 cm had higher rates.
+- **T1b EAC, well-differentiated and <2 cm: LNM 4.2%** (782 US esophagectomy patients); poorly differentiated and/or >2 cm had higher rates.
 - In 90 T1 EAC esophagectomies (M. D. Anderson), LNM in **8%** of superficial-submucosal tumors; stratified by size, **75% of T1b tumors larger than 1.2 cm** had LNM.
 - Meta-analysis of 7645 T1b patients: LNM depends on depth within submucosa **and** histology; overall **LNM higher in SM1 and SM2 ESCC than in EAC**.
 - **Ideal scenario for endoscopic treatment alone:** well-differentiated, **<2 cm**, T1b limited to **SM1**, **no LVI** on the resected specimen.
@@ -123,4 +124,4 @@ The document issues **no numbered or graded statements** — it is an Expert Rev
 - **Lesion-size threshold vs [[asge-2023-esd]].** This CPU frames **2 cm** as the size above which LNM risk rises (and <2 cm as part of the ideal endoscopic candidate); ASGE 2023 uses **15 mm (squamous) / 20 mm (adenocarcinoma)** thresholds, but for a different question — ESD *versus* EMR technique, not endoscopic resection versus surgery. The two are not in conflict; the distinction is easy to lose.
 - **EUS is both recommended and discounted.** Recommendation 3 says stage with EUS; the staging section documents a 36% false-positive rate at the T1b level and notes NBI outperformed it. [[asge-2019-barretts-screening-surveillance]] goes further and **recommends against** routine EUS to separate mucosal from submucosal Barrett's neoplasia (strong, moderate quality) — the position [[esophageal-adenocarcinoma]] asserts.
 - **Figures 1–4 are not captured.** Figure 1 (early ESCC as a Lugol voiding lesion), Figure 2 (Paris type 0-IIa+c adenocarcinoma), Figure 3 (radial EUS showing submucosal invasion), Figure 4 (post-ESD defect with central fibrosis and exposed muscularis propria fibers) are endoscopic/EUS appearance images that belong on the clinical pages.
-- **Evidence base.** Every comparative series cited is retrospective and small (40–173 patients) apart from the pooled analyses; there is no randomized comparison of endoscopic resection against esophagectomy for T1b disease. The paper's own framing is that the question is unsettled.
+- **Evidence base.** The comparative data are single series and pooled analyses; the paper cites no randomized comparison of endoscopic resection against esophagectomy for T1b disease, and its recommendations call for future research on the question.

@@ -6,6 +6,7 @@ created: 2026-09-19
 updated: 2026-12-18
 sources: [aga-2020-palliative-care-cirrhosis, aasld-2022-palliative-cirrhosis, aasld-2024-aclf, aasld-easl-2026-aclf-global-consensus]
 quality_reviewed: 2026-11-16
+verified: 2026-12-18
 ---
 
 ## Contents
@@ -94,7 +95,7 @@ Doses below are for decompensated cirrhosis, from [[aasld-2022-palliative-cirrho
 | Symptom | Non-drug first | Drug and dose | Avoid / caution |
 |---|---|---|---|
 | **Pain** | Treat reversible causes — ascites, local infection, musculoskeletal injury (Statement 28). Localized pain → local before systemic (Statement 29): lidocaine patch, capsaicin, topical nonsteroidal anti-inflammatory drugs (NSAIDs), pain-specialist injections. Physical therapy, mindfulness, acupuncture (caution if platelets <50,000) | **Acetaminophen 500 mg every 6 h, max 2 g/d** — preferred first-line systemic pharmacotherapy (Statement 30). Warn that other over-the-counter and prescription products also contain acetaminophen | **Systemic NSAIDs avoided** (Statement 31) — renal injury, bleeding, ascites, loss of furosemide response |
-| **Pain needing an opioid** | — | Avoid opioids for chronic pain where possible; when necessary, low dose, as needed, titrated to effect, often with pain-management input (Statement 32). **Hydromorphone 1 mg orally every 6 h as needed** (or 0.4 mg intravenously) · **oxycodone 2.5 mg orally every 6–8 h as needed**, with extended intervals. First prescription = **7-day supply** of short-acting opioid, close follow-up. Start [[lactulose\|lactulose]] prophylactically for constipation and HE | **Codeine, morphine, tramadol** generally avoided. **Methadone** only with specialist input. **Fentanyl patch** lowest outpatient dose 12 μg/h may already be too high, and cachexia is a relative contraindication. Once goals are comfort-focused, titrate opioids to need without concern for long-term impact |
+| **Pain needing an opioid** | — | Avoid opioids for chronic pain where possible; when necessary, low dose, as needed, titrated to effect, often with pain-management input (Statement 32). **Hydromorphone 1 mg orally every 6 h as needed** (or 0.4 mg intravenously) · **oxycodone 2.5 mg orally every 6–8 h as needed**, with extended intervals. First prescription = **7-day supply** of short-acting opioid, close follow-up. Consider prophylactic [[lactulose\|lactulose]] proactively to prevent constipation and HE | **Codeine, morphine, tramadol** generally avoided. **Methadone** only with specialist input. **Fentanyl patch** lowest outpatient dose 12 μg/h may already be too high, and cachexia is a relative contraindication. Once goals are comfort-focused, titrate opioids to need without concern for long-term impact |
 | **Neuropathic pain adjuvant** | — | **Gabapentin ≤300 mg/d** (300 mg daily starting dose) or **pregabalin 50 mg twice daily**; renal dose adjustment, taper to stop | Gabapentinoids: somnolence, mental status change, habit forming. **Tricyclic antidepressants** generally precluded (anticholinergic, mental-status effects) |
 | **Dyspnea** | Assess routinely, including impact on function and caregivers (Statement 34). Fan, **supplemental oxygen even if not hypoxic**, mindfulness (Statement 35). [[paracentesis\|Paracentesis]], thoracentesis, drains | End of life: **intravenous hydromorphone 0.2 mg every 3 h as needed**, titrated to relief; anxiolytic for dyspnea-associated anxiety (Statement 36) | **Morphine** relatively contraindicated in advanced cirrhosis — use hydromorphone or oxycodone |
 | **Muscle cramps** | Check electrolytes and **replete potassium, magnesium, zinc** (Statement 40) | **Taurine 2–3 g/d** · **vitamin E 200 mg three times a day** · **[[baclofen\|baclofen]] 5–10 mg three times a day** — preliminary supporting data (Statement 41). Baclofen may be started 10 mg daily at night, increased 10 mg/d weekly to a maximum 30 mg/d | Statement 41 gives vitamin E as 200 mg three times a day; the same document's summary table prints 300 mg three times a day |
@@ -120,7 +121,7 @@ Complication-driven symptoms — palliative angles only; management lives on the
 - **BPA 6:** prognosis should be evaluated **during routine care visits and at sentinel events**
 - **Scores alone are not enough.** MELD, MELD-Na, [[cirrhosis|Child-Pugh]], and [[acute-on-chronic-liver-failure|CLIF-C acute-on-chronic liver failure (ACLF)]] have recognized limitations applied to individual patients. Add **comorbidities, functional status/[[nutrition-in-liver-disease|frailty]], rapidity of functional decline, and potential for improvement with etiological therapy**
 - Clinicians are **overly optimistic** about individual prognosis; in a large multicenter study both physician-estimated and modeled prognoses failed to predict mortality in cirrhosis
-- **Quality of life independently predicts outcome**, so a worsening CLDQ, EuroQoL visual analogue scale (EQ-VAS) or SF-LDQOL is prognostic information, not just a comfort measure (study-by-study figures on [[aga-2020-palliative-care-cirrhosis|the source page]])
+- **Quality of life independently predicts outcome**, so baseline CLDQ, EuroQoL visual analogue scale (EQ-VAS) or SF-LDQOL scores carry prognostic information, not just a comfort measure (study-by-study figures on [[aga-2020-palliative-care-cirrhosis|the source page]])
 
 **Sentinel events** — the trigger list that drives both prognostic reassessment (BPA 6) and repeat goals-of-care discussions (BPA 7):
 
@@ -133,7 +134,7 @@ Complication-driven symptoms — palliative angles only; management lives on the
 
 A RAND/UCLA modified-Delphi panel's quality indicators add **use of a mechanical ventilator** and **initiation of hemodialysis** to that list.
 
-**ICU care in ACLF** is run as a time-limited trial with palliative care built in, and the day 3–7 futility thresholds that trigger a structured transition to palliative care live on [[acute-on-chronic-liver-failure]] ([[aasld-easl-2026-aclf-global-consensus]], Statements 52–53; [[aasld-2024-aclf]]).
+**ICU care in ACLF** with severe multiorgan failure in patients who are not transplant candidates may be considered case by case, ideally as a time-limited trial that may include palliative care; and the day 3–7 futility thresholds that trigger a structured transition to palliative care live on [[acute-on-chronic-liver-failure]] ([[aasld-easl-2026-aclf-global-consensus]], Statements 52–53; [[aasld-2024-aclf]]).
 
 ---
 
@@ -155,7 +156,7 @@ A RAND/UCLA modified-Delphi panel's quality indicators add **use of a mechanical
 - **HE is a principal driver** — caregiver burden scores are significantly higher with either **previous overt HE or minimal HE**, and cognitive performance and MELD correlate with burden
 - **Independent predictors of caregiver burden:** repeated hospital admissions, **alcohol as etiology** (see [[alcohol-associated-liver-disease]]), and lower socioeconomic status
 - Around [[liver-transplantation|transplant]], caregiver strain **predominantly impairs mental rather than physical quality of life**
-- Caregivers of patients with cirrhosis bear a measurable functional and financial cost, and a small trial found a 4-week mindfulness and supportive group therapy intervention improved caregiver burden, mental health, and sleep
+- Patients with cirrhosis often decline functionally (~30% over a median 2 years, 18% severely) and their care carries a substantial cost to those providing it; a small trial found a 4-week mindfulness and supportive group therapy intervention improved caregiver burden, mental health, and sleep
 
 ---
 
