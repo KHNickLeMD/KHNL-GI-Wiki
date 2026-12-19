@@ -3,7 +3,7 @@ title: "Chronic Pancreatitis"
 category: disease-script
 tags: [pancreatitis, chronic, pancreas, hpb, exocrine-insufficiency, pain]
 created: 2026-05-16
-updated: 2026-11-16
+updated: 2026-12-19
 sources: [acg-2020-chronic-pancreatitis, acg-2020-sibo, asge-2024-chronic-pancreatitis-endoscopy, apa-2014-chronic-pancreatitis, aga-2022-recurrent-pancreatitis-endoscopy, catalano-2009-rosemont-classification, esge-2026-biliary-strictures]
 ---
 
@@ -119,6 +119,8 @@ Apply only when history/exam is suspicious for CP — pain, prior [[acute-pancre
 | **Probable** | (**Mild** imaging morphology **or** recurrent pseudocyst/pancreatitis) **plus** abnormal pancreatic physiology (secretin test, diabetes, steatorrhea) |
 | **Insufficient** | **Equivocal** imaging morphology, **or** abdominal pain with any of: no history of pancreatitis (lipase <3× upper limit of normal [ULN]), normal imaging, family history of pancreatitis, prior ERCP with pancreatic duct (PD) stenting, presence of TIGAR-O risk factors (smoking, alcohol) |
 
+- **Equivocal/mild with insufficient evidence → do not label CP**; in most cases, **longitudinal follow-up with serial imaging and physiologic testing** until definitive evidence is apparent ([[apa-2014-chronic-pancreatitis]]).
+
 ### Classification — TIGAR-O v2.0
 
 **T**oxic-metabolic · **I**diopathic · **G**enetic · **A**utoimmune · **R**ecurrent AP · **O**bstructive
@@ -139,7 +141,7 @@ Apply only when history/exam is suspicious for CP — pain, prior [[acute-pancre
 *Workup of the recurrent acute episodes that precede CP: see [[recurrent-acute-pancreatitis]].*
 
 - [[acute-pancreatitis]] — acute flares; RAP precedes 30% (≈60% of CP evolves from AP/RAP)
-- **[[pancreatic-cancer|Pancreatic adenocarcinoma]]** — new stricture/mass; consider in any new-onset CP, especially older with new diabetes + weight loss
+- **[[pancreatic-cancer|Pancreatic adenocarcinoma]]** — new stricture/mass; consider in any new-onset CP, especially older with new diabetes + weight loss. **All patients with suspected CP → dedicated pancreatic-protocol CT or MRI/MRCP to rule out pancreas carcinoma** ([[apa-2014-chronic-pancreatitis]])
 - **[[autoimmune-pancreatitis|Autoimmune pancreatitis]]** — type 1 (IgG4-related; sausage pancreas, IgG4↑, steroid-responsive) vs type 2 (IBD-associated, younger)
 - [[biliary-stricture]] — CP = most common benign cause of extrahepatic stricture
 - **[[pancreas-divisum|Pancreas divisum]] / ampullary stenosis** — consider in idiopathic CP

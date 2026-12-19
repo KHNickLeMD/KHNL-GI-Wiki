@@ -6,6 +6,51 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-19] lint | 06:00 lint pass ($10 cap)
+
+**Ingest:** nothing qualified. 0 source pages at `ingest: partial`; `git status` clean (no untracked `raw/` files from the inbox sync, nothing to commit). Raw audit against every source page's `raw:` field: the unmatched non-lecture files are the known set (7 co-published USMSTF/ASGE twins, NCCN ×3 — EULA skip, IANS 2024 — no text layer, 2 Aloysius DDW PNGs already on [[aloysius-2026-ercp-timing-septic-shock-cholangitis]]); lectures gated. Not in backlog mode.
+
+**Daily fetch:** nothing qualified, nothing downloaded. The non-🔒/🌐 rows in `needed-sources.md` are files already in `raw/` (NCCN ×2, EULA skip), figure/image requests from ingested guidelines, and resource-type rows (atlas chapters, technique references, normative values) that are not a guideline, a guideline-cited RCT or score paper, or an FDA label.
+
+**Quality review** (queue rows citing NCCN skipped, pending Nick's EULA decision):
+
+- [[pancreatic-fluid-collection-drainage]] — reviewed + verified. All 5 source pages were already verified.
+  - **Slimmed** 4,224 → ~2,680 body words (~2,480 prose). Cut: prevalence, the 242-patient timing study, SAGES odds ratios for the modality comparisons, step-up trial history, and the dual-drainage/durability/RCT narratives. All of it is already on [[acute-pancreatitis]] / [[disconnected-pancreatic-duct-syndrome]] or no decision rests on it.
+  - **Reorganized:** SAGES modality table under `## Modality Choice`; `### Endoscopic vs Percutaneous` moved there from Technique; new `### EUS Guidance`; Adverse Events + Outcomes merged; timing as a table. No inbound `#` anchors affected.
+  - **Fidelity fix (review):** the pure endoscopic vs step-up bullet claimed "1 RCT, n = 98" and "16 fewer hospital days". The length-of-stay CI crosses zero, so that claim is gone; the bullet keeps organ failure (Clavien–Dindo IV OR 0.36) and reinterventions. No other copies in `wiki/` or the cards.
+  - **Hydrogen peroxide dose** re-credited AGA → ASGE 2016.
+  - **Gate:** fidelity-check gave 0 ABSENT/OTHER/NOMATCH, 4 FAR, 20 SIGN; the verifier read the sign lines off rendered pages.
+  - **Verifier** (fresh agent, raw files only): about 95 claims, **4 minor, 0 management**. All 4 confirmed and fixed:
+    - Pseudocyst recurrence "5%–18%" → "up to 18%" (ASGE p485).
+    - SAGES unstable row → "unstable patients, including septic shock — open surgery may be favored" (KQ2/KQ3 statements).
+    - SAGES "Rec 7 / Rec 5" (wiki numbering, unlabelled on the page) → key question 4 / 3.
+    - Flowchart caption now credits MIS over open to AGA BPA 11.
+  - **Every copy:** card `pancreatic-fluid-collection-drainage` [da4010] front reworded from "gold standard" to "may be favored", matching the page (`page_updated:` unbumped). The [[sages-2026-walled-off-pancreatic-necrosis]] Relevance line was reworded the same way.
+  - **For triage:** the page lets USPG 2025 (printed as a "Narrative Review" by the US Pancreatic Disease Study Group) override AGA 2020 BPA 14 on disconnected-duct stenting as the same tier. The verifier flagged this as a source-priority judgement for Nick, not a fidelity error.
+  - `quality_reviewed:` and `verified:` set.
+
+**Source page verified:**
+
+- [[apa-2014-chronic-pancreatitis]] was the last unverified source on [[chronic-pancreatitis]], and it turned out to be a skeleton.
+  - **First verifier** (fresh agent, raw file only): 22 claims checked, 4 findings. Rebuilt from the PDF text, with every statement and grade read from the open passage:
+    - **Recommendation capture:** added all numbered statements with their printed grades for Topics 1–4 and 7–9, the ERCP grades for Topic 6, and the ungraded closing Summary recommendations. Table 5 (definitive/probable/insufficient criteria) recreated with its footnote, and the Figure 27 STEP legend now includes Step 5 (ERCP, therapeutic intent).
+    - **Management fix:** the Rosemont "known error" section stated Catalano 2009's weighting as fact on a page whose raw file is APA. It is now a `## Contradictions / Open Questions` entry crediting [[catalano-2009-rosemont-classification]] (verified). The wiki's own "internally inconsistent" reasoning is removed.
+    - The "superseded on management" claim was replaced with a plain scope note.
+  - **Gate:** 0 ABSENT/OTHER/NOMATCH (one false positive on a grade-scheme sentence was reworded). The SIGN lines (Table 5 lipase <3× ULN, EUS ≥5/≤2, Rosemont ≥3 minor) were read off the rendered pages by the verifier.
+  - **Second verifier:** about 62 claims, 1 management, 2 minor. All confirmed against the PDF text and fixed:
+    - The longitudinal follow-up recommendation for equivocal/mild cases was added.
+    - STEP Step 5 was added.
+    - The Rosemont locator now reads p. 14–15.
+  - `verified:` set.
+- **Propagated to [[chronic-pancreatitis]]** from the verified source page: the longitudinal follow-up rule under the evidence-tier table, and "all suspected CP → pancreatic-protocol CT or MRI/MRCP to rule out carcinoma" in the Differential Diagnosis. Table 5 was already on the page. fidelity-check found 0 ABSENT/OTHER/NOMATCH, and a fresh verifier found both lines supported.
+  - The page is still unverified; it awaits its full quality review. All 7 of its sources are now verified.
+  - A pre-existing abbreviation-order issue (MRCP used before its expansion) was left for that review.
+  - No cards: the page is not verified.
+
+**Paused / not reached (budget):** stalest-page validation, slim pass, stub expansion and coverage gaps were not reached; nothing was done for them. [[chronic-pancreatitis]] is the next unblocked review+verify in the queue, after the NCCN-cited rows.
+
+---
+
 ## [2026-12-19] lint | Quality review sweep ($10 cap, manual)
 
 **Scope:** Quality review (release sweep) only. Queue rows citing NCCN skipped (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, gastric-adenocarcinoma): EULA bars LLM use, awaiting Nick's decision.
