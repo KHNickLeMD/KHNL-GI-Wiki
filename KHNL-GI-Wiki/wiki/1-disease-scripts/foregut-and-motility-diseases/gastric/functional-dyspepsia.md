@@ -80,7 +80,7 @@ Functional dyspepsia (FD) = dyspeptic symptoms (postprandial fullness, early sat
 
 *Workup: see [[dyspepsia]].*
 
-- **Predominant nausea or persisting vomiting** — excludes both PDS and EPS → chronic nausea vomiting syndrome ([[nausea-and-vomiting]]) or [[gastroparesis]] ([[rome-v-2026-gastroduodenal-disorders]]).
+- **Predominant nausea or persisting vomiting** — excludes both PDS and EPS → [[chronic-nausea-vomiting-syndrome|chronic nausea vomiting syndrome]] or [[gastroparesis]] ([[rome-v-2026-gastroduodenal-disorders]]).
 - **Gastroparesis** — overlaps with FD; the two likely form one spectrum of gastric sensorimotor disorders ([[acg-cag-2017-dyspepsia]]). Distinction matters: **FD has the better prognosis** ([[acg-2022-gastroparesis]]). Testing → [[#Motility and Accommodation Testing]].
 - [[peptic-ulcer-disease]] · esophagitis ([[gerd|gastroesophageal reflux disease (GERD)]]) — organic findings at EGD, managed per their own guidelines ([[acg-cag-2017-dyspepsia]]).
 - **Heartburn** — not a gastroduodenal symptom but often coexists; EPS pain must be epigastric so heartburn is not misclassified → GERD, [[functional-heartburn]] ([[rome-v-2026-gastroduodenal-disorders]]).

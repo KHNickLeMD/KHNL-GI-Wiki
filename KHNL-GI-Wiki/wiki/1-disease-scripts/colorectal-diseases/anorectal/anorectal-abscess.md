@@ -3,7 +3,7 @@ title: "Anorectal Abscess"
 category: disease-script
 tags: [anorectal, abscess, cryptoglandular, incision-and-drainage, fistula, perianal]
 created: 2026-11-13
-updated: 2026-11-16
+updated: 2026-12-19
 sources: [ascrs-2022-anorectal-abscess-fistula]
 quality_reviewed: 2026-11-14
 verified: 2026-11-16
@@ -62,7 +62,7 @@ Location **generally** determines whether drainage should be internal or externa
 [[anal-fissure]] · thrombosed [[hemorrhoids|hemorrhoid]] · pilonidal disease · hidradenitis suppurativa · anorectal neoplasia · [[crohns-disease|Crohn's disease]] · sexually transmitted infections ([[ascrs-2022-anorectal-abscess-fistula]]).
 
 - Anorectal abscess and fistula can be a **manifestation of Crohn's disease** rather than a cryptoglandular process — in Crohn's disease they seem to result from **penetrating inflammation** rather than infection of an anal gland, and are managed multidisciplinarily ([[perianal-fistulizing-crohns-disease]]).
-- **Necrotizing soft tissue infection and Fournier's gangrene are beyond the scope of [[ascrs-2022-anorectal-abscess-fistula|ASCRS 2022]]** — no ingested source covers them.
+- **Necrotizing soft tissue infection and Fournier's gangrene are beyond the scope of [[ascrs-2022-anorectal-abscess-fistula|ASCRS 2022]]**.
 
 ---
 

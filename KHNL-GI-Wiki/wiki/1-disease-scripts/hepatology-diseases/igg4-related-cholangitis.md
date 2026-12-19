@@ -57,7 +57,7 @@ Three separate guideline triggers to send a serum IgG4 — IgG4-SC is looked for
 
 ### Severity Assessment
 
-**No ingested source gives a severity score or stage for IgG4-SC.** Three features carry the management decisions instead:
+**The cited guidelines give no severity score or stage for IgG4-SC.** Three features carry the management decisions instead:
 
 - **Stricture level** — a **proximal** bile duct stricture is the one tied to relapse risk ([[#Relapse and Maintenance]]); distal obstruction in the setting of AIP may simply be pancreatic head swelling compressing the duct.
 - **Pancreatic involvement** — present frequently, and determines whether the pancreatic management on [[autoimmune-pancreatitis]] applies in parallel.

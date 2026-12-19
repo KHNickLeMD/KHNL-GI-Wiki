@@ -3,7 +3,7 @@ title: "Nausea and Vomiting"
 category: diagnostic-schema
 tags: [nausea, vomiting, gastroparesis, cyclic-vomiting, cannabinoid-hyperemesis, motility, foregut]
 created: 2026-06-04
-updated: 2026-12-01
+updated: 2026-12-19
 sources: [rome-v-2026-gastroduodenal-disorders, acg-2022-gastroparesis, aga-2024-cvs, aga-2024-chs, asge-2020-acpo-volvulus, rome-v-2026-dgbi, ueg-esnm-2025-chronic-nausea-vomiting]
 quality_reviewed: 2026-11-12
 verified: 2026-12-01
@@ -41,7 +41,7 @@ verified: 2026-12-01
 |---|---|
 | Gastroduodenal motility | [[gastroparesis]] |
 | Mechanical obstruction | [[gastric-outlet-obstruction\|Gastric outlet]] or bowel obstruction; [[acute-colonic-pseudo-obstruction\|colonic pseudo-obstruction (Ogilvie's)]] and [[colonic-volvulus\|colonic volvulus]] — pain and distension (volvulus also nausea, vomiting, obstipation), diagnosed on imaging ([[asge-2020-acpo-volvulus]]). **Low-grade small-bowel obstruction** — adhesions, radiation enteritis, intestinal strictures; suspect it with [[inflammatory-bowel-disease\|inflammatory bowel disease (IBD)]], prior abdominal or pelvic surgery, or abdominopelvic radiation ([[ueg-esnm-2025-chronic-nausea-vomiting]] Statement 3) |
-| [[disorders-of-gut-brain-interaction\|DGBI]] | Chronic nausea vomiting syndrome (CNVS) · [[cyclic-vomiting-syndrome\|cyclic vomiting syndrome (CVS)]] · [[cannabinoid-hyperemesis-syndrome\|cannabinoid hyperemesis syndrome (CHS)]] · [[rumination-syndrome\|rumination syndrome]] · [[functional-dyspepsia\|postprandial distress syndrome (PDS)]] |
+| [[disorders-of-gut-brain-interaction\|DGBI]] | CNVS · [[cyclic-vomiting-syndrome\|cyclic vomiting syndrome (CVS)]] · [[cannabinoid-hyperemesis-syndrome\|cannabinoid hyperemesis syndrome (CHS)]] · [[rumination-syndrome\|rumination syndrome]] · [[functional-dyspepsia\|postprandial distress syndrome (PDS)]] |
 | Medications / substances | Drug- or substance-induced nausea and vomiting; chronic cannabis use (role in CNVS is controversial). Named culprits: opioids, [[glp-1-receptor-agonists\|glucagon-like peptide-1 (GLP-1) receptor agonists]], dopaminergics ([[ueg-esnm-2025-chronic-nausea-vomiting]] Statement 4, Table 1) |
 | Dysautonomia | [[postural-orthostatic-tachycardia-syndrome\|Postural orthostatic tachycardia syndrome (POTS)]] · autoimmune dysautonomia · Parkinson's disease, multiple system atrophy; clues: orthostatic hypotension, sweating abnormalities ([[ueg-esnm-2025-chronic-nausea-vomiting]] Statement 6) |
 | Vagal nerve injury | After cardiac, thoracic or abdominal interventions — e.g. fundoplication, oesophageal, gastric or bariatric surgery, pneumonectomy, heart–lung transplantation, cardiac arrhythmia ablation ([[ueg-esnm-2025-chronic-nausea-vomiting]] Statement 5) |
@@ -52,23 +52,11 @@ verified: 2026-12-01
 | Pregnancy | [[nausea-and-vomiting-of-pregnancy\|Nausea and vomiting of pregnancy]]; see [[liver-disease-in-pregnancy]] for the hepatic overlap |
 | Structural / mucosal disease | Any abnormality found on [[upper-endoscopy\|upper GI endoscopy]], blood work or imaging — treated as its own diagnosis ([[rome-v-2026-gastroduodenal-disorders]] Figure 5) |
 
-*Rome V's differential for chronic nausea vomiting syndrome, with the mimics added by the AGA cyclic vomiting syndrome and cannabinoid hyperemesis syndrome updates and the secondary causes in UEG-ESNM 2025 Table 1.*
+*Rome V's differential for CNVS, with the mimics added by the AGA cyclic vomiting syndrome and cannabinoid hyperemesis syndrome updates and the secondary causes in UEG-ESNM 2025 Table 1.*
 
 ### Rome V nausea and vomiting disorders (B2)
 
-Rome V places three adult entities under **B2 — nausea and vomiting disorders** ([[rome-v-2026-dgbi]]): **B2a** chronic nausea vomiting syndrome, **B2b** [[cyclic-vomiting-syndrome|CVS]], **B2c** [[cannabinoid-hyperemesis-syndrome|CHS]]. Criteria for CVS and CHS live on their own pages; CNVS is diagnosed here.
-
-**B2a — chronic nausea vomiting syndrome, Rome V criteria** ([[rome-v-2026-gastroduodenal-disorders]]). Must include **all**, fulfilled for the last 3 months with onset ≥6 months before diagnosis:
-
-> 1. **Bothersome nausea** (severe enough to affect usual activities) occurring **at least 2 days per week**, with or without **1 or more vomiting episodes per week**
-> 2. Self-induced vomiting, eating disorders, regurgitation or rumination are **excluded** as a cause of vomiting
-> 3. No evidence of structural, systemic or metabolic disease likely to explain the symptoms on routine investigations
-> 4. **Symptoms predominantly due to [[functional-dyspepsia|PDS]] exclude the diagnosis**
-> 5. **Predominant nausea or persistent vomiting associated with delayed gastric emptying should prompt a diagnosis of [[gastroparesis]]**
-
-- **Changed from Rome IV:** frequency is now **≥2 nausea days weekly, with or without ≥1 weekly vomiting episode**.
-- **Treatment is thinly evidenced.** Antagonists of histamine-1, dopamine-2, 5-hydroxytryptamine-3 and neurokinin-1 receptors and agonists of cannabinoid CB₁ receptors have antiemetic action; tricyclic antidepressants and psychological measures benefit some patients; limited data support ginger, herbal remedies and electroacupuncture.
-- Delayed gastric emptying correlates poorly with symptom severity, and emptying rate is labile — **more than one third of patients switch emptying-rate group by 48 weeks**.
+Rome V places three adult entities under **B2 — nausea and vomiting disorders** ([[rome-v-2026-dgbi]]): **B2a** [[chronic-nausea-vomiting-syndrome|chronic nausea vomiting syndrome (CNVS)]], **B2b** [[cyclic-vomiting-syndrome|CVS]], **B2c** [[cannabinoid-hyperemesis-syndrome|CHS]]. Criteria, testing and treatment for each live on their own pages.
 
 ---
 
@@ -88,7 +76,7 @@ Rome V places three adult entities under **B2 — nausea and vomiting disorders*
 4. **Psychiatric or neurological features?** → appropriate testing or referral.
 5. **Effortless regurgitation without vomiting?** → [[rumination-syndrome|rumination syndrome]]; consider impedance manometry to confirm.
 6. **Stereotypic episodic vomiting?** → [[cyclic-vomiting-syndrome|CVS]].
-7. **None of the above** → **chronic nausea vomiting syndrome**; treat accordingly. No symptom relief → **consider a gastric emptying test**: delayed → [[gastroparesis]]; not delayed → back to chronic nausea vomiting syndrome management. Symptom relief → long-term management.
+7. **None of the above** → **[[chronic-nausea-vomiting-syndrome|CNVS]]**; treat accordingly. No symptom relief → **consider a gastric emptying test**: delayed → [[gastroparesis]]; not delayed → back to CNVS management. Symptom relief → long-term management.
 
 **Gastric emptying — the number that decides the branch** ([[acg-2022-gastroparesis]]): **delayed = >10% retention at 4 h** on a standard solid-meal scintigraphic study. Imaging must run **at least 3 h, ideally 4 h** (3 h acceptable only if >90% has emptied). **Hold drugs that affect emptying — opioids, cannabinoids, prokinetics, antiemetics, neuromodulators — for 48 h before the test.** Protocol and severity bands: [[gastroparesis]].
 
@@ -137,7 +125,7 @@ Rome V places three adult entities under **B2 — nausea and vomiting disorders*
 
 ## See Also
 
-[[gastroparesis]], [[cyclic-vomiting-syndrome]], [[cannabinoid-hyperemesis-syndrome]], [[rumination-syndrome]], [[functional-dyspepsia]], [[dyspepsia]], [[nausea-and-vomiting-of-pregnancy]], [[liver-disease-in-pregnancy]], [[acute-hepatic-porphyria]], [[gerd]], [[achalasia]], [[gastric-outlet-obstruction]], [[small-bowel-obstruction]], [[acute-colonic-pseudo-obstruction]], [[colonic-volvulus]], [[acute-mesenteric-ischemia]], [[acute-pancreatitis]], [[upper-endoscopy]], [[upper-gi-bleeding]], [[high-resolution-manometry]], [[disorders-of-gut-brain-interaction]], [[postural-orthostatic-tachycardia-syndrome]], [[glp-1-receptor-agonists]], [[inflammatory-bowel-disease]]
+[[gastroparesis]], [[chronic-nausea-vomiting-syndrome]], [[cyclic-vomiting-syndrome]], [[cannabinoid-hyperemesis-syndrome]], [[rumination-syndrome]], [[functional-dyspepsia]], [[dyspepsia]], [[nausea-and-vomiting-of-pregnancy]], [[liver-disease-in-pregnancy]], [[acute-hepatic-porphyria]], [[gerd]], [[achalasia]], [[gastric-outlet-obstruction]], [[small-bowel-obstruction]], [[acute-colonic-pseudo-obstruction]], [[colonic-volvulus]], [[acute-mesenteric-ischemia]], [[acute-pancreatitis]], [[upper-endoscopy]], [[upper-gi-bleeding]], [[high-resolution-manometry]], [[disorders-of-gut-brain-interaction]], [[postural-orthostatic-tachycardia-syndrome]], [[glp-1-receptor-agonists]], [[inflammatory-bowel-disease]]
 
 ---
 

@@ -16,7 +16,7 @@ Chronic [[disorders-of-gut-brain-interaction|disorder of gut–brain interaction
 | Source | Placement |
 |---|---|
 | [[aga-2024-chs]] / [[aga-2024-cvs]] (2024 Clinical Practice Updates [CPUs]) | Treated as a **subtype of [[cyclic-vomiting-syndrome\|cyclic vomiting syndrome (CVS)]]** — cannabinoid hyperemesis syndrome (CHS) criteria are defined by reference to CVS-like episodes |
-| [[rome-v-2026-dgbi]] (2026, newer) | A **separate adult entity, B2c**, alongside B2a chronic nausea vomiting syndrome and B2b CVS under "Nausea and vomiting disorders." In the **pediatric** classification it remains nested under CVS (**G3b.i**) |
+| [[rome-v-2026-dgbi]] (2026, newer) | A **separate adult entity, B2c**, alongside B2a [[chronic-nausea-vomiting-syndrome|chronic nausea vomiting syndrome]] and B2b CVS under "Nausea and vomiting disorders." In the **pediatric** classification it remains nested under CVS (**G3b.i**) |
 
 Rome V is the newer consensus, so in adults **treat CHS as its own entity (B2c)** — the framing used below. Whether CHS is a CVS subtype or a distinct entity is still debated; Rome V advocates a distinct diagnosis because its pathophysiology and treatment differ from CVS ([[rome-v-2026-gastroduodenal-disorders]]).
 

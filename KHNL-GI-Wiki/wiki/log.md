@@ -6,6 +6,47 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-19] lint | Lint pass ($10 cap, manual)
+
+**Ingest:** nothing qualified. 0 source pages at `ingest: partial`; `git status` clean (no untracked `raw/` files from the inbox sync, nothing to commit). Raw audit: 11 non-lecture `raw/` files named in no `raw:` line = the known set (USMSTF/AGA–ASGE twins ×7, NCCN ×3 — EULA skip, IANS 2024 — no text layer); lectures gated. Not in backlog mode. Daily fetch: not this pass (manual run).
+
+**Stalest pages** (the five oldest cite NCCN — skipped pending Nick's EULA decision; crohns-disease / ulcerative-colitis / mesalamine-5-asa need full review + verify, not within $10):
+
+- [[confocal-laser-endomicroscopy]] — checked against both guides and the raw ACG 2022 / ACG 2023 / ASGE 2023 passages. eCLE row now cited (ACG 2022: endoscope-based system no longer commercially available — merged with the separate bullet that said the same). Removed an uncited inference ("specificity is the weak axis") that restated the NPV row, and a maintainer line about missing pCLE images. **Copy fixed:** card `confocal-laser-endomicroscopy` [e83002] Back Extra dropped the same inference (`page_updated:` unbumped). Unverified page — no stamp affected.
+- [[fammm-syndrome]] — two CAPS 2020 (international) clauses that only restated what ACG 2015 / ASGE 2022 already recommend (CAPS "agrees" on surveillance regardless of family history; CAPS also puts CDKN2A at 40) removed per *US beats non-US*. CAPS kept where it fills a US gap (p16 scope, 3–6-month shortened interval, the 16% <45 y rationale). Deletions only, surviving text unchanged → `verified:` kept. **Copy fixed:** card `fammm-syndrome` [fa5001], [fa5003] Back Extra (same clauses; `page_updated:` unbumped).
+- [[anorectal-abscess]] — layout, ADDT order, abbreviations, callouts sound; one maintainer phrase ("no ingested source covers them") removed. No anorectal-pain schema exists, so no schema pointer atop DDx.
+- **Same maintainer phrase fixed elsewhere:** [[botulinum-toxin]], [[crohns-disease]], [[igg4-related-cholangitis]], and two [[index]] rows (HHT, vedolizumab). Still on 8 source pages (Contradictions/Relevance sections) — left for their next review.
+
+**Coverage gaps:** queue #1 (per-oral cholecystoscopy) left — its own note says leave it unless the material supports more than the few lines already on [[eus-guided-gallbladder-drainage]], and it does not. #2 and #8 need a split decision, so they were not done. Took #9:
+
+- **Created [[chronic-nausea-vomiting-syndrome]]** (`1-disease-scripts/foregut-and-motility-diseases/gastric/`), a Rome V B2a sibling of CVS, CHS and rumination. A fresh subagent wrote it from the two verified source pages, with every value checked in the raw PDFs:
+  - Rome V criteria box, the change from Rome IV, PDS / gastroparesis exclusions, Figure 5 order (gastric emptying test only after treatment fails).
+  - UEG-ESNM 2025 Statements 74–94: definitions; associations; testing points; a 10-row drug table with evidence, agreement and Table 3 line; GES for refractory CNVS; nutrition. Labelled non-US. It fills a gap, since no US guideline covers CNVS.
+  - The UEG Figure 1 vs Rome V Figure 5 sequencing difference is stated on the page.
+- **Fidelity-check:** 0 ABSENT, OTHER or NOMATCH. 1 FAR: "87" is Statement 87, correct. SIGN lines are blockquote markers, except ≥2 / ≥1 / ≥6 months, which were read off rendered Rome V pp. 9–10.
+- **Verifier** (fresh subagent, raw files only, ~62 claims, Figure 5 off the rendered page): 0 findings. One completeness point was applied: Figure 5's "improvement" box also names CHS. `verified:` set.
+- **Moved, not copied:** the CNVS criteria block was trimmed from [[nausea-and-vomiting]] to a B2a/B2b/B2c link line. That was a deletion plus links, so its `verified:` was kept. The pre-existing OTHER (L101, THC "≥1 month") and NOMATCH (L81) on that page are outside the changed lines.
+- **Inbound links added:** [[nausea-and-vomiting]] (DDx table, algorithm step 7, See Also), [[disorders-of-gut-brain-interaction]], [[functional-dyspepsia]], [[gastroparesis]], [[cannabinoid-hyperemesis-syndrome]], [[cyclic-vomiting-syndrome]] (coalescent CVS row). [[index]] got a row, and gap #9 was removed.
+- **Cards:**
+  - `nausea-and-vomiting` [eb2002] and [eb2003] (CNVS criteria) are now orphaned on the schema. They were retired as `moved to chronic-nausea-vomiting-syndrome [c7a001]/[c7a002]`.
+  - New card file `chronic-nausea-vomiting-syndrome` (tags `GI::Organs::Stomach`) carries both. It has no `page_updated:`, so the card pass will finish carding the page next. Not built: the deck build is left to the card pass.
+
+**Slim long pages:** [[autoimmune-hepatitis]] (longest page). A subagent condensed it in place, from 5,740 to 5,556 body words. Headings were unchanged and no number was added or altered, checked against HEAD. The remaining words are mostly the four score and criteria tables (simplified 2008, revised 1999, ESPGHAN 2018, Paris) plus doses and thresholds, all decision content, so the page stays over the ceiling.
+- **Cut:** the 17% late-CBR narrative; the 52% vs 37% budesonide trial result; the 19–40% treatment-free remission figure; and duplicates (thyroid/celiac screening and the tacrolimus trough, both kept elsewhere on the page).
+- **Moved:** the Baveno pitfall callout became a one-line pointer to [[liver-stiffness-measurement]], which owns it. A maintainer line was removed.
+- **Abbreviations:** MASLD, ALD, ALF, ACLF, ALP, AST, ALT and LSM were moved to their first use.
+- **fidelity-check:** 3 ABSENT ("8×10⁸ RBC" read as "8 ULN") and 1 NOMATCH (vaccinations line). Both are on unchanged lines.
+- **Card copies fixed** (`autoimmune-hepatitis` [a11012], [a11038], [a11033], `page_updated:` unbumped): the Back Extra lines resting on the cut facts were trimmed to what the page still states.
+- **Left for triage:**
+  - The Paris table reads "ALT ≥5× ULN" but the AASLD 2018 bullet reads "ALT >5× ULN". Check against the raw files at the page's quality review.
+  - ESPGHAN, mHAI and SLE are unexpanded. The source expansion was not confirmed.
+
+**Not done:** *Expand stubs* (0 stubs). *Quality review* is a separate step and was not run this pass.
+
+**Totals:** 0 ingests (nothing qualified). 3 stale pages reviewed. 1 coverage-gap page created and verified (0 findings). 1 page slimmed. 7 pages relinked. 6 card notes fixed in place, and 2 card notes moved to a new card file.
+
+---
+
 ## [2026-12-18] update | Anki card pass (2) — dedup, re-card verified pages, card quality review ($6 cap)
 
 **Dedup:** 1 candidate pair — choledocholithiasis [c5d003] vs sphincter-of-oddi-dysfunction [50d10f] → distinct (ASGE risk-stratification cut-points vs Rome V upper limits of normal; post-cholecystectomy 8 vs 9 mm).

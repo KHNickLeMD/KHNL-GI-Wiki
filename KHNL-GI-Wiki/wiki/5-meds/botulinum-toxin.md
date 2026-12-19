@@ -55,7 +55,7 @@ Botulinum toxin injected into a gastrointestinal (GI) sphincter or muscle to rel
 | **Internal anal sphincter (chronic fissure)** | Reported range **5–100 units**; comparative trials used **20–60 units**, and **20 units** matched topical 2% diltiazem (43% healing each at 3 months) | **No consensus** on dose, precise injection site, or number of injections — neither guideline specifies a protocol | [[acg-2021-anorectal-disorders]], [[ascrs-2023-anal-fissures]] |
 | **UES (inability to belch syndrome)** | **50–100 IU** | Mainly injected by ear-nose-throat specialists, targeted by anatomical landmarks or during confirmatory electromyography | [[rome-v-2026-gastroduodenal-disorders]] |
 
-*No ingested source gives a dose for the cricopharyngeus in myositis or for nonachalasia spastic disorders.*
+*The cited sources give no dose for the cricopharyngeus in myositis or for nonachalasia spastic disorders.*
 
 ---
 

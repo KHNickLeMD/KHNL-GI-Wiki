@@ -3,7 +3,7 @@ title: "Familial Atypical Multiple Mole Melanoma (FAMMM) Syndrome"
 category: disease-script
 tags: [genetics, hereditary-cancer, melanoma, pancreatic-cancer, cdkn2a]
 created: 2026-06-04
-updated: 2026-11-16
+updated: 2026-12-19
 sources: [asge-2022-pancreatic-cancer-screening, caps-2020-pancreatic-surveillance, acg-2015-hereditary-gi-cancer]
 quality_reviewed: 2026-11-11
 verified: 2026-11-16
@@ -64,8 +64,8 @@ verified: 2026-11-16
 
 | Decision | Rule in FAMMM |
 |---|---|
-| **Who** | Any CDKN2A carrier — **no pancreatic cancer in the family is required**. The first-/second-degree-relative requirement ACG 2015 attaches to BRCA1/2, PALB2, ATM and [[lynch-syndrome\|Lynch syndrome]] carriers does not apply here *(Rec 22)*. CAPS 2020 agrees — regardless of family history **77% agreement, grade 1** ("definitely do it"), rising to **99%, grade 1** with ≥1 affected first-degree relative; its eligibility table counts only CDKN2A mutations that change the **p16** protein, while its summary table says all germline CDKN2A carriers |
-| **Age to start** | **40**, or 10 years earlier than the youngest relative with pancreatic cancer *(ASGE 2022 Rec 6(e), Table 1; no grade attached)*. CAPS 2020 also puts CDKN2A at 40, as a literature-based recommendation — its vote on the age to start reached no consensus. The generic hereditary-pancreatic-cancer start age is 50 *(ACG 2015 Rec 23)* |
+| **Who** | Any CDKN2A carrier — **no pancreatic cancer in the family is required**. The first-/second-degree-relative requirement ACG 2015 attaches to BRCA1/2, PALB2, ATM and [[lynch-syndrome\|Lynch syndrome]] carriers does not apply here *(Rec 22)*. CAPS 2020's eligibility table counts only CDKN2A mutations that change the **p16** protein, while its summary table says all germline CDKN2A carriers |
+| **Age to start** | **40**, or 10 years earlier than the youngest relative with pancreatic cancer *(ASGE 2022 Rec 6(e), Table 1; no grade attached)*. The generic hereditary-pancreatic-cancer start age is 50 *(ACG 2015 Rec 23)* |
 | **Interval** | **Annual** *(ASGE 2022 Rec 4; conditional / very low)* — the same cadence as ACG 2015 Rec 23, which adds that frequency depends on the severity of observed lesions and the need for pathologic examination *(Table 10)* |
 | **Shortened interval — CDKN2A-specific** | **3–6 months** when a p16 carrier has a newly detected concerning finding *not* going to surgery: **mild main pancreatic duct dilation, or a duct stricture without a mass** *(CAPS 2020; 98.5% agreement, grade 2 "probably do it")* |
 

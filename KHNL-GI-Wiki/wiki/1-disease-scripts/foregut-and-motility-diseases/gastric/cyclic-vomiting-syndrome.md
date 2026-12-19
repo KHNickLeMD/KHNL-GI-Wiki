@@ -59,7 +59,7 @@ Severity (American Neurogastroenterology and Motility Society–Cyclic Vomiting 
 |---|---|---|
 | **Mild** | <4 episodes/yr, each lasting <2 days, **without** ED visits or hospitalizations | **Abortive therapy only** |
 | **Moderate–severe** | ≥4 episodes/yr, each lasting >2 days, **and** requiring ≥1 ED visit or hospitalization | **Prophylactic + abortive therapy** |
-| **Coalescent CVS** | Severe CVS with a worsening course over years — longer, more frequent episodes, progressively few or no asymptomatic days; may culminate in daily nausea and vomiting and meet Rome IV chronic nausea vomiting syndrome criteria. **Distinguished by years of prior episodic nausea and vomiting on careful history** | Prophylaxis akin to moderate–severe |
+| **Coalescent CVS** | Severe CVS with a worsening course over years — longer, more frequent episodes, progressively few or no asymptomatic days; may culminate in daily nausea and vomiting and meet Rome IV [[chronic-nausea-vomiting-syndrome\|chronic nausea vomiting syndrome]] criteria. **Distinguished by years of prior episodic nausea and vomiting on careful history** | Prophylaxis akin to moderate–severe |
 
 - AGA's prophylaxis section words the threshold as **>4** episodes/yr; Box 1 and the severity text say **≥4** ([[aga-2024-cvs]]).
 

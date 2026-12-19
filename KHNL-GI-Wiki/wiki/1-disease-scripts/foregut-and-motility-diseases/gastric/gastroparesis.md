@@ -51,7 +51,7 @@ sources: [acg-2022-gastroparesis, aga-2025-gastroparesis, rome-v-2026-gastroduod
 > Rome V **reserves the term for predominant nausea or recurrent vomiting**. Predominant early satiation/postprandial fullness with delayed emptying = **"postprandial distress syndrome (PDS) with delayed gastric emptying"** ([[rome-v-2026-gastroduodenal-disorders]]).
 
 - **US guidelines (ACG 2022, AGA 2025) govern:** delayed emptying + compatible symptoms = GP, so PDS symptoms with a delayed scan qualify
-- Rome V: predominant nausea/persistent vomiting + delayed emptying → GP, not chronic nausea vomiting syndrome; its PDS algorithm reaches second-line prokinetics ([[prucalopride]], erythromycin) only after diet, a first-line agent and a neuromodulator or brain–gut behavior therapy
+- Rome V: predominant nausea/persistent vomiting + delayed emptying → GP, not [[chronic-nausea-vomiting-syndrome|chronic nausea vomiting syndrome]]; its PDS algorithm reaches second-line prokinetics ([[prucalopride]], erythromycin) only after diet, a first-line agent and a neuromodulator or brain–gut behavior therapy
 
 **Exam — findings that name a mimic** ([[aga-2021-medically-refractory-gastroparesis|AGA 2022 refractory clinical practice update (CPU)]] best practice advice [BPA] 1):
 

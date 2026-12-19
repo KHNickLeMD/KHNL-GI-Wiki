@@ -3,7 +3,7 @@ title: "Confocal Laser Endomicroscopy"
 category: advanced-procedure
 tags: [confocal-laser-endomicroscopy, cle, pcle, ncle, optical-biopsy, biliary-stricture, barretts-esophagus, pancreatic-cysts]
 created: 2026-06-04
-updated: 2026-11-15
+updated: 2026-12-19
 sources: [acg-2023-biliary-strictures, asge-2023-indeterminate-biliary-strictures, acg-2015-psc, acg-2022-barretts, asge-2019-barretts-screening-surveillance, aga-2022-barretts-new-technology, aga-2016-low-grade-dysplasia-barretts, acg-2018-pancreatic-cysts, asge-2015-scenic-ibd-dysplasia, asge-2015-benign-pancreatic-disease, aga-2022-diet-ibs]
 quality_reviewed: 2026-11-15
 ---
@@ -22,10 +22,8 @@ quality_reviewed: 2026-11-15
 | Type | Delivery |
 |---|---|
 | **Probe-based CLE (pCLE)** | Thin confocal laser probe passed down the working channel; in the biliary tree it is introduced into the bile duct through the duodenoscope during [[ercp\|endoscopic retrograde cholangiopancreatography (ERCP)]] ([[acg-2023-biliary-strictures\|ACG 2023]], [[asge-2023-indeterminate-biliary-strictures\|American Society for Gastrointestinal Endoscopy (ASGE) 2023]]) |
-| **Endoscope-based CLE (eCLE)** | Confocal imaging built into the endoscope |
+| **Endoscope-based CLE (eCLE)** | Confocal imaging built into the endoscope — no longer commercially available; only the probe-based system still is ([[acg-2022-barretts\|ACG 2022]]) |
 | **Needle-based CLE (nCLE)** | Probe placed directly into a pancreatic cyst through a **19-gauge fine-needle aspiration (FNA) needle**; images the cyst epithelium in vivo ([[acg-2018-pancreatic-cysts\|ACG 2018]]) |
-
-- Of the two esophageal systems developed, **only the probe-based system is still commercially available** ([[acg-2022-barretts]]).
 
 ## Positions by Indication
 
@@ -61,7 +59,6 @@ quality_reviewed: 2026-11-15
 | Pancreatic cysts — nCLE, serous cystadenoma (SCA) vs other cyst types | Sensitivity / specificity | 59%–69% / 100% | [[acg-2018-pancreatic-cysts\|ACG 2018]] |
 | Pancreatic cysts — nCLE, intraductal papillary mucinous neoplasm (IPMN) / mucinous cystic neoplasm (MCN) vs other cyst types; prospective single center | Sensitivity | 80%, with excellent specificity | [[acg-2018-pancreatic-cysts\|ACG 2018]] |
 
-- Biliary: **specificity is the weak axis** — the high NPV means pCLE is better at ruling malignancy *out* than ruling it in ([[asge-2023-indeterminate-biliary-strictures]]).
 - BE: heterogeneity is high in the pooled estimates (I² 31.6% for sensitivity, 90.1% for specificity) ([[acg-2022-barretts]]).
 
 ## Interpretation — Miami and Paris Criteria (Biliary)
@@ -74,7 +71,6 @@ Read the two systems together: Miami names malignancy, Paris names the benign in
 | **Paris** (subsequent refinement) | **Benign inflammatory** stricture | **Vascular congestion**; **dark granular patterns with scales**; **increased interglandular space**; **thickened reticular structures** |
 
 - Miami's stated limitation is **low interobserver agreement** — Paris was developed to further define the benign inflammatory criteria.
-- No ingested source supplies example pCLE images of the Miami or Paris patterns.
 
 ## Limitations
 
