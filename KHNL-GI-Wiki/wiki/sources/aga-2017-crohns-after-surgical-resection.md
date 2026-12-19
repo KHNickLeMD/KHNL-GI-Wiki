@@ -3,9 +3,10 @@ title: "AGA Institute Guideline on the Management of Crohn's Disease After Surgi
 category: source
 tags: [crohns, ibd, postoperative, recurrence, surgery, prophylaxis, anti-tnf, thiopurines, rutgeerts, aga, guideline]
 created: 2026-09-25
-updated: 2026-09-25
+updated: 2026-12-19
 sources: []
 raw: "GI Guidelines/AGA/AGA 2017 Crohn's After Surgical Resection.pdf"
+verified: 2026-12-19
 ---
 
 ## Bibliographic Info
@@ -57,7 +58,7 @@ The panel found **no validated clinical score that predicts postoperative recurr
 - **Early prophylaxis vs endoscopy-guided treatment** — a single clinical trial of **63** postoperative patients using azathioprine failed to show a difference: clinical recurrence **relative risk (RR) 0.83 (95% confidence interval [CI] 0.46–1.50)**, endoscopic recurrence **RR 0.91 (95% CI 0.59–1.42)**. "Early" prophylaxis means **started within 8 weeks of surgery**; endoscopy-guided means starting therapy only if endoscopic recurrence is found on colonoscopy at **6 to 12 months**. Because of clinical equipoise, the panel says the choice must be individualized.
 - **Anti-TNF vs placebo:** relative reductions in clinical and endoscopic recurrence at 18 months of **49% and 76%**, respectively (moderate quality).
 - **Thiopurines:** relative decreases in clinical and endoscopic recurrence of **65% and 60%**, respectively.
-- **Antibiotics:** reduced the risk of endoscopic and clinical recurrence by **approximately 50%** (moderate quality) — but are "probably inferior to anti-TNF agents by a large extent" and "may be modestly inferior to thiopurines" (low quality).
+- **Antibiotics:** reduced the risk of endoscopic and clinical recurrence by **approximately 50%** (moderate quality) — but are "probably inferior to anti-TNF agents by a large extent" (moderate quality) and "may be modestly inferior to thiopurines" (low quality).
 - **Nitroimidazoles are the only antibiotic class adequately studied**, so if antibiotics are chosen postoperatively, a nitroimidazole (eg, metronidazole) should be used. **Duration is capped at 3 to 12 months** because cumulative dosing causes peripheral neuropathy — and **disease usually recurs within a couple of years after antibiotics are stopped**.
 - **5-Aminosalicylates (5-ASA):** low-quality evidence suggested reduced clinical recurrence (**RR 0.59; 95% CI 0.43–0.82**), but the evidence for preventing *endoscopic* recurrence was "even less compelling due to imprecision, inconsistency, and strongly suspected publication bias," and indirect evidence from luminal CD supports a lack of benefit for inducing or maintaining remission. Budesonide and probiotics carried very low quality evidence. The main risk of using these three is **disease recurrence by foregoing more effective therapies**.
 - **POCER trial** (De Cruz et al., *Lancet* 2015;385:1406) — endoscopic monitoring with algorithmic treatment step-up vs continuing the early postoperative strategy: clinical recurrence **RR 0.82 (95% CI 0.56–1.18)**, endoscopic recurrence **RR 0.73 (95% CI 0.56–0.95)**. 83% of subjects were categorized high risk and received azathioprine or adalimumab after surgery; **all** subjects received metronidazole for 3 months. The guideline notes this design means POCER likely **underestimates** the benefit of endoscopic monitoring in patients on no pharmacological therapy at all.

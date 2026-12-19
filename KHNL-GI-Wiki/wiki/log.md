@@ -6,6 +6,61 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-19] lint | Quality review sweep — manual run ($10 cap)
+
+**Scope:** Quality review step only. Queue rows citing NCCN were skipped (Nick's EULA decision is still pending).
+
+**Pages:**
+
+- [[chronic-pancreatitis]] — reviewed and verified. All 7 source pages were already verified. The reviewer re-read the ACG 2020, ASGE 2024 and AGA 2022 PDFs as rendered pages.
+  - **Fidelity fixes (review, 20 in total):**
+    - Pain:
+      - The unsourced numbered pain ladder (non-opioid analgesics → gabapentinoid/TCA → … → opiates; "Whipple" listed with the decompression surgeries) is replaced by an options table, with each row citing its Rec or Key Concept.
+      - Celiac plexus block candidacy now reads "unresponsive to medical therapy **or** no endoscopic/surgical option", per ASGE Table 1. It is no longer credited to ASGE Rec 2.
+    - Obstructive CP:
+      - "Endoscopic decompression first-line" is corrected to ASGE 2024 Rec 1 (surgical evaluation first unless surgery is contraindicated).
+      - The change since ACG 2020 is now stated on the page.
+    - Diabetes and screening:
+      - The unsourced type 3c DM management bullets are removed: insulin often required, metformin, hypoglycemia, glucagon deficiency, and annual HbA1c.
+      - "Screening possible in hereditary pancreatitis at expert centers" is reversed. ACG: no evidence of benefit even at high genetic risk.
+    - Recommendation force and wording:
+      - Nutrition follow-up is "periodically", not "annual".
+      - The claimed effect of alcohol cessation is scaled to what the source says.
+      - PERT is "suggested" (Rec 11), not "required".
+      - The SIBO "despite adequate PERT" trigger is removed.
+      - The genetic-testing population is now family history, disease persisting after therapy, or age <35.
+    - Attribution: the biliary-stricture row no longer credits 6–12 months to ASGE, and plastic stents for an indeterminate stricture "may be considered".
+    - The onset figures were garbled. They now read: ~60% of CP evolves from AP/RAP; ~10% of AP and ~30% of RAP progress.
+  - **Decision gaps closed:**
+    - ASGE Rec 3 duct-stone size criteria (>5 mm / <5 mm / radiolucent / fragments <2–3 mm / ESWL for >10 mm).
+    - ASGE Rec 4 stricture rules (largest single stent, upsizing at 3-monthly ERCPs, persistent/refractory definitions).
+    - ERCP-first vs surgery-first criteria.
+    - Full M-ANNHEIM point criteria (ACG Table 6).
+  - **Other changes:** abbreviations expanded on first use, and duplicate expansions removed. The ESGE paragraph is cut to one gap-filling line. The flowchart was already in role-class style; its labels are now expanded. Body is 3,181 tokens, about the same as before: the added criteria offset the cuts, and the bulk is source tables.
+  - **Gate:** fidelity-check gave ABSENT 1 and NOMATCH 1, both resolved.
+    - The ABSENT is the text layer printing `.12.0` for iCa >12.0 mg/dL.
+    - The NOMATCH is AGA BPA 8, confirmed in the PDF.
+  - **Verifier** (fresh agent, raw files only, rendered pages): about 150 claims, 1 minor, 0 management. ESGE's 8–10 mm FCSEMS diameter is a general benign-stricture figure, not part of the CP recommendation. Rescoped on the page.
+  - **Every copy:** no copies were found on other wiki pages. In the card file `chronic-pancreatitis` (`page_updated:` unbumped):
+    - Retired [c91009] (pain ladder), [c91013] (annual HbA1c / glucagon) and [c91014] (SIBO "despite adequate PERT").
+    - Rewrote [c91012]: "consider cautiously" replaces the unsourced "relative contraindication", and `{at:}` now points to lifestyle.
+    - Corrected the Back Extra of [c91010] (6–12 months is ESGE; plastic stents "may be considered").
+  - `quality_reviewed:` and `verified:` set.
+
+**Not reached (budget):** [[acute-cholecystitis]] (4,556 words) and [[crohns-disease]] (3,907 words) now have every source page verified. Each needs a full review plus a check, so each will take most of a $10 run. The verify-only rows are all still blocked by unverified Barrett's source pages.
+
+**Source pages verified** (each check was a fresh agent reading only the raw PDF, with rendered pages):
+
+- [[aga-2017-crohns-after-surgical-resection]] — about 45 claims checked, 1 minor finding, fixed. The antibiotic-vs-anti-TNF comparison now carries its own moderate-quality grade; before, one "low quality" tag covered both comparisons. All 6 recommendations are captured, with grades matching Table 3. `verified:` set. This was the last unverified source on [[crohns-disease]].
+- [[tg18-2018-cholecystitis-criteria]] — about 115 claims checked, 3 minor scope findings, all fixed. 0 management findings; all 8 clinical questions plus Tables 1 and 7 are captured.
+  - The 30-day mortality is no longer said to "track" grade, because Grade II (0.8%) is below Grade I (1.1%).
+  - The bile duct injury study is now credited with higher *complications* in higher grades.
+  - Ultrasound-first is no longer called "explicitly not on yield". The source recommends it despite a lower yield than HIDA.
+  - `verified:` set. This was the last unverified source on [[acute-cholecystitis]].
+- **Every copy:** the ultrasound-yield wording was also fixed on [[acute-cholecystitis]] (Diagnostics bullet; the page is unverified). The card grep found no copies.
+
+---
+
 ## [2026-12-19] lint | 06:00 lint pass ($10 cap)
 
 **Ingest:** nothing qualified. 0 source pages at `ingest: partial`; `git status` clean (no untracked `raw/` files from the inbox sync, nothing to commit). Raw audit against every source page's `raw:` field: the unmatched non-lecture files are the known set (7 co-published USMSTF/ASGE twins, NCCN ×3 — EULA skip, IANS 2024 — no text layer, 2 Aloysius DDW PNGs already on [[aloysius-2026-ercp-timing-septic-shock-cholangitis]]); lectures gated. Not in backlog mode.
