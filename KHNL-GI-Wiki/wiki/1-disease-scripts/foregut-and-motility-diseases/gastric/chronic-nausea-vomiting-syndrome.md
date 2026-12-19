@@ -5,6 +5,7 @@ tags: [chronic-nausea-vomiting-syndrome, cnvs, dgbi, nausea, vomiting, rome-v, f
 created: 2026-12-19
 updated: 2026-12-19
 verified: 2026-12-19
+quality_reviewed: 2026-12-19
 sources: [rome-v-2026-gastroduodenal-disorders, ueg-esnm-2025-chronic-nausea-vomiting]
 ---
 

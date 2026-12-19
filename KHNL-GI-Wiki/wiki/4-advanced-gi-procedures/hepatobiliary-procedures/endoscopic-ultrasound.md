@@ -247,7 +247,7 @@ Weighted consensus system (32 endosonographers, two-thirds agreement threshold) 
 *Lobularity itself = **well-circumscribed, ≥5 mm structures with an enhancing rim and relatively echo-poor centre**; **≥3 lobules in body or tail** are required before the feature is present at all.*
 
 > [!pitfall] Where you look decides whether the feature counts
-> **Only three features may be assessed anywhere in the gland** — hyperechoic foci with shadowing, cysts, and ductal calculi. **Everything else is scored in the body and tail only**, because the normal head is relatively hypoechoic and generates false features. Stranding in the **ventral pancreas alone** is not a nonspecific finding; stranding in **both** dorsal and ventral is. ([[catalano-2009-rosemont-classification]])
+> **Only three features may be assessed anywhere in the gland** — hyperechoic foci with shadowing, cysts, and ductal calculi. **Lobularity is scored in the body and tail only**, because the head is relatively hypoechoic; stranding is scored in the body, tail and ventral pancreas. Stranding in the **ventral pancreas alone** is not a nonspecific finding; stranding in **both** dorsal and ventral is. ([[catalano-2009-rosemont-classification]])
 
 **Diagnostic categories** ([[catalano-2009-rosemont-classification]], Table 4 — made **in the appropriate clinical setting**):
 
@@ -259,7 +259,7 @@ Weighted consensus system (32 endosonographers, two-thirds agreement threshold) 
 | **Normal** | **≤2 minor ‡, no major features** |
 
 - † **"Suggestive" and "indeterminate" are not diagnoses — both require confirmation** by another study ([[ercp|endoscopic retrograde cholangiopancreatography (ERCP)]], computed tomography [CT], magnetic resonance imaging [MRI], or pancreatic function testing).
-- ‡ ⚠ **The "normal" count excludes four minor features** — **cysts, dilated MPD, hyperechoic non-shadowing foci, and dilated side branches.** They do not count toward the ≤2, so a patient carrying three of them and nothing else still reads **normal**.
+- ‡ ⚠ **"Normal" excludes cysts, dilated MPD and side branches, hyperechoic non-shadowing foci, and major features** — any one of these and the exam is **not normal**, even with ≤2 minor features.
 - Only two Major A features exist and both require **acoustic shadowing** — the same foci without shadowing drop to minor. Lobularity is **never** Major A. (APA 2014's text calls lobularity Major A; that contradicts the rest of its own paragraph and the primary consensus — the table above is correct.)
 - **Expert opinion only** — never validated against histology, not shown superior to the conventional criteria, and derived on **radial** EUS ([[apa-2014-chronic-pancreatitis]], [[catalano-2009-rosemont-classification]]).
 - **Low specificity:** aging, anatomic variants and asymptomatic non-diagnostic fibrosis all produce features — such fibrosis is in up to **60% of alcoholics with no clinical CP**, against a **2%–5%** lifetime CP risk. Interobserver agreement is good only for duct dilatation (**κ 0.60**) and lobularity (**κ 0.51**); final diagnosis of CP **κ 0.45**. APA's posture: **err toward more stringent criteria**, accepting missed diagnoses, to avoid over-diagnosis and risky therapy.

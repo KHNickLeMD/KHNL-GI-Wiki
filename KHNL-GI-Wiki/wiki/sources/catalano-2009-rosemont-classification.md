@@ -3,7 +3,8 @@ title: "EUS-Based Criteria for the Diagnosis of Chronic Pancreatitis: The Rosemo
 category: source
 tags: [chronic-pancreatitis, eus, rosemont, classification, pancreaticobiliary]
 created: 2026-10-28
-updated: 2026-10-28
+updated: 2026-12-19
+verified: 2026-12-19
 sources: []
 raw: "GI Other Studies/Catalano 2009 Rosemont Classification EUS Chronic Pancreatitis.pdf"
 ---
@@ -65,7 +66,7 @@ The paper is candid about what it is not. There is **no broadly accepted referen
 - **Hyperechoic foci without shadowing: at least 3** are needed.
 - **Stranding: at least 3 strands** are needed. Nonspecific if present in **both** dorsal and ventral pancreas, **but not** if found in the ventral pancreas alone.
 - **Cysts: ≥2 mm in short axis**, and **all cysts count regardless of location** in the pancreas.
-- **Only 3 features may be assessed anywhere in the gland** — **hyperechoic foci with shadowing, cysts, and ductal calculi**. **Everything else is evaluated only in the body and tail**, because the pancreatic head is relatively hypoechoic.
+- **Only 3 features may be assessed anywhere in the gland** — **hyperechoic foci with shadowing, cysts, and ductal calculi**. **Everything else is evaluated in the body and tail** — lobularity only there because the pancreatic head is relatively hypoechoic; stranding in the body and tail **and the ventral pancreas**.
 - **Hyperechoic MPD margin:** when imaged in a parallel or perpendicular orientation, **both proximal and distal MPD borders must be hyperechoic** to distinguish the finding from specular-reflector artifact.
 - **MPD dilation** — the paper notes that normally there is a **gradual decrease in MPD diameter from head to tail**, so **lack of tapering increases the likelihood of an abnormal MPD when the diameter is borderline**.
 - **Criteria were built on radial EUS.** The panel notes many centres now image the pancreas solely with a linear instrument and that correlating these endpoints with linear images remains to be done.
@@ -80,8 +81,8 @@ The paper is candid about what it is not. There is **no broadly accepted referen
 | **IV. Normal** | **≤2 minor ‡ features, no major features** |
 
 - \* "EUS diagnosis of CP should be made in the **appropriate clinical setting**."
-- † **"Suggestive" and "indeterminate" require confirmation by an additional study** — the footnote lists **ERCP, CT, MRI, or PFT**. ⚠ The paper's own abbreviation list expands PFT as *"pulmonary function test"*, which is evidently an error in a pancreatic document; the expansion is not restated anywhere else in the paper.
-- ‡ **The "normal" count excludes four features** — **cysts, dilated MPD, hyperechoic nonshadowing foci, and dilated side branches.** A patient with three of those and nothing else is still "normal" by Table 4; the exclusion is easy to miss and changes the category.
+- † **"Suggestive" and "indeterminate" require confirmation by an additional study** — the footnote lists **ERCP, CT, MRI, or PFT**. PFT = pancreatic function test, as the body text expands it (the abbreviation list misprints it as "pulmonary function test").
+- ‡ **"Normal" (≤2 minor features) excludes cysts, dilated MPD and side branches, hyperechoic nonshadowing foci, and major features** — any of these and the exam is not normal. The text states this; the Table 4 footnote lists only the four minor features.
 
 ### What the panel says about reliability
 
@@ -115,7 +116,8 @@ The paper is candid about what it is not. There is **no broadly accepted referen
 ## Contradictions / Open Questions
 
 - **⚠ The lobularity discrepancy is resolved in this paper's favour.** [[apa-2014-chronic-pancreatitis]] states the parenchymal Major A criteria were "(1) hyperechoic foci with shadowing and (2) well-circumscribed lobularity" — then assigns honeycombing lobularity to Major B and noncontiguous lobularity to minor in the same paragraph, leaving no lobularity variant for Major A. **This paper's Table 2 and its own abstract are unambiguous: the only Major A features are hyperechoic foci with shadowing and MPD calculi; lobularity with honeycombing is Major B.** APA 2014's sentence is an error, and [[chronic-pancreatitis]] already omitted lobularity from Major A pending this confirmation.
-- **The reliability claim cuts against the reliability data, within this same paper.** The panel reports **κ >0.7 for each feature** after deliberation, while the literature it reviews reports **κ <0.4 for 7 of 9 conventional criteria** and only moderate agreement (**κ 0.45**) on the final diagnosis. These measure different things — agreement on a definition versus agreement on an image — and the page states the measured figures, not the consensus figure.
+- **The reliability claim cuts against the reliability data, within this same paper.** The panel reports **κ >0.7 for each feature** after deliberation, while the prior literature it reviews reports poor measured agreement (side branches **κ = 0.18**; best criterion, MPD dilation, **κ = 0.61**). These measure different things — agreement on a definition versus agreement on an image.
 - **No validation, by the authors' own statement.** "The results of our deliberations do not provide validation of our recommendations." [[apa-2014-chronic-pancreatitis]] independently notes Rosemont has never been validated against a histologic gold standard, nor shown superior to conventional criteria for clinical outcomes. **No contradiction — the two agree the system is unvalidated expert opinion.**
 - **Built on radial EUS, used on linear.** The criteria were derived from radial imaging and the panel flags that correlating them to linear EUS — now the dominant instrument in many centres — is unfinished. No ingested source closes this.
-- **The figures were not captured.** Figures 2–11 are the EUS example images of each feature (normal parenchyma, shadowing and nonshadowing foci, honeycombing lobularity, cyst, stranding, MPD calculi, contour irregularity, side-branch ectasia, hyperechoic margins). Rosemont is a classification made by looking, so these belong on [[chronic-pancreatitis]]; the extraction tooling was unavailable this pass (see the log entry).
+- **Figures 2–11** are the EUS example images of each feature (normal parenchyma, shadowing and nonshadowing foci, honeycombing lobularity, cyst, stranding, MPD calculi, contour irregularity, side-branch ectasia, hyperechoic margins). The article states no Creative Commons licence (© 2009 American Society for Gastrointestinal Endoscopy), so they are not embeddable.
+- **Hyperechoic nonshadowing foci size:** Table 2 gives ≥2 mm; the body text says ≥3 mm in length and width. The page follows Table 2.

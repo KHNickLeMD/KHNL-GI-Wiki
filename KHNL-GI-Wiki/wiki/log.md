@@ -6,6 +6,53 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-19] lint | Quality review sweep ($10 cap, manual)
+
+**Scope:** Quality review (release sweep) only. Queue rows citing NCCN skipped (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, gastric-adenocarcinoma): EULA bars LLM use, awaiting Nick's decision.
+
+**Pages:**
+
+- [[chronic-nausea-vomiting-syndrome]] — reviewed against both guides. Both source pages already verified, and the page was verified earlier today (0 findings). No change needed; `quality_reviewed:` set.
+
+**Source pages verified** (a fresh subagent per page, raw file only; findings confirmed and applied; `verified:` set):
+
+- [[surjanhata-2025-constipation-gastroparesis]] (unlocks [[gastroparesis]]) — about 40 claims, 3 minor fixes:
+  - The core message now says that slow colonic transit without delayed emptying had no GCSI change, but its constipation scores did improve (−1.1, P = 0.008).
+  - The normal-transit line now gives the actual P values and the early-satiety exception (P = 0.02) instead of "all P > 0.05".
+  - Bloating was restored to the entry symptom list.
+- [[sages-2026-walled-off-pancreatic-necrosis]] (unlocks [[pancreatic-fluid-collection-drainage]]; [[acute-pancreatitis]] still has 4 other unverified sources) — about 95 claims; all 7 recommendations are present, with strength and certainty correct. 3 minor fixes:
+  - Length of stay was wrongly called the only low-certainty outcome; KQ4 long-term QoL is also low.
+  - KQ1 evidence was relabelled "non-randomized", as the source words it, not "retrospective".
+  - The KQ3 QoL benefit is now credited to one observational study, not to the RCTs.
+- No copies of these wordings elsewhere in `wiki/`, and none on cards: the Surjanhata paper is an RCT, so it is not cardable.
+- [[catalano-2009-rosemont-classification]] (one of two unverified sources on [[chronic-pancreatitis]] / [[endoscopic-ultrasound]]) — about 75 claims. **1 management fix:**
+  - The page said the "normal" count leaves out cysts, dilated MPD/side branches and nonshadowing foci, so 3 such features would still read normal. The text on PDF p. 1259 says the opposite: normal = ≤2 minor features, and the category *excludes* those features and any major feature. **Fixed every copy:** the source page, [[chronic-pancreatitis]] (Rosemont ‡ note) and [[endoscopic-ultrasound]] (‡ note). The card `chronic-pancreatitis` [c91002] Back Extra table was already correct.
+  - Minor fixes:
+    - κ <0.4 for 7 of 9 criteria and κ 0.45 are not in this paper. They were replaced with its own κ 0.18 and 0.61.
+    - PFT = pancreatic function test (the abbreviation list misprints it as "pulmonary").
+    - The body-and-tail rule: the "hypoechoic head" reason applies to lobularity only, and stranding is also read in the ventral pancreas. This was fixed on the source page, the [[endoscopic-ultrasound]] pitfall callout, and card `endoscopic-ultrasound` [e5001a] Back Extra (`page_updated:` unbumped).
+    - The Table 2 vs text 2 mm / 3 mm nonshadowing-foci discrepancy is now noted.
+    - A maintainer note about the figure tooling was replaced with the licence fact (no CC licence → not embeddable).
+  - Topic pages are unverified, so no stamp is affected.
+
+**Page reviewed and verified:**
+
+- [[gastroparesis]] — review subagent, then fidelity-check (0 ABSENT/OTHER/NOMATCH, 4 FAR, 23 SIGN), then a fresh verifier: about 165 claims against all 5 raw files, signs and table cells read off rendered pages, **0 findings**. The one borderline attribution was fixed (GCSI subscale names → ACG). `quality_reviewed:` and `verified:` set.
+  - **Visual added:** a table of refractory gastroparesis management by predominant symptom (nausea/vomiting vs pain) × severity, redrawn from AGA 2021 CPU Figure 2 with the 4-line caption. The verifier checked all 9 cells.
+  - **Attribution fixes:**
+    - Tradipitant twice daily → ACG.
+    - Domperidone monitoring wording → AGA 2025.
+    - Nortriptyline "not effective in idiopathic GP" → ACG/CPU; the trial name is gone.
+    - GES now also cites ACG Rec 15.
+    - The FD-reclassification figure now cites the CPU too and is stated once.
+    - Severity is set by "symptoms and/or scan", per the Figure 2 legend.
+  - **Organization:** Therapeutics headings are now unnumbered parallel `###` siblings (diet/glycemic control/nutrition merged; "Abdominal Pain and Neuromodulators"; "Refractory Gastroparesis"), and Contents was updated. Study-narrative numbers (MIDs, trial sizes, the IVIG responder count, pyloroplasty series, the 15-y PN survival) and 3 duplicates were cut. **Still 3,245 body words**: the rest is dose and criteria tables. Slim candidate.
+  - **Card copies:** `gastroparesis` Back Extra on [9a0008] (intranasal metoclopramide sex difference) and the nutrition note (68% 15-y PN survival) was trimmed to what the page states (`page_updated:` unbumped). The renamed headings will break some `{at:}` anchors (e.g. `4-prokinetic-agents`); the card pass re-picks them from the build's `at:… is not a heading` report.
+
+**Not reached (budget):** [[pancreatic-fluid-collection-drainage]] (now unblocked: all sources verified, 4,224 words); [[chronic-pancreatitis]] (still needs [[apa-2014-chronic-pancreatitis]], a 707-word source page and possible skeleton).
+
+---
+
 ## [2026-12-19] lint | Lint pass ($10 cap, manual)
 
 **Ingest:** nothing qualified. 0 source pages at `ingest: partial`; `git status` clean (no untracked `raw/` files from the inbox sync, nothing to commit). Raw audit: 11 non-lecture `raw/` files named in no `raw:` line = the known set (USMSTF/AGA–ASGE twins ×7, NCCN ×3 — EULA skip, IANS 2024 — no text layer); lectures gated. Not in backlog mode. Daily fetch: not this pass (manual run).

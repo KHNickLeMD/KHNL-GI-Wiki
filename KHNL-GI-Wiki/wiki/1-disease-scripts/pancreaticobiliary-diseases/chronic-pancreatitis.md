@@ -179,7 +179,7 @@ Features scored **Major A**, **Major B** or **minor**; combinations give four ca
 | **Normal** | **≤2 minor ‡, no major features** |
 
 - † **Not diagnoses — both need confirmation** by another study (ERCP, CT, MRI, pancreatic function testing); pair with fecal elastase or sMRCP. "Consistent with CP" counts only in a compatible clinical picture.
-- ‡ ⚠ **The "normal" count excludes four minor features** — **cysts, dilated main pancreatic duct (MPD), hyperechoic non-shadowing foci, dilated side branches.** They do not count toward the ≤2, so a patient with three of them and nothing else still reads **normal**.
+- ‡ ⚠ **"Normal" excludes cysts, dilated main pancreatic duct (MPD) and side branches, hyperechoic non-shadowing foci, and major features** — any one of these and the exam is **not normal**, even with ≤2 minor features.
 - Unvalidated expert opinion, low specificity (aging, anatomic variants, asymptomatic fibrosis all generate features). APA posture: **err toward stricter criteria**, accepting missed dx, to avoid over-diagnosis and risky therapy ([[apa-2014-chronic-pancreatitis]], [[catalano-2009-rosemont-classification]]).
 
 ### Pancreatic function tests
