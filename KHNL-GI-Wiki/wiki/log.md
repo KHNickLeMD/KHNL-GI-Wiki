@@ -6,6 +6,26 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-19] update | Card pass — dedup, 2 stale pages carded, card quality review ($6 cap)
+
+**Dedup:** 3 candidate pairs, all distinct (CNVS vs gastroparesis gastric electrical stimulation; CNVS exclusions vs Rome V PDS-with-delayed-emptying label; CNVS exclusions vs next test). Ledger marked.
+
+**Cards written (verified, stale pages):**
+- `pancreatic-fluid-collection-drainage` — 17 → 18 notes: +da4013 (antithrombotics other than aspirin stopped, CO2 insufflation); Back Extras cut of facts slimmed off the page (FNA >90%, SAGES odds ratios, metal-stent delayed bleeding); da4007 front fixed (the <2-week rule is pancreatic necrosis, not WON); da4008 recut to the page's WON stent options + stent table; anchors fixed (da4005 → eus-guidance, SAGES notes → endoscopy-image-guided-or-surgery). page_updated 2026-12-19.
+- `chronic-pancreatitis` — 9 → 13 active notes: +c91018 (APA definitive criteria), +c91019 (pancreatic-protocol imaging to exclude carcinoma), +c9101a (ERCP vs surgery-first features, ASGE 2024), +c9101b (opiates last, TPIAT), +c9101c (no cancer screening; vitamins/bone density); c9100a retired (one trial's antioxidant regimen; page says optimal dose unclear); Back Extras with off-page claims fixed (c91002, c9100c, c91010, c91017). MPD stones/stricture, genetics, celiac block already owned by ercp / hereditary-pancreatitis / celiac-plexus-block. page_updated 2026-12-19.
+- Nothing else eligible: peginterferon, li-rads-treatment-response, telemedicine, bristol stool scale are the standing non-cardable skips.
+
+**Card quality review** (GEP-NET skipped, NCCN-sourced):
+- `inflammatory-bowel-disease` — 20 → 20; COVID drug-class table added to a31d14; VTE risk detail on a31d08.
+- `budd-chiari-syndrome` — 19 → 19; b30014 rewritten to the governing AASLD (US every 6 mo, AFP optional), not ACG's US + AFP; thrombophilia test table added to b30004.
+- `lactulose` — 19 → 19; ac7d18 recut to ACG 2023 ALF (grade 3–4 → intubate, stop lactulose); ac7d16 post-TIPS line made explicit.
+- `anticoagulation-gi-bleeding` — 18 → 17; ac2002 (vitamin K) merged into ac2001; VTE/stroke row added to ac2006 table; ac2003/ac2010 paraphrases corrected.
+- `nonampullary-duodenal-adenoma` — 17 → 18; da3012 restored (>33% circumference → surgery is now on the page); da300e anchor; da3004/da3013 wording.
+- `colorectal-esd` — 17 → 17; ce2004 Back Extra misstated the post-ESD schedule (fixed).
+- `achalasia`, `esophageal-stricture`, `hepatitis-a` — no change needed.
+
+---
+
 ## [2026-12-19] lint | Quality review sweep — manual run ($10 cap)
 
 **Scope:** Quality review step only. Queue rows citing NCCN were skipped (Nick's EULA decision is still pending).
