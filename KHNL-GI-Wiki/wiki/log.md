@@ -6,6 +6,47 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-20] lint | Lint pass — no ingest qualified; Barrett's source-page verification ($10 cap)
+
+**Ingest:** nothing qualified. Inbox sync brought no untracked `raw/` files; no source page carries `ingest: partial`. Audit of all 589 `raw/` files against every source page's `raw:` list: the only files not on a source page are the known blocked ones. These are 8 USMSTF twins (AGA/ASGE copies of documents ingested from their ACG copies), NCCN ×3 (EULA bars LLM use), IANS 2024 (no text layer), and the gated lectures (not auto-ingested; awaiting Nick's pick by name).
+
+**Hygiene fixes:**
+- [[cannabinoid-hyperemesis-syndrome]] — unescaped alias pipe in the Rome V table row escaped.
+
+**Source pages verified** (fresh agent, raw PDF only, all 29 pages read as rendered images):
+- [[acg-2022-barretts]] — about 70 claims checked: 1 management finding, 6 minor, plus gaps in recommendation capture. All were confirmed against Table 2, Table 3 and the in-text rec boxes, then fixed. `verified:` set.
+  - Management: cryotherapy is limited to patients unresponsive to RFA (Key Concept 3). The page had made it a general "acceptable alternative".
+  - Minor:
+    - Rec 3 is Conditional, not Strong.
+    - "Cease surveillance" is ungraded Key Concept 1, not a Strong/Low recommendation.
+    - Rec 6 now carries its population (chronic reflux symptoms plus other risk factors).
+    - 60% (not 80%) of GEJ recurrences are not visible.
+    - TissueCypher uses 15 image features from 9 protein biomarkers.
+    - The Prague "≥1 cm" qualifier, which is not in the source, is removed.
+  - Recommendation capture: the table is rebuilt with all 21 numbered recommendations and Key Concepts 1–5. Rec 10 and KC 2/4/5 had been missing; the "could not recommend" Recs 12, 13 and 15 are now numbered; and Rec 18's surveillance alternative is restored. The Table 8 EET quality indicators are added.
+  - Every copy: the cryotherapy wording is fixed on [[endoscopic-eradication-therapy]] (page not verified). No other wiki or card copies were found; the existing card (cryotherapy for refractory cases) already matches KC 3.
+
+**Source page re-extracted (Verified ingest, steps 1–6):**
+- [[aga-2024-barretts-eet]] — The old page (330 words) looked written from memory. It merged Rec 4 and Rec 5 into one vague line, and its surveillance intervals had no locator.
+  - **Extract:** a fresh agent rebuilt the page from the PDF, read as rendered pages. All 5 recommendations are captured with strength/certainty and page:
+    - Rec 1: HGD → EET (strong/moderate).
+    - Rec 2: LGD → EET (conditional/low).
+    - Rec 3: NDBE → against routine EET (conditional/very low).
+    - Rec 4: resect visible lesions then ablate, over resecting the whole segment.
+    - Rec 5: EMR or ESD by lesion characteristics.
+    - Also captured: the implementation considerations, reflux management, quality metrics (CEIM 70% / CEN 80% at 18 mo), post-EET surveillance (HGD/T1a: 3, 6, 12 mo then annually; LGD: years 1 and 3 after CEIM, then NDBE intervals), T1 prognostic factors, evidence numbers, and the document's own text-vs-table inconsistencies.
+  - **Gate:** ABSENT 0, OTHER 0. The 2 NOMATCH lines are locator/meta sentences. The 1 SIGN line was checked on the rendered page; the source prints no ≥, and the page uses none.
+  - **Verify:** a fresh agent checked about 150 claims against the raw PDF: 0 management findings, 3 minor, all confirmed and fixed. The Rec 4 PICO roles are now stated correctly. The crude-proportion footnote is scoped to Tables 5, 6 and 9. The R0 confidence-interval discrepancy between text and table is added to the inconsistencies list. A duplicate size-threshold line is removed. `verified:` set.
+  - **Propagate:** the existing AGA 2024 lines on [[endoscopic-eradication-therapy]], [[radiofrequency-ablation]], [[argon-plasma-coagulation]], [[barretts-esophagus]] and [[esophageal-adenocarcinoma]] were checked against the verified page and all match. The intervals "1 and 3 years, then NDBE" cited on [[aga-2016-low-grade-dysplasia-barretts]], [[aga-2020-endoscopic-treatment-barretts-dysplasia]] and [[aga-2025-barretts-surveillance]] also match.
+  - New on [[endoscopic-eradication-therapy]] → Outcomes and Goals:
+    - CE-IM not achieved → optimize reflux control before further EET (PPI, fundoplication, reflux monitoring). Ulceration → delay the session.
+    - Nondysplastic IM confined to the cardia → no further EET.
+  - The index description is corrected; it had credited AGA 2024 with an IMC recommendation, but Rec 1 is HGD only.
+  - **Gate + verify (topic page):** fidelity-check on [[endoscopic-eradication-therapy]] is clean for the new lines; a fresh agent found all changed lines supported (p. 1027).
+  - **Cards:** none. [[endoscopic-eradication-therapy]] has no `verified:` stamp, so it is not eligible for new cards. `ingest: partial` removed.
+
+---
+
 ## [2026-12-19] update | Card pass — dedup, 2 stale pages carded, card quality review ($6 cap)
 
 **Dedup:** 3 candidate pairs, all distinct (CNVS vs gastroparesis gastric electrical stimulation; CNVS exclusions vs Rome V PDS-with-delayed-emptying label; CNVS exclusions vs next test). Ledger marked.

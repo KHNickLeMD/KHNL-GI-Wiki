@@ -3,7 +3,7 @@ title: "Endoscopic Eradication Therapy (EET)"
 category: concept
 tags: [barretts-esophagus, eet, rfa, emr, esd, cryotherapy, dysplasia, esophageal-adenocarcinoma, foregut]
 created: 2026-06-04
-updated: 2026-11-16
+updated: 2026-12-20
 quality_reviewed: 2026-11-16
 sources: [asge-2018-barretts-eet, aga-2024-barretts-eet, acg-2022-barretts, asge-2019-barretts-screening-surveillance, aga-2025-barretts-surveillance, aga-2020-endoscopic-treatment-barretts-dysplasia, aga-2020-post-endoscopy-esophageal-adenocarcinoma, aga-2016-low-grade-dysplasia-barretts, asge-2023-esd]
 ---
@@ -68,7 +68,7 @@ EET is sequential: **resect, then ablate.** Routine complete endoscopic mucosal 
 After EMR of all visible lesions, **ablate the remaining flat Barrett's segment** (ASGE 2018 Rec 5, conditional). Lack of ablation predicts recurrence (relative risk [RR] 2.5); metachronous neoplasia 16.5% (EMR + ablation) vs 29.9% (EMR alone).
 
 - **[[radiofrequency-ablation|RFA]]** — preferred primary ablative modality (widest randomized controlled trial (RCT)/safety evidence).
-- **Cryotherapy** (spray liquid nitrogen or cryoballoon) — acceptable alternative, especially for RFA-refractory cases; no RCT vs RFA.
+- **Cryotherapy** (spray liquid nitrogen or cryoballoon) — may be considered as an alternative in patients unresponsive to RFA ([[acg-2022-barretts|ACG 2022]] Key Concept 3); no RCT vs RFA.
 - **Hybrid [[argon-plasma-coagulation|argon plasma coagulation (APC)]]** — one of several ablation options, but **RFA carries the highest-quality and most extensive RCT evidence** ([[aga-2024-barretts-eet]]); [[asge-2018-barretts-eet|ASGE 2018]] notes APC is **not** the current standard even though photodynamic therapy (PDT)/APC were the modalities in the trial underpinning the "ablate the residual segment" recommendation. Settings, technique, and adverse events on [[argon-plasma-coagulation]].
 - **Exception** ([[aga-2024-barretts-eet|AGA 2024]]): if only a small area of BE remains beyond the visible lesion, completion resection in the same session is acceptable and may be preferred over a second ablation procedure.
 
@@ -92,6 +92,9 @@ After EMR of all visible lesions, **ablate the remaining flat Barrett's segment*
 - **EET vs esophagectomy (HGD/IMC):** equivalent complete eradication (RR .96) and 1-, 3-, 5-year survival (5-yr RR .88) and EAC-related mortality; fewer major adverse events (RR .38; 16 fewer/100). Neoplasia recurrence higher with EET (RR 9.5; ~2 more/100), but >95% of recurrences are re-treated endoscopically.
 - **EET vs surveillance (LGD):** progression RR ~.14-.16; cumulative progression 12.6% (surveillance) vs 1.7% (RFA).
 - **EET vs surveillance (HGD):** progression RR .22-.42.
+- **CE-IM not achieved → reassess and optimize reflux control** before further EET: re-education, a more potent PPI, or fundoplication; ambulatory reflux monitoring can guide the decision ([[aga-2024-barretts-eet|AGA 2024]], p. 1027).
+  - Ulceration at a planned repeat session → delay EET until reflux control is optimized.
+- **Nondysplastic IM limited to the gastric cardia** after CE-IM of the tubular esophagus → does **not** warrant continued EET; persistent/recurrent nondysplastic IM in the tubular esophagus may warrant repeat EET, depending on age, comorbidities, baseline histology and prior course ([[aga-2024-barretts-eet|AGA 2024]], p. 1027).
 
 ---
 
