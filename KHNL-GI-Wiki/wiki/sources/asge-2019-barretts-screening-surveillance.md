@@ -3,7 +3,8 @@ title: "ASGE Guideline on Screening and Surveillance of Barrett's Esophagus (201
 category: source
 tags: [barretts-esophagus, screening, surveillance, chromoendoscopy, wats, eus, dysplasia, esophageal-adenocarcinoma, guideline, asge, grade]
 created: 2026-06-04
-updated: 2026-10-05
+updated: 2026-12-20
+verified: 2026-12-20
 sources: []
 raw: "GI Guidelines/ASGE/ASGE 2019 Barrett's Screening & Surveillance.pdf"
 ---
@@ -106,8 +107,9 @@ Points where the in-text recommendation box differs from Table 4 — both wordin
 
 ## Contradictions / Open Questions
 
-- Concordant with [[acg-2022-barretts]] and [[aga-2025-barretts-surveillance]] on the Seattle protocol, chromoendoscopy, and risk-factor-based screening.
-- **Non-endoscopic screening devices:** ASGE 2019 took no position of its own — it did not review these modalities (out of scope) and cites the AGA Clinical Practice Update's recommendation against them at the time. American College of Gastroenterology (ACG) 2022 subsequently endorses swallowable cell-collection devices as an acceptable alternative. Not a true contradiction: one society declined to review the question, the other answered it.
+- **Screening population differs from American College of Gastroenterology (ACG) 2022.** ASGE 2019 Statement 2: family history of EAC/BE, or GERD **plus ≥1** other risk factor. [[acg-2022-barretts]] Rec 5 (conditional, very low): single screening endoscopy in chronic GERD symptoms **plus ≥3** additional risk factors. ACG 2022 is newer and wins the page. [[aga-2025-barretts-surveillance]] does not address screening (deferred to a future guideline).
+- **WATS-3D — newer US guidelines decline to recommend it.** ASGE 2019 Statement 6a suggests WATS-3D as an adjunct to Seattle-protocol biopsies (conditional, low). [[acg-2022-barretts]] Rec 12 could not make a recommendation on WATS-3D, and [[aga-2025-barretts-surveillance]] made no recommendation on enhanced sampling techniques such as wide-area transepithelial sampling. The newer guidelines win the page.
+- **Non-endoscopic screening devices:** ASGE 2019 took no position of its own — it did not review these modalities (out of scope) and cites the AGA Clinical Practice Update's recommendation against them at the time. ACG 2022 Rec 6 later *suggests* (conditional, very low) that a swallowable nonendoscopic capsule device **combined with a biomarker** is an acceptable alternative to endoscopy for screening. Not a true contradiction: one society declined to review the question, the other answered it.
 - **Internal discrepancy in the document:** the lead-time–adjusted EAC-mortality HR from El-Serag is reported as 1.72 (.78-2.07) in the text and 1.27 (.78-2.07) in the evidence profile.
 - **Internal discrepancy in the document:** the Statement 5 population is "high-grade dysplasia/IMC or nodules" in Table 4 and "dysplasia or early EAC" in the in-text recommendation.
 - Surveillance mortality benefit is **attenuated, not abolished**, after lead-time adjustment (pooled all-cause HR .85, .75-.95); single-study lead-time–adjusted EAC-mortality estimates lost significance. No RCT exists; the BOSS result was awaited at publication.

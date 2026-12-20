@@ -3,7 +3,7 @@ title: "Barrett's Esophagus"
 category: disease-script
 tags: [barretts-esophagus, esophageal, dysplasia, eet, rfa, surveillance, foregut]
 created: 2026-05-15
-updated: 2026-12-12
+updated: 2026-12-20
 sources: [aga-2026-surveillance-older-adults, acg-2022-barretts, aga-2018-barretts-screening-techniques, aga-2025-barretts-surveillance, aga-2024-barretts-eet, asge-2018-barretts-eet, asge-2019-barretts-screening-surveillance, aga-2020-endoscopic-treatment-barretts-dysplasia, aga-2020-post-endoscopy-esophageal-adenocarcinoma, aga-2016-low-grade-dysplasia-barretts, aga-2022-barretts-new-technology]
 ---
 
@@ -330,7 +330,7 @@ flowchart TD
 
 Early post-endoscopy neoplasia is mostly **missed prevalent disease** ([[aga-2020-post-endoscopy-esophageal-adenocarcinoma|AGA 2020]]).
 
-- **Post-endoscopy esophageal adenocarcinoma (PEEC)** (proposed definition): EAC and/or BE-related HGD within ~**1 year** of an index endoscopy. **Interval EAC:** after a negative exam, before the next scheduled one
+- **Post-endoscopy esophageal adenocarcinoma (PEEC)** (proposed definition): EAC and/or BE-related HGD within ~**1 year** after a nondiagnostic endoscopy. **Interval EAC:** after a negative exam, before the next scheduled one
 - Scale: PEEC 3–25% across studies; **25.3%** of HGD/EAC in surveillance deemed missed. Failure to reach CEIM → recurrent HGD/EAC relative risk 2.2 — residual IM marks prevalent dysplasia
 - Seattle sampling, even done well, covers **<5%** of the segment
 

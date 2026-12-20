@@ -3,7 +3,8 @@ title: "AGA Clinical Practice Update on Reducing Rates of Post-Endoscopy Esophag
 category: source
 tags: [barretts-esophagus, esophageal-adenocarcinoma, peec, quality-indicators, surveillance, screening, upper-endoscopy, dysplasia, foregut]
 created: 2026-09-20
-updated: 2026-09-20
+updated: 2026-12-20
+verified: 2026-12-20
 sources: []
 raw: "GI Guidelines/AGA/AGA 2020 CPU Post-Endoscopy Esophageal Adenocarcinoma.pdf"
 ---
@@ -19,7 +20,7 @@ raw: "GI Guidelines/AGA/AGA 2020 CPU Post-Endoscopy Esophageal Adenocarcinoma.pd
 - **DOI:** [10.1053/j.gastro.2020.06.089](https://doi.org/10.1053/j.gastro.2020.06.089)
 - **Type:** Guideline — American Gastroenterological Association (AGA) Institute **Clinical Practice Update (Commentary)**. **Tier 1.**
 
-> **No numbered recommendations and no grading.** Unlike an AGA Expert Review, this **Commentary carries no Best Practice Advice statements, no numbered recommendations, and no Grading of Recommendations Assessment, Development and Evaluation (GRADE) or evidence-quality ratings.** Its guidance is delivered as narrative prose — four named solutions and a set of proposed quality indicators — reproduced below in the source's own words. Nothing here should be cited as a numbered or graded AGA recommendation, because the document creates none.
+> **No numbered recommendations and no grading.** The document calls itself an expert review, but it **carries no Best Practice Advice statements, no numbered recommendations, and no Grading of Recommendations Assessment, Development and Evaluation (GRADE) or evidence-quality ratings.** Its guidance is delivered as narrative prose — four named solutions and a set of proposed quality indicators — reproduced below in the source's own words. Nothing here should be cited as a numbered or graded AGA recommendation, because the document creates none.
 
 **Stated aims, verbatim:** "to lay the groundwork for standardizing terminology and definitions for PEEC [post-endoscopy esophageal adenocarcinoma], to describe the scope of PEEC and contributing factors, and to provide best practice advice to improve dysplasia and neoplasia detection in patients undergoing BE [Barrett's esophagus] screening and surveillance, thereby reducing rates of PEEC." Commissioned and approved by the AGA Institute Clinical Practice Updates Committee (CPUC) and the AGA Governing Board; internal peer review by the CPUC and external peer review through the standard procedures of *Gastroenterology*.
 
@@ -45,7 +46,7 @@ The update's central deliverable. It is explicit that these are proposals for cu
 
 | Term | Proposed definition (verbatim) |
 |---|---|
-| **PEEC** | "EAC and/or BE-related high-grade dysplasia (HGD) identified within a finite time period (typically 1 year) after an index endoscopy" |
+| **PEEC** | "EAC and/or BE-related high-grade dysplasia (HGD) identified within a finite time period (typically 1 year) after a nondiagnostic endoscopy" |
 | **Interval EAC** | "EAC or BE-related HGD diagnosed after a negative screening or surveillance endoscopy before the date of the next recommended test" |
 
 **Why interval EAC is defined separately, verbatim:** "Defining interval EAC, primarily a measure of screening, is important, given the robust development of noninvasive, nonendoscopic screening tools under investigation."
@@ -84,15 +85,15 @@ The source gives its Figure 1 ("Potential explanations for post-endoscopy esopha
 | Mechanism | What it is | Weight given by the source |
 |---|---|---|
 | **Missed dysplasia or EAC** | Neoplasia present at index endoscopy but not detected | "Missed lesions are likely the most important PEEC mechanism" |
-| **Incompletely resected or ablated lesions** | Neoplasia detected but not completely removed or eradicated | Second contributor |
-| **Rapidly progressive cancer** | True incident disease developing between examinations | "a smaller contributor" |
+| **Incompletely resected or ablated lesions** | Neoplasia detected but not completely removed or eradicated | Not ranked |
+| **Rapidly progressive cancer** | Cancer that progresses rapidly between examinations | "a smaller contributor" |
 
-**Why lesions are missed — the source's four reasons:**
+**Why lesions are missed — the source's three reasons, plus a caveat on histology:**
 
 1. **Neither the human eye nor the equipment is perfect.** "Only subtle differences exist between normal and dysplastic esophageal mucosa, intuitively suggesting that dysplasia and EAC can be easily overlooked." Recognition of these subtle differences and use of adjunct visualization techniques require a learning curve, repetitive procedures, and consistency of performance that favors the expert over the novice endoscopist.
 2. **The Seattle biopsy protocol is not assiduously pursued by many endoscopists**, and even performed correctly it is estimated that **<5% of BE is sampled**.
 3. **Inspection time is not proportionate.** "the amount of time utilized to examine colon segments for polyps during colonoscopy is not proportionately applied to esophagoscopy in BE surveillance."
-4. **Histology itself may be an insensitive marker.** A **4-gene methylation marker panel** demonstrated high marker content suggestive of prevalent neoplasia even with just intestinal metaplasia without dysplasia on routine histopathology — "dysplasia as a histologic measure may not be the only predictor of cancer presence."
+- **Caveat — histology itself may be an insensitive marker** (stated separately, not one of the three reasons): "reliance on histology alone as a marker for HGD or EAC may not be as sensitive as previously assumed." A **4-gene methylation marker panel** demonstrated high marker content suggestive of prevalent neoplasia even with just intestinal metaplasia without dysplasia on routine histopathology — "dysplasia as a histologic measure may not be the only predictor of cancer presence."
 
 **Sampling detail the update relies on:** the Seattle protocol advocates 4-quadrant biopsies **every 1 cm** for optimal dysplasia or cancer detection, with **50% higher cancer detection** compared with biopsies every 2 cm — "the latter represents typical endoscopic practice." **Wide-area transepithelial sampling with computer-assisted 3-dimensional analysis (WATS-3D)** may demonstrate dysplastic cells even without endoscopically visible lesions or abnormal routine histology.
 
@@ -133,11 +134,11 @@ Because most PEECs result from missed lesions, the update's remedy is to improve
 
 ## Summary
 
-This Commentary imports the PCCRC framework into the esophagus and names the esophageal equivalent **PEEC** — esophageal adenocarcinoma and/or Barrett's-related high-grade dysplasia found within a finite window, typically 1 year, after an index endoscopy. Its argument is that the neoplasia found soon after an endoscopy is mostly not new biology but **prevalent disease that the endoscopy failed to find or failed to fully remove**, and therefore that it is a measure of examination quality rather than of Barrett's natural history.
+This Commentary imports the PCCRC framework into the esophagus and names the esophageal equivalent **PEEC** — esophageal adenocarcinoma and/or Barrett's-related high-grade dysplasia found within a finite window, typically 1 year, after a nondiagnostic endoscopy. Its argument is that the neoplasia found soon after an endoscopy is mostly not new biology but **prevalent disease that the endoscopy failed to find or failed to fully remove**, and therefore that it is a measure of examination quality rather than of Barrett's natural history.
 
-The numbers it assembles make that case. PEEC incidence is 3%–13% in cohort studies and 3%–25% across meta-analyses, 25.3% of HGD/EAC in surveillance studies is designated missed, and in LGD trials first-year incidence runs about twice the overall annual progression rate. The same first-year excess reappears after [[endoscopic-eradication-therapy|endoscopic eradication therapy]] — a 1.92 relative risk of dysplasia detection in year 1 after CE-IM, and a 2.2 relative risk for recurrent HGD/EAC when CE-IM is never achieved — which the update reads as incomplete initial treatment rather than recurrence. It also reframes residual intestinal metaplasia as a marker of prevalent dysplasia, not a predictor of future recurrence.
+The numbers it assembles make that case. PEEC incidence is 3%–13% in cohort studies and 3%–25% across meta-analyses and cohort studies combined, 25.3% of HGD/EAC in surveillance studies is designated missed, and in LGD trials first-year incidence runs about twice the overall annual progression rate. The same first-year excess reappears after [[endoscopic-eradication-therapy|endoscopic eradication therapy]] — a 1.92 relative risk of dysplasia detection in year 1 after CE-IM, and a 2.2 relative risk for recurrent HGD/EAC when CE-IM is never achieved — which the update reads as incomplete initial treatment rather than recurrence. It also reframes residual intestinal metaplasia as a marker of prevalent dysplasia, not a predictor of future recurrence.
 
-The mechanism split is three-way — missed lesions (most important), incomplete resection/ablation, and rapidly progressive cancer (smallest) — and the reasons lesions are missed are explicitly about practice rather than biology: subtle mucosal differences requiring a learning curve, a Seattle protocol frequently skipped and, even when done correctly, sampling under 5% of the Barrett's segment, inspection time far shorter than the colonoscopic equivalent, and dysplasia itself being an imperfect marker of prevalent cancer.
+The mechanism split is three-way — missed lesions (most important), incomplete resection/ablation (not ranked), and rapidly progressive cancer (a smaller contributor) — and the reasons lesions are missed are explicitly about practice rather than biology: subtle mucosal differences requiring a learning curve, a Seattle protocol frequently skipped and, even when done correctly, sampling under 5% of the Barrett's segment, inspection time not proportionate to that spent in colonoscopy; separately, histology alone may be an insensitive marker of prevalent cancer.
 
 From this it proposes quality metrics — NDR with a 4% threshold on index screening endoscopy, DDR, and a Barrett's Inspection Time of 1 minute per centimetre of circumferential BE (unvalidated) — while being candid that none are yet in value-based care plans, most rest on weak evidence, and NDR is only a surrogate whereas PEEC is the outcome that matters. The short-term remedy it offers is not technology but examination discipline: document the landmarks and photo-document them, use the Prague and Paris classifications, use high-definition white light endoscopy (HD-WLE) plus virtual chromoendoscopy with a validated classification, take the time, follow the Seattle protocol, and build local infrastructure to monitor upper endoscopy quality.
 
@@ -153,7 +154,7 @@ From this it proposes quality metrics — NDR with a 4% threshold on index scree
 - Broadening the at-risk population to include risk factors independent of GERD — **age >50 years, male sex, white race, cigarette smoking, and central obesity** — "would incur increased resource utilization, costs, and potential harm from endoscopy."
 - Significant inter- and intra-observer variability exists among both community and expert pathologists in dysplasia interpretation.
 
-**PEEC rates** — see the table above; headline figures are 3%–13% (cohort), 3%–25% (meta-analyses), 25.3% designated missed, 12.7% potentially missed in the Northern Ireland registry, 2% in Olmsted County, and first-year LGD incidence ~2.34× the overall annual rate.
+**PEEC rates** — see the table above; headline figures are 3%–13% (cohort), 3%–25% (meta-analyses and cohort studies), 25.3% designated missed, 12.7% potentially missed in the Northern Ireland registry, 2% in Olmsted County, and first-year LGD incidence ~2.34× the overall annual rate.
 
 **After endoscopic eradication therapy**
 - Dysplasia detection RR **1.92** in the first year after CE-IM vs subsequent years (22 studies, 1973 patients).
@@ -189,7 +190,7 @@ From this it proposes quality metrics — NDR with a 4% threshold on index scree
 
 | Question | AGA 2020 PEEC Commentary | Other ingested source | Adjudication |
 |---|---|---|---|
-| Random biopsy spacing in the Seattle protocol | Cites **every 1 cm** as optimal, with 50% higher cancer detection than every 2 cm, and calls every-2-cm "typical endoscopic practice" | [[aga-2025-barretts-surveillance\|AGA 2025]]: every **2 cm** with no dysplasia history, every **1 cm** with any dysplasia history. [[acg-2022-barretts\|American College of Gastroenterology (ACG) 2022]]: every 2 cm for segments >4 cm | AGA 2025 is the newest tier-1 source and governs the wiki's spacing rule; this Commentary is not a spacing recommendation — it is citing the detection-yield difference as an explanation for missed neoplasia |
+| Random biopsy spacing in the Seattle protocol | Cites **every 1 cm** as optimal, with 50% higher cancer detection than every 2 cm, and calls every-2-cm "typical endoscopic practice" | [[aga-2025-barretts-surveillance\|AGA 2025]]: every **2 cm** with no dysplasia history, every **1 cm** with any dysplasia history. [[acg-2022-barretts\|American College of Gastroenterology (ACG) 2022]]: Seattle protocol = 4-quadrant biopsies at intervals ≤2 cm; Rec 3 (screening) — ≥8 biopsies, Seattle protocol for segments >4 cm | AGA 2025 is the newest tier-1 source and governs the wiki's spacing rule; this Commentary is not a spacing recommendation — it is citing the detection-yield difference as an explanation for missed neoplasia |
 | Surveillance interval in nondysplastic BE | Proposes "no sooner than **3–5 years**" as a quality indicator against over-endoscopy | AGA 2025: every **3 years**, extendable to 5 years in lower-risk patients | Compatible — the Commentary sets a floor, AGA 2025 sets the interval |
 | WATS-3D | Notes it may demonstrate dysplastic cells without visible lesions or abnormal routine histology | [[asge-2019-barretts-screening-surveillance\|American Society for Gastrointestinal Endoscopy (ASGE) 2019]] suggests it as an adjunct (conditional, low quality); AGA 2025 makes no recommendation; ACG 2022 no recommendation | Unchanged — this Commentary makes no recommendation on WATS-3D |
 

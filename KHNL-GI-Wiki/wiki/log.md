@@ -6,6 +6,55 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-20] lint | 06:00 lint pass — no ingest qualified; Barrett's source-page verification ($10 cap)
+
+**Ingest:** nothing qualified. No untracked `raw/` files; no source page carries `ingest: partial`. The audit of 589 `raw/` files against every source page's `raw:` list found 71 files not on a source page, all known: 7 USMSTF twins (incl. ASGE 2025 Bowel Preparation Quality → [[usmstf-2025-bowel-prep]]), NCCN ×3 (EULA), IANS 2024 (no text layer), and 60 gated lectures (not auto-ingested; awaiting Nick's pick by name).
+
+**Daily fetch:** nothing qualified, so nothing was downloaded. Every download row in `needed-sources.md` is 🔒 (Eckardt 1992, WHO 2019) or 🌐 (CDC, HIV OI guidelines); the NCCN rows are EULA-blocked; the figure rows are capture tasks, not downloads.
+
+**Hygiene:** alias-pipe grep clean; no `.DS_Store`.
+
+**Source pages verified** (gate first, then a fresh agent with the raw PDF only; every finding confirmed in the raw text before fixing):
+- [[asge-2019-barretts-screening-surveillance]]
+  - Gate: ABSENT 0, OTHER 0. The 2 NOMATCH lines are long summary lines.
+  - Check: ~150 claims. All 7 Table 4 statements are captured with the correct numbering and grades, and every number in Q1–Q6b matches. 2 management findings and 1 minor were fixed; 1 finding was dismissed.
+  - Management:
+    - The "concordant with ACG 2022 and AGA 2025 on risk-factor screening" line was wrong. ACG 2022 Rec 5 requires GERD plus ≥3 risk factors, where ASGE requires ≥1, and AGA 2025 does not address screening. The difference is now stated, and ACG 2022 governs.
+    - The WATS-3D contradiction is now stated: ASGE 2019 Statement 6a suggests WATS-3D, while ACG 2022 Rec 12 and AGA 2025 make no recommendation.
+  - Minor: ACG 2022 Rec 6 is "suggest", and the capsule device must be *combined with a biomarker*.
+  - Dismissed: "randomized factorial trial" is supported by the title of the guideline's reference 43.
+  - `verified:` set.
+  - Every copy: [[barretts-esophagus]] already carries the WATS-3D contradiction. No other wiki or card copies.
+- [[aga-2020-post-endoscopy-esophageal-adenocarcinoma]]
+  - Gate: 1 ABSENT is a false match on "3-dimensional". The NOMATCH lines are summary paragraphs.
+  - Check: ~85 claims; every number matches. 7 minor findings, all fixed:
+    - The PEEC definition is "after a **nondiagnostic** endoscopy" (was "index"); fixed in the table and the Summary.
+    - Incomplete resection is "not ranked" by the source (was "Second contributor").
+    - The rapidly progressive cancer description is no longer called "true incident disease".
+    - The reasons lesions are missed are three, plus a separate histology caveat (was "four reasons").
+    - The 3%–25% range comes from meta-analyses *and* cohort studies.
+    - Inspection time is "not proportionate" to colonoscopy (was "far shorter").
+    - ACG 2022 Seattle spacing is ≤2 cm, and the >4 cm qualifier belongs to Rec 3 (screening).
+    - The document calls itself an expert review.
+  - `verified:` set.
+  - Every copy: the PEEC definition on [[barretts-esophagus]] is fixed ("after a nondiagnostic endoscopy"). That page is not verified; it is a single-line correction copied from the raw quote, and `updated:` was bumped.
+- [[aga-2016-low-grade-dysplasia-barretts]]
+  - Gate: 1 ABSENT; "2–3 cm" is an ACG 2022 comparison cell.
+  - Check: ~150 claims. All 16 Practice Advice statements, Figure 1 and Table 2 are correct. 6 minor findings, all fixed:
+    - Table 3: "Multifocal LGD – NS" moved from the Kestens row to the Duits row.
+    - Chromoendoscopy restored to the "cannot be recommended" imaging list.
+    - The 75% (community) and 73% (Amsterdam) downgrade figures are separated.
+    - The LGD/BE ratio compares studies, not practices.
+    - "Under ideal circumstances" restored to the erosive-esophagitis biopsy advice.
+    - Post-ablation biopsy protocol re-credited to ACG 2022 Figure 6 only; AGA 2025 does not state it. Added AGA 2024: cardia + distal 2 cm.
+  - `verified:` set.
+  - Every copy fixed:
+    - `index.md` row: the 73–75% figure is split.
+    - [[aga-2020-endoscopic-treatment-barretts-dysplasia]]: the same "ACG 2022 / AGA 2025" post-ablation biopsy misattribution is fixed.
+  - Card grep (PEEC, WATS, LGD/BE, screening risk factors): the only hit is WATS card `b3d1b5`, which already matches.
+
+---
+
 ## [2026-12-20] lint | Quality review sweep — manual run ($10 cap)
 
 **Skipped:** queue top 10 all cite an NCCN source page (EULA bars LLM use; awaiting Nick's call) — gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, gastric-adenocarcinoma, cholangiocarcinoma, esophageal-cancer.

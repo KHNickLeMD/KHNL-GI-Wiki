@@ -3,7 +3,8 @@ title: "AGA 2016 Clinical Practice Update: Diagnosis and Management of Low-Grade
 category: source
 tags: [barretts-esophagus, low-grade-dysplasia, dysplasia, esophageal-adenocarcinoma, surveillance, eet, rfa, pathology, p53, quality-indicators, foregut]
 created: 2026-09-20
-updated: 2026-09-21
+updated: 2026-12-20
+verified: 2026-12-20
 sources: []
 raw: "GI Guidelines/AGA/AGA 2016 CPU Low-Grade Dysplasia in Barrett's.pdf"
 ---
@@ -99,7 +100,7 @@ flowchart TD
 | Wani | 2011 | US | Multicenter | 210 | 9.3% | 46.5% | 9.4 per 1000 p-y | 8.4 per 1000 p-y |
 | Skacel | 2000 | US | Single Center | 25 | — | 68.0% | 0% (0/8) | 80 per 1000 p-y if 2 agreed; 456 per 1000 p-y if 3 agreed |
 
-**Table 1 note (verbatim):** "Sorted by incidence. Incidence correlates roughly with whether there was a 2nd pathologist review, but even among those with review, the incidence varies by an order of magnitude."
+**Source Table 1 note (verbatim; Table 1 itself is not reproduced):** "Sorted by incidence. Incidence correlates roughly with whether there was a 2nd pathologist review, but even among those with review, the incidence varies by an order of magnitude."
 
 ---
 
@@ -121,8 +122,8 @@ flowchart TD
 | Kastelein | 2013 | Netherlands | Multicenter | Yes | 223 | p53 IHC |
 | Singh | 2014 | Multiple | Systematic Review | Partial | 2694 | Multifocal LGD – NS; Prevalent LGD – NS; BE Length – NS; Europe vs North America – NS |
 | Thota | 2015 | US | Single Center | Partial | 299 | Multifocal LGD; LGD prevalent at diagnosis of BE; Male sex; Nodularity |
-| Duits | 2016 | Netherlands | Multicenter | Yes | 255 | Persistent LGD |
-| Kestens | 2016 | Netherlands | Population | No | 1579 | Persistent LGD; Multifocal LGD – NS; Age – NS; Length of BE – NS |
+| Duits | 2016 | Netherlands | Multicenter | Yes | 255 | Persistent LGD; Multifocal LGD – NS |
+| Kestens | 2016 | Netherlands | Population | No | 1579 | Persistent LGD; Age – NS; Length of BE – NS |
 | Tavakkoli | 2016 | US | Single Center | Partial | 202 | Persistent LGD; LGD prevalent at diagnosis of BE; Male sex; Outside hospital referral; Year of LGD diagnosis |
 
 **The source's own bottom line, verbatim:** "Aside from expert pathologist confirmation of LGD and persistent LGD, no other factor appears to be reproducibly associated with progression."
@@ -151,7 +152,7 @@ The source lists 7 quality indicators "pertinent to this document" (verbatim):
 
 ## Summary
 
-This Clinical Practice Update addresses the single most consequential problem in Barrett's LGD: the diagnosis itself is unreliable, and almost every management decision downstream depends on getting it right. Histologic LGD has fair-to-slight interobserver agreement (κ = 0.32 for LGD, κ = 0.15 for indefinite for dysplasia; κ = 0.14 between two expert central GI pathologists in one multicenter cohort), and 73–75% of community LGD diagnoses are downgraded to nondysplastic BE or indefinite for dysplasia on expert panel review. Because reported progression rates in LGD span 0.4%–13.4% per year across cohorts, the update's organizing claim is that this spread is driven largely by diagnostic overcall rather than by biology.
+This Clinical Practice Update addresses the single most consequential problem in Barrett's LGD: the diagnosis itself is unreliable, and almost every management decision downstream depends on getting it right. Histologic LGD has fair-to-slight interobserver agreement (κ = 0.32 for LGD, κ = 0.15 for indefinite for dysplasia; κ = 0.14 between two expert central GI pathologists in one multicenter cohort), and on expert review 75% of community-hospital LGD diagnoses were downgraded to nondysplastic BE, and 73% of LGD cases in an Amsterdam series to nondysplastic BE or indefinite for dysplasia. Because reported progression rates in LGD span 0.4%–13.4% per year across cohorts, the update's organizing claim is that this spread is driven largely by diagnostic overcall rather than by biology.
 
 Expert confirmation therefore functions as the risk stratifier. Confirmed LGD progressed to HGD/EAC at 9.1% per year vs 0.6% in downgraded cases (Duits); 13.4% vs 0.49% (Curvers). The number of pathologists concurring compounds this (odds ratio [OR] 47.14, 95% CI 13.1–169.7 when all 3 agreed). A confirmed diagnosis mandates repeat high-definition endoscopy under maximal acid suppression (twice-daily proton pump inhibitor [PPI]) within 8–12 weeks, with endoscopic resection of any visible abnormality "no matter how subtle," since resection changes the histopathologic diagnosis in ~30% of patients with early neoplasia and yields better interobserver agreement than biopsy (κ = 0.33 vs 0.22).
 
@@ -181,14 +182,14 @@ Finally, the update is unusually explicit about **audit as a practice obligation
 - Nodularity HR 3.12 (95% CI 1.18–8.25) and multifocal dysplasia (dysplasia on ≥2 specimens from different locations in the BE segment on the same endoscopy) HR 3.09 (95% CI 1.49–6.41) were independent predictors in a multicenter US study; shorter BE length, active smoking, and PPI use were associated with regression.
 - Prevalent LGD HR 2.9 (95% CI 1.6–5.2) in one single-center study; OR 7.57 (95% CI 1.9–30.2) in another; index biopsy of LGD vs indefinite for dysplasia HR 2.8 (95% CI 1.01–8.1).
 - Increasing body mass index (BMI) was **inversely** associated with progression (OR per 5 kg/m² increment 0.52; 95% CI 0.28–0.94). Unifocal LGD was associated with regression.
-- A **LGD/BE ratio <0.15** (proportion of BE patients diagnosed with LGD in a practice) was associated with a higher rate of progression to EAC than a ratio >0.15 (**0.76%/yr vs 0.32%/yr**) — the threshold itself "has not been defined," but experts believe it should be <0.05.
+- Studies with an **LGD/BE ratio <0.15** (proportion of BE patients diagnosed with LGD) had a higher rate of progression to EAC than studies with a ratio >0.15 (**0.76%/yr vs 0.32%/yr**) — the threshold itself "has not been defined," but experts believe it should be <0.05.
 - Missed EAC (EAC diagnosed within 1 year of initial endoscopy) rate **25.3%** (95% CI 16.4–36.8) in cohorts of nondysplastic BE and BE with LGD.
 
 **Endoscopic evaluation**
 - Post-hoc analysis of 2 randomized controlled trials (RCTs): the **proximal half** of the BE segment is almost twice as likely to demonstrate dysplasia as the distal-most quartile.
 - Narrow-band imaging (NBI) vs high-definition white-light endoscopy (HD-WLE) randomized crossover: comparable detection of intestinal metaplasia and early neoplasia with **fewer biopsies** in the NBI arm.
 - Advanced imaging (optical chromoendoscopy and chromoendoscopy) increased dysplasia or cancer detection by **34%** (95% CI 20%–56%; P < .0001) — but no standardized classification system including LGD exists.
-- Confocal laser endomicroscopy, autofluorescence, optical frequency domain imaging, spectroscopy, and high-resolution microendoscopy "cannot be recommended in the routine clinical management of these patients."
+- Other advanced imaging techniques studied — chromoendoscopy, confocal laser endomicroscopy, autofluorescence endoscopy, optical frequency domain imaging, spectroscopy, and high-resolution microendoscopy "cannot be recommended in the routine clinical management of these patients."
 
 **Treatment**
 - **AIM Dysplasia RCT** (127 patients, 2:1 radiofrequency ablation (RFA) vs sham; 64 with LGD): at 12 months, complete eradication of LGD 90% (RFA) vs 23% (sham); CE-IM 81% vs 4% (P < .001). At 2 years, CE-D 51/52 (98%) and CE-IM 51/52 (98%). Among LGD subjects, annual progression to EAC 0.51%/patient-year and overall disease progression 2.04%/patient-year.
@@ -208,7 +209,7 @@ Finally, the update is unusually explicit about **audit as a practice obligation
 
 ## Relevance to Wiki
 
-- **[[barretts-esophagus]]** — adds the LGD-specific decision content this clinical practice update (CPU) owns: manage downgraded LGD as nondysplastic Barrett's esophagus (NDBE); do not take surveillance biopsies during active erosive esophagitis (Los Angeles [LA] grade C/D) and inform the pathologist if they are taken anyway; the LGD/BE-ratio and audit concept; the surveillance-vs-EET conversation must be **documented**; persistent LGD as the progression discriminator.
+- **[[barretts-esophagus]]** — adds the LGD-specific decision content this clinical practice update (CPU) owns: manage downgraded LGD as nondysplastic Barrett's esophagus (NDBE); under ideal circumstances, do not take surveillance biopsies during active erosive esophagitis (Los Angeles [LA] grade C/D) and inform the pathologist if they are taken anyway; the LGD/BE-ratio and audit concept; the surveillance-vs-EET conversation must be **documented**; persistent LGD as the progression discriminator.
 - **[[endoscopic-eradication-therapy]]** — adds the quality-indicator set, the audit obligation, the competence/volume data (threshold of 30; 20 procedures insufficient; 5% perforation in the first 120 esophageal ERs), and the post-EET surveillance schedule **for patients who never achieved CE-IM** (a scenario later guidelines do not schedule).
 - **[[radiofrequency-ablation]]** — Practice Advice 13 names RFA as the ablative modality for LGD; AIM Dysplasia 2-year durability (98% CE-D, 98% CE-IM) and the SURF ablation protocol (q3 months, max 2 circumferential + 3 focal sessions).
 - **[[esophageal-adenocarcinoma]]** — the 25.3% missed-EAC rate within 1 year of index endoscopy in NDBE/LGD cohorts.
@@ -224,7 +225,7 @@ Finally, the update is unusually explicit about **audit as a practice obligation
 |---|---|---|
 | Timing of the confirmatory endoscopy after confirmed LGD | **8–12 weeks**, on twice-daily PPI | [[aga-2020-endoscopic-treatment-barretts-dysplasia\|AGA 2020 CPU]]: within **3–6 months**. [[aga-2025-barretts-surveillance\|AGA 2025]]: by an expert endoscopist **within 6 months** on high-dose acid suppression |
 | Post-EET surveillance after CE-IM, baseline LGD | Every year for 2 years, then **every 3 years** thereafter | [[aga-2024-barretts-eet\|AGA 2024]] / AGA 2020 CPU: **1 year and 3 years**, then revert to NDBE intervals. [[acg-2022-barretts\|ACG 2022]]: every 2 years thereafter |
-| Post-EET biopsy protocol | 4-quadrant every **2 cm throughout the length of the original BE segment** and any visible columnar mucosa | ACG 2022 / AGA 2025: 4-quadrant from the **high cardia just below the Z line** plus the **distal 2–3 cm** of neosquamous epithelium (separate containers); random biopsies above that range have very low additional yield |
+| Post-EET biopsy protocol | 4-quadrant every **2 cm throughout the length of the original BE segment** and any visible columnar mucosa | ACG 2022 (Figure 6): 4-quadrant from the **high cardia just below the Z line** plus the **distal 2–3 cm** of neosquamous epithelium (separate containers); random biopsies above that range have very low additional yield. [[aga-2024-barretts-eet\|AGA 2024]]: random biopsies of the cardia and **distal 2 cm** of the tubular esophagus |
 | Patients who never achieve CE-IM | Explicit schedule — every 6 months for 1 year after the last endoscopy, then annually for 2 years, then every 3 years | No newer ingested guideline schedules this group; the 2016 advice is the only ingested guidance for it |
 | Surveillance interval for downgraded (nondysplastic) BE | Figure 1: every **3–5 years** | AGA 2025: **every 3 years**, extendable to 5 years in lower-risk (short-segment) patients |
 
