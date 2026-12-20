@@ -52,6 +52,21 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
     - `index.md` row: the 73–75% figure is split.
     - [[aga-2020-endoscopic-treatment-barretts-dysplasia]]: the same "ACG 2022 / AGA 2025" post-ablation biopsy misattribution is fixed.
   - Card grep (PEEC, WATS, LGD/BE, screening risk factors): the only hit is WATS card `b3d1b5`, which already matches.
+- [[aga-2020-endoscopic-treatment-barretts-dysplasia]]
+  - Gate: 1 ABSENT (76.9%), which turned out to be a real error.
+  - Check: ~150 claims, all pages read as rendered images. All 16 Best Practice Advice statements are captured with the document's numbering. 1 management and 3 minor findings, all confirmed in the raw text and fixed:
+    - Management: in the Manner series, sm1 EAC treated by EMR reached CE-D **95%**, not 76.9%. That figure appears nowhere in the document. This is the input to BPA 5 (T1b low-risk).
+    - Minor:
+      - The 12.5% annual progression rate is for confirmed LGD in that study, not the "surveillance arm".
+      - Buried Barrett's: 21% of *cases*, not of biopsies.
+      - The harms comparison had its arms swapped: 9 studies, n = 774 are EMR + RFA; 11 studies, n = 751 are complete EMR.
+    - Main-thread addition: the "ASGE 2018: RFA preferred" credit is dropped from the contradictions table. The verified [[asge-2018-barretts-eet]] page does not say it; the same fix was made on [[radiofrequency-ablation]] earlier today.
+  - `verified:` set.
+  - Every copy: no wiki or card copies of the corrected figures.
+
+**Topic pages:** [[barretts-esophagus]] now has only [[aga-2025-barretts-surveillance]] and [[aga-2022-barretts-new-technology]] left as unverified sources. [[endoscopic-eradication-therapy]] has only [[aga-2025-barretts-surveillance]] left. Verifying those sources is the next step before either topic page can be reviewed and verified.
+
+**Not run (budget, $10 cap):** *Validate the stalest pages*, *Slim long pages*, *Expand stubs*, *Fill coverage gaps*, topic-page *Quality review*. Cards: none written. No page gained card eligibility, because only source pages were verified, and source pages are never carded.
 
 ---
 
