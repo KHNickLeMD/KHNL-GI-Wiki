@@ -6,6 +6,25 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-20] lint | Quality review sweep — second manual run ($10 cap)
+
+**Queue:** top 10 rows all cite NCCN (EULA bars LLM use) → skipped; worked `endoscopic-ultrasound` (review+verify, all sources verified) and unlocked `confocal-laser-endomicroscopy` (verify-only).
+
+**Source pages verified:**
+
+- [[aga-2022-barretts-new-technology]] — 2 management fixes: BE <2 cm post-EET note said "traditional 1-cm approach still reasonable" (source: the *simplified* BPA #15 approach is still reasonable); relook endoscopy "more useful" → "only needed" for LA C/D. 4 minor: PIB rates had no time unit (dropped "annual"), TissueCypher "3rd" → "strong" independent predictor, "odds of" non-adherence +31%, 23.4% = family history *plus GERD*. No copies on other pages or cards.
+- [[asge-2015-scenic-ibd-dysplasia]] — Summary softened NBI (now "not suggested in place of" WLE/CE, Statements 4–6) and overstated Statement 9 ("warrants" → referral "suggested"); added the ungraded post-resection follow-up (~3–6 mo after piecemeal/EMR/ESD; 1 y after en bloc small polypoid) and second-pathologist confirmation. No copies.
+- [[asge-2011-eus-mediastinal-adenopathy]] — copy fix from the EUS review: "surgical confirmation before resection is precluded" → "warrants surgical confirmation before proceeding with resection" (PDF Rec 1).
+
+**Pages:**
+
+- [[endoscopic-ultrasound]] — reviewed + verified. ~10 fidelity fixes (ASGE 2011 Rec 1 wording + Rec 2 population; ACG 2025 Table 4 footnote "Few … consensus expert opinion"; ASGE 2015 antibiotic claim (not a page source) → link; unsupported "EUS most sensitive for early CP" replaced by APA 2014's minimal-criteria rule with >2 and <5 features → PFT + MRI/secretin-MRCP; APA grading table cited as Table 6). Added tables: AE benchmarks, ACG 2018 "when EUS is next", ASGE 2011 Recs 1–5, CP criteria. Moved cyst-fluid, Rosemont category, tissue-acquisition and CPB detail to owner pages; non-US ESGE line cut. 3,460 → ~2,600 words. Check: 115 claims, 2 minor fixed. Card file: 2 Back Extra/answer lines rewritten to match (e5000e, e50016), `page_updated:` left so it requeues.
+- [[confocal-laser-endomicroscopy]] — verified (verify-only). 56 claims, 1 minor fix (I² values stated without the unsupported "high heterogeneity" label).
+
+**Not done (budget):** queue rows 1–10 skipped (NCCN); next verify-only candidates: noninvasive-liver-disease-assessment (needs aasld-2024-nilda-imaging skeleton rebuild).
+
+---
+
 ## [2026-12-20] lint | 06:00 lint pass — no ingest qualified; Barrett's source-page verification ($10 cap)
 
 **Ingest:** nothing qualified. No untracked `raw/` files; no source page carries `ingest: partial`. The audit of 589 `raw/` files against every source page's `raw:` list found 71 files not on a source page, all known: 7 USMSTF twins (incl. ASGE 2025 Bowel Preparation Quality → [[usmstf-2025-bowel-prep]]), NCCN ×3 (EULA), IANS 2024 (no text layer), and 60 gated lectures (not auto-ingested; awaiting Nick's pick by name).

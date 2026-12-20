@@ -3,13 +3,15 @@ title: "Endoscopic Ultrasound (EUS)"
 category: advanced-procedure
 tags: [eus, endoscopic-ultrasound, fna, fnb, pancreatic-mass, pancreatic-cysts, ipmn, mcn, biliary-drainage, eus-guided-drainage, quality-indicators, gastroenterostomy]
 created: 2026-05-07
-updated: 2026-12-17
+updated: 2026-12-20
+quality_reviewed: 2026-12-20
+verified: 2026-12-20
 sources: [asge-2023-ergonomics, acg-2025-eus-quality, acg-2018-pancreatic-cysts, asge-2024-solid-pancreatic-masses, asge-2011-eus-mediastinal-adenopathy, aga-2022-recurrent-pancreatitis-endoscopy, colan-hernandez-2020-eus-fna-panc-cyst-antibiotics, wang-2026-eus-ppg-delphi-consensus, apa-2014-chronic-pancreatitis, catalano-2009-rosemont-classification, chavan-2023-linear-eus-pancreas-anatomy]
 ---
 
 # Endoscopic Ultrasound (EUS)
 
-Endoscopic ultrasound (EUS) quality standards from American College of Gastroenterology (ACG)/American Society for Gastrointestinal Endoscopy (ASGE) 2025 Quality Indicator document. [[acg-2025-eus-quality]]
+Endoscopic ultrasound (EUS) quality standards follow the American College of Gastroenterology (ACG)/American Society for Gastrointestinal Endoscopy (ASGE) 2025 quality indicator document ([[acg-2025-eus-quality]]); disease-specific uses link to their owner pages.
 
 ## Contents
 - [[#Indications (>90% of EUS procedures should have a documented appropriate indication)]]
@@ -31,33 +33,30 @@ Endoscopic ultrasound (EUS) quality standards from American College of Gastroent
 
 ## Indications (>90% of EUS procedures should have a documented appropriate indication)
 
+*Lists follow Table 3 of [[acg-2025-eus-quality]]; pancreatitis items from [[aga-2022-recurrent-pancreatitis-endoscopy]].*
+
 **Diagnostic:**
 
-- Staging gastrointestinal (GI) tract malignancies — mainstay for primary staging of [[esophageal-cancer|esophageal]] and [[gastric-adenocarcinoma|gastric]] cancer when no distant metastasis; [[colorectal-cancer|rectal]] cancer is best staged with endorectal ultrasound **plus** magnetic resonance imaging (MRI)
-- Characterization of [[subepithelial-lesion|subepithelial lesions]] (SELs)
-- Evaluation of pancreaticobiliary disorders (pancreatic masses, cysts, biliary dilation, [[choledocholithiasis]])
-- **Evaluation of unexplained [[acute-pancreatitis|acute]] / [[recurrent-acute-pancreatitis|recurrent acute pancreatitis]]** — preferred test after unrevealing initial workup (American Gastroenterological Association [AGA] 2022, Best Practice Advice [BPA] 1); yields etiology in 29–88% (most often occult biliary lithiasis); perform 2–6 wk after acute pancreatitis (AP) resolution
-- EUS-guided fine-needle aspiration (EUS-FNA) or fine-needle biopsy (EUS-FNB) of pancreatic masses, lymph nodes (LN), or other lesions
-- [[pancreatic-cancer-screening|Pancreatic cancer screening]] in high-risk individuals (new indication vs prior)
-- Evaluation of GI wall abnormalities and adjacent structures; abdominal or pelvic abnormalities; biliary tree abnormalities
+- Staging gastrointestinal (GI) tract malignancies — mainstay of initial staging for [[esophageal-cancer|esophageal]] and [[gastric-adenocarcinoma|gastric]] cancer when no distant metastasis; [[colorectal-cancer|rectal]] cancer best staged with endorectal ultrasound **plus** magnetic resonance imaging (MRI)
+- GI wall abnormalities and adjacent structures, incl. [[subepithelial-lesion|subepithelial lesions]]; abdominal or pelvic abnormalities
+- Tissue sampling — EUS-guided fine-needle aspiration (EUS-FNA) or fine-needle biopsy (EUS-FNB) — of lesions within or adjacent to the GI wall
+- Pancreas (masses, pseudocysts, [[chronic-pancreatitis|chronic pancreatitis (CP)]]) and biliary tree (e.g. biliary dilation, [[choledocholithiasis]])
+- [[pancreatic-cancer-screening|Pancreatic cancer screening]] in high-risk individuals — new indication vs the prior document
+- **Unexplained [[acute-pancreatitis|acute]] / [[recurrent-acute-pancreatitis|recurrent acute pancreatitis]]** — preferred test after an unrevealing initial workup; [[mri-mrcp|MRI with magnetic resonance cholangiopancreatography (MRCP)]] is a complementary or alternative test (American Gastroenterological Association [AGA] 2022, Best Practice Advice [BPA] 1). Finds a cause in 29%–88% (most often occult biliary lithiasis); experts advise a 2–6 wk delay after the attack resolves
 - Perianal and perirectal disorders (anal sphincter injuries, fistulae, abscesses)
 
 **Therapeutic:**
 
-- [[pancreatic-fluid-collection-drainage|EUS-guided pancreatic fluid collection drainage]] (pseudocyst, walled-off necrosis — see also [[disconnected-pancreatic-duct-syndrome]], the complication that drives whether the stent can ever come out)
+- [[pancreatic-fluid-collection-drainage|Pancreatic fluid collection drainage]] — symptomatic pseudocyst, walled-off necrosis (see [[disconnected-pancreatic-duct-syndrome]])
 - [[eus-guided-gallbladder-drainage|EUS-guided gallbladder drainage (EUS-GBD)]]
-- [[eus-guided-biliary-drainage|EUS-guided biliary drainage (EUS-BD)]] — route selection, outcomes vs percutaneous drainage, and adverse events live there
-- EUS-guided gastroenterostomy (EUS-GE) — for [[gastric-outlet-obstruction|gastric outlet obstruction]]; technique and the palliation decision live there
-- EUS-directed transgastric [[ercp|endoscopic retrograde cholangiopancreatography (ERCP)]] (EDGE) — for altered anatomy ([[bariatric-surgery|Roux-en-Y]])
-- EUS-guided [[liver-biopsy|liver biopsy]]
-- EUS-guided portosystemic pressure gradient (EUS-PPG) — direct hepatic + portal vein pressure measurement for [[portal-hypertension|portal hypertension]]; see [[interventional-eus-vascular]] ([[wang-2026-eus-ppg-delphi-consensus]])
-- [[celiac-plexus-block|Celiac plexus block/neurolysis (EUS-CPB/CPN)]] — for [[chronic-pancreatitis|chronic pancreatitis (CP)]] pain, **not routine** (AGA 2022, BPA 8): case-by-case for debilitating refractory pain; pain relief 50–60% lasting ≤6 mo, almost all still need analgesics; major adverse events (AEs) <1%
-- EUS-guided coil placement for gastric varices; access to extrahepatic bile duct or pancreatic duct (alone or as an adjunct to ERCP)
-- Fiducial (radiologic marker) placement, EUS-guided ablation
+- [[eus-guided-biliary-drainage|EUS-guided biliary drainage (EUS-BD)]]; access to the extrahepatic bile duct or pancreatic duct, alone or as an adjunct to [[ercp|endoscopic retrograde cholangiopancreatography (ERCP)]]
+- [[eus-gastroenterostomy|EUS-guided gastroenterostomy (EUS-GE)]] — for [[gastric-outlet-obstruction|gastric outlet obstruction]]
+- EUS-directed transgastric ERCP (EDGE) — altered anatomy ([[bariatric-surgery|Roux-en-Y]])
+- Endohepatology: EUS-guided [[liver-biopsy|liver biopsy]]; portal pressure assessment (EUS-guided portosystemic pressure gradient, EUS-PPG — [[interventional-eus-vascular]], [[wang-2026-eus-ppg-delphi-consensus]]); coil placement for gastric varices
+- [[celiac-plexus-block|Celiac plexus block (CPB) or neurolysis]] — for CP pain, CPB **should not be routine**; case-by-case for debilitating pain after other measures fail, only after discussing its unclear outcomes and procedural risks (AGA 2022, BPA 8)
+- Fiducial (radiologic marker) placement; EUS-guided ablation
 
-*Diagnostic and therapeutic indication lists follow Table 3 of [[acg-2025-eus-quality]]; the AGA 2022 pancreatitis items are from [[aga-2022-recurrent-pancreatitis-endoscopy]].*
-
-Note: Therapeutic EUS now accounts for >50% of accepted EUS indications. Indication target is >90% (not >95%) to allow latitude for novel interventional EUS applications.
+- Therapeutic procedures now **>50%** of accepted indications. Target is **>90%**, not the >95% used for other procedures, to leave room for novel interventional EUS ([[acg-2025-eus-quality]]).
 
 ---
 
@@ -74,15 +73,13 @@ Grades use the document's own scale (1A strongest → 3 expert opinion; scale on
 | **Prophylactic antibiotics** administered for appropriate indications | 1B | **>98%** |
 | EUS performed or supervised by a **fully trained, credentialed endosonographer** | 3 | **>98%** |
 
-- **Informed consent** must include EUS-specific risks (pancreatitis, infection, bile leak, perforation — depending on procedure type); where relevant, discuss pivoting to an EUS-guided salvage approach after failed ERCP
-- **[[antibiotic-prophylaxis-endoscopy|Prophylactic antibiotics]]:**
-  - **NOT routinely needed** for EUS-FNA of [[pancreatic-cysts|pancreatic cysts]] (randomized controlled trial [RCT] [[colan-hernandez-2020-eus-fna-panc-cyst-antibiotics|Colán-Hernández 2020]]: infection 0.44%, no difference with vs without ciprofloxacin). **Guideline conflict:** ASGE 2015 still *suggests* prophylaxis here (Low quality); [[acg-2025-eus-quality|ACG/ASGE 2025]] and the RCT do not — follow the newer document
-  - Consider antibiotics in: immunosuppressed patients, multiple comorbidities, incomplete cyst aspiration, [[ascites]]
-  - Mediastinal cysts: do NOT routinely sample (mediastinitis risk even with antibiotics)
-  - Rectal ultrasound-guided FNA/FNB and lower GI tract lesions: infection risk (incl. perirectal abscess) ~15% despite antibiotics — same caution as mediastinal cysts
-  - Interventional EUS: data limited; a 2022 European Society of Gastrointestinal Endoscopy (ESGE) review recommended intravenous (IV) broad-spectrum prophylaxis for all therapeutic EUS (weak, low-quality evidence)
+- **Consent:** EUS-specific risks (pancreatitis, infection, bile leak, perforation — by procedure type); where relevant, the option of pivoting to an EUS-guided salvage approach after failed ERCP.
+- **[[antibiotic-prophylaxis-endoscopy|Prophylactic antibiotics]]** ([[acg-2025-eus-quality]]):
+  - **Pancreatic cyst FNA — not routinely needed.** Randomized controlled trial (RCT) ([[colan-hernandez-2020-eus-fna-panc-cyst-antibiotics|Colán-Hernández 2020]]): infection 0.44%, no difference with vs without ciprofloxacin. Still consider if immunosuppressed, numerous comorbidities, incompletely aspirated cyst, or [[ascites]]. Older ASGE advice differs — see [[antibiotic-prophylaxis-endoscopy]].
+  - **Mediastinal cysts:** do not routinely sample — antibiotics have not been shown to prevent cyst infection or mediastinitis.
+  - **Rectal EUS-FNA/FNB of lower GI tract lesions:** infection (incl. perirectal abscess) ~15% despite antibiotics — same caution.
 
-**Need for prophylactic antibiotics by indication** (Table 4, [[acg-2025-eus-quality]]; most entries are consensus expert opinion):
+**Need for prophylactic antibiotics by indication** (Table 4, [[acg-2025-eus-quality]]; its footnote: "Few of the recommendations are based on consensus expert opinion"):
 
 | Indication | Prophylactic antibiotics |
 |---|---|
@@ -98,19 +95,19 @@ Grades use the document's own scale (1A strongest → 3 expert opinion; scale on
 
 ### Intraprocedure
 
-| Standard | Grade | Target |
+| Standard ([[acg-2025-eus-quality]]) | Grade | Target |
 |---|---|---|
 | Relevant structures visualized and documented (indication-specific) | 3 | >98% |
 | Luminal GI cancers: American Joint Committee on Cancer (AJCC)/Union for International Cancer Control (UICC) TNM staging documented | 3 | >98% |
 | Subepithelial masses: echogenicity + wall layer of origin documented (priority) | 3 | >98% |
 | EUS-guided liver biopsy: diagnostically adequate sample | 1B | >85% |
 | Pancreatic mass ≥10 mm: identification | 2C | ≥90% |
-| Pancreatic mass: measurements, vascular/LN, liver mets, ascites documented | 3 | ≥90% |
+| Pancreatic mass: measurements, vascular and lymph node involvement, liver metastases, ascites documented | 3 | ≥90% |
 | EUS-guided sampling of malignant pancreatic mass: diagnostic specimen (priority) | 1C+ | ≥87% |
 
 ### Technical Success Benchmarks (Interventional EUS)
 
-| Procedure | Grade | Target |
+| Procedure ([[acg-2025-eus-quality]]) | Grade | Target |
 |---|---|---|
 | EUS-guided pancreatic fluid collection drainage (priority) | 1B | ≥92% |
 | EUS-GBD | 2B | >90% |
@@ -118,7 +115,7 @@ Grades use the document's own scale (1A strongest → 3 expert opinion; scale on
 | EUS-GE | 2C | >85% |
 | EDGE | 1C | >92% |
 
-- Targets for EUS-GBD, EUS-BD, and EUS-GE sit deliberately below published success rates (published series come from expert centers).
+- EUS-GBD and EUS-BD targets sit deliberately below published success rates, which come from expert centers.
 
 ### Postprocedure
 
@@ -127,108 +124,78 @@ Grades use the document's own scale (1A strongest → 3 expert opinion; scale on
 | Complete procedure report created | 3 | **>98%** |
 | **Adverse events after diagnostic and interventional EUS documented** (**priority indicator**) | 3 | **>98%** |
 
-- 15%–45% of AEs go unrecognized or unreported → actively contact patients, ideally **2 weeks** after the procedure.
+- 15%–45% of adverse events (AEs) go unrecognized or unreported → actively contact patients, ideally **2 weeks** after the procedure.
 
 ### FNA vs FNB — Diagnostic Yield
 
-**Needle choice (solid pancreatic masses):** use **EUS-FNB over FNA** (Rec 1, strong/moderate — higher diagnostic accuracy and sample adequacy, fewer passes); **22-gauge over 25-gauge** (Rec 2, conditional/moderate); ASGE suggests **against routine rapid on-site evaluation (ROSE)** (Rec 4, conditional/low) ([[asge-2024-solid-pancreatic-masses]]). Needle-tip design, pass counts, and specimen media live on [[pancreatic-cancer]]. For [[biliary-stricture|malignant distal biliary obstruction]] from a pancreatic head mass, prefer **self-expandable metal stents over plastic** for durable drainage (coordinate with ERCP).
+- **Solid pancreatic mass ([[asge-2024-solid-pancreatic-masses|ASGE 2024]]):** **FNB over FNA** needles (Rec 1, strong/moderate); **22-gauge over 25-gauge** (Rec 2, conditional/moderate); **against routine rapid on-site evaluation (ROSE)** (Rec 4, conditional/low). Needle design, passes, specimen media and sampling technique: [[pancreatic-cancer#EUS Tissue Acquisition]].
+- **[[acg-2025-eus-quality|ACG/ASGE 2025]]:** in the meta-analytic subanalysis of RCTs where ROSE was available, FNB was **not** superior to FNA → **FNA with ROSE is acceptable; favor FNB when ROSE is unavailable or core tissue is needed**. 22 vs 25 gauge: 3 of 5 meta-analyses found no difference.
+- EUS-FNA sensitivity is **lower in chronic pancreatitis** (not quantified); elastography is emerging for this setting.
 
-The ≥87% sampling target rests on these pooled figures ([[acg-2025-eus-quality]]):
+Evidence behind the sampling and detection targets ([[acg-2025-eus-quality]]):
 
 | Measure | Value |
 |---|---|
-| Pooled diagnostic accuracy — **FNB** | **87% (95% confidence interval [CI] 85–89)** |
-| Pooled diagnostic accuracy — **FNA** | **80% (95% CI 78–82)** |
-| Pooled sensitivity / specificity (EUS-FNA, 33 studies; then 41 studies) | **85% (84–86) / 98% (97–99)**; in a later analysis **86.8% (85.5–87.9) / 95.8% (94.6–96.7)** |
-| EUS detection of pancreatic cancer | sensitivity **93–100%**, specificity **53–100%** |
-| EUS in suspected pancreatic cancer with **indeterminate multidetector computed tomography (CT)** (meta-analysis, 206 subjects; mean lesion 2.1 ± 0.12 cm) | sensitivity **85% (69–94)**, specificity **58% (40–74)** |
-| EUS-FNA in [[chronic-pancreatitis\|chronic pancreatitis]] | **sensitivity is lower** — stated qualitatively only; no number given by the source (elastography is being explored for this setting) |
-
-- [[acg-2025-eus-quality|ACG/ASGE 2025]]: FNB was **not** superior to FNA in the RCT subanalysis where ROSE was available → **FNA with ROSE is acceptable; favor FNB when ROSE is unavailable or core tissue is needed**. Needle gauge (22 vs 25) — meta-analyses conflict; most show no difference.
+| Pooled diagnostic accuracy — **FNB** vs **FNA** | **87% (95% confidence interval [CI] 85–89)** vs **80% (95% CI 78–82)** |
+| EUS-FNA, malignant cytology (33 studies) | sensitivity **85% (84–86)**, specificity **98% (97–99)**; prospective studies only (22): sensitivity **87% (86–88)** |
+| EUS-FNA (another meta-analysis, 41 studies) | sensitivity **86.8% (85.5–87.9)**, specificity **95.8% (94.6–96.7)** |
+| Suspected pancreatic cancer, **indeterminate multidetector computed tomography (CT)** (206 subjects; mean lesion 2.1 ± 0.12 cm) | sensitivity **85% (69–94)**, specificity **58% (40–74)** |
 
 ### Adverse Event Rate Benchmarks
 
-**Diagnostic EUS (including FNA/FNB/fine-needle injection/liver biopsy)** — indicator 19, grade 1C+:
+| Procedure ([[acg-2025-eus-quality]]) | Benchmark | Indicator / grade |
+|---|---|---|
+| Diagnostic EUS, incl. FNA/FNB/fine-needle injection/liver biopsy | Perforation **<0.5%** · infection **<1%** · [[acute-pancreatitis\|acute pancreatitis]] **<1%** · clinically significant bleeding **<1%** (**<5%** after liver biopsy) | 19 / 1C+ |
+| Pancreatic fluid collection drainage | Overall AEs **<10%** | 20 / 2C |
+| EUS-GBD | Overall AEs **<20%** | 20 / 2C |
+| EUS-BD | Overall AEs **<25%** | 20 / 2C |
+| EUS-GE and EDGE | Overall AEs **<15%** | 20 / 2C |
 
-- Perforation: <0.5%
-- Infection: <1%
-- [[acute-pancreatitis|Acute pancreatitis]]: <1%
-- Clinically significant bleeding: <1%
-- Clinically significant bleeding after liver biopsy: <5%
-
-**Interventional EUS** (overall AEs) — indicator 20, grade 2C:
-
-- Pancreatic fluid collection drainage: overall AEs <10%
-- EUS-GBD: overall AEs <20%
-- EUS-BD: overall AEs <25%
-- EUS-GE and EDGE: overall AEs <15%
-
-**Operator injury (endoscopist, not patient):** EUS-guided biliary interventions are done under fluoroscopy in a lead apron, which adds load to the trunk muscles and intervertebral discs — a commonly reported source of [[endoscopy-ergonomics|endoscopy-related injury (ERI)]]. Rates, the 2-piece apron, and the neutral monitor/bed-height setup are on that page. [[asge-2023-ergonomics]]
+- **Operator injury:** EUS-guided biliary interventions under fluoroscopy mean a lead apron, a commonly reported source of [[endoscopy-ergonomics|endoscopy-related injury]] (load on trunk muscles and intervertebral discs) ([[asge-2023-ergonomics]]).
 
 ---
 
 ## EUS in Pancreatic Cyst Evaluation
 
-From [[acg-2018-pancreatic-cysts]]:
+EUS-specific points from [[acg-2018-pancreatic-cysts|ACG 2018]]. Cyst types, fluid markers (carcinoembryonic antigen, amylase, cytology, KRAS/GNAS), the Rec 11 high-risk feature list and the surveillance grid live on [[pancreatic-cysts]].
 
-**Role of EUS in cyst diagnosis:**
+- **Not first-line** for a small cyst with a clear benign diagnosis (classic serous cystadenoma, asymptomatic pseudocyst in context).
+- **EUS imaging alone (no cyst fluid):** benign vs malignant correct 65%–96% of the time, similar to MRI and CT; adding EUS ± FNA to CT or MRI raised accuracy for cystic neoplasms by 36% and 54%.
 
-- EUS is NOT first-line for small, clearly benign cysts (classic serous cystadenoma (SCA) with microcystic/honeycomb appearance, asymptomatic pseudocyst in appropriate clinical context)
-- EUS is preferred when: (1) diagnosis is unclear, (2) high-risk features are present, (3) FNA/fluid analysis is needed to alter management
-- EUS imaging alone (without cyst fluid evaluation): accurate for benign vs. malignant **65–96%** of the time — similar to MRI and CT ([[acg-2018-pancreatic-cysts]])
-- Adding EUS±FNA to CT or magnetic resonance imaging (MRI) increases overall diagnostic accuracy for cystic neoplasms by 36% and 54%, respectively
-- Contrast-enhanced EUS can differentiate true mural nodule from mucin (true nodule: ill-defined borders, isoechoic/hyperechoic; mucin: smooth hyperechoic rim with hypoechoic center) — not FDA-approved for this indication
+**When EUS is the next step** (ACG 2018):
 
-**Cyst fluid analysis via EUS-FNA (Rec 6 — Conditional/VLow):**
+| Situation | EUS role | Rec / grade |
+|---|---|---|
+| Diagnosis unclear **and** result likely to alter management | EUS-FNA + cyst fluid analysis | Rec 6 · conditional, very low |
+| Intraductal papillary mucinous neoplasm (IPMN) or mucinous cystic neoplasm (MCN) with new-onset or worsening diabetes, or growth **>3 mm/year** | Short-interval MRI **or** EUS ± FNA | Rec 10 · conditional, very low |
+| IPMN/MCN with **any** Rec 11 feature ([[pancreatic-cysts]]) | EUS ± FNA and/or multidisciplinary referral | Rec 11 · strong, very low |
+| Patient cannot or chooses not to have MRI | EUS as primary surveillance tool (MRCP preferred otherwise) | Rec 13 · conditional, very low |
 
-| Marker | Best Use | Sensitivity | Specificity |
-|---|---|---|---|
-| Carcinoembryonic antigen (CEA; cutoff 192 ng/mL) | Identify mucinous cysts (intraductal papillary mucinous neoplasm [IPMN]/mucinous cystic neoplasm [MCN]) | 63% | 93% |
-| Amylase (<250 IU/L) | Exclude pseudocyst | High (excludes in 98%) | — |
-| Cytology | Detect high-grade dysplasia or cancer when imaging alone insufficient | 64.8% | 90.6% |
-| **KRAS and/or GNAS mutation** (highly sensitive techniques) | Identify IPMN/MCN | 84–96% | 80–100% |
-
-- Cyst fluid CEA cannot distinguish high-grade dysplasia or cancer from low-grade — do not use alone for surgical decision-making.
-- **Molecular testing is gated, not routine:** KRAS/GNAS is **costly and does not determine cancer risk**. ACG 2018 advises analysing these mutations only *"in cases in which the diagnosis is unclear, and a change in diagnosis will alter management."* Integrating molecular testing with cyst clinical features raises sensitivity/specificity for identifying IPMN/MCN.
-
-*Antibiotic prophylaxis for EUS-FNA of pancreatic cysts: see [[#Preprocedure]] above.*
-
-**EUS as surveillance modality — the EUS-specific point:**
-
-- EUS is an acceptable **primary** surveillance tool for patients who cannot have, or prefer not to have, [[mri-mrcp|MRI/MRCP]]; above 3 cm the guideline pairs it with MRI in alternation rather than using either alone.
-
-> **The size-by-interval surveillance grid, the Rec 11 high-risk feature list, and the Rec 10 short-interval triggers are on [[pancreatic-cysts]]** — along with the **carbohydrate antigen 19-9 (CA 19-9) >37 U/mL** cutoff behind "significantly elevated" and the **6-month** short-interval figure. Note that cyst **growth rate is a Rec 10 trigger** (short-interval imaging), **not** a Rec 11 referral trigger. Go there to decide; use this page for how the EUS itself is done.
+- Antibiotics for cyst FNA: [[#Preprocedure]].
 
 ---
 
 ## EUS Criteria for Chronic Pancreatitis
 
-EUS is the most sensitive test for early/minimal-change [[chronic-pancreatitis|chronic pancreatitis (CP)]] and the least specific — use it only when cross-sectional imaging is non-diagnostic, and **never as the sole basis for diagnosis**. Which CP decisions follow the grade: [[chronic-pancreatitis]].
+EUS shows subtle structural change before other imaging or function tests, but specificity is poor ([[apa-2014-chronic-pancreatitis|American Pancreatic Association (APA) 2014]]). **Never diagnose CP on minimal EUS criteria alone**; with **>2 and <5** features, a definitive diagnosis must include pancreatic function testing and MRI/secretin-MRCP. Which CP decisions follow the result, and the morphology grade: [[chronic-pancreatitis]].
 
 ### Conventional (unweighted) criteria
 
-All features count equally and you count them; this is still what [[apa-2014-chronic-pancreatitis|APA 2014]] grades morphology from (Table 4).
+All features count equally; APA 2014 still grades morphology from this count (Table 6).
 
-| # | Feature | Compartment |
-|---|---|---|
-| 1 | Hyperechoic foci | Parenchymal |
-| 2 | Hyperechoic strands | Parenchymal |
-| 3 | Lobular contour | Parenchymal |
-| 4 | Cysts | Parenchymal |
-| 5 | Main duct dilatation — **>3 mm head, >2 mm body, >1 mm tail** | Ductal |
-| 6 | Duct irregularity | Ductal |
-| 7 | Hyperechoic duct margins | Ductal |
-| 8 | Visible side branches | Ductal |
-| 9 | Stones | Ductal |
+| Compartment | Features (9 in all) |
+|---|---|
+| Parenchymal | Hyperechoic foci · hyperechoic strands · lobular contour · cysts |
+| Ductal | Main duct dilatation (**>3 mm head, >2 mm body, >1 mm tail**) · duct irregularity · hyperechoic duct margins · visible side branches · stones |
 
-- The list is **9** features; some endosonographers add **enlarged pancreas** and **narrowing of the pancreatic duct**.
-- **Counting:** **≥5 features reliably establishes** CP, **absence of all features reliably excludes** it. APA's caveat: some features are physiologic, so that threshold **may not be appropriate** — **1–2 features = normal gland**, **3–4 may indicate early/mild CP**; the ideal threshold has never been firmly established (strong recommendation, low-quality evidence).
-- **Most specific features regardless of age:** ductal or parenchymal calculi, duct narrowing, duct dilatation, or **>3 features**.
-- Morphology grade from these counts (APA Table 6): **0–2 = equivocal · 3–4 = mild · ≥5 = moderate.**
+- Some endosonographers add **enlarged pancreas** and **narrowing of the pancreatic duct**.
+- **Counting (APA Topic 5 Statement 1; strong, low):** ideal threshold never firmly established, but **≥5 features strongly suggests** and **≤2 strongly refutes** CP. Because some features are physiologic, **1–2 features** may be regarded as a normal gland and **3–4** may indicate early/mild CP.
+- **Most specific regardless of age:** ductal or parenchymal calculi, duct narrowing, duct dilatation, or **>3 features**.
+- Features also arise with aging, normal variants and asymptomatic fibrosis (Statement 2), and interobserver agreement is poor — good only for duct dilatation and lobularity (Statement 3). APA: **err toward stricter criteria**, accepting some missed diagnoses, to avoid over-diagnosis and risky therapy.
 
 ### Rosemont classification
 
-Weighted consensus system (32 endosonographers, two-thirds agreement threshold) that replaced "count the features". Features are **Major A**, **Major B** or **minor**, and combinations map to four diagnostic categories.
+Weighted consensus system (32 endosonographers). Features are **Major A**, **Major B** or **minor**; the combinations that make **consistent / suggestive / indeterminate / normal** are tabled on [[chronic-pancreatitis#Rosemont classification (EUS)]].
 
 | Feature | Compartment | Definition ([[catalano-2009-rosemont-classification]]) | Weight |
 |---|---|---|---|
@@ -236,7 +203,7 @@ Weighted consensus system (32 endosonographers, two-thirds agreement threshold) 
 | Main pancreatic duct (MPD) calculi | Ductal | Echogenic structure(s) **within the MPD, with acoustic shadowing** | **Major A** |
 | Lobularity **with** honeycombing | Parenchymal | **≥3 contiguous** lobules | **Major B** |
 | Lobularity with **non-contiguous** lobules | Parenchymal | **≥3 noncontiguous** lobules | Minor |
-| Hyperechoic foci **without** shadowing | Parenchymal | Echogenic foci **≥2 mm in both dimensions, no shadowing**; **≥3 needed** | Minor |
+| Hyperechoic foci **without** shadowing | Parenchymal | Echogenic foci **≥2 mm in both dimensions, no shadowing** (Table 2; the body text says ≥3 mm); **≥3 needed** | Minor |
 | Hyperechoic stranding | Parenchymal | Hyperechoic lines **≥3 mm long in ≥2 different directions**; **≥3 strands needed** | Minor |
 | Cysts | Parenchymal | Anechoic, rounded/elliptical, **≥2 mm short axis**, ± septations | Minor |
 | MPD dilation — **body ≥3.5 mm** or **tail >1.5 mm** | Ductal | — | Minor |
@@ -249,48 +216,39 @@ Weighted consensus system (32 endosonographers, two-thirds agreement threshold) 
 > [!pitfall] Where you look decides whether the feature counts
 > **Only three features may be assessed anywhere in the gland** — hyperechoic foci with shadowing, cysts, and ductal calculi. **Lobularity is scored in the body and tail only**, because the head is relatively hypoechoic; stranding is scored in the body, tail and ventral pancreas. Stranding in the **ventral pancreas alone** is not a nonspecific finding; stranding in **both** dorsal and ventral is. ([[catalano-2009-rosemont-classification]])
 
-**Diagnostic categories** ([[catalano-2009-rosemont-classification]], Table 4 — made **in the appropriate clinical setting**):
-
-| Category | Qualifying combinations |
-|---|---|
-| **Consistent with CP** | **2 Major A** · **or** 1 Major A **+** Major B · **or** 1 Major A **+ ≥3 minor** |
-| **Suggestive of CP** † | 1 Major A **+ <3 minor** · **or** Major B **+ ≥3 minor** · **or** **≥5 minor (any)** |
-| **Indeterminate for CP** † | **3–4 minor, no major** · **or** **Major B alone** or with **<3 minor** |
-| **Normal** | **≤2 minor ‡, no major features** |
-
-- † **"Suggestive" and "indeterminate" are not diagnoses — both require confirmation** by another study ([[ercp|endoscopic retrograde cholangiopancreatography (ERCP)]], computed tomography [CT], magnetic resonance imaging [MRI], or pancreatic function testing).
-- ‡ ⚠ **"Normal" excludes cysts, dilated MPD and side branches, hyperechoic non-shadowing foci, and major features** — any one of these and the exam is **not normal**, even with ≤2 minor features.
 - Only two Major A features exist and both require **acoustic shadowing** — the same foci without shadowing drop to minor. Lobularity is **never** Major A. (APA 2014's text calls lobularity Major A; that contradicts the rest of its own paragraph and the primary consensus — the table above is correct.)
 - **Expert opinion only** — never validated against histology, not shown superior to the conventional criteria, and derived on **radial** EUS ([[apa-2014-chronic-pancreatitis]], [[catalano-2009-rosemont-classification]]).
-- **Low specificity:** aging, anatomic variants and asymptomatic non-diagnostic fibrosis all produce features — such fibrosis is in up to **60% of alcoholics with no clinical CP**, against a **2%–5%** lifetime CP risk. Interobserver agreement is good only for duct dilatation (**κ 0.60**) and lobularity (**κ 0.51**); final diagnosis of CP **κ 0.45**. APA's posture: **err toward more stringent criteria**, accepting missed diagnoses, to avoid over-diagnosis and risky therapy.
 
 ---
 
 ## EUS in Mediastinal Adenopathy / Lung-Cancer Staging
 
-From [[asge-2011-eus-mediastinal-adenopathy]]:
+From [[asge-2011-eus-mediastinal-adenopathy|ASGE 2011]].
 
-**Accessible vs inaccessible nodal stations:**
+**Reach:**
 
-- Linear EUS reaches **posterior and inferior mediastinal** nodes — stations 8, 9 and posterior 7 — and paratracheal **4L**. Station 4R usually not unless enlarged; aortopulmonary window (#5) only if enlarged (EUS-FNA accuracy 66% in one series); #6 only by transaortic needle passage, safety not yet established.
-- **Anterior upper mediastinal** nodes are inaccessible to EUS (tracheal air blocks the ultrasound window) → sample by **endobronchial ultrasound-guided FNA (EBUS-FNA)**.
+- **EUS:** stations 8, 9, posterior 7 and paratracheal **4L**; 4R usually not unless enlarged; aortopulmonary window (station 5) only if enlarged (EUS-FNA accuracy 66% in one series); station 6 only transaortic, safety not established.
+- **Anterior upper mediastinum is inaccessible to EUS** (tracheal air blocks the window) → endobronchial ultrasound (EBUS) reaches anterior and superior nodes.
+- Sample first the site that would give the **highest stage**.
 
-**EUS-FNA and EBUS-FNA are complementary** for non-small cell lung cancer (NSCLC) staging:
+**Recommendations** (the document's numbering; *suggest* = weaker, *recommend* = stronger; evidence ⊕⊕◯◯ low, ⊕◯◯◯ very low):
 
-- Each modality alone has a high **false-negative rate** → a negative EUS/EBUS does not exclude nodal disease; surgical confirmation is required before denying resection.
-- **Combined EUS-FNA/EBUS-FNA** achieves a negative predictive value comparable to mediastinoscopy, and is safe/potentially more cost-effective — but dual expertise is not widely available.
-- **Station 5 (aortopulmonary window):** EUS-FNA is a safe, cost-effective first-line approach.
+| # | Situation | ASGE 2011 | Evidence |
+|---|---|---|---|
+| 1 | Known/suspected potentially resectable lung cancer **with** mediastinal adenopathy on imaging | Suggest **EUS-FNA** for paraesophageal, posterior and inferior mediastinal nodes (if expertise available); **EBUS-FNA** for paratracheal nodes if it adds to staging | ⊕⊕◯◯ |
+| 2 | Same, **no** mediastinal adenopathy on imaging | Suggest **combined EUS-FNA/EBUS-FNA** — negative predictive value comparable to mediastinoscopy; dual expertise not readily available | ⊕⊕◯◯ |
+| 3 | Station 5 nodes need evaluation | Suggest **EUS-FNA** as a safe, cost-effective first-line approach | ⊕⊕◯◯ |
+| 4 | Suspected lymphoma | Suggest **flow cytometry**, plus **core biopsy** if technically possible (immunophenotyping and histology needed for diagnosis and subtyping) | ⊕⊕◯◯ |
+| 5 | Suspected infected nodes | **Recommend** special stain and culture (e.g. acid-fast stain, fungal culture) | ⊕◯◯◯ |
 
-**Specimen handling by suspected diagnosis — decide before the needle passes:**
-
-| Suspected | Send the aspirate for |
-|---|---|
-| Lymphoma | **Flow cytometry**, plus **core biopsy** when technically possible — immunophenotyping and histology are needed for diagnosis and subtyping |
-| **Infected node** (granulomatous/mycobacterial/fungal disease) | **Special stain and culture** — eg, acid-fast stain, fungal culture |
+> [!pitfall] A negative EUS or EBUS does not clear the mediastinum
+> Each modality alone has a high false-negative rate, which warrants surgical confirmation before proceeding with lung-cancer resection (Rec 1, [[asge-2011-eus-mediastinal-adenopathy]]).
 
 ---
 
 ## Technique
+
+- **Tissue acquisition from a solid pancreatic mass** (needle, suction, fanning, passes, specimen media): [[pancreatic-cancer#EUS Tissue Acquisition]].
 
 **Linear EUS of the pancreas — station-wise approach** (teaching review, not a guideline; [[chavan-2023-linear-eus-pancreas-anatomy]]). Find each station's **homebase** first, then trace the gland with clockwise/anticlockwise torque and minimal push/pull; scan from **all** stations.
 
@@ -308,7 +266,7 @@ From [[asge-2011-eus-mediastinal-adenopathy]]:
 
 ## See Also
 
-[[pancreatic-cysts]], [[pancreatic-cancer]], [[pancreatic-cancer-screening]], [[ercp]], [[cholangioscopy]], [[subepithelial-lesion]], [[liver-biopsy]], [[choledocholithiasis]], [[acute-pancreatitis]], [[recurrent-acute-pancreatitis]], [[chronic-pancreatitis]], [[biliary-stricture]], [[eus-guided-biliary-drainage]], [[eus-guided-gallbladder-drainage]], [[pancreatic-fluid-collection-drainage]], [[interventional-eus-vascular]], [[antibiotic-prophylaxis-endoscopy]], [[mri-mrcp]], [[gastric-outlet-obstruction]], [[bariatric-surgery]], [[celiac-plexus-block]], [[endoscopy-ergonomics]], [[endoscopy-sedation]]
+[[pancreatic-cysts]], [[pancreatic-cancer]], [[pancreatic-cancer-screening]], [[ercp]], [[cholangioscopy]], [[subepithelial-lesion]], [[liver-biopsy]], [[choledocholithiasis]], [[acute-pancreatitis]], [[recurrent-acute-pancreatitis]], [[chronic-pancreatitis]], [[biliary-stricture]], [[eus-guided-biliary-drainage]], [[eus-guided-gallbladder-drainage]], [[eus-gastroenterostomy]], [[pancreatic-fluid-collection-drainage]], [[interventional-eus-vascular]], [[antibiotic-prophylaxis-endoscopy]], [[mri-mrcp]], [[gastric-outlet-obstruction]], [[bariatric-surgery]], [[celiac-plexus-block]], [[endoscopy-ergonomics]], [[endoscopy-sedation]]
 
 ---
 

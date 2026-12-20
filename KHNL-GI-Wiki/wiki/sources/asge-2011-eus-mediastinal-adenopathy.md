@@ -25,7 +25,7 @@ American Society for Gastrointestinal Endoscopy (ASGE) guideline on endoscopic u
 ## Key Findings / Claims
 
 - Linear EUS reaches stations 8, 9, posterior 7 and 4L; #5 only if enlarged (EUS-FNA accuracy 66% in one series), 4R usually not unless enlarged, #6 only transaortically (safety unstudied). Anterior upper mediastinum is inaccessible to EUS (tracheal air) → use EBUS.
-- EUS-FNA and EBUS-FNA are safe and potentially more cost-effective than mediastinoscopy, but each individually has a high false-negative rate → surgical confirmation before resection is precluded.
+- EUS-FNA and EBUS-FNA are safe and potentially more cost-effective than mediastinoscopy, but each has a high false-negative rate that warrants surgical confirmation before proceeding with resection.
 - Combined EUS-FNA/EBUS-FNA achieves a negative predictive value comparable to mediastinoscopy for NSCLC staging.
 - EUS-FNA is a safe, cost-effective first-line approach for station 5 (aortopulmonary window) nodes.
 - For suspected lymphoma, send specimens for flow cytometry and obtain core biopsy when technically possible (immunophenotyping/histology needed for diagnosis and subtyping).

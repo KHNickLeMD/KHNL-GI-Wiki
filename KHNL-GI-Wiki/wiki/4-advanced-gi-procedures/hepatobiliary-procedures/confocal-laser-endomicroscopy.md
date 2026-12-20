@@ -3,9 +3,10 @@ title: "Confocal Laser Endomicroscopy"
 category: advanced-procedure
 tags: [confocal-laser-endomicroscopy, cle, pcle, ncle, optical-biopsy, biliary-stricture, barretts-esophagus, pancreatic-cysts]
 created: 2026-06-04
-updated: 2026-12-19
+updated: 2026-12-20
 sources: [acg-2023-biliary-strictures, asge-2023-indeterminate-biliary-strictures, acg-2015-psc, acg-2022-barretts, asge-2019-barretts-screening-surveillance, aga-2022-barretts-new-technology, aga-2016-low-grade-dysplasia-barretts, acg-2018-pancreatic-cysts, asge-2015-scenic-ibd-dysplasia, asge-2015-benign-pancreatic-disease, aga-2022-diet-ibs]
 quality_reviewed: 2026-11-15
+verified: 2026-12-20
 ---
 
 **Confocal laser endomicroscopy (CLE)** = real-time, high-magnification in vivo imaging of the mucosa or duct wall — an "optical biopsy," read at the time of endoscopy. Blue laser light illuminates the tissue after **intravenous fluorescein** ([[acg-2022-barretts|American College of Gastroenterology (ACG) 2022]]).
@@ -59,7 +60,7 @@ quality_reviewed: 2026-11-15
 | Pancreatic cysts — nCLE, serous cystadenoma (SCA) vs other cyst types | Sensitivity / specificity | 59%–69% / 100% | [[acg-2018-pancreatic-cysts\|ACG 2018]] |
 | Pancreatic cysts — nCLE, intraductal papillary mucinous neoplasm (IPMN) / mucinous cystic neoplasm (MCN) vs other cyst types; prospective single center | Sensitivity | 80%, with excellent specificity | [[acg-2018-pancreatic-cysts\|ACG 2018]] |
 
-- BE: heterogeneity is high in the pooled estimates (I² 31.6% for sensitivity, 90.1% for specificity) ([[acg-2022-barretts]]).
+- BE: heterogeneity of the pooled estimates — I² 31.6% for sensitivity, 90.1% for specificity ([[acg-2022-barretts]]).
 
 ## Interpretation — Miami and Paris Criteria (Biliary)
 

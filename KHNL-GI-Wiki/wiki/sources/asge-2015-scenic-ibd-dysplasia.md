@@ -3,7 +3,8 @@ title: "SCENIC International Consensus Statement on Surveillance and Management 
 category: source
 tags: [ibd, ulcerative-colitis, crohns, dysplasia, colorectal-cancer, surveillance, chromoendoscopy, colonoscopy]
 created: 2026-06-22
-updated: 2026-09-29
+updated: 2026-12-20
+verified: 2026-12-20
 sources: []
 raw: "GI Guidelines/ASGE/ASGE 2015 SCENIC Dysplasia Surveillance in IBD.pdf"
 ---
@@ -22,7 +23,7 @@ SCENIC (**S**urveillance for **C**olorectal **E**ndoscopic **N**eoplasia **D**et
 
 The panel standardized terminology (modified Paris classification): dysplasia is described as **visible** (polypoid — pedunculated/sessile; or nonpolypoid — superficial elevated/flat/depressed, with descriptors for ulceration and distinct vs indistinct border) or **invisible** (found on random/non-targeted biopsy). The terms **DALM (dysplasia-associated lesion or mass), adenoma-like, and non-adenoma-like were explicitly abandoned**. "Endoscopically resectable" requires distinct margins, apparent complete removal, histologic confirmation of complete removal, and dysplasia-free biopsies of adjacent mucosa.
 
-For detection, the panel favored **high-definition over standard-definition** white-light colonoscopy and **chromoendoscopy** (methylene blue or indigo carmine dye spray) over white-light, while finding insufficient evidence to recommend narrow-band imaging (NBI) over white-light or over chromoendoscopy. For management, the major shift is away from reflexive colectomy: after complete endoscopic removal of resectable polypoid or nonpolypoid visible dysplasia, **continued surveillance colonoscopy is favored over colectomy**. Endoscopically invisible dysplasia confirmed by a gastrointestinal (GI) pathologist warrants referral to an endoscopist with IBD-surveillance/chromoendoscopy expertise.
+For detection, the panel favored **high-definition over standard-definition** white-light colonoscopy and **chromoendoscopy** (methylene blue or indigo carmine dye spray) over white-light, while NBI (narrow-band imaging) is **not suggested in place of** white-light (standard- or high-definition) or chromoendoscopy. For management, the major shift is away from reflexive colectomy: after complete endoscopic removal of resectable polypoid or nonpolypoid visible dysplasia, **continued surveillance colonoscopy is favored over colectomy**. Endoscopically invisible dysplasia confirmed by a gastrointestinal (GI) pathologist → referral is **suggested** to an endoscopist with IBD-surveillance/chromoendoscopy expertise.
 
 ## Key Findings / Claims
 
@@ -56,6 +57,8 @@ For detection, the panel favored **high-definition over standard-definition** wh
 - [[primary-sclerosing-cholangitis]] — primary sclerosing cholangitis (PSC)-IBD high-risk annual surveillance already cites chromoendoscopy when only SD available.
 
 ## Contradictions / Open Questions
-- SCENIC did not address **surveillance intervals** or risk stratification (timing left to other guidelines, e.g. American College of Gastroenterology [ACG]/AGA).
+- SCENIC did not address general **surveillance intervals** or risk stratification (timing left to other guidelines, e.g. American College of Gastroenterology [ACG]/AGA).
+- **After resection of visible dysplasia (Statements 7–8 discussion, ungraded):** larger sessile or nonpolypoid lesions removed piecemeal or by endoscopic mucosal resection (EMR)/endoscopic submucosal dissection (ESD) → probably return at **~3–6 months**, then longer intervals (e.g., yearly) if the first repeat colonoscopy is negative; smaller polypoid lesions resected en bloc → may return at **1-year** intervals.
+- Confirmation of dysplasia by a **second pathologist** "seems appropriate" before major diagnostic and therapeutic interventions (ungraded).
 - Whether the extra lesions found by chromoendoscopy carry the same CRC risk as historically described dysplasia is unknown.
 - The role of **random biopsies** when HD chromoendoscopy is used was not resolved (panel did not eliminate random biopsies); subsequent guidelines continue to debate targeted-only vs targeted + random.

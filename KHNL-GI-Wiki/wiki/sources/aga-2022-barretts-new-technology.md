@@ -3,7 +3,8 @@ title: "AGA Clinical Practice Update on New Technology and Innovation for Survei
 category: source
 tags: [barretts-esophagus, esophageal-adenocarcinoma, screening, surveillance, chromoendoscopy, wats-3d, tissuecypher, cytosponge, nonendoscopic-screening, risk-stratification, foregut]
 created: 2026-09-21
-updated: 2026-09-21
+updated: 2026-12-20
+verified: 2026-12-20
 sources: []
 raw: "GI Guidelines/AGA/AGA 2022 CPU New Technology for Barrett's Screening & Surveillance.pdf"
 ---
@@ -114,7 +115,7 @@ This CGIT/AGA expert review updates how patients are **selected for** Barrett's 
 
 The panel therefore proposes a screening approach **not restricted to patients with GERD**: any 3 of the established risk factors (male, non-Hispanic white, age >50, smoking history, chronic GERD, obesity, family history of BE/EAC) may prompt screening endoscopy, with GERD demoted from a prerequisite to one risk factor among several. Nonendoscopic cell-collection devices (Cytosponge, EsoCheck, EsophaCap) are endorsed as an option; transnasal endoscopy is acknowledged but remains costly, expert-dependent, and unattractive to patients.
 
-For the examination itself the panel anchors quality on **high-definition white light endoscopy (HD-WLE) plus virtual chromoendoscopy** (preferred over dye-based chromoendoscopy [CE] on availability, cost, and practicality), adequate inspection time, Prague and Paris reporting, and **Seattle-protocol sampling**, with wide-area transepithelial sampling with computer-assisted 3-dimensional analysis (WATS-3D) as an adjunct and endomicroscopy as an adjunctive imaging technique that is **not required** for a high-quality exam. A 10-step approach to the high-quality BE examination is given in Table 1. Adherence is the weak link: in a registry of 58,709 endoscopies nearly 20% were non-adherent to the Seattle protocol, and non-adherence rose 31% with every 1-cm increase in BE length.
+For the examination itself the panel anchors quality on **high-definition white light endoscopy (HD-WLE) plus virtual chromoendoscopy** (preferred over dye-based chromoendoscopy [CE] on availability, cost, and practicality), adequate inspection time, Prague and Paris reporting, and **Seattle-protocol sampling**, with wide-area transepithelial sampling with computer-assisted 3-dimensional analysis (WATS-3D) as an adjunct and endomicroscopy as an adjunctive imaging technique that is **not required** for a high-quality exam. A 10-step approach to the high-quality BE examination is given in Table 1. Adherence is the weak link: in a registry of 58,709 endoscopies nearly 20% were non-adherent to the Seattle protocol, and the odds of non-adherence rose 31% with every 1-cm increase in BE length.
 
 Risk stratification is the document's most novel content. A commercially available **tissue systems pathology assay (TissueCypher)** quantifying 9 protein biomarkers plus nuclear morphology and tissue architecture on routine formalin-fixed biopsies stratifies nondysplastic BE (NDBE) into low/intermediate/high risk for progression; the **Progression in Barrett's Esophagus score** is described as the only validated *clinical* model. Follow-up advice is conventional and concordant with prior guidelines — at least daily proton pump inhibitor (PPI), NDBE surveillance in 3 to 5 years — except for post–endoscopic eradication therapy (EET) sampling, where the panel endorses a **simplified** biopsy strategy (esophagogastric junction [EGJ], gastric cardia, distal 2 cm of neosquamous epithelium, plus all visible lesions) rather than random biopsies every 1 cm along the entire original segment.
 
@@ -144,7 +145,7 @@ Risk stratification is the document's most novel content. A commercially availab
 ### Screening — Who and How
 
 - **Case for change:** <20% of US patients diagnosed with EAC have a preceding BE diagnosis; up to 90% of patients with EAC have never had a BE diagnosis.
-- **BE prevalence in GERD:** 3% (meta-analysis of 49 studies); increases with each additional risk factor. **Highest prevalence with family history: 23.4%.**
+- **BE prevalence in GERD:** 3% (meta-analysis of 49 studies); increases with each additional risk factor. **Highest prevalence with family history plus GERD: 23.4%.**
 - **"Chronic GERD" as used by current guidelines:** symptoms (heartburn or regurgitation) for **>5 years**, or occurring **frequently (weekly or greater)**.
 - **Risk factors cited by current guidelines:** chronic GERD **and at least 2 of** — age >50, male gender, Caucasian race, smoking, obesity, family history of BE or EAC. The panel's BPA #1 instead requires **≥3 risk factors with no GERD prerequisite**.
 - **Miss rate of current criteria (prevalent-EAC cohorts):** US n=663, **54.9%** not identified; UK n=645, **38.9%** not identified. Reason for not meeting criteria = **lack of symptomatic GERD** in US 86.5%, UK 61.4%. A second US veterans study: **>50%** of patients with EAC did not have frequent GERD symptoms and would not meet current criteria.
@@ -161,7 +162,7 @@ Risk stratification is the document's most novel content. A commercially availab
 - **Post-endoscopy neoplasia:** a high proportion of HGD/EAC is diagnosed **within the first year** after the index endoscopy that diagnosed BE. An international working group standardized the terms **post-endoscopy esophageal adenocarcinoma** (EAC detected before the next recommended surveillance endoscopy in a patient with NDBE) and **post-endoscopy esophageal neoplasia** (HGD/EAC so detected).
 - **Prague and Paris classifications:** the panel suggests routine use as **surrogates for performance of a high-quality exam**, explicitly acknowledging their impact on critical outcomes (improved detection of BE-associated neoplasia) **has not been assessed**.
 - **Seattle protocol** — 4-quadrant biopsies every 1–2 cm plus target biopsies of visible lesions: associated with a higher dysplasia detection rate (**relative risk 2.75**). Odds of detecting dysplasia **decreased with nonadherence (odds ratio [OR] 0.53; 95% confidence interval [CI] 0.35–0.82)**.
-- **Adherence data:** national quality benchmarking registry of **58,709 endoscopies** — nearly **20%** non-adherent to the Seattle protocol; non-adherence increased by **31% with every 1-cm increase** in BE length.
+- **Adherence data:** national quality benchmarking registry of **58,709 endoscopies** — nearly **20%** non-adherent to the Seattle protocol; the **odds** of non-adherence increased by **31% with every 1-cm increase** in BE length.
 - Endoscopists **can** meet the Seattle criterion "if they prefer not to sample a visible lesion and refer the patient for endoscopic resection."
 - **WATS-3D**: abrasive brush sampling larger esophageal surface areas; specimens preserve 3-dimensional tissue aspects; analyzed by software using **convoluted neural networks** to identify abnormal cells, **confirmed by an expert pathologist**.
   - Systematic review + meta-analysis of **7 studies**: **incremental yield for dysplasia detection 7.2%**.
@@ -173,7 +174,7 @@ Risk stratification is the document's most novel content. A commercially availab
   - When such samples are obtained, **document the presence and severity of the esophagitis visualized**.
   - **Twice-daily** PPI (rather than once daily) was suggested to maximize efficacy given the limited downside of a **short** course.
   - **8 weeks** chosen as the typical duration of most PPI trials for healing of esophagitis and as recommended by prior guidelines.
-  - The panel noted a relook endoscopy may be **more useful for Los Angeles Grade C and D** esophagitis.
+  - The panel noted a relook endoscopy is **only needed for Los Angeles Grade C and D** esophagitis.
   - Indication for the repeat endoscopy: **document healing** of esophagitis and **assess for features of malignancy**. Follow-up esophagogastroduodenoscopy (EGD) may reveal **underlying Barrett's in up to 10% to 12%** of patients.
 
 ### Advanced Imaging Performance
@@ -198,7 +199,7 @@ Risk stratification is the document's most novel content. A commercially availab
 - **Sensitivity 30.4%, specificity 95%** for detecting progression in NDBE; **sensitivity increases to 50% if multiple levels are examined**.
 - Spatial-temporal analysis: a **high-risk score** was associated with a progression rate of **6.9% — similar to LGD**.
 - Markov modeling: risk stratification becomes **cost-effective after 5 years**, with an incremental cost-effectiveness ratio of **$52,483/quality-adjusted life year**.
-- Pooled analysis of international studies, **472 patients with NDBE**: a high TissueCypher risk score was a **3rd independent predictor** for progression to HGD/EAC (**OR 14.2; 95% CI 5–39; P<.001**).
+- Pooled analysis of international studies, **472 patients with NDBE**: a high TissueCypher risk score was a **strong independent predictor** for progression to HGD/EAC (**OR 14.2; 95% CI 5–39; P<.001**).
 
 **Progression in Barrett's Esophagus (PIB) score — BPA #10:**
 
@@ -207,7 +208,7 @@ Risk stratification is the document's most novel content. A commercially availab
 - Factors significantly associated with progression: **baseline confirmed LGD, male sex, smoking, and BE length**.
 - Discrimination: **c-statistic 0.76 (95% CI 0.72–0.80; P<.001)**.
 
-| PIB risk group | Annual rate of progression to HGD/EAC |
+| PIB risk group | Rate of progression to HGD/EAC (no time unit given) |
 |---|---|
 | High | **2.1%** |
 | Intermediate | **0.73%** |
@@ -243,7 +244,7 @@ Risk stratification is the document's most novel content. A commercially availab
 - **Evidence for the simplified protocol (BPA #15):** 3 studies, **1235 patients** achieving complete eradication of intestinal metaplasia (CE-IM), **233 recurrences** — aggregate recurrence rate **18.9%**.
   - The majority of **nonvisible** recurrence of intestinal metaplasia occurred **at the esophagogastric junction**; most recurrences in the **tubular esophagus were visible**.
   - Using the BPA #15 strategy, **98% (228/233)** of all recurrences could be identified.
-- **Exception — short segments:** for a **BE length <2 cm**, the traditional **1-cm approach was still felt reasonable**, given the potential for **subsquamous/tangential extension up to 1 cm beyond the proximal end of the squamocolumnar junction**.
+- **Short segments:** for a **BE length <2 cm**, the panel felt **this simplified approach was still reasonable**, given the potential for **subsquamous/tangential extension up to 1 cm beyond the proximal end of the squamocolumnar junction**.
 - The panelists recognized the value of obtaining **cardia biopsies** to assess for dysplasia. All visible lesions in the cardia and tubular esophagus should be **biopsied separately**.
 
 ---
@@ -288,7 +289,7 @@ flowchart TD
 
 ## Relevance to Wiki
 
-- **[[barretts-esophagus]]** — the primary page updated. Adds: the ≥3-risk-factor, GERD-optional screening proposition (BPA #1) and the data behind it; nonendoscopic cell-collection devices by name (BPA #2); the VC-vs-HD-WLE detection numbers (RR 1.44); the ESGE/UEG ≥7-minute / ≥1-minute-per-cm inspection-time figures; Seattle-protocol adherence data (58,709-endoscopy registry, OR 0.53, RR 2.75); WATS-3D incremental yield 7.2% and kappa 0.86; the erosive-esophagitis biopsy rule with its 8-week twice-daily PPI qualifier and 10%–12% underlying-BE yield; the **corrected TissueCypher composition (9 biomarkers, score 1–10)** and its full performance data; the **PIB score** with its components and per-stratum annual progression rates; expert-pathology-review change rate of 55%; PPI progression data; and the post-EET simplified biopsy strategy with its 98% recurrence-capture and the **<2 cm exception**.
+- **[[barretts-esophagus]]** — the primary page updated. Adds: the ≥3-risk-factor, GERD-optional screening proposition (BPA #1) and the data behind it; nonendoscopic cell-collection devices by name (BPA #2); the VC-vs-HD-WLE detection numbers (RR 1.44); the ESGE/UEG ≥7-minute / ≥1-minute-per-cm inspection-time figures; Seattle-protocol adherence data (58,709-endoscopy registry, OR 0.53, RR 2.75); WATS-3D incremental yield 7.2% and kappa 0.86; the erosive-esophagitis biopsy rule with its 8-week twice-daily PPI qualifier and 10%–12% underlying-BE yield; the **corrected TissueCypher composition (9 biomarkers, score 1–10)** and its full performance data; the **PIB score** with its components and per-stratum progression rates; expert-pathology-review change rate of 55%; PPI progression data; and the post-EET simplified biopsy strategy with its 98% recurrence-capture and the **<2 cm** note.
 - **[[esophageal-adenocarcinoma]]** — the screening-failure statistics (<20% of EAC preceded by a BE diagnosis; up to 90% never diagnosed with BE; >50% of veterans with EAC had no frequent GERD symptoms) belong in the epidemiology/screening context there.
 - **[[confocal-laser-endomicroscopy]]** — supplies per-lesion pooled sensitivity/specificity (77%/89%) and the additional-detection-rate-vs–narrow-band imaging figure (19.3%), plus the panel's "adjunctive, not required, best in expert centers" position and BPA #5.
 - **[[proton-pump-inhibitors]]** — BE chemoprevention effect sizes (OR 0.29; HR 0.32), AspECT interpretation and its limitations, and the "causality inadequate except enteric infection" harms position.
@@ -306,7 +307,7 @@ flowchart TD
 1. **TissueCypher biomarker count and score range.** [[barretts-esophagus]] currently states "15-biomarker tissue systems pathology risk score (0–10)." This source states **9 protein-based biomarkers** (p16, p53, AMACR, Cytokeratin 20, CD68, COX-2, HIF-1alpha, HER2, CD45Ro) plus nuclear morphology and tissue architecture, and a numeric score **from 1 to 10**. The wiki figure is not supported by this document; the page's own cited source ([[aga-2025-barretts-surveillance]]) should be re-checked before either number is asserted.
 2. **Screening criteria — GERD as prerequisite.** [[barretts-esophagus]] presents the ACG 2022 rule (chronic GERD **plus** ≥3 risk factors) and the ASGE 2019 strata. This source explicitly **removes GERD as a prerequisite**, making it one of the risk factors, with ≥3 of any of them sufficient. The page currently has no representation of this position. Per source priority, ACG 2022 and AGA 2025 are newer/equal-tier and govern where they speak; but the AGA 2022 position is a distinct, named alternative and should be surfaced.
 3. **WATS-3D endorsement.** The wiki notes ASGE 2019 as "the only society endorsing it" (per AGA 2025 Rec 4's no-recommendation). This AGA 2022 clinical practice update (CPU) **does** endorse WATS-3D as an adjunctive technique (BPA #7), so the "only society" phrasing on [[barretts-esophagus]] is now inaccurate and needs qualification — AGA's own 2022 CPU endorsed it before the 2025 guideline declined to make a recommendation.
-4. **Post-EET biopsy extent.** The wiki's post-CEIM protocol (high cardia below the Z line + distal 2–3 cm of neosquamous epithelium) is concordant in spirit; this source specifies **distal 2 cm** and adds the **<2 cm segment exception** (revert to the traditional every-1-cm approach), which the page does not carry.
+4. **Post-EET biopsy extent.** The wiki's post-CEIM protocol (high cardia below the Z line + distal 2–3 cm of neosquamous epithelium) is concordant in spirit; this source specifies **distal 2 cm** and adds that for **BE <2 cm** the simplified approach was still felt reasonable.
 
 **Supersession relative to AGA 2018 (being ingested concurrently)**
 
