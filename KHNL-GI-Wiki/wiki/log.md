@@ -26,6 +26,18 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
   - Recommendation capture: the table is rebuilt with all 21 numbered recommendations and Key Concepts 1–5. Rec 10 and KC 2/4/5 had been missing; the "could not recommend" Recs 12, 13 and 15 are now numbered; and Rec 18's surveillance alternative is restored. The Table 8 EET quality indicators are added.
   - Every copy: the cryotherapy wording is fixed on [[endoscopic-eradication-therapy]] (page not verified). No other wiki or card copies were found; the existing card (cryotherapy for refractory cases) already matches KC 3.
 
+- [[asge-2018-barretts-eet]] — about 85 claims checked: 0 management, 4 minor, all confirmed in the PDF and fixed. All 8 graded statements (1, 2a, 2b, 3–7) match Table 4, and the Figure 9 flowchart matches the rendered figure. `verified:` set.
+  - Minor fixes:
+    - "Confirmed" moved from LGD (2a) to HGD (2b) in the summary.
+    - Intramucosal cancer nodal risk is "up to 2%", not "~2%".
+    - The 10.6% adverse-event subanalysis is HGD *plus* intramucosal EAC.
+    - The cost-effectiveness comparator is surveillance followed by esophagectomy at detection of EAC.
+  - The verifier could not check the "consistent with AGA 2024" claim on esophagectomy, and the verified AGA 2024 page has no esophagectomy comparison. The sentence is rescoped to ACG 2022 Rec 17.
+  - Gate: ABSENT 0, OTHER 0. The 3 NOMATCH lines are long summary paragraphs whose claims the verifier checked individually.
+  - Every copy: no wiki or card copies found.
+
+**Not reached (budget):** remaining unverified Barrett's sources are [[asge-2019-barretts-screening-surveillance]], [[aga-2016-low-grade-dysplasia-barretts]], [[aga-2020-endoscopic-treatment-barretts-dysplasia]] and [[aga-2020-post-endoscopy-esophageal-adenocarcinoma]]; [[barretts-esophagus]] and [[endoscopic-eradication-therapy]] stay blocked until they are verified. *Validate the stalest pages*, *Slim long pages*, *Expand stubs*, *Fill coverage gaps* and the topic-page *Quality review* did not run this pass; the $10 cap went to three source-page verifications.
+
 **Source page re-extracted (Verified ingest, steps 1–6):**
 - [[aga-2024-barretts-eet]] — The old page (330 words) looked written from memory. It merged Rec 4 and Rec 5 into one vague line, and its surveillance intervals had no locator.
   - **Extract:** a fresh agent rebuilt the page from the PDF, read as rendered pages. All 5 recommendations are captured with strength/certainty and page:
