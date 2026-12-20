@@ -6,6 +6,30 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-20] update | Card pass — dedup, 2 re-carded pages, card quality review ($6 cap)
+
+**Dedup:** 1 candidate pair (biliary-stricture [e7b01a] vs ercp [d91f65]) judged distinct (different population) and marked.
+
+**Pages re-carded (stale, verified 2026-12-20):**
+- `endoscopic-ultrasound` — 24 → 20 active notes: cyst-fluid CEA/amylase, CEA/KRAS limits and nodule-vs-mucin moved to `pancreatic-cysts` [0c1010–0c1012]; Rec 13 surveillance note cut (ambiguous); Rec 6 note recut to the "unclear **and** management-changing" combination rule with the ACG 2018 EUS-role table in Back Extra; lung-cancer, conventional-criteria count and Rosemont tail cutoff (>1.5 mm) aligned to the page; Back Extra claims no longer on the page removed
+- `confocal-laser-endomicroscopy` — 2 → 3 notes (ASGE 2019 suggest-against routine CLE in Barrett's surveillance)
+
+**Card quality review (cards_reviewed → 2026-12-20):**
+- `sclerosing-mesenteritis` — 12 → 12; Coulier count merged into the criteria note, hazy-mesentery and alarm-feature notes recut (one cloze was answerable from the other)
+- `endoscopic-mucosal-resection` — 12 → 12; visible-vessel note reworded to what the page states; Back Extra causal claim removed
+- `eus-gastroenterostomy` — 12 → 12; vague misdeployment note recut to the action (immediate broad-spectrum antibiotics)
+- `hepatic-hemangioma` — 11 → 11; two Back Extra claims not on the page removed
+- `intragastric-balloon` — 11 → 11; 2 Back Extra claims not on the page removed; green-urine note re-credited to BIBC 2018
+- `functional-dyspepsia` — 10 → 10; 2 Back Extra rationales not on the page replaced with page content
+- `peptic-ulcer-disease` — 10 → 10; 2 Back Extra claims not on the page removed
+- `laryngopharyngeal-symptoms` — 10 → 9; no-consensus list note retired; 2 Back Extra claims not on the page removed
+- `lumen-apposing-metal-stents`, `alpha-1-antitrypsin-deficiency-liver-disease`, `colonic-stricture`, `endoscopic-sleeve-gastroplasty` — no change needed
+- Skipped `gastroenteropancreatic-neuroendocrine-tumors` (standing NCCN skip). No other verified page eligible for new cards (Bristol, telemedicine, LI-RADS TR, peginterferon are standing non-cardable pages).
+
+**Build:** 5200 notes; only the pre-existing "cards stale" backlog remains.
+
+---
+
 ## [2026-12-20] lint | Quality review sweep — second manual run ($10 cap)
 
 **Queue:** top 10 rows all cite NCCN (EULA bars LLM use) → skipped; worked `endoscopic-ultrasound` (review+verify, all sources verified) and unlocked `confocal-laser-endomicroscopy` (verify-only).
