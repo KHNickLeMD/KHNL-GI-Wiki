@@ -3,15 +3,16 @@ title: "Categorising Endoscopic Severity of Crohn's Disease Using the Modified M
 category: source
 tags: [crohns-disease, ibd, ses-cd, mm-ses-cd, endoscopic-scoring, prognosis]
 created: 2026-10-28
-updated: 2026-10-28
+updated: 2026-12-20
+verified: 2026-12-20
 sources: []
 raw: "GI Other Studies/Narula 2022 MM-SES-CD Endoscopic Severity Crohns.pdf"
 ---
 
 ## Bibliographic Info
 
-- **Article:** [Narula N, Wong ECL, Dulai PS, Marshall JK, Jairath V, Reinisch W. Categorising Endoscopic Severity of Crohn's Disease Using the Modified Multiplier SES-CD [MM-SES-CD]. *J Crohns Colitis* 2022;16(7):1011–1019.](https://doi.org/10.1093/ecco-jcc/jjac018)
-- **Authors:** Neeraj Narula, Emily C. L. Wong, Parambir S. Dulai, John K. Marshall, Vipul Jairath, Walter Reinisch
+- **Article:** [Narula N, Pray C, Wong ECL, Colombel JF, Marshall JK, Daperno M, Reinisch W, Dulai PS. Categorising Endoscopic Severity of Crohn's Disease Using the Modified Multiplier SES-CD [MM-SES-CD]. *J Crohns Colitis* 2022;16(7):1011–1019.](https://doi.org/10.1093/ecco-jcc/jjac018)
+- **Authors:** Neeraj Narula, Cara Pray, Emily C. L. Wong, Jean-Frederic Colombel, John K. Marshall, Marco Daperno, Walter Reinisch, Parambir S. Dulai
 - **Year:** 2022
 - **Journal/Publisher:** *Journal of Crohn's and Colitis* 2022;16(7):1011–1019 (European Crohn's and Colitis Organisation / Oxford)
 - **DOI:** [10.1093/ecco-jcc/jjac018](https://doi.org/10.1093/ecco-jcc/jjac018)
@@ -60,7 +61,7 @@ Plus a **segment count term**: **number of segments with ulcerations × 4** — 
 | MM-SES-CD | Category | 1-year endoscopic remission | 1-year ER-1 (no ulceration) |
 |---|---|---|---|
 | **<14** | **Very mild / remission** | **50.0%** (11/22) | 59.1% (13/22) |
-| **14–30** | **Mild** | **30.3%** (37/122) | 35.2% (43/122) |
+| **14–30** | **Mild** | **30.3%** (37/122) | 35.3% (43/122) |
 | **31–44** | **Moderate** | **21.7%** (20/92) | 25.0% (23/92) |
 | **≥45** | **Severe** | **8.8%** (10/114) | 14.0% (16/114) |
 
@@ -71,7 +72,7 @@ Plus a **segment count term**: **number of segments with ulcerations × 4** — 
 
 ### Isolated ileal disease needs different cut-offs
 
-- Separate thresholds: **mild <14**, **moderate 14–32**, **severe ≥33** (maximum Youden index 0.140 and 0.111).
+- Separate thresholds: **mild <14**, **moderate ≥14 to <33**, **severe ≥33** (maximum Youden index 0.140 and 0.111).
 - 1-year ER: **mild 66.7%** (6/9) · **moderate 33.3%** (17/51) · **severe 13.3%** (2/15), **p = 0.027**.
 - 75 of the 350 participants had isolated ileal disease.
 

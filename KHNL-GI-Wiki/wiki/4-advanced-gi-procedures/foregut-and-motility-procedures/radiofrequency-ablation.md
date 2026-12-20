@@ -3,9 +3,10 @@ title: "Radiofrequency Ablation (RFA)"
 category: advanced-procedure
 tags: [barretts-esophagus, rfa, ablation, eet, dysplasia, radiation-proctopathy, biliary, hcc, foregut]
 created: 2026-06-04
-updated: 2026-12-13
+updated: 2026-12-20
 sources: [asge-2018-barretts-eet, acg-2022-barretts, aga-2024-barretts-eet, asge-2019-radiation-proctopathy, acg-2023-biliary-strictures, aasld-2023-hcc]
 quality_reviewed: 2026-11-13
+verified: 2026-12-20
 ---
 
 Radiofrequency ablation (RFA) delivers controlled thermal energy to destroy a thin layer of diseased mucosa — or, in solid organs, tumor tissue — while sparing deeper layers. **Depth is the whole point:** settings are chosen to ablate epithelium and muscularis mucosae without injuring the submucosa ([[asge-2019-radiation-proctopathy]]); in the bile duct, bipolar electrodes produce coagulative necrosis only in the portion of the stricture in direct contact with the catheter ([[acg-2023-biliary-strictures]]).
@@ -31,13 +32,13 @@ In luminal gastrointestinal (GI) practice it is the **preferred primary ablative
 
 | Setting | Role | Source |
 |---|---|---|
-| Flat dysplastic BE (low-grade dysplasia [LGD], high-grade dysplasia [HGD]); residual flat segment after [[endoscopic-mucosal-resection\|endoscopic mucosal resection (EMR)]] | Preferred ablative modality within EET | [[asge-2018-barretts-eet]], [[acg-2022-barretts]], [[aga-2024-barretts-eet]] |
+| Flat dysplastic BE (low-grade dysplasia [LGD], high-grade dysplasia [HGD]); residual flat segment after [[endoscopic-mucosal-resection\|endoscopic mucosal resection (EMR)]] | Preferred ablative modality within EET | [[acg-2022-barretts]], [[aga-2024-barretts-eet]] |
 | Non-dysplastic BE | **Not** routinely indicated (Rec 3, conditional) | [[aga-2024-barretts-eet]] |
 | Bleeding chronic radiation proctopathy | Suggested option alongside [[argon-plasma-coagulation\|argon plasma coagulation (APC)]], bipolar electrocoagulation, heater probe — no modality shown superior (Rec 1) | [[asge-2019-radiation-proctopathy]] |
 | Malignant perihilar [[cholangiocarcinoma]], not a candidate for resection or [[liver-transplantation\|transplantation]] | **Adjuvant intraductal RFA (or photodynamic therapy [PDT]) + plastic stent** over plastic stent alone — survival advantage (Rec 10, conditional, low) | [[acg-2023-biliary-strictures]] |
-| Early-stage HCC ≤3 cm, ineligible for/declining surgery | Thermal ablation (RFA or microwave) is the treatment of choice (Level 1, strong); RFA ≈ resection for tumors <2 cm, resection superior for larger (Guidance Statement [GS] 39) | [[aasld-2023-hcc]] |
+| Early-stage HCC ≤3 cm, ineligible for/declining surgery | Thermal ablation (RFA or microwave) is the treatment of choice (Guidance Statement [GS] 39; Level 1, strong). Ablation gives survival similar to resection for HCC <2 cm; resection has superior survival for larger tumors | [[aasld-2023-hcc]] |
 
-*Not suited to RFA in the liver: HCC >3 cm, or tumors next to large vessels, diaphragm, heart or central bile ducts — use another locoregional modality ([[aasld-2023-hcc]]). The American Association for the Study of Liver Diseases (AASLD) does not advise one thermal ablative modality over another (GS 39a); microwave may be less susceptible to heat-sink near large vessels.*
+*HCC >3 cm, or tumors next to large vessels, diaphragm, heart or central bile ducts, may be best treated with other locoregional modalities ([[aasld-2023-hcc]]). The American Association for the Study of Liver Diseases (AASLD) does not advise one thermal ablative modality over another (GS 39a); microwave may be less susceptible to heat-sink near large vessels.*
 
 *Evidence caveat: intraductal RFA trial data come predominantly from **extrahepatic** stricture populations — the perihilar evidence is less robust than for PDT ([[acg-2023-biliary-strictures]]). Stent choice is a separate question: ACG 2023 found the evidence **insufficient** to recommend for or against plastic stents vs uncovered self-expandable metal stents (SEMS) in perihilar strictures (Rec 9); because an uncovered SEMS cannot be removed, planned repeat ablation is one of the considerations that favors a replaceable plastic stent.*
 
@@ -63,7 +64,7 @@ In luminal gastrointestinal (GI) practice it is the **preferred primary ablative
 
 - Bipolar radiofrequency catheter passed at [[ercp|endoscopic retrograde cholangiopancreatography (ERCP)]] across the malignant stricture, then **plastic stent** placement (stent must be removable if repeat ablation is planned).
 - **Repeat ablation is usually delivered at the time of routine stent exchange** — the way most supporting studies applied it. RFA as a one-time treatment before metal stenting improved survival in a small observational study but not in a small phase II randomized controlled trial (RCT) ([[acg-2023-biliary-strictures]]).
-- Used with systemic therapy for unresectable perihilar disease; drainage strategy on [[biliary-stricture]].
+- Drainage strategy: [[biliary-stricture]].
 
 > [!pitfall] Confirm inoperability before you ablate
 > Full-thickness thermal injury from RFA causes edema and scarring that confound subsequent preoperative imaging and cloud the assessment of surgical candidacy. Start PDT or RFA only after multidisciplinary evaluation has confirmed inoperability ([[acg-2023-biliary-strictures]]).
@@ -84,14 +85,13 @@ In luminal gastrointestinal (GI) practice it is the **preferred primary ablative
 
 - **RFA alone 5%** (95% confidence interval [CI] 2.9–8.3) vs **EMR + RFA 22.2%** (95% CI 16.4–29.4) — **relative risk (RR) 4.4, P=.015** ([[asge-2018-barretts-eet]]). Adding resection to the ablation, not the ablation itself, drives the adverse-event burden.
 - **Intraductal RFA:** abdominal pain; **hemobilia ~4%** (proximity to hepatic vasculature) ([[acg-2023-biliary-strictures]]).
-- RFA is treated as a **high-bleeding-risk** procedure for periprocedural antithrombotic management — see [[anticoagulation-gi-bleeding]].
 
 ---
 
 ## Alternatives
 
 - **Cryotherapy** (spray liquid nitrogen or cryoballoon) — may be considered in patients **unresponsive to RFA** (ACG 2022 key concept, ungraded); no RCT vs RFA. [[esophageal-stricture|Stricture]] rate **9–12%**, and a non-randomized multicenter comparison found comparable eradication rates for RFA and cryoballoon but **more strictures in the cryoballoon arm** ([[acg-2022-barretts]]).
-- **APC** — the most-used endoscopic modality for radiation proctopathy; note reported **colonic gas explosion** with inadequate [[bowel-preparation|bowel prep]] ([[asge-2019-radiation-proctopathy]]).
+- **APC** — a widely used endoscopic therapy for radiation proctopathy; note reported **colonic gas explosion** with inadequate [[bowel-preparation|bowel prep]] ([[asge-2019-radiation-proctopathy]]).
 - **Complete EMR of the entire BE segment** — **strongly recommended against** in favor of focal EMR + RFA ([[asge-2018-barretts-eet]] Rec 6); the comparative stricture, bleeding and perforation odds ratios are on [[endoscopic-eradication-therapy]].
 
 *Cryotherapy eradication rates in dysplastic BE ([[acg-2022-barretts]]):*
@@ -106,7 +106,7 @@ In luminal gastrointestinal (GI) practice it is the **preferred primary ablative
 
 ## See Also
 
-[[endoscopic-eradication-therapy]], [[barretts-esophagus]], [[endoscopic-mucosal-resection]], [[endoscopic-submucosal-dissection]], [[polypectomy]], [[argon-plasma-coagulation]], [[esophageal-adenocarcinoma]], [[radiation-proctopathy]], [[cholangiocarcinoma]], [[biliary-stricture]], [[ercp]], [[hepatocellular-carcinoma]], [[liver-transplantation]], [[esophageal-stricture]], [[bowel-preparation]], [[upper-endoscopy]], [[anticoagulation-gi-bleeding]]
+[[endoscopic-eradication-therapy]], [[barretts-esophagus]], [[endoscopic-mucosal-resection]], [[endoscopic-submucosal-dissection]], [[polypectomy]], [[argon-plasma-coagulation]], [[esophageal-adenocarcinoma]], [[radiation-proctopathy]], [[cholangiocarcinoma]], [[biliary-stricture]], [[ercp]], [[hepatocellular-carcinoma]], [[liver-transplantation]], [[esophageal-stricture]], [[bowel-preparation]], [[upper-endoscopy]]
 
 ---
 

@@ -6,6 +6,40 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-20] lint | Quality review sweep — manual run ($10 cap)
+
+**Skipped:** queue top 10 all cite an NCCN source page (EULA bars LLM use; awaiting Nick's call) — gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, gastric-adenocarcinoma, cholangiocarcinoma, esophageal-cancer.
+
+**Source pages verified** (fresh agent, raw PDF only; unlocks [[ibd-endoscopic-scoring]]):
+- [[aga-2024-ibd-endoscopic-scoring]] — ~75 claims, 1 minor: STRIDE-II endoscopic remission is UCEIS **≤1**, not "UCEIS 1" (p. 2189). Fixed; `verified:` set. Copy fixed on card `cards/7-concepts/ibd-endoscopic-scoring.md` (remission note). The [[treat-to-target-ibd]] card already reads "UCEIS 1 or less".
+- [[narula-2022-mm-ses-cd-categories]] — ~60 claims, 2 minor: author list corrected (Pray, Colombel, Daperno added; Jairath was never an author; same fix on the `index.md` row); the mild-band 1-year ER-1 rate is 35.3% as printed, not a recomputed 35.2%. `verified:` set.
+
+**Pages:**
+- [[radiofrequency-ablation]] — verify-only. Gate: ABSENT 0, OTHER 0, NOMATCH 0. Check: ~45 claims, 1 management + 5 minor, all confirmed in the raw text and fixed. `verified:` set.
+  - Management: removed "RFA is a high-bleeding-risk procedure for antithrombotic management". None of the page's six sources says it, and [[anticoagulation-gi-bleeding]] does not mention RFA.
+  - Minor:
+    - The "<2 cm ablation ≈ resection" comparison is AASLD 2023 narrative text, not GS 39.
+    - HCC >3 cm or near vessels "may be best treated with other locoregional modalities" (was "not suited").
+    - Dropped an unsourced "used with systemic therapy" line for perihilar cholangiocarcinoma.
+    - APC is "a widely used" therapy for radiation proctopathy, not "the most-used".
+    - ASGE 2018 is no longer credited with "preferred ablative modality"; that comes from ACG 2022 and AGA 2024 Rec 4.
+  - Every copy: no other wiki or card copies.
+- [[ibd-endoscopic-scoring]] — review + verify. Fresh-agent check: ~115 claims, 0 findings. `quality_reviewed:` and `verified:` set. Words 2,689 → 2,612.
+  - STRIDE-II definitions now follow their own sources:
+    - UC: AGA 2024 says MES 0 **or** UCEIS ≤1; ASGE/ACG 2024 says MES 0 **and** UCEIS ≤1. The difference is now stated on the page.
+    - CD healing: SES-CD <3, absence of ulceration, or CDEIS <4. These had been merged into one item.
+  - MM-SES-CD <22.5 progression threshold re-credited from Narula 2022 to AGA 2024.
+  - Narula bands use the paper's own bounds (≥14 to <31, ≥31 to <45; ileal ≥14 to <33). SES-CD severity categories (0–2 / 3–6 / 7–15 / ≥16) added, with their 1-year remission rates.
+  - ASGE 2025 Statement 12 added.
+  - Corrections:
+    - SES-CD 10–30% ulcerated surface does score 2 (Narula Table 1).
+    - Removed the unsupported Rutgeerts "trial-powering"/"escalation trigger" claims and the unsupported "UCEIS = sum" line.
+    - Removed the maintainer notes.
+  - Scores regrouped under UC / CD `##` headings with no heading renames, 4-line captions on the recreated tables, and abbreviations expanded.
+  - Every copy: the Narula ileal band is fixed on [[narula-2022-mm-ses-cd-categories]] and its `index.md` row. On card `cards/7-concepts/ibd-endoscopic-scoring.md`, two Back Extra lines were fixed: UCEIS "summed" removed, and CD healing now lists the three alternatives.
+
+---
+
 ## [2026-12-20] lint | Lint pass — no ingest qualified; Barrett's source-page verification ($10 cap)
 
 **Ingest:** nothing qualified. Inbox sync brought no untracked `raw/` files; no source page carries `ingest: partial`. Audit of all 589 `raw/` files against every source page's `raw:` list: the only files not on a source page are the known blocked ones. These are 8 USMSTF twins (AGA/ASGE copies of documents ingested from their ACG copies), NCCN ×3 (EULA bars LLM use), IANS 2024 (no text layer), and the gated lectures (not auto-ingested; awaiting Nick's pick by name).

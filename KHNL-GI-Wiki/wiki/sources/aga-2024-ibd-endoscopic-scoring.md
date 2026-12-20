@@ -3,7 +3,8 @@ title: "AGA 2024 Clinical Practice Update on Endoscopic Scoring Systems in Infla
 category: source
 tags: [ibd, crohns, ulcerative-colitis, endoscopic-scoring, mayo-endoscopic-score, uceis, ses-cd, cdeis, rutgeerts-score, picasso, mucosal-healing, virtual-chromoendoscopy, artificial-intelligence]
 created: 2026-07-23
-updated: 2026-07-23
+updated: 2026-12-20
+verified: 2026-12-20
 sources: []
 raw: "GI Guidelines/AGA/AGA 2024 CPU IBD Endoscopic Scoring.pdf"
 ---
@@ -44,7 +45,7 @@ The practical problem is uptake and reproducibility. MES and SES-CD are embraced
 - **UCEIS** scores **vascular pattern, bleeding, and erosions/ulcerations in the most severely affected part of the colon**, and **excludes friability**. Developed as an **11-point score** — erosions/ulcers (1–4), vascular pattern (1–3), bleeding (1–4) — and further **simplified to an 8-point tool** — erosions/ulcers (0–2), vascular pattern (0–2), bleeding (1–4) — which had satisfactory interobserver agreement. Excellent interobserver and intraobserver agreement among 7 experienced central readers.
 - **Cutoffs / definitions (UC):**
   - **Endoscopic response** = reduction of the MES by **1** or the UCEIS score by **2**.
-  - **Endoscopic remission (STRIDE-II)** = **MES 0** or **UCEIS 1**.
+  - **Endoscopic remission (STRIDE-II)** = **MES 0** or **UCEIS ≤1**.
   - **Endoscopic improvement** = **MES 0/1** — remains a commonly reported outcome in UC clinical trials.
 - **ACT-1/ACT-2 (infliximab):** mucosal healing by **MES 0 or 1 at week 8** was associated with a significantly lower colectomy rate beyond 54 weeks.
 
