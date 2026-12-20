@@ -10,9 +10,26 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 **Skipped:** queue top 10 all cite an NCCN source page (EULA bars LLM use; awaiting Nick's call) — gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, gastric-adenocarcinoma, cholangiocarcinoma, esophageal-cancer.
 
-**Source pages verified** (fresh agent, raw PDF only; unlocks [[ibd-endoscopic-scoring]]):
+**Source pages verified** (fresh agent, raw PDF only):
 - [[aga-2024-ibd-endoscopic-scoring]] — ~75 claims, 1 minor: STRIDE-II endoscopic remission is UCEIS **≤1**, not "UCEIS 1" (p. 2189). Fixed; `verified:` set. Copy fixed on card `cards/7-concepts/ibd-endoscopic-scoring.md` (remission note). The [[treat-to-target-ibd]] card already reads "UCEIS 1 or less".
 - [[narula-2022-mm-ses-cd-categories]] — ~60 claims, 2 minor: author list corrected (Pray, Colombel, Daperno added; Jairath was never an author; same fix on the `index.md` row); the mild-band 1-year ER-1 rate is 35.3% as printed, not a recomputed 35.2%. `verified:` set.
+- [[asge-2011-eus-mediastinal-adenopathy]] (unlocks [[endoscopic-ultrasound]]) — all 5 recs and their grades are correct, with 3 minor findings, all confirmed in the raw text and fixed. `verified:` set.
+  - Title corrected to "Role of EUS for the evaluation of mediastinal adenopathy".
+  - Station access rewritten per p. 1 and Fig. 1:
+    - EUS reaches stations 8, 9, posterior 7 and 4L.
+    - 4R is usually not reachable unless enlarged.
+    - #5 only if enlarged (66% accuracy in one series).
+    - #6 only transaortically, with safety not yet established.
+    - Previously the page had said #5/#6 were reachable and all paratracheal nodes were inaccessible.
+  - Every copy fixed:
+    - [[endoscopic-ultrasound]] (not verified) — station bullets.
+    - `index.md` row — title, station access, and "4 recs" → 5.
+    - Card `e50009` in `cards/.../endoscopic-ultrasound.md` — front narrowed to anterior upper mediastinum; the Back Extra wrongly called station 5 the safe first-line EUS target.
+- [[asge-2018-sedation]] (unlocks [[endoscopy-sedation]]) — all 8 recs (numbering, force, grades) correct, with 3 minor wording findings, confirmed and fixed. `verified:` set.
+  - Fentanyl is described by its faster onset and clearance and lower nausea, not as "favored".
+  - The fasting line now says the guideline cites the ASA thresholds and that no standard is universally adopted; it no longer says the thresholds are "extrapolated".
+  - Quality metrics (documentation, sedation planning) are kept separate from the Joint Commission mandate (assessment + time-out). The same merge was fixed on [[endoscopy-sedation]] (not verified).
+  - Verifier noted uncaptured ungraded detail for the next review of [[endoscopy-sedation]]: Table 5 propofol requirements, monitoring intervals (≥ every 5 min), ECG advice, droperidol QTc cutoffs.
 
 **Pages:**
 - [[radiofrequency-ablation]] — verify-only. Gate: ABSENT 0, OTHER 0, NOMATCH 0. Check: ~45 claims, 1 management + 5 minor, all confirmed in the raw text and fixed. `verified:` set.

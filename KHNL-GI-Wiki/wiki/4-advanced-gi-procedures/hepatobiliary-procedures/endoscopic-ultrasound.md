@@ -272,8 +272,8 @@ From [[asge-2011-eus-mediastinal-adenopathy]]:
 
 **Accessible vs inaccessible nodal stations:**
 
-- Linear EUS reaches **posterior and inferior mediastinal** nodes — paraesophageal, subcarinal, aortopulmonary window (station #5), para-aortic (#6).
-- **Anterior/upper mediastinal and paratracheal** nodes are inaccessible to EUS (tracheal air blocks the ultrasound window) → sample by **endobronchial ultrasound-guided FNA (EBUS-FNA)**.
+- Linear EUS reaches **posterior and inferior mediastinal** nodes — stations 8, 9 and posterior 7 — and paratracheal **4L**. Station 4R usually not unless enlarged; aortopulmonary window (#5) only if enlarged (EUS-FNA accuracy 66% in one series); #6 only by transaortic needle passage, safety not yet established.
+- **Anterior upper mediastinal** nodes are inaccessible to EUS (tracheal air blocks the ultrasound window) → sample by **endobronchial ultrasound-guided FNA (EBUS-FNA)**.
 
 **EUS-FNA and EBUS-FNA are complementary** for non-small cell lung cancer (NSCLC) staging:
 

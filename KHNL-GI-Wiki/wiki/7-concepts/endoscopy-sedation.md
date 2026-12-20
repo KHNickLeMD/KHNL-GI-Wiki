@@ -65,7 +65,7 @@ The four-level continuum above describes depth but does not score it. Two interc
 - Informed consent (benefits, risks, alternatives); target depth matched to patient expectation and procedure needs.
 - History: snoring/stridor/**obstructive sleep apnea (OSA)**, drug allergies/interactions, prior adverse sedation reaction, time **and contents** of last oral intake, tobacco/alcohol/substance use.
 - Focused exam: vitals, heart/lung auscultation, baseline consciousness, **airway anatomy**; pregnancy test in women of childbearing age (some sedatives teratogenic).
-- Documented assessment + procedural time-out are required quality metrics (Joint Commission). The time-out verifies patient identity and the planned procedure **including the sedation plan**, before sedation is started.
+- Documentation and sedation planning are quality metrics; the Joint Commission mandates a documented pre-procedural assessment + procedural time-out. The time-out verifies patient identity and the planned procedure **including the sedation plan**, before sedation is started.
 - Laboratory work-up before the procedure is **selective, not routine** — see [[preprocedure-testing]].
 
 ### ASA Physical-Status Class

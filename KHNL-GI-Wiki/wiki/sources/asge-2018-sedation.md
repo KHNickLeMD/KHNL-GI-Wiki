@@ -3,7 +3,8 @@ title: "ASGE Guidelines for Sedation and Anesthesia in GI Endoscopy (2018)"
 category: source
 tags: [sedation, anesthesia, propofol, moderate-sedation, deep-sedation, capnography, asa-class, endoscopy, asge, guideline]
 created: 2026-06-27
-updated: 2026-10-20
+updated: 2026-12-20
+verified: 2026-12-20
 sources: []
 raw: "GI Guidelines/ASGE/ASGE 2018 Anesthesia and Sedation in Endoscopy.pdf"
 ---
@@ -21,9 +22,9 @@ Endorsed by AASLD, ACG, and AGA. Update of 3 prior ASGE sedation documents; lite
 ## Summary
 American Society for Gastrointestinal Endoscopy (ASGE) Standards of Practice Committee guideline on sedation and anesthesia across the full continuum used for gastrointestinal (GI) endoscopy. Sedation is a drug-induced depression of consciousness on a continuum from minimal sedation (anxiolysis) → moderate ("conscious") sedation → deep sedation → general anesthesia. Because patients move unpredictably along this continuum, providers must be able to **rescue** a patient who becomes more deeply sedated than intended.
 
-Pre-procedural work-up: informed consent, history/focused exam (snoring/obstructive sleep apnea [OSA], drug allergies, prior sedation reactions, last oral intake, tobacco/alcohol/substance use), airway assessment (Mallampati class), American Society of Anesthesiologists (ASA) physical-status classification (I–V, +E), and nil per os (NPO)/fasting to limit aspiration (ASA: ≥2 h clear liquids, ≥6 h light meal). A documented pre-procedural assessment and time-out are required quality metrics.
+Pre-procedural work-up: informed consent, history/focused exam (snoring/obstructive sleep apnea [OSA], drug allergies, prior sedation reactions, last oral intake, tobacco/alcohol/substance use), airway assessment (Mallampati class), American Society of Anesthesiologists (ASA) physical-status classification (I–V, +E), and nil per os (NPO)/fasting to limit aspiration (ASA: ≥2 h clear liquids, ≥6 h light meal). Documentation and sedation planning per ASA and ASGE recommendations are important quality metrics; the Joint Commission mandates a documented pre-procedural assessment and a time-out.
 
-Minimal/moderate sedation is safely delivered by endoscopists for ASA class I–III patients, typically a **benzodiazepine + opioid** (midazolam favored for fast onset, short duration, amnestic effect; fentanyl favored over meperidine). Reversal agents — **naloxone** (opioids) and **flumazenil** (benzodiazepines) — must be available in every unit. Adjuncts (diphenhydramine, promethazine, droperidol) can deepen sedation in select cases (droperidol has a black-box corrected QT interval (QTc) warning).
+Minimal/moderate sedation is safely delivered by endoscopists for ASA class I–III patients, typically a **benzodiazepine + opioid** (midazolam favored for fast onset, short duration, amnestic effect; fentanyl has faster onset and clearance and less nausea than meperidine). Reversal agents — **naloxone** (opioids) and **flumazenil** (benzodiazepines) — must be available in every unit. Adjuncts (diphenhydramine, promethazine, droperidol) can deepen sedation in select cases (droperidol has a black-box corrected QT interval (QTc) warning).
 
 Propofol-mediated sedation (non-anesthesiologist–administered propofol [NAAP]/nurse-administered propofol sedation [NAPS], balanced propofol sedation, or anesthesia-provider/monitored anesthesia care [MAC]) has shorter sedation and recovery times; propofol has no reversal agent, so deep sedation and rescue skills are required. Monitoring of blood pressure (BP), oxygen saturation (SpO₂), and heart rate (HR) is required for all sedated procedures; **capnography** should be considered for deep sedation (reduces transient hypoxemia). Anesthesia-provider assistance should be considered for prolonged/therapeutic procedures needing deep sedation, anticipated sedative intolerance, severe comorbidity (ASA IV/V), or airway-obstruction risk. Routine anesthesia for low-risk esophagogastroduodenoscopy (EGD)/colonoscopy has not shown a safety benefit and increases cost.
 
@@ -68,6 +69,6 @@ Propofol-mediated sedation (non-anesthesiologist–administered propofol [NAAP]/
 - Adds periprocedural sedation context to [[upper-endoscopy]], [[colonoscopy]], [[ercp]], and [[endoscopic-ultrasound]].
 
 ## Contradictions / Open Questions
-- No direct data link fasting duration to aspiration risk; fasting thresholds are extrapolated from ASA preoperative guidance.
+- No direct data link fasting duration to aspiration risk; no universal fasting standard; the ASA thresholds are cited.
 - Capnography benefit established for deep but not moderate sedation; link between transient hypoxemia and serious cardiopulmonary events not established.
 - Routine anesthesia-assisted sedation for low-risk procedures lacks a demonstrated safety benefit but utilization continues to grow.

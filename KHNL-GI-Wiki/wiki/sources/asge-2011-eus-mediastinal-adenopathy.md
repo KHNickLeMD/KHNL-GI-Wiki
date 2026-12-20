@@ -3,14 +3,15 @@ title: "ASGE 2011: Role of EUS-Guided Fine-Needle Aspiration in the Diagnosis of
 category: source
 tags: [eus, ebus, mediastinal-adenopathy, lung-cancer, staging, lymphoma, fna, asge]
 created: 2026-07-01
-updated: 2026-10-23
+updated: 2026-12-20
+verified: 2026-12-20
 sources: []
 raw: "GI Guidelines/ASGE/ASGE 2011 EUS for Mediastinal Adenopathy.pdf"
 ---
 
 ## Bibliographic Info
 
-- **Article:** [ASGE Standards of Practice Committee. Role of endoscopic ultrasound-guided fine-needle aspiration in the diagnosis of mediastinal adenopathy. *Gastrointest Endosc* 2011;74(2):239-245.](https://doi.org/10.1016/j.gie.2011.03.1255)
+- **Article:** [ASGE Standards of Practice Committee. Role of EUS for the evaluation of mediastinal adenopathy. *Gastrointest Endosc* 2011;74(2):239-245.](https://doi.org/10.1016/j.gie.2011.03.1255)
 - **Authors:** ASGE Standards of Practice Committee
 - **Year:** 2011
 - **Journal/Publisher:** Gastrointestinal Endoscopy 2011;74(2):239-245
@@ -19,11 +20,11 @@ raw: "GI Guidelines/ASGE/ASGE 2011 EUS for Mediastinal Adenopathy.pdf"
 
 ## Summary
 
-American Society for Gastrointestinal Endoscopy (ASGE) guideline on endoscopic ultrasound (EUS)-guided fine-needle aspiration (FNA) for evaluating mediastinal lymphadenopathy, chiefly in the context of non-small-cell lung cancer (NSCLC) staging and undiagnosed mediastinal nodes. The **linear EUS scope** accesses posterior and inferior mediastinal stations (paraesophageal, subcarinal, aortopulmonary window [#5], para-aortic [#6]); anterior/upper mediastinal and paratracheal nodes are inaccessible to EUS because tracheal air blocks the ultrasound window — those are the domain of **endobronchial ultrasound (EBUS)-FNA**. EUS-FNA and EBUS-FNA are complementary; combined, their negative predictive value (NPV) approaches mediastinoscopy, though expertise in both is not widely available and each alone has a high false-negative rate warranting surgical confirmation before denying resection.
+American Society for Gastrointestinal Endoscopy (ASGE) guideline on endoscopic ultrasound (EUS)-guided fine-needle aspiration (FNA) for evaluating mediastinal lymphadenopathy, chiefly in the context of non-small-cell lung cancer (NSCLC) staging and undiagnosed mediastinal nodes. The **linear EUS scope** accesses stations 8, 9 and posterior 7, and paratracheal 4L; station 5 (aortopulmonary window) only if enlarged, 4R usually not unless enlarged, and station 6 only by transaortic needle passage (safety needs further study). Anterior upper mediastinal nodes are inaccessible to EUS because tracheal air blocks the ultrasound window — those are the domain of **endobronchial ultrasound (EBUS)-FNA**. EUS-FNA and EBUS-FNA are complementary; combined, their negative predictive value (NPV) approaches mediastinoscopy, though expertise in both is not widely available and each alone has a high false-negative rate warranting surgical confirmation before denying resection.
 
 ## Key Findings / Claims
 
-- Linear EUS reaches posterior/inferior mediastinal nodes and the aortopulmonary window (#5) / para-aortic (#6) stations; anterior-upper mediastinum and paratracheal nodes are inaccessible to EUS (tracheal air) → use EBUS.
+- Linear EUS reaches stations 8, 9, posterior 7 and 4L; #5 only if enlarged (EUS-FNA accuracy 66% in one series), 4R usually not unless enlarged, #6 only transaortically (safety unstudied). Anterior upper mediastinum is inaccessible to EUS (tracheal air) → use EBUS.
 - EUS-FNA and EBUS-FNA are safe and potentially more cost-effective than mediastinoscopy, but each individually has a high false-negative rate → surgical confirmation before resection is precluded.
 - Combined EUS-FNA/EBUS-FNA achieves a negative predictive value comparable to mediastinoscopy for NSCLC staging.
 - EUS-FNA is a safe, cost-effective first-line approach for station 5 (aortopulmonary window) nodes.
