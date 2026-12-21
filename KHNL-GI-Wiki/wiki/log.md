@@ -6,6 +6,28 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-21] lint | Quality review sweep ($10 cap)
+
+**Skipped (NCCN EULA):** queue rows 1–11 (gallbladder-cancer through lynch-syndrome) and later NCCN-citing rows (cirrhosis, HCC, esophageal-adenocarcinoma, PPIs, GIST) each cite an unverified NCCN source page; NCCN's licence bars LLM use. Still awaiting Nick's decision.
+
+**Pages:**
+
+- [[celiac-disease]] — review+verify (all 5 source pages already verified) → `quality_reviewed:` + `verified:` 2026-12-21.
+  - *Slim* (subagent): ~5,340 → ~4,650 words incl. flowcharts/tables. Cut study statistics no decision rests on (antibody-accuracy 98→100%, biopsy-yield 0.7→1.8%, HRs, BSG relapse range, cladribine second-series numbers, referral-centre 9%), duplicate flowchart-step bullets, the RCD subtype bullets under Classification (pointer to the RCD table), and redundant NRCD/RCD prose. Headings unchanged. Still over the ceiling; the ~1,200-word refractory-CD block still has no owner page (Nick's call).
+  - *Gate:* `fidelity-check.py` 0 ABSENT/OTHER/NOMATCH (the gluten-challenge dose line is now a pointer to the redrawn ACG Figure 1 flowchart).
+  - *Verify* (fresh agent; all 5 raw files; ACG Figures 1–2 and Table 4 rendered): ~190 claims, 17 findings, all confirmed against the PDFs and fixed:
+    - **management:** probiotics listed as "not recommended" → ACG Rec 4 is an evidence gap, neither for nor against; second-degree relatives → only in families with >1 member already diagnosed (ACG p.14)
+    - Table 4 rebuilt from the rendered page: thyroid disease, IBS, Down/Turner syndromes and recurrent pancreatitis moved to the "CD common" column; symptomatic malabsorption and pulmonary hemosiderosis restored
+    - gluten detection devices → "suggest against routine use" (conditional, low); children's mucosal healing ">95%" → 95%
+    - GFD line re-attributed (ACG: only effective therapy; strong rec = BSG REC 9); separate D1/D2 pots credited to BSG; family/T1DM/dyspepsia rates and the 95% PPV credited to ACG; hip-fracture risk credited to ACG with BSG's "conflicting data" noted; RCD biopsy protocol locator BPA 4 → BPA 2 discussion; CDC pneumococcal schedule scoped to never vaccinated/unknown history; BSG budesonide taper described as a published regimen
+    - removed claims in no source: presentation phenotypes (classical/non-classical/silent) and "responsive CD"; HLA typing for family risk stratification; DXA "especially longstanding disease" (now points to Preventive Care); calcium/vitamin D correcting osteoporosis; pregnancy outcomes improving on GFD; functional dyspepsia/FODMAPs added to ACG's non-atrophy mimic list; gastric atrophy line
+    - not changed (minor): the monitoring flowchart draws visit 1 "inadequate response → 1-year follow-up" via the dietitian node, while ACG Figure 2 draws it from the inadequate-response box
+  - *Every copy:* no other wiki page carries these claims; the `acg-2022-celiac` source page is correct. Card file edited in place (`page_updated:` left unbumped): ce1006 9% bullet dropped (the source's 9% is 56 *children*, and it is a prevalence figure); ce1001 Back Extra sensitivity range dropped (no longer on the page); ce1007 second-degree scope fixed; ce1009 rewritten (probiotics no longer "skip", devices "suggest against routine use"); ce100c CDC schedule scoped. Every card number checked against the page.
+
+**Not reached (budget):** next non-NCCN queue pages: mesalamine-5-asa, acute-cholecystitis, endoscopy-sedation, liver-transplantation.
+
+---
+
 ## [2026-12-21] lint | 06:00 lint pass — no ingest or fetch qualified ($10 cap)
 
 **Ingest:** nothing qualified.
