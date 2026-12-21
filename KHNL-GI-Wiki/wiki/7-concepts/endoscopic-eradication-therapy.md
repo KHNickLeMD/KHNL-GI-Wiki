@@ -3,7 +3,8 @@ title: "Endoscopic Eradication Therapy (EET)"
 category: concept
 tags: [barretts-esophagus, eet, rfa, emr, esd, cryotherapy, dysplasia, esophageal-adenocarcinoma, foregut]
 created: 2026-06-04
-updated: 2026-12-20
+updated: 2026-12-21
+verified: 2026-12-21
 quality_reviewed: 2026-11-16
 sources: [asge-2018-barretts-eet, aga-2024-barretts-eet, acg-2022-barretts, asge-2019-barretts-screening-surveillance, aga-2025-barretts-surveillance, aga-2020-endoscopic-treatment-barretts-dysplasia, aga-2020-post-endoscopy-esophageal-adenocarcinoma, aga-2016-low-grade-dysplasia-barretts, asge-2023-esd]
 ---
@@ -32,7 +33,7 @@ Per [[asge-2018-barretts-eet|American Society for Gastrointestinal Endoscopy (AS
 |---|---|---|
 | Confirmed **HGD** | EET over surveillance, and EET over esophagectomy | **Strong** (ASGE 2018 Recs 2b, 3; AGA 2024 Rec 1) |
 | **IMC / T1a [[esophageal-adenocarcinoma\|EAC]]** | EET over esophagectomy — lymph node (LN) metastasis risk **0% in HGD, up to 2% in IMC** | **Strong** (ASGE 2018 Rec 3) |
-| **T1b EAC, sm1 with all four low-risk features** | EET a reasonable alternative to esophagectomy, especially in poor surgical candidates | Best Practice Advice 5 ([[aga-2020-endoscopic-treatment-barretts-dysplasia\|AGA 2020]]); narrative ([[acg-2022-barretts\|ACG 2022]]) |
+| **T1b EAC, sm1 with low-risk features** | EET a reasonable alternative to esophagectomy, especially in poor surgical candidates | Best Practice Advice 5 ([[aga-2020-endoscopic-treatment-barretts-dysplasia\|AGA 2020]]: <500 µm, good–moderate differentiation, no lymphatic invasion); narrative ([[acg-2022-barretts\|ACG 2022]] adds deep margin negative) |
 | Confirmed **low-grade dysplasia (LGD)** | EET over surveillance; shared decision making — patients valuing avoidance of procedural risk may choose surveillance | **Conditional** (ASGE 2018 Rec 2a; AGA 2024 Rec 2) |
 | **Indefinite for dysplasia (IND)**, confirmed on expert review | **No EET** — annual endoscopy until the histologic grade changes | Implementation consideration ([[aga-2025-barretts-surveillance\|AGA 2025]]) |
 | **nondysplastic BE (NDBE)** | **Against** routine EET | **Conditional** against (AGA 2024 Rec 3) |
@@ -41,7 +42,7 @@ Per [[asge-2018-barretts-eet|American Society for Gastrointestinal Endoscopy (AS
 
 **Repeat the endoscopy before committing to EET.** Confirmed LGD gets a repeat high-definition white-light endoscopy (HD-WLE) within **3–6 months** to find a visible lesion, which then goes to endoscopic resection ([[aga-2020-endoscopic-treatment-barretts-dysplasia|AGA 2020]] Best Practice Advice 1); AGA 2025 makes the same point for BE, IND and LGD — repeat within **6 months** on high-dose acid suppression, by an expert endoscopist, to rule out prevalent HGD or EAC.
 
-**Depth and histology decide the T1b branch.** Submucosal cancer **T1b sm2-3**, poorly differentiated cancer, or lymphatic/vascular infiltration makes esophagectomy the treatment of choice — **any one** is sufficient, so adverse histology overrides depth (LN-metastasis risk at least 20%). The sm1 exception requires **all four** low-risk features (depth <500 µm, negative deep margin, well-to-moderate differentiation, no lymphovascular invasion); the criteria table, nodal risk by substage and the M1–M3 (mucosal) / SM1–SM3 (submucosal) depth levels live on [[esophageal-adenocarcinoma]] and [[endoscopic-submucosal-dissection]].
+**Depth and histology decide the T1b branch.** Submucosal cancer **T1b sm2-3**, poorly differentiated cancer, or lymphatic/vascular infiltration makes esophagectomy the treatment of choice — **any one** is sufficient, so adverse histology overrides depth (LN-metastasis risk at least 20%). The sm1 exception needs low-risk features: AGA 2020 lists three (depth <500 µm, good-to-moderate differentiation, no lymphatic invasion); ACG 2022 adds a negative deep margin; the criteria table, nodal risk by substage and the M1–M3 (mucosal) / SM1–SM3 (submucosal) depth levels live on [[esophageal-adenocarcinoma]] and [[endoscopic-submucosal-dissection]].
 
 **The versions differ here.** ASGE 2018's algorithm routes *all* submucosal cancer to surgical referral; AGA 2020 and ACG 2022 opened the sm1 low-risk exception above.
 
@@ -56,7 +57,7 @@ EET is sequential: **resect, then ablate.** Routine complete endoscopic mucosal 
 - **Resect ALL visible lesions** (nodularity, ulceration, plaque, depression, mucosal discoloration), no matter how subtle — strong recommendation (ASGE 2018 Rec 4). Resection always precedes ablation.
 - **Multiband EMR** (preferred for most cases — faster and cheaper) or cap-assisted EMR — equivalent specimens and safety.
 - **[[endoscopic-submucosal-dissection|endoscopic submucosal dissection (ESD)]]** for larger lesions unsuitable for en-bloc EMR, post-ablation scarring, or suspected submucosal invasion.
-- **Do not resect >50% of the circumference** in one setting — stricture risk rises, so extensive resection of flat BE is avoided (AGA 2020 Best Practice Advice).
+- **Avoid resecting >50% of the circumference** — stricture risk rises, so extensive resection of flat BE is avoided (AGA 2020 Best Practice Advice).
 - Resection **changes management in 30–40%** ([[acg-2022-barretts]]); ASGE 2018 notes the management-change outcome was not consistently reported.
 - **ESD vs EMR** ([[aga-2024-barretts-eet|AGA 2024]] Rec 5, conditional): most neoplastic lesions are managed with [[endoscopic-mucosal-resection|EMR]]; choose ESD for large bulky lesions, lesions highly suspicious for ≥T1b invasion (**depressed, Paris 0-IIc or 0-IIa+c**), or failed prior EMR. [[asge-2023-esd|ASGE 2023]] instead selects by size — ESD over EMR for well-differentiated, nonulcerated early EAC or Barrett's nodular dysplasia **>20 mm**, and **no recommendation either way at ≤20 mm** — see [[esophageal-cancer]]. They diverge on large flat, nondepressed lesions.
 
@@ -117,9 +118,9 @@ The burden falls on the *resection* step, not the ablation — the RFA-alone vs 
 
 ## Post-CE-IM Surveillance
 
-Continue surveillance after CE-IM (ASGE 2018 Rec 7, conditional) — recurrence persists; cessation is not recommended. Pooled recurrence: any 7.5/100 patient-years, IM 4.8/100 patient-years, dysplasia 2.0/100 patient-years; most within the first 3 years. Intervals run off the **worst pre-treatment histology** — schedule table on [[barretts-esophagus]].
+Continue surveillance after CE-IM (ASGE 2018 Rec 7, conditional: surveillance over no surveillance) — recurrence persists; ACG 2022: cessation is not recommended unless dictated by overall medical status. Pooled recurrence: any 7.5/100 patient-years, IM 4.8/100 patient-years, dysplasia 2.0/100 patient-years; most within the first 3 years. Intervals run off the **worst pre-treatment histology** — schedule table on [[barretts-esophagus]].
 
-Post-CE-IM biopsies are 4-quadrant, in separate containers: the **high cardia just below the Z line** (top of the gastric folds) and each of the **distal 2-3 cm of neosquamous epithelium**. Biopsies of normal-appearing mucosa above that range add little yield, even after long-segment disease ([[acg-2022-barretts]]).
+Post-CE-IM biopsies are 4-quadrant, in separate containers: the **high cardia just below the Z line** (top of the gastric folds) and each of the **distal 2–3 cm of neosquamous epithelium** (ACG 2022 Figure 6; its text says the distal 2–5 cm). Biopsies of normal-appearing mucosa above that range add little yield, even after long-segment disease ([[acg-2022-barretts]]). [[aga-2024-barretts-eet|AGA 2024]] Rec 1 implementation consideration: random biopsies of the cardia and distal 2 cm of the tubular esophagus.
 
 **Read the first year differently.** Dysplasia detected in the first year after CE-IM carries RR **1.92** versus later years — [[aga-2020-post-endoscopy-esophageal-adenocarcinoma|AGA 2020]] reads it as **incompletely treated prevalent disease** rather than true recurrence, and residual intestinal metaplasia as a marker of prevalent dysplasia. The post-endoscopy esophageal adenocarcinoma (PEEC) framework is on [[barretts-esophagus]].
 

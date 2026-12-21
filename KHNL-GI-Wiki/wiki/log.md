@@ -6,6 +6,61 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-21] lint | Lint pass — no ingest qualified; AGA 2025 Barrett's surveillance source verification ($10 cap)
+
+**Ingest:** nothing qualified. No untracked `raw/` files; no source page carries `ingest: partial`. `raw/` audit against every source page's `raw:` list: 71 unreferenced files, all known — 7 USMSTF twins, NCCN ×3 (EULA), IANS 2024 (no text layer), 60 gated lectures (awaiting Nick's pick by name). Backlog mode stays off.
+
+**Daily fetch:** not this pass's job (manual run).
+
+**Hygiene:** alias-pipe grep clean; no `.DS_Store`; no `*Stub*` pages remain.
+
+**Source page verified:**
+- [[aga-2025-barretts-surveillance]] — gate: ABSENT 0, OTHER 0; the 2 NOMATCH lines are summary paragraphs; the SIGN lines (<1 cm, <3 cm) were confirmed on rendered pp. 7–8 and 13. Check: ~40 claims, all 8 recs, grades and certainty correct, none missing. 1 management and 1 minor finding, both confirmed in the PDF and fixed:
+  - Management: the confirmatory endoscopy for BE/IND/LGD said only "within 6 months". It now also gives Figure 1's **2–6 months** window and the p. 21 definition of maximal acid suppression: PPI twice daily, 30–45 min before meals, for **≥2 months**.
+  - Minor: the citation was 169(6):1188–1207 with the wrong title. It is now "…Guideline **on** Surveillance…", 169:1184–1231.
+  - Added body-text operative points the page lacked, each with the passage open:
+    - LGD surveillance biopsies every 1 cm, and 3-year intervals resume if findings revert to NDBE (p. 21)
+    - LA C/D esophagitis: repeat surveillance ≥6 weeks after optimizing therapy (p. 19)
+    - Dysplasia found only by WATS-3D: repeat within 3–6 months (p. 25)
+    - Discontinuation talk at the earliest potential penultimate EGD (p. 12)
+    - Figure 1 directs Prague/Paris reporting
+  - `verified:` set.
+  - Every copy: [[barretts-esophagus]] LGD step 2 now carries the 2–6-month Figure 1 window, copied from the verified row. The page is unverified, so this was a single-line addition with the PDF passage open, and no separate verifier ran. The other "within 6 months" copies match Table 2 and were left: the [[aga-2020-endoscopic-treatment-barretts-dysplasia]] comparison table, the IND row on [[barretts-esophagus]], and cards `5c9d18` and the WATS-3D Back Extra.
+  - Pre-existing gate flag left for that page's review: [[barretts-esophagus]] L207 ABSENT, a "conditional / very low" grade credited to ACG 2022.
+
+**Stalest pages:**
+- `overview.md` was skipped (it is a synthesis).
+- `gastroenteropancreatic-neuroendocrine-tumors` was skipped: NCCN-sourced, standing EULA skip.
+- [[somatostatin-analogs]] got a style pass only. FDA is spelled out at first use and a stray blank line was removed. Its NCCN rows were not re-read (EULA).
+- `colorectal-cancer` and `lynch-syndrome` were not reached; both cite NCCN.
+
+**Topic page verified (verify-only; quality_reviewed 2026-11-16, all 9 sources now verified):**
+- [[endoscopic-eradication-therapy]] — a fresh agent checked it against the 9 raw PDFs: ~85 claims, 0 management and 4 minor findings. All 4 were confirmed in the raw text and fixed:
+  - The sm1 T1b exception credited "all four low-risk features" to AGA 2020 BPA 5. AGA 2020 lists three (<500 µm, good–moderate differentiation, no lymphatic invasion); ACG 2022 adds deep margin negative. Fixed in the table and the T1b paragraph.
+  - ">50% circumference **in one setting**" → "avoid resecting >50% of the circumference" (AGA 2020 Harms 2 has no session limit).
+  - "Cessation is not recommended" is re-credited to ACG 2022 with its exception ("unless dictated by overall medical status"). ASGE 2018 Rec 7 only suggests surveillance over no surveillance.
+  - Post-CE-IM biopsy range: the 2–3 cm figure is now labelled ACG 2022 Figure 6, and the page notes that its text says 2–5 cm. Added the AGA 2024 Rec 1 implementation consideration: cardia + distal 2 cm.
+- `verified:` set.
+- Every copy: [[esophageal-adenocarcinoma]] L99 and its card Back Extra credit the four criteria to ACG 2022, which is correct, so they were left. No other wiki or card copies of the other three.
+
+**Slim long pages:**
+- [[autoimmune-hepatitis]] (longest page): a subagent condensed it, 5,634 → 5,555 words.
+  - Changes: serology and score bullets merged, duplicate MMF pregnancy line merged, acute-severe transaminase line → link to [[acute-liver-failure]], post-LT version history → link to [[liver-transplantation]]. 3 → 2 callouts.
+  - No numbers, grades or attributions changed. The fidelity gate's 3 ABSENT hits (L295/L300, "8×10⁸" read as "8 uln") are on unchanged lines and are false matches.
+- It is still over the ceiling. The rest of the length is AIH-specific score and dosing tables. Further slimming needs a cross-page move:
+  - Post-LT recurrence and plasma cell-rich rejection detail → [[liver-transplantation]] / [[plasma-cell-rich-rejection]], which lack it
+  - or a separate paediatric AIH page
+  - Left for a later pass.
+
+**Not run:**
+- *Expand stubs*: none exist.
+- *Fill coverage gaps*: the one queued row (per-oral cholecystoscopy) is flagged as likely too thin.
+- *Quality review* of [[barretts-esophagus]], now unblocked (every source verified): budget.
+
+**Cards:** none written. [[endoscopic-eradication-therapy]] gained `verified:`, so its card file requeues for *Correlate*; none of the 4 fixes changed a carded fact found by grep.
+
+---
+
 ## [2026-12-20] update | Card pass — dedup, 2 re-carded pages, card quality review ($6 cap)
 
 **Dedup:** 1 candidate pair (biliary-stricture [e7b01a] vs ercp [d91f65]) judged distinct (different population) and marked.

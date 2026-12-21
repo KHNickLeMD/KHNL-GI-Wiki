@@ -3,7 +3,7 @@ title: "Somatostatin Analogs"
 category: med
 tags: [somatostatin-analog, octreotide, lanreotide, net, carcinoid, variceal-bleeding, angioectasia]
 created: 2026-06-18
-updated: 2026-10-22
+updated: 2026-12-21
 sources: [nccn-2026-net, aasld-2023-portal-hypertension, acg-2015-small-bowel-bleeding, aga-2024-vasoactive-albumin-cirrhosis, asge-2026-esophageal-gastric-varices]
 ---
 
@@ -34,7 +34,7 @@ Somatostatin analogs (SSAs) — **octreotide** (short-acting subcutaneous [SC]/i
 |---|---|---|
 | **Octreotide** | IV bolus **50 mcg** → infusion **25–50 mcg/hr** (American Association for the Study of Liver Diseases [AASLD]) / **50 mcg/hr** (American Gastroenterological Association [AGA]); extra IV boluses allowed for ongoing bleeding | 2–5 d |
 | **Somatostatin** | IV bolus **250 mcg** → infusion **250–500 mcg/hr**; extra IV boluses allowed for ongoing bleeding | 2–5 d |
-| [[terlipressin\|Terlipressin]] (comparator; **not FDA-approved for this indication in North America**) | 2 mg IV q4–6h × first 24–48 h, then 1 mg IV q4–6h | 2–5 d |
+| [[terlipressin\|Terlipressin]] (comparator; **not Food and Drug Administration (FDA)–approved for this indication in North America**) | 2 mg IV q4–6h × first 24–48 h, then 1 mg IV q4–6h | 2–5 d |
 
 *Doses from [[aasld-2023-portal-hypertension]] Table 5 and [[aga-2024-vasoactive-albumin-cirrhosis]] Table 1.*
 
@@ -43,7 +43,6 @@ Somatostatin analogs (SSAs) — **octreotide** (short-acting subcutaneous [SC]/i
 - **Stop the drug if endoscopy shows a non-variceal upper GI source** — vasoactive drugs are not expected to work in e.g. [[peptic-ulcer-disease|peptic ulcer bleeding]].
 - Shortening to **2 days is reasonable only** in selected patients with **[[cirrhosis|Child-Pugh A or B cirrhosis]]** (Child-Turcotte-Pugh [CTP] point table on that page) and **no active bleeding seen at endoscopy**. Data are insufficient for a firm optimal-duration recommendation.
 - **[[asge-2026-esophageal-gastric-varices|American Society for Gastrointestinal Endoscopy (ASGE) 2026]]: 2–3 days is sufficient** (conditional, low certainty) — **except after sclerotherapy**, where shorter courses were associated with more rebleeding and mortality.
-
 - **Pregnancy:** avoid terlipressin (stimulates uterine contraction) — **somatostatin or octreotide may be used** instead ([[aasld-2023-portal-hypertension]]).
 
 ### GEP-NET — Symptom and Tumor Control

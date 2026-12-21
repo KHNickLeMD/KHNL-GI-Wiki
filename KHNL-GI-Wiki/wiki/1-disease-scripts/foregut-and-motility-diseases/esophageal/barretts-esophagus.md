@@ -3,7 +3,7 @@ title: "Barrett's Esophagus"
 category: disease-script
 tags: [barretts-esophagus, esophageal, dysplasia, eet, rfa, surveillance, foregut]
 created: 2026-05-15
-updated: 2026-12-20
+updated: 2026-12-21
 sources: [aga-2026-surveillance-older-adults, acg-2022-barretts, aga-2018-barretts-screening-techniques, aga-2025-barretts-surveillance, aga-2024-barretts-eet, asge-2018-barretts-eet, asge-2019-barretts-screening-surveillance, aga-2020-endoscopic-treatment-barretts-dysplasia, aga-2020-post-endoscopy-esophageal-adenocarcinoma, aga-2016-low-grade-dysplasia-barretts, aga-2022-barretts-new-technology]
 ---
 
@@ -241,7 +241,7 @@ flowchart TD
 **Confirmed LGD — four decisions:**
 
 1. **Is it really LGD?** ≥1 expert GI pathologist; downgraded to NDBE → NDBE intervals ([[aga-2016-low-grade-dysplasia-barretts|AGA 2016]])
-2. **Confirmatory EGD** on high-dose acid suppression to exclude visible lesion/prevalent HGD-EAC — **AGA 2025: expert endoscopist within 6 mo** (AGA 2020: 3–6 mo; AGA 2016: 8–12 wk on twice-daily PPI)
+2. **Confirmatory EGD** on high-dose acid suppression to exclude visible lesion/prevalent HGD-EAC — **AGA 2025: expert endoscopist within 6 mo** (Table 2; its Figure 1: in **2–6 mo** on maximal acid suppression = PPI twice daily, 30–45 min before meals, ≥2 mo) (AGA 2020: 3–6 mo; AGA 2016: 8–12 wk on twice-daily PPI)
    - Resect (don't biopsy) **any** visible abnormality — resection changes the grade in ~30%
    - No surveillance biopsies during **LA C/D esophagitis**; intensify therapy and resample
    - Proximal half of the segment ~2× as likely to harbor dysplasia

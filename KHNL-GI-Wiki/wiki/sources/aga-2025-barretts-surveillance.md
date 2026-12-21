@@ -3,14 +3,15 @@ title: "AGA Clinical Practice Guideline: Surveillance of Barrett's Esophagus (20
 category: source
 tags: [barretts-esophagus, surveillance, dysplasia, ppi, biopsy-protocol, esophageal-adenocarcinoma, guideline, aga]
 created: 2026-06-04
-updated: 2026-08-14
+updated: 2026-12-21
+verified: 2026-12-21
 sources: []
 raw: "GI Guidelines/AGA/AGA 2025 Barrett's Surveillance.pdf"
 ---
 
 ## Bibliographic Info
 
-- **Article:** [Wani S, Zhou MJ, Sawas T, Rubenstein JH, et al. AGA Clinical Practice Guideline: Surveillance of Barrett's Esophagus. *Gastroenterology* 2025;169(6):1188–1207.](https://doi.org/10.1053/j.gastro.2025.09.012)
+- **Article:** [Wani S, Zhou MJ, Sawas T, Rubenstein JH, et al. AGA Clinical Practice Guideline on Surveillance of Barrett's Esophagus. *Gastroenterology* 2025;169:1184–1231.](https://doi.org/10.1053/j.gastro.2025.09.012)
 - **Authors:** Wani S, Zhou MJ, Sawas T, Rubenstein JH, et al.
 - **Year:** 2025
 - **Journal/Publisher:** Gastroenterology (AGA Clinical Practice Guideline)
@@ -23,7 +24,7 @@ This American Gastroenterological Association (AGA) guideline covers surveillanc
 
 Two features distinguish it from prior guidance. First, it draws a line at **columnar-lined esophagus <1 cm with intestinal metaplasia (IM)** and suggests *against* surveillance in that group — an exclusion by segment length, not by absence of IM. Second, it declines to endorse three adjunctive technologies (wide-area transepithelial sampling with 3-dimensional analysis [WATS-3D], p53 immunostaining, TissueCypher), labelling each an explicit **knowledge gap** rather than a negative recommendation.
 
-The implementation considerations carry much of the operative detail: the ~3-year NDBE interval (extendable to 5 years for short-segment <3 cm), the structured biopsy protocol's **4-quadrant every 2 cm without dysplasia history and every 1 cm with one**, and the requirement that BE, indefinite for dysplasia (IND), and low-grade dysplasia (LGD) diagnoses be **confirmed by repeat endoscopy within 6 months on high-dose acid suppression, primarily to rule out prevalent high-grade dysplasia (HGD) or esophageal adenocarcinoma (EAC)**.
+The implementation considerations carry much of the operative detail: the ~3-year NDBE interval (extendable to 5 years for short-segment <3 cm), the structured biopsy protocol's **4-quadrant every 2 cm without dysplasia history and every 1 cm with one**, and the requirement that BE, indefinite for dysplasia (IND), and low-grade dysplasia (LGD) diagnoses be **confirmed by repeat endoscopy on high-dose acid suppression (Figure 1: in 2–6 months), primarily to rule out prevalent high-grade dysplasia (HGD) or esophageal adenocarcinoma (EAC)**.
 
 ## Key Findings / Claims
 
@@ -56,10 +57,19 @@ The implementation considerations carry much of the operative detail: the ~3-yea
 - Endoscopic evaluation must meet the requirements of a **high-quality endoscopic examination**
 - Refer BE-related neoplasia — **including LGD and IND** — to high-volume endoscopists with [[endoscopic-eradication-therapy|endoscopic eradication therapy (EET)]] expertise, pathologists with BE-neoplasia expertise, and multidisciplinary care
 - Histologic diagnosis of BE-related dysplasia or early cancer must be **confirmed by an expert pathologist**
-- BE, IND, and LGD diagnoses should be **confirmed by repeat upper endoscopy by an expert endoscopist within 6 months on high-dose acid suppression, primarily to rule out prevalent HGD or EAC**
+- BE, IND, and LGD diagnoses should be **confirmed by repeat upper endoscopy by an expert endoscopist within 6 months on high-dose acid suppression, primarily to rule out prevalent HGD or EAC** (Table 2)
+  - Figure 1 timing: expert pathology review + endoscopy by an expert endoscopist with maximal acid suppression **in 2–6 months**
+  - LGD body text defines maximum acid suppression: **PPI twice daily, 30–45 minutes before meals, for at least 2 months**, with resection of any visible lesion
 - **Confirmed LGD choosing surveillance:** continue high-dose acid suppression; endoscopy at **6-month intervals for 1 year, then annually**, until the histologic grade changes
+  - Body text: expert endoscopist, targeted sampling or resection of visible lesions + **random 4-quadrant biopsies every 1 cm**; **findings revert to NDBE → 3-year intervals can be resumed**
 - **IND:** **annual** endoscopy until the histologic grade changes
 - **IND confirmed by expert pathology review: the panel does not perform EET**
+
+**Other operative points in the body text (ungraded)**
+- **Discontinuation (Rec 1 discussion):** start the conversation at the earliest potential penultimate esophagogastroduodenoscopy (EGD) (e.g., age 75 in a man without comorbidities)
+- **Active Los Angeles grade C or D esophagitis:** repeat BE surveillance endoscopy **at least 6 weeks after optimizing antireflux therapy**, with random biopsies after healing
+- **Dysplasia found only by WATS-3D (Rec 4 discussion):** most experts agree on repeat endoscopy **within 3–6 months** with a structured biopsy protocol and resection of visible lesions
+- **Figure 1** (clinical decision support tool) also directs standard reporting with the **Prague and Paris** classifications
 
 **Rec 7 (adjuncts)**
 - Counsel **tobacco cessation** and **weight loss** if overweight or obese
