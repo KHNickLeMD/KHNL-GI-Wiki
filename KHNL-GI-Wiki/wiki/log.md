@@ -6,6 +6,50 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-21] lint | Quality review sweep ($10 cap)
+
+**Skipped (NCCN EULA):** the first 12 queue rows, from gallbladder-cancer through cirrhosis, each cite an unverified NCCN source page. NCCN's licence bars LLM use, so they cannot be verified. They still await Nick's decision.
+
+**Queue order taken:** verify-only rows first, per budget sizing.
+
+**Source page verified:**
+- [[aasld-2024-nilda-imaging]] — rebuilt and `verified:` set.
+  - The check found 1 completeness failure and 6 other errors (2 management, 4 minor).
+  - **Missing statements (management):** the page listed none of the guideline's 11 numbered statements or its summary statement. All 12 are now in a table, each copied off the rendered PDF pages with its grade.
+  - **Figure 2 recreated as a table:** the FIB-4/NFS band × TE/SWE/MRE LSM staging algorithm, plus the steatosis branch (MR-PDFF ≥6.4% or CAP ≥275 dB/m). Read off the rendered page at 200 dpi. The PDF is © AASLD, not CC, so the figure was recreated, not embedded.
+  - Other fixes:
+    - XL probe: "interpret accordingly" became "no cutoff adjustment recommended" (management)
+    - SAFE was cited as an imaging+blood example; it is blood-only, so it was dropped
+    - "cACLD" is not in the source; removed
+    - the 2.5–75 kPa range is scoped to TE
+    - the citation now has authors and 2025;81:672–724, and the type is "Practice Guideline", not guidance
+  - Gate: the 4 ABSENT grade flags are line-wrap misses; each grade was confirmed on rendered pp. 9, 14 and 19.
+  - Every copy:
+    - [[noninvasive-liver-disease-assessment]] now limits Statement 2 to F3–4/F4 and carries the XL no-adjustment qualifier.
+    - [[aga-2017-elastography-liver-fibrosis]] L166 had credited the VCTE ≥20 kPa cirrhosis ladder to the imaging guideline. The ladder is now credited to AASLD 2023 alone, with Figure 2's actual cutoffs.
+    - The `index.md` row was rewritten.
+    - [[aasld-2024-resmetirom]]'s Statement 6 copy is correct.
+
+**Pages:**
+- [[argon-plasma-coagulation]] — verify-only, `verified:` set.
+  - Gate: ABSENT 0 · OTHER 0. The NOMATCH lines at L91 and L98 were resolved by the check.
+  - Check: ~75 claims, 67 supported. 8 findings, all confirmed in the PDFs and fixed.
+  - Management finding: the 50–60 W row covered "ampulla / duodenum". ASGE 2015 gives that setting only for ampullary adenoma; the duodenal section names no setting. The row is now ampulla-only.
+  - Minor findings:
+    - proctopathy flow arm corrected to **≤1 L/min** (the sign was dropped)
+    - L55 (AASLD 2023 GS 51, TIPS for transfusion-dependent PHG): the text was correct when re-checked against the raw file; the source was added to `sources:` and `## Sources`
+    - USMSTF mechanism corrected: incomplete treatment of deeper layers, not submucosal fibrosis
+    - removed the unsourced "thicker wall needs a longer arc" reasoning from the distance pearl
+    - "colon settings drifted downward" reframed as two sources' figures, and the "older figures" table label dropped
+    - Baveno VII 6.25/7.14 reworded to their actual PHG scope
+    - Nd:YAG depth comparison scoped to other lasers
+  - Every copy, cards (`page_updated:` left as is):
+    - `argon-plasma-coagulation` Back Extra: ≤1 L/min, and the wall-thickness clause removed
+    - note `1f5b92`: front now ampulla-only
+  - No other wiki copies.
+
+---
+
 ## [2026-12-21] lint | Lint pass — no ingest qualified; AGA 2025 Barrett's surveillance source verification ($10 cap)
 
 **Ingest:** nothing qualified. No untracked `raw/` files; no source page carries `ingest: partial`. `raw/` audit against every source page's `raw:` list: 71 unreferenced files, all known — 7 USMSTF twins, NCCN ×3 (EULA), IANS 2024 (no text layer), 60 gated lectures (awaiting Nick's pick by name). Backlog mode stays off.

@@ -3,9 +3,10 @@ title: "Argon Plasma Coagulation (APC)"
 category: general-procedure
 tags: [argon-plasma-coagulation, apc, endoscopic-hemostasis, thermal-therapy, ablation, gave, angioectasia, radiation-proctopathy]
 created: 2026-07-24
-updated: 2026-12-13
-sources: [asge-2019-radiation-proctopathy, asge-2010-anorectal-disorders, asge-2014-lgib, acg-2023-lgib, asge-2026-lgib, acg-2021-ugib, acg-2015-small-bowel-bleeding, asge-2017-small-bowel-bleeding, aga-2024-ida-management, baveno-viii-2026-portal-hypertension, baveno-vii-2022-portal-hypertension, usmstf-2020-endoscopic-removal, asge-2020-endoscopic-removal, asge-2015-ampullary-duodenal-adenomas, aga-2026-ampullary-neoplasms, asge-2018-barretts-eet, aga-2024-barretts-eet, asge-2016-antithrombotic, aga-2026-electrosurgery]
+updated: 2026-12-21
+sources: [asge-2019-radiation-proctopathy, asge-2010-anorectal-disorders, asge-2014-lgib, acg-2023-lgib, asge-2026-lgib, acg-2021-ugib, acg-2015-small-bowel-bleeding, asge-2017-small-bowel-bleeding, aga-2024-ida-management, baveno-viii-2026-portal-hypertension, baveno-vii-2022-portal-hypertension, usmstf-2020-endoscopic-removal, asge-2020-endoscopic-removal, asge-2015-ampullary-duodenal-adenomas, aga-2026-ampullary-neoplasms, asge-2018-barretts-eet, aga-2024-barretts-eet, asge-2016-antithrombotic, aga-2026-electrosurgery, aasld-2023-portal-hypertension]
 quality_reviewed: 2026-11-16
+verified: 2026-12-21
 ---
 
 # Argon Plasma Coagulation (APC)
@@ -39,7 +40,7 @@ General electrosurgical principles (current density, waveforms, dispersive pad, 
 
 - **Non-contact** → treats tangentially oriented lesions the endoscope cannot face head-on ([[asge-2019-radiation-proctopathy]], [[asge-2010-anorectal-disorders]]).
 - Covers **large surface areas**, **predictable depth of penetration**, easy application ([[asge-2014-lgib]]).
-- Widely available and portable; cheaper than neodymium-doped yttrium aluminum garnet (Nd:YAG) laser, which delivers a deeper tissue effect ([[asge-2010-anorectal-disorders]]).
+- Widely available and portable; cheaper than neodymium-doped yttrium aluminum garnet (Nd:YAG) laser, which delivers a deeper tissue effect than the argon and potassium titanyl phosphate lasers ([[asge-2010-anorectal-disorders]]).
 
 ---
 
@@ -86,16 +87,16 @@ General electrosurgical principles (current density, waveforms, dispersive pad, 
 |---|---|---|---|---|
 | Rectum — chronic radiation proctopathy | 25–80 W (median 50 W) | 0.6–2.5 L/min (median 1.5 L/min) | not stated | [[asge-2019-radiation-proctopathy]] |
 | Colon — angioectasias | 20–40 W typically | 0.8–1.0 L/min typically | not stated | [[acg-2023-lgib]] |
-| Right colon (thin-walled) — older figures | 30–45 W | 1 L/min | **1–3 mm**, 1–2 s pulses | [[asge-2014-lgib]] |
+| Right colon (thin-walled) | 30–45 W | 1 L/min | **1–3 mm**, 1–2 s pulses | [[asge-2014-lgib]] |
 | **Duodenal and gastric ulcer bleeding** | **40–70 W** | **1–2 L/min** | **2–10 mm** | [[acg-2021-ugib]] |
-| Ampulla / duodenum — residual adenoma | 50–60 W | not stated | not stated | [[asge-2015-ampullary-duodenal-adenomas]] |
+| Ampulla — residual adenoma (duodenal adenoma: no setting given) | 50–60 W | not stated | not stated | [[asge-2015-ampullary-duodenal-adenomas]] |
 
 - The ulcer row describes **the settings used in the RCTs supporting the conditional recommendation**, not a graded recommendation about settings ([[acg-2021-ugib]]).
-- Flow rate did **not** change proctopathy outcomes: clinical success 87% at 1 L/min vs 86% at >1 L/min ([[asge-2019-radiation-proctopathy]]).
+- Flow rate did **not** change proctopathy outcomes: clinical success 87% at ≤1 L/min vs 86% at >1 L/min ([[asge-2019-radiation-proctopathy]]).
 - **Generator generation matters for the evidence base** — most published proctopathy series used the first-generation ICC/APC 300; only 3 of 33 used the second-generation VIO APC/APC 2 ([[asge-2019-radiation-proctopathy]]). Newer electrosurgical generators carry built-in APC settings by location of bleeding ([[acg-2023-lgib]]).
 
 > [!pearl] Read the distance together with the power and the site
-> **1–3 mm** applies to colonic angioectasias — a thin superficial vessel in the thin-walled right colon, where power is deliberately kept low ([[asge-2014-lgib]]). **2–10 mm** is what the ulcer-bleeding trials used at **40–70 W** in the thicker-walled stomach and duodenum ([[acg-2021-ugib|American College of Gastroenterology (ACG) 2021]]). Higher power plus a thicker wall tolerates — and needs — a longer arc. Never carry one site's figure to another.
+> **1–3 mm** applies to colonic angioectasias — a thin superficial vessel in the thin-walled right colon, where power is deliberately kept low ([[asge-2014-lgib]]). **2–10 mm** is what the ulcer-bleeding trials used at **40–70 W** for gastric and duodenal ulcers ([[acg-2021-ugib|American College of Gastroenterology (ACG) 2021]]). Never carry one site's figure to another.
 
 ### Delivery and Endpoints
 
@@ -115,7 +116,7 @@ General electrosurgical principles (current density, waveforms, dispersive pad, 
 - **Colonic explosion** reported in 2 poorly prepped patients given an enema-only preparation ([[asge-2019-radiation-proctopathy]]).
 - **Argon gas is not absorbed** — track the total volume delivered; it causes luminal distension and risk of bowel perforation ([[aga-2026-electrosurgery]]).
 - **Perforation risk in the thin-walled right colon** drives the lower power/flow settings and the option of pre-injection ([[asge-2014-lgib]], [[acg-2023-lgib]]). Overall the safety profile of APC for angioectasias is excellent ([[acg-2023-lgib]]).
-- Ablation of visible residual polyp tissue causes submucosal fibrosis and **increases recurrence** — an efficacy harm, not just a safety one ([[usmstf-2020-endoscopic-removal]]).
+- Ablation of visible residual polyp tissue **increases recurrence**, thought to be from incomplete treatment of deeper layers — an efficacy harm, not just a safety one ([[usmstf-2020-endoscopic-removal]]).
 - **Antithrombotics ([[anticoagulation-gi-bleeding\|periprocedural management]]):** APC is a **low-risk** procedure for bleeding, alongside Barrett's ablation, [[endoscopic-ultrasound|endoscopic ultrasound (EUS)]] without fine-needle aspiration (FNA), and [[capsule-endoscopy|capsule endoscopy]]; therapeutic balloon-assisted enteroscopy is high risk *other than* when the therapy is APC. Tumor ablation of the esophagus, stomach, colon, or rectum is **high risk** ([[asge-2016-antithrombotic]]).
 
 ---
@@ -139,9 +140,9 @@ Unresolved: no trial of APC vs sham, and none treating only actively bleeding an
 ## Guideline Version Changes
 
 - **Radiation proctopathy — APC lost first-line status.** [[asge-2010-anorectal-disorders]] suggested APC first-line (citing 25–60 W, 0.5–2.5 L/min, 1–3 sessions, bleeding reduced in 80–90%); [[asge-2019-radiation-proctopathy]] found insufficient evidence to prefer any modality. The 2019 position is what this page asserts, and [[asge-2026-lgib]] again suggests APC for these lesions in acute LGIB.
-- **Colon settings drifted downward.** [[asge-2014-lgib]] cited 30–45 W at 1 L/min for the right colon; [[acg-2023-lgib]] states 20–40 W at 0.8–1.0 L/min is typical. Follow the newer figures and check the generator's site-specific presets.
+- **Colon settings differ by source.** [[asge-2014-lgib]] gives 30–45 W at 1 L/min for the thin-walled right colon; [[acg-2023-lgib]] gives 20–40 W at 0.8–1.0 L/min as typical for the colon. Neither frames this as a change; check the generator's site-specific presets.
 - **Barrett's:** APC was the ablative modality in the trials behind "ablate the residual segment", but [[asge-2018-barretts-eet]] and [[aga-2024-barretts-eet]] both state RFA is the current standard.
-- **GAVE and PHG — APC demoted at Baveno VIII (2026).** [[baveno-vii-2022-portal-hypertension]] 6.25/7.14 treated APC, RFA and band ligation as interchangeable for GAVE and said APC or hemospray "may be used" for PHG. [[baveno-viii-2026-portal-hypertension]] separates them: GAVE requiring serial transfusion → EVL *over* APC (5.43); PHG → NSBB first, TIPS as rescue, endoscopic therapy of limited benefit (5.44). Same tier, newer publication date — Baveno VIII is what this page asserts. Lesion-side detail on [[gastric-antral-vascular-ectasia]] and [[portal-hypertensive-gastropathy]]; acute variceal bleeding context on [[variceal-upper-gi-bleeding]].
+- **GAVE and PHG — APC demoted at Baveno VIII (2026).** [[baveno-vii-2022-portal-hypertension]] 6.25 said endoscopic therapy (APC, RFA or band ligation for PHG and GAVE) "may be used" for local treatment of PHG bleeding, and 7.14 that APC or hemospray "may be used" for recurrent PHG bleeding. [[baveno-viii-2026-portal-hypertension]] separates them: GAVE requiring serial transfusion → EVL *over* APC (5.43); PHG → NSBB first, TIPS as rescue, endoscopic therapy of limited benefit (5.44). Same tier, newer publication date — Baveno VIII is what this page asserts. Lesion-side detail on [[gastric-antral-vascular-ectasia]] and [[portal-hypertensive-gastropathy]]; acute variceal bleeding context on [[variceal-upper-gi-bleeding]].
 
 ---
 
@@ -172,3 +173,4 @@ Unresolved: no trial of APC vs sham, and none treating only actively bleeding an
 17. [[aga-2024-barretts-eet|AGA Clinical Practice Guideline: Endoscopic Eradication Therapy of Barrett's Esophagus and Related Neoplasia (2024)]]
 18. [[asge-2016-antithrombotic|ASGE 2016: The Management of Antithrombotic Agents for Patients Undergoing GI Endoscopy]]
 19. [[aga-2026-electrosurgery|AGA Clinical Practice Update on the Use of Electrosurgery in Therapeutic Endoscopy: Expert Review (2026)]]
+20. [[aasld-2023-portal-hypertension|AASLD 2023 Practice Guidance on Portal Hypertension and Varices in Cirrhosis]]

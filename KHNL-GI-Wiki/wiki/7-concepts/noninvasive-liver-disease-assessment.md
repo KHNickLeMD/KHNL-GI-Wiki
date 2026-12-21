@@ -106,8 +106,8 @@ Cut points below are for **nonalcoholic fatty liver disease (NAFLD)/MASLD** ([[a
 
 - **VCTE (FibroScan)** — point-of-care [[liver-stiffness-measurement|LSM]], reportable range ~2.5–75 kPa. LSM **8–12 kPa** may indicate fibrotic steatohepatitis; **>12 kPa** indicates a high likelihood of AF, though PPV is low (0.34–0.71) ([[aasld-2023-nafld]]).
 - **MRE** — the most accurate imaging fibrosis NIT; more sensitive than VCTE for stage ≥F2, and the tool of choice when VCTE is unreliable or cross-sectional imaging is needed anyway. Baseline MRE LSM predicts incident decompensation and death in cirrhosis ([[aasld-2023-nafld]], [[aasld-2024-nilda-imaging]]).
-- **Imaging NILDA is recommended** to detect F2–4, F3–4 and F4 in chronic HCV, chronic HBV and NAFLD (strong, moderate quality), and **suggested** in alcohol-associated and chronic cholestatic disease (conditional, low quality) ([[aasld-2024-nilda-imaging]]).
-- Use the **XL probe** at higher body mass index (BMI); it tends to read lower than the M probe. Most VCTE data come from **viremic** patients, so performance after viral suppression or eradication is poorly defined ([[aasld-2024-nilda-imaging]]).
+- **Imaging NILDA is recommended** to detect F2–4, F3–4 and F4 in chronic HCV, chronic HBV and NAFLD (Statement 1; strong, moderate quality), and **suggested** to detect F3–4 and F4 in alcohol-associated and chronic cholestatic disease (Statement 2; conditional, low quality) ([[aasld-2024-nilda-imaging]]).
+- Use the **XL probe** at higher body mass index (BMI). It reads lower than the M probe, but no cutoff adjustment is recommended. Most VCTE data come from **viremic** patients, so performance after viral suppression or eradication is poorly defined ([[aasld-2024-nilda-imaging]]).
 - VCTE false positives rise with operator inexperience, high BMI, non-fasting state, and markedly elevated ALT ([[aga-2023-nafld-noninvasive-biomarkers]]).
 
 ## Steatosis
