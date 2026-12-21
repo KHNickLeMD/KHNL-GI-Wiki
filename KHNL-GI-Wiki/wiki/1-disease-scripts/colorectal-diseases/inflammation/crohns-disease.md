@@ -3,8 +3,8 @@ title: "Crohn's Disease"
 category: disease-script
 tags: [crohns, ibd, biologics, ileitis, colitis, perianal-fistula, stricture, fistula, anti-tnf]
 created: 2026-05-07
-updated: 2026-11-15
-sources: [asge-2025-ibd-endoscopy-consensus, aga-2018-functional-gi-symptoms-ibd, acg-2025-crohns, aga-2017-crohns-after-surgical-resection, aga-2025-crohns-pharm, aga-2021-crohns-pharm, aga-2023-biomarkers-cd, acg-2018-crohns, asge-2015-ibd, aga-2026-inpatient-ibd, aga-2026-therapeutic-endoscopy-ibd, aga-2024-intestinal-ultrasound, aga-2024-diet-nutrition-ibd, aga-2024-ibd-malignancy, aga-2024-pregnancy-gi-liver, aga-2021-ibd-colorectal-dysplasia, ecco-2017-crohns-part-1, global-consensus-2025-pregnancy-ibd]
+updated: 2026-12-21
+sources: [asge-2025-ibd-endoscopy-consensus, aga-2018-functional-gi-symptoms-ibd, acg-2025-crohns, aga-2017-crohns-after-surgical-resection, aga-2025-crohns-pharm, aga-2021-crohns-pharm, aga-2023-biomarkers-cd, acg-2018-crohns, asge-2015-ibd, aga-2026-inpatient-ibd, aga-2026-therapeutic-endoscopy-ibd, aga-2024-intestinal-ultrasound, aga-2024-diet-nutrition-ibd, aga-2024-ibd-malignancy, aga-2024-pregnancy-gi-liver, aga-2021-ibd-colorectal-dysplasia, ecco-2017-crohns-part-1, global-consensus-2025-pregnancy-ibd, aga-2024-ibd-pain]
 ---
 
 Crohn's disease (CD): idiopathic transmural, granulomatous [[inflammatory-bowel-disease|inflammatory bowel disease (IBD)]] of any gastrointestinal (GI) segment, mouth to anus — discontinuous skip lesions; progressive course toward stricture, fistula, abscess and surgery.
@@ -24,7 +24,7 @@ Crohn's disease (CD): idiopathic transmural, granulomatous [[inflammatory-bowel-
   - [[#Pre-Biologic Screening]]
 - [[#Therapeutics]]
   - [[#Treatment Goals]]
-  - [[#Mild Ileocecal CD]]
+  - [[#Mild CD]]
   - [[#Corticosteroids and Immunomodulators]]
   - [[#Advanced Therapies: Biologic Positioning]]
   - [[#Postoperative CD Prevention]]
@@ -56,8 +56,8 @@ No single test — integrate:
 | **Location (L)** | L1 ileal · L2 colonic · L3 ileocolonic (~⅓ each) · **L4 upper GI** (modifier) |
 | **Behavior (B)** | B1 inflammatory (56–81% at diagnosis) · B2 stricturing · B3 penetrating · **p** perianal modifier |
 
-- **Location stays stable; behavior progresses** B1 → B2/B3.
-- **L4 is often occult:** ~16% on prospective endoscopy + histology, only ~37% of them symptomatic, no proven significance → **scope the upper GI tract only for upper-GI symptoms**.
+- **Location stable; behavior progresses** B1 → B2/B3.
+- **L4 often occult** (~16% on prospective endoscopy + histology; ~37% of them symptomatic; no proven significance).
 
 ### Severity Assessment
 
@@ -70,8 +70,8 @@ No single test — integrate:
 | Severe/fulminant | Persistent symptoms **despite steroids and/or advanced therapy**, or high fever, obstruction, peritoneal signs, cachexia, abscess — **usually hospitalized** |
 
 - **High-risk features for progression:** young age at diagnosis · ileal/ileocolonic location · perianal/severe rectal disease · extensive involvement · deep ulcers · extraintestinal manifestations at diagnosis · stricturing/penetrating phenotype.
-  - **How much risk:** with **2 of {perianal lesions, young age at diagnosis, steroids needed for the first flare}**, **84–91%** had disabling disease by 5 years; with all **3**, **91–93%** ([[ecco-2017-crohns-part-1]]). Two or more predictors is the trigger to consider early thiopurine and/or biologic therapy — though these features are present in a large fraction of patients and may discriminate poorly.
-- **Perianal disease excludes "mild"** → moderate-severe band. Management: [[perianal-fistulizing-crohns-disease]].
+  - **2 of {perianal lesions, young age at diagnosis, steroids for the first flare}** → **84–91%** disabling disease by 5 y; all **3** → **91–93%**. **≥2 predictors → consider early thiopurine and/or biologic** (features common, may discriminate poorly) ([[ecco-2017-crohns-part-1]]).
+- **Perianal disease excludes "mild"** → moderate-severe. Management: [[perianal-fistulizing-crohns-disease]].
 
 **Extent and relapse pattern — the terms that select maintenance** ([[ecco-2017-crohns-part-1]]):
 
@@ -87,10 +87,10 @@ No single test — integrate:
 ### Natural History Key Facts
 
 *[[acg-2025-crohns|ACG 2025]] key concepts (KC) — the case for early advanced therapy:*
-- Only **20–30%** have an indolent course (KC 8).
-- **10-y major abdominal surgery 40–55%** (~30% in the biologic era); **second resection 35%** at 10 y (KC 14).
-- B1 at presentation → **51%** complicated (stricture/abscess/fistula) by 20 y; ileal/ileocolonic/upper-GI location accelerates, **colonic is protective**.
-- After resection: symptomatic recurrence **~50% at 5 y**; **endoscopic recurrence approaches 90%** (KC 15).
+- Indolent course in only **20–30%** (KC 8).
+- **10-y major abdominal surgery 40–55%** (~30% biologic era); **second resection 35%** at 10 y (KC 14).
+- B1 at presentation → **51%** complicated by 20 y; colonic location protective.
+- After resection: symptomatic recurrence **~50% at 5 y** (KC 15).
 
 ---
 
@@ -119,8 +119,8 @@ No single test — integrate:
 ### Initial Workup
 
 - **Labs:** complete blood count (CBC; anemia, thrombocytosis), comprehensive metabolic panel (CMP; albumin, liver tests).
-- **CRP:** raised in only a subset; half-life **19 h** → tracks activity. Erythrocyte sedimentation rate (ESR) is nonspecific (serial use only).
-- **FC >50–100 μg/g** separates inflammatory from noninflammatory disease (Strong/Moderate); at 50 μg/g sensitivity **88%**, specificity **72%** vs [[disorders-of-gut-brain-interaction|functional GI disease]]. Also monitors activity.
+- **CRP:** raised in only a subset; half-life **19 h** → tracks activity. Erythrocyte sedimentation rate (ESR) nonspecific (serial use only).
+- **FC >50–100 μg/g** separates inflammatory from noninflammatory colonic disease ([[acg-2025-crohns|ACG]] rec 1, Strong/Moderate); at 50 μg/g sensitivity **88%**, specificity **72%** vs [[disorders-of-gut-brain-interaction|functional GI disease]]. Also monitors activity.
 - **Stool cultures + *C. difficile* testing.**
 - **Don't order** anti-*Saccharomyces cerevisiae* (ASCA)/antineutrophil cytoplasmic antibodies or genetic testing for diagnosis.
 
@@ -133,9 +133,9 @@ No single test — integrate:
 - **[[ibd-endoscopic-scoring|Simple Endoscopic Score for Crohn's Disease (SES-CD)]]:** **0–2** remission · **3–6** mild (aphthae <10% of surface; erythema/edema <50%) · **7–15** moderate (erosions/superficial ulcers 10–30%) · **>15** severe (ulcers **>2 cm**).
   - **Severe endoscopic lesions:** large, confluent, **deep** ulcers covering **>10% of ≥1 segment** — more refractory, especially ileum and rectum.
 - [[ibd-endoscopic-scoring|Rutgeerts score]] at the neoterminal ileum after resection.
-- **[[upper-endoscopy|Upper endoscopy]]** only for upper-GI symptoms (dyspepsia, dysphagia, epigastric pain) in **adults** — raises diagnostic yield and identifies alternative diagnoses. **In children, for *all* suspected CD**, since upper-GI CD (Montreal **L4**) is commoner in pediatric than adult disease ([[asge-2025-ibd-endoscopy-consensus]]).
-- **[[capsule-endoscopy|Capsule endoscopy]]** for suspected isolated small-bowel disease (negative predictive value 96%) — **patency capsule/imaging first** if obstructive symptoms or known stricture. Retention rates and the patency-capsule rule: [[capsule-endoscopy]].
-- **Index biopsy sites, density and timing** (4 sets + every reachable stricture, before starting therapy): [[inflammatory-bowel-disease#Index Endoscopy and Biopsy Protocol]].
+- **[[upper-endoscopy|Upper endoscopy]]:** adults **only with upper-GI symptoms** (dyspepsia, dysphagia, epigastric pain); **children: all suspected CD** (L4 commoner in pediatric disease) ([[asge-2025-ibd-endoscopy-consensus]]).
+- **[[capsule-endoscopy|Capsule endoscopy]]** for suspected isolated small-bowel disease (negative predictive value 96%) — **patency capsule/imaging first** if obstructive symptoms or known stricture.
+- **Index biopsy protocol** (4 sets + every reachable stricture, before therapy): [[inflammatory-bowel-disease#Index Endoscopy and Biopsy Protocol]].
 
 ### Cross-Sectional Imaging
 
@@ -159,35 +159,32 @@ No single test — integrate:
 - **Clinical remission** — no excess stool frequency or pain. Crohn's Disease Activity Index (CDAI) <150 is a **trial instrument**; at the bedside grade by symptoms **plus** biomarkers or endoscopy/imaging — CDAI doesn't track SES-CD, CRP or FC (KC 9).
 - **Endoscopic remission** (no ulceration; SES-CD ≤2); steroid-free maintenance; prevent stricture, fistula, surgery.
 
-**Top-down is standard of care for newly diagnosed active CD** ([[acg-2025-crohns|ACG 2025]] rec 3, Conditional/Low): don't require conventional-therapy failure before advanced therapy. PROFILE: early infliximab + immunomodulator vs accelerated step-up → **79% vs 15%** steroid- and surgery-free remission at 1 y. Anti-TNF works better **within 2 y** of onset. [[aga-2021-crohns-pharm|American Gastroenterological Association (AGA) 2021]]: early biologic ± immunomodulator rather than after 5-aminosalicylate (5-ASA)/steroid failure (Conditional); **biologic over thiopurine monotherapy** for induction (Strong).
+**Top-down for newly diagnosed active CD:**
+- **Don't require conventional-therapy failure** before advanced therapy ([[acg-2025-crohns|ACG 2025]] rec 3, Conditional/Low). Basis: PROFILE (early infliximab + immunomodulator beat accelerated step-up). Anti-TNF works better **within 2 y** of onset.
+- [[aga-2021-crohns-pharm|American Gastroenterological Association (AGA) 2021]]: early biologic ± immunomodulator rather than after 5-aminosalicylate (5-ASA)/steroid failure (rec 7, Conditional); **biologic over thiopurine monotherapy** for induction (rec 4, Strong).
 
----
-
-### Mild Ileocecal CD
+### Mild CD
 
 | Option | Use |
 |---|---|
-| [[corticosteroids-ibd\|Budesonide controlled ileal release (CIR)]] 9 mg/day | Induction only, mild–moderate **ileocecal** (distal ileum/ascending colon); weaker than prednisone but fewer systemic effects; **not** for colonic disease or maintenance |
+| [[corticosteroids-ibd\|Budesonide controlled ileal release (CIR)]] 9 mg/day | Induction only, mild–moderate **ileocecal** (distal ileum/ascending colon) ([[acg-2025-crohns\|ACG]] rec 5, Strong/Moderate); weaker than prednisone, fewer systemic effects; **not** for colonic disease or maintenance (rec 6, Strong/Low) |
 | [[mesalamine-5-asa\|Mesalamine]] | **Not recommended** — no efficacy in CD |
 | Sulfasalazine | Mild **colonic** CD only (symptoms, no healing); [[aga-2021-crohns-pharm\|AGA 2021]] rec 9 is **against** 5-ASA/sulfasalazine in moderate-severe CD (Strong) |
 | Diet | Low-risk mild CD: [[nutrition-in-ibd#CDED (Partial Enteral Nutrition)\|Crohn's disease exclusion diet (CDED)]] or Mediterranean; monitor closely |
 
-- **Nutrition** ([[aga-2024-diet-nutrition-ibd]]; detail on [[nutrition-in-ibd]]): [[nutrition-in-ibd#EEN|exclusive enteral nutrition (EEN)]] 6–8 wk induces remission (first-line in children; adult steroid-sparing bridge); **preoperative EEN** in malnourished patients cuts complications; screen for malnutrition; check vitamin D, [[iron-deficiency-anemia|iron]], and **B12** after ileal resection >30 cm.
-
----
+- **Nutrition** ([[aga-2024-diet-nutrition-ibd]]; detail on [[nutrition-in-ibd]]): [[nutrition-in-ibd#EEN|exclusive enteral nutrition (EEN)]] 6–8 wk induces remission (first-line in children; adult steroid-sparing bridge); **preoperative EEN** if malnourished; check vitamin D, [[iron-deficiency-anemia|iron]], and **B12** after ileal resection >30 cm.
 
 ### Corticosteroids and Immunomodulators
 
 *Doses, tapers and monitoring: [[corticosteroids-ibd]], [[thiopurines]], [[methotrexate]].*
 
-- **Steroids = bridge only:** prednisone 40–60 mg/day with taper (≤3 months); intravenous (IV) methylprednisolone if hospitalized. Not for maintenance or healing; **steroid-dependent → advance to a biologic**.
-- **Thiopurines are not induction agents** (ACG against, Strong/Moderate); maintenance after steroid induction (Conditional). **Methotrexate: parenteral** — AGA 2025 favors subcutaneous/intramuscular monotherapy (Conditional/Moderate) and is **against oral** monotherapy (Conditional/Very low) ([[aga-2025-crohns-pharm]]).
-- **Combination with anti-TNF:** AGA 2021 suggests infliximab or adalimumab + thiopurine over anti-TNF alone in naïve patients (Conditional); no recommendation for vedolizumab/ustekinumab + immunomodulator. Low-dose methotrexate or thiopurine can be added to curb anti-TNF immunogenicity.
+- **Steroids = bridge only:** prednisone 40–60 mg/day, then taper (≤3 months); intravenous (IV) methylprednisolone if hospitalized. Not for maintenance or healing; **steroid-dependent → advance to a biologic**.
+- **Thiopurines not for induction** ([[acg-2025-crohns|ACG]] rec 8, Strong/Moderate); maintenance after steroid induction (rec 9, Conditional/Low).
+- **Methotrexate parenteral:** AGA 2025 favors subcutaneous/intramuscular monotherapy (Conditional/Moderate), **against oral** monotherapy (Conditional/Very low) ([[aga-2025-crohns-pharm]]).
+- **Combination with anti-TNF:** infliximab or adalimumab + thiopurine over anti-TNF alone in biologic- and immunomodulator-naïve patients (AGA 2021 recs 5A/5B, Conditional); no recommendation for vedolizumab/ustekinumab + immunomodulator (rec 5C). Methotrexate or thiopurine can be added to curb anti-TNF immunogenicity (KC 43).
 
 > [!pitfall] Quote the cost of combination therapy
 > Adding a thiopurine to an anti-TNF means more infections and **2- to 3-fold higher lymphoma risk** vs anti-TNF alone ([[aga-2021-crohns-pharm]]); rare hepatosplenic T-cell lymphoma in young males ([[ibd-in-malignancy]]).
-
----
 
 ### Advanced Therapies: Biologic Positioning
 
@@ -201,7 +198,7 @@ No single test — integrate:
 > [!pearl] Prior anti-TNF exposure flips two drugs
 > **Upadacitinib** is lower-tier when naïve but higher after anti-TNF (US Food and Drug Administration [FDA] label requires prior anti-TNF anyway); **vedolizumab** is the reverse ([[aga-2025-crohns-pharm]]).
 
-- **Second anti-TNF** works if the first stopped for **immunogenicity or intolerance after a response**; not after primary nonresponse or loss of response with adequate troughs → switch mechanism (AGA 2021: primary nonresponse → ustekinumab [Strong] or vedolizumab; secondary → adalimumab or ustekinumab [Strong]).
+- **Second anti-TNF** works if the first stopped for **immunogenicity or intolerance after a response**; not after primary nonresponse or loss of response with adequate troughs → switch mechanism. AGA 2021: primary nonresponse → ustekinumab (rec 2B, Strong) or vedolizumab; secondary nonresponse **to infliximab** → adalimumab or ustekinumab (rec 2C, Strong).
 - **Risankizumab over ustekinumab** after anti-TNF (ACG rec 19, Conditional/Low; SEQUENCE).
 - **Higher maintenance dose** of risankizumab, guselkumab or upadacitinib with high inflammatory burden, severe disease, or prior anti-TNF failure; extended induction/escalation can rescue a partial responder.
 - **Avoid Janus kinase (JAK) inhibitors** when contemplating pregnancy and in older adults with cardiovascular risk factors.
@@ -210,12 +207,10 @@ No single test — integrate:
 
 | Class | Agents | CD-specific point |
 |---|---|---|
-| [[anti-tnf-agents\|Anti-TNF]] | Infliximab (IV or subcutaneous [SC]), adalimumab, certolizumab pegol | Infliximab + thiopurine preferred when naïve (SONIC, PROFILE); biosimilars interchangeable |
+| [[anti-tnf-agents\|Anti-TNF]] | Infliximab (IV or subcutaneous [SC]), adalimumab, certolizumab pegol | Infliximab + thiopurine preferred when naïve (ACG rec 13, Strong/Moderate); biosimilars interchangeable |
 | [[vedolizumab\|Anti-integrin]] | Vedolizumab | Gut-selective; **2 IV induction doses (wk 0, 2)**; slower onset in CD; monotherapy. Natalizumab not recommended (progressive multifocal leukoencephalopathy risk) |
-| [[il-23-and-il-12-23-inhibitors\|Anti–interleukin-12/23 (IL-12/23) and anti–IL-23]] | Ustekinumab; risankizumab, mirikizumab, guselkumab (IV→SC or all-SC) | CD doses differ from UC — use the CD column on the drug page |
+| [[il-23-and-il-12-23-inhibitors\|Anti–interleukin-12/23 (IL-12/23) and anti–IL-23]] | Ustekinumab; risankizumab, mirikizumab, guselkumab | CD doses differ from UC — see drug page |
 | [[jak-inhibitors\|JAK inhibitor]] | Upadacitinib | Prior anti-TNF required; **45 mg × 12 wk** induction (not UC's 8 wk) |
-
----
 
 ### Postoperative CD Prevention
 
@@ -228,20 +223,20 @@ No single test — integrate:
 | **Lower** | >50 y · nonsmoker · **first** surgery for **short (<10–20 cm) fibrostenotic** segment · disease >10 y | 20% / 30% |
 | **Higher** | <30 y · **smoker** · **≥2 prior surgeries** for **penetrating** disease ± perianal | 50% / 80% |
 
-**2 — Strategy:** **early prophylaxis within 8 weeks** over endoscopy-guided treatment (Conditional/Very low); endoscopy-guided is reasonable for lower-risk patients who prioritize avoiding drug effects (head-to-head trial null).
+**2 — Strategy:** **early prophylaxis within 8 weeks** over endoscopy-guided treatment (AGA rec 1, Conditional/Very low); endoscopy-guided reasonable for lower-risk patients who prioritize avoiding drug effects (head-to-head trial null).
 
 **3 — Agent:**
 
 | Risk | Treatment | Strength |
 |---|---|---|
-| Low | Observation | Conditional/Very low |
-| **High** (prior resection, penetrating, smoking, short duration) | **Anti-TNF** | **Strong**/Moderate |
-| High | Vedolizumab | Conditional/Low |
-| Any | Anti-TNF and/or thiopurine over other agents | Conditional/Moderate |
-| Any, after small-bowel resection | Metronidazole **1–2 g/day** for **3–12 months** only (neuropathy; ~50% intolerant) | Conditional/Low |
-| Any | **Against** 5-ASA, budesonide, [[probiotics]] | Conditional/Low–Very low |
+| Low | Observation over immediate therapy | [[acg-2025-crohns\|ACG]] rec 31, Conditional/Very low |
+| **High** (prior resection, penetrating, smoking, short duration) | **Anti-TNF** | ACG rec 33, **Strong**/Moderate |
+| High | Vedolizumab | ACG rec 34, Conditional/Low |
+| Any | Anti-TNF and/or thiopurine over other agents | AGA rec 2, Conditional/Moderate |
+| Any, after small-bowel resection | Metronidazole **1–2 g/day**; cap **3–12 months** (AGA: neuropathy); ~50% intolerant | ACG rec 32, Conditional/Low |
+| Any | **Against** 5-ASA, budesonide, [[probiotics]] | AGA rec 3, Conditional/Low–Very low |
 
-- Relative risk reduction vs placebo at 18 months: anti-TNF 49% clinical/76% endoscopic; thiopurine 65%/60%; antibiotics ~50%.
+- Relative risk reduction vs placebo at 18 months: anti-TNF 49% clinical/76% endoscopic; thiopurine 65%/60%; antibiotics ~50% ([[aga-2017-crohns-after-surgical-resection]]).
 
 By patient profile ([[acg-2025-crohns]] KC 55):
 
@@ -251,19 +246,16 @@ By patient profile ([[acg-2025-crohns]] KC 55):
 | Nonsmoker **with penetrating disease**, no prior resection, no prior medication | **Thiopurines ± metronidazole**, colonoscopy at **6 months**; endoscopic recurrence at **[[ibd-endoscopic-scoring\|Rutgeerts]] i2b or higher → add [[anti-tnf-agents\|anti-TNF]]** |
 | **Prior resection within a 10-year period** | **Postoperative anti-TNF** |
 
-**4 — Colonoscopy at 6–12 months** (neoterminal ileum): **Strong**/Moderate if **unprotected** (endoscopic recurrence up to 90% at 1 y); Conditional/Moderate if on prophylaxis.
+**4 — Colonoscopy at 6–12 months** (neoterminal ileum): **Strong**/Moderate if **unprotected** (AGA rec 5; endoscopic recurrence up to 90% at 1 y); Conditional/Moderate if on prophylaxis (AGA rec 4).
+- Clock also starts at **stoma closure** after a temporary ileostomy ([[asge-2025-ibd-endoscopy-consensus]]).
+- **After the index exam: 1–3 y is reasonable**, set by disease activity, fecal calprotectin and [[intestinal-ultrasound|IUS]]; interval uncertain ([[asge-2025-ibd-endoscopy-consensus]]).
+- **Before closing a temporary diversion:** ileoscopy through the stoma, **past the fascia** (lesions short of it are not recurrent CD); ileostomy-output fecal calprotectin is an alternative predictor ([[asge-2025-ibd-endoscopy-consensus]]; detail on [[ostomy-management]]).
 
-- The 6–12 mo clock also starts at **stoma closure** in patients who had a temporary ileostomy, not only at the resection ([[asge-2025-ibd-endoscopy-consensus]]). Basis: a randomized trial where ileocolonoscopy as early as 6 mo beat standard practice (an 18-mo exam with no 6-mo exam) on clinical outcomes.
-- **After the index postoperative exam, 1–3 y is reasonable** — set by disease activity, fecal calprotectin, and whether [[intestinal-ultrasound|IUS]] was used. ASGE 2025 states the interval is not certain ([[asge-2025-ibd-endoscopy-consensus]]).
-- **Temporary fecal diversion:** before stoma closure, do an **ileoscopy through the stoma and pass the scope beyond the level of the fascia** — the segment between stoma and fascia carries ulcers, strictures and fistulas from mechanical or ischemic causes that are **not** recurrent CD. Fecal calprotectin from ileostomy output is an alternative predictor of small-bowel disease ([[asge-2025-ibd-endoscopy-consensus]]; stoma care on [[ostomy-management]]). Surveillance ileoscopy every 1–3 y in **permanent** diversion **failed to reach consensus**.
-
-**5 — Asymptomatic endoscopic recurrence:** start/optimize anti-TNF and/or thiopurine (Conditional/Moderate); thiopurine alone may suit **i2**; recurrence **on a thiopurine → add anti-TNF**.
-
----
+**5 — Asymptomatic endoscopic recurrence:** start/optimize anti-TNF and/or thiopurine (AGA rec 6, Conditional/Moderate); thiopurine alone may suit **i2**; recurrence **on a thiopurine → add anti-TNF**.
 
 ### Endoscopic Stricture Dilation
 
-*Endoscopic balloon dilation (EBD) for symptomatic **benign** strictures (small bowel, colon, anastomosis, ostomy site); biopsy to exclude malignancy. First-line endotherapy — technical/clinical success 74–100% ([[aga-2026-therapeutic-endoscopy-ibd]]); durable response ~58% ([[asge-2015-ibd]]).*
+*Endoscopic balloon dilation (EBD) for symptomatic **benign** strictures (small bowel, colon, anastomosis, ostomy site); biopsy to exclude malignancy. First-line endotherapy — technical/clinical success 74–100% ([[aga-2026-therapeutic-endoscopy-ibd]]); durable response ~58% ([[asge-2015-ibd]]). Non-IBD colonic strictures and general dilation/stent technique: [[colonic-stricture]].*
 
 **Endoscopy vs surgery** ([[aga-2026-therapeutic-endoscopy-ibd|AGA 2026]]):
 
@@ -275,10 +267,9 @@ By patient profile ([[acg-2025-crohns]] KC 55):
 | Recurrence | — | Needing endotherapy **more often than every 3–6 months** ([[asge-2025-ibd-endoscopy-consensus]]) |
 | Complexity | Simple | **Fistula- or abscess-associated**, or refractory to prior intervention ([[asge-2025-ibd-endoscopy-consensus]]) |
 
-- **Absolute contraindications:** deep ulcers or a fistula at the stricture (ASGE 2025 agrees: avoid dilating **deeply ulcerated** strictures, though it notes the bleeding/perforation association is unconfirmed).
-- **Biopsy every colonic, rectal and anorectal CD stricture** at the index colonoscopy and **every 1–3 y** thereafter to rule out malignancy — colitis-associated cancer is often found **within** a stricture, more often a primary than an anastomotic one, and a stricture obscures dysplasia ([[asge-2025-ibd-endoscopy-consensus]]). Crohn's colitis carries a CRC risk comparable to UC.
-- **Report outcomes as reintervention-free and surgery-free survival**, plus the procedure's adverse events (bleeding, perforation, ileus/aspiration). There is **no agreed definition of short-term technical success** — the proposal to define it as passage of a pediatric colonoscope failed consensus ([[asge-2025-ibd-endoscopy-consensus]]).
-- **Treating an asymptomatic stricture has no agreed position:** the statement permitting endotherapy regardless of symptoms failed consensus. The argument for it — symptoms correlate poorly with objective findings, and an untreated stricture can progress to prestenotic dilation, obstruction, fistula or resection — is laid out without being endorsed ([[asge-2025-ibd-endoscopy-consensus]]).
+- **Absolute contraindications:** deep ulcers or a fistula at the stricture (American Society for Gastrointestinal Endoscopy [ASGE] 2025 agrees on **deeply ulcerated** strictures; bleeding/perforation link unconfirmed).
+- **Biopsy every colonic, rectal and anorectal CD stricture** at the index colonoscopy and **every 1–3 y** — colitis-associated cancer is often **within** a stricture (primary > anastomotic), and strictures obscure dysplasia ([[asge-2025-ibd-endoscopy-consensus]]).
+- **Asymptomatic stricture:** no agreed position — endotherapy regardless of symptoms failed consensus ([[asge-2025-ibd-endoscopy-consensus]]).
 - **Failure predictors:** length >4–5 cm (surgery risk ↑ ~8%/cm), high body mass index, proximal small bowel, prestenotic dilation >5 cm, de novo (non-anastomotic) stricture.
 - **Durability:** ~50% symptomatic recurrence; ⅔ eventually need repeat dilation or surgery.
 
@@ -288,35 +279,29 @@ By patient profile ([[acg-2025-crohns]] KC 55):
 > 3. Graded dilation, deflating between expansions; **retrograde** if the scope traverses the stricture.
 > 4. Reassess after each step — perforation can occur even with small balloons. No intralesional steroids. ([[aga-2026-therapeutic-endoscopy-ibd]])
 
-- Alternatives: stricturotomy, fully covered metal stent (migration).
-  - ⚠ **Stents are an open disagreement between two current tier-1 documents.** [[asge-2025-ibd-endoscopy-consensus|ASGE 2025]] states endoscopic stents **should not be used** for benign disease-associated or anastomotic strictures in pre- or postoperative CD or UC (a randomized controlled trial of self-expandable metal stents failed to beat EBD on efficacy or safety). [[aga-2026-therapeutic-endoscopy-ibd|AGA 2026]] keeps a fully covered stent as an option after failed dilation. **AGA 2026 is newer and governs this page**; reserve a stent for the post-dilation-failure situation it describes, and expect ASGE's panel to disagree.
-- **Inflammatory (post-inflammatory) polyps:** large (**>1 cm**) ones **may be removed** to relieve bleeding, obstruction and anemia, even though their own dysplasia risk is low; their *presence* is a marker of neoplasia risk (odds ratio **2.54**, 95% CI 1.40–4.60) ([[asge-2025-ibd-endoscopy-consensus]]). Surveillance handling of pseudopolyps: [[ulcerative-colitis#Colorectal Cancer Surveillance]].
-- **Fistulas:** optimize medical therapy, prioritize drainage over closure; disease-associated fistulas rarely close endoscopically (anastomotic-leak fistulas may). Visible dysplasia → [[endoscopic-mucosal-resection|endoscopic mucosal resection]]/[[endoscopic-submucosal-dissection|submucosal dissection]] (criteria on [[ulcerative-colitis#Colorectal Cancer Surveillance]]).
-
----
+- **Alternatives:** stricturotomy; fully covered metal stent (migration).
+  - ⚠ **Stents — US sources disagree.** [[aga-2026-therapeutic-endoscopy-ibd|AGA 2026]] (newer, governs): fully covered stent is an option **after failed dilation**. [[asge-2025-ibd-endoscopy-consensus|ASGE 2025]]: stents **should not be used** for benign disease-associated or anastomotic strictures in CD or UC (randomized trial: metal stents no better than EBD).
+- **Inflammatory polyps >1 cm may be removed** for bleeding, obstruction, anemia (own dysplasia risk low); their *presence* marks neoplasia risk (odds ratio **2.54**, 95% confidence interval 1.40–4.60) ([[asge-2025-ibd-endoscopy-consensus]]). Surveillance: [[ulcerative-colitis#Colorectal Cancer Surveillance]].
+- **Fistulas:** optimize medical therapy, drainage over closure; disease-associated fistulas rarely close endoscopically (anastomotic-leak fistulas may). Visible dysplasia → [[endoscopic-mucosal-resection|endoscopic mucosal resection]]/[[endoscopic-submucosal-dissection|submucosal dissection]] (criteria on [[ulcerative-colitis#Colorectal Cancer Surveillance]]).
 
 ### Fulminant/Hospitalized CD
 
 *Cross-IBD inpatient care (venous thromboembolism prophylaxis, discharge): [[inflammatory-bowel-disease]].*
 
 - IV methylprednisolone 40–60 mg/day; infliximab effective inpatient; **early surgical evaluation**.
-- **Drain abscesses before escalating immunosuppression** — drainage + antibiotics, then medical vs surgical plan ([[aga-2026-inpatient-ibd]]).
-  - **[[intra-abdominal-abscess|Intra-abdominal abscess]] >2 cm → antibiotics + a drainage procedure, radiologic or surgical, with immunosuppression held until drainage is achieved** ([[acg-2025-crohns]] rec 35, Conditional/Low). Suspected abscess → cross-sectional imaging of abdomen and pelvis.
-- **Obstruction:** separate inflammatory vs fibrotic stricture vs [[small-bowel-obstruction|adhesions]]; exclude perforation. IV steroids if inflamed; surgery for fibrotic or penetrating disease; no role for dilation acutely. Taper preoperative steroids toward **≤ prednisone 20 mg/day**.
+- **Suspected abscess** → cross-sectional imaging of abdomen and pelvis. **Drain before escalating immunosuppression** ([[aga-2026-inpatient-ibd]]): **[[intra-abdominal-abscess|intra-abdominal abscess]] >2 cm → antibiotics + radiologic or surgical drainage, immunosuppression held until drained** ([[acg-2025-crohns]] rec 35, Conditional/Low).
+- **Obstruction:** separate inflammatory vs fibrotic stricture vs [[small-bowel-obstruction|adhesions]]; exclude perforation. IV steroids if inflamed; surgery for fibrotic or penetrating disease; no acute dilation. Taper preoperative steroids toward **≤ prednisone 20 mg/day**.
 - **Active perianal disease:** contrast CT or MRI to map tracts; drainage/seton sequencing on [[perianal-fistulizing-crohns-disease]].
-
----
 
 ### Monitoring
 
-- **60% of CD patients have persistent abdominal pain while endoscopy shows remission** — not automatically a flare; once inflammation, stricture, abscess and fistula are excluded, manage as chronic pain ([[ibd-pain-management]], [[aga-2024-ibd-pain]]).
+- **60% have persistent abdominal pain despite endoscopic remission** — not automatically a flare; exclude inflammation, stricture, abscess, fistula, then manage as chronic pain ([[ibd-pain-management]], [[aga-2024-ibd-pain]]).
 
 | Assessment | Timing | Measure |
 |---|---|---|
 | Clinical response | 2–4 wk after induction | Symptoms |
 | Objective response | 12–16 wk | CRP, FC, endoscopy, imaging |
 | [[therapeutic-drug-monitoring-ibd\|Drug levels]] (anti-TNF) | At loss of response | Trough + antidrug antibodies |
-| Postoperative colonoscopy | 6–12 months | Rutgeerts score |
 
 - **Symptoms don't track mucosal inflammation** — confirm objectively before any treatment change.
 - **Before escalating, exclude:** *C. difficile* (up to 5× general-population risk), cytomegalovirus, NSAIDs, [[small-intestinal-bacterial-overgrowth|small intestinal bacterial overgrowth (SIBO)]], dietary intolerance, anxiety/depression.
@@ -326,28 +311,26 @@ By patient profile ([[acg-2025-crohns]] KC 55):
 - **CD confined to the small bowel → average-risk CRC screening**, not IBD surveillance.
 - ⚠ Chromoendoscopy: [[acg-2018-crohns|ACG 2018]] rec 4 says **no narrow-band imaging** in CD; [[aga-2021-ibd-colorectal-dysplasia|AGA 2021]] (newer) puts virtual chromoendoscopy on par with dye-spray on a high-definition scope.
 
----
-
 ### Special Considerations
 
-- **Smoking** worsens CD (penetrating phenotype, relapse, surgery) — counsel cessation every visit. **NSAIDs** may flare CD; if needed short-term, cyclooxygenase-2 (COX-2)–selective. Depression/anxiety in ~25–33% — screen ([[ibd-preventive-care]]).
-- **Functional overlap** is higher in CD than UC (IBS-type symptoms 46% vs 36%; [[aga-2018-functional-gi-symptoms-ibd]]). Exclude CD-specific mechanisms first — stenosis, [[bile-acid-diarrhea|bile acid diarrhea]] after ileal disease/resection, SIBO; small-bowel disease needs cross-sectional imaging, not just ileocolonoscopy. Workup: [[inflammatory-bowel-disease#Functional GI Symptoms in Quiescent IBD]].
+- **Smoking** worsens CD (penetrating phenotype, relapse, surgery) — counsel cessation every visit. **NSAIDs** may flare CD; if needed short-term, cyclooxygenase-2 (COX-2)–selective. Depression/anxiety ~25–33% — screen ([[ibd-preventive-care]]).
+- **Functional overlap** higher than in UC (IBS-type symptoms 46% vs 36%; [[aga-2018-functional-gi-symptoms-ibd]]). Exclude stenosis, [[bile-acid-diarrhea|bile acid diarrhea]] after ileal disease/resection, SIBO; small-bowel disease needs cross-sectional imaging. Workup: [[inflammatory-bowel-disease#Functional GI Symptoms in Quiescent IBD]].
 - **Older adults (≥60):** [[ibd-in-older-adults]].
-- **Malignancy** ([[ibd-in-malignancy]]; [[aga-2024-ibd-malignancy]]): small-bowel adenocarcinoma (~18×, low absolute risk) — suspect with abrupt symptom change; anal squamous cell carcinoma with long-standing perianal disease; drug choice after a cancer on that page.
+- **Malignancy** ([[ibd-in-malignancy]]; [[aga-2024-ibd-malignancy]]): small-bowel adenocarcinoma (~18×, low absolute risk) — suspect with abrupt symptom change; anal squamous cell carcinoma with long-standing perianal disease.
 
 ### Pregnancy
 
-*Full topic — preconception checklist, drug grid, monitoring, lactation and infant vaccines: **[[ibd-in-pregnancy]]**. Context: [[liver-disease-in-pregnancy]], [[nausea-and-vomiting-of-pregnancy]].*
+*Preconception, drug safety, delivery mode, lactation: **[[ibd-in-pregnancy]]**. Context: [[liver-disease-in-pregnancy]], [[nausea-and-vomiting-of-pregnancy]].*
 
-- **Remission before conception, through pregnancy and postpartum** — active disease → preterm birth, low birth weight, growth restriction, hypertensive disease, cesarean ([[aga-2024-pregnancy-gi-liver|AGA 2024]] BPA 7). Maternal-fetal medicine consult for all; complex births at a tertiary center (BPA 3).
-- **Continue biologics and thiopurines; stop methotrexate 1–3 months and ozanimod ≥3 months before conception** ([[global-consensus-2025-pregnancy-ibd]]; AGA 2024 gave ≥6 months for both).
-- **CD-specific delivery rule:** **active perianal disease at delivery → Cesarean** (Conditional, very low); also for rectovaginal fistula and after prior complex perianal disease. Avoid vaginal birth with [[anorectal-abscess\|perianal abscess]] or active rectal disease (AGA 2024).
+- **Remission before conception, through pregnancy and postpartum** — active disease → preterm birth, low birth weight, growth restriction, hypertensive disease, cesarean ([[aga-2024-pregnancy-gi-liver|AGA 2024]] Best Practice Advice [BPA] 7). Maternal-fetal medicine consult for all; complex births at a tertiary center (BPA 3).
+- **Continue biologics and thiopurines; stop methotrexate 1–3 months before conception** ([[global-consensus-2025-pregnancy-ibd]]; AGA 2024: ≥6 months).
+- **Active perianal disease at delivery → Cesarean** (Rec 10, Conditional, very low); also current or prior rectovaginal fistula; consider after prior complex perianal disease ([[global-consensus-2025-pregnancy-ibd]]). Avoid vaginal birth with [[anorectal-abscess|perianal abscess]] or active rectal disease (AGA 2024).
 
 ---
 
 ## See Also
 
-[[ulcerative-colitis]], [[inflammatory-bowel-disease]], [[nsaid-enteropathy]], [[perianal-fistulizing-crohns-disease]], [[uc-vs-crohns-comparison]], [[ibd-preventive-care]], [[ibd-endoscopic-scoring]], [[ibd-pain-management]], [[intestinal-ultrasound]], [[clostridioides-difficile]], [[celiac-disease]], [[colorectal-cancer]], [[primary-sclerosing-cholangitis]], [[capsule-endoscopy]], [[colonoscopy]], [[chronic-diarrhea]], [[nutrition-in-ibd]], [[short-bowel-syndrome]], [[ibd-in-malignancy]], [[toxic-megacolon]], [[pouchitis]], [[liver-disease-in-pregnancy]], [[nausea-and-vomiting-of-pregnancy]], [[ostomy-management]], [[disorders-of-gut-brain-interaction]], [[iron-deficiency-anemia]], [[anti-tnf-agents]], [[vedolizumab]], [[thiopurines]], [[il-23-and-il-12-23-inhibitors]], [[jak-inhibitors]], [[mesalamine-5-asa]], [[therapeutic-drug-monitoring-ibd]], [[ibd-in-older-adults]], [[ibd-in-pregnancy]], [[irritable-bowel-syndrome]], [[bile-acid-diarrhea]], [[small-intestinal-bacterial-overgrowth]], [[treat-to-target-ibd]], [[corticosteroids-ibd]], [[methotrexate]], [[endoscopic-ultrasound]]
+[[ulcerative-colitis]], [[inflammatory-bowel-disease]], [[nsaid-enteropathy]], [[perianal-fistulizing-crohns-disease]], [[uc-vs-crohns-comparison]], [[ibd-preventive-care]], [[ibd-endoscopic-scoring]], [[ibd-pain-management]], [[intestinal-ultrasound]], [[clostridioides-difficile]], [[celiac-disease]], [[colorectal-cancer]], [[primary-sclerosing-cholangitis]], [[capsule-endoscopy]], [[colonoscopy]], [[chronic-diarrhea]], [[nutrition-in-ibd]], [[short-bowel-syndrome]], [[ibd-in-malignancy]], [[toxic-megacolon]], [[pouchitis]], [[liver-disease-in-pregnancy]], [[nausea-and-vomiting-of-pregnancy]], [[ostomy-management]], [[disorders-of-gut-brain-interaction]], [[iron-deficiency-anemia]], [[anti-tnf-agents]], [[vedolizumab]], [[thiopurines]], [[il-23-and-il-12-23-inhibitors]], [[jak-inhibitors]], [[mesalamine-5-asa]], [[therapeutic-drug-monitoring-ibd]], [[ibd-in-older-adults]], [[ibd-in-pregnancy]], [[irritable-bowel-syndrome]], [[bile-acid-diarrhea]], [[small-intestinal-bacterial-overgrowth]], [[treat-to-target-ibd]], [[corticosteroids-ibd]], [[methotrexate]], [[endoscopic-ultrasound]], [[colonic-stricture]]
 
 ---
 
@@ -371,3 +354,4 @@ By patient profile ([[acg-2025-crohns]] KC 55):
 16. [[asge-2025-ibd-endoscopy-consensus|Endoscopic diagnosis and management of adult inflammatory bowel disease: a consensus document from the American Society for Gastrointestinal Endoscopy IBD Endoscopy Consensus Panel (2025)]]
 17. [[ecco-2017-crohns-part-1|ECCO 3rd European Evidence-based Consensus on the Diagnosis and Management of Crohn's Disease 2016: Part 1 — Diagnosis and Medical Management]]
 18. [[global-consensus-2025-pregnancy-ibd|Global Consensus Statement on the Management of Pregnancy in Inflammatory Bowel Disease (2025)]]
+19. [[aga-2024-ibd-pain|AGA 2024 Clinical Practice Update on Pain Management in Inflammatory Bowel Disease]]

@@ -171,7 +171,7 @@ Ulcerative colitis (UC): idiopathic chronic [[inflammatory-bowel-disease|inflamm
 
 | Extent | Induction (escalate in order) | Maintenance |
 |---|---|---|
-| **E1** | **Mesalamine suppository 1 g/day** (Strong) → rectal steroid suppository/foam, or [[tacrolimus]]/beclomethasone suppository (Conditional) | Rectal mesalamine 1 g/day |
+| **E1** | **Rectal 5-ASA 1 g/day** (Strong) → rectal steroid suppository/foam, or [[tacrolimus]]/beclomethasone suppository (Conditional) | Rectal mesalamine 1 g/day |
 | **E2** | **Mesalamine enema ≥1 g/day** (over rectal steroid, Strong) **+ oral ≥2 g/day** (Conditional) → [[corticosteroids-ibd\|budesonide multi-matrix (MMX)]] 9 mg/day (Strong) → oral systemic steroid | Oral mesalamine ≥1.5 g/day |
 | **E3** | **Oral mesalamine ≥2 g/day** (Strong); 2–2.4 g = 4.8 g in mild disease → add budesonide MMX 9 mg/day (Strong) → oral steroid | Oral mesalamine ≥1.5 g/day |
 

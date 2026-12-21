@@ -38,7 +38,7 @@ Inflammatory bowel disease (IBD) comprises two major chronic immune-mediated dis
 | Cancer risk; IBD drugs after or with a cancer | [[ibd-in-malignancy]] |
 | Anal cancer screening (general high-risk framework) | [[anal-cancer-screening]] |
 | Colitis-associated [[colorectal-cancer\|colorectal cancer (CRC)]] dysplasia surveillance | [[ulcerative-colitis#Colorectal Cancer Surveillance]] (technique on [[colonoscopy]]) |
-| Pregnancy and IBD (drug safety, monitoring, delivery) | [[crohns-disease#Pregnancy]] |
+| Pregnancy and IBD (drug safety, monitoring, delivery) | [[ibd-in-pregnancy]] |
 | Diet and nutritional therapy | [[nutrition-in-ibd]] |
 | Pain management | [[ibd-pain-management]] |
 | Age- and frailty-specific safety overlay (age ≥60) | [[ibd-in-older-adults]] |

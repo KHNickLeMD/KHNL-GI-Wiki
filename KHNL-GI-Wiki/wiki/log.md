@@ -6,6 +6,74 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-21] lint | 06:00 lint pass — no ingest or fetch qualified ($10 cap)
+
+**Ingest:** nothing qualified.
+- No untracked `raw/` files. No `raw/` commits since 2026-12-20. No source page carries `ingest: partial`.
+- `raw/` audit against every source page's `raw:` list found 73 unreferenced files, all known:
+  - 60 gated lectures (awaiting Nick's pick by name)
+  - 7 USMSTF twins
+  - NCCN ×3 (EULA)
+  - IANS 2024 (no text layer)
+  - the 2 Aloysius DDW PNGs, which are covered by [[aloysius-2026-ercp-timing-septic-shock-cholangitis]] (the audit's regex skipped `.png`)
+- Backlog mode stays off.
+
+**Daily fetch:** nothing downloaded. Every `needed-sources.md` download row is 🔒 or 🌐; the two "in `raw/`" rows are NCCN (EULA). The rest are figure-capture or topic rows, not fetchable papers.
+
+**Hygiene:** alias-pipe grep clean; no `.DS_Store`; no stubs.
+
+**Verification finished:**
+- [[noninvasive-liver-disease-assessment]] — a fresh agent checked the 6 lines the last pass left unchecked (now L109, L112, L117–L119, L188) against the 3 raw PDFs, with the sign and table values confirmed on the rendered pages (AASLD 2023 pp. 14, 15, 22; AASLD 2024 imaging p. 29).
+  - 1 minor finding, confirmed: the VCTE range 2.5–75 kPa was credited to [[aasld-2023-nafld]], which has no such range. It is in AASLD 2024 imaging, p. 2 (`pdftotext` line 318), so the citation was re-attributed.
+  - The page is now fully checked across this pass and the last one, so `verified:` was set.
+  - Gate: ABSENT 2 (the L111 line-wrapped grades, confirmed on rendered p. 9 last pass); NOMATCH 1 (L61, a structural pointer sentence).
+  - Every copy: [[liver-stiffness-measurement]] L42 and the [[aga-2017-elastography-liver-fibrosis]] / [[aasld-2024-nilda-imaging]] source pages carry the range under their own sources; none credits AASLD 2023. No card copies.
+
+**Stalest pages** (the NCCN-sourced GEP-NET, CRC, Lynch and esophageal adenocarcinoma pages were skipped under the standing EULA skip; one subagent per page, gate run by the main thread):
+- [[mesalamine-5-asa]] — slimmed 3,846 → ~2,200 body words.
+  - Cut:
+    - the "Graded Recommendations" table, which duplicated the dose table (every Rec and Key concept with its grade is kept once)
+    - the "Efficacy Data Behind the Grades" trial narrative
+    - the maintainer-facing "Gaps" section
+  - Crohn's section condensed to a table.
+  - Mermaid converted to house style with a caption.
+  - `acg-2015-psc` added to `sources:`.
+  - Fidelity fixes, each confirmed in the raw PDFs:
+    - The PSC chemoprevention line now quotes ACG 2015's "5-Acetylsalicylic acid may also reduce the risk…", ungraded.
+    - The proctitis node "suppository 1 g/day" became "rectal 5-ASA 1 g/day": ACG 2025 UC Rec 6 (`pdftotext` L230) names no formulation.
+    - AGA 2024 Rec 13 scope restored: escalated patients; rectal 5-ASA for residual proctitis.
+  - Headings renamed. The card file's `{at:}` anchors need re-picking at the next card pass.
+  - Gate: ABSENT 0 · OTHER 0.
+- [[crohns-disease]] — ~3,500 → ~3,170 words. Still over the ceiling; the rest is decision tables.
+  - Pregnancy and temporary diversion → one-line pointers to [[ibd-in-pregnancy]] / [[ostomy-management]].
+  - Fixes, copied from verified source-page rows:
+    - AGA 2021 rec 2C scoped to secondary nonresponse **to infliximab**
+    - postoperative agent rows re-credited to ACG 2025 recs 31–34 vs AGA 2017 recs 1–6
+    - prior complex perianal disease → "consider" Cesarean
+    - FC cutoff scoped to colonic disease
+    - missing ACG and AGA rec numbers added
+    - `aga-2024-ibd-pain` added to `sources:`
+  - Heading "Mild Ileocecal CD" → "Mild CD" (no inbound anchors).
+  - Gate: ABSENT 0 · OTHER 0.
+
+**Every copy fixed:**
+- [[ulcerative-colitis]] E1 row: "Mesalamine suppository 1 g/day" → "Rectal 5-ASA 1 g/day" (ACG 2025 Rec 6).
+- [[acg-2025-uc]] dosing-summary row: "1 g/day suppository" → "1 g/day (proctitis; Rec 6 names no formulation)". In the PDF, "suppository" appears only in Recs 7–8.
+- [[inflammatory-bowel-disease]] pregnancy link → [[ibd-in-pregnancy]], since the Crohn's section is now a pointer.
+- Card `mesalamine-5-asa` L72 ("suppository maintenance 0.5–1 g") is AGA 2019 dosing under its own source; not touched.
+
+**For triage:** [[mesalamine-5-asa]] shows folic acid side by side: global consensus 2025 gives 2 mg/day for 3 months preconception; AGA 2024 gives 1 mg twice daily. Under the US-over-non-US rule, the AGA schedule should lead; this needs Nick's call.
+
+**Not run:**
+- *Quality review*: the queue's top 10 are all NCCN-blocked.
+- *Slim long pages*: covered by the stalest-page slims.
+- *Expand stubs*: none exist.
+- *Fill coverage gaps*: budget.
+
+**Cards:** none written. No newly verified page has an unwritten guideline fact. The mesalamine card file needs `{at:}` re-picks.
+
+---
+
 ## [2026-12-21] lint | Quality review sweep ($10 cap)
 
 **Skipped (NCCN EULA):** the first 12 queue rows, from gallbladder-cancer through cirrhosis, each cite an unverified NCCN source page. NCCN's licence bars LLM use, so they cannot be verified. They still await Nick's decision.

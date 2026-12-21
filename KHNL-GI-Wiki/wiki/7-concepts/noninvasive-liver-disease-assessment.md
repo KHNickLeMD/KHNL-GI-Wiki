@@ -6,6 +6,7 @@ created: 2026-05-31
 updated: 2026-12-21
 sources: [aasld-2024-nilda-blood, baveno-viii-2026-portal-hypertension, baveno-vii-2022-portal-hypertension, aasld-2023-nafld, aasld-2025-semaglutide-mash, aasld-2024-nilda-imaging, aasld-2024-nilda-portal-htn, aga-2023-nafld-noninvasive-biomarkers, aga-2017-elastography-liver-fibrosis, younossi-2026-global-masld-consensus]
 quality_reviewed: 2026-11-14
+verified: 2026-12-21
 ---
 
 Noninvasive liver disease assessment (NILDA) is the set of blood-based and imaging-based tools that estimate **hepatic fibrosis** (up to and including [[cirrhosis]]) and **steatosis** without [[liver-biopsy|biopsy]]. The American Association for the Study of Liver Diseases (AASLD) published companion 2024 practice guidelines for blood-based and imaging-based NILDA; the framework now drives screening, risk stratification, pharmacotherapy candidacy, and (with caveats) treatment monitoring in [[nafld-masld|metabolic dysfunction-associated steatotic liver disease (MASLD)]].
@@ -106,7 +107,7 @@ Cut points below are for **nonalcoholic fatty liver disease (NAFLD)/MASLD** ([[a
 
 ### Imaging-Based
 
-- **VCTE (FibroScan)** — point-of-care [[liver-stiffness-measurement|LSM]], reportable range ~2.5–75 kPa. LSM **8–12 kPa** may indicate fibrotic steatohepatitis; **>12 kPa** indicates a high likelihood of AF, though PPV is low (0.34–0.71) ([[aasld-2023-nafld]]).
+- **VCTE (FibroScan)** — point-of-care [[liver-stiffness-measurement|LSM]], reportable range 2.5–75 kPa ([[aasld-2024-nilda-imaging]]). LSM **8–12 kPa** may indicate fibrotic steatohepatitis; **>12 kPa** indicates a high likelihood of AF, though PPV is low (0.34–0.71) ([[aasld-2023-nafld]]).
 - **MRE** — the most accurate imaging fibrosis NIT; more sensitive than VCTE for stage ≥F2, and the tool of choice when VCTE is unreliable or cross-sectional imaging is needed anyway. Baseline MRE LSM predicts incident decompensation and death in cirrhosis ([[aasld-2023-nafld]], [[aasld-2024-nilda-imaging]]).
 - **Imaging NILDA is recommended** to detect F2–4, F3–4 and F4 in chronic HCV, chronic HBV and NAFLD (Statement 1; strong, moderate quality), and **suggested** to detect F3–4 and F4 in alcohol-associated and chronic cholestatic disease (Statement 2; conditional, low quality) ([[aasld-2024-nilda-imaging]]).
 - Use the **XL probe** at higher body mass index (BMI). It reads lower than the M probe, but no cutoff adjustment is recommended. Most VCTE data come from **viremic** patients, so performance after viral suppression or eradication is poorly defined ([[aasld-2024-nilda-imaging]]).

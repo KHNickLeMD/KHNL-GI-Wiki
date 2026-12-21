@@ -138,7 +138,7 @@ Comprehensive update of ACG ulcerative colitis (UC) guideline. Major additions v
 
 | Drug | Induction | Maintenance |
 |---|---|---|
-| Rectal mesalamine | 1 g/day suppository | 1 g/day |
+| Rectal mesalamine | 1 g/day (proctitis; Rec 6 names no formulation) | 1 g/day |
 | Oral mesalamine | ≥2 g/day | ≥1.5 g/day |
 | Budesonide MMX | 9 mg/day by mouth (PO) | NOT for maintenance |
 | Infliximab IV | 5 mg/kg wk 0, 2, 6 + thiopurine | 5 mg/kg every 8 weeks (q8wk) |
