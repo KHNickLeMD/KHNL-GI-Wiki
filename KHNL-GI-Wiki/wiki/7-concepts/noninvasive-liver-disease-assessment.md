@@ -3,7 +3,7 @@ title: "Noninvasive Liver Disease Assessment (NILDA)"
 category: concept
 tags: [nilda, fibrosis, steatosis, fib-4, elf, vcte, swe, mre, mri-pdff, apri, noninvasive, biomarkers, hpb, liver]
 created: 2026-05-31
-updated: 2026-11-26
+updated: 2026-12-21
 sources: [aasld-2024-nilda-blood, baveno-viii-2026-portal-hypertension, baveno-vii-2022-portal-hypertension, aasld-2023-nafld, aasld-2025-semaglutide-mash, aasld-2024-nilda-imaging, aasld-2024-nilda-portal-htn, aga-2023-nafld-noninvasive-biomarkers, aga-2017-elastography-liver-fibrosis, younossi-2026-global-masld-consensus]
 quality_reviewed: 2026-11-14
 ---
@@ -94,8 +94,10 @@ Cut points below are for **nonalcoholic fatty liver disease (NAFLD)/MASLD** ([[a
 | Elevated ALT/AST (acute or acute-on-chronic hepatitis) | APRI, FIB-4, Fibroindex, FibroMeter, NFS | Falsely **higher** |
 | Chronic kidney disease (CKD), hemodialysis | Fibroindex, APRI, FIB-4, FibroMeter | Falsely **lower** (urea; low ALT/AST) |
 | Malnutrition | NFS | Falsely **higher** (albumin) |
-| Active alcohol use; hemolysis; Gilbert syndrome or cholestasis; inflammatory conditions | FibroTest, HepaScore, Fibroindex, FibroMeter | Falsely **higher** (gamma-glutamyl transferase, bilirubin, low haptoglobin, acute-phase reactants) |
-| Gastrectomy; extra-hepatic fibrosing conditions | FibroSpect, HepaScore, ELF | Falsely **higher** (hyaluronic acid, collagen turnover) |
+| Active alcohol use; hemolysis; Gilbert syndrome or cholestasis | FibroTest, HepaScore | Falsely **higher** (gamma-glutamyl transferase, bilirubin, low haptoglobin) |
+| Inflammatory conditions | FibroTest, HepaScore, Fibroindex, FibroMeter | Falsely **higher** (acute-phase reactants) |
+| Gastrectomy | FibroSpect, HepaScore, ELF | Falsely **higher** (hyaluronic acid) |
+| Extra-hepatic fibrosing conditions | FibroMeter, FibroSpect, ELF | Falsely **higher** (collagen turnover) |
 
 *Clinical factors that distort blood-based fibrosis estimates*
 *Source: recreated from Table 6 of the AASLD 2024 blood-based NILDA guideline*
@@ -108,7 +110,7 @@ Cut points below are for **nonalcoholic fatty liver disease (NAFLD)/MASLD** ([[a
 - **MRE** — the most accurate imaging fibrosis NIT; more sensitive than VCTE for stage ≥F2, and the tool of choice when VCTE is unreliable or cross-sectional imaging is needed anyway. Baseline MRE LSM predicts incident decompensation and death in cirrhosis ([[aasld-2023-nafld]], [[aasld-2024-nilda-imaging]]).
 - **Imaging NILDA is recommended** to detect F2–4, F3–4 and F4 in chronic HCV, chronic HBV and NAFLD (Statement 1; strong, moderate quality), and **suggested** to detect F3–4 and F4 in alcohol-associated and chronic cholestatic disease (Statement 2; conditional, low quality) ([[aasld-2024-nilda-imaging]]).
 - Use the **XL probe** at higher body mass index (BMI). It reads lower than the M probe, but no cutoff adjustment is recommended. Most VCTE data come from **viremic** patients, so performance after viral suppression or eradication is poorly defined ([[aasld-2024-nilda-imaging]]).
-- VCTE false positives rise with operator inexperience, high BMI, non-fasting state, and markedly elevated ALT ([[aga-2023-nafld-noninvasive-biomarkers]]).
+- VCTE performance varies with operator experience, high BMI, ethnic subgroup, non-fasting state, and markedly elevated ALT; false positives occur when it is done within 3 hours of oral intake ([[aga-2023-nafld-noninvasive-biomarkers]]).
 
 ## Steatosis
 
@@ -159,11 +161,11 @@ The evidence behind preferring imaging elastography over APRI/FIB-4 is etiology-
 
 ## Serial Monitoring
 
-- **Blood-based NILDA should not be used** to follow progression, stability or regression of histologic stage (ungraded) ([[aasld-2024-nilda-blood]]).
-- **Imaging NILDA should not be used as a standalone test** to assess fibrosis regression or progression either; interpret a longitudinal rise or fall in LSM within an individualized clinical context that accounts for NILDA modifiers and other evidence of the clinical course (both ungraded) ([[aasld-2024-nilda-imaging]]).
+- AASLD **suggests against** blood-based NILDA to follow progression, stability or regression of histologic stage (ungraded) ([[aasld-2024-nilda-blood]]).
+- AASLD **suggests against** imaging NILDA **as a standalone test** to assess fibrosis regression or progression either; interpret a longitudinal rise or fall in LSM within an individualized clinical context that accounts for NILDA modifiers and other evidence of the clinical course (both ungraded) ([[aasld-2024-nilda-imaging]]).
 - In **treated HBV and HCV**, the **pre-treatment LSM** is the most accurate longitudinal prognostic parameter — post-treatment values have limited outcome data (ungraded) ([[aasld-2024-nilda-imaging]]).
 - Rapid LSM falls after viral eradication (up to 15 kPa after direct-acting antiviral therapy) reflect **reduced inflammation, not fibrosis regression**; absolute cut-offs for a meaningful change after eradication are not established ([[aasld-2024-nilda-imaging]]).
-- Where monitoring is appropriate — NITs suggesting F3 or F4 — use **serial LSM by VCTE or MRE**, not FIB-4, because LSM correlates with clinically significant portal hypertension (CSPH) and decompensation ([[aga-2023-nafld-noninvasive-biomarkers]]). A **20% increase** in stiffness on VCTE or MRE may signal progression; thresholds for treatment-induced fibrosis *improvement* are not well established ([[aasld-2023-nafld]]).
+- Where monitoring is appropriate — NITs suggesting F3 or F4 — monitor with serial NITs, **preferentially LSM by VCTE or MRE**, because LSM correlates with clinically significant portal hypertension (CSPH) and decompensation ([[aga-2023-nafld-noninvasive-biomarkers]]). A **20% increase** in stiffness on VCTE or MRE may signal progression; thresholds for treatment-induced fibrosis *improvement* are not well established ([[aasld-2023-nafld]]).
 - Baveno VIII's prognostic change thresholds (confirmed ≥30% relative LSM change by VCTE, ≥20% by MRE, 0.5-unit ELF) are detailed on [[liver-stiffness-measurement]].
 
 ## When NITs Are Not Enough

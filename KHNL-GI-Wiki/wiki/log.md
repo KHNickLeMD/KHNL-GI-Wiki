@@ -47,6 +47,16 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
     - `argon-plasma-coagulation` Back Extra: ≤1 L/min, and the wall-thickness clause removed
     - note `1f5b92`: front now ampulla-only
   - No other wiki copies.
+- [[noninvasive-liver-disease-assessment]] — verify-only. **Not stamped**; it requeues.
+  - Check: ~95 claims, ~85 supported. 5 minor findings, confirmed in the PDFs and fixed:
+    - Table 6 rows that had been merged were split back to the source's test lists: alcohol/hemolysis/Gilbert → FibroTest, HepaScore; extra-hepatic fibrosis → FibroMeter, FibroSpect, ELF.
+    - Both serial-monitoring statements now read "suggests against", not "should not".
+    - VCTE: "performance varies" with its listed factors; false positives are tied to scanning within 3 h of oral intake.
+    - AGA monitoring: "preferentially LSM", with the invented "not FIB-4" removed.
+  - Unchecked within the verifier's budget: L107 (2.5–75 kPa range), L110 (XL probe), L115 (≥30% PDFF decline), L118 (blood steatosis indices), L186 (semaglutide window). The next pass's check needs only these lines.
+  - The gate's 2 ABSENT flags at L109 are the line-wrapped grades, confirmed on rendered p. 9.
+
+**Budget:** $10 cap reached after 1 page verified, 1 source page rebuilt and verified, and 1 page fixed but left unstamped.
 
 ---
 
