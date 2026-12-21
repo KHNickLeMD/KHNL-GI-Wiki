@@ -6,6 +6,34 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-21] update | Card pass — dedup, 2 re-carded pages, card quality review
+
+**Dedup (`anki-dupes.mjs`, 2 pairs):**
+
+- merged: endoscopic-eradication-therapy [ee700e] → radiofrequency-ablation [a4f008] (cryotherapy after failed RFA; keeper is the superset, now `{also:endoscopic-eradication-therapy}`)
+- distinct: argon-plasma-coagulation [3d6f15] radiation proctopathy power vs [1f5b92] ampullary adenoma power
+
+**New cards (verified pages, cards stale):**
+
+- [[celiac-disease]] — 24 → 29 active notes. Corrected against the verified page: ce1002 front scoped to pretest >5%, unsupported NPV line dropped; ce1005 re-sourced to ACG 2022 (the 95% PPV is ACG's), invented "1 in 20" rationale removed; ce100a visit schedule (3–6 mo, 1 y, then 6–12 mo); ce100d "unvalidated" dropped; Back Extra lines not on the page removed from ce100e, ce1010 (and its "BPA 4" locator), ce1014, ce1017; ce100c gains the BSG 5-year pneumococcal booster. New: ce1019 asymptomatic adult follow-up biopsy ~2 y (ACG), ce101a DXA 1 y after GFD (BSG GPS 15), ce101b selective IgA deficiency <0.07 / >0.2 g/L (BSG REC 3), ce101c ultra-short CD (BSG), ce101d duodenal scalloping → biopsies (UEG 2025 consensus). Biopsy protocol and seronegative villous atrophy are already owned by upper-endoscopy / seronegative-villous-atrophy cards.
+- [[noninvasive-liver-disease-assessment]] — 15 → 18 active notes. 2e70d5 force "should not be used" → "suggested against (ungraded)"; 2d93e1 re-sourced to AGA 2023; 9f3a06 re-sourced to AASLD 2023 GS 17 (ultrasound), non-contrast CT moved to Back Extra; FIB-4 >65 cutoff split out of 9f3a03 into 9f3a09 (AGA 2023); Back Extra wording fixed on 6f50d3, 9f3a01, 9f3a05. New: 9f3a0a nonproprietary scores over proprietary panels (AASLD 2024, strong), 9f3a0b XL probe — no cutoff adjustment. CAP, at-risk MASH and VCTE-vs-APRI in HCV are already owned by nafld-masld / liver-stiffness-measurement.
+
+**Card quality review (`cards_reviewed:` 2026-12-21):**
+
+- celiac-disease, noninvasive-liver-disease-assessment — as above; NILDA 91a6f4 gained a Table 6 confounder Back Extra table.
+- eluxadoline — 3 → 3. e1ad03 rewritten to ACG 2020's own contraindication list (no gallbladder, prior pancreatitis, alcohol); the biliary-obstruction/SOD items come only from the AGA 2017 review (not cardable). Absorbed irritable-bowel-syndrome [7b5020] (retired, merged).
+- segmental-colitis-associated-with-diverticulosis, distal-esophageal-spasm, enterotoxigenic-e-coli, test-and-treat — no change needed.
+- fever-returning-traveler — 2 → 3: added f70003 Widal/serology not for enteric fever (IDSA, strong; carded nowhere else).
+- variceal-upper-gi-bleeding — 37 → 36. 6d2a85 re-sourced to AGA 2024; 5b8f27 (TIPS vs RTO profiles) merged into tips [b96047] (`{also:variceal-upper-gi-bleeding}`).
+- endoscopic-hemostasis — 33 → 33. c9011b re-sourced to ACG 2021 (consecutive-thermal perforation); c90108 front no longer claims an ESD difference the page doesn't state; c90117 drops "polypectomy" from the BPA 8 list; c9010f adds the ACG/ASGE 2025 OTSC initial-monotherapy line; Back Extra wording fixed on c90103, c90104, c9010c.
+- autoimmune-pancreatitis — 12 → 12. a19007 re-sourced to Okazaki 2017, Back Extra aligned to the page; a1900d no longer tests HBV serology details absent from the page. a19005 kept on the ICDC (the AGA 2019 AIP piece is an expert column, not tier 1).
+- il-23-and-il-12-23-inhibitors — 11 → 11. 1b2001 Back Extra dropped the claim that ustekinumab is the class's only same-regimen drug (guselkumab's IV pathway matches in UC and CD). Doses, tiers, Rec 21/22 grades and the malignancy row all match the page.
+- Skipped: gastroenteropancreatic-neuroendocrine-tumors (NCCN-sourced, standing skip).
+
+**For triage:** [[autoimmune-pancreatitis]] states the type-1 IgG4 cutoff two ways — ICDC table ">10 IgG4-positive cells/HPF", Histology bullet "≥10 (AIP) vs <10 (IDCP)". Needs a check against the ICDC raw file (verified page; not edited in this card pass).
+
+---
+
 ## [2026-12-21] lint | Quality review sweep ($10 cap)
 
 **Skipped (NCCN EULA):** queue rows 1–11 (gallbladder-cancer through lynch-syndrome) and later NCCN-citing rows (cirrhosis, HCC, esophageal-adenocarcinoma, PPIs, GIST) each cite an unverified NCCN source page; NCCN's licence bars LLM use. Still awaiting Nick's decision.
