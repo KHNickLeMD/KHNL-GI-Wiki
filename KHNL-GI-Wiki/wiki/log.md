@@ -6,6 +6,37 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-22] lint | Quality review — acute-cholecystitis ($10 cap)
+
+**Scope:** *Quality review* step only (manual run).
+
+**Skipped (NCCN EULA):** queue rows citing an unverified NCCN source page (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, gastric-adenocarcinoma, cholangiocarcinoma, esophageal-cancer, lynch-syndrome, cirrhosis, …). Still awaiting Nick's decision.
+
+**Pages:**
+
+- [[acute-cholecystitis]]: `quality_reviewed:` and `verified:` set to 2026-12-22. It was the first non-NCCN queue page, and all 9 of its source pages were already verified.
+  - **Review:** the body went from about 4,550 to about 2,900 words. Study narrative, the TG18 pooled-accuracy table, the accuracy table for gangrenous cholecystitis, Grade III odds ratios and conversion percentages were cut. The three "Contradiction" bullets were folded into one route table built from ASGE 2024 Table 2, Rec 5a/5b and Figure 3, plus AGA 2023, with three short lines after it. There are now 4 pitfall callouts, and the plain blockquote was converted. Abbreviations are spelled out once each (PT-INR had been expanded twice; CCI was used before it was expanded; PT-GBD and ET-GBD were never expanded). No headings were renamed, and the inbound `#Antimicrobial Therapy` anchor is kept.
+  - **Source priority:** the TG18 lines that stated "same tier, newer wins" now follow the US-over-non-US rule. IDSA sets the imaging sequence and blood-culture triggers, and ASGE/AGA set the drainage route. TG18 differences are one line each.
+  - **Fidelity fixes by the reviewer:**
+    - ASGE Rec 5b is conditional with *very low* quality of evidence (the rec box), not moderate (Table 2 prints moderate for the merged row; both are now stated).
+    - Missing ASGE carve-outs added: PT-GBD for gangrenous cholecystitis and biliary peritonitis; ET-GBD when the gallbladder is >10 mm from the GI wall or ERCP is needed anyway; ET-GBD avoided in gastric outlet obstruction and with a large stone burden.
+    - The TG18 sentence "neither supplies criteria for severity grading" referred to the WSES and EASL guidelines, not to the German and Italian scores; removed.
+    - Pregnancy: "reduces the **odds** of early readmission by 85%"; laparoscopic cholecystectomy is superior to conservative management "in the 1st or 2nd trimester"; "not responding to medical management" added as a trigger for bridging drainage.
+    - Removed as unsupported: "Murphy's sign absent in cholangitis", and "any value above the reference range counts".
+  - **Gate:** `fidelity-check.py` found ABSENT 0, NOMATCH 0 and OTHER 1. The OTHER flag ("4–6 weeks" cholecystoscopy) is supported: AGA 2023 p5 says "4 to 6 weeks".
+  - **Independent check** (fresh sonnet subagent, about 140 claims): 2 findings, both confirmed and fixed.
+    - **management:** the 24-h antibiotic stop after cholecystectomy applies to **community-acquired** Grade I/II only. This was confirmed on the rendered page of TG18 Table 5 (Gomi p10); the healthcare-associated column does not carry the rule.
+    - **minor:** both TG18 validation studies used pathology as the gold standard, not only the second.
+  - **Copies fixed:** [[aga-2024-pregnancy-gi-liver]] source page now reads "reduces the odds of early readmission by 85%". The [[tg18-2018-antimicrobial-therapy]] source page already had Table 5 correct. The "within 6 h of diagnosis" wording is in the source verbatim, so the acute-cholangitis card's copy is correct and needed no fix.
+  - **Card file** `acute-cholecystitis.md` was edited in place, with `page_updated:` left unbumped so it requeues:
+    - 9c0009 front now says "community-acquired Grade I and II".
+    - 9c0006 is rewritten to test the IDSA sequence: ultrasound, then CT with IV contrast preferable. The TG18 rationale it tested is no longer on the page.
+    - Back Extra lines whose numbers were cut from the page were trimmed in 9c0001, 9c0004, 9c0005, 9c0007, 9c0009 and 9c000b.
+
+**Not reached (budget):** the next non-NCCN queue pages (endoscopy-sedation, liver-transplantation, crohns-disease, barretts-esophagus, antireflux-surgery) are 3,900–5,200 words each, which is a full $10 run apiece. endoscopy-sedation still needs its `aga-acg-asge-aasld-2012-sedation-curriculum` source verified.
+
+---
+
 ## [2026-12-22] lint | Lint pass — no ingest qualified; mesalamine quality review ($10 cap)
 
 **Ingest:** nothing qualified.

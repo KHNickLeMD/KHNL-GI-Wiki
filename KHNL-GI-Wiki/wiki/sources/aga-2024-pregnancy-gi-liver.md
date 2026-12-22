@@ -90,7 +90,7 @@ Hepatobiliary: **endoscopic retrograde cholangiopancreatography (ERCP)** for urg
 
 **Gallstone disease / cholecystectomy:**
 - Gallstone disease is the 2nd leading cause (after appendicitis) of nonobstetric acute abdominal pain in pregnancy. Ultrasound is imaging of choice; MRCP (no contrast) or EUS for suspected choledocholithiasis.
-- Conservative management → recurrent biliary symptoms in **60%**, more emergency department (ED) visits, more cesarean birth. **Laparoscopic cholecystectomy superior to conservative management** for symptomatic cholelithiasis (1st or 2nd trimester). Same-admission cholecystectomy in acute biliary pancreatitis reduces early readmission by **85%**.
+- Conservative management → recurrent biliary symptoms in **60%**, more emergency department (ED) visits, more cesarean birth. **Laparoscopic cholecystectomy superior to conservative management** for symptomatic cholelithiasis (1st or 2nd trimester). Same-admission cholecystectomy in acute biliary pancreatitis reduces the odds of early readmission by **85%**.
 - **Society of American Gastrointestinal and Endoscopic Surgeons (SAGES): laparoscopy safe in any trimester**; after 1st trimester use left lateral/partial left lateral decubitus. Percutaneous cholecystostomy or gallbladder aspiration as **bridging** therapy if hemodynamically unstable/high surgical risk. Late-3rd-trimester biliary pain may be managed by postponing surgery to postpartum if no maternal/fetal risk.
 
 **ICP:**
