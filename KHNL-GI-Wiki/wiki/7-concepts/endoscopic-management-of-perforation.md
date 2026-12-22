@@ -3,13 +3,13 @@ title: "Endoscopic Management of GI Perforation"
 category: concept
 tags: [perforation, adverse-events, endoscopic-closure, clips, otsc, ttsc, endoscopic-suturing, sems, endoscopic-vacuum-therapy, ercp, esd, emr, poem]
 created: 2026-09-08
-updated: 2026-11-16
+updated: 2026-12-22
 sources: [aga-2021-gi-perforations-endoscopic-management, asge-2026-ercp-adverse-events, stapfer-2000-duodenal-perforation-ercp]
 quality_reviewed: 2026-11-15
 verified: 2026-11-16
 ---
 
-*What to do at the moment an endoscopist makes a hole — prevention, recognition, and closure, organ by organ. Single home for the size-keyed closure rule.*
+*What to do at the moment an endoscopist makes a hole — prevention, recognition, and closure, organ by organ.*
 
 > ⚠ **Evidence quality is low throughout.** All 16 statements in [[aga-2021-gi-perforations-endoscopic-management|American Gastroenterological Association (AGA) 2021]] are **Best Practice Advice (BPA) from expert opinion — no Grading of Recommendations Assessment, Development and Evaluation (GRADE) ratings**; the literature is retrospective.
 
@@ -80,17 +80,17 @@ flowchart TD
 
 AGA 2021 gives no defect-size bands for the colon beyond BPA 13 and 14.
 
-**[[ercp|Endoscopic retrograde cholangiopancreatography (ERCP)]]-related perforation — [[asge-2026-ercp-adverse-events|ASGE 2026]] is newer and sizes it differently:**
+**[[ercp|Endoscopic retrograde cholangiopancreatography (ERCP)]]-related perforation — [[asge-2026-ercp-adverse-events|American Society for Gastrointestinal Endoscopy (ASGE) 2026]] is newer and sizes it differently:**
 
 - Nonampullary luminal defect **~10 mm or less → TTSC**; **larger → OTSC or suturing devices**; **≥30 mm** may still be targeted with suturing or over-the-scope devices where availability, familiarity and expertise are present, though historically managed surgically.
-- **Periampullary or intraductal perforation → biliary stent** to seal the defect; if a SEMS is used in a patient with a normal pancreas, consider a **pancreatic duct stent to prevent post-ERCP pancreatitis**.
+- **Periampullary or intraductal perforation → biliary stent** to seal the defect; if a SEMS is used in a patient with a normal pancreas, consider a **pancreatic duct stent to prevent [[acute-pancreatitis|post-ERCP pancreatitis]]**.
 - **Confirm or exclude with imaging, preferably computed tomography (CT)** — contrast-enhanced is ideal, but a non-contrast study may be more readily obtained depending on the patient's condition. Use CO₂ rather than room air, position to divert luminal contents away from the defect, and consider a nasogastric tube to suction.
 
 ## Procedures That Carry Increased Perforation Risk
 
 Know them before the case, so the consent conversation and team preparation happen up front (BPA 4). BPA 1 requires a **thorough discussion with the patient — preferably with family present — of the procedural techniques and risks**, especially for these:
 
-- Any **dilation**; **foreign body removal** ([[ingested-foreign-body]]); any **per-oral endoscopic myotomy (POEM)** ([[zenkers-diverticulum|Zenker's]], esophageal, pyloric — [[poem]]); **stricture incision**; **thermal coagulation** for hemostasis or tumor ablation; **percutaneous endoscopic gastrostomy** ([[enteral-access]]); **[[ampullary-adenoma|ampullectomy]]**
+- Any **dilation**; **foreign body removal** ([[ingested-foreign-body]]); any **per-oral endoscopic myotomy (POEM)** ([[zenkers-diverticulum|Zenker's]], esophageal, pyloric — [[poem]]); **stricture incision**; **thermal coagulation** for [[endoscopic-hemostasis|hemostasis]] or tumor ablation; **percutaneous endoscopic gastrostomy** ([[enteral-access]]); **[[ampullary-adenoma|ampullectomy]]**
 - **[[endoscopic-mucosal-resection|Endoscopic mucosal resection (EMR)]]**, **[[endoscopic-submucosal-dissection|endoscopic submucosal dissection (ESD)]]**, **[[endoscopic-full-thickness-resection|full-thickness endoscopic resection]]**, **endoluminal stenting with SEMS** ([[colonic-stenting]])
 - **ERCP in surgically altered anatomy**; **[[endoscopic-ultrasound|endoscopic ultrasound (EUS)]]–guided biliary and pancreatic access**; **EUS-guided cystogastrostomy**; **endoscopic gastroenterostomy using a [[lumen-apposing-metal-stents|lumen-apposing metal stent (LAMS)]]**
 
@@ -123,7 +123,7 @@ Know them before the case, so the consent conversation and team preparation happ
 ## Esophagus
 
 - **Non-iatrogenic causes:** caustic ingestion, sharp penetrating foreign bodies (e.g. fishbone), Boerhaave syndrome. **Iatrogenic:** dilation, EMR, ESD.
-- **Risk factors in [[eosinophilic-esophagitis|eosinophilic esophagitis]]:** **history of food impaction** (odds ratio [OR] 14.9, 95% confidence interval [CI] 1.7–129.2) and **a focal stricture** (OR 4.6, 95% CI 1.1–19.7); most perforations in this group are **non-iatrogenic**.
+- **Risk factors in [[eosinophilic-esophagitis|eosinophilic esophagitis]]:** **history of food impaction** (odds ratio [OR] 14.9, 95% confidence interval [CI] 1.7–129.2) and **a focal [[esophageal-stricture|stricture]]** (OR 4.6, 95% CI 1.1–19.7); most perforations in this group are **non-iatrogenic**.
 - **Primary closure is the goal** — a fully covered SEMS only diverts flow and lets the defect heal by secondary intention, a longer and more drawn-out course. **OTSC** clinical success **85.3% (399/468)**; failure driven by **defects >2 cm** and **closure attempted >72 hours** after perforation.
 - **POEM.** Small intraprocedural mucosal-flap perforations are common and usually inconsequential → TTSC. Rare large flap injuries with devitalized edges → TTSC, suturing, fibrin glue injection and/or stenting; emergency esophagectomy has been reported for severe perforation. The dangerous complication is **delayed barrier failure** → leak, mediastinitis, peritonitis. **Stenting after POEM is discouraged** — erosion through the myotomy, high migration rate, inadequate seal at the patulous post-POEM esophagogastric junction. *Tunnel technique and orientation: [[poem]].*
 - **Esophagectomy leaks** (within days of operation): attempt primary closure with TTSC, OTSC or endosuturing, **plus** a fully covered stent. **Esophageal fistula:** clips or endosuturing alone are usually ineffective → fully covered stent with a snug fit.
@@ -146,7 +146,7 @@ Know them before the case, so the consent conversation and team preparation happ
 
 ### Stapfer Classification of Post-ERCP Duodenal Perforation
 
-**Mechanism and anatomic location together define the type, and the type predicts the need for surgery** — descending severity ([[stapfer-2000-duodenal-perforation-ercp]]). The wiki uses the paper's roman numerals; AGA 2021 writes the first two as "type 1" and "type 2".
+**Mechanism and anatomic location together define the type, and the type predicts the need for surgery** — descending severity ([[stapfer-2000-duodenal-perforation-ercp]]). Stapfer uses roman numerals; AGA 2021 writes the first two as "type 1" and "type 2".
 
 | Type | Location | Mechanism | Character | Management in the derivation series |
 |---|---|---|---|---|
@@ -162,7 +162,7 @@ Know them before the case, so the consent conversation and team preparation happ
 
 1. **Large contrast extravasation at ERCP** — contrast **still present after 1 minute** on follow-up plain film. **Minimal** leak (contrast **gone within 60 seconds**) → water-soluble upper gastrointestinal contrast study (UGI) at **2–8 h**; **extravasation there → explore.**
 2. **Follow-up CT showing a retroperitoneal or peritoneal fluid collection** consistent with perforation — **not** with pancreatitis.
-3. **Cholelithiasis, choledocholithiasis, or retained hardware** (stones, basket, wire).
+3. **Cholelithiasis, [[choledocholithiasis]], or retained hardware** (stones, basket, wire).
 4. **Massive subcutaneous emphysema** after ERCP with what looked endoscopically like a **large duodenal diverticulum**.
 5. **Failure of nonsurgical management.**
 
@@ -178,7 +178,7 @@ Know them before the case, so the consent conversation and team preparation happ
 - Most often on scope advancement, where the shaft presses on the duodenal wall or a periampullary diverticulum, or on forceful retraction during difficult stone extraction.
 - **Presentation:** sudden bleeding, lumen deflation, difficulty maintaining insufflation.
 - **Usually requires surgery** unless early endoscopic closure succeeds; **>3 cm → urgent surgical consultation** while feasibility is assessed (BPA 10). Where closure succeeds, **>90%** recover without surgery.
-- Enteral SEMS is the last resort — ⚠ **covered duodenal stents were not available in the US** as of 2021; fully covered through-the-scope esophageal stents have been used, sutured proximally.
+- Enteral SEMS is the last resort — ⚠ **covered duodenal stents were not available in the United States** as of 2021; fully covered through-the-scope esophageal stents have been used, sutured proximally.
 
 ### Type 2 — Periampullary (Retroperitoneal)
 

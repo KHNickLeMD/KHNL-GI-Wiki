@@ -3,13 +3,13 @@ title: "Esophageal Dysfunction in Systemic Immune & Inflammatory Disease"
 category: concept
 tags: [esophagus, dysphagia, systemic-sclerosis, mctd, sjogrens, sle, myositis, lichen-planus, pemphigus, hypereosinophilic-syndrome, egpa, secondary-achalasia, chagas, dysmotility]
 created: 2026-07-28
-updated: 2026-11-16
+updated: 2026-12-22
 sources: [aga-2024-esophageal-immunity-infection]
 quality_reviewed: 2026-11-16
 verified: 2026-12-12
 ---
 
-Framework for the **esophageal manifestations of systemic autoimmune, eosinophilic, and dermatologic disease**, and for **secondary (mimic) achalasia**. Underrecognized causes of dysphagia, odynophagia, chest pain, and [[gerd|heartburn]]. Immune-mediated disorders may present endoscopically with rings, texture changes, or nonspecific mucosal appearances — so diagnosis rests on a high index of suspicion, directed history, and targeted testing.
+Framework for the **esophageal manifestations of systemic autoimmune, eosinophilic, and dermatologic disease**, and for **secondary (mimic) [[achalasia]]**. Underrecognized causes of dysphagia, odynophagia, chest pain, and [[gerd|heartburn]]. Immune-mediated disorders may present endoscopically with rings, texture changes, or nonspecific mucosal appearances — so diagnosis rests on a high index of suspicion, directed history, and targeted testing.
 
 *For the localized entities, see [[eosinophilic-esophagitis|eosinophilic esophagitis (EoE)]], [[lymphocytic-esophagitis|lymphocytic esophagitis]], and [[infectious-esophagitis|infectious esophagitis]]. Symptom workup: [[dysphagia]].*
 
@@ -38,7 +38,7 @@ Framework for the **esophageal manifestations of systemic autoimmune, eosinophil
 - Initial evaluation of esophageal symptoms = **broad history and physical directed at concurrent autoimmune or allergic disease**, and at **risks for immunosuppression** (which raise infection risk).
 - Risks worth asking for by name: known or suspected **rheumatologic, allergic, or dermatologic disease**; peripheral **eosinophilia**; travel/exposure in Central or South America; recent **coronavirus disease 2019 (COVID-19)**.
 - **Peripheral eosinophilia (absolute eosinophil count [AEC] >1500 cells/µL)** with esophageal symptoms → work up non-EoE eosinophilic gastrointestinal (GI) disease, hypereosinophilic syndrome (HES), and eosinophilic granulomatosis with polyangiitis (EGPA); consult allergy/immunology. (BPA 6)
-- Symptoms persisting after therapy for [[infectious-esophagitis|infectious esophagitis]] are handled on that page.
+- Symptoms persisting after therapy for infectious esophagitis are handled on that page.
 - Collaboration with rheumatology, dermatology, allergy/immunology, or infectious disease improves understanding and treatment.
 - Guidance is lacking: how many esophageal biopsies to take, and when and how to take them, is not established for these conditions, and guidelines for evaluating extra-esophageal or systemic causes of esophageal dysfunction are lacking.
 
@@ -46,7 +46,7 @@ Framework for the **esophageal manifestations of systemic autoimmune, eosinophil
 
 | Entity | Defining criteria | Esophageal relevance | Next steps |
 |---|---|---|---|
-| **HES** | **AEC >1500 cells/µL** *plus* organ/tissue damage from eosinophilic infiltration, with no other explanation | Up to **38%** have GI symptoms; esophageal involvement can mimic [[eosinophilic-esophagitis\|EoE]] — the discriminator is **peripheral eosinophilia**, which is rare in isolated EoE | Screen upper **and** lower GI tract for involvement; monitor for skin, lung, heart, neurologic involvement |
+| **HES** | **AEC >1500 cells/µL** *plus* organ/tissue damage from eosinophilic infiltration, with no other explanation | Up to **38%** have GI symptoms; esophageal involvement can mimic EoE — the discriminator is **peripheral eosinophilia**, which is rare in isolated EoE | Screen upper **and** lower GI tract for involvement; monitor for skin, lung, heart, neurologic involvement |
 | **EGPA** (formerly Churg-Strauss) | Rare systemic eosinophilic vasculitis of small–medium arteries; 3 clinical stages — (1) prodromal (allergic rhinitis, nasal polyposis, asthma) → (2) eosinophilic (blood eosinophilia + tissue infiltration) → (3) vasculitic (necrotizing vasculitis, multi-organ dysfunction). Only **30–40%** are antineutrophil cytoplasmic antibody (ANCA)-positive | Esophageal symptoms **rare** — from eosinophilic tissue infiltration or from vasculitic neuropathy | Vasculitic change is **not always seen on histology**, so a negative biopsy does not exclude it; allergy and/or rheumatology input |
 
 - Other eosinophilic GI diseases (eosinophilic gastritis, eosinophilic enteritis) can also raise the blood eosinophil count and can involve the esophagus — peripheral eosinophilia does not by itself mean HES.
@@ -87,13 +87,13 @@ Framework for the **esophageal manifestations of systemic autoimmune, eosinophil
 - **Risk and treatment:** **increased risk of [[esophageal-cancer|esophageal cancer]]**. Treatment algorithms are not fully defined; **swallowed topical corticosteroids benefit >60%**, and non-responders will likely need **systemic immunosuppressants**, with dermatology consultation.
 
 > [!pearl] Lichen planus can be esophagus-only
-> A third of ELP series patients have esophageal involvement alone and only 10% have skin disease — dysphagia with a narrowed, peeling, exudate-coated esophagus is reason enough to biopsy for it, and these patients carry an increased esophageal cancer risk ([[aga-2024-esophageal-immunity-infection]]).
+> Missing skin disease does not argue against ELP — dysphagia with a narrowed, peeling, exudate-coated esophagus is reason enough to biopsy for it ([[aga-2024-esophageal-immunity-infection]]).
 
 ### Pemphigus Vulgaris
 
 - **Who:** **most common bullous disorder**; affects males and females **equally**, often **ages 40–60**.
 - **Isolated esophageal PV** is described only in a few case reports.
-- **Endoscopy:** in a prospective study of 28 patients with oral PV, **18 had dysphagia** with objective esophageal involvement — **erythema, red longitudinal lines, erosions, blisters, and/or ulcers**, all at similar rates (ulcers in only one patient). In a second study (26 patients with PV and esophageal symptoms, 12 DIF-positive), findings were nonspecific but commonly involved **red longitudinal lines**. During biopsy, pemphigus may show **sloughing with dislodgement of epithelium**, analogous to the cutaneous Nikolsky's sign.
+- **Endoscopy:** in a prospective study of 28 patients with oral PV, **18 had dysphagia** with objective esophageal involvement — **erythema, red longitudinal lines, erosions, blisters, and/or ulcers**, all at similar rates (ulcers in only one patient). In a second study of patients with PV and esophageal symptoms, findings were nonspecific but commonly involved **red longitudinal lines**. During biopsy, pemphigus may show **sloughing with dislodgement of epithelium**, analogous to the cutaneous Nikolsky's sign.
 - **DIF:** **positive for immunoglobulin G (IgG) and C3 deposition is diagnostic of PV.**
 
 > [!pitfall] A negative DIF does not exclude pemphigus
@@ -107,7 +107,7 @@ Framework for the **esophageal manifestations of systemic autoimmune, eosinophil
 
 ## Secondary (Mimic) Achalasia
 
-- Consider **infectious and inflammatory causes of secondary achalasia at the initial evaluation** of an esophageal motility disorder. Query for **recent COVID-19 infection, risks for Chagas disease, and symptoms or signs of eosinophilic disease**. (BPA 10) See [[achalasia]].
+- Consider **infectious and inflammatory causes of secondary achalasia at the initial evaluation** of an esophageal motility disorder. Query for **recent COVID-19 infection, risks for Chagas disease, and symptoms or signs of eosinophilic disease**. (BPA 10)
 
 ### Autoimmune Association
 
@@ -141,7 +141,7 @@ Framework for the **esophageal manifestations of systemic autoimmune, eosinophil
 
 | Pertinent history | Diagnostic considerations | Tests to consider | Supportive endoscopic findings |
 |---|---|---|---|
-| Recent antibiotics | Candidal esophagitis; medication-induced ulceration (i.e., doxycycline) | [[upper-endoscopy\|Upper endoscopy (EGD)]] with biopsies and brushings if nummular lesions identified | Whitish nummular lesions (candida); 1–2 well-marked ulcerations for pill-induced esophagitis |
+| Recent antibiotics | Candidal esophagitis; medication-induced ulceration (i.e., doxycycline) | [[upper-endoscopy\|Upper endoscopy (esophagogastroduodenoscopy, EGD)]] with biopsies and brushings if nummular lesions identified | Whitish nummular lesions (candida); 1–2 well-marked ulcerations for pill-induced esophagitis |
 | Immunosuppression | Candidal esophagitis; herpes simplex virus (HSV); cytomegalovirus (CMV) | EGD with biopsies/brushings; consider infectious disease consult if infection identified | Whitish nummular lesions (candida); shallow ulcers (HSV); deep ulceration(s) (CMV) |
 | Recent COVID-19 infection | Post-COVID-19 dysmotility/achalasia | EGD to rule out other diagnoses; HRM; timed barium esophagram with pill | Most likely normal-appearing esophagus |
 | Bullous dermatoses — pemphigoid, pemphigus | Esophageal involvement of bullous dermatoses | EGD with biopsies for routine H&E **plus** additional biopsies for DIF, sent to a pathology center of excellence (dermatopathology expertise is of value) | Sloughing/blistering of tissues, erythema, red longitudinal lines, erosions; sloughing with dislodgement of epithelium in pemphigus during biopsy, similar to the skin Nikolsky's sign |
@@ -150,7 +150,7 @@ Framework for the **esophageal manifestations of systemic autoimmune, eosinophil
 | HES or EGPA | Esophageal involvement similar to EoE | EGD with biopsies | Can be similar to EoE, or may appear normal |
 | Autoimmune disease — Crohn's, scleroderma, lupus, MCTD, Sjögren's, polymyositis, dermatomyositis, inclusion body myositis | Esophageal involvement of extra-esophageal autoimmune disease, via inflammatory or dysmotility mechanisms | EGD with biopsies; HRM | Ulcerations (Crohn's); dilation with reflux changes (scleroderma); nonspecific edema and crepe-paper-appearing tissue with nonspecific stenoses (Sjögren's). HRM in SSc frequently shows absent contractility with a low-amplitude LES. Cricopharyngeal involvement common in myositis |
 | Prior travel or exposures in Central/South America | Chagas disease with potential achalasia | Infectious disease consult if diagnosis positive; EGD with biopsies to rule out other diagnoses; HRM | Normal mucosal appearance vs chronic stasis changes |
-| Female >50 years old with dysphagia often mimicking EoE on endoscopy | [[lymphocytic-esophagitis\|Lymphocytic esophagitis]] | EGD with biopsies for routine H&E, off PPI ≥2–4 weeks prior | Overlapping features with EoE; can be normal |
+| Female >50 years old with dysphagia often mimicking EoE on endoscopy | Lymphocytic esophagitis | EGD with biopsies for routine H&E, off PPI ≥2–4 weeks prior | Overlapping features with EoE; can be normal |
 
 ## See Also
 
