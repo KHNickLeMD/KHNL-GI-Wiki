@@ -3,7 +3,7 @@ title: "Tacrolimus"
 category: med
 tags: [tacrolimus, fk506, calcineurin-inhibitor, immunosuppression, transplant, liver-transplant, nephrotoxicity, diabetes, extended-release]
 created: 2026-05-19
-updated: 2026-11-16
+updated: 2026-12-22
 sources: [aasld-2012-liver-transplant-long-term, aasld-ast-2025-liver-transplant-graft-complications]
 quality_reviewed: 2026-11-15
 verified: 2026-11-16
@@ -24,10 +24,9 @@ verified: 2026-11-16
 
 ## Overview
 
-Tacrolimus (TAC) is a calcineurin inhibitor (CNI) and the backbone maintenance immunosuppressant after [[liver-transplantation|liver transplantation (LT)]]. It is the CNI that rejection management switches *to*: cyclosporine recipients are changed to TAC for T-cell–mediated rejection (TCMR) and for chronic ductopenic rejection ([[aasld-ast-2025-liver-transplant-graft-complications]], 2025 Recs 37, 38, 44) — ladders on [[liver-transplantation#Graft Rejection]].
+Tacrolimus (TAC) is a calcineurin inhibitor (CNI) and the backbone maintenance immunosuppressant after [[liver-transplantation|liver transplantation (LT)]]. It is the CNI that rejection management switches *to* (see [[#Switching To or Off Tacrolimus]]).
 
 - Drug-class overview and the comparison with cyclosporine: [[calcineurin-inhibitors]].
-- Full post-transplant management context: [[liver-transplantation]].
 - Non-transplant use — TAC in steroid-refractory [[ulcerative-colitis|ulcerative colitis]], where the trough target differs from the transplant targets below — lives on [[calcineurin-inhibitors]].
 
 ## Formulations and Dosing
@@ -61,7 +60,7 @@ Per [[aasld-ast-2025-liver-transplant-graft-complications]]:
 | Chronic kidney dysfunction | **Convert from the CNI to, or add, an mTOR inhibitor** — best implemented in the early (**~3 months**) post-transplant period | 2025 Rec 33 — Strong, Level 2 |
 | Transplanted for [[hepatocellular-carcinoma\|hepatocellular carcinoma (HCC)]] **within Milan criteria** | **May** add or convert to mTOR inhibitor–based immunosuppression (IS) to improve recurrence-free survival up to 3 years | 2025 Rec 32 — Weak, Level 3 |
 
-- Mycophenolate mofetil (MMF) is the usual partner when TAC must be reduced: **MMF + reduced-dose TAC improves renal function without increasing graft rejection** versus standard-dose TAC.
+- [[mycophenolate-mofetil|Mycophenolate mofetil (MMF)]] is the usual partner when TAC must be reduced: **MMF + reduced-dose TAC improves renal function without increasing graft rejection** versus standard-dose TAC.
 - Steroid-free IS is **not** routinely recommended (2025 Rec 28, Strong, Level 2 — see [[calcineurin-inhibitors]]).
 
 > [!pitfall] Monotherapy spares pills, not kidneys
@@ -69,7 +68,7 @@ Per [[aasld-ast-2025-liver-transplant-graft-complications]]:
 
 ## Switching To or Off Tacrolimus
 
-- **Rejection:** cyclosporine → TAC for mild and for moderate/severe [[t-cell-mediated-rejection-liver-transplant|TCMR]], and for chronic ductopenic rejection when there are no contraindications (2025 Recs 37, 38, 44).
+- **Rejection:** cyclosporine → TAC for mild and for moderate/severe [[t-cell-mediated-rejection-liver-transplant|T-cell–mediated rejection (TCMR)]], and for chronic ductopenic rejection when there are no contraindications (2025 Recs 37, 38, 44). Ladders: [[liver-transplantation#Graft Rejection]].
 - **Recurrent [[primary-biliary-cholangitis|primary biliary cholangitis (PBC)]]:** substituting cyclosporine-based IS for TAC-based IS to lower recurrence risk is **not recommended** — higher risk of graft rejection (2025 Rec 69, Strong, Level 3).
 - **Poor glycemic control:** consideration can be given to converting TAC → cyclosporine (2012 Rec 34, grade 2, level B), alongside stopping steroids. The full switch-direction table for metabolic comorbidities is on [[liver-transplantation#Cardiometabolic Management]].
 - **Chronic kidney disease (CKD):** reduction or withdrawal of CNI-based IS is the appropriate response (2012 Rec 29, grade 1, level A). Renal function is more likely to be preserved if withdrawal is instituted while **GFR is 40–50 mL/min/1.73 m²**. Minimization ladder: [[calcineurin-inhibitors]].
@@ -82,11 +81,11 @@ The 2025 guideline gives **one shared adverse-effect list for the CNI class** �
 - **Diabetes mellitus (DM):** diabetes is explicitly **more frequent with TAC** than with cyclosporine (2025 Table 4; "corticosteroids and tacrolimus promote diabetes", 2012). New-onset DM is seen in **5%–26%** of recipients followed beyond 1 year and tends to remit as steroids are withdrawn and the TAC dose is reduced. Basiliximab induction lowered de novo DM and hypertension in randomized trials of living donor LT by allowing steroid avoidance or reduction (2025 Table 3) — see [[calcineurin-inhibitors]].
 - **Systemic hypertension and dyslipidemia:** both are CNI class effects; which agent contributes more to each is tabulated on [[calcineurin-inhibitors]].
 
-The American Association for the Study of Liver Diseases (AASLD)/American Society of Transplantation (AST) documents go no further than the class list above — they do not itemize specific neurologic manifestations of TAC.
+The American Association for the Study of Liver Diseases (AASLD)/American Society of Transplantation (AST) guidelines do not itemize specific neurologic manifestations of TAC beyond the class list above.
 
 ## Drug Interactions
 
-Cytochrome P450 3A (CYP3A) inhibitors raise TAC levels and CYP3A inducers lower them (2025 Table 4). Both ingested guidelines give the interaction list for the **CNI class**, not for TAC alone, so the full list — with the agents, the direction of each effect, and the 2- to 5-fold dose increase required when rifampin is started — lives on **[[calcineurin-inhibitors]]**.
+Cytochrome P450 3A (CYP3A) inhibitors raise TAC levels and CYP3A inducers lower them (2025 Table 4). Both guidelines give the interaction list for the **CNI class**, not for TAC alone, so the full list — with the agents, the direction of each effect, and the 2- to 5-fold dose increase required when rifampin is started — lives on **[[calcineurin-inhibitors]]**.
 
 - Any new antimicrobial warrants attention to CNI interactions (2012 Rec 52, grade 1, level A); human immunodeficiency virus (HIV)-infected recipients on antiretroviral therapy need **frequent CNI level monitoring** (2012 Rec 67, grade 1, level A).
 - Direct-acting antiviral therapy for [[hepatitis-c|hepatitis C]] interacts with immunosuppressants: assess for interactions and expect that dose adjustments may be needed (2025 guideline, Table 4).
@@ -121,7 +120,7 @@ Per [[aasld-2012-liver-transplant-long-term]]:
 
 ## See Also
 
-[[calcineurin-inhibitors]], [[liver-transplantation]], [[hepatocellular-carcinoma]], [[primary-biliary-cholangitis]], [[operational-tolerance]], [[antibody-mediated-rejection-liver-transplant]], [[ulcerative-colitis]], [[thiopurines]], [[hepatitis-c]]
+[[calcineurin-inhibitors]], [[liver-transplantation]], [[hepatocellular-carcinoma]], [[primary-biliary-cholangitis]], [[mycophenolate-mofetil]], [[operational-tolerance]], [[antibody-mediated-rejection-liver-transplant]], [[ulcerative-colitis]], [[thiopurines]], [[hepatitis-c]]
 
 ---
 

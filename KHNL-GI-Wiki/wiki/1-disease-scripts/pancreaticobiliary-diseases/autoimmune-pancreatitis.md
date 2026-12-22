@@ -3,9 +3,9 @@ title: "Autoimmune Pancreatitis (AIP / IDCP)"
 category: disease-script
 tags: [autoimmune-pancreatitis, aip, idcp, igg4, igg4-related-disease, pancreas, obstructive-jaundice, corticosteroids, rituximab, icdc, pancreatic-cancer]
 created: 2026-09-04
-updated: 2026-12-08
+updated: 2026-12-22
 quality_reviewed: 2026-12-08
-verified: 2026-12-08
+verified: 2026-12-22
 sources: [aga-2019-autoimmune-pancreatitis, shimosegawa-2011-icdc-autoimmune-pancreatitis, okazaki-2017-aip-treatment-consensus]
 ---
 
@@ -216,7 +216,7 @@ Type sets the serology, the histology to request, the systemic associations and 
 
 - **Core biopsy, not aspiration.** EUS-guided fine-needle **aspiration** (cytology) has **poor sensitivity even with larger-diameter needles** — the diagnosis is architectural (storiform fibrosis, obliterative phlebitis, periductal inflammation, granulocyte epithelial lesions). **EUS-guided fine-needle *biopsy* preserves gland architecture** and smaller cohort studies showed it safe and effective in AIP. Needle choice and yield: [[endoscopic-ultrasound]].
 - **Ask for a core when:** **focal mass and/or obstructive jaundice, cancer excluded, diagnosis unclear** ([[aga-2019-autoimmune-pancreatitis]], citing the ICDC).
-- **IgG4 immunostaining separates the types:** **≥10 cells/HPF (AIP)** vs **<10 cells/HPF (IDCP)**.
+- **IgG4 immunostaining separates the types:** **≥10 cells/HPF (AIP)** vs **<10 cells/HPF (IDCP)** ([[aga-2019-autoimmune-pancreatitis]] Table 1). The ICDC criteria tables word it as **>10** (abundant) vs **0–10** (absent or scant) ([[shimosegawa-2011-icdc-autoimmune-pancreatitis]]).
 
 ## Therapeutics
 

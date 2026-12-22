@@ -6,6 +6,39 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-22] lint | 06:00 lint pass ($10 cap)
+
+**Ingest:** nothing qualified.
+- No untracked `raw/` files and no `raw/` commits since 2026-12-21. No source page carries `ingest: partial`.
+- `raw/` audit against every source page's `raw:` list: 71 unreferenced files, all known — 60 gated lectures (awaiting Nick's pick by name), 7 USMSTF twins, NCCN ×3 (EULA), IANS 2024 (no text layer). Backlog mode stays off.
+
+**Daily fetch:** nothing downloaded — every `needed-sources.md` download row is 🔒 or 🌐.
+
+**Quality review:** not run. The queue's top 11 cite unverified NCCN source pages (EULA skip), and the next non-NCCN pages (endoscopy-sedation, liver-transplantation, crohns-disease, barretts-esophagus) are 3,500–5,200 words each — a full $10 run apiece with verification.
+
+**Stalest pages** (NCCN-sourced GEP-NET, CRC, Lynch, esophageal adenocarcinoma and PPI pages skipped; ulcerative-colitis, 5,300 words, left for a quality-review run; one sonnet subagent per page):
+- [[loperamide]] — layout only: BPA re-expansion removed, duplicate SBS link unlinked, [[ostomy-management]] and [[small-intestinal-bacterial-overgrowth]] linked. No clinical change.
+- [[tacrolimus]] — Overview's restated rejection switch → one-line pointer to *Switching To or Off Tacrolimus* (Recs 37/38/44 stay there); [[mycophenolate-mofetil]] linked; maintainer wording removed. No clinical change; no card `{at:}` pointed at the Overview.
+- [[albumin]] — added severe muscle cramps row (AASLD 2021: albumin or baclofen can be considered, 20–40 g/week) and the pediatric LVP dose (25% albumin 0.5–1.0 g/kg or 6–8 g/L removed); pearl softened to AGA 2024's "remains to be determined"; attributions added to the trial-data and adverse-event lines.
+- [[cowden-syndrome]] — CRC expansion and [[colonoscopy]] link moved to first use; duplicate JPS links and a repeated allelic-BRRS bullet removed; "Start at 35, not 15" callout condensed.
+- [[botulinum-toxin]] — gastroparesis selection bullet corrected: 35 is the whole Desprez study group, 19 had reduced distensibility and benefited (ACG 2022 Table 9); links added ([[fecal-incontinence]], [[esophageal-dilation]]).
+
+**Gate + independent check:** `fidelity-check.py` on all six touched topic pages — no flag on any changed line (botulinum L80/L110/L136 and cowden L129/L147 flags are on unchanged, already-verified lines; AIP L251 "4 week / 5 mg" is AGA 2019 Figure 1, read on the rendered page). Two fresh sonnet verifiers checked every changed clinical line (albumin ×5, AIP IgG4 bullet, AGA 2024 Contradictions bullet, botulinum selection bullet, cowden callout) against the raw PDFs on rendered pages: **0 findings**. Optional precision applied ("as a group, benefited"). `verified:` re-stamped 2026-12-22 on albumin, botulinum-toxin, cowden-syndrome, autoimmune-pancreatitis and [[aga-2024-vasoactive-albumin-cirrhosis]].
+
+**Slim:** [[autoimmune-hepatitis]] ~5,600 → ~5,400 words (prevalence, response-rate, relapse-timing and transplant-survival statistics cut; no heading changes). Still over the ceiling — the rest is score tables, doses and response definitions. A split (diagnostic scores → concept page; pediatric AIH) is Nick's call. Card file trimmed in place to match (Back Extra on 3 notes: MMF response rates, 28% relapse, relapse timing; plus two pre-existing orphan clauses — "19%–40% treatment-free remission" and "repeated relapse raises cirrhosis and liver death" — that were not on the page).
+
+**Triage fixed:** [[autoimmune-pancreatitis]] IgG4 cutoff (2026-12-21 item) — both are correct as sourced, read on rendered pages: AGA 2019 Table 1 prints **≥10** cells/HPF (p. 1938); ICDC Table 2 prints **>10** (abundant) (p. 354). The uncited Histology bullet now credits AGA and states the ICDC wording.
+
+**Every copy fixed:** [[aga-2024-vasoactive-albumin-cirrhosis]] Contradictions bullet claimed AASLD 2021 gives albumin only to "high-risk SBP (bilirubin >4…)". Rendered AASLD pp. 1030–1031: Statement 44 treats **all** SBP with albumin; the most-benefit group is BUN >30 or creatinine >1.0 or bilirubin **>5** mg/dL (the >4 **and** AKI group is AGA's). Corrected. [[albumin]] and [[spontaneous-bacterial-peritonitis]] already show both cut-points correctly; the [[adqi-ica-2024-aki-cirrhosis]] lines are ADQI's own summary and were not touched.
+
+**For triage (loperamide reviewer):** [[aga-2017-opioids-in-gastroenterology]] says loperamide improves urgency while the page's AGA 2022 row says no urgency benefit; the page states ACG 2016 Rec 8 (adjunct loperamide with antibiotics) and IDSA's fever/inflammatory-diarrhea exclusion without flagging the conflict.
+
+**Not run (budget):** *Expand stubs* (none exist); *Fill coverage gaps* (every queued item carries a "decide first" flag).
+
+**Cards:** none written; tacrolimus and albumin card files unaffected (albumin's new cramps dose may earn a note at the next card pass).
+
+---
+
 ## [2026-12-22] update | Card pass — dedup, 2 re-carded pages, card quality review
 
 **Dedup (`anki-dupes.mjs`):** 0 unjudged candidate pairs — nothing to merge.

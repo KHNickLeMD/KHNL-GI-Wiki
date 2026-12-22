@@ -3,7 +3,7 @@ title: "Loperamide"
 category: med
 tags: [loperamide, antimotility, antidiarrheal, opioid-agonist]
 created: 2026-07-07
-updated: 2026-11-16
+updated: 2026-12-22
 sources: [acg-2016-acute-diarrhea, idsa-2017-infectious-diarrhea, aga-2022-ibs-d, acg-2021-anorectal-disorders, aga-2026-cdiff-ibd, aga-2026-cdiff-adults, aga-2017-opioids-in-gastroenterology, aga-2017-surgical-device-fecal-incontinence, aga-2022-short-bowel-syndrome, rome-v-2026-bowel-disorders]
 quality_reviewed: 2026-11-13
 verified: 2026-11-16
@@ -34,9 +34,9 @@ verified: 2026-11-16
 | [[fecal-incontinence\|Fecal incontinence (FI)]] — **only when FI is accompanied by diarrhea** | Antidiarrheals recommended — loperamide, diphenoxylate-atropine, bile-salt binders, anticholinergics, clonidine. The diarrhea qualifier *is* the indication; FI without diarrhea is not this recommendation | Strong / low (Rec 1) | [[acg-2021-anorectal-disorders\|ACG 2021]] |
 | [[irritable-bowel-syndrome\|Diarrhea-predominant irritable bowel syndrome (IBS-D)]] | Suggested for diarrhea control — improves abdominal pain and stool consistency, but **no benefit on global symptoms or urgency** | Conditional / **very low** (Rec 4) | [[aga-2022-ibs-d\|American Gastroenterological Association (AGA) 2022]] |
 | [[functional-diarrhea\|Functional diarrhea]] | Step 2, after medication review and before an empiric bile-acid sequestrant | Narrative review; the chapter grades no recommendations | [[rome-v-2026-bowel-disorders\|Rome V 2026]] |
-| [[short-bowel-syndrome\|SBS]] / high-output stoma | Antidiarrheal of choice; guide use by **objective measurement of stool output**. Loperamide + codeine may be synergistic | Expert review (BPA 6) | [[aga-2022-short-bowel-syndrome\|AGA 2022]] |
+| SBS / [[ostomy-management\|high-output stoma]] | Antidiarrheal of choice; guide use by **objective measurement of stool output**. Loperamide + codeine may be synergistic | Expert review (BPA 6) | [[aga-2022-short-bowel-syndrome\|AGA 2022]] |
 | [[clostridioides-difficile\|*C. difficile* infection (CDI)]] in [[inflammatory-bowel-disease\|inflammatory bowel disease (IBD)]] | May consider **only** once inflammation and infection are improving but diarrhea persists | Expert review (BPA 9) | [[aga-2026-cdiff-ibd\|AGA 2026 (IBD)]] |
-| CDI, general adults | **Not suggested.** If used at all: only **after anti-CDI therapy has started**, and for the **shortest duration** needed for symptom control | Expert review — narrative, not a numbered Best Practice Advice | [[aga-2026-cdiff-adults\|AGA 2026 (adults)]] |
+| CDI, general adults | **Not suggested.** If used at all: only **after anti-CDI therapy has started**, and for the **shortest duration** needed for symptom control | Expert review — narrative, not a numbered BPA | [[aga-2026-cdiff-adults\|AGA 2026 (adults)]] |
 
 *On IBS pain, the two AGA documents differ:* the 2017 update states loperamide does not significantly affect pain perception in IBS, though pain accompanying an attack of diarrhea may be reduced; the 2022 guideline — newer, and the finding stated in the table — found improvement in abdominal pain. AGA 2022 also leaves open **whether loperamide should be used in IBS-mixed type** during diarrheal episodes.
 
@@ -58,7 +58,7 @@ There is no single ceiling — the cap and the duration belong to the setting. W
 
 - **Post-treatment constipation** is the common complaint — **use the lowest dose that controls the diarrhea** ([[acg-2016-acute-diarrhea]]).
 - Toxic dilatation of the colon or prolonged illness when used in **bacterial inflammatory** diarrhea — rare, and seen with *otherwise untreated* diarrhea from highly inflammatory pathogens; potentiation is very unlikely when the inflammatory colitis is itself being treated with an antimicrobial ([[acg-2016-acute-diarrhea]]).
-- In SBS where **bowel dilatation has already occurred**, antimotility agents may *worsen* diarrhea by encouraging bacterial overgrowth ([[aga-2022-short-bowel-syndrome]]).
+- In SBS where **bowel dilatation has already occurred**, antimotility agents may *worsen* diarrhea by encouraging [[small-intestinal-bacterial-overgrowth|bacterial overgrowth]] ([[aga-2022-short-bowel-syndrome]]).
 
 ## Contraindications / Cautions
 

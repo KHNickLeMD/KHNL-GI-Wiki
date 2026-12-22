@@ -3,9 +3,9 @@ title: "AGA Clinical Practice Update on the Use of Vasoactive Drugs and Intraven
 category: source
 tags: [cirrhosis, portal-hypertension, variceal-bleeding, ascites, sbp, hepatorenal-syndrome, aki, terlipressin, octreotide, albumin, vasoconstrictors]
 created: 2026-07-23
-updated: 2026-11-25
+updated: 2026-12-22
 sources: []
-verified: 2026-11-25
+verified: 2026-12-22
 raw: "GI Guidelines/AGA/AGA 2024 CPU Vasoactive Drugs & IV Albumin in Cirrhosis.pdf"
 ---
 
@@ -80,5 +80,5 @@ For HRS-AKI, vasoactive drugs (terlipressin, norepinephrine, or octreotide+midod
 - **[[aki-in-cirrhosis]]** — terlipressin is drug of choice; adds peripheral-line/no-ICU administration, expanded ischemia contraindications, ACLF-3 caution, and MELD ≥35 / SCr >5 futility caveats.
 
 ## Contradictions / Open Questions
-- Frames SBP albumin as "may be considered" (BPA 5), a softer stance than [[aasld-2021-ascites-sbp-hrs|American Association for the Study of Liver Diseases (AASLD) 2021]], which specifies albumin for high-risk SBP (bilirubin >4, creatinine >1.0, BUN >30). Both are guideline-tier and consistent in the high-risk subgroup; wiki pages follow the AASLD high-risk criteria while noting the AGA framing.
+- Frames SBP albumin as "may be considered" (BPA 5), a softer stance than [[aasld-2021-ascites-sbp-hrs|American Association for the Study of Liver Diseases (AASLD) 2021]], which treats **all** SBP with IV albumin plus antibiotics (Statement 44; 1.5 g/kg day 1, 1 g/kg day 3) and names the most-benefit group as renal dysfunction (BUN >30 mg/dL or creatinine >1.0 mg/dL) or bilirubin **>5** mg/dL (p. 1030). AGA's most-benefit group is bilirubin **>4** mg/dL **and** AKI. Both are US tier-1; AASLD's "should be treated" is the firmer stance, and topic pages show both cut-points.
 - Optimal duration of vasoactive therapy for AVH (2 vs 5 days) remains unsettled; no concrete recommendation.

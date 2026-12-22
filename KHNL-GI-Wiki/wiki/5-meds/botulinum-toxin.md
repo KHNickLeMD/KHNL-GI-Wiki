@@ -3,10 +3,10 @@ title: "Botulinum Toxin (GI Indications)"
 category: med
 tags: [botulinum-toxin, botox, achalasia, anal-fissure, gastroparesis, sphincter, injection, les, pylorus]
 created: 2026-10-19
-updated: 2026-11-16
+updated: 2026-12-22
 sources: [ascrs-2023-anal-fissures, acg-2020-achalasia, aga-2024-poem-advances, asge-2020-achalasia, acg-2021-anorectal-disorders, acg-2022-gastroparesis, aga-2025-gastroparesis, dallas-2025-flip-panometry, aga-2024-esophageal-immunity-infection, rome-v-2026-dgbi, rome-v-2026-gastroduodenal-disorders]
 quality_reviewed: 2026-11-14
-verified: 2026-11-16
+verified: 2026-12-22
 ---
 
 Botulinum toxin injected into a gastrointestinal (GI) sphincter or muscle to relax it. One drug, one technique, and a **sharply different recommendation at every site** — strongly recommended against at the pylorus, reserved for the unfit at the lower esophageal sphincter (LES), a graded second-line option at the anal sphincter.
@@ -37,8 +37,8 @@ Botulinum toxin injected into a gastrointestinal (GI) sphincter or muscle to rel
 | **Pylorus — medically refractory gastroparesis** | Suggests **against routine use** | Conditional · Very low (Rec 9) | [[aga-2025-gastroparesis]] |
 | **Internal anal sphincter — chronic [[anal-fissure\|anal fissure]]** | May be attempted **after topical calcium channel blocker (CCB) fails**, or as an alternative to CCB | Conditional · Low (Table 9, Rec 2) | [[acg-2021-anorectal-disorders]] |
 | **Internal anal sphincter — chronic anal fissure** | **Similar results to topical therapy as first-line**; modest healing gain as second-line after topical failure | Strong · Moderate, 1B (Rec 4) | [[ascrs-2023-anal-fissures]] |
-| **Internal anal sphincter — fissure recurrent after sphincterotomy** | Good short-term healing, low risk of fecal incontinence (FI), but data limited | Weak · Low, 2C (Rec 9) | [[ascrs-2023-anal-fissures]] |
-| **Nonachalasia spastic disorders** — [[distal-esophageal-spasm\|distal esophageal spasm]], [[hypercontractile-esophagus\|hypercontractile esophagus]], [[esophagogastric-junction-outflow-obstruction\|esophagogastric junction outflow obstruction (EGJOO)]] | One of the **less invasive options to exhaust before myotomy**, alongside medical therapy and endoscopic dilation | Best practice advice 3 (ungraded) | [[aga-2024-poem-advances]] |
+| **Internal anal sphincter — fissure recurrent after sphincterotomy** | Good short-term healing, low risk of [[fecal-incontinence\|fecal incontinence (FI)]], but data limited | Weak · Low, 2C (Rec 9) | [[ascrs-2023-anal-fissures]] |
+| **Nonachalasia spastic disorders** — [[distal-esophageal-spasm\|distal esophageal spasm]], [[hypercontractile-esophagus\|hypercontractile esophagus]], [[esophagogastric-junction-outflow-obstruction\|esophagogastric junction outflow obstruction (EGJOO)]] | One of the **less invasive options to exhaust before myotomy**, alongside medical therapy and [[esophageal-dilation\|endoscopic dilation]] | Best practice advice 3 (ungraded) | [[aga-2024-poem-advances]] |
 | **Upper esophageal sphincter (UES) — inability to belch syndrome (B3c)** | Successful treatment **has been demonstrated** | Narrative, no grade | [[rome-v-2026-dgbi]] |
 | **Cricopharyngeus — myositis-related [[dysphagia\|dysphagia]]** | One of the cricopharyngeus-directed options alongside dilation and myotomy | Narrative, no grade | [[aga-2024-esophageal-immunity-infection]] |
 | **[[defecation-disorders\|Defecation disorders]]** | Evidence poor, results short-lived; **unlikely to be a practical long-term solution** | Key concept 13 (ungraded) | [[acg-2021-anorectal-disorders]] |
@@ -101,7 +101,7 @@ Botulinum toxin injected into a gastrointestinal (GI) sphincter or muscle to rel
 > Repeat treatment may cause **pyloric scarring**, complicating later attempts at G-POEM or other pyloric intervention ([[aga-2025-gastroparesis]]).
 
 - **Note the asymmetry within one guideline:** ACG 2022 recommends **against** botulinum toxin (Strong) while suggesting **pyloromyotomy** over no treatment in medically refractory disease (Conditional, Low). Pyloric-directed therapy is not rejected as a concept — this agent is.
-- **Patient selection (not validated):** reduced pyloric distensibility index (<10 mm²/mm Hg) on [[flip-panometry|EndoFLIP]] — 19 of 35 such patients improved (total symptom score at 3 months), with no benefit in those with normal distensibility; does not override the negative RCTs ([[acg-2022-gastroparesis]]). A beneficial response has also been suggested in **postfundoplication** gastroparesis. Using the response to botulinum toxin to **predict G-POEM responders** is common practice but lacks robust supporting evidence. ([[aga-2025-gastroparesis]])
+- **Patient selection (not validated):** reduced pyloric distensibility index (<10 mm²/mm Hg) on EndoFLIP — in one study, 19 of 35 patients had reduced distensibility and, as a group, benefited (total symptom score fell at 3 months), with no benefit in those with normal distensibility; does not override the negative RCTs ([[acg-2022-gastroparesis]]). A beneficial response has also been suggested in **postfundoplication** gastroparesis. Using the response to botulinum toxin to **predict G-POEM responders** is common practice but lacks robust supporting evidence. ([[aga-2025-gastroparesis]])
 
 ---
 
@@ -137,7 +137,7 @@ Botulinum toxin injected into a gastrointestinal (GI) sphincter or muscle to rel
 
 ## See Also
 
-[[achalasia]], [[gastroparesis]], [[anal-fissure]], [[abdominal-bloating-and-distention]], [[distal-esophageal-spasm]], [[hypercontractile-esophagus]], [[esophagogastric-junction-outflow-obstruction]], [[defecation-disorders]], [[proctalgia-syndromes]], [[poem]], [[g-poem]], [[pneumatic-dilation]], [[heller-myotomy]], [[esophageal-dilation]], [[anorectal-manometry]], [[flip-panometry]], [[high-resolution-manometry]], [[dysphagia]], [[chicago-classification-v4]]
+[[achalasia]], [[gastroparesis]], [[anal-fissure]], [[abdominal-bloating-and-distention]], [[distal-esophageal-spasm]], [[hypercontractile-esophagus]], [[esophagogastric-junction-outflow-obstruction]], [[defecation-disorders]], [[proctalgia-syndromes]], [[poem]], [[g-poem]], [[pneumatic-dilation]], [[heller-myotomy]], [[esophageal-dilation]], [[anorectal-manometry]], [[flip-panometry]], [[biofeedback-therapy]], [[fecal-incontinence]], [[crohns-disease]], [[high-resolution-manometry]], [[dysphagia]], [[chicago-classification-v4]]
 
 ---
 

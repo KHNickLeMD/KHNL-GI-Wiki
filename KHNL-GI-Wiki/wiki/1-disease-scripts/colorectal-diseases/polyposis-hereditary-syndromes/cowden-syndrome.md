@@ -3,10 +3,10 @@ title: "Cowden Syndrome (PTEN Hamartoma Tumor Syndrome)"
 category: disease-script
 tags: [cowden, pten, phts, hamartoma, hereditary-cancer, breast-cancer, thyroid-cancer, endometrial-cancer, colorectal-cancer, genetic-testing]
 created: 2026-05-19
-updated: 2026-11-16
+updated: 2026-12-22
 sources: [acg-2015-hereditary-gi-cancer, aga-2022-hamartomatous-polyposis, aga-2020-young-adult-onset-crc]
 quality_reviewed: 2026-11-16
-verified: 2026-12-12
+verified: 2026-12-22
 ---
 
 ## Contents
@@ -73,11 +73,11 @@ verified: 2026-12-12
 \* From the **International Cowden Consortium**, 368 germline PTEN carriers, as reported by [[aga-2022-hamartomatous-polyposis|USMSTF 2022]]; parentheses are 95% confidence limits.
 
 - General-population figures are Surveillance, Epidemiology, and End Results (SEER) 1975–2017 lifetime risk of diagnosis by site. [[acg-2015-hereditary-gi-cancer|ACG 2015]] uses slightly different denominators (colorectum 4.8%, breast 12.4%, thyroid 1.1%, endometrium 2.7%, kidney 1.6%) and gives colorectal risk as **9–16%, average age 44–48**
-- USMSTF 2022 prints **35 y** as the mean age of colorectal cancer in its risk table and **44 y (range 35–49)** in its text
+- USMSTF 2022 prints **35 y** as the mean age of colorectal cancer (CRC) in its risk table and **44 y (range 35–49)** in its text
 - ACG 2015 qualifies three of the ages: thyroid 31–38 is a **median**, endometrium 25 and kidney 40 are **onset of risk**, melanoma 3 is the **youngest age of onset**
-- Median age at first cancer **36 y**; cumulative risk of **any** cancer by age 70 is **85%** (French series, 154 carriers) to **89%** (Mayo series, 211 patients, in which lifetime colorectal cancer (CRC) risk was **16%**)
+- Median age at first cancer **36 y**; cumulative risk of **any** cancer by age 70 is **85%** (French series, 154 carriers) to **89%** (Mayo series, 211 patients, in which lifetime CRC risk was **16%**)
 - Cumulative risk of **polyps 70% by age 60**; benign GI polyps found in **31%** of one cohort at mean age 38
-- In a "relaxed" International Cowden Consortium series, **13% of PTEN carriers who underwent colonoscopy developed CRC — all before age 50** (youngest 35), SIR **224.1** (95% confidence interval 109.3–411.3). An earlier 9-country report put cumulative CRC risk at **18% by age 60**, occurring between ages 53 and 62
+- In a "relaxed" International Cowden Consortium series, **13% of PTEN carriers who underwent [[colonoscopy]] developed CRC — all before age 50** (youngest 35), SIR **224.1** (95% confidence interval 109.3–411.3). An earlier 9-country report put cumulative CRC risk at **18% by age 60**, occurring between ages 53 and 62
 
 ---
 
@@ -88,7 +88,7 @@ verified: 2026-12-12
 - **[[juvenile-polyposis-syndrome]]** — *SMAD4*/*BMPR1A*; no breast/thyroid/endometrial high-risk; distinct histology
 - **[[peutz-jeghers-syndrome]]** — *STK11*; mucocutaneous pigmentation; arborizing hamartomas
 - **BRRS** — allelic to CS (*PTEN*); a **paediatric** condition with macrocephaly, developmental delay, GI hamartomatous polyps, and **pigmented macules on the toes and glans penis** (also called Bannayan-Zonana or Ruvalcaba-Riley-Smith). Members of the *same* family may show either the BRRS or the CS phenotype, and some BRRS cases have no detectable PTEN variant [[aga-2022-hamartomatous-polyposis]]
-- **[[juvenile-polyposis-syndrome|Juvenile polyposis of infancy]]** — a **10q22.3–q24.1 deletion removing both PTEN and BMPR1A** looks like BRRS *and* like juvenile polyposis syndrome (JPS); consider it when the two phenotypes overlap in an infant
+- **Juvenile polyposis of infancy** — a **10q22.3–q24.1 deletion removing both PTEN and BMPR1A** looks like BRRS *and* like juvenile polyposis syndrome (JPS); consider it when the two phenotypes overlap in an infant
 - **[[familial-adenomatous-polyposis]]** — adenomatous polyps; *APC* gene
 - **[[hereditary-mixed-polyposis-syndrome|Hereditary mixed polyposis syndrome]]** — *GREM1* duplication; mixed polyp types
 
@@ -98,7 +98,7 @@ verified: 2026-12-12
 
 ### Endoscopic Findings
 
-- GI polyps in **35–93%** of CS patients; colonic polyps in up to **95%** of those undergoing [[colonoscopy]] — few to numerous (even hundreds), distributed throughout the colon and the rest of the gut
+- GI polyps in **35–93%** of CS patients; colonic polyps in up to **95%** of those undergoing colonoscopy — few to numerous (even hundreds), distributed throughout the colon and the rest of the gut
 - Prospective endoscopic subset of PTEN carriers: **64/69 (93%)** had GI polyps, half of them hyperplastic; number ranged from 1 to "innumerable"
 - Histology: **hamartomatous polyps are the most common type** (up to 29% in one study); also juvenile polyps, ganglioneuromas, adenomas, inflammatory and hyperplastic polyps, and less commonly leiomyomas, lipomas, lymphoid polyps. **Multiple synchronous histologic types at colonoscopy are common**
 - Multiple hamartomatous polyps also occur in the stomach, duodenum, and small bowel
@@ -123,8 +123,8 @@ Assessment at the time of CS/PHTS diagnosis should include a complete clinical e
 - Where **very-early-onset cancers** occur in the family, the task force allows starting surveillance **10 years earlier than the youngest cancer diagnosis** in that family
 
 > [!pitfall] Start at 35, not 15 — follow the 2022 schedule
-> [[acg-2015-hereditary-gi-cancer|ACG 2015]] advised colonoscopy **from age 15, every 2 years**. USMSTF 2022 sets **age 35, interval ≤5 years** and names the disagreement: "This recommendation differs from a recent American College of Gastroenterology Guideline, which recommends initiating colonoscopy at age 15 years. Recent evidence suggesting later onset of significant colon cancer risk informed our recommendations."
-> The newer schedule is the *less* intensive one — a later start **and** a longer maximum interval.
+> [[acg-2015-hereditary-gi-cancer|ACG 2015]] advised colonoscopy **from age 15, every 2 years**.
+> USMSTF 2022 sets **age 35, interval ≤5 years** (later start, longer maximum interval), citing recent evidence of later onset of significant colon cancer risk.
 
 The [[aga-2020-young-adult-onset-crc|American Gastroenterological Association (AGA) 2020 Clinical Practice Update on young adult–onset colorectal cancer]] lists colonoscopy **every 1–3 years** for PHTS with no start age; USMSTF 2022 is the newer guideline and governs here.
 
@@ -165,8 +165,7 @@ ACG 2015 notes that its CS surveillance schedule is **entirely expert opinion** 
 ### Genetic Counseling
 
 - Once a PTEN mutation is identified in the proband, **all at-risk relatives should undergo mutation-specific testing** so that surveillance can be directed [[acg-2015-hereditary-gi-cancer]]
-- BRRS and CS are **allelic** — the same PTEN variants can present as either phenotype in different members of one family [[aga-2022-hamartomatous-polyposis]]
-- Genetic testing also separates CS from [[juvenile-polyposis-syndrome|JPS]], in which juvenile polyps also form [[acg-2015-hereditary-gi-cancer]]
+- Genetic testing also separates CS from JPS, in which juvenile polyps also form [[acg-2015-hereditary-gi-cancer]]
 
 ---
 
