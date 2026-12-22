@@ -190,7 +190,7 @@ in the **absence of other inherent CRC risk factors**.
 ### Chemoprevention (BPA 14)
 
 - **Optimal disease control with medical therapy is imperative** to minimizing lifetime CRC risk — CRC risk in IBD is primarily driven by inflammation, so **the focus of chemoprevention is control of inflammation**.
-- **There is uncertainty regarding the independent chemopreventive benefit of mesalamine therapy** — meta-analyses of population-based studies have yielded conflicting results.
+- **There is uncertainty regarding the independent chemotherapeutic benefit of mesalamine therapy** — meta-analyses of population-based studies have yielded conflicting results.
 
 ## Relevance to Wiki
 

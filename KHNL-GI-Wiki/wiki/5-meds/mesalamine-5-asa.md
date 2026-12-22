@@ -3,7 +3,9 @@ title: "Mesalamine and the 5-Aminosalicylates (5-ASA)"
 category: med
 tags: [5-asa, mesalamine, sulfasalazine, olsalazine, aminosalicylate, ibd, ulcerative-colitis, crohns, proctitis, topical-therapy, oral, rectal]
 created: 2026-09-08
-updated: 2026-12-21
+updated: 2026-12-22
+quality_reviewed: 2026-12-22
+verified: 2026-12-22
 sources: [acg-2025-uc, acg-2025-crohns, acg-2019-uc, acg-2018-crohns, aga-2024-uc-pharm, aga-2021-crohns-pharm, global-consensus-2025-pregnancy-ibd, aga-2024-pregnancy-gi-liver, aga-2021-ibd-colorectal-dysplasia, aga-2024-pouchitis, aga-2022-refractory-celiac, acg-2026-diverticulitis, aga-2019-mild-moderate-uc, acg-2015-psc]
 ---
 
@@ -37,9 +39,9 @@ sources: [acg-2025-uc, acg-2025-crohns, acg-2019-uc, acg-2018-crohns, aga-2024-u
 | Agent | Route(s) named | Where it is positioned |
 |---|---|---|
 | **Mesalamine** | Oral (delayed/extended release, granules); rectal **suppository, enema, foam, gel/liquid** | Default 5-ASA for UC; **not** for CD |
-| **Sulfasalazine** | Oral | UC maintenance (more effective than mesalamine, poorly tolerated — [[#Mesalamine vs Sulfasalazine]]); the **only** 5-ASA with any CD role — *symptomatic mild colonic CD only* |
-| **Olsalazine** | Oral | Named only inside the UC maintenance meta-analysis; no separate recommendation |
-| **Balsalazide** | Oral | Dose equivalence to mesalamine: [[#Induction and Maintenance Doses]] |
+| **Sulfasalazine** | Oral | Extensive mild–moderate UC: **recommended against in favor of** standard-dose mesalamine or diazo-bonded 5-ASA (American Gastroenterological Association [AGA] 2019 Rec 1) — exceptions in [[#Mesalamine vs Sulfasalazine]]; the **only** 5-ASA with any CD role — *symptomatic mild colonic CD only* |
+| **Olsalazine** (diazo-bonded) | Oral | **Less well tolerated** than mesalamine or balsalazide — **up to 20% secretory diarrhea** needing discontinuation ([[aga-2019-mild-moderate-uc]]) |
+| **Balsalazide** (diazo-bonded) | Oral | **Preferred diazo-bonded 5-ASA** (better tolerability; [[aga-2019-mild-moderate-uc]]). Dose equivalence to mesalamine: [[#Induction and Maintenance Doses]] |
 
 - **Agent choice does not predict relapse** — *the type of 5-ASA agent was not found to predict rates of relapse* (11-trial UC maintenance meta-analysis, [[acg-2025-uc]]).
 
@@ -73,7 +75,7 @@ flowchart TD
 *[[acg-2025-uc|ACG 2025 Ulcerative Colitis Guideline]]*
 *UC = ulcerative colitis · 5-ASA = 5-aminosalicylate · Rec = recommendation · KC = key concept*
 
-- **Rectal 5-ASA over rectal steroids** for induction in proctitis or left-sided colitis (Rec 9) — but **rectal steroids remain an important option** if the patient cannot retain rectal 5-ASA, is hypersensitive to 5-ASA, or is not responding to it.
+- **Rectal 5-ASA over rectal steroids** for induction in proctitis or left-sided colitis (Rec 9) — but in **mildly active left-sided UC**, **steroids remain an important option** if the patient cannot retain rectal 5-ASA, is hypersensitive to 5-ASA, or is not responding to it.
 
 ### Induction and Maintenance Doses
 
@@ -89,7 +91,7 @@ flowchart TD
 - **Induction ≠ maintenance:** oral ≥2.0 g/day induction vs ≥1.5 g/day maintenance; rectal 1 g/day for both.
 - **Rectal formulation and dose don't change efficacy** — no significant differences by dose (1 or 4 g) or formulation (liquid, gel, foam, suppository) in a 38-study meta-analysis.
 - 5-ASA maintenance is **likely not as effective after prior *severely* active UC** as after prior moderately active UC (KC 33).
-- **American Gastroenterological Association (AGA) 2019 dose bands and equivalences** ([[aga-2019-mild-moderate-uc]]):
+- **AGA 2019 dose bands and equivalences** ([[aga-2019-mild-moderate-uc]]):
   - Oral mesalamine: low **<2 g/d** · standard **2–3 g/d** · high **>3 g/d**.
   - **6.75 g balsalazide ≈ 2.4 g 5-ASA; 4 g sulfasalazine ≈ 1.6 g 5-ASA.**
   - Topical doses used in trials: **enemas 4 g nightly** (induction), 4 g **2–3×/week or 1 week per month** (maintenance); **suppositories 1–1.5 g/d** (induction), **0.5–1 g once daily to 3×/week** (maintenance).
@@ -161,7 +163,9 @@ flowchart TD
 
 | | Finding | Source |
 |---|---|---|
-| **Efficacy (UC maintenance)** | **Higher failure** to maintain clinical or endoscopic remission with oral 5-ASA than sulfasalazine (relative risk [RR] 1.14, 95% confidence interval [CI] 1.03–1.27) — sulfasalazine more effective | [[acg-2025-uc]] |
+| **Which to use (extensive mild–moderate UC)** | **Standard-dose mesalamine (2–3 g/d) or diazo-bonded 5-ASA rather than** low-dose mesalamine, sulfasalazine, or no treatment (Rec 1, Strong / Moderate). Sulfasalazine **2–4 g/d** is a reasonable choice if **already in remission on it** or **prominent arthritic symptoms**, when alternatives are cost-prohibitive (higher intolerance) | [[aga-2019-mild-moderate-uc]] |
+| **Efficacy (UC maintenance)** | Oral 5-ASA vs sulfasalazine meta-analysis: **higher failure** to maintain clinical or endoscopic remission (relative risk [RR] 1.14, 95% confidence interval [CI] 1.03–1.27); failure to maintain remission in general RR 1.08 (95% CI 0.92–1.26) | [[acg-2025-uc]] |
+| | Maintenance: sulfasalazine **not statistically inferior** to mesalamine (6 randomized controlled trials, mostly low-dose mesalamine; RR 1.13, 95% CI 0.91–1.40) | [[aga-2019-mild-moderate-uc]] |
 | **Tolerability** | Sulfasalazine *often limited by **intolerance (headache, nausea)**, **allergy to the sulfa moiety**, and **need for multiple daily doses*** | [[acg-2025-uc]] |
 | **Pregnancy and lactation** | Sulfasalazine needs **preconception folic acid**; mesalamine **preferred during lactation** ([[#Pregnancy and Lactation]]) | [[global-consensus-2025-pregnancy-ibd]] |
 | **CD** | Sulfasalazine = only 5-ASA with any CD role (symptomatic mild colonic CD) | [[acg-2025-crohns]] |
@@ -174,9 +178,9 @@ flowchart TD
 |---|---|---|
 | **Cuffitis** ([[pouchitis]]) | **First-line topical mesalamine** (suppositories) **or** topical corticosteroids to the cuff — *use UC-approved therapy* (Rec 13, very low certainty); no dose given | [[aga-2024-pouchitis]] |
 | **Chronic antibiotic-refractory pouchitis** | Mesalamine — **no recommendation** (knowledge gap, Rec 10) | [[aga-2024-pouchitis]] |
-| **Refractory [[celiac-disease\|celiac disease]] type 1** | **Small-intestinal-release mesalamine 2–4 g/d** — 75% clinical response alone; **33% complete response** with budesonide | [[aga-2022-refractory-celiac]] |
+| **Refractory [[celiac-disease\|celiac disease]]** | Alternative therapy for **life-threatening disease, case by case** (evidence limited to small case series): **small-intestinal-release mesalamine 2–4 g/d** — 75% clinical response alone; **33% complete response** with budesonide | [[aga-2022-refractory-celiac]] |
 | **[[diverticulitis\|Diverticulitis]] recurrence prevention** | **Recommend against** (Strong, moderate certainty) — no recurrence reduction; **more discontinuation for adverse events** | [[acg-2026-diverticulitis]] |
-| **[[colorectal-cancer\|Colorectal cancer (CRC)]] chemoprevention in [[inflammatory-bowel-disease\|inflammatory bowel disease (IBD)]]** | **Unresolved** — *uncertainty regarding the independent chemopreventive benefit of mesalamine*; conflicting meta-analyses. Not a chemopreventive indication | [[aga-2021-ibd-colorectal-dysplasia]] |
+| **[[colorectal-cancer\|Colorectal cancer (CRC)]] chemoprevention in [[inflammatory-bowel-disease\|inflammatory bowel disease (IBD)]]** | **Unresolved** — *uncertainty regarding the independent chemotherapeutic benefit of mesalamine*; conflicting meta-analyses. Focus of chemoprevention = **control of inflammation** | [[aga-2021-ibd-colorectal-dysplasia]] |
 | **[[primary-sclerosing-cholangitis\|Primary sclerosing cholangitis (PSC)]]** | PSC with IBD: *"5-Acetylsalicylic acid may also reduce the risk of colonic malignancy in this setting"* (the guideline's wording; ungraded narrative) | [[acg-2015-psc]] |
 
 ---
@@ -186,18 +190,24 @@ flowchart TD
 | Effect | Detail | Source |
 |---|---|---|
 | **Diarrhea** | Adverse event of 5-ASA; **rare paradoxical increase in diarrhea** in a subset — consider before calling treatment failure | [[acg-2025-uc]] |
+| **Interstitial nephritis** | Mesalamine: uncommon · diazo-bonded 5-ASA: rare | [[aga-2019-mild-moderate-uc]] (Table 1) |
 | **Sulfasalazine intolerance** | Headache, nausea; **allergy to the sulfa moiety** | [[acg-2025-uc]] |
+| **Sulfasalazine toxicity** | Interferes with folate metabolism; male infertility; rare serious cutaneous reactions (Stevens-Johnson syndrome); anemia, leukopenia, thrombocytopenia; pneumonitis; hepatitis | [[aga-2019-mild-moderate-uc]] (Table 1) |
 | **Discontinuation for adverse events** | Higher than placebo in diverticulitis trials (odds ratio 1.59, 95% CI 1.12–2.27) | [[acg-2026-diverticulitis]] |
 
-- **Monitoring:** the only interval the guidelines give is **reassess response to induction within 8 weeks** (KC 19, [[acg-2025-uc]]). They give no laboratory monitoring schedule, pediatric dose, renal/hepatic dose adjustment, or maintenance duration.
+**Monitoring:**
+- Mesalamine and diazo-bonded 5-ASA → **renal function periodically** ([[aga-2019-mild-moderate-uc]] Table 1).
+- Sulfasalazine → **complete blood count and liver function tests periodically** + **folic acid supplement** ([[aga-2019-mild-moderate-uc]] Table 1). No interval is given.
+- Reassess response to induction **within 8 weeks** (KC 19, [[acg-2025-uc]]).
 
 ## Pregnancy and Lactation
 
 *Full framework: [[ibd-in-pregnancy]].*
 
 - **Continue maintenance 5-ASA** when pregnant or attempting conception (**Strong**, low); **continue maintenance sulfasalazine** (Conditional, very low); no excess congenital malformations ([[global-consensus-2025-pregnancy-ibd]]).
-- **Sulfasalazine → folic acid 2 mg/day for 3 months before conception** (neural tube defects); none required for mesalamine ([[global-consensus-2025-pregnancy-ibd]] Table 5). [[aga-2024-pregnancy-gi-liver]] gives **1 mg twice daily, 3 months preconception through pregnancy**.
-- **Rectal 5-ASA safe and effective in pregnancy**; current formulations **no longer contain dibutyl phthalate**. Almost a quarter of previously adherent women stop therapy in pregnancy ([[global-consensus-2025-pregnancy-ibd]]).
+- **Sulfasalazine → folic acid 2 mg/day for 3 months before conception** — sulfasalazine impairs folic acid absorption and metabolism; alternatively, substitute a 5-ASA ([[global-consensus-2025-pregnancy-ibd]] Table 5). Every woman with IBD also takes a prenatal vitamin with folic acid from **≥1 month before conception** (Table 5).
+  - [[aga-2024-pregnancy-gi-liver]] gives **1 mg twice daily from 3 months preconception through pregnancy** (neural tube defects) — same daily dose, longer duration.
+- **Rectal 5-ASA safe and effective in pregnancy**; current formulations **no longer contain dibutyl phthalate**. Almost a quarter of women previously adherent to IBD medical therapy are not adherent during pregnancy ([[global-consensus-2025-pregnancy-ibd]]).
 - **Breastfeeding compatible** with both — **relative infant dose <1%**; rare infant diarrhea. Sulfapyridine reaches higher milk levels → **non-sulfonamide mesalamine preferred over sulfasalazine** ([[global-consensus-2025-pregnancy-ibd]]).
 
 ---
@@ -214,7 +224,7 @@ flowchart TD
 | Item | ACG 2018 CD ([[acg-2018-crohns]]) | ACG 2025 CD |
 |---|---|---|
 | **Sulfasalazine in colonic CD** | **Rec 10** — effective for symptoms of mild-to-moderate colonic CD (Conditional / Low) | Demoted to **Key concept 40** — symptomatic **mild** colonic CD only |
-| **Mesalamine for postoperative recurrence** | **Rec 55** — limited benefit, but *an option* after isolated ileal resection with **no** risk factors (Conditional / Moderate) | **No longer an option** — neither 5-ASAs nor antibiotics as monotherapy effective over placebo |
+| **Mesalamine for postoperative recurrence** | **Rec 55** — limited benefit, but *an option* after isolated ileal resection with **no** risk factors (Conditional / Moderate) | Meta-analysis only: neither 5-ASAs nor antibiotics as monotherapy effective over placebo |
 | **Oral mesalamine in active CD** | **Rec 11** — should not be used (Strong / Moderate) | **Rec 4** — against for **induction *or* maintenance** (Strong / Moderate) |
 
 ---

@@ -6,6 +6,48 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-22] lint | Lint pass — no ingest qualified; mesalamine quality review ($10 cap)
+
+**Ingest:** nothing qualified.
+- No untracked `raw/` files; no source page carries `ingest: partial`.
+- `raw/` audit against every source page's `raw:` list: 71 unreferenced files, all known — 60 gated lectures (awaiting Nick's pick by name), 7 USMSTF twins (incl. ASGE 2025 Bowel Preparation Quality = twin of [[usmstf-2025-bowel-prep]]), NCCN ×3 (EULA), IANS 2024 (no text layer). Backlog mode stays off.
+
+**Daily fetch:** not run (not the 06:00 pass).
+
+**Quality review + verification:** [[mesalamine-5-asa]] — `quality_reviewed:` + `verified:` 2026-12-22. It was the first non-NCCN page in `review-queue.py`; all 14 source pages were already verified. Review and slim were done in the 2026-12-21 stalest-page pass, so this pass ran the independent check.
+- Two fresh verifiers split the page by source set (UC sources / everything else). Both read rendered PDF pages because Bash was denied. 9 findings + 1 quote slip, all confirmed with `pdftotext` and fixed:
+  - **management:**
+    - AGA 2019 Table 1 *does* give monitoring: renal function on mesalamine and diazo-bonded 5-ASA (interstitial nephritis); complete blood count (CBC) + liver function tests (LFTs) + folic acid on sulfasalazine. The page said no guideline gives any. Added an interstitial nephritis row, a sulfasalazine toxicity row and a Monitoring list.
+    - The sulfasalazine row read "UC maintenance, more effective than mesalamine". Replaced with AGA 2019 Rec 1 (Strong / Moderate: standard-dose mesalamine or diazo-bonded 5-ASA *rather than* sulfasalazine), its exceptions, the ACG 2025 RR 1.08 overall-maintenance figure, and AGA 2019's "not statistically inferior".
+    - Refractory celiac mesalamine was scoped to "type 1", a qualifier the source does not use. Restored AGA 2022's "life-threatening disease, case by case".
+    - The consensus folate line said none is required for mesalamine. It now says every woman takes a prenatal vitamin with folic acid ≥1 month before conception.
+  - **minor:**
+    - Rectal-steroid caveat scoped to mildly active left-sided UC.
+    - Olsalazine row now carries AGA 2019's tolerability data and balsalazide preference.
+    - Consensus 2 mg folate reason corrected to "impairs absorption and metabolism" (neural tube defects is the 5 mg line).
+    - ACG 2025 postoperative cell no longer says "no longer an option" (inference).
+    - Adherence line corrected from "stop therapy" to "not adherent", about IBD therapy in general.
+    - "Chemopreventive" → "chemotherapeutic" in the BPA 14 quote.
+- A third fresh verifier checked every changed line: 1 minor finding ("Not a chemopreventive indication" overstated BPA 14), fixed. Gate: ABSENT 0 · OTHER 0 · NOMATCH 0. No figures added (none in the sources); the page already has a flowchart and 8 tables.
+- **Folic acid / source priority (resolves the 2026-12-21 triage item):** [[global-consensus-2025-pregnancy-ibd]] was jointly developed by the American College of Gastroenterology (ACG) and the American Gastroenterological Association (AGA) (with BSG and ECCO). Per its copyright line, it is a US-inclusive multi-society tier-1 statement, newer than AGA 2024, so it leads. AGA 2024's 1 mg twice daily (same daily dose, continued through pregnancy) is shown as a sub-bullet. [[ibd-in-pregnancy]]'s "follows the newer global consensus" stance is therefore correct; no change there.
+
+**Every copy fixed:**
+- [[aga-2021-ibd-colorectal-dysplasia]] L193: quote "chemopreventive" → "chemotherapeutic" (the BPA 14 wording).
+- Card `mesalamine-5-asa` [5a0105] Back Extra: steroid caveat scoped to mildly active left-sided UC.
+- Card [5a0114] Back Extra: "Mesalamine carries no such requirement" and the neural tube reason replaced with the consensus reason + the prenatal vitamin + the AGA 2024 schedule. Card `page_updated:` left unbumped, so it requeues.
+- `{at:}` anchors re-picked on 8 mesalamine notes to the renamed headings (`route-by-extent`, `oral-dose-selection`, `when-5-asa-fails`, `formulation-trap`, `crohns-disease`, `pregnancy-and-lactation`). The 05:00 build will confirm them.
+- `index.md` mesalamine line: removed the false "no interstitial nephritis anywhere in the corpus" claim and the "withdrew" inference; source count 11 → 14.
+
+**Hygiene:**
+- `index.md`: 9 "coverage-gap queue #N, cleared <date>" maintainer notes stripped (paracentesis, botulinum toxin, terlipressin, anti-TNF, IL-23, vedolizumab, C. difficile antibiotics, budesonide, methotrexate; mesalamine above).
+- Alias-pipe grep clean; no `.DS_Store`; no stubs.
+
+**Not run (budget):** *Validate the stalest pages*, *Slim long pages*, *Fill coverage gaps*. *Expand stubs*: none exist. *Quality review* beyond one page: the queue's other non-NCCN pages (acute-cholecystitis, endoscopy-sedation, liver-transplantation, crohns-disease, barretts-esophagus, acute-pancreatitis, ulcerative-colitis) are 3,500–5,200 words each and will not fit a $10 pass with verification.
+
+**Cards:** no new notes. The mesalamine page is newly verified, so its card file goes to the front of the card-review queue.
+
+---
+
 ## [2026-12-21] update | Card pass — dedup, 2 re-carded pages, card quality review
 
 **Dedup (`anki-dupes.mjs`, 2 pairs):**
