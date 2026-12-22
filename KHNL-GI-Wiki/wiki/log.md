@@ -6,6 +6,16 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-22] lint | Quality review — release sweep (manual, $10 cap)
+
+**Skipped:** queue top 10 (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, gastric-adenocarcinoma, cholangiocarcinoma, esophageal-cancer) all cite unverified NCCN source pages — EULA hold, awaiting Nick. endoscopy-sedation (unverified 2012 curriculum source + 5,100-word page) and liver-transplantation (4,800 words) too large for this budget.
+
+**Pages:**
+
+- [[crohns-disease]] — reviewed, **NOT stamped** (budget ended before a complete check). ~20 fidelity fixes: superseded AGA 2021 recs replaced by AGA 2025 recs 5/9/13/14/15; steroids ≤3 mo / >60 mg (ACG rec 7); unsupported COX-2 advice removed; postoperative high-risk criteria corrected (ACG 2025); AGA 2023 biomarker table + postop calprotectin recs 10/11; ECCO disabling-disease and extent splices removed; pregnancy and small-bowel adenocarcinoma lines re-attributed; stricture section aligned with AGA 2026. Visuals: AGA 2026 stricture flowchart (redrawn), ACG 2025 postoperative flowchart (built from KC 55 discussion). fidelity-check: 1 OTHER fixed (sulfasalazine dose credited to ACG KC 40). Sonnet verifier checked ~150 claims; 5 findings applied (EEN duration and "first-line in children" removed; JAK older-adult line → risk statement, not avoidance; vedolizumab 2 IV doses = lead-in to SC maintenance; AGA 2026 stent limited to non-surgical candidates; 8 y/>30% credited to ACG 2025). **Still unchecked:** differential table, imaging lines, pre-biologic screening beyond TPMT/TB, Montreal age cutoffs, malignancy/special-population percentages, pre-escalation exclusion list, ASGE 2025 upper-endoscopy/asymptomatic-stricture wording. Copy grep of fixed wordings: no other page carries them. Open: whether [[colonic-stricture]] duplicates the AGA 2026 stricture algorithm.
+
+---
+
 ## [2026-12-22] lint | 06:00 lint pass ($10 cap)
 
 **Ingest:** nothing qualified.
