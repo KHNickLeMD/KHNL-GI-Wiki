@@ -6,6 +6,35 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-22] update | Card pass — dedup, 2 re-carded pages, card quality review
+
+**Dedup (`anki-dupes.mjs`):** 0 unjudged candidate pairs — nothing to merge.
+
+**New cards (verified pages, cards stale):**
+
+- [[mesalamine-5-asa]] — 13 → 15 active notes. Back Extra numbers no longer on the page removed from 5a0101, 5a0104, 5a0105, 5a0106, 5a010d; 5a010c Back Extra contradicted the page (claimed no lab monitoring stated) → fixed; 5a0119 gains rectal 5-ASA safety in pregnancy. New: 5a011a AGA 2019 Rec 1 agent choice (standard-dose mesalamine/diazo-bonded; when sulfasalazine is reasonable), 5a011b lab monitoring by agent (AGA 2019 Table 1). Stopping 5-ASA with advanced therapy already owned by ulcerative-colitis [c50017]; cuffitis, diverticulitis, CD and budesonide MMX facts owned elsewhere.
+- [[acute-cholecystitis]] — 16 → 17 active notes. 9c000b blood-culture cloze tested TG18 (non-US) where the page leads with IDSA 2024 → cloze dropped, IDSA rule in Back Extra (IDSA card owned by acute-cholangitis [9d0011]); 9c000e "more comfortable" stent (not on page) → "internal"; 9c0006 TG18 Doppler line misattributed to IDSA → replaced with IDSA pregnancy imaging; 9c0009 community-acquired-only qualifier; 9c0007 anchor → diagnostics. New: 9c0011 when ASGE 2024 prefers percutaneous drainage. Other drainage-route facts owned by eus-guided-gallbladder-drainage.
+
+**Card quality review (`cards_reviewed:` 2026-12-22):**
+
+- mesalamine-5-asa, acute-cholecystitis (RE-CHECK) — correlated in full during re-carding above.
+- antibody-mediated-rejection-liver-transplant — 10 → 9: a3d002 (tests) merged into a3d001 (triad + tests, Rec 47).
+- alpha-gal-syndrome — 9 → 9: e7f008 reintroduction order gains "and gelatin, if tolerated".
+- resmetirom — 9 → 9: no change needed.
+- low-fodmap-diet — 9 → 7: f0d004 cut (phase name gives the answer, rule 6); f0d007 cut (tests a trial result).
+- preprocedure-testing — 9 → 9: 7b5009 gains its Rec 5 grade.
+- peutz-jeghers-syndrome — 8 → 8: cb1002 test wording aligned to the page (platform must detect large deletions).
+- angioectasia — 8 → 8: a90003 second cloze tested an absent cutoff → moved to Back Extra.
+- mast-cell-activation-syndrome, colorectal-polyposis, small-bowel-bleeding — no change needed.
+- endoscopic-band-ligation — 7 → 7: fe9493 lesser-curve line credited to AGA 2021.
+- cholangioscopy — 8 → 7: ca1006 (salvage after failed lithotripsy) orphaned — fact lives on choledocholithiasis → moved there as [c5d017], retired here as `moved to`.
+- tacrolimus — no change needed.
+- gastroenteropancreatic-neuroendocrine-tumors skipped (standing NCCN skip).
+
+**Not carded, noted:** refractory proctitis → tacrolimus/beclomethasone suppository (ACG 2025 UC Rec 7) is uncarded; owner is the ulcerative-colitis card file.
+
+---
+
 ## [2026-12-22] lint | Quality review — acute-cholecystitis ($10 cap)
 
 **Scope:** *Quality review* step only (manual run).
