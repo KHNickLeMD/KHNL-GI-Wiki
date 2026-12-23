@@ -6,6 +6,21 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-23] lint | Quality review — manual release sweep ($10 cap)
+
+**Skipped (NCCN-sourced, EULA bars LLM use — awaiting Nick):** queue rows 1–12 (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, gastric-adenocarcinoma, cholangiocarcinoma, esophageal-cancer, lynch-syndrome, cirrhosis); first non-NCCN row taken.
+
+**Quality review:**
+
+- [[barretts-esophagus]] — all 11 source pages already verified. Sonnet reviewer (~3,700 → ~3,200 words): fixes — AGA 2024 "Rec 5" for T1 EAC is implementation advice, not a recommendation; ASGE 2018 post-CEIM surveillance is a conditional suggestion (was "never stop"); life expectancy <5 y stop rule re-credited AGA 2025 → ACG 2022; resection changes management in 30–40% (was "changes the grade ~30%"); unsupported "PPI BID for acid exposure" removed. Added AGA 2022 CPU positions (WATS-3D, TissueCypher, endomicroscopy), ACG's two sm1 low-risk wordings (text vs Figure 4). Removed EoE / achalasia / inlet patch / Candida differentials (no source names them; grep of all 11 raw texts) and evidence narrative (SURF, screening costs, ESGE/UK notes); CE-D/CE-IM targets left to [[endoscopic-eradication-therapy]] (already there). Older-adults flowchart converted to role classes + caption.
+  - **Gate:** `fidelity-check.py` 0 ABSENT / 0 OTHER; NOMATCH L139 (TissueCypher row) confirmed = AGA 2022 BPA 9.
+  - **Verification** (fresh sonnet checker, ~190 claims, all 3 flowcharts checked box-by-box against rendered ACG 2022 Figs 2/4 and AGA 2026 Fig 1A): 2 findings, both confirmed and fixed — (1) AGA 2016 LGD/BE ratio row said "suggesting LGD undercalling"; source (p.4) says the threshold is undefined and experts believe it should be <0.05 → rewritten; (2) "confirm BE, IND or LGD by repeat EGD within 6 months" widened AGA 2025's BE-*with*-IND/LGD advice to all new BE → scope restored. ACG Key concept 1 (stop when no longer an EET candidate) added from p.14. `quality_reviewed:` + `verified:` set 2026-12-23.
+  - **Copies:** grep of `wiki/` + cards for both errors — none elsewhere. **Card fixed in place** (`page_updated:` unbumped): b3d1b4 (when to stop surveillance) re-sourced `aga-2025-barretts-surveillance` → `acg-2022-barretts` (its three stop rules are ACG text p.14). Card 5c9d18 `{at:pathology-and-ihc}` no longer the best anchor — left for the card review, which this page now requeues.
+
+**Stopped:** remaining budget (~$4) too small for the next non-NCCN row (acute-pancreatitis: 4 unverified source pages + 4,600-word review).
+
+---
+
 ## [2026-12-23] lint | 06:00 lint pass ($10 cap)
 
 **Ingest:** nothing qualified — no untracked `raw/` files, no `raw/` commits since 2026-12-22, no source page carries `ingest: partial`. Remaining unreferenced files are the known set (7 USMSTF twins, NCCN ×3 EULA, IANS 2024 no text layer, gated lectures awaiting Nick's pick by name). Backlog mode stays off.
