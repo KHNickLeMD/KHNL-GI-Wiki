@@ -272,7 +272,7 @@ Much of the evidence base is retrospective cohort data, systematic review, and e
 | 86 | **Use of mesh is recommended for ventral repair** because of the large defect. Avoiding tension is key to successful ventral hernia repair and essential to minimize the risk of recurrence | Strong | 2 |
 | 87 | The **method of surgical repair (open vs. minimally invasive) should be based on the surgeon's expertise**. While open and minimally invasive approaches have equivalent outcomes in terms of recurrence, the latter are associated with shorter recovery times, decreased pain, and less early complications | Strong | 2 |
 
-*Calcineurin inhibitors (CNIs) are not held for or after surgery; high-dose steroids should be reduced if possible; given the long half-life, mTOR inhibitors (everolimus or sirolimus) are typically held ~4–6 weeks before elective surgery to facilitate wound healing. Incisional hernia incidence 5–35% within the first 2 years after LT; "Mercedes" incisions carry higher incidence than inverted L-shaped or vertical midline incisions.*
+*Calcineurin inhibitors (CNIs) are not held for or after surgery; high-dose steroids should be reduced if possible; given the long half-life, consider holding mTOR inhibitors (everolimus or sirolimus) ~4–6 weeks before elective surgery to facilitate wound healing. Incisional hernia incidence 5–35% within the first 2 years after LT; "Mercedes" incisions carry higher incidence than inverted L-shaped or vertical midline incisions.*
 
 ---
 
