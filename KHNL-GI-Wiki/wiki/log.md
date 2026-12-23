@@ -26,7 +26,7 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 **Hygiene:** no unescaped table-alias pipes; no `.DS_Store`.
 
-**Paused / nothing qualified:** stub expansion and slim-long-pages not run (budget); coverage gaps — see below.
+**Not run (budget):** stub expansion, slim-long-pages and coverage-gap fill (queue top: per-oral-cholecystoscopy). About $4.5 was left, too little for a new page plus its independent check.
 
 ---
 
