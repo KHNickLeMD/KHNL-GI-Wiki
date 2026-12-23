@@ -6,6 +6,28 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-23] lint | 06:00 lint pass ($10 cap)
+
+**Ingest:** nothing qualified — no untracked `raw/` files, no `raw/` commits since 2026-12-22, no source page carries `ingest: partial`. Remaining unreferenced files are the known set (7 USMSTF twins, NCCN ×3 EULA, IANS 2024 no text layer, gated lectures awaiting Nick's pick by name). Backlog mode stays off.
+
+**Daily fetch:** nothing downloaded — every `needed-sources.md` download row is 🔒 or 🌐; the rest are figure-capture rows in already-ingested PDFs.
+
+**Quality review:**
+- [[liver-transplantation]] — the rendered-page sign check owed from the previous pass was run: a fresh sonnet checker read all 52 `fidelity-check.py` SIGN lines (plus the L203 NOMATCH) off rendered pages of the six raw PDFs — **0 findings** (Olthoff, CMV viral-load, calcium/vitamin D/FRAX, MELD, BMI, BP/lipid thresholds all correct; L203 "up to 15% DDLT / 40% LDLT" found on G p.10). RAI bands 4–6 / 7–9 confirmed on the Graft Complications TCMR figure. All 8 source pages already verified. `quality_reviewed:` + `verified:` set 2026-12-23; card file now requeues for card review.
+
+**Stalest pages** (GEP-NET, CRC, Lynch, esophageal adenocarcinoma, PPI, GIST, gallbladder cancer skipped — NCCN-sourced; ulcerative-colitis taken by the slim step; antireflux-surgery left for a quality-review run; one sonnet subagent for both):
+- [[acute-mesenteric-ischemia]] — links added at first mention (cirrhosis, portal hypertension, variceal hemorrhage, ascites, hepatic encephalopathy, liver transplant, endoscopic variceal ligation); repeated "multiphasic CTA in suspected IRCI" in the differential → pointer to *Imaging*. **Removed the uncited differential line "acute colonic pseudo-obstruction, colonic volvulus"** — grep of both raw PDFs (ACG 2015 colon ischemia, ACG 2020 hepatic/mesenteric circulation): neither names them; no card carries it; both pages keep other inbound links.
+- [[angioectasia]] — repeat links to Heyde's, anticoagulation and the small-bowel-bleeding schema removed; somatostatin-analog link moved to first mention; duplicated Heyde's pointer and the restated Rec 30 under medical therapy removed (Rec 30 stays in the table); the two Rec 28 surgery bullets merged (wording unchanged).
+- **Gate:** `fidelity-check.py` on both — 0 ABSENT/OTHER/NOMATCH. No claim added or changed (one unsourced line removed) → `verified:` kept.
+
+**Coverage gaps:** nothing qualified — every *Fillable now* item carries a "decide first" flag for Nick.
+
+**Stubs:** none exist.
+
+**Hygiene:** no unescaped table-alias pipes; no `.DS_Store`.
+
+---
+
 ## [2026-12-23] update | Anki card pass ($6 cap)
 
 **Dedup:** `anki-dupes.mjs` → 0 unjudged candidate pairs; nothing to merge.
