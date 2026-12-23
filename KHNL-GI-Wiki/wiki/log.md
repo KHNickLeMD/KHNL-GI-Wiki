@@ -6,6 +6,26 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-23] update | Card pass — dedup, re-card 4 verified pages, card quality review
+
+**Dedup:** 9 candidate pairs, all judged distinct (different disease or different decision); 0 merges. Ledger marked; 0 unjudged remain.
+
+**Pages carded (stale after verification):**
+- `barretts-esophagus` — 26 → 28 notes: Back Extra cut to page content (HR 3.54, Prague 0.22, BOSS, EUS 41%, sponge mechanics, ESGE lines were not on the page); IND "≥2 months" and post-CEIM/LGD anchors fixed; 3a9054 targeted-biopsy cloze dropped (not on page); new b3d1c1 (LA C/D → no biopsies, AGA 2016) and b3d1c2 (neoplasia detection rate ≥4%, AGA 2020 PEEC)
+- `liver-transplantation` — 44 → 45 notes: 1a3002 POPH moved from "absolute" to its own contraindication row; 1a3006 Yerdel IV logic corrected (insufficient collaterals → relative); 1a3035 ACLF "any MELD" → "consider referral"; 1a302e statins-to-avoid bullet removed (not on page); 1a301d vitamin D target scoped to osteoporosis; 1a301e adds graft stable ≥6 months; drug names, Banff/Doppler/sulfonylurea/CKD-risk Back Extra lines not on the page removed; new 1a3039 (elective surgery ≥3 months, consider holding mTOR inhibitor 4–6 weeks)
+- `acute-mesenteric-ischemia` — 2 → 4 notes: a3e005 Back Extra corrected; new a3e007 (multiphasic CTA protocol) and a3e008 (pain out of proportion in MVT)
+- `angioectasia` — every carded fact still on the page; page_updated bumped only
+
+**Card quality review:**
+- GEP-NET (queue row 1) skipped — NCCN-sourced, unverified page
+- `ascites` — 29 → 29: a10124 Back Extra blood-culture line removed (not on page)
+- `jak-inhibitors` — 28 → 27: a20111 merged into a20109 (week-8 extended induction, both agents); a20138 and a20169 Back Extra brought to page wording
+- `wilson-disease` — 26 → 26: every number checked against the page; no change needed
+
+**Build:** clean for every touched file; the 14 remaining problems are all "cards stale" on pages without `verified:` (not eligible).
+
+---
+
 ## [2026-12-23] lint | Quality review — manual release sweep ($10 cap)
 
 **Skipped (NCCN-sourced, EULA bars LLM use — awaiting Nick):** queue rows 1–12 (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, gastric-adenocarcinoma, cholangiocarcinoma, esophageal-cancer, lynch-syndrome, cirrhosis); first non-NCCN row taken.
