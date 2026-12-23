@@ -6,6 +6,23 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-23] update | Anki card pass ($6 cap)
+
+**Dedup:** `anki-dupes.mjs` → 0 unjudged candidate pairs; nothing to merge.
+
+**Re-carded verified pages (stale card files):**
+- [[endoscopy-sedation]] — 36 → 37 notes: new 5ed02b (ASGE 2025 24-h liquid diet on GLP-1 RA); 16 notes corrected to the slimmed page (Back Extra details no longer on the page removed: adenoma detection, propofol cost/injection-pain %, ketamine overdose range, normeperidine myoclonus; Aldrete gate → phase II recovery; ACLS "or equivalent"; GLP-1 symptom note scoped to urgent/time-sensitive).
+- [[crohns-disease]] — 60 → 63 notes: 3 broken `at:mild-ileocecal-cd` → `mild-cd`; NSAID note rewritten (COX-2 "prefer" contradicted page → unstudied in CD); ozanimod removed from preconception note (not on page); 5 notes re-sourced ACG 2018 → ACG 2025 per page; Back Extra numbers absent from page removed (PROFILE 79/15%, SEQUENCE 32/16%); new cd2599/cd259a (AGA 2023 biomarker monitoring, table), cd259b (postop FC <50), cd259c (withdraw immunomodulator not anti-TNF), cd259d (AGA 2026 stent only in non-surgical candidates); retired cd2551 (merged into cd2516), cd2597 (relapse definitions no longer on page).
+- [[hepatocellular-adenoma]] — 17 → 17, 3 wording fixes. [[rotavirus]] — 0 notes, nothing passes the high-yield test (owned by [[acute-diarrhea]]); page_updated bumped.
+
+**Card quality review (`cards_reviewed: 2026-12-23`):**
+- The four files above; [[postural-orthostatic-tachycardia-syndrome]] 4 → 4 no change; [[vonoprazan]] 4 → 4 (triple-pack bar adds penicillin allergy); [[norovirus]] 3 → 3 no change; [[heydes-syndrome]] 3 → 2 (mechanism cloze moved to Back Extra; de0003 LVAD vWF predictor cut, no action follows); [[hypercontractile-esophagus]] 3 → 3; [[brush-cytology]] 3 → 3; [[operational-tolerance]] 3 → 3 (Back Extra no longer calls rejection history a trial exclusion); [[uc-vs-crohns-comparison]] 3 → 3; [[potassium-competitive-acid-blockers]] 2 → 2; [[fish]] 2 → 2; [[brca-pathogenic-variants]] 1 → 1; [[chronic-hepatitis-b]] 29 → 29 no change.
+- Skipped: [[gastroenteropancreatic-neuroendocrine-tumors]] (NCCN-sourced, page unverified). Budget ended before [[ascites]] (next in queue).
+
+**Build:** `build-anki.mjs` clean for every touched file; remaining problems are other pages' cards-stale backlog. `git pull --rebase` needed approval and was not run.
+
+---
+
 ## [2026-12-23] lint | Quality review sweep ($10 cap)
 
 **Quality review:**
