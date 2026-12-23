@@ -6,6 +6,17 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-23] lint | Quality review sweep ($10 cap)
+
+**Quality review:**
+- Queue (`review-queue.py --pages 40`): top 11 rows NCCN-sourced → skipped (EULA bars LLM use); first eligible row [[endoscopy-sedation]].
+- [[aga-acg-asge-aasld-2012-sedation-curriculum]] — source page verified (fresh sonnet checker, all 24 PDF pages read as images; ~150 claims, 7 findings, all confirmed and fixed): consent-withdrawal risk list **morbid obesity → cor pulmonale** (management); CMS "participated" → decided not to participate, AANA "declined" → did not respond; drug table 14 → 13 agents; Joint Commission time-out "is required" → should be performed; alternatives "general anesthesia" → general deep sedation; midazolam peak "no correction" → appendix gives 3–4 min; "no boundary" → without clear boundaries; capnography "should be considered" scope added; unsourced "FDA letter categories no longer exist" claim removed. Copy grep (`wiki/`, cards): no other copy. `verified:` set 2026-12-23.
+- [[endoscopy-sedation]] — reviewed (sonnet subagent) and checked. Body ~4,800 → ~2,900 words (dose, score and criteria tables kept; the remainder over the ceiling is decision-critical). "Graded Recommendations (ASGE 2018)" table removed — Recs 1–8 now carried with force and GRADE quality on the bullet they govern; fasting times → table; remimazolam → one line + link; insulin-reduction and euDKA risk-factor detail deleted here (owned by [[glp-1-receptor-agonists]] / [[sglt2-inhibitors]]). Old-style GLP-1 flowchart **redrawn from ASGE 2025 Figures 1–3** in role-class style with 4-line caption (the old one had a wrong elective branch and stated "full stomach" precautions as fixed). Fidelity fixes: Rec 7 is "recommend… be considered"; ASA IV–V and patient factors split into separate anesthesia triggers; CO₂/water insufflation "may" reduce pain; provider education "may increase patient willingness"; topical anesthesia with propofol = no effect on satisfaction/dose/responsiveness (not "adds nothing"); aspiration = most serious *respiratory* complication, "higher" (not highest) risk conditions; pregnancy test "in the appropriate clinical setting"; two merged ASA-class studies unmerged; AGA 2024 "no data support stopping" (a cited title) → advises individualizing. Decision gap filled from curriculum Table 4: stridor, severe sleep apnea, Mallampati 4, paradoxical reaction/allergy to standard regimens. Abbreviations fixed at first use.
+  - **Gate + check:** `fidelity-check.py` — 0 ABSENT; 1 OTHER + 1 NOMATCH on the multisociety row = false alarms (raw text: "a week prior"). ASGE 2018 SIGN lines read off rendered PDF pp. 4–7 (<3 cm, ≥1 risk factor, <95%, <6 mm, >440/>450 ms, >65 y, <0.2%) — all correct. Fresh sonnet verifier: ~210 claims, 1 minor not_in_source (lab testing "selective, not routine" — no cited source states it) → reduced to a link to [[preprocedure-testing]]. Flowchart matched figure by figure. `quality_reviewed:` + `verified:` set 2026-12-23.
+  - **Cards** (`endoscopy-sedation`, edited in place, `page_updated:` unbumped): 5ed00b `{at:}` graded-recommendations → monitoring; 5ed013 "highest" → higher aspiration risk, Back Extra "most serious respiratory"; 5ed024 Back Extra topical-anesthesia/insufflation wording. `wiki/` copy grep: no other page carries the fixed wordings.
+
+---
+
 ## [2026-12-23] lint | Lint pass ($10 cap)
 
 **Ingest:** nothing qualified.

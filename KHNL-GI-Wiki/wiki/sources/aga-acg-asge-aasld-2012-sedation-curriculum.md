@@ -3,8 +3,9 @@ title: "Multisociety Sedation Curriculum for Gastrointestinal Endoscopy (2012)"
 category: source
 tags: [sedation, anesthesia, propofol, midazolam, fentanyl, asa-classification, mallampati, aldrete, capnography, pregnancy, training, competency, multisociety]
 created: 2026-10-08
-updated: 2026-10-08
+updated: 2026-12-23
 sources: []
+verified: 2026-12-23
 raw: "GI Guidelines/Other/AGA ACG ASGE AASLD 2012 Sedation for Endoscopy.pdf"
 ---
 
@@ -15,7 +16,7 @@ raw: "GI Guidelines/Other/AGA ACG ASGE AASLD 2012 Sedation for Endoscopy.pdf"
 - **Journal/Publisher:** *Gastroenterology* 2012;143(1):e18–e41 — published jointly in *Gastroenterology*, *American Journal of Gastroenterology*, *Gastrointestinal Endoscopy*, *Hepatology*, and on the Society of Gastroenterology Nurses and Associates (SGNA) website
 - **DOI:** [10.1053/j.gastro.2012.05.001](https://doi.org/10.1053/j.gastro.2012.05.001)
 - **Type:** multisociety curriculum / consensus training document
-- **Sponsoring societies:** American Association for the Study of Liver Diseases (AASLD), American College of Gastroenterology (ACG), American Gastroenterological Association (AGA) Institute, American Society for Gastrointestinal Endoscopy (ASGE), with SGNA. The American Society of Anesthesiologists (ASA) appointed a **nonvoting** observer; the Centers for Medicare and Medicaid Services (CMS) participated in development; the American Association of Nurse Anesthetists declined to participate.
+- **Sponsoring societies:** American Association for the Study of Liver Diseases (AASLD), American College of Gastroenterology (ACG), American Gastroenterological Association (AGA) Institute, American Society for Gastrointestinal Endoscopy (ASGE), with SGNA. The American Society of Anesthesiologists (ASA) appointed a **nonvoting** observer; the Centers for Medicare and Medicaid Services (CMS) decided not to participate; the American Association of Nurse Anesthetists did not respond to inquiries.
 
 ## Summary
 
@@ -23,7 +24,7 @@ The Multisociety Sedation Curriculum for Gastrointestinal Endoscopy (MSCGE) is a
 
 Its structure is uniform and is the key to reading it: an overview of training plus **11 sections**, each organized as *Importance* → *Goals of Training* → *Training Process* → *Assessment of Competence*. The 11 sections are sedation pharmacology, informed consent, periprocedure assessment, levels of sedation, training in administration of specific agents for moderate sedation, airway/rescue techniques and management of complications, anesthesiologist assistance, intraprocedure monitoring, postprocedure assessment, endoscopy in pregnant and lactating women, and assessment of competency. An appendix provides a primer in sedation pharmacology.
 
-Because it is a curriculum, its clinical value to this wiki sits almost entirely in its **13 numbered tables and one figure**, which are the operative reference content: the ASA physical status scale, two sedation-depth scales, a drug table with onset/peak/duration/initial dose/antagonist for 14 agents, the indications for anesthesiology assistance, two recovery/discharge scoring systems, the pregnancy and lactation tables, and the modified Mallampati classification.
+Because it is a curriculum, its clinical value to this wiki sits almost entirely in its **13 numbered tables and one figure**, which are the operative reference content: the ASA physical status scale, two sedation-depth scales, a drug table with onset/peak/duration/initial dose/antagonist for 13 agents, the indications for anesthesiology assistance, two recovery/discharge scoring systems, the pregnancy and lactation tables, and the modified Mallampati classification.
 
 The document also records the regulatory framing that was current in 2012 and that still shapes staffing: CMS treats **moderate sedation as outside the scope of anesthesia services**, and therefore exempt from the facility requirements that apply when anesthesia is provided, while **deep sedation is viewed by CMS as a form of anesthesia** (monitored anesthesia care) and is subject to the statutory requirements applying to anesthesia services generally — including administration only by individuals qualified under statute §482.52(a), and documented preanesthesia and postanesthesia evaluations.
 
@@ -105,7 +106,7 @@ This document **issues no numbered recommendations and assigns no evidence grade
 | Flumazenil, mg | 1–2 | 3 | 60 | 0.1–0.3 | — | Agitation, withdrawal symptoms |
 | Ketamine, mg | <1 | 1 | 10–15 | 0.5/kg | None | Emergence reaction, apnea, laryngospasm |
 | Meperidine, mg | 3–6 | 5–7 | 60–180 | 25–50 | Naloxone | Respiratory depression, pruritus, vomiting, interaction with monoamine oxidase inhibitors |
-| Midazolam, mg | 1–2 | 3–3 | 15–80 | 1–2 | Flumazenil | Respiratory depression, disinhibition |
+| Midazolam, mg | 1–2 | 3–3 (appendix: 3–4) | 15–80 | 1–2 | Flumazenil | Respiratory depression, disinhibition |
 | Naloxone, mg | 1–2 | 5 | 30–45 | 0.2–0.4 | — | Narcotic withdrawal |
 | Nitrous oxide | 2–3 | Dose dependent | 15–30 | Titrate to effect | None | Respiratory depression, headache |
 | Promethazine, mg | 2–5 | Unknown | >120 | 12.5–25 | None | Respiratory depression, hypotension, extrapyramidal effects |
@@ -121,7 +122,7 @@ This document **issues no numbered recommendations and assigns no evidence grade
 ### Monitoring
 - Minimal monitoring for moderate sedation and analgesia: **periodic assessment of blood pressure** and **continuous assessment of cardiac rhythm and rate, ventilation, oxygenation, level of consciousness, and pain**.
 - The curriculum quotes the ASA House of Delegates: during moderate or deep sedation the adequacy of ventilation shall be evaluated by continual observation of qualitative clinical signs **and monitoring for the presence of exhaled carbon dioxide** unless precluded or invalidated by the nature of the patient, procedure, or equipment.
-- **Capnography — the document's own scope limit:** the only evidence suggesting benefit is in **adults undergoing prolonged procedures such as endoscopic retrograde cholangiopancreatography (ERCP) and endoscopic ultrasound (EUS)**, and in the **pediatric** population undergoing upper endoscopy and colonoscopy. **There are no data showing a benefit in adults undergoing upper endoscopy or colonoscopy**, and whether it becomes a standard requirement is stated to be undetermined.
+- **Capnography — the document's own scope limit:** the only evidence suggesting benefit is in **adults undergoing prolonged procedures such as endoscopic retrograde cholangiopancreatography (ERCP) and endoscopic ultrasound (EUS)**, and in the **pediatric** population undergoing upper endoscopy and colonoscopy. **There are no data showing a benefit in adults undergoing upper endoscopy or colonoscopy**, and whether it becomes a standard requirement is stated to be undetermined. Training section: capnography **should be considered when deep sedation is targeted or direct observation of respiratory activity cannot be obtained**.
 - Pulse oximetry is a standard of care but **may not adequately reflect hypoventilation, apnea, impending hemodynamic instability, or vasoconstrictive shock** — patients may be well saturated on oxygen while retaining significant carbon dioxide.
 - **Bispectral index (BIS) monitoring: no data support its role** in procedural sedation for GI endoscopy.
 - Monitoring and assessment must be documented at **regular intervals throughout** the procedure, and the sedation scale used must be identified and documented.
@@ -177,12 +178,12 @@ This document **issues no numbered recommendations and assigns no evidence grade
 - Conditions associated with increased aspiration risk, named by the document: **active upper GI hemorrhage, achalasia, bowel obstruction with gastric distention, and delayed gastric emptying**.
 - Trainees are to complete **Advanced Cardiac Life Support (ACLS) certification** (or an equivalent with hands-on airway training) and hold a valid certificate, and to practice head-tilt, chin-lift and jaw-thrust maneuvers, nasopharyngeal and oropharyngeal airway placement, bag-mask ventilation and laryngeal mask airway on models.
 - Pharmacologic agents to be trained in beyond ACLS: naloxone, flumazenil, **atropine or glycopyrrolate or vagolytic agents for bradycardia**, position change and fluid bolus for hypotension, **ephedrine** for severe hypotension, and **β-blockers** for severe hypertension.
-- A **time out per the Joint Commission's Universal Protocol** is required before administration of anesthesia, including at minimum the procedure team's agreement as to patient identity and type of procedure.
+- A **time out per the Joint Commission's Universal Protocol** should be performed before administration of anesthesia, including at minimum the procedure team's agreement as to patient identity and type of procedure.
 
 ### Informed consent
 - Most state laws specify that obtaining informed consent is a **nondelegatable duty** — it must be performed by the physician and cannot be relegated to staff or the endoscopy nurse.
-- Consent explicitly **covers the sedation as well as the procedure**, and the alternatives discussed run from **no sedation to anesthesiologist-provided general anesthesia**.
-- Consent may be **withdrawn**; an ineffectively sedated patient has the right to demand that the procedure stop even though partially sedated. Risk factors for ineffective sedation that may prompt withdrawal are named: chronic narcotic and/or anxiolytic use, and medical conditions that may preclude effective sedation such as chronic obstructive pulmonary disease, morbid obesity, advanced cardiomyopathy, and severe obstructive sleep apnea.
+- Consent explicitly **covers the sedation as well as the procedure**, and the alternatives discussed run from **no sedation to anesthesiologist-provided general deep sedation**.
+- Consent may be **withdrawn**; an ineffectively sedated patient has the right to demand that the procedure stop even though partially sedated. Risk factors for ineffective sedation that may prompt withdrawal are named: chronic narcotic and/or anxiolytic use, and medical conditions that may preclude effective sedation such as chronic obstructive pulmonary disease, cor pulmonale, advanced cardiomyopathy, and severe obstructive sleep apnea.
 - Caution the document attaches: a request to stop must be carefully evaluated (eg, whether the patient is speaking in full coherent sentences or mumbling incomprehensibly), because many such requests are an artifact of sedation causing misperception rather than true withdrawal of consent.
 
 ### Figure 1 and Table 13
@@ -200,9 +201,9 @@ This document **issues no numbered recommendations and assigns no evidence grade
 ## Contradictions / Open Questions
 
 - **Superseded in large part by [[asge-2018-sedation]]** (ASGE, *Anesthesia and Sedation in Endoscopy*), which is the newer tier-1 source and wins on the wiki wherever the two differ. This 2012 document should be read as the multisociety **training** framework and as the home of the scales and tables above, not as current sedation practice.
-- **The FDA pregnancy letter categories in Tables 10 and 11 no longer exist as a labeling system.** The categories are reproduced here because the document prints them; they should not be used as current labeling. Where this wiki needs a current pregnancy position, it comes from [[aga-2024-pregnancy-gi-liver]].
+- **The FDA pregnancy letter categories in Tables 10 and 11 are reproduced as the 2012 document prints them** — a 2012 snapshot, not current labeling. Where this wiki needs a current pregnancy position, it comes from [[aga-2024-pregnancy-gi-liver]].
 - **SEDASYS is described as experimental** and is of historical interest only.
-- **Internal inconsistency in Table 3:** midazolam's peak effect is printed as "3–3" minutes, which is not a range; the document gives no correction.
+- **Internal inconsistency in Table 3:** midazolam's peak effect is printed as "3–3" minutes, which is not a range; the pharmacology appendix gives peak effect **within 3 to 4 minutes**.
 - **No evidence grading anywhere**, so none of this content carries a strength or quality rating, and no claim here can be cited as a graded recommendation. Its clinical statements rest on the sponsoring societies' expert consensus.
-- The document states plainly that the four sedation levels have **no physiologic data to support the definitions** and that there is **no boundary** between them — a limitation it does not resolve.
+- The document states plainly that the four sedation levels have **no physiologic data to support the definitions** and that they lie on a continuum **without clear boundaries** — a limitation it does not resolve.
 - The modified Mallampati classification is a grading made by looking, and the document's four-panel drawing is its only illustration; the class definitions above are the document's own legend text.

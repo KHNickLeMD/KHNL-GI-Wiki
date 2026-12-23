@@ -3,11 +3,17 @@ title: "Sedation and Anesthesia in GI Endoscopy"
 category: concept
 tags: [sedation, anesthesia, propofol, moderate-sedation, deep-sedation, capnography, asa-class, npo, reversal-agents, endoscopy, glp-1]
 created: 2026-06-27
-updated: 2026-11-20
+updated: 2026-12-23
 sources: [multisociety-2024-glp1-perioperative, asge-2025-glp1-sglt2-periendoscopic, asge-acg-2024-common-endoscopy-quality-indicators, asge-2018-sedation, aga-2024-glp1-endoscopy, aga-acg-asge-aasld-2012-sedation-curriculum, usmstf-2025-bowel-prep, asge-2026-remimazolam]
+quality_reviewed: 2026-12-23
+verified: 2026-12-23
 ---
 
-Framework for procedural sedation across the full continuum used in gastrointestinal (GI) endoscopy — from anxiolysis to general anesthesia — including patient selection (American Society of Anesthesiologists [ASA] class), agents, monitoring, nil per os (NPO)/aspiration risk, and reversal. Per [[asge-2018-sedation]].
+Procedural sedation for gastrointestinal (GI) endoscopy: patient selection (American Society of Anesthesiologists [ASA] class), fasting (nil per os [NPO]), agents, monitoring, reversal and discharge.
+
+- Graded items are tagged (Rec n, quality) from the American Society for Gastrointestinal Endoscopy (ASGE) 2018 guideline ([[asge-2018-sedation]]); "recommend" / "suggest" are its own verbs.
+- Grading of Recommendations Assessment, Development and Evaluation (GRADE) quality: ⊕⊕⊕⊕ high · ⊕⊕⊕⊖ moderate · ⊕⊕⊖⊖ low.
+- "Curriculum" = the 2012 multisociety sedation curriculum, ungraded ([[aga-acg-asge-aasld-2012-sedation-curriculum]]).
 
 ## Contents
 - [[#Sedation Continuum]]
@@ -28,146 +34,159 @@ Framework for procedural sedation across the full continuum used in gastrointest
 - [[#Recovery and Discharge Criteria]]
 - [[#Who Needs an Anesthesia Provider]]
 - [[#Unsedated Endoscopy]]
-- [[#Graded Recommendations (ASGE 2018)]]
 - [[#See Also]]
 - [[#Sources]]
 
 ## Sedation Continuum
-Sedation is a drug-induced depression of consciousness on a continuum; patients can drift deeper than intended, so providers must be able to **rescue** from a deeper level than targeted.
+Patients can drift deeper than intended → providers must be able to **rescue** from a deeper level than targeted.
 
-| Level | Responsiveness | Airway | Ventilation | Cardiovascular (CV) |
+| Level | Responsiveness | Airway | Ventilation | Cardiovascular function |
 |---|---|---|---|---|
 | Minimal (anxiolysis) | Normal to verbal | Unaffected | Unaffected | Unaffected |
 | Moderate ("conscious") | Purposeful to verbal/tactile | No intervention | Adequate | Usually maintained |
 | Deep | Purposeful only after repeated/painful stimulus | Intervention may be needed | May be inadequate | Usually maintained |
 | General anesthesia | Unarousable even to pain | Intervention often needed | Frequently inadequate | May be impaired |
 
-- US expectation: at least minimal sedation for [[upper-endoscopy|esophagogastroduodenoscopy (EGD)]] and [[colonoscopy]] (patient wishes/medical condition may favor unsedated).
-- Endoscopist-delivered minimal/moderate sedation appropriate for **ASA I–III**; also for patients with prior successful moderate-sedation procedures, an expectation of moderate sedation, and a procedure expected to be routine/uncomplicated.
+- US expectation: at least minimal sedation (patient wishes and medical conditions considered).
+- Endoscopist-delivered minimal/moderate sedation is safe for **ASA I–III**. Other candidates: prior successful moderate sedation and an expectation of it; procedure expected to be routine/uncomplicated.
+- **Specific provider training**, including rescue from deeper-than-intended sedation: recommended (Rec 4, ⊕⊕⊕⊕).
 
 ### Depth Scales — Scoring the Continuum
-The four-level continuum above describes depth but does not score it. Two interchangeable bedside scales do; the multisociety curriculum names both as acceptable titration tools and **requires that the scale used be identified and documented**, with documentation at regular intervals throughout the procedure. Ungraded expert consensus. [[aga-acg-asge-aasld-2012-sedation-curriculum]]
+Curriculum: identify the scale used, document at regular intervals.
 
-| Score | Ramsay Sedation Scale (response to verbal stimulation) | Modified Observer's Assessment of Alertness/Sedation (MOAA/S) |
+| Score | Ramsay Sedation Scale | Modified Observer's Assessment of Alertness/Sedation (MOAA/S) |
 |---|---|---|
 | **6** | Agitated | — |
-| **5** | Responds readily to name spoken in normal tone | Responds readily to name spoken in normal tone |
-| **4** | Lethargic response to name spoken in normal tone | Lethargic response to name spoken in normal tone |
-| **3** | Responds only after name called loudly and/or repeatedly | Responds only after name called loudly and/or repeatedly |
-| **2** | Responds only after mild prodding or shaking | Responds only after mild prodding or shaking |
-| **1** | Does not respond after mild prodding or shaking | Responds only after painful trapezius squeeze (**purposeful** response, not withdrawal) |
+| **5** | Responds readily to name spoken in normal tone | Same as Ramsay |
+| **4** | Lethargic response to name spoken in normal tone | Same as Ramsay |
+| **3** | Responds only after name called loudly and/or repeatedly | Same as Ramsay |
+| **2** | Responds only after mild prodding or shaking | Same as Ramsay |
+| **1** | Does not respond after mild prodding or shaking | Responds only after painful trapezius squeeze (**purposeful**, not withdrawal) |
 | **0** | Does not respond to test stimulus | No response after painful trapezius squeeze |
 
-- Levels 5–2 are worded identically in both scales; they diverge only at the extremes — Ramsay adds *agitated* (6) at the top, MOAA/S defines its two lowest levels by trapezius squeeze.
-- **Bispectral index (BIS) monitoring has no supporting data** for procedural sedation in GI endoscopy.
+- Bispectral index (BIS) monitoring: **no supporting data** for GI endoscopy sedation.
 
 ## Pre-Procedural Assessment
-- Informed consent (benefits, risks, alternatives); target depth matched to patient expectation and procedure needs.
-- History: snoring/stridor/**obstructive sleep apnea (OSA)**, drug allergies/interactions, prior adverse sedation reaction, time **and contents** of last oral intake, tobacco/alcohol/substance use.
-- Focused exam: vitals, heart/lung auscultation, baseline consciousness, **airway anatomy**; pregnancy test in women of childbearing age (some sedatives teratogenic).
-- Documentation and sedation planning are quality metrics; the Joint Commission mandates a documented pre-procedural assessment + procedural time-out. The time-out verifies patient identity and the planned procedure **including the sedation plan**, before sedation is started.
-- Laboratory work-up before the procedure is **selective, not routine** — see [[preprocedure-testing]].
+- **Evaluate all patients for sedation risk** from pre-existing conditions (Rec 1, ⊕⊕⊕⊕).
+- Consent: benefits, risks, limitations, alternatives; target depth matched to patient expectation and procedure.
+- History: snoring, stridor or **obstructive sleep apnea (OSA)**; drug allergies/interactions; prior adverse sedation reaction; time **and contents** of last oral intake; tobacco, alcohol, substance use.
+- Exam: vital signs, heart/lungs, baseline consciousness, **airway anatomy**.
+- Pregnancy test for women of childbearing age in the appropriate clinical setting.
+- Time-out before sedation starts: patient identity and planned procedure, **including the sedation plan**.
+- Laboratory testing before the procedure: [[preprocedure-testing]].
+- Sedation plan, monitoring and sedation-related interruptions are quality indicators → [[endoscopy-quality-indicators]].
 
 ### ASA Physical-Status Class
 
 | Class | Description |
 |---|---|
-| **I** | Normal, healthy patient |
-| **II** | Mild systemic disease that does **not** limit activities (controlled hypertension [HTN], controlled diabetes mellitus [DM] without systemic sequelae) |
-| **III** | Moderate–severe systemic disease that does **not** limit activities (stable angina, DM with systemic sequelae) |
+| **I** | Normal, healthy |
+| **II** | Mild systemic disease, no activity limitation (controlled hypertension, controlled diabetes mellitus [DM] without systemic sequelae) |
+| **III** | Moderate–severe systemic disease, no activity limitation (stable angina, DM with systemic sequelae) |
 | **IV** | Severe systemic disease that is a **constant threat to life** (severe congestive heart failure [CHF], end-stage renal failure) |
-| **V** | Moribund — substantial risk of death within **24 h**, with or without the procedure |
-| **E** | Emergency suffix appended to the underlying class (I–V) |
+| **V** | Moribund: substantial risk of death within **24 h**, with or without the procedure |
+| **E** | Emergency suffix added to class I–V |
 
-- Higher ASA class → higher risk of unplanned cardiopulmonary events during endoscopy (>1 million-patient retrospective series; CORI database); useful for risk stratification.
+- Higher class → higher risk of unplanned cardiopulmonary events.
 
 ### Airway Assessment
-**Mallampati class** — structures seen with maximal mouth opening and tongue protrusion, sitting. Identifies possible OSA and predicts difficult endotracheal intubation.
+**Mallampati class** (sitting, mouth maximally open, tongue out): identifies possible OSA, predicts difficult intubation.
 
 | Class | Structures visible |
 |---|---|
 | **I** | Soft palate, fauces, uvula, pillars |
 | **II** | Soft palate, fauces, **portion** of uvula |
-| **III** | Soft palate, **base** of uvula only |
+| **III** | Soft palate, **base** of uvula |
 | **IV** | **Hard palate only** |
 
 Airway management may also be difficult with:
-- Previous problems with anesthesia/sedation; history of stridor, snoring, or sleep apnea
+- Previous problems with anesthesia/sedation; stridor, snoring or sleep apnea
 - Dysmorphic facial features (Pierre-Robin, trisomy 21)
-- Oral: mouth opening **<3 cm** in an adult, edentulous, protruding incisors, loose/capped teeth, high arched palate, macroglossia, tonsillar hypertrophy, nonvisible uvula
-- Neck: [[obesity]] involving neck/facial structures, short neck, limited extension, hyoid-mental distance **<3 cm** in an adult, neck mass, cervical spine disease/trauma, tracheal deviation, advanced rheumatoid arthritis
+- Oral: opening **<3 cm** (adult), edentulous, protruding incisors, loose/capped teeth, high arched palate, macroglossia, tonsillar hypertrophy, nonvisible uvula
+- Neck: [[obesity]] of neck/face, short neck, limited extension, hyoid-mental distance **<3 cm** (adult), mass, cervical spine disease/trauma, tracheal deviation, advanced rheumatoid arthritis
 - Jaw: micrognathia, retrognathia, trismus, significant malocclusion
 
-**One or more sedation-related risk factors + potential for deep sedation → higher likelihood of a sedation-related adverse event** (ASA). If the practitioner cannot rescue from general anesthesia in that situation, consult an anesthesia professional.
+**≥1 sedation-related risk factor + potential for deep sedation → more sedation-related adverse events** (ASA). Practitioner not trained to rescue from general anesthesia in that situation → consult anesthesia.
+
+- Mallampati score predicts need for airway manipulation in anesthesia-assisted sedation; no comparable data for moderate sedation (curriculum).
 
 ### NPO / Aspiration Risk
-- Fasting limits aspiration with blunted airway reflexes; no universally accepted standard, no direct fasting-duration ↔ aspiration data.
-- ASA defaults cited by the American Society for Gastrointestinal Endoscopy (ASGE): **≥2 h after clear liquids, ≥6 h after a light meal**.
-- *Note the discrepancy:* [[aga-2024-glp1-endoscopy|American Gastroenterological Association (AGA) 2024]] describes the standard perioperative fast as **8 h solids / 2 h liquids** — solids differ (6 h vs 8 h), clear liquids agree at 2 h.
-- **The full ASA set** ([[asge-acg-2024-common-endoscopy-quality-indicators]]): clear liquids **2 h** · milk **6 h** · light meal **6 h** · **meal with fried or fatty food 8 h** — which reconciles the apparent 6-vs-8-hour conflict above, since the two documents are describing different meals. **[[gastroparesis|Gastroparesis]], [[achalasia|achalasia]] and bowel obstruction may require a longer fast.**
-- **What the 2023 ASA guidance allows in *healthy patients*:** clear liquids — **including up to 400 mL of clear liquids containing simple or complex carbohydrates — up to 2 h before** anesthesia or procedural sedation ([[usmstf-2025-bowel-prep]]).
-- ⚠ **"Healthy patients" is a defined term, and the exclusion list is long.** The ASA definition excludes anyone with a coexisting disease or condition that may raise aspiration risk: significant uncontrolled reflux, [[hiatal-hernia|hiatal hernia]], [[zenkers-diverticulum|Zenker diverticulum]], achalasia, stricture, previous gastric surgery (e.g. gastric bypass), gastroparesis, DM, opioid use, gastrointestinal obstruction or acute intraabdominal processes, pregnancy, obesity, and emergency procedures — **use clinical judgement in anyone meeting any of these criteria** ([[usmstf-2025-bowel-prep]]).
-- **The bowel preparation is not a fasting violation.** Prospective studies found **minimal residual gastric fluid (<25 mL)** before colonoscopy, whether the prep was **split** or taken **entirely the evening before**. Essential medications may likewise be taken, anticoagulation possibly excepted. ([[asge-acg-2024-common-endoscopy-quality-indicators]])
-- Documenting the sedation plan, the monitoring and any sedation-related interruption are each **measured quality indicators** — see [[endoscopy-quality-indicators]].
-- [[gastroparesis|Impaired gastric emptying]] or emergency → weigh aspiration risk when choosing (1) the target depth of sedation, (2) whether to delay the procedure, and (3) whether to protect the airway with endotracheal intubation; use a team approach.
+
+| Last intake | Minimum fast before sedation (ASA) |
+|---|---|
+| Clear liquids | **2 h** |
+| Milk | **6 h** |
+| Light meal | **6 h** |
+| Meal with fried or fatty food | **8 h** |
+
+Source: [[asge-acg-2024-common-endoscopy-quality-indicators]]; [[asge-2018-sedation|ASGE 2018]] gives the same 2 h / 6 h.
+
+- No universal standard; no data directly linking fasting duration to aspiration.
+- [[aga-2024-glp1-endoscopy|American Gastroenterological Association (AGA) 2024]] cites a typical standard of **8 h solids / 2 h liquids**.
+- **[[gastroparesis|Gastroparesis]], [[achalasia]] and bowel obstruction may need a longer fast.**
+- 2023 ASA guidance, **healthy patients**: clear liquids, including up to **400 mL** of carbohydrate-containing clear liquids, up to **2 h** before sedation or anesthesia ([[usmstf-2025-bowel-prep]]).
+  - "Healthy" excludes: significant uncontrolled reflux, [[hiatal-hernia|hiatal hernia]], [[zenkers-diverticulum|Zenker diverticulum]], achalasia, stricture, previous gastric surgery (e.g. gastric bypass), gastroparesis, DM, opioid use, GI obstruction or acute intraabdominal process, pregnancy, obesity, emergency procedure → clinical judgement.
+- **[[bowel-preparation|Bowel preparation]]:** residual gastric fluid is minimal (**<25 mL**) whether split or all taken the evening before. Essential medications may be taken, anticoagulation possibly excepted ([[asge-acg-2024-common-endoscopy-quality-indicators]]).
+- Impaired gastric emptying or emergency → weigh aspiration risk in (1) target depth, (2) delaying the procedure, (3) endotracheal intubation; team approach.
 
 ### GLP-1 Receptor Agonists Before Endoscopy
-[[glp-1-receptor-agonists|glucagon-like peptide-1 receptor agonists (GLP-1 RAs)]] ([[semaglutide]], tirzepatide, liraglutide, dulaglutide, exenatide) slow gastric emptying → concern for **retained gastric contents and aspiration**, especially at [[upper-endoscopy|EGD]]. GLP-1 RAs retain **solids more than liquids** (liquid emptying T½ ≈ 23 min; abnormal solid emptying = >60% retention at 2 h, >10% at 4 h on scintigraphy).
+[[glp-1-receptor-agonists|Glucagon-like peptide-1 receptor agonists (GLP-1 RAs)]] ([[semaglutide]], tirzepatide, liraglutide, dulaglutide, exenatide) slow gastric emptying, mainly of solids → concern for retained contents and aspiration.
 
-| Society | Guidance |
+| Source | Guidance |
 |---|---|
-| **ASGE** ([[asge-2025-glp1-sglt2-periendoscopic\|2025]] position statement, modified Delphi, **no evidence grading**) | **Triage by urgency, not by drug** — see below. Elective: hold **≥24 h** if daily-dosed, **≥7 days** if weekly-dosed. **Liquid diet 24 h before** for *all* patients on a GLP-1 RA. Urgent/emergent and time-sensitive procedures: **do not delay**. |
-| **ASA** (2023 consensus, expert opinion; as quoted by AGA 2024) | **Daily-dosed** → consider holding **day of** procedure. **Weekly-dosed** → consider holding **1 week prior**. Irrespective of indication/dose/procedure. If not held but no GI symptoms → **"full stomach" precautions**. |
-| **AGA** (2024 Rapid Clinical Practice Update [CPU]) | **Individualized approach**, not routine cessation. Standard fast (**8 h solids, 2 h liquids**) **+ no symptoms** (nausea, vomiting, [[dyspepsia]], distention) → **proceed** with upper and/or lower endoscopy. |
-| **Multisociety** ([[multisociety-2024-glp1-perioperative\|AGA, American Society for Metabolic and Bariatric Surgery (ASMBS), Society of American Gastrointestinal and Endoscopic Surgeons (SAGES), International Society of Perioperative Care of Patients with Obesity; ASA affirmed]] — guidance, **no evidence grading**; surgery and endoscopy) | **Shared decision-making**; **may continue** if no elevated risk (Rec 1b). Elevated-risk variables (Rec 1a): **escalation phase · higher dose · weekly dosing · GI symptoms** (nausea, vomiting, abdominal pain, dyspepsia, constipation) · **other conditions delaying emptying** (eg, [[gastroparesis]], Parkinson's disease) — no count or combination defined. If holding: duration **unknown**; suggested **day of** (daily) / **a week prior** (weekly) (Rec 1c). Symptom check for **all** on the day of procedure. **Liquid diet ≥24 h** when symptoms raise concern (Rec 2a). |
+| **ASGE 2025** ([[asge-2025-glp1-sglt2-periendoscopic\|position statement]]; expert consensus, no evidence grading) | **Triage by urgency** (below). Elective: hold **≥24 h** if daily-dosed, **≥7 days** if weekly-dosed. **Liquid diet 24 h before** for all patients on a GLP-1 RA. Urgent, emergent, time-sensitive: **do not delay**. |
+| **ASA 2023** (expert opinion, as quoted by AGA 2024) | Consider holding **day of** procedure (daily) or **1 week** prior (weekly), whatever the indication, dose or procedure. Not held but no GI symptoms → **"full stomach" precautions**. |
+| **AGA 2024** ([[aga-2024-glp1-endoscopy\|Clinical Practice Update]]) | **Individualize**. Standard fast (typically 8 h solids, 2 h liquids) **and** no nausea, vomiting, [[dyspepsia]] or distention → **proceed** with upper and/or lower endoscopy. |
+| **Multisociety 2024** ([[multisociety-2024-glp1-perioperative\|AGA, American Society for Metabolic and Bariatric Surgery, Society of American Gastrointestinal and Endoscopic Surgeons, International Society of Perioperative Care of Patients with Obesity; ASA affirmed]]; no evidence grading) | **Shared decision-making**; **may continue** if no elevated risk (Rec 1b). Risk raisers (Rec 1a): **escalation phase, higher dose, weekly dosing, GI symptoms** (nausea, vomiting, abdominal pain, dyspepsia, constipation), **other conditions delaying emptying** (e.g. gastroparesis, Parkinson disease); no count defined. If holding: duration unknown; suggested **day of** (daily) / **1 week** prior (weekly) (Rec 1c). |
 
-> **Which governs.** [[aga-2024-glp1-endoscopy|AGA 2024]] holds that **no data support routinely stopping** GLP-1 RAs before elective endoscopy; [[asge-2025-glp1-sglt2-periendoscopic|ASGE 2025]] does specify routine elective hold intervals. Both are tier-1 and **ASGE 2025 is newer**, so its intervals govern the elective question here. Both make symptom assessment drive sedation strategy; ASGE adds that **urgent or time-sensitive procedures are not delayed** for either drug.
-
-**ASGE 2025 — the urgency triage** ([[asge-2025-glp1-sglt2-periendoscopic]]):
+> **Which governs:** for elective hold intervals, ASGE 2025 (newer) over AGA 2024, which advises against routine cessation in favor of individualizing.
 
 ```mermaid
 flowchart TD
-    A["Patient on a GLP-1 RA<br/>Ask about symptoms of delayed gastric emptying<br/>Discuss aspiration risk · liquid diet 24 h before"] --> B{"How urgent?"}
-    B -->|"Urgent / emergent<br/>(hospitalized)"| C["Do NOT delay<br/>Anesthesia consult"]
-    B -->|"Time-sensitive<br/>(within 1 week)"| D["Do NOT delay<br/>Anesthesia consult<br/>Hold 24 h if daily-dosed"]
-    B -->|"Elective<br/>(deferrable weeks)"| E["Hold: daily ≥24 h · weekly ≥7 days<br/>Bridge antidiabetic therapy if stopping 1 wk"]
-    C --> F{"Symptoms of delayed<br/>gastric emptying?"}
-    D --> F
-    E --> G{"Held correctly AND<br/>no symptoms?"}
-    F -->|"Yes"| H["'Full stomach' precautions:<br/>general anesthesia, rapid sequence induction,<br/>cuffed endotracheal tube — or avoid deep sedation"]
-    F -->|"No"| I["Point-of-care gastric ultrasound<br/>if available; else shared decision making"]
-    G -->|"Yes"| J["Moderate or anesthesia-directed sedation"]
-    G -->|"No"| K["Anesthesia consult +<br/>multidisciplinary discussion"]
+    A(["Patient on a GLP-1 RA"]) --> B["How urgent is the endoscopy?"]
+    B -- "Urgent or emergent<br/>(hospitalized)" --> U(["Do not delay<br/>Anesthesia consultation<br/>Inform of aspiration risk"])
+    B -- "Time-sensitive outpatient<br/>(within 1 week)" --> T(["Do not delay · anesthesia consultation<br/>Inform of aspiration risk · 24 h liquid diet<br/>If daily-dosed: hold the day prior"])
+    B -- "Elective" --> E(["Inform of aspiration risk · 24 h liquid diet<br/>Hold: daily-dosed, day prior<br/>weekly-dosed, at least 1 week prior"])
+    U --> S["Symptoms of delayed<br/>gastric emptying?"]
+    T --> S
+    S -- "Yes" --> F(["Consider 'full stomach' precautions"])
+    S -- "No" --> P(["Point-of-care gastric ultrasound if available<br/>Otherwise shared decision-making"])
+    E -- "Held as advised" --> S2["Symptoms of delayed<br/>gastric emptying?"]
+    E -- "Not held at the<br/>recommended interval" --> X(["Consider anesthesia consultation<br/>Proceed or reschedule by<br/>shared decision-making"])
+    S2 -- "Yes" --> X
+    S2 -- "No" --> Y(["Moderate or anesthesia-directed<br/>sedation per unit protocol"])
+    class A start
+    class B,S,S2 test
+    class U,T,E,F,P,X,Y act
 ```
+*GLP-1 RA management by procedure urgency*
+*Source: redrawn from ASGE 2025 Figures 1–3*
+*[[asge-2025-glp1-sglt2-periendoscopic|ASGE 2025 GLP-1 RA and SGLT-2i Position Statement]]*
+*GLP-1 RA = glucagon-like peptide-1 receptor agonist*
 
-*Figure — ASGE 2025 periendoscopic pathway for GLP-1 RAs, consolidating the source's Figures 1–3 (urgent/emergent, time-sensitive outpatient, elective). ([[asge-2025-glp1-sglt2-periendoscopic]])*
-
-- **Symptoms to ask about explicitly** (ASGE Statement 1): severe nausea, vomiting, **regurgitation when lying supine**, abdominal bloating, distention, abdominal pain. Their presence or absence is what selects the sedation strategy — ask the patient directly, as nursing, endoscopy and anesthesia staff all rely on it.
-- **Agent-level hold durations and half-lives:** table on [[glp-1-receptor-agonists]].
-- **Bridging:** when a GLP-1 RA is stopped **1 week** before an elective procedure, consider **bridging the antidiabetic therapy** (ASGE Statement 10, the panel's only unanimous vote) — these drugs allow basal insulin reductions of up to 10%–20% and prandial reductions of 10%–40%, so a week off can unmask marked hyperglycemia.
-- Weigh the **indication** — stopping in a patient relying on a GLP-1 RA for **diabetes** may pose more risk than benefit; withholding one dose is reasonable for **weight-loss-only** use but is not mandatory/evidence-based, and may not reliably restore motility.
-- **Symptoms** suggesting retained contents → transabdominal gastric ultrasound if expertise/equipment available (**ASGE agrees the evidence for routine use remains limited**); if delay is harmful → consider rapid-sequence intubation (often infeasible in ambulatory settings, which may mean moving the case to a hospital-based setting).
-- **Day-of-procedure concern (multisociety, Recs 2b–2c):** point-of-care gastric ultrasound **could be used**; with suspected or confirmed retained contents, weigh **rapid sequence induction versus cancellation** with the patient. Withholding the drug **only** for overweight/obesity, without a Rec 1a risk variable, = obesity bias to avoid (Rec 1b) ([[multisociety-2024-glp1-perioperative]]).
-- AGA 2024: a **liquid diet the day before** sedated procedures "may be a more acceptable strategy" in lieu of stopping the drug.
-
-> [!pitfall] A larger aspiration risk has not actually been demonstrated
-> Cohort studies have **not** shown increased pulmonary aspiration in the periendoscopic period; two large claims studies conflict, and gastric-emptying scintigraphy correlates poorly with symptoms and is non-reproducible in up to 30% of patients with gastroparesis symptoms. The pooled delay in gastric emptying half-time across randomized trials was **36 minutes**. Treat the hold rules as prudent consensus, not established risk reduction ([[asge-2025-glp1-sglt2-periendoscopic]]).
+- **Ask every patient** (Statement 1): severe nausea, vomiting, **regurgitation when supine**, abdominal bloating, distention, pain.
+- **"Full stomach" precautions:** general anesthesia, rapid-sequence induction, cuffed endotracheal tube; or avoid deep sedation (Statement 5). May not be feasible in ambulatory settings → hospital-based endoscopy.
+- Elective, not held or symptomatic despite holding: Statement 9D suggests anesthesia consultation **and multidisciplinary discussion**.
+- Gastric ultrasound: evidence for routine use remains limited.
+- Stopping 1 week before elective endoscopy → consider **bridging antidiabetic therapy** (Statement 10).
+- Indication matters (AGA 2024): stopping in **diabetes** may risk more than it helps; holding one dose for **weight-loss-only** use is likely of little harm but not mandatory or evidence-based, and may not restore motility.
+- AGA 2024: a **liquid diet the day before** may be a more acceptable strategy than stopping.
+- Multisociety: **liquid diet ≥24 h** when symptoms raise concern (Rec 2a); retained contents suspected/confirmed → weigh **rapid-sequence induction vs cancellation** together (Rec 2c). Holding only for overweight/obesity without a Rec 1a risk could constitute obesity bias (Rec 1b).
+- Increased periendoscopic aspiration **not shown in larger cohort studies**; claims data conflict ([[asge-2025-glp1-sglt2-periendoscopic]]).
+- Agent-level hold times: [[glp-1-receptor-agonists]].
 
 ### SGLT-2 Inhibitors Before Endoscopy
-
-*Drug-class detail: [[sglt2-inhibitors]].*
-
-- **Hold [[sglt2-inhibitors|sodium-glucose cotransporter-2 (SGLT-2) inhibitors]] 3–4 days before elective endoscopy** ([[asge-2025-glp1-sglt2-periendoscopic]], Statement 11 — unanimous).
-- **The concern is euglycemic diabetic ketoacidosis (euDKA), not aspiration.** It is precipitated by fasting, low-carbohydrate intake, dehydration and fluid shifts — so **[[colonoscopy]] carries the particular risk** because of the long relative fast of [[bowel-preparation|bowel preparation]]. [[upper-endoscopy|Upper endoscopy]], with its short fast, has not been reported to increase euDKA risk except rarely in emergent cases.
-- **If the patient did not hold the drug:** either **reschedule**, or **obtain a basic metabolic panel before the procedure to look for an anion-gap acidosis**.
+- **Hold [[sglt2-inhibitors|sodium-glucose cotransporter-2 (SGLT-2) inhibitors]] 3–4 days before elective endoscopy** (Statement 11, [[asge-2025-glp1-sglt2-periendoscopic]]).
+- Concern is **euglycemic diabetic ketoacidosis (euDKA)**; risk is particular with [[colonoscopy]] because of bowel preparation fasting.
+- **Not held:** reschedule, or check a basic metabolic panel before the procedure for anion-gap acidosis.
 
 > [!pitfall] The glucose can be normal
-> euDKA presents with **elevated *or near-normal* blood glucose** — a normal fingerstick does not exclude it. Other risk factors are intercurrent illness, relative insulin deficiency and surgical stress; **lower body mass index** may raise risk ([[asge-2025-glp1-sglt2-periendoscopic]]).
+> Ketoacidosis may present with **near-normal** blood glucose; a normal fingerstick does not exclude it ([[asge-2025-glp1-sglt2-periendoscopic]]).
 
 ## Agents
 
 ### Agent Profiles and Initial Doses
-**Doses below are for a healthy individual <60 years of age** — that is the table's own stated qualifier, and it is the qualifier that makes the numbers usable. Titrate; propofol depth is individualized with no fixed schedule. Ungraded expert consensus. [[aga-acg-asge-aasld-2012-sedation-curriculum]]
+Doses are for a **healthy individual <60 years** (curriculum). Titrate to effect.
 
 | Drug | Onset (min) | Peak (min) | Duration (min) | Initial dose | Antagonist | Side effects |
 |---|---|---|---|---|---|---|
@@ -176,165 +195,154 @@ flowchart TD
 | Diphenhydramine | 2–3 | 60–90 | >240 | 25–50 mg | None | Dizziness, prolonged sedation |
 | Droperidol | 3–10 | 30 | 120–240 | 1.25–2.5 mg | None | QT prolongation, ventricular arrhythmia, extrapyramidal effects |
 | Fentanyl | 1–2 | 3–5 | 30–60 | 50–100 µg | Naloxone | Respiratory depression, vomiting |
-| Flumazenil | 1–2 | 3 | 60 | 0.1–0.3 mg | *(is the antagonist)* | Agitation, withdrawal symptoms |
+| Flumazenil | 1–2 | 3 | 60 | 0.1–0.3 mg | (antagonist) | Agitation, withdrawal |
 | Ketamine | <1 | 1 | 10–15 | 0.5 mg/kg | None | Emergence reaction, apnea, laryngospasm |
-| Meperidine | 3–6 | 5–7 | 60–180 | 25–50 mg | Naloxone | Respiratory depression, pruritus, vomiting, monoamine oxidase inhibitor (MAOI) interaction |
+| Meperidine | 3–6 | 5–7 | 60–180 | 25–50 mg | Naloxone | Respiratory depression, pruritus, vomiting, monoamine oxidase inhibitor interaction |
 | Midazolam | 1–2 | 3–4 | 15–80 | 1–2 mg | Flumazenil | Respiratory depression, disinhibition |
-| Naloxone | 1–2 | 5 | 30–45 | 0.2–0.4 mg | *(is the antagonist)* | Narcotic withdrawal |
+| Naloxone | 1–2 | 5 | 30–45 | 0.2–0.4 mg | (antagonist) | Narcotic withdrawal |
 | Nitrous oxide | 2–3 | Dose dependent | 15–30 | Titrate to effect | None | Respiratory depression, headache |
 | Promethazine | 2–5 | Unknown | >120 | 12.5–25 mg | None | Respiratory depression, hypotension, extrapyramidal effects |
 | Propofol | <1 | 1–2 | 4–8 | 10–40 mg | None | Respiratory depression, cardiovascular instability |
 
-*The table prints midazolam's peak as "3–3"; the document's pharmacology appendix gives **within 3–4 min**, used here. **Fospropofol** is an agent trainees must know but has no row in the table — a water-soluble propofol prodrug, moderate sedation in 84.6% at **6.5 mg/kg** in phase II dose-ranging, with no trial comparing it with propofol for endoscopic sedation.*
+Midazolam peak is from the curriculum's appendix (its table prints 3–3).
 
-- **[[remimazolam|Remimazolam]] is not in the table above and belongs in this list** — an ultra–short-acting benzodiazepine FDA-approved in **July 2020** for procedures **≤30 minutes**, metabolized by tissue esterases (largely extrahepatic). With an opioid it is suggested for **minimal to moderate sedation**: **5 mg induction then 2.5 mg every 2 min** (ASA I–II), lower doses (**2.5–3 mg**, then reduced supplements e.g. **1–2 mg** at ≥2–3 min) **might be considered** in ASA III–IV, the elderly, the frail and end-stage liver disease; most procedures need **10–15 mg total**. Reversed by **flumazenil 0.2 mg IV, repeatable**. Versus propofol it trades about **1% of sedation success** for less **respiratory depression (RR 0.41), hypotension (RR 0.43) and bradycardia (RR 0.42)** — the reason to reach for it in ASA III–IV, age ≥65, and cardiovascular, renal or mild-to-moderate hepatic impairment, against a substantially higher drug cost. ⚠ Contraindicated with hypersensitivity to **benzodiazepines or dextran 40**, and avoided in pregnancy and lactation. **Full dosing, hepatic/renal adjustment, the head-to-head data and the evidence gaps live on [[remimazolam]]** ([[asge-2026-remimazolam|ASGE 2026]], ungraded; it post-dates [[asge-2018-sedation|ASGE 2018]], which does not mention the drug).
-
-**Titration and dose-reduction rules** (same source):
-
-| Agent | Titration / dose reduction |
+| Agent | Titration / dose adjustment (curriculum) |
 |---|---|
-| Midazolam | Healthy adult <60 y: **1–2 mg (no more than 0.03 mg/kg) intravenously (IV) over 1–2 min**, then **1 mg** at 2-min intervals. **Age >60 y or ASA III+ → reduce by ≥20%.** **Total >6 mg usually not required** for routine endoscopy. Clearance reduced in elderly, obese, hepatic or renal impairment |
-| Diazepam | 5–10 mg over 1 min, further doses at 5-min intervals; reduce in debilitated/elderly. 10 mg suffices for most procedures; up to 20 mg if no opioid coadministered |
-| Fentanyl | 50–100 µg, then **25 µg q2–5 min**. **Reduce by ≥50% in the elderly.** Accumulates in skeletal muscle and fat with repeated dosing |
-| Meperidine | 25–50 mg slowly over 1–2 min, then **25 mg q2–5 min**. **Avoid in significant renal insufficiency** — normeporidine accumulates (myoclonus, convulsions); use fentanyl instead |
-| Propofol | Onset 30–45 s. Cirrhosis and renal failure do **not** significantly alter its pharmacokinetics. Formulated with soybean oil and purified egg phosphatide → **avoid with egg, soy or sulfite allergy**. Injection pain in up to 30% (small veins); lidocaine minimizes it |
-| Ketamine | Emergence reaction in 10–30% of adults (midazolam reported to minimize). Does not depress airway or cardiovascular reflexes even at 5–100× the intended dose |
-| Dexmedetomidine | **1 µg/kg, then infusion 0.2 µg/kg/h**. Reversed by the α₂ antagonist atipamezole |
-| Promethazine | **12.5–25 mg IV infused slowly (≤25 mg/min)** to limit hypotension; total 25–50 mg as adjuvant |
+| Midazolam | Healthy adult <60 y: **1–2 mg (≤0.03 mg/kg) intravenously (IV) over 1–2 min**, then 1 mg (or 0.2–0.3 mg) every 2 min. **Age >60 y or ASA ≥III → reduce ≥20%.** >6 mg total usually not required. Clearance reduced in elderly, obese, hepatic or renal impairment |
+| Diazepam | 5–10 mg over 1 min, repeat at 5-min intervals; reduce if elderly/debilitated. 10 mg usually enough; up to 20 mg if no opioid |
+| Fentanyl | 50–100 µg, then **25 µg every 2–5 min**. **Reduce ≥50% in elderly.** Accumulates with repeat dosing |
+| Meperidine | 25–50 mg over 1–2 min, then 25 mg every 2–5 min. **Significant renal insufficiency → use fentanyl** (normeperidine neurotoxicity) |
+| Propofol | [[cirrhosis\|Cirrhosis]] and renal failure do not significantly alter pharmacokinetics. Contains soybean oil and egg phosphatide → **avoid with egg, soy or sulfite allergy**. Lidocaine reduces injection pain |
+| Ketamine | Emergence reaction in 10–30% of adults (midazolam may minimize). Does not depress airway or cardiovascular reflexes |
+| Dexmedetomidine | 1 µg/kg, then **0.2 µg/kg/h**. Antagonist: atipamezole |
+| Promethazine | 12.5–25 mg IV slowly (**≤25 mg/min**, hypotension); total 25–50 mg as adjuvant |
 
-- **Topical pharyngeal anesthesia** (benzocaine, lidocaine, tetracaine) → more patients rate discomfort none/minimal (odds ratio [OR] 1.88; 95% confidence interval [CI] 1.13–3.12) and more endoscopists rate the procedure not difficult (OR 2.60; 95% CI 1.63–4.17), in a meta-analysis of 5 RCTs.
-- **Methemoglobinemia** from topical anesthetics: **not detectable by standard pulse oximetry or blood gases** (needs multiple-wavelength co-oximetry) — suspect it with cyanosis despite adequate supplemental O₂. Treat with **methylene blue 1–2 mg/kg IV over 3–5 min followed by a 15–30 mL fluid flush**, repeating **1 mg/kg at 30–60 min** if there is no improvement. Failure to improve suggests coexistent glucose-6-phosphate dehydrogenase (G6PD) or nicotinamide adenine dinucleotide phosphate (NADPH) methemoglobin reductase deficiency.
+- **[[remimazolam|Remimazolam]]** (not in the tables): ultra–short-acting benzodiazepine for procedures ≤30 min; with an opioid, suggested for **minimal to moderate** sedation, reversible with flumazenil. Dosing, ASA III–IV adjustment and contraindications on its page ([[asge-2026-remimazolam|ASGE 2026]], ungraded).
+- **Topical pharyngeal anesthesia** (benzocaine, lidocaine, tetracaine): may reduce discomfort in unsedated or non-propofol [[upper-endoscopy|esophagogastroduodenoscopy (EGD)]].
+  - With propofol: no effect on endoscopist satisfaction, propofol dose or responsiveness.
+- **Methemoglobinemia** (topical anesthetics): cyanosis despite adequate O₂; **pulse oximetry and blood gases miss it** → multiple-wavelength co-oximetry.
+  - **Methylene blue 1–2 mg/kg IV over 3–5 min**, then 15–30 mL flush; no improvement → **1 mg/kg at 30–60 min**.
+  - Still no response → consider glucose-6-phosphate dehydrogenase or NADPH (nicotinamide adenine dinucleotide phosphate) methemoglobin reductase deficiency (curriculum).
 
 ### Benzodiazepine + Opioid (Moderate Sedation)
-- Standard regimen: **benzodiazepine (anxiolysis/amnesia) + opioid (analgesia)** — safe and effective for EGD/colonoscopy in patients without sedation-risk factors.
-- Benzodiazepines: midazolam (favored — fast onset, short duration, less thrombophlebitis, amnestic) or diazepam (comparable efficacy).
-- Opioids: fentanyl (faster onset/clearance, less nausea) or meperidine.
-- Adjuncts in select cases (they deepen sedation and may prolong recovery): **diphenhydramine** (improves sedation and decreases pain at colonoscopy with an opioid + benzodiazepine), **promethazine**, **droperidol** (efficacy shown in therapeutic endoscopy and difficult-to-sedate patients).
-- **Droperidol — the QT numbers that decide use:**
-  - US Food and Drug Administration (FDA) **black-box warning**: use only when first-line agents have not given adequate sedation.
-  - **Contraindicated** with prolonged corrected QT interval (QTc) — **>440 ms in men, >450 ms in women**.
-  - **Extreme caution** (risk of ventricular tachyarrhythmia): other QT-prolonging drugs, CHF, bradycardia, diuretic use, cardiac hypertrophy, alcohol abuse, hypokalemia, hypomagnesemia, **age >65 y**.
-- Reversal agents may wear off **before** the benzodiazepine/opioid does → extended recovery-room monitoring may be needed to avoid post-discharge re-sedation.
+- **Recommended** as safe and effective for minimal–moderate sedation for EGD and colonoscopy without risk factors for sedation-related adverse events (Rec 2, ⊕⊕⊕⊕).
+- Midazolam usually favored over diazepam (comparable efficacy): faster onset, shorter action, less thrombophlebitis, amnestic.
+- Fentanyl vs meperidine: faster onset and clearance, less nausea.
+- **Adjunct** (diphenhydramine, promethazine, droperidol) in select circumstances: suggested (Rec 3, ⊕⊕⊖⊖). Deepens sedation, may prolong recovery.
+  - Diphenhydramine: better sedation, less pain at colonoscopy.
+  - Droperidol: efficacy in therapeutic endoscopy, especially difficult-to-sedate patients.
+- **Droperidol safety:**
+  - US Food and Drug Administration (FDA) **boxed warning**: only when first-line agents are inadequate.
+  - **Contraindicated** if corrected QT interval (QTc) **>440 ms (men), >450 ms (women)**.
+  - **Extreme caution:** QT-prolonging drugs, CHF, bradycardia, diuretics, cardiac hypertrophy, alcohol abuse, hypokalemia, hypomagnesemia, **age >65 y**.
 
 ### Propofol-Based Sedation
-- Forms: non-anesthesiologist–administered propofol (NAAP), of which **nurse-administered propofol sedation (NAPS)** = propofol as a single agent to *deep* sedation under endoscopist direction, and **balanced propofol sedation (BPS)** = single loading dose of opioid + benzodiazepine then intermittent propofol boluses (**5–15 mg**) to *moderate* sedation; or anesthesia-provider/**monitored anesthesia care (MAC)**.
-- Shorter sedation and recovery times than opioid + benzodiazepine; propofol has **no specific reversal agent** → deep-sedation rescue skills and personnel required. BPS mitigates this: analgesia/amnesia at sub-hypnotic doses, finer titration, and partial reversibility retained via naloxone/flumazenil.
-- Propofol dosing and depth are **individualized** — no fixed schedule.
-- Safety in trained hands: clinically important events (apnea/airway compromise needing assisted ventilation) **<0.2%** in >36,000 NAPS cases; major adverse events **0.016%** and minor **0.46%** in >24,000 patients.
-- Use when it improves safety, comfort, efficiency, or procedure completion.
-- Routine anesthesia-administered propofol for low-risk EGD/colonoscopy shows no safety benefit (higher aspiration/cardiopulmonary events and perforation rates in population studies of ASA I–III patients), raises cost (**$150–$1500 per case**, billed separately), and does not change adenoma detection rate.
+- **Suggested** (endoscopist-directed or anesthesia-provider) when expected to improve safety, comfort, efficiency and/or successful completion (Rec 8, ⊕⊕⊖⊖).
+- Non-anesthesiologist–administered propofol:
+  - **Nurse-administered propofol sedation (NAPS):** propofol alone to **deep** sedation under endoscopist direction.
+  - **Balanced propofol sedation (BPS):** single dose of opioid + benzodiazepine, then propofol boluses (**5–15 mg**) to **moderate** sedation; partly reversible (naloxone/flumazenil).
+- Alternative: anesthesia provider/monitored anesthesia care (MAC).
+- Shorter sedation and recovery than opioid + benzodiazepine. **No reversal agent**. Individualize dose and depth.
+- NAPS safety: apnea/airway compromise needing assisted ventilation **<0.2%**.
+- Routine anesthesia-provider propofol for EGD/colonoscopy in ASA I–III: **no demonstrated safety benefit**; more aspiration and cardiopulmonary events in population studies.
 
-**Requirements whenever propofol is used** (ASGE Table 5) — all of the following:
-- A sedation team with appropriate education and training; **a physician present throughout** and immediately available until discharge criteria are met.
-- ≥1 person qualified in **advanced life support** (airway management, defibrillation, resuscitative medications).
-- Trained personnel dedicated to **uninterrupted** monitoring of clinical and physiologic parameters.
-- Physiologic monitoring must include **pulse oximetry, electrocardiogram (ECG), and intermittent blood pressure (BP)**; oximetry is **not** a substitute for monitoring ventilation. Capnography should be considered.
-- Ability to **rescue** a patient who becomes unresponsive, cannot protect the airway, or loses spontaneous respiration/circulation; age-appropriate airway and resuscitation equipment immediately available.
+**Requirements when propofol is used** (ASGE Table 5):
+- Trained sedation team; **physician present throughout** and immediately available until discharge criteria met.
+- ≥1 person qualified in **advanced life support** (airway, defibrillation, resuscitative drugs).
+- Trained personnel dedicated to **uninterrupted** patient monitoring.
+- **Pulse oximetry, electrocardiogram (ECG), intermittent blood pressure (BP)**; oximetry does not monitor ventilation; consider capnography.
+- Able to **rescue** an unresponsive patient, lost airway protection, or lost respiratory/cardiovascular function; age-appropriate equipment immediately available.
 
 ### Reversal Agents
-- **Naloxone** — reverses opioids. **Flumazenil** — reverses benzodiazepines. Both must be immediately available in every endoscopy unit.
-- **Propofol has no reversal agent.**
+Naloxone (opioids) and flumazenil (benzodiazepines) must be readily available in every unit.
 
-**Naloxone — the rescue protocol** ([[aga-acg-asge-aasld-2012-sedation-curriculum]], ungraded):
-- Supplied at **0.2, 0.4 and 1 mg/mL**. Give **0.2–0.4 mg (0.5–1.0 µg/kg) IV every 2–3 min until the desired response**.
-- Onset 1–2 min, half-life 30–45 min → **supplemental doses may be needed after 20–30 min**, and more again with longer-half-life opioids.
-- **Observe for a minimum of 2 hours after naloxone to ensure resedation does not occur.**
-- **Ineffective against non-opioids** — benzodiazepines, barbiturates. Adverse effects: nausea, vomiting, sweating, restlessness, seizures.
-- Evidence base stated plainly: naloxone rescue in endoscopy is extrapolated from opiate-overdose experience; **no large prospective trial has evaluated it in the endoscopy suite**.
+**Naloxone** (curriculum):
+- **0.2–0.4 mg (0.5–1.0 µg/kg) IV every 2–3 min** to response; supplied as 0.2, 0.4, 1 mg/mL.
+- Onset 1–2 min, half-life 30–45 min → may need more after **20–30 min**, and with long-acting opioids.
+- **Observe ≥2 h** after naloxone for resedation.
+- No effect on benzodiazepines or barbiturates. Nausea, vomiting, sweating, restlessness, seizures.
 
-**Flumazenil:**
-- Half-life 0.7–1.3 h and **average duration of antagonism only 1 hour**, while midazolam's effect may persist **80 min or longer** → **sedation may recur**.
-- Reverses benzodiazepine sedation and amnesia **more effectively than respiratory depression**.
-- **May induce seizures or withdrawal** in patients on chloral hydrate, carbamazepine, high-dose tricyclic antidepressants, or chronic benzodiazepines.
-- Elective use after endoscopy shortens recovery time, but the practical benefit to patient or unit is unproven.
-- The multisociety document gives **no titration regimen** — only the 0.1–0.3 mg initial dose in the agent table above.
+**Flumazenil** (curriculum):
+- Antagonism lasts about **1 h**; midazolam effect may last ≥80 min → **resedation**.
+- Reverses sedation and amnesia better than respiratory depression.
+- **Seizures or withdrawal** possible with chloral hydrate, carbamazepine, high-dose tricyclics, chronic benzodiazepines.
+- Initial dose 0.1–0.3 mg; the curriculum gives no titration regimen.
 
 ### Airway Management and Rescue
-Providers must be able to rescue from one level deeper than targeted, so these are competencies rather than optional skills. **Advanced cardiovascular life support (ACLS) certification with hands-on airway training is required**, and all airway maneuvers are practiced first on models. Ungraded expert consensus. [[aga-acg-asge-aasld-2012-sedation-curriculum]]
+Curriculum: trainees hold advanced cardiovascular life support certification (or equivalent with hands-on airway training).
 
 | Problem | Response |
 |---|---|
-| Airway obstruction | **Head-tilt/chin-lift or jaw-thrust**; nasopharyngeal or oropharyngeal airway |
-| Inadequate ventilation | **Bag-mask ventilation**; laryngeal mask airway |
-| Hypoxemia | Supplemental oxygen, to treat and to prevent |
-| Opioid or benzodiazepine excess | **Naloxone / flumazenil** as above |
-| Bradycardia | **Atropine, glycopyrrolate** or another vagolytic |
-| Hypotension | **Position change + fluid bolus**; if severe, IV agents **including ephedrine** |
-| Severe hypertension | IV agents **including β-blockers** |
-| Arrhythmia / arrest | Recognize common atrial and ventricular arrhythmias, interpret significance, manage, perform cardiopulmonary resuscitation |
+| Airway obstruction | Head-tilt/chin-lift or jaw-thrust; nasopharyngeal or oropharyngeal airway |
+| Inadequate ventilation | Bag-mask ventilation; laryngeal mask airway |
+| Hypoxemia | Supplemental O₂ (treat and prevent) |
+| Opioid / benzodiazepine excess | Naloxone / flumazenil |
+| Bradycardia | Atropine, glycopyrrolate or other vagolytic |
+| Hypotension | Position change + fluid bolus; if severe, IV agents including ephedrine |
+| Severe hypertension | IV agents including β-blockers |
+| Arrhythmia / arrest | Recognize, manage, cardiopulmonary resuscitation |
 
-**Aspiration is the most serious sedation complication** — its consequences "may be impossible to correct or prevent once substantial aspiration has occurred," so the work is all prevention.
-- **Highest-risk conditions:** active upper GI hemorrhage, [[achalasia]], bowel obstruction with gastric distention, [[gastroparesis|delayed gastric emptying]].
-- Reduce risk by positioning, e.g. **elevating the head of the bed**.
-- **Signs demanding protective measures mid-procedure:** frank emesis, drooling during colonoscopy, excessive retained fluid in the esophagus or stomach, hiccoughing, protracted coughing.
-
-*An increased Mallampati score predicts the need for anesthesia-directed airway manipulation in patients receiving anesthesia-assisted sedation; there are **no comparable data for sedation targeting moderate depth**.*
+**Aspiration is the most serious respiratory complication**; it may be impossible to correct once substantial → prevent.
+- Higher risk: active upper GI hemorrhage, achalasia, bowel obstruction with gastric distention, delayed gastric emptying.
+- Elevate the head of the bed.
+- **Protect the airway if:** frank emesis, drooling during colonoscopy, excess fluid in esophagus/stomach, hiccoughing, protracted coughing.
 
 ## Monitoring
-- Required for all sedated procedures: **BP, peripheral oxygen saturation (SpO₂), heart rate (HR)** + visual assessment of ventilatory activity, level of consciousness, and discomfort.
-- **Reassess consciousness and vitals at 5 defined points:** (1) before the procedure, (2) after sedative/analgesic administration, (3) **at least every 5 minutes** during the procedure, (4) during initial recovery, (5) just before discharge. Set device alarms if recording is automated.
-- **Who watches:** for *moderate* sedation the monitoring person may perform brief, interruptible tasks (e.g. mucosal biopsy) provided the patient has not reached deep sedation; for *deep* sedation monitoring must be **continuous and uninterrupted**.
-- **ECG monitoring:** continuous during moderate sedation in patients with significant cardiovascular disease or dysrhythmia; also consider with significant pulmonary disease, elderly patients, and anticipated prolonged procedures.
-- Supplemental O₂: consider for moderate sedation, **required** for all procedures with intended deep sedation, and give if hypoxemia is anticipated/develops. Risk factors for hypoxemia: **baseline SpO₂ <95%**, emergent indication, long procedure duration, difficult esophageal intubation, comorbid illness (and, in one deep-sedation randomized controlled trial [RCT], age, high body mass index [BMI], sleep apnea, higher sedative doses).
-- **Capnography**: consider for procedures targeting **deep sedation** (detects depressed respiratory activity before transient hypoxemia; lower transient hypoxemia in a >500-patient RCT). In moderate sedation with benzodiazepine + opioid an RCT found **no** reduction in hypoxemia, and no link between transient hypoxemia and serious cardiopulmonary events has been established.
-- Post-procedure: monitor for adverse effects of instrumentation and sedation; discharge on **standardized criteria** — the two scored instruments below.
+- **All sedated procedures:** BP, peripheral oxygen saturation (SpO₂), heart rate + clinical observation of ventilation, consciousness and discomfort (Rec 5, ⊕⊕⊕⊕).
+- **Supplemental O₂:** consider for moderate sedation; **give during deep sedation** and if hypoxemia is anticipated or develops (Rec 5).
+- **Check consciousness and vitals:** before; after sedative/analgesic; **at least every 5 min**; initial recovery; before discharge. Set alarms if recording is automated.
+- **Who watches:** moderate sedation → may do brief, interruptible tasks (e.g. biopsy) if patient not deeply sedated; deep sedation → **continuous, uninterrupted**.
+- **ECG:** continuous in moderate sedation with significant cardiovascular disease or dysrhythmia; consider with significant pulmonary disease, elderly, prolonged procedure.
+- **Hypoxemia risk:** baseline SpO₂ **<95%**, emergent indication, long procedure, difficult esophageal intubation, comorbidity; in one deep-sedation colonoscopy trial also age, body mass index, sleep apnea, higher sedative doses.
+- **Capnography:** suggested for endoscopy targeting **deep** sedation (Rec 6, ⊕⊕⊖⊖). Not shown to improve safety in moderate sedation.
 
 ## Recovery and Discharge Criteria
-Two sequential scored gates, each out of 10. Ungraded expert consensus. [[aga-acg-asge-aasld-2012-sedation-curriculum]]
+Use standardized criteria. Two curriculum scores, each out of 10.
 
-**Aldrete score — fitness to leave the procedure room for phase II recovery. Threshold: ≥8** (and/or return to a similar preprocedure status).
+**Aldrete score ≥8** (and/or return to similar preprocedure status) → phase II recovery.
 
 | Domain | 2 | 1 | 0 |
 |---|---|---|---|
-| Respiration | Deep breath and cough | Dyspnea/shallow breathing | Apnea |
-| Oxygen saturation | Maintains >92% on room air | Needs O₂ to maintain >90% | <90% even with supplemental O₂ |
+| Respiration | Deep breath and cough | Dyspnea/shallow | Apnea |
+| O₂ saturation | >92% on room air | Needs O₂ to stay >90% | <90% even with O₂ |
 | Consciousness | Fully awake | Arousable on calling | Not responding |
-| Circulation | BP ±20 mm Hg of preprocedure | BP ±20–50 mm Hg | BP ±50 mm Hg |
-| Activity | Moves 4 extremities | Moves 2 extremities | Moves 0 extremities |
+| Circulation (BP vs preprocedure) | ±20 mm Hg | ±20–50 mm Hg | ±50 mm Hg |
+| Activity | Moves 4 extremities | Moves 2 | Moves 0 |
 
-**Postanesthetic Discharge Scoring System — fitness to leave the unit. Threshold: ≥9.**
+**Postanesthetic Discharge Scoring System ≥9** → discharge.
 
 | Domain | 2 | 1 | 0 |
 |---|---|---|---|
-| Vital signs | Within 20% of preprocedure | 20–40% of preprocedure | >40% of preprocedure |
+| Vital signs vs preprocedure | Within 20% | 20–40% | >40% |
 | Activity and mental status | Oriented ×3 **and** steady gait | Oriented ×3 **or** steady gait | Neither |
-| Pain, nausea and/or vomiting | Minimal | Moderate, required treatment | Severe, requiring treatment |
+| Pain, nausea, vomiting | Minimal | Moderate, required treatment | Severe, requiring treatment |
 | Bleeding | Minimal | Moderate | Severe |
 | Intake and output | Oral fluids **and** voided | Oral fluids **or** voided | Neither |
 
-- Recovery monitoring: periodic blood pressure, pulse and oximetry, **plus electrocardiography in selected situations**.
-- **Anyone who received any sedation must have an adult escort and may not drive themselves home.**
-- Because reversal agents can wear off before the sedative does, watch for **resedation** — a minimum **2-hour observation after naloxone** (see *Reversal Agents*).
+- Recovery: periodic BP, pulse, oximetry; ECG in selected cases.
+- **Any sedation → adult escort, no driving home.**
+
+> [!pitfall] Reversal can wear off before the sedative
+> Extended recovery monitoring may be needed to avoid post-discharge resedation ([[asge-2018-sedation]]).
 
 ## Who Needs an Anesthesia Provider
-Consider anesthesia-provider–administered sedation for:
-- Prolonged or therapeutic procedures needing deep sedation (eg, [[ercp|endoscopic retrograde cholangiopancreatography (ERCP)]] — prone position alters cardiopulmonary physiology and limits airway access; [[endoscopic-ultrasound|endoscopic ultrasound (EUS)]]-guided fine-needle aspiration (FNA) and [[device-assisted-enteroscopy|overtube-assisted enteroscopy]] have improved outcomes)
-- Anticipated intolerance to standard sedatives
-- Severe comorbidity (**ASA IV or V**) — extremes of age; severe pulmonary, cardiac, renal, or hepatic disease; pregnancy; drug or alcohol abuse; uncooperative patient
-- Increased airway-obstruction risk from an anatomic variant, difficult positive-pressure ventilation, or anatomy predicting difficult intubation
-- Jurisdictions where regulation forbids endoscopist-administered propofol but a propofol regimen is judged worth its risks and cost
+**Recommended** that anesthesia-provider sedation be considered for complex procedures, multiple comorbidities or airway risk (Rec 7, ⊕⊕⊕⊖).
+
+| Trigger | Examples |
+|---|---|
+| Procedure | Prolonged/therapeutic needing deep sedation or general anesthesia. [[ercp\|Endoscopic retrograde cholangiopancreatography (ERCP)]] (prone: altered cardiopulmonary physiology, limited airway access); better outcomes for [[endoscopic-ultrasound\|endoscopic ultrasound (EUS)]] fine-needle aspiration of pancreatic masses and [[device-assisted-enteroscopy\|overtube-assisted enteroscopy]] |
+| Tolerance | Anticipated intolerance, paradoxical reaction or allergy to standard regimens |
+| Comorbidity | **ASA IV or V** |
+| Patient factors | Extremes of age; severe pulmonary, cardiac, renal or hepatic disease; pregnancy; drug or alcohol abuse; uncooperative |
+| Airway | History of stridor or severe sleep apnea; Mallampati 4; difficult-airway anatomy ([[#Airway Assessment]]); difficult positive-pressure ventilation |
+| Regulation | Endoscopist-administered propofol not allowed, but propofol judged worth its risks and cost |
 
 ## Unsedated Endoscopy
-- An option in selected patients; provider education increases willingness to offer it.
-- **Small-diameter endoscopes (<6 mm)** improve tolerability of unsedated upper endoscopy; topical pharyngeal anesthesia is generally used (it adds nothing when propofol is used).
-- **Water-assisted or CO₂ insufflation** reduces pain during and after colonoscopy, sedated or not.
-- More willing: older patients, men, non-anxious patients, no history of abdominal pain.
-- Still do the **standard pre-sedation preparation and monitoring, including IV access** — sedation may become necessary mid-procedure.
-
-## Graded Recommendations (ASGE 2018)
-
-Grading of Recommendations Assessment, Development and Evaluation (GRADE) evidence quality: ⊕⊕⊕⊕ high · ⊕⊕⊕⊖ moderate · ⊕⊕⊖⊖ low. "Recommend" = strong; "suggest" = weak.
-
-| # | Recommendation | Quality |
-|---|---|---|
-| 1 | **Recommend** evaluating all patients for sedation risk from pre-existing medical conditions | ⊕⊕⊕⊕ |
-| 2 | **Recommend** opioid + benzodiazepine as safe and effective for minimal–moderate sedation for EGD/colonoscopy in patients without risk factors for sedation-related adverse events | ⊕⊕⊕⊕ |
-| 3 | **Suggest** an adjunctive agent (diphenhydramine, promethazine, droperidol) with conventional sedatives in select circumstances | ⊕⊕⊖⊖ |
-| 4 | **Recommend** specific provider training in endoscopic sedation, including **rescue from deeper-than-intended sedation** | ⊕⊕⊕⊕ |
-| 5 | **Recommend** routine BP, SpO₂, and HR monitoring plus clinical observation; supplemental O₂ considered for moderate sedation and **administered during deep sedation**, and given if hypoxemia is anticipated or develops | ⊕⊕⊕⊕ |
-| 6 | **Suggest** capnography for endoscopy targeting **deep sedation** | ⊕⊕⊖⊖ |
-| 7 | **Recommend** anesthesia-provider–administered sedation for complex procedures, multiple comorbidities, or risk of airway compromise | ⊕⊕⊕⊖ |
-| 8 | **Suggest** propofol-based sedation (endoscopist-directed or anesthesia-provider administered) when it is expected to improve safety, comfort, procedural efficiency, and/or successful completion | ⊕⊕⊖⊖ |
+- Option for selected patients; provider education may increase patient willingness.
+- **Endoscopes <6 mm** improve tolerance of unsedated upper endoscopy; topical anesthesia generally used.
+- Water-assisted or CO₂ insufflation **may** reduce colonoscopy pain (sedated or not).
+- More likely to manage with little or no sedation: older, men, not anxious, no history of abdominal pain.
+- Still do **standard pre-sedation preparation and monitoring, including IV access**.
 
 ## See Also
 [[upper-endoscopy]], [[colonoscopy]], [[ercp]], [[endoscopic-ultrasound]], [[device-assisted-enteroscopy]], [[antibiotic-prophylaxis-endoscopy]], [[preprocedure-testing]], [[endoscopy-ergonomics]], [[glp-1-receptor-agonists]], [[sglt2-inhibitors]], [[semaglutide]], [[bowel-preparation]], [[hiatal-hernia]], [[remimazolam]]
