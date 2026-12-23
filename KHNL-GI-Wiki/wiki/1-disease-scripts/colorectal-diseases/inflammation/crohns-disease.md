@@ -3,7 +3,9 @@ title: "Crohn's Disease"
 category: disease-script
 tags: [crohns, ibd, biologics, ileitis, colitis, perianal-fistula, stricture, fistula, anti-tnf]
 created: 2026-05-07
-updated: 2026-12-22
+updated: 2026-12-23
+quality_reviewed: 2026-12-23
+verified: 2026-12-23
 sources: [asge-2025-ibd-endoscopy-consensus, aga-2018-functional-gi-symptoms-ibd, acg-2025-crohns, aga-2017-crohns-after-surgical-resection, aga-2025-crohns-pharm, aga-2021-crohns-pharm, aga-2023-biomarkers-cd, acg-2018-crohns, asge-2015-ibd, aga-2026-inpatient-ibd, aga-2026-therapeutic-endoscopy-ibd, aga-2024-intestinal-ultrasound, aga-2024-diet-nutrition-ibd, aga-2024-ibd-malignancy, aga-2024-pregnancy-gi-liver, aga-2021-ibd-colorectal-dysplasia, ecco-2017-crohns-part-1, global-consensus-2025-pregnancy-ibd, aga-2024-ibd-pain]
 ---
 
@@ -57,7 +59,7 @@ No single test — integrate:
 | **Behavior (B)** | B1 inflammatory (56–81% at diagnosis) · B2 stricturing · B3 penetrating · **p** perianal modifier |
 
 - **Location stable; behavior progresses** B1 → B2/B3.
-- **L4 often occult** (~16% on prospective endoscopy + histology; ~37% of them symptomatic; no proven significance).
+- **L4 often occult** (~16% on prospective endoscopy + histology; ~37% of them symptomatic).
 
 ### Severity Assessment
 
@@ -89,19 +91,16 @@ No single test — integrate:
 
 *Workup: see [[chronic-diarrhea]]. Feature-by-feature contrast with ulcerative colitis (UC): [[uc-vs-crohns-comparison]].*
 
-| Condition | Distinguishing features |
+| Condition | Notes |
 |---|---|
-| [[ulcerative-colitis\|UC]] | Continuous, rectal involvement, mucosal only, no fistulas/abscesses |
-| Infectious colitis ([[salmonella-infection\|Salmonella]], [[campylobacter-infection\|Campylobacter]], Yersinia) | Acute; stool culture; resolves in weeks |
-| [[clostridioides-difficile\|*Clostridioides difficile*]] | Risk factors; toxin assay |
-| Intestinal tuberculosis (TB) | Exposure; acid-fast stain/culture; ileocecal — closest mimic |
+| [[ulcerative-colitis\|UC]] | Hard to separate when inflammation is confined to the colon; clues to CD: skip areas, rectal sparing, deep/linear/serpiginous colonic ulcers, strictures, fistulas, granulomatous inflammation (granulomas in only a minority); backwash ileitis in extensive colitis also confuses ([[acg-2025-crohns]]) |
+| Infectious colitis ([[salmonella-infection\|Salmonella]], Shigella, [[campylobacter-infection\|Campylobacter]]) | Stool cultures ([[acg-2018-crohns]]) |
+| [[clostridioides-difficile\|*Clostridioides difficile*]], cytomegalovirus | Mimickers of active IBD — exclude; IBD carries toxigenic *C. difficile* more often ([[acg-2025-crohns]]) |
+| Intestinal tuberculosis (TB) | Potential mimicker of CD ([[acg-2025-crohns]]) |
 | [[nsaid-enteropathy\|Nonsteroidal anti-inflammatory drug (NSAID) enteropathy]] | Drug history; ulcerations, erosions and webs distal to the duodenum |
-| [[colon-ischemia\|Ischemic colitis]] | Vascular risk factors; watershed (splenic flexure) |
-| [[celiac-disease\|Celiac disease]] | Proximal small bowel; tissue transglutaminase antibody; gluten-free diet response |
-| [[irritable-bowel-syndrome\|Irritable bowel syndrome (IBS)]] | No objective inflammation — normal FC, CRP, endoscopy |
-| [[acute-appendicitis\|Appendicitis]] | Acute right lower quadrant pain, fever; appendix on computed tomography (CT) |
-| Lymphoma | Weight loss, mass; biopsy |
-| Endometriosis | Cyclical symptoms; pelvic imaging |
+| [[irritable-bowel-syndrome\|Irritable bowel syndrome (IBS)]] | No objective inflammation — FC separates inflammatory from functional disease ([[#Initial Workup]]) |
+| [[acute-appendicitis\|Appendicitis]] | Acute terminal ileal CD may be mistaken for it ([[ecco-2017-crohns-part-1]]) |
+| Endometriosis | Potential mimicker of CD ([[acg-2025-crohns]]) |
 
 ---
 
@@ -130,13 +129,13 @@ No single test — integrate:
 
 ### Cross-Sectional Imaging
 
-- **Magnetic resonance enterography (MRE) preferred** for patients <35 y or serial imaging (no radiation); **computed tomography enterography (CTE)** (~90% sensitivity for small-bowel lesions) when MRE unavailable or emergent.
+- **Magnetic resonance enterography (MRE) preferred** for patients <35 y or serial imaging (no radiation); **computed tomography enterography (CTE)** (~90% sensitivity for small-bowel lesions) otherwise comparable to MRE ([[acg-2025-crohns|ACG]] KC 30–31); CT is more widely available and faster than MRI ([[ecco-2017-crohns-part-1]]).
 - **[[intestinal-ultrasound|Intestinal ultrasound (IUS)]]:** point-of-care, ≈ MRE for ileal activity ([[aga-2024-intestinal-ultrasound]]); response and postoperative-recurrence cutoffs on its page.
 - **Perianal disease:** pelvic magnetic resonance imaging (MRI) or [[endoscopic-ultrasound|endoscopic ultrasound (EUS)]] — no preferred modality ([[perianal-fistulizing-crohns-disease]]).
 
 ### Pre-Biologic Screening
 
-- TB (interferon-gamma release assay [IGRA] preferred, esp. if bacille Calmette-Guérin [BCG]-vaccinated; + chest x-ray; treat latent TB first); [[chronic-hepatitis-b|hepatitis B virus (HBV)]] serologies; human immunodeficiency virus (HIV) if indicated; varicella immunoglobulin G (IgG); [[ibd-preventive-care|vaccines]] (live only before immunosuppression).
+- TB (interferon-gamma release assay [IGRA] preferred, esp. if bacille Calmette-Guérin [BCG]-vaccinated; + chest x-ray; treat latent TB first); [[chronic-hepatitis-b|hepatitis B virus (HBV)]] serologies; [[ibd-preventive-care|vaccines]] (live only before immunosuppression).
 - **Thiopurine methyltransferase (TPMT) before azathioprine/6-mercaptopurine** (± NUDT15); consider HLA-DQA1\*05 before anti–tumor necrosis factor (TNF) (immunogenicity) — [[thiopurines]], [[anti-tnf-agents]].
 
 ---
@@ -331,8 +330,8 @@ flowchart TD
 
 | Assessment | Timing | Measure |
 |---|---|---|
-| Clinical response | 2–4 wk after induction | Symptoms |
-| Objective response | 12–16 wk | CRP, FC, endoscopy, imaging |
+| Clinical response | Evident by 2–4 wk; maximal by 12–16 wk ([[acg-2025-crohns]]) | Symptoms |
+| Endoscopic/imaging reassessment | After a therapy change — see biomarker monitoring below | Endoscopy, imaging |
 | [[therapeutic-drug-monitoring-ibd\|Drug levels]] (anti-TNF) | At loss of response | Trough + antidrug antibodies |
 
 **Biomarker-guided monitoring** ([[aga-2023-biomarkers-cd|AGA 2023]]; normal = FC **<150 μg/g** and/or CRP **<5 mg/L**; elevated = FC >150 μg/g, CRP >5 mg/L):

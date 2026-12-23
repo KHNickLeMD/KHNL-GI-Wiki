@@ -3,10 +3,10 @@ title: "Hepatocellular Adenoma"
 category: disease-script
 tags: [hca, liver, hpb, focal-liver-lesion, benign-liver-tumor, ocp, hcc-risk, resection]
 created: 2026-05-07
-updated: 2026-11-16
+updated: 2026-12-23
 sources: [acg-2024-focal-liver-lesions]
 quality_reviewed: 2026-11-16
-verified: 2026-12-12
+verified: 2026-12-23
 ---
 
 # Hepatocellular Adenoma
@@ -40,16 +40,18 @@ verified: 2026-12-12
 
 ### Establishing the Diagnosis
 
-**Hepatocellular adenoma (HCA)** — benign, frequently asymptomatic neoplasm of mature hepatocytes. Usually well-defined, rarely encapsulated, highly vascular, variable in size, solitary or multifocal; arises in a normal liver or one affected by steatosis or glycogenosis ([[acg-2024-focal-liver-lesions]]).
+**Hepatocellular adenoma (HCA)** — benign, often asymptomatic neoplasm of mature hepatocytes ([[acg-2024-focal-liver-lesions]]).
 
-**Why it matters:** unlike other benign liver lesions, HCA carries a risk of **hemorrhage (up to 15%)** and **malignant transformation to [[hepatocellular-carcinoma|hepatocellular carcinoma (HCC)]] (up to 5%)**.
+- Usually well-defined, rarely encapsulated, highly vascular; variable size; solitary or multifocal
+- Arises in a normal liver or one with steatosis or glycogenosis
+
+**Why it matters:** unlike other benign liver lesions, risk of **hemorrhage (up to 15%)** and **malignant transformation to [[hepatocellular-carcinoma|hepatocellular carcinoma (HCC)]] (up to 5%)**.
 
 **Epidemiology and risk factors:**
 
-- Prevalence data limited; reported around **0.007%–0.012%**
-- **Oral contraceptive pill (OCP)** users: **3–4 per 100,000** vs **0.13–1.0 per 100,000** in non-users (modern OCPs have markedly lower estrogen and progesterone than 1960s formulations)
+- **Oral contraceptive pill (OCP)** users: **3–4 per 100,000** vs **0.13–1.0 per 100,000** in non-users
 - Key Concept (KC) 5 risk factors: anabolic steroid use, [[obesity]], polycystic ovarian syndrome (PCOS), glycogen storage disease (GSD), and **possibly** exogenous hormonal therapy in men, women, and transgender individuals
-- Metabolic syndrome and hepatic steatosis also confer risk; in lean patients, weight gain is discouraged (HCA growth tracks with rising body mass index)
+- Metabolic syndrome and hepatic steatosis also confer risk; discourage weight gain in lean patients (HCA growth tracks body mass index)
 - **GSD types Ia and III** — high lifetime incidence including adenomatosis; male predominance 2:1; presents as early as the second or third decade
 - **No formal recommendation exists for HCA screening** based on metabolic risk factors or duration of OCP exposure
 
@@ -57,7 +59,6 @@ verified: 2026-12-12
 
 - Most often **incidental** on abdominal imaging; alternatively abdominal pain
 - **Rupture with hemorrhage** — acute abdominal pain, anemia, and/or hemorrhagic shock
-- Larger or multiple adenomas may raise alkaline phosphatase; the inflammatory subtype may raise inflammatory markers (see *Serum Biomarkers*)
 
 > [!pitfall] A lesion in a cirrhotic liver is HCC until proven otherwise
 > Adenomas can form in a [[cirrhosis|cirrhotic]] liver, but benign lesions rarely form de novo in cirrhosis — any lesion in a patient with cirrhosis must be considered HCC until proven otherwise ([[acg-2024-focal-liver-lesions]]).
@@ -68,15 +69,13 @@ Management rests on **symptoms, risk-factor modification, clinical and molecular
 
 | Risk factor | Significance |
 |---|---|
-| Size **>5 cm** | Complications (hemorrhage, malignant transformation) typically occur above 5 cm — **but can arise in smaller lesions** |
+| **Size** | Complications (hemorrhage, malignant transformation) typically **>5 cm — but can arise in smaller lesions**. Highest-risk cohort for malignant transformation: men, β-catenin exon 3 mutated HCA, lesions **≥5 cm** |
 | **Male sex** | Malignant transformation **10× more likely than in women**; men are commonly diagnosed with the β-catenin mutated variant (KC 12) |
 | **β-catenin activated subtype (exon 3)** | Highest malignant-transformation risk of any subtype (KC 11) |
 | **Glycogen storage disease** | Believed to carry higher malignant-transformation risk |
 | **Growth of the lesion / exophytic location** | Together with size ≥5 cm, the established risk factors for spontaneous rupture |
-| **Pregnancy** | Estrogen-driven growth; greatest complication risk in the **third trimester** |
-| **≥10 lesions (adenomatosis)** | Substantially higher complication risk — see *Hepatic Adenomatosis* |
-
-**Highest-risk cohort for malignant transformation:** men, β-catenin exon 3 mutated HCA, and lesions ≥5 cm.
+| **Pregnancy** | Estrogen-driven growth — see [[#Pregnancy]] |
+| **≥10 lesions (adenomatosis)** | Substantially higher complication risk — see [[#Hepatic Adenomatosis]] |
 
 ### Classification / Typing
 
@@ -99,20 +98,17 @@ Three main molecular subtypes (inflammatory, hepatocyte nuclear factor-1α [HNF-
 - **Inflammatory:** malignant transformation risk is low **unless a β-catenin mutation coexists**; larger size, subcapsular location, and high vascularity make these prone to hemorrhage.
 - **β-catenin:** the **exon 3** mutation carries ~10% or greater malignant potential; a cadherin-associated protein β1 (**CTNNβ1**) **exon 7/8** mutation carries **no significant increased malignancy risk**.
 
-> [!pearl] Male sex is itself an indication to resect
-> Adenomas in men are commonly β-catenin mutated with a higher risk of malignant transformation (KC 12), so resection is advised **regardless of size and irrespective of subtype** (KC 14, [[acg-2024-focal-liver-lesions]]).
-
 ---
 
 ## Differential Diagnosis
 
 *Workup and cross-lesion imaging comparison: see [[focal-liver-lesions]].*
 
-- **[[focal-nodular-hyperplasia|Focal nodular hyperplasia]] (FNH)** — central scar with delayed enhancement; **takes up gadoxetate** on the hepatobiliary phase (HCA usually does not); extremely slim chance of malignancy; no follow-up once confirmed
+- **[[focal-nodular-hyperplasia|Focal nodular hyperplasia]] (FNH)** — central scar with delayed enhancement; **takes up gadoxetate** on the hepatobiliary phase; extremely slim chance of malignancy; no follow-up once confirmed
 - **[[hepatic-hemangioma|Hepatic hemangioma]]** — T2 hyperintense; peripheral nodular enhancement with centripetal fill-in
 - **[[hepatocellular-carcinoma|Hepatocellular carcinoma]]** — arterial phase hyperenhancement (APHE), washout, and capsule; [[li-rads|Liver Imaging Reporting and Data System (LI-RADS)]] applies in at-risk livers. Imaging cannot reliably separate well-differentiated HCC from β-catenin mutated HCA; absent chronic liver disease risk factors, adenoma is the more likely diagnosis
 - **Metastasis** — a new incidental lesion in a patient with a known primary extrahepatic malignancy most likely represents metastasis
-- **Malignant transformation of a known HCA** — a **change in imaging characteristics** or **rapid growth**; biopsy or resection often required
+- **Malignant transformation of a known HCA** — **change in imaging characteristics** or **rapid growth** (see [[#Biopsy and Pathology]]); biopsy or resection often required
 
 ---
 
@@ -133,7 +129,7 @@ Three main molecular subtypes (inflammatory, hepatocyte nuclear factor-1α [HNF-
 | Intralesional lipid | −/+ (17%) | + (78%) | +/− |
 | Arterial phase enhancement | ++ | + | ++ |
 | Portal-venous / delayed phase | ++ | +/− | — |
-| Hepatobiliary phase | 11% isointense to hyperintense (OATP1B3) | Hypointense | 59% isointense to hyperintense (OATP1B3) |
+| Hepatobiliary phase | 11% isointense to hyperintense (organic anion transporting polypeptide [OATP] 1B3) | Hypointense | 59% isointense to hyperintense (OATP1B3) |
 
 *Radiographic characteristics of hepatic adenoma subtypes*
 *Source: recreated from Table 5 of the ACG 2024 focal liver lesions guideline*
@@ -147,7 +143,7 @@ Atoll sign = T2-hyperintense rim with central isointensity.
 
 ### Biopsy and Pathology
 
-- **Do biopsy (KC 8):** uncharacteristic imaging appearance, or a change in imaging features concerning for malignant transformation (rapid increase in size, new intralesional lipid, new washout on portal-venous or delayed phase)
+- **Do [[liver-biopsy|biopsy]] (KC 8):** uncharacteristic imaging appearance, or a change in imaging features concerning for malignant transformation (rapid increase in size, new intralesional lipid, new washout on portal-venous or delayed phase)
 - **Do not biopsy routinely:** for subtyping alone in women with lesions <5 cm, until prospective data support it; and not before planned resection in men — but **do** biopsy a man who is not a surgical candidate and will need ablation or embolization
 - **Immunostains:** liver FABP (lost in HNF-1α), CRP/amyloid A (inflammatory), β-catenin/glutamine synthase (β-catenin activated)
 - Pathology of an adenoma often returns **well-differentiated HCC**; a glypican-3 / heat shock protein 70 / glutamine synthase panel helps separate the two. Inconclusive biopsy → multidisciplinary discussion to choose resection vs close imaging surveillance
@@ -157,7 +153,7 @@ Atoll sign = T2-hyperintense rim with central isointensity.
 
 - **No serum biomarker is diagnostic of HCA.**
 - **Alpha-fetoprotein (AFP)** — recommended **when there is concern for malignant transformation**; it has **low sensitivity** for detecting HCC in this setting and AFP levels are **not reliable** for identifying transformation. Next-generation sequencing can help.
-- Alkaline phosphatase may rise with larger or multiple adenomas, and CRP/fibrinogen in the inflammatory subtype, but **evidence is insufficient to check CRP or fibrinogen routinely**.
+- Alkaline phosphatase may rise with larger or multiple adenomas, CRP/fibrinogen in the inflammatory subtype; **evidence insufficient to check CRP or fibrinogen routinely**
 
 ---
 
@@ -168,7 +164,7 @@ Atoll sign = T2-hyperintense rim with central isointensity.
 First step in every patient:
 
 - **Rec 2 (Strong / Low):** discontinue OCPs or **hormone-impregnated intrauterine devices (IUDs)**
-- Also stop anabolic or other exogenous steroids (narrative text, not part of Rec 2)
+- Also stop anabolic or other exogenous steroids (ungraded)
 - **Rec 3 (Conditional / Very low):** encourage weight loss in overweight or obese patients — no specific weight-loss target for adenoma regression has been established
 - **Rec 5 (Conditional / Very low):** in women with HCA <5 cm, discontinue exogenous hormones and advise weight loss if applicable
 - Stabilization or regression follows elimination of hormonal stimuli and aggressive management of metabolic risk factors
@@ -198,11 +194,14 @@ flowchart TD
 *[[acg-2024-focal-liver-lesions|ACG Clinical Guideline: Focal Liver Lesions (2024)]]*
 *MRI = magnetic resonance imaging*
 
-Triggers for definitive treatment outside the pathway above:
+Triggers for definitive treatment:
 
+- **Men → surgical resection regardless of size, irrespective of subtype** (KC 14 — "should undergo" in Table 3, "should consider" in the Key Concepts box)
 - **β-catenin mutated HCA → resect regardless of size** (KC 11); biopsy positive for an exon 3 mutation, or transformation to HCC, proceeds to resection
 - **Any size with imaging features concerning for malignant transformation → treat as HCC** — surgical resection, locoregional therapy, and/or [[liver-transplantation|liver transplantation]] (KC 16). In women ≥5 cm, concerning features mean **immediate treatment without a period of observation**
-- **Requires treatment but not a resection candidate → embolization or [[radiofrequency-ablation|ablation]]** (Rec 7, Conditional / Low). Outside this setting, routine elective locoregional therapy cannot be recommended — the evidence is case reports and small series. Ablation has limited success in larger lesions; embolization risks incomplete eradication and retreatment, so both may serve as a bridge to definitive therapy
+- **Needs treatment but not a resection candidate → embolization or [[radiofrequency-ablation|ablation]]** (Rec 7, Conditional / Low)
+  - Otherwise routine elective locoregional therapy cannot be recommended (case reports, small series only)
+  - Ablation: limited success in larger lesions; embolization: risk of incomplete eradication and retreatment → both may serve as a bridge to definitive therapy
 - **Laparoscopic liver resection is strongly preferred** over non-surgical modalities
 
 ### Surveillance
@@ -222,21 +221,24 @@ Triggers for definitive treatment outside the pathway above:
 ### Rupture
 
 - Intralesional hemorrhage matters less than frank tumor rupture, which risks hemoperitoneum
-- **Risk factors:** HCA **≥5 cm**, growth of the lesion, exophytic location
+- Risk factors: see [[#Severity Assessment]]
 - Emergent cross-sectional imaging to assess for rupture, then angiography for embolization of active extravasation
-- **Rec 8 (Conditional / Very low):** hemodynamic stabilization followed by embolization and/or surgical resection. Start with supportive care, stabilization, and transfusion; persistent instability → emergent **transarterial embolization (TAE)** until resection can be performed
-- Bleeding that stops spontaneously: in a surgical candidate, resect residual HCA laparoscopically to minimize recurrent hemorrhage, then continue monitoring
+- **Rec 8 (Conditional / Very low):** hemodynamic stabilization followed by embolization and/or surgical resection
+  - Supportive care and transfusion first; persistent instability → emergent **transarterial embolization (TAE)** until resection can be performed
+- Bleeding stops spontaneously + surgical candidate → laparoscopic resection of residual HCA to minimize recurrent hemorrhage; continue monitoring
 - Subtype has not been shown to predict future hemorrhage, and rupture has not been consistently linked to malignant transformation
 
 ### Pregnancy
 
 - HCAs may grow and progress; **greatest complication (hemorrhage) risk is the third trimester**, from increased hepatic vascularity and hyperdynamic circulation
 - No single validated monitoring approach; **repeat ultrasound every 6–12 weeks** is a recommended strategy
-- **<5 cm, nonexophytic, no growth** during pregnancy → safely monitored, and **does not change the mode of delivery**. In a prospective study of 51 pregnant women with HCA <5 cm, a quarter grew, a quarter regressed, and **no hemorrhage occurred**
+- **<5 cm, nonexophytic, no growth** during pregnancy → safely monitored; **does not change the mode of delivery** (prospective study, 51 women with HCA <5 cm: a quarter grew, a quarter regressed, **no hemorrhage**)
 - **Growth during pregnancy, particularly to >6.5 cm, or high-risk features for hemorrhagic rupture (including exophytic lesions)** → **resection if early in pregnancy, or embolization before 26 weeks' gestation** (KC 15). Lesions >6.5 cm have demonstrated hemorrhage risk during pregnancy, delivery, and immediately postpartum
 - **Third trimester:** emergent surgery for hemorrhagic rupture, performed jointly with obstetrics
 - **Preemptive treatment during pregnancy of HCAs without high-risk features is not recommended** (added risks in pregnancy)
-- **Before planned conception:** HCA <5 cm — consider resection or embolization only if at particularly high risk of growth or hemorrhage (prior growth under hormonal stimulation, or exophytic). **HCA ≥5 cm should be treated** to minimize the need for treatment during pregnancy. Preconception counselling covers the risk and the optimal management strategy
+- **Before planned conception** (counsel on risk and management strategy):
+  - HCA <5 cm → consider resection or embolization only if at particularly high risk of growth or hemorrhage (prior growth under hormonal stimulation, or exophytic)
+  - **HCA ≥5 cm should be treated**, to minimize the need for treatment during pregnancy
 
 ### Hepatic Adenomatosis
 
@@ -250,7 +252,11 @@ Triggers for definitive treatment outside the pathway above:
 ### Liver Transplantation
 
 - Reserved for HCA hemorrhage or malignant transformation in patients who are not candidates for resection or other curative-intent therapy
-- Organ Procurement and Transplant Network (OPTN) policy makes HCA a **rare** indication: considered for HCA on a background of GSD, unresectable β-catenin positive adenoma, or unresectable progressive HCA despite medical management and/or with complications of hemorrhage or malignant transformation (KC 18). Patients meeting these highly select criteria may be offered a priority score
+- Organ Procurement and Transplant Network (OPTN) policy: a **rare** indication (KC 18), considered for:
+  - HCA on a background of GSD
+  - Unresectable β-catenin positive adenoma
+  - Unresectable progressive HCA despite medical management and/or with hemorrhage or malignant transformation
+- Patients meeting these highly select criteria may be offered a priority score
 
 ---
 

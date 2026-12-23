@@ -6,6 +6,30 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-23] lint | Lint pass ($10 cap)
+
+**Ingest:** nothing qualified.
+- No untracked `raw/` files; no source page carries `ingest: partial`.
+- `raw/` audit against every source page's `raw:` list: 11 non-lecture files unreferenced, all known — 7 USMSTF twins (incl. ASGE 2025 Bowel Preparation Quality → [[usmstf-2025-bowel-prep]]), NCCN ×3 (EULA), IANS 2024 (no text layer); gated lectures not auto-ingested (awaiting Nick's pick by name). Backlog mode stays off.
+
+**Daily fetch:** not run (not the 06:00 pass).
+
+**Quality review:**
+- [[crohns-disease]] — the check left incomplete on 2026-12-22 was finished: a fresh sonnet verifier checked ~125 claims in the unchecked ranges (Assessment, Differential Diagnosis, Diagnostics, stricture wording, Monitoring, Special Considerations, Pregnancy) against the raw PDFs; ~110 supported. Findings applied: differential table rebuilt from ACG 2025 / ACG 2018 / ECCO 2017 passages (unsourced ischemic colitis, celiac and lymphoma rows and unsourced feature details removed; UC clues, *C. difficile*/CMV mimicker line, TB/endometriosis "potential mimickers", appendicitis line added); HIV and varicella IgG removed from pre-biologic screening (no source); CTE "when MRE unavailable or emergent" → comparable to MRE (ACG KC 30–31) and more widely available (ECCO); "objective response 12–16 wk" → maximal clinical improvement by 12–16 wk (ACG 2025), objective reassessment points to the AGA 2023 schedule; L4 "no proven significance" removed (source meant mild changes in asymptomatic patients). `fidelity-check.py`: no new flag on changed lines. `quality_reviewed:` + `verified:` set 2026-12-23. Queue top 10 still NCCN-blocked (skipped).
+- **Fix every copy:** `wiki/` grep — no other page carries the removed wordings. Card file `crohns-disease` edited in place (`page_updated:` unbumped): cd2504 recut to the ASGE 2025 upper-endoscopy rule (re-sourced, `{at:endoscopy}`), cd2548 Back Extra CTE line, cd256d front 12–16 wk → maximal clinical improvement.
+
+**Stalest pages** (GIST skipped — NCCN-sourced; one sonnet subagent per page):
+- [[hepatocellular-adenoma]] — slimmed (~2,800 → under ~2,500 words): repeated male-sex pearl, highest-risk cohort line, ALP/marker line and rupture risk-factor list merged into the severity table or linked; prevalence and 1960s OCP background cut; long prose bulleted; OATP expanded; [[liver-biopsy]] linked. Men line corrected to **surgical resection** regardless of size, with KC 14's two wordings ("should undergo" Table 3 / "should consider" Key Concepts) surfaced.
+- [[rotavirus]] — intro condensed; schema link only in the DDx pointer; repeated norovirus links and a duplicate volume-depletion line removed; IDSA/US/Rec expanded; a false pointer to rehydration volumes on [[acute-diarrhea]] removed. Verifier finding applied: ACG 2016 Rec 1 (high risk of spread/outbreak) is a **should**, Rec 2 a **may** — previously both under "may". Other copies ([[acute-diarrhea]], [[norovirus]]) already correct.
+- **Gate + check:** `fidelity-check.py` on both — flags only on unchanged lines (HCA L236 "6.5 cm" ABSENT = text-layer sign swap, KC 15 reads ">6.5 cm"). Fresh sonnet verifier on every changed clinical line: 25 supported, 1 finding (Rec 1 force, fixed). `verified:` re-stamped 2026-12-23 on both. Cards: no note affected (checked `{at:}` targets and removed facts).
+- **For a later pass:** [[acute-diarrhea]] Rehydration lacks IDSA Recs 40–44, 48, 50 and Rec 41 (IV hydration with ketonemia); rotavirus keeps its Supportive Care section until then.
+
+**Hygiene:** no unescaped table-alias pipes; no `.DS_Store`.
+
+**Paused / nothing qualified:** stub expansion and slim-long-pages not run (budget); coverage gaps — see below.
+
+---
+
 ## [2026-12-22] lint | Quality review — release sweep (manual, $10 cap)
 
 **Skipped:** queue top 10 (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, gastric-adenocarcinoma, cholangiocarcinoma, esophageal-cancer) all cite unverified NCCN source pages — EULA hold, awaiting Nick. endoscopy-sedation (unverified 2012 curriculum source + 5,100-word page) and liver-transplantation (4,800 words) too large for this budget.
