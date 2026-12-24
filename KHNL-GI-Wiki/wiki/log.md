@@ -6,6 +6,28 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-24] update | Card pass — dedup, re-card 5 verified pages, card quality review
+
+**Dedup:** 8 candidate pairs. 1 merged: esophageal-adenocarcinoma [ea1002] → barretts-esophagus [6bd93e] (`{also:esophageal-adenocarcinoma}`). 7 distinct (PoPH vs transplant contraindications; JAK-inhibitor ×3; AMI vs colon-ischemia CTA; CMV ×2; IBD vs Barrett's chromoendoscopy). All marked in the ledger.
+
+**Re-carded (stale, verified):**
+- abdominal-migraine, hepatic-hemangioma, POTS — link/abbreviation edits only; every note still on the page → `page_updated` bumped, no note changes
+- acute-pancreatitis — 33 notes checked against the 12-24 verified page. ~25 Back Extras rewritten to drop data the slimmed page no longer carries; SIRS now "2 or more"; Atlanta grades gain systemic complications; 10 mL/kg bolus without "then continue"; ultrasound now transabdominal; IDSA antifungal rule needs both conditions. ac3017 gains the no-routine-FNA cloze. New ac3022 (IAP 2025 hypertriglyceridemia AP: insulin, TG <500). Retired ac301f (BSG wording no longer on the page)
+- antireflux-surgery — cf3002 regraded (HRM = ACG key concept, ungraded, not strong); cf3001 now says "persistent troublesome symptoms"; cf3003 drops the PPI claim. Retired cf3004 (tension-free answer no longer on the page) and cf3009 (merged into hrm-antireflux-surgery [9ad210])
+
+**Card quality review:**
+- GEP-NETs — skipped (standing NCCN skip, page unverified)
+- pouchitis 20 → 20: all notes match; no change needed
+- hemorrhoids 20 → 20: cf1008 Back Extra split into AGA 2% and ACG 1%–3% lists
+- irritable-bowel-syndrome 20 → 17: doses moved to their owner pages: 7b5019 → rifaximin [c4a109], 7b5016 → linaclotide [1a2005], 7b5021 → alosetron [a05005]
+- upper-gi-bleeding 20 → 20: every number traced to the page; no change needed
+- colon-ischemia 18 → 18: no change needed
+- eus-guided-gallbladder-drainage 18 → 17: 9b001a retired (no-score stance); 9b0006 Back Extra trimmed
+
+**For triage:** eus-guided-gallbladder-drainage says i-EUS 2025 (non-US) "governs the general case" over AGA 2023 on route choice. That conflicts with the US-beats-non-US rule (2026-11-19). It needs a page fix and re-verification; cards 9b0006 and 9b0004 follow the page.
+
+---
+
 ## [2026-12-24] lint | Quality review — release sweep ($10 cap)
 
 **Skipped:** queue rows 1–10 (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, gastric-adenocarcinoma, cholangiocarcinoma, esophageal-cancer) — NCCN-sourced, EULA bars LLM use, awaiting Nick. First non-NCCN row taken: [[acute-pancreatitis]] (all 17 source pages already verified).
