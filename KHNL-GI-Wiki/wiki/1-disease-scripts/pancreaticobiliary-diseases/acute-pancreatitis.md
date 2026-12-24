@@ -3,7 +3,7 @@ title: "Acute Pancreatitis"
 category: disease-script
 tags: [pancreatitis, acute-pancreatitis, hpb, gallstone-pancreatitis, necrotizing-pancreatitis, ercp, bisap, fluid-resuscitation, nutrition]
 created: 2026-05-07
-updated: 2026-12-15
+updated: 2026-12-24
 sources: [ueg-epc-2026-acute-pancreatitis-pain, acg-2024-acute-pancreatitis, asge-2016-pancreatic-fluid-collections, asge-2015-benign-pancreatic-disease, demadaria-2022-waterfall, aga-2024-pregnancy-gi-liver, aga-2022-recurrent-pancreatitis-endoscopy, asge-2023-post-ercp-pancreatitis, aga-2020-cpu-pancreatic-necrosis, aga-2018-initial-management-acute-pancreatitis, bsg-2017-common-bile-duct-stones, idsa-2016-candidiasis, banks-2013-revised-atlanta-classification, wu-2008-bisap-score, sages-2026-walled-off-pancreatic-necrosis, aspen-sccm-2016-critical-care-nutrition, iap-2025-acute-pancreatitis]
 ---
 
@@ -88,7 +88,7 @@ sources: [ueg-epc-2026-acute-pancreatitis-pain, acg-2024-acute-pancreatitis, asg
 
 - **FiO₂, non-ventilated:** room air 21% · 2 L/min 25% · 4 L/min 30% · 6–8 L/min 40% · 9–10 L/min 50%.
 - **Chronic renal failure:** score the **further deterioration from baseline** (no formal correction for baseline creatinine ≥1.4 mg/dL [≥134 µmol/L]).
-- **SOFA preferred** in critical care (accounts for inotropic and respiratory support).
+- Modified Marshall is **preferred to SOFA**; SOFA is for patients managed in a critical care unit (accounts for inotropic and respiratory support).
 - **Re-score daily early** (24 h, 48 h, 7 days); persistent SIRS → treat as severe until organ failure declares itself.
 
 **Morphologic classification:** necrotizing AP (usually synonymous with moderately severe/severe) vs interstitial/edematous AP (usually mild). **Pancreatic necrosis** = diffuse or focal nonviable pancreatic parenchyma **>3 cm in size or >30% of the pancreas**.

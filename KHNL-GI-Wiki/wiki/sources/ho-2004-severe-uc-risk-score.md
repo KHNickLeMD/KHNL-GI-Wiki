@@ -3,9 +3,10 @@ title: "Predicting the Outcome of Severe Ulcerative Colitis: Development of a No
 category: source
 tags: [ulcerative-colitis, acute-severe-uc, score, colectomy, prognosis, IBD]
 created: 2026-10-28
-updated: 2026-10-28
+updated: 2026-12-24
 sources: []
 raw: "GI Other Studies/Ho 2004 Severe Ulcerative Colitis Risk Score (Ho Index).pdf"
+verified: 2026-12-24
 ---
 
 ## Bibliographic Info
@@ -15,11 +16,11 @@ raw: "GI Other Studies/Ho 2004 Severe Ulcerative Colitis Risk Score (Ho Index).p
 - **Year:** 2004
 - **Journal/Publisher:** Alimentary Pharmacology & Therapeutics (Blackwell)
 - **DOI:** [10.1111/j.1365-2036.2004.01945.x](https://doi.org/10.1111/j.1365-2036.2004.01945.x)
-- **Type:** retrospective single-centre cohort with derivation of a risk score — **tier 2**
+- **Type:** retrospective cohort (three hospitals) with derivation of a risk score — **tier 2**
 
 ## Summary
 
-The derivation paper for the **Ho index**, a three-variable score computed in the **first 3 days** of intravenous corticosteroid therapy for acute severe ulcerative colitis (ASUC). Retrospective case-note review at a single Edinburgh centre: **1,211 inflammatory bowel disease admissions, January 1995 – March 2002**, narrowed to **245 acute ulcerative colitis (UC) flares**, of which **167 met modified Truelove and Witts criteria**. **Forty per cent failed medical therapy and had a colectomy during that admission.**
+The derivation paper for the **Ho index**, a three-variable score computed in the **first 3 days** of intravenous corticosteroid therapy for acute severe ulcerative colitis (ASUC). Retrospective case-note review at three hospitals (two Edinburgh university teaching hospitals and a district general hospital in Livingston): **1,211 inflammatory bowel disease admissions, January 1995 – March 2002**, narrowed to **245 acute ulcerative colitis (UC) flares**, of which **167 met modified Truelove and Witts criteria**. **Forty per cent failed medical therapy and had a colectomy during that admission.**
 
 Fifty-six variables from the first 3 days were tested. On multiple logistic regression only three survived: **mean stool frequency (MSF) over the first 3 days**, **colonic dilatation within the first 3 days**, and **day-1 serum albumin**. Integer points were assigned by approximating each category's regression coefficient (coefficient for MSF >9 was −4.27 → 4 points; colonic dilatation −3.8 → 4 points).
 
@@ -29,9 +30,11 @@ The explicit aim distinguishes it from its predecessors: the authors note that t
 
 ### The Ho index (Table 4)
 
+*Mean stool frequency bands follow the Final Model text (≤4 · >4 to ≤6 · >6 to ≤9 · >9); Table 4 prints the first two as "<4" and "4 ≤ 6".*
+
 | Variable | Category | Score |
 |---|---|---|
-| **Mean stool frequency** (mean of the first 3 days of therapy) | <4 / 24 h | **0** |
+| **Mean stool frequency** (mean of the first 3 days of therapy) | ≤4 / 24 h | **0** |
 | | >4 to ≤6 / 24 h | **1** |
 | | >6 to ≤9 / 24 h | **2** |
 | | >9 / 24 h | **4** |
@@ -62,9 +65,9 @@ The explicit aim distinguishes it from its predecessors: the authors note that t
 ### Supporting data
 
 - Multivariate odds ratios: **MSF 0.68** (95% CI 0.61–0.78, P < .001) · **colonic dilatation 0.03** (0.00–0.20, P = .001) · **day-1 albumin 1.10** per g/L (1.03–1.15, P = .002). (Directions are "per unit increase", so a higher albumin and a lower stool count protect.)
-- **Colonic dilatation was present in 16 patients (9.6%), 15 of whom came to colectomy** (OR 0.04, 95% CI 0.00–0.29, P < .001) — the single most powerful sign in the cohort, and the reason it carries 4 points on its own.
+- **Colonic dilatation was present in 16 patients (9.6%), 15 of whom came to colectomy** (OR 0.04, 95% CI 0.00–0.29, P < .001).
 - Median admission **26 days for non-responders vs 11 days for responders**; median time to colectomy 9 days after admission (7 days when colonic dilatation was present).
-- **Total parenteral nutrition (TPN) was associated with failure but was excluded from the model** as a marker of severity rather than a predictor — patients given TPN had higher MSF (7.05 vs 6.34), lower albumin (29.1 vs 32.7 g/L) and higher C-reactive protein, and TPN began at a median of 6 days, after the 3-day scoring window.
+- **Total parenteral nutrition (TPN) was associated with failure but was excluded from the model** as a marker of severity rather than a predictor — patients given TPN had higher MSF (7.05 vs overall cohort 6.34), lower albumin (29.1 vs overall 32.7 g/L) and higher C-reactive protein, and TPN began at a median of 6 days, after the 3-day scoring window.
 - Two deaths in the cohort, both post-colectomy (pneumonia; arterial thrombosis of the lower limb).
 
 ## Relevance to Wiki
@@ -79,6 +82,6 @@ The explicit aim distinguishes it from its predecessors: the authors note that t
 - ⚠ **The albumin cut-off is printed two ways inside the paper.** The Final Model text reads **"hypoalbuminaemia (≤30 g/L), score of 1 (or score 0, albumin >30 g/L)"**, while **Table 4 reads "<30 g/L"**. The wiki reproduces Table 4, since Table 4 is the scoring instrument; at exactly 30 g/L the two readings differ by one point.
 - ⚠ **The colonic-dilatation threshold is also printed two ways** — Methods give **≥5.5 cm**, the Table 1 footnote **>5.5 cm**.
 - ⚠ **The cohort's failure count is printed two ways** — the abstract says **67 (40%)**, the Results **68 (40%)**.
-- **Derivation only, retrospective, single centre, and pre-biologic.** Patients were treated 1995–2002; rescue was ciclosporin, and infliximab does not appear. The score was **not externally validated in this paper**, and was derived and tested in the same 167 patients.
+- **Derivation only, retrospective, and pre-biologic.** Patients were treated 1995–2002; rescue was ciclosporin, and infliximab does not appear. The score was **not externally validated in this paper**, and was derived and tested in the same 167 patients.
 - **Colonic dilatation is treated as a scored variable, not an operation.** The authors note that at their institution dilatation "is not an absolute indication" for surgery, which is why it can appear in a prediction model at all; centres that operate on dilatation immediately cannot use the score the same way. Model C (dilatation excluded) still achieved AUC 0.807.
 - ⚠ **Tier 2 (retrospective derivation cohort) → no Anki cards**, per *Guideline-sourced cards only*.

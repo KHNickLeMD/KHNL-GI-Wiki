@@ -3,7 +3,7 @@ title: "Ulcerative Colitis"
 category: disease-script
 tags: [uc, ulcerative-colitis, ibd, 5-asa, biologics, anti-tnf, vedolizumab, asuc, pancolitis, proctitis]
 created: 2026-05-07
-updated: 2026-12-23
+updated: 2026-12-24
 sources: [asge-2025-ibd-endoscopy-consensus, asge-acg-2024-colonoscopy-quality-indicators, aga-2018-functional-gi-symptoms-ibd, acg-2025-uc, aga-2019-mild-moderate-uc, aga-2024-uc-pharm, aga-2024-pouchitis, aga-2023-biomarkers-uc, acg-2019-uc, asge-2015-scenic-ibd-dysplasia, asge-2015-ibd, aga-2026-inpatient-ibd, aga-2026-therapeutic-endoscopy-ibd, aga-2026-cdiff-ibd, aga-2024-intestinal-ultrasound, aga-2024-diet-nutrition-ibd, aga-2024-ibd-malignancy, aga-2024-pregnancy-gi-liver, aga-2024-fmt, aga-2021-ibd-colorectal-dysplasia, ho-2004-severe-uc-risk-score, global-consensus-2025-pregnancy-ibd, aga-2024-ibd-pain, ioibd-2021-stride-ii]
 ---
 
@@ -294,7 +294,7 @@ flowchart TD
 
 | Variable | Category | Points |
 |---|---|---|
-| **Mean** stool frequency over the first 3 days | <4/day · >4–6 · >6–9 · **>9** | **0 · 1 · 2 · 4** |
+| **Mean** stool frequency over the first 3 days | ≤4/day · >4–6 · >6–9 · **>9** | **0 · 1 · 2 · 4** |
 | Colonic dilation (transverse colon **≥5.5 cm**, any time in the first 3 days) | present | **4** |
 | Albumin **<30 g/L** on day 1 | present | **1** |
 

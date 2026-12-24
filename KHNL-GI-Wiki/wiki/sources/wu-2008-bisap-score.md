@@ -3,9 +3,10 @@ title: "The Early Prediction of Mortality in Acute Pancreatitis: a Large Populat
 category: source
 tags: [acute-pancreatitis, bisap, severity, prognosis, score-derivation, mortality]
 created: 2026-10-27
-updated: 2026-10-27
+updated: 2026-12-24
 sources: []
 raw: "GI Other Studies/Wu 2008 BISAP Early Prediction of Mortality Acute Pancreatitis.pdf"
+verified: 2026-12-24
 ---
 
 ## Bibliographic Info
@@ -19,7 +20,7 @@ raw: "GI Other Studies/Wu 2008 BISAP Early Prediction of Mortality Acute Pancrea
 
 ## Summary
 
-The derivation of **BISAP** — the Bedside Index for Severity in Acute Pancreatitis — and the only source in `raw/` that prints its five components. [[acg-2024-acute-pancreatitis]] names BISAP as a prediction tool without listing what is in it.
+The derivation of **BISAP** — the Bedside Index for Severity in Acute Pancreatitis — with its five components. [[acg-2024-acute-pancreatitis]] names BISAP as a prediction tool without listing what is in it.
 
 The score was built specifically to be usable **at the bedside within the first 24 hours**, which is what distinguishes it from what came before: Ranson and the modified Glasgow score need **48 hours** to complete, missing the early therapeutic window, and APACHE II was designed as an intensive-care instrument requiring many parameters not all relevant to pancreatitis. Classification and Regression Tree analysis on 17,922 cases from 212 hospitals identified five variables, each worth **one point**, giving a **0–5** scale; it was then validated on a separate 18,256 cases from 177 hospitals.
 
@@ -72,8 +73,8 @@ Mortality rises steeply across the range — **0.1%–0.5% at a score of 0–1, 
 
 ## Relevance to Wiki
 
-- **[[acute-pancreatitis]]** — closes the page's own declared gap: it stated that "ACG 2024 names BISAP but does not enumerate its components or point values (Wu 2008)". The five components, the thresholds and the mortality bands are now on the page.
-- Pairs with **[[banks-2013-revised-atlanta-classification]]**, ingested in the same pass — Atlanta defines severity by organ failure *after the fact*, BISAP estimates risk *within 24 h*. The two answer different questions and the page keeps them separate.
+- **[[acute-pancreatitis]]** — the five components, thresholds and mortality bands for the BISAP row of the severity-prediction section.
+- Pairs with **[[banks-2013-revised-atlanta-classification]]** — Atlanta defines severity by organ failure *after the fact*, BISAP estimates risk *within 24 h*. The two answer different questions and the page keeps them separate.
 
 ## Contradictions / Open Questions
 

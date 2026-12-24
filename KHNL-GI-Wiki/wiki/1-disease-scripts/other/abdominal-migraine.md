@@ -3,7 +3,7 @@ title: "Abdominal Migraine"
 category: disease-script
 tags: [abdominal-migraine, dgbi, abdominal-pain, episodic-syndromes, migraine, rome-v]
 created: 2026-11-14
-updated: 2026-11-20
+updated: 2026-12-24
 sources: [rome-v-2026-centrally-mediated-gi-pain, rome-v-2026-dgbi]
 quality_reviewed: 2026-11-20
 verified: 2026-11-20
@@ -25,7 +25,7 @@ verified: 2026-11-20
 
 ### Establishing the Diagnosis
 
-- **Definition:** stereotypical paroxysmal episodes of intense, recurrent abdominal pain with associated features such as pallor, headache, nausea and vomiting; episodes last **hours to days** and **resolve completely for weeks to months**; may be associated with migraine headaches or cyclic vomiting syndrome ([[rome-v-2026-centrally-mediated-gi-pain]]).
+- **Definition:** stereotypical paroxysmal episodes of intense, recurrent abdominal pain with associated features such as pallor, headache, nausea and vomiting; episodes last **hours to days** and **resolve completely for weeks to months**; may be associated with migraine headaches or [[cyclic-vomiting-syndrome|cyclic vomiting syndrome (CVS)]] ([[rome-v-2026-centrally-mediated-gi-pain]]).
 - **Rome V placement:** disorder **D2** among the centrally mediated disorders of gastrointestinal (GI) pain — a **new adult diagnosis in Rome V** ([[rome-v-2026-dgbi]]). First described in adults more than 100 years ago; a pediatric Rome diagnosis since Rome II, and still one in Rome V. ([[rome-v-2026-centrally-mediated-gi-pain]])
 
 **Rome V D2 criteria — must include all of the following** ([[rome-v-2026-centrally-mediated-gi-pain]]):
@@ -54,7 +54,7 @@ verified: 2026-11-20
 | Relation to meals/stool | **Not related to eating or defecation** |
 | Migraine history | **70%** have a history of migraine headaches; relief with antimigraine therapy further supports the diagnosis |
 | Prodrome / aura | Behaviour or mood change; flashing lights; photophobia; vasomotor pallor and flushing |
-| Other symptoms | Anorexia and nausea common; **vomiting less severe than in [[cyclic-vomiting-syndrome\|cyclic vomiting syndrome (CVS)]]**; diarrhea may be present |
+| Other symptoms | Anorexia and nausea common; **vomiting less severe than in CVS**; diarrhea may be present |
 | Triggers | Psychological stress, lack of sleep, infection, possibly histamine/tyramine-containing foods |
 
 - **Pediatric data** (no adult epidemiology existed before the Rome V Global Epidemiology and Validation Study): prevalence **1.5%–23%** depending on criteria; first-degree relative with migraine headache in **34%–90%**; personal history of migraine in **24%–57%**.
@@ -75,9 +75,10 @@ verified: 2026-11-20
 - Migraine headache — the third overlapping episodic syndrome (figure below).
 
 ![[abdominal-migraine-2026-episodic-syndrome-overlap-10.png|750x369]]
-*Overlap of the three episodic syndromes — abdominal migraine, cyclic vomiting syndrome and migraine headache — and the features each shares*
+*Overlap of the three episodic syndromes — abdominal migraine, CVS and migraine headache — and the features each shares*
 *Source: figure 4 of [[rome-v-2026-centrally-mediated-gi-pain]], open access (CC BY-NC-ND 4.0)*
 *[[rome-v-2026-centrally-mediated-gi-pain|Rome V 2026: Centrally Mediated Disorders of Gastrointestinal Pain]]*
+*CVS = cyclic vomiting syndrome*
 
 > [!pearl] Stereotypical attacks, completely well in between
 > All three syndromes are episodic and stereotypical. **Weeks to months symptom-free with a negative evaluation between episodes is uncommon in chronic GI disorders** ([[rome-v-2026-centrally-mediated-gi-pain]]).
@@ -87,7 +88,7 @@ verified: 2026-11-20
 - Diagnosis = **fulfilling the Rome V criteria plus an appropriate evaluation** to exclude other explanations. The **paroxysmal nature and stereotypical features usually point to the diagnosis, precluding expensive or invasive investigation** ([[rome-v-2026-centrally-mediated-gi-pain]]).
 - **Screening laboratory investigations:** complete blood count, complete metabolic profile, C-reactive protein, **fecal calprotectin** — to evaluate for inflammatory conditions.
 - **Red flags requiring further evaluation:** weight loss · abnormal screening laboratory studies · abnormal physical examination · blood in the stool · protracted vomiting.
-- **Cross-sectional imaging** — ultrasound, computed tomography or magnetic resonance imaging — is usually performed given the severity of episodes, and **is recommended if it has not been done**.
+- **Cross-sectional imaging** — ultrasound, computed tomography or [[mri-mrcp|magnetic resonance imaging]] — is usually performed given the severity of episodes, and **is recommended if it has not been done**.
 
 > [!pitfall] Don't repeat the workup for a stereotypical attack
 > **Repeat evaluation is not recommended unless the clinical features change** ([[rome-v-2026-centrally-mediated-gi-pain]]).
@@ -119,7 +120,7 @@ Agents used for cephalic migraine, also used for abdominal migraine ([[rome-v-20
 - **Pizotifen:** one double-blind controlled study **in children with abdominal migraine** showed significant improvement in pain severity and days of abdominal pain.
 - **Recommended as for any DGBI:**
   - **Neuromodulators** — tricyclic antidepressant (TCA; desipramine or amitriptyline) or serotonin–noradrenaline reuptake inhibitor (SNRI; duloxetine); dosing for painful DGBI on [[centrally-mediated-abdominal-pain-syndrome]] and [[disorders-of-gut-brain-interaction]]
-  - **Brain–gut behavioral therapies including cognitive behavioral therapy (CBT)** — detail on [[brain-gut-behavioral-therapy]]
+  - **[[brain-gut-behavioral-therapy|Brain–gut behavioral therapies]] including cognitive behavioral therapy (CBT)**
 - Neuromodulators have been found effective for **migraine, abdominal migraine and CVS alike**, which is why the overlap matters therapeutically.
 - Clinical trials of newer antimigraine agents (lasmiditan, galcanezumab, erenumab, fremanezumab) in abdominal migraine are **expected**.
 

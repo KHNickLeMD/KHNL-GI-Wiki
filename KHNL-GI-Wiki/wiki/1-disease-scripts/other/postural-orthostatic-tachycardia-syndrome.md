@@ -3,7 +3,7 @@ title: "Postural Orthostatic Tachycardia Syndrome (POTS)"
 category: disease-script
 tags: [pots, dysautonomia, orthostatic-intolerance, dgbi, gastroparesis, motility, heds]
 created: 2026-10-17
-updated: 2026-11-20
+updated: 2026-12-24
 quality_reviewed: 2026-11-20
 verified: 2026-11-20
 sources: [aga-2025-heds-gi, aga-2024-cvs]
@@ -56,7 +56,7 @@ Three phenotypes, representing different pathophysiologic perturbations leading 
 > Of the GI symptoms in POTS, nausea, abdominal pain and early satiety are the most predictive of abnormal GI motility ([[aga-2025-heds-gi]]).
 
 - Motility findings: two-thirds of 163 patients with POTS and GI symptoms had **abnormal gastric emptying**; increased prevalence of **delayed small bowel transit and hypocontractility** on wireless motility capsule testing; impaired gastric myoelectrical activity and central sensitization proposed as mechanisms for [[disorders-of-gut-brain-interaction|disorder of gut-brain interaction (DGBI)]] symptoms. [[aga-2025-heds-gi]]
-- In a small study, **one-third of patients with POTS reported an [[irritable-bowel-syndrome|irritable bowel syndrome (IBS)]] diagnosis**. Overlap prevalence with hEDS/HSD and MCAS (and its caveats) is on [[hypermobile-ehlers-danlos-syndrome]].
+- In a small study, **one-third of patients with POTS reported an [[irritable-bowel-syndrome|irritable bowel syndrome (IBS)]] diagnosis**. Overlap prevalence with hEDS/HSD and MCAS (and its caveats) is on the hEDS page.
 - Autonomic imbalances including POTS are observed in a substantial subgroup of patients with [[cyclic-vomiting-syndrome|cyclic vomiting syndrome (CVS)]]; **treating POTS may improve overall functional status**. [[aga-2024-cvs]]
 
 ---
@@ -67,10 +67,10 @@ Three phenotypes, representing different pathophysiologic perturbations leading 
 
 - Orthostatic hypotension — its absence is part of the definition.
 - Dehydration, medications, diet, primary anxiety disorder, eating disorders, other medical conditions — explicit exclusions.
-- [[gastroparesis]] and other GI dysmotility — abnormal gastric emptying is common in POTS.
-- [[celiac-disease]] — risk elevated in hEDS/HSD and/or POTS.
-- [[hypermobile-ehlers-danlos-syndrome]] / HSD and [[mast-cell-activation-syndrome]] — overlapping conditions.
-- [[irritable-bowel-syndrome]] and [[functional-dyspepsia]] — DGBI overlap; both may also follow prior infection.
+- [[gastroparesis|Gastroparesis]] and other GI dysmotility.
+- [[celiac-disease|Celiac disease]] — risk elevated in hEDS/HSD and/or POTS.
+- hEDS / HSD and MCAS — overlapping conditions.
+- IBS and [[functional-dyspepsia|functional dyspepsia]] — DGBI overlap; both (like gastroparesis) may also be associated with prior infection.
 
 ---
 
@@ -118,8 +118,8 @@ More severely affected individuals may require pharmacologic treatment. [[aga-20
 ### GI Symptom Management
 
 - **BPA 12:** treat the most prominent GI symptoms and abnormal GI function test results with general DGBI / GI motility treatment, **plus** treatment of any symptoms attributable to POTS.
-- Agents by symptom (nausea/vomiting, abdominal pain, constipation, diarrhea), opioid avoidance, and diets: [[hypermobile-ehlers-danlos-syndrome]] (GI Symptom Management; Nutrition and Diet).
-- Symptoms that worsen with stress **and** maladaptive coping behaviors → early referral for brain-gut hypnotherapy targeting emotional, cognitive, behavioral or **autonomic** aspects of gut-brain axis dysregulation (see [[brain-gut-behavioral-therapy]]).
+- Agents by symptom (nausea/vomiting, abdominal pain, constipation, diarrhea), opioid avoidance, and diets: see the hEDS page (GI Symptom Management; Nutrition and Diet).
+- Symptoms that worsen with stress **and** maladaptive coping behaviors → early referral for [[brain-gut-behavioral-therapy|brain-gut hypnotherapy]] targeting emotional, cognitive, behavioral or **autonomic** aspects of gut-brain axis dysregulation.
 
 ---
 

@@ -3,9 +3,10 @@ title: "Classification of Acute Pancreatitis — 2012: Revision of the Atlanta C
 category: source
 tags: [acute-pancreatitis, atlanta-classification, severity, organ-failure, modified-marshall, necrosis, pancreatic-collections, consensus]
 created: 2026-10-27
-updated: 2026-10-27
+updated: 2026-12-24
 sources: []
 raw: "GI Guidelines/Other/Banks 2013 Revised Atlanta Classification Acute Pancreatitis.pdf"
+verified: 2026-12-24
 ---
 
 ## Bibliographic Info
@@ -19,11 +20,11 @@ raw: "GI Guidelines/Other/Banks 2013 Revised Atlanta Classification Acute Pancre
 
 ## Summary
 
-The **Revised Atlanta Classification**, and the source of the vocabulary every acute pancreatitis guideline since has used. Produced by an international, web-based, three-round consensus across 11 national and international pancreatic societies, it replaced the 1992 Atlanta definitions, whose descriptions of pancreatic and peripancreatic collections had "proved confusing and not universal".
+The **Revised Atlanta Classification**, and the source of the vocabulary every acute pancreatitis guideline since has used. Produced by an international, web-based, three-round consensus across 11 national and international pancreatic societies, it replaced the 1992 Atlanta definitions, some of whose definitions "proved confusing"; the side box calls the earlier collection terminology "confusing and not universal".
 
-Three things come from this document and nowhere else in `raw/`. First, the **per-domain cut-points of the modified Marshall score** (Table 1) — the instrument by which organ failure, and therefore severity, is actually assigned. [[acg-2024-acute-pancreatitis]] names the score and sets the threshold at ≥2 but does not print the bands. Second, the **four collection definitions** with their contrast-enhanced computed tomography (CECT) criteria — acute peripancreatic fluid collection (APFC), pancreatic pseudocyst, acute necrotic collection (ANC), walled-off necrosis (WON) — which exist to stop an ANC being called a pseudocyst and drained as one. Third, the **time axis** that makes the collection names meaningful: the 4-week line between APFC/ANC and pseudocyst/WON, and the 48-hour line between transient and persistent organ failure.
+Three things come from this document. First, the **per-domain cut-points of the modified Marshall score** (Table 1) — the instrument by which organ failure, and therefore severity, is actually assigned. [[acg-2024-acute-pancreatitis]] names the score and sets the threshold at ≥2 but does not print the bands. Second, the **four collection definitions** with their contrast-enhanced computed tomography (CECT) criteria — acute peripancreatic fluid collection (APFC), pancreatic pseudocyst, acute necrotic collection (ANC), walled-off necrosis (WON) — which keep an ANC from being called a pseudocyst. Third, the **time axis** that makes the collection names meaningful: the 4-week line between APFC/ANC and pseudocyst/WON, and the 48-hour line between transient and persistent organ failure.
 
-Severity has three grades, and the discriminator is **organ failure, not morphology**: mild (no organ failure, no complications), moderately severe (**transient** organ failure resolving within 48 h, and/or local or systemic complications), severe (**persistent** organ failure >48 h, single or multiple). Local complications alone never define severity. The document is explicit that severity in the early phase is **re-assessed daily** — the convenient points are 24 h, 48 h and 7 days — because a patient whose organ failure has not yet declared itself is treated as potentially severe until it does.
+Severity has three grades, and the discriminator is **organ failure, not morphology**: mild (no organ failure, no complications), moderately severe (**transient** organ failure resolving within 48 h, and/or local or systemic complications), severe (**persistent** organ failure >48 h, single or multiple). Local complications alone never define severity. The document is explicit that severity in the early phase is **re-assessed daily** — the convenient points are 24 h, 48 h and 7 days — because a patient with organ failure within the first 24 h does not have mild pancreatitis and is classified and treated initially as potentially severe until its duration is known.
 
 The classification also fixes two terms readers still carry. **"Pancreatic abscess" is abandoned** — the 1992 term for a localised collection of pus without significant necrosis, dropped because it is confusing and was never widely adopted. And **a pseudocyst in acute pancreatitis is extremely rare**: once solid necrotic material is present in a fluid-filled cavity, the collection is an ANC or WON, not a pseudocyst.
 
@@ -51,7 +52,7 @@ The classification also fixes two terms readers still carry. **"Pancreatic absce
 - † Cardiovascular scoring is **off inotropic support**.
 - **Pre-existing chronic renal failure:** the score depends on the extent of **further deterioration from baseline**; **no formal correction exists** for a baseline creatinine ≥134 µmol/L or ≥1.4 mg/dL.
 - **FiO₂ estimation for non-ventilated patients** (same table): room air 21% · 2 L/min 25% · 4 L/min 30% · 6–8 L/min 40% · 9–10 L/min 50%.
-- Why this score and not SOFA: modified Marshall is simple, internationally applicable, usable **on presentation and repeated daily**, and does not depend on intensive-care data. **SOFA is preferred for patients managed in critical care**, where inotropic and respiratory support are accounted for.
+- Why this score and not SOFA: modified Marshall is simple, internationally applicable, usable **on presentation and repeated daily**, and is **preferred to SOFA**, which is for patients managed in a critical care unit and accounts for inotropic and respiratory support.
 
 **Severity — three grades (Box 3)**
 
@@ -64,7 +65,7 @@ The classification also fixes two terms readers still carry. **"Pancreatic absce
 - **Transient = <48 h · persistent = >48 h.** Organ failure in more than one system is **multiple organ failure (MOF)**.
 - Mild acute pancreatitis: usually discharged in the early phase, imaging usually unnecessary, **mortality very rare**.
 - Moderately severe: mortality **far less** than severe; may resolve without intervention or need prolonged specialist care.
-- Severe: persistent organ failure usually develops in the first few days; **mortality 36%–50%**; infected necrosis on top of persistent organ failure carries "extremely high mortality".
+- Severe: persistent organ failure developing within the first few days → mortality reported **as great as 36%–50%**; infected necrosis on top of persistent organ failure carries "extremely high mortality".
 - **Severity is dynamic and must be reassessed** — on admission a patient without organ failure is mild, but if organ failure develops the grade changes; convenient re-evaluation points are **24 h, 48 h and 7 days**.
 - **Persistent SIRS predicts persistent organ failure**: when SIRS is present and persistent, the patient "should be treated as if they have severe acute pancreatitis".
 
@@ -83,7 +84,7 @@ The classification also fixes two terms readers still carry. **"Pancreatic absce
 **Two types of acute pancreatitis**
 
 - **Interstitial oedematous pancreatitis** — the majority; diffuse (occasionally localised) enlargement from inflammatory oedema, with relatively homogeneous parenchymal enhancement on CECT. Symptoms usually resolve within the first week.
-- **Necrotising pancreatitis** — about **5%–10%**; most commonly involves **both pancreas and peripancreatic tissue**, less commonly peripancreatic tissue alone, and **rarely the parenchyma alone**. Perfusion changes **evolve over several days**, so an **early CECT underestimates the eventual extent** — after the first week a non-enhancing area should be considered necrosis.
+- **Necrotising pancreatitis** — about **5%–10%**; most commonly involves **both pancreas and peripancreatic tissue**, less commonly peripancreatic tissue alone, and **rarely the parenchyma alone**. Perfusion changes **evolve over several days**, so an **early CECT may underestimate the eventual extent** — after the first week a non-enhancing area should be considered necrosis.
 - **Peripancreatic necrosis alone** carries higher morbidity and intervention rates than interstitial oedematous pancreatitis.
 - **Infected necrosis** — presumed when there is **extraluminal gas** in the pancreatic or peripancreatic tissues on CECT, or when image-guided fine-needle aspiration (FNA) is positive on Gram stain or culture. **No absolute correlation** between the extent of necrosis and the risk or timing of infection; infection is **rare during the first week**. ⚠ **"Pancreatic abscess" is not used** in this classification.
 
@@ -96,7 +97,7 @@ The classification also fixes two terms readers still carry. **"Pancreatic absce
 | **ANC** — acute necrotic collection | **<4 weeks**, necrotising pancreatitis only | **Fluid *and* necrosis**, heterogeneous, varying non-liquid density | **No definable wall**; intrapancreatic and/or extrapancreatic |
 | **WON** — walled-off necrosis | Usually **>4 weeks** | Heterogeneous, liquid and non-liquid, often loculated | **Mature, well defined, completely encapsulated** inflammatory wall |
 
-- **The pseudocyst/ANC distinction is the one that matters for drainage** — "when there is solid necrotic material within a largely fluid-filled cavity, the term pseudocyst should not be used".
+- **Pseudocyst vs ANC** — "when there is evident solid necrotic material within a largely fluid-filled cavity, the term pseudocyst should not be used".
 - **Pseudocyst in acute pancreatitis is extremely rare**; a pseudocyst does **not** result from an ANC. It may also arise from **disconnected duct syndrome**, where necrosis of the neck or body isolates a viable distal remnant.
 - Within the first week APFC and ANC can look alike (both fluid density); the distinction becomes clear after the first week.
 - An APFC that resolves or stays asymptomatic needs **no treatment** and does **not** itself constitute severe pancreatitis.
@@ -116,7 +117,7 @@ The classification also fixes two terms readers still carry. **"Pancreatic absce
 
 ## Relevance to Wiki
 
-- **[[acute-pancreatitis]]** — closes the page's own declared gap: it stated that [[acg-2024-acute-pancreatitis]] "names the modified Marshall score but does not reproduce its per-domain point cut-points (they are in the Atlanta 2012 revision, Banks et al.)". Table 1 is now on the page.
+- **[[acute-pancreatitis]]** — the modified Marshall per-domain cut-points (Table 1) for organ-failure and severity assignment.
 - The page's severity grades, phase definitions and collection names already match this document (via ACG 2024); this source is their origin and does not displace them.
 - The four collection definitions belong with the collections section of [[acute-pancreatitis]], which already names all four; this source supplies the **CECT criteria that separate them** — above all APFC from ANC, and pseudocyst from WON. **[[disconnected-pancreatic-duct-syndrome]]** is named here as a route to a late pseudocyst.
 - **[[aga-2020-cpu-pancreatic-necrosis]]**, **[[asge-2016-pancreatic-fluid-collections]]** and [[acg-2024-acute-pancreatitis]] all use this vocabulary; nothing in it conflicts with them.
@@ -125,6 +126,5 @@ The classification also fixes two terms readers still carry. **"Pancreatic absce
 
 - **No contradiction with [[acg-2024-acute-pancreatitis]]** — ACG 2024 adopts this classification wholesale. This document supplies the arithmetic ACG leaves out.
 - ⚠ **This is a classification, not a management guideline**, and says so in its own text. It defines severity and morphology; it prescribes no treatment, and its risk-marker list is explicitly **not** a severity definition.
-- **The renal domain has no correction for baseline chronic kidney disease** — the document states plainly that "no formal correction exists" for a baseline creatinine ≥134 µmol/L (≥1.4 mg/dL), leaving the score's renal points unreliable in exactly the patients most likely to score on them.
-- **Table 5, the CECT reporting framework** referenced by online appendix 2, is **not reproduced in the file in `raw/`** — the appendix text describes what to report (items A–D above), which is what reached the wiki.
+- **The renal domain has no correction for baseline chronic kidney disease** — the document states plainly that "no formal correction exists" for a baseline creatinine ≥134 µmol/L (≥1.4 mg/dL); the score depends on the extent of further deterioration of baseline renal function.
 - **The ≥2 threshold is per system, not a sum.** A patient scoring 1 in all three systems has **no organ failure** by this definition.

@@ -3,9 +3,10 @@ title: "USMSTF 2020: Endoscopic Recognition and Management Strategies for Malign
 category: source
 tags: [malignant-polyp, submucosal-invasion, colorectal-cancer, polypectomy, emr, esd, nice-classification, jnet, kudo, paris-classification, laterally-spreading-tumor, haggitt, kikuchi, histology, lymph-node-metastasis, tumor-budding]
 created: 2026-05-19
-updated: 2026-10-04
+updated: 2026-12-24
 sources: []
 raw: "GI Guidelines/ACG/USMSTF 2020 Endoscopic Recognition and Management Strategies for Malignant Colorectal Polyps.pdf"
+verified: 2026-12-24
 ---
 
 ## Bibliographic Info
@@ -13,7 +14,7 @@ raw: "GI Guidelines/ACG/USMSTF 2020 Endoscopic Recognition and Management Strate
 - **Article:** [Shaukat A, Kaltenbach T, Dominitz JA, Robertson DJ, Anderson JC, Cruise M, Burke CA, Gupta S, Lieberman D, Syngal S, Rex DK. USMSTF 2020: Endoscopic Recognition and Management Strategies for Malignant Colorectal Polyps. Am J Gastroenterol 2020;115:1751–1767. <https://doi.org/10.14309/ajg.0000000000001013>.](https://doi.org/10.14309/ajg.0000000000001013)
 - **Authors:** Shaukat A, Kaltenbach T, Dominitz JA, Robertson DJ, Anderson JC, Cruise M, Burke CA, Gupta S, Lieberman D, Syngal S, Rex DK
 - **Year:** 2020
-- **Journal/Publisher:** Am J Gastroenterol 2020;115:1751–1767 (published online November 4, 2020); published jointly in *Gastroenterology* and *Gastrointestinal Endoscopy* — identical text
+- **Journal/Publisher:** Am J Gastroenterol 2020;115:1751–1767 (published online November 4, 2020); published jointly in *Gastroenterology* and *Gastrointestinal Endoscopy*
 - **DOI:** [10.14309/ajg.0000000000001013](https://doi.org/10.14309/ajg.0000000000001013)
 - **Type:** guideline — US Multi-Society Task Force on Colorectal Cancer (USMSTF; American College of Gastroenterology, American Gastroenterological Association, American Society for Gastrointestinal Endoscopy)
 
@@ -100,7 +101,7 @@ raw: "GI Guidelines/ACG/USMSTF 2020 Endoscopic Recognition and Management Strate
 | Subtype | Surface | SMI risk (source data) |
 |---|---|---|
 | LST-G, homogeneous (even-sized nodules) | Granular, nodular | **<2%**; can grow very large; low fibrosis risk |
-| LST-G, mixed-sized nodules | Granular, one or more larger nodules | **7.1%** if <20 mm, **38%** if larger (cut-point printed as >20 mm in one passage, >30 mm in another); invasion usually under the largest nodule |
+| LST-G, mixed-sized nodules | Granular, one or more larger nodules | **7.1%** if <20 mm, **38%** if larger (submucosal invasion for >20 mm in one passage; **deep** submucosal invasion for >30 mm in another); invasion usually under the largest nodule |
 | LST-NG, flat elevated | Smooth | **6.4%** (10–19 mm), **10.4%** (20–29 mm) |
 | LST-NG, pseudodepressed | Smooth, depressed area | **27.8%** (10–19 mm), **41.4%** (20–29 mm); often multifocal invasion |
 
@@ -115,7 +116,7 @@ raw: "GI Guidelines/ACG/USMSTF 2020 Endoscopic Recognition and Management Strate
 - **NICE 3:** validation, 80 images, 5 expert endoscopists — any 1 of the 3 NICE-3 features (color, vessels, surface) → **94% accuracy, 96% negative predictive value (NPV)** for deep SMI.
 - **Kudo V:** 479 patients with polyps ≥20 mm — deep SMI in **56% (14/25)** with pit pattern V vs 4%–5% with other patterns.
 - Follow-up, 2,693 lesions: Kudo V strongest factor for overt SMI cancer — odds ratio (OR) printed as 1.42 with 95% confidence interval (CI) 8.57–23.4 (point estimate falls outside its CI as printed); specificity 97%, sensitivity 40%, accuracy 93%.
-- **Kudo VN** meta-analysis (20 studies; sub-analysis 1,623 lesions from 4 studies): pooled sensitivity **90.4%** (95% CI 79.7–95.7), specificity **88.4%** (82.9–92.3).
+- **Kudo pit pattern** meta-analysis (20 studies; sub-analysis 1,623 lesions from 4 studies): pooled sensitivity **90.4%** (95% CI 79.7–95.7), specificity **88.4%** (82.9–92.3).
 - NICE 3 / Kudo VN often coincide with surface ulceration and irregularity.
 - **Nonpedunculated + NICE 3 or Kudo VN** → biopsy the area of surface disruption, tattoo unless in/near cecum, direct to surgery.
 - **Pedunculated (0-Ip) + deep-SMI features** → still endoscopic resection: overall histology may be favorable. Resect *en bloc* through the stalk; pathology bivalves through head and stalk.
@@ -323,8 +324,8 @@ raw: "GI Guidelines/ACG/USMSTF 2020 Endoscopic Recognition and Management Strate
 - **Margin <1 mm** — this document: margin ≥1 mm (ideally 2 mm) favorable; <1 mm unfavorable, especially for pedunculated polyps (Rec 4b). AGA 2025 cites newer multicenter data showing no significant rise in local recurrence at 0.1–1 mm without tumor budding; unsettled.
 - **LVI rank** — here LVI is one of five equal criteria; AGA 2025 calls LVI the strongest LNM predictor.
 - **Tumor budding definition** — this document's text uses clusters of ≤5 cells; the ITBCC definition it cites (and AGA 2025) uses ≤4 cells and grades Bd1–3. This document gives no Bd cut-off.
-- **Deep-SMI threshold wording** — text and Rec framing: ≥1 mm; Figure 9 footnote: >1 mm.
-- **LST-G mixed-nodule size cut-point** — 38% SMI reported for lesions >20 mm in one passage, >30 mm in another.
+- **Deep-SMI threshold wording** — text: ≥1 mm (>1 mm in some study passages); Figure 9 footnote: >1 mm; the recommendations state no depth threshold.
+- **LST-G mixed-nodule size cut-point** — 38% reported as submucosal invasion for lesions >20 mm in one passage and as **deep** submucosal invasion for >30 mm in another.
 - **0-IIc SMI rate** — 61% (3,680 lesions) here vs 27%–35.9% in [[usmstf-2020-endoscopic-removal]]; different series and denominators.
 - **Pseudodepressed LST-NG** — 27.8%/41.4% by size band here vs ~31.6% overall in [[usmstf-2020-endoscopic-removal]]; consistent in range.
 - **Printed statistics with internal errors** — Kudo V OR 1.42 with 95% CI 8.57–23.4; tumor-budding RR CI "3.6–1"/"3.6–2". Treat these figures with caution.

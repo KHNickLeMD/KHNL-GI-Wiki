@@ -3,9 +3,10 @@ title: "Aggressive or Moderate Fluid Resuscitation in Acute Pancreatitis (WATERF
 category: source
 tags: [acute-pancreatitis, fluid-resuscitation, lactated-ringers, rct]
 created: 2026-07-01
-updated: 2026-10-30
+updated: 2026-12-24
 sources: [demadaria-2022-waterfall]
 raw: "GI RCTs/Aggressive or Moderate Fluid Resuscitation in Acute Pancreatitis WATERFALL Trial.pdf"
+verified: 2026-12-24
 ---
 
 ## Bibliographic Info
@@ -34,10 +35,10 @@ The trial was **halted at the first planned interim analysis** (249 patients ana
 | At 0 hr | Bolus **20 mL/kg**, then infusion **3 mL/kg/hr** | Infusion **1.5 mL/kg/hr**, preceded by a **10 mL/kg bolus only if hypovolemic** |
 | At 3 hr | Safety checkpoint — suspected fluid overload → decrease or stop infusion | Same safety checkpoint |
 | At 12, 24, 48, 72 hr — hypovolemia | Bolus 20 mL/kg, then 3 mL/kg/hr; extra 20 mL/kg boluses if urine output <0.5 mL/kg/hr or systolic blood pressure <90 mm Hg | Bolus 10 mL/kg, then 1.5 mL/kg/hr; extra 10 mL/kg boluses for the same triggers |
-| At 12, 24, 48, 72 hr — normovolemia | 3 mL/kg/hr; stop after **48 hr** if oral feeding tolerated >8 hr | 1.5 mL/kg/hr; stop after **20 hr** if oral feeding tolerated >8 hr |
+| At 12, 24, 48, 72 hr — normovolemia | **1.5 mL/kg/hr**; stop after **48 hr** if oral feeding tolerated >8 hr | 1.5 mL/kg/hr; stop after **20 hr** if oral feeding tolerated >8 hr |
 | At 12, 24, 48, 72 hr — suspected fluid overload | Decrease or stop; same 48-hr stop rule | Decrease or stop; same 20-hr stop rule |
 
-- Oral feeding started at 12 hr if the Patient-Reported Outcome Scale in Acute Pancreatitis (PAN-PROMISE) pain intensity was <5 (scale 0–70, higher = worse); fluids stopped once oral intake was tolerated for 8 hr.
+- Oral feeding started at 12 hr if the Patient-Reported Outcome Scale in Acute Pancreatitis (PAN-PROMISE) abdominal pain intensity was <5 (range 0–10 per symptom; overall score 0–70, higher = worse); fluids stopped once oral intake was tolerated for 8 hr.
 - Median lactated Ringer's delivered over the first 48 hr: **7.8 L** (interquartile range [IQR] 6.5–9.8) aggressive vs **5.5 L** (IQR 4.0–6.8) moderate; the largest between-group difference in volume was in the first 12 hr.
 
 ### Outcomes
@@ -57,7 +58,7 @@ The trial was **halted at the first planned interim analysis** (249 patients ana
 ## Contradictions / Open Questions
 
 - **Direction of the recommendation agrees with [[acg-2024-acute-pancreatitis]]; the vocabulary does not.** The trial's *moderate* arm is numerically what ACG 2024 prints as "moderately aggressive" hydration — initial rate no more than 1.5 mL/kg/hr without hypovolemia, 10 mL/kg bolus if hypovolemic. But ACG 2024 is explicitly skeptical of **goal-directed** therapy, finding insufficient evidence that it improves organ failure, infected necrosis, or mortality, whereas both WATERFALL arms were goal-directed at fixed checkpoints.
-- Older observational data and small trials favoring vigorous hydration are superseded by this RCT.
+- Earlier trials gave conflicting results; the authors state these findings do not support guidelines then recommending early aggressive resuscitation.
 - **Underpowered for efficacy** — terminated at the first of two planned interim analyses, so the efficacy comparison is not definitive; the data and safety monitoring board judged that a much larger trial would expose many more patients to fluid overload.
 - Open-label design; blinding was impractical because physicians had to titrate fluid to volume status.
 - Patients with baseline organ failure were excluded, so resuscitation of **established** moderately severe or severe AP is not addressed. A mandated minimum of 48 hr (aggressive) and 20 hr (moderate) of intravenous fluid in patients already tolerating oral intake may not reflect real-world practice; the authors call for trials of still more restrictive strategies.

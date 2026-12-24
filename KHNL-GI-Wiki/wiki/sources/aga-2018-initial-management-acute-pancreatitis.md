@@ -3,9 +3,10 @@ title: "American Gastroenterological Association Institute Guideline on Initial 
 category: source
 tags: [pancreas, acute-pancreatitis, fluid-resuscitation, nutrition, ercp, cholecystectomy, aga, guideline, grade]
 created: 2026-09-24
-updated: 2026-09-24
+updated: 2026-12-24
 sources: []
 raw: "GI Guidelines/AGA/AGA 2018 Initial Management of Acute Pancreatitis.pdf"
+verified: 2026-12-24
 ---
 
 ## Bibliographic Info
@@ -22,7 +23,7 @@ Short, tightly scoped American Gastroenterological Association (AGA) Institute g
 
 **Scope exclusions are explicit and matter.** The guideline does **not** address diagnosis (no laboratory or radiographic diagnostic questions) and does **not** address late complications such as management of pancreatic fluid collections. Anything on those topics must come from another source.
 
-Eight recommendations are issued across five management domains: fluid therapy, prophylactic antibiotics, urgent endoscopic retrograde cholangiopancreatography (ERCP), nutrition, and same-admission cholecystectomy plus alcohol intervention. **Four are Strong recommendations, all with moderate quality evidence** — early oral feeding, enteral over parenteral nutrition, same-admission cholecystectomy, and brief alcohol intervention. The remaining four are Conditional and rest on low or very low quality evidence.
+Eight recommendations are issued across five management domains: fluid therapy, prophylactic antibiotics, urgent endoscopic retrograde cholangiopancreatography (ERCP), nutrition, and same-admission cholecystectomy plus alcohol intervention. **Four are Strong recommendations, all with moderate quality evidence** — early oral feeding, enteral over parenteral nutrition, same-admission cholecystectomy, and brief alcohol intervention. The remaining five graded statements (1A, 1B, 2, 3, 6) are Conditional and rest on low or very low quality evidence.
 
 The guideline's practical thrust is that three long-held management paradigms are unsupported: **bowel rest, prophylactic antibiotics, and routine urgent ERCP in biliary pancreatitis without cholangitis**. Against these it sets strongly-recommended positive actions — feed early, feed enterally, take the gallbladder out before discharge, and counsel about alcohol during the admission. Where the evidence genuinely runs out, the panel says so rather than guessing: it makes **no recommendation on normal saline vs Ringer's lactate**, and states that the lack of randomized controlled trial (RCT) evidence on the **optimal initial rate, volume, and duration** of fluid resuscitation left it unable to make any specific recommendation on those parameters.
 
@@ -120,6 +121,6 @@ The guideline's practical thrust is that three long-held management paradigms ar
 ## Contradictions / Open Questions
 
 - **Source priority: [[acg-2024-acute-pancreatitis]] is newer within the same tier and governs where the two disagree.** AGA 2018's distinctive contribution is the explicit *refusal* to specify fluid rate/volume/duration and to choose between normal saline and Ringer's lactate — later sources on the wiki do take positions here, and the AGA position should be read as a 2018 evidence state, not a standing disagreement.
-- **[[demadaria-2022-waterfall]] (WATERFALL RCT) post-dates this guideline** and bears directly on the aggressive-vs-moderate fluid question the panel declined to answer. Tier-2 primary research cannot overwrite a tier-1 guideline, but AGA 2018 explicitly anticipated that "current intensive study of this topic may lead to changing this recommendation in the near future" — so the two are not in conflict so much as sequential.
+- **[[demadaria-2022-waterfall]] (WATERFALL RCT) post-dates this guideline** and bears directly on the aggressive-vs-moderate fluid question the panel declined to answer. Tier-2 primary research cannot overwrite a tier-1 guideline. (AGA 2018's "current intensive study of this topic may lead to changing this recommendation" refers to Ringer's lactate vs normal saline, not fluid rate.)
 - **Recommendation 6 is worded two different ways inside the same document** (NG/NJ in Table 3 vs nasogastric/nasoenteral in the body). Recorded above; the body wording is broader and is the one applied.
 - **This guideline does not address diagnosis or late complications.** Severity-prediction scores in particular are named only as a knowledge gap — the panel states there is a dearth of evidence on the clinical impact of *any* particular severity prediction tool, and grades none of them. No score cut-point on any wiki page may be attributed to this source.
