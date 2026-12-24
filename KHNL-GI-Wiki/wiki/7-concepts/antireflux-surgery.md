@@ -3,11 +3,13 @@ title: "Antireflux Surgery"
 category: concept
 tags: [gerd, antireflux-surgery, fundoplication, nissen, msa, linx, tif, ctif, stretta, foregut, hiatal-hernia]
 created: 2026-06-01
-updated: 2026-11-19
+updated: 2026-12-24
+quality_reviewed: 2026-12-24
+verified: 2026-12-24
 sources: [sages-2024-hiatal-hernia-surgery, sages-2013-hiatal-hernia, sages-2021-gerd-surgery, acg-2021-gerd, asge-2024-gerd, padova-2025-hrm-antireflux, afs-2023-transoral-incisionless-fundoplication, afs-2024-ge-valve-after-antireflux-surgery, afs-2022-egj-integrity-classification, esge-2020-gi-motility-part-2]
 ---
 
-*Surgical and endoscopic mechanical therapy for [[gerd|gastroesophageal reflux disease (GERD)]] — fundoplication, magnetic sphincter augmentation (MSA), and incisionless endoscopic alternatives ([[transoral-incisionless-fundoplication|transoral incisionless fundoplication (TIF)]]/combined hiatal hernia repair + TIF [cTIF]). Selection turns on **objective GERD confirmation**, **hiatal hernia size**, and **[[reflux-testing|Hill grade]]**; technique choice is largely values-based.*
+*Surgical and endoscopic mechanical therapy for [[gerd|gastroesophageal reflux disease (GERD)]]: fundoplication, magnetic sphincter augmentation (MSA), Roux-en-Y gastric bypass (RYGB), and [[transoral-incisionless-fundoplication|transoral incisionless fundoplication (TIF)]] alone or combined with hiatal hernia repair (cTIF).*
 
 ## Contents
 - [[#Patient Selection]]
@@ -17,7 +19,14 @@ sources: [sages-2024-hiatal-hernia-surgery, sages-2013-hiatal-hernia, sages-2021
 - [[#Technique Decisions]]
   - [[#Hiatal Hernia Repair — the Steps that Define an Adequate Operation]]
     - [[#Postoperative Course after Hiatal Hernia Repair]]
+- [[#Other Antireflux Operations]]
+  - [[#Magnetic Sphincter Augmentation]]
+  - [[#Roux-en-Y Gastric Bypass]]
 - [[#Endoscopic Alternatives]]
+  - [[#TIF 2.0]]
+  - [[#cTIF]]
+  - [[#Stretta]]
+  - [[#Other Endoscopic Devices]]
 - [[#Outcomes and Adverse Effects]]
 - [[#Postoperative Evaluation]]
   - [[#Endoscopic Assessment of the Post-Surgical GE Valve]]
@@ -28,236 +37,285 @@ sources: [sages-2024-hiatal-hernia-surgery, sages-2013-hiatal-hernia, sages-2021
 
 ## Patient Selection
 
-Surgery is **not** for undifferentiated heartburn — GERD must be objectively confirmed first (see [[reflux-testing]]).
+Confirm GERD objectively first ([[reflux-testing]]). American College of Gastroenterology (ACG) 2021 ([[acg-2021-gerd]]) unless noted; strength / evidence quality:
 
-| Indication | Recommendation | Strength / Evidence |
+| Patient | Option | Grade |
 |---|---|---|
-| Los Angeles (LA) grade C/D erosive esophagitis, large hiatal hernia ᵃ, or troublesome regurgitation | **Antireflux surgery** | Strong / Moderate ([[acg-2021-gerd]]) |
-| Regurgitation-predominant GERD, as alternative to fundoplication | **MSA (LINX)** | Strong / Moderate ([[acg-2021-gerd]]) |
-| Confirmed chronic or refractory GERD in adults | Fundoplication suggested **over** continued long-term medical management | Conditional / Very Low ([[sages-2021-gerd-surgery]]) |
+| Objective GERD, especially Los Angeles (LA) grade C/D esophagitis, large hiatal hernia, and/or persistent troublesome symptoms | **Antireflux surgery** by an experienced surgeon, as a long-term option | Strong / Moderate |
+| LA grade C/D esophagitis | Indefinite [[proton-pump-inhibitors\|proton pump inhibitor (PPI)]] **or** antireflux surgery | Strong / Moderate |
+| Regurgitation as main PPI-refractory symptom + abnormal reflux on objective testing | Consider antireflux surgery or TIF | Conditional / Low |
+| Regurgitation, failed medical management | Consider **MSA** as alternative to laparoscopic fundoplication | Strong / Moderate |
+| Obesity, candidate for bypass, accepts its risks and lifestyle changes | Consider **RYGB** | Conditional / Low |
+| Troublesome regurgitation or heartburn, declines surgery, **no** LA C/D, **no** hernia >2 cm | Consider **TIF** | Conditional / Low |
+| Extraesophageal reflux disease | Surgical or endoscopic procedure **only** with objective reflux | Conditional / Low |
+| Adults with confirmed chronic or chronic refractory GERD ([[sages-2021-gerd-surgery\|Society of American Gastrointestinal and Endoscopic Surgeons (SAGES) 2021]]) | Fundoplication suggested **over** continued medical therapy | Conditional / Very low |
 
-ᵃ ⚠ **"Large" is not quantified by [[acg-2021-gerd]]** — it states the indication without a size. The **>2 cm** boundary in the procedure-choice table below is [[asge-2024-gerd]]'s threshold for routing **TIF vs cTIF/surgery**, a different decision; treat the American College of Gastroenterology (ACG) indication as qualitative.
-
-- **MSA caveat:** concern for dysphagia when placed in patients with [[ineffective-esophageal-motility|dysmotility]] ([[acg-2021-gerd]]) — one reason preoperative [[high-resolution-manometry|high-resolution manometry (HRM)]] is mandatory.
+- ACG 2021 does not quantify a "large" hernia.
 
 ### Procedure Choice by Anatomy
 
-The hiatal hernia size + Hill grade pair is the operative decision point ([[asge-2024-gerd]]):
+American Society for Gastrointestinal Endoscopy (ASGE) 2025 pairs hernia size with [[reflux-testing#Gastroesophageal Flap Valve: Hill Grade|Hill grade]] ([[asge-2024-gerd]]):
 
 | Hiatal hernia | Hill grade | Option |
 |---|---|---|
-| **≤2 cm** | **I or II** | TIF 2.0 (Conditional / Low) — or Stretta if TIF and surgical fundoplication are unavailable/infeasible (Best Practice Advice only) |
-| **>2 cm** | **III or IV** | cTIF after multidisciplinary review (Conditional / Very Low), or surgical fundoplication |
+| **≤2 cm** | **I or II** | Evaluate for TIF 2.0 (Conditional / Low); Stretta (hernia <2 cm) only if TIF and surgical fundoplication are unavailable or infeasible (Best Practice Advice) |
+| **>2 cm** | **III or IV** | Evaluate for cTIF in multidisciplinary review (Conditional / Very low), or surgical fundoplication |
 
-- **Hill grade I–IV criteria** are tabulated, with the figure, on [[reflux-testing#Gastroesophageal Flap Valve: Hill Grade|reflux testing]] (from American Gastroenterological Association [AGA] 2024 Figure 2); [[asge-2024-gerd]] drives the TIF-vs-cTIF choice off Hill grade but cites Hill & Kozarek 1996 without printing the grades. The **hernia-size limb** is fully specified (measured two ways, below). The Los Angeles A–D criteria, which govern indications, mucosal contraindications, and when pH testing may be skipped, are shown in [[acg-2025-egd-quality|ACG/American Society for Gastrointestinal Endoscopy (ASGE) 2025]] **Figure 2, "Los Angeles classification scheme for erosive esophagitis"** and [[aga-2024-upper-endoscopy-quality|AGA 2024]] Figure 2.
-- TIF 2.0 candidates must also meet **≥1** of: chronic GERD ≥6 months, long-term [[proton-pump-inhibitors|proton pump inhibitor (PPI)]] use ≥6 months, refractory GERD, regurgitation-predominant GERD, or patient preference to avoid long-term PPI ([[asge-2024-gerd]]).
-- **Measure the hernia in two dimensions** — axial length **and** greatest transverse diameter of the diaphragmatic hiatus; either one >2 cm pushes to cTIF/LARS ([[afs-2023-transoral-incisionless-fundoplication]]).
-- **Sizing caution:** hernia size at laparoscopic repair is **often larger than it appeared endoscopically** — apply extra caution even when it measures <2 cm on [[upper-endoscopy|esophagogastroduodenoscopy (EGD)]] ([[afs-2023-transoral-incisionless-fundoplication]]).
-- The **American Foregut Society (AFS) endoscopic esophagogastric junction (EGJ) classification** (axial length **L**, hiatal aperture diameter **D**, flap valve present/absent **F**) is **not yet a selection criterion** — the society states it requires validation in independent studies first ([[afs-2022-egj-integrity-classification]]). Grades and the measurement technique: [[reflux-testing#EGJ Integrity: AFS Grade (LDF)|reflux testing]]. Note it grades the **hernia and the valve together**, so it cannot reproduce the table above, which pairs them independently.
-
-- **TIF relative contraindications** (hiatal hernia >2 cm, paraesophageal hernia, LA grade C/D esophagitis, [[variceal-upper-gi-bleeding|varices]], strictures/diverticula, limited neck mobility, bleeding disorders, body mass index [BMI] ≥35) are tabulated on [[transoral-incisionless-fundoplication]] — the home page for TIF-specific selection, technique and aftercare.
-- **Barrett's:** TIF efficacy in the setting of endoscopic eradication of [[barretts-esophagus|Barrett's]] is **not yet defined** — very limited data, trial ongoing.
+- **TIF 2.0 also needs ≥1 of** ([[asge-2024-gerd]]):
+  - Chronic GERD ≥6 months
+  - PPI use ≥6 months
+  - Refractory GERD
+  - Regurgitation-predominant GERD
+  - Preference to avoid long-term PPI
+- **Measure the hernia twice:** axial length **and** greatest transverse hiatal diameter; either >2 cm → cTIF or laparoscopic antireflux surgery ([[afs-2023-transoral-incisionless-fundoplication|American Foregut Society (AFS) 2023]]).
+- Hernias are often **larger at laparoscopy** than at [[upper-endoscopy|esophagogastroduodenoscopy (EGD)]], even when <2 cm endoscopically ([[afs-2023-transoral-incisionless-fundoplication]]).
+- The AFS esophagogastric junction (EGJ) grade ([[reflux-testing#EGJ Integrity: AFS Grade (LDF)|criteria]]) may be incorporated into procedure selection **only after validation** in independent studies (AFS 2023, [[afs-2023-transoral-incisionless-fundoplication]]); AFS 2022 itself calls for validation ([[afs-2022-egj-integrity-classification]]).
+- TIF contraindications, technique and aftercare: [[transoral-incisionless-fundoplication]].
 
 ---
 
 ## Mandatory Preoperative Workup
 
-- **HRM before any antireflux surgical procedure** — Strong ([[acg-2021-gerd]]); in >1000 patients having HRM before antireflux surgery (ARS), **3%** had esophagogastric junction obstruction suspicious for [[achalasia|achalasia-spectrum disorders]], where a standard wrap would have significantly worsened esophageal transit ([[padova-2025-hrm-antireflux]]).
-- The full pre-ARS motor-disorder decision framework ([[esophagogastric-junction-outflow-obstruction|EGJ outflow obstruction (EGJOO)]] = address before ARS; [[hypercontractile-esophagus|hypercontractile esophagus]] and [[distal-esophageal-spasm|distal esophageal spasm (DES)]] = conditions for referral; no agreement on tailoring the wrap to [[ineffective-esophageal-motility|ineffective esophageal motility (IEM)]]) lives on [[hrm-antireflux-surgery]] — not duplicated here.
+- **[[high-resolution-manometry|High-resolution manometry (HRM)]] before antireflux surgery or endoscopic therapy** to rule out [[achalasia]] and absent contractility (ACG key concept, ungraded; [[acg-2021-gerd]]).
+  - [[ineffective-esophageal-motility|Ineffective esophageal motility (IEM)]] → add provocative testing for contractile reserve (e.g., multiple rapid swallows).
+- **Differs for TIF:** [[afs-2023-transoral-incisionless-fundoplication|AFS 2023]] requires HRM only with dysphagia; the ACG guideline includes endoscopic therapy. Full pre-TIF list: [[transoral-incisionless-fundoplication]].
 
-- **The pre-TIF workup is deliberately different** — no guideline defines one, and [[afs-2023-transoral-incisionless-fundoplication|AFS 2023]]'s five-item list makes [[high-resolution-manometry|HRM]] conditional on dysphagia rather than mandatory (TIF is a partial fundoplication built over a 60 Fr device, so [[ineffective-esophageal-motility|IEM]] carries less dysphagia risk than before a laparoscopic wrap). The list, the rules on when objective reflux testing can be skipped, and the [[flip-panometry|FLIP]] alternative live on [[transoral-incisionless-fundoplication]].
+**Findings that change the plan** (Padova consensus, [[padova-2025-hrm-antireflux]]; detail on [[hrm-antireflux-surgery]]):
+
+| Finding | Effect on antireflux surgery |
+|---|---|
+| [[esophagogastric-junction-outflow-obstruction\|EGJ outflow obstruction]] | Address the obstruction **before** surgery (confirm it first) |
+| [[hypercontractile-esophagus\|Hypercontractile esophagus]] | Can refer if objective GERD, typical symptoms and at least partial response to acid suppression |
+| [[distal-esophageal-spasm\|Distal esophageal spasm]] with dysphagia or chest pain | Proceed with caution |
+| IEM | No agreement on tailoring the wrap |
+
+- SAGES 2013: without achalasia, tailoring the wrap to manometry may not be necessary (⊕⊕, weak; [[sages-2013-hiatal-hernia]]).
 
 ---
 
 ## Surgery vs Medical Management
 
-Adults with confirmed chronic/refractory GERD — 15 RCTs ([[sages-2021-gerd-surgery]]):
+Adults with confirmed chronic or refractory GERD ([[sages-2021-gerd-surgery]]):
 
-| Outcome | Result favoring surgery |
-|---|---|
-| % time with abnormal pH | 2.11% less |
-| Long-term symptom control | 79.2% vs 62.6% |
-| Still on PPI at long-term follow-up | **25% surgical vs 72% medical** |
-| Treatment failure (reoperation) | 2.4% less |
+| Outcome | Surgery | Medical |
+|---|---|---|
+| Symptom control, long term | 79.2% | 62.6% |
+| Still on PPI at >5 years | >25% | 72% |
+| Short-term complications (Clavien-Dindo ≥3) | 10.5% | 7.5% |
 
-- **Harms:** complication rate 10.5% vs 7.5%; **12% more gas-bloat** symptoms.
-- No recommendation for pediatric patients (insufficient comparative data).
+- **12% more** surgical patients had gas/bloat.
+- Children: no recommendation.
 
 ---
 
 ## Technique Decisions
 
-All conditional recommendations — outcomes are broadly equivalent, so these are **shared-decision-making trade-offs** ([[sages-2021-gerd-surgery]]):
+Fundoplication choices; all conditional, by shared decision-making ([[sages-2021-gerd-surgery]]):
 
-| Decision | Trade-off | Strength / Evidence |
+| Decision | Trade-off | Evidence certainty |
 |---|---|---|
-| **Robotic vs laparoscopic** | Trivial differences overall. Robotic may favor long-term PPI reduction (needs certification, higher cost); laparoscopic may favor short-term symptom control and lower reoperation risk | Conditional / Low (adults); Very Low (children) |
-| **Complete (Nissen) vs partial** | Complete: **5.1% better** symptom control at >5 y (6 randomized controlled trials [RCTs], n=865) and **5.6% less** postoperative PPI use (5 RCTs, n=496). Partial: **7.4% less** long-term dysphagia at >5 y (4 RCTs, n=400), slightly better short-term quality of life (QoL). Treatment failure (reoperation) is a wash — **0.2% fewer** with partial (15 RCTs, n=1936). In **children** without large hiatal hernia, either wrap, by shared decision-making (partial gave 9.3% fewer [[upper-endoscopy\|EGD]]/dilations and 3.2% less postoperative PPI use in a single RCT, n=167) | Conditional / Low |
-| **Short gastric division vs preservation** | Division: 13.2% better symptom control at 10 y (single RCT, n=82) but **21.8% more gas-bloat at 10–20 y** (2 RCTs, n=151). Division is necessary only when a tension-free wrap cannot otherwise be achieved | Conditional / Very Low |
-| **Pediatric dissection extent** | Minimal dissection (minimal mobilization, **no violation of the phrenoesophageal membrane**) over maximal dissection (**circumferential division of the phrenoesophageal attachments**) — pediatric patients **without large hiatal hernia**. Single RCT: **18.1% less reoperation for wrap failure** (the outcome the panel graded on), 7.9% less endoscopic dilation, 5.0% fewer respiratory readmissions, 6.9% more weight gain; **no undesirable effects identified**. **No recommendation in adults** — no comparative evidence, and the panel judged the pediatric findings not generalizable | Conditional / Moderate |
-
-- Rule of thumb: prioritizing **reflux control** → complete wrap; prioritizing **dysphagia avoidance** → partial wrap.
+| **Robotic vs laparoscopic** | Similar efficacy and safety. Robotic may be favored for long-term PPI concern (if expertise available); laparoscopic for short-term symptom control and reoperation concern | Low (adults); Very low (children) |
+| **Complete (Nissen) vs partial** | Complete: better reflux control (5.1% difference at >5 years). Partial: 7.4% less long-term dysphagia. Children without large hernia: either | Low |
+| **Divide short gastric vessels or not** | Division: 13.2% better symptom control at 10 years, 21.8% more gas-bloat at 10–20 years | Very low |
+| **Minimal vs maximal dissection** (children without large hernia) | **Minimal** suggested: reoperation for wrap failure 18.1% less common. No recommendation in adults | Moderate |
 
 ### Hiatal Hernia Repair — the Steps that Define an Adequate Operation
 
-*Indications, natural history and the type I–IV anatomy live on [[hiatal-hernia]]. These are the operative steps.* ([[sages-2013-hiatal-hernia]], grades in the document's own symbols: ⊕ very low → ⊕⊕⊕⊕ high)
+Indications and hernia types: [[hiatal-hernia]]. Operative steps from [[sages-2013-hiatal-hernia]] (⊕ very low → ⊕⊕⊕⊕ high):
 
-| Step | Position | Grade |
-|---|---|---|
-| **Approach** | Transabdominal **or** transthoracic both effective (⊕⊕⊕⊕, strong); **laparoscopic morbidity is markedly lower than open** (⊕⊕, strong), and laparoscopy is **preferred for the majority** (⊕⊕⊕⊕, strong) | see cell |
-| **Hernia sac** | **Dissect off mediastinal structures** (⊕⊕, strong), **then preferably excise** (⊕⊕, weak). Reduce the left gastric vessels before addressing the sac on the right of the esophagus | see cell |
-| **GEJ position** | **Return the GEJ below the diaphragm** — a necessary step | ⊕⊕⊕, strong |
-| **Esophageal length** | **≥2–3 cm of intra-abdominal esophagus at completion**, to cut recurrence (⊕⊕, weak); obtain it by **mediastinal dissection and/or gastroplasty** (⊕⊕⊕⊕, strong) | see cell |
-| **Fundoplication** | **Mandatory** in a sliding (type I) repair, to address reflux; **also important** in paraesophageal hernia (PEH) repair | ⊕⊕, weak |
-| **Tailoring to manometry** | Absent [[achalasia]], **tailoring the wrap to preoperative manometric data may not be necessary** | ⊕⊕, weak |
-| **Gastropexy** | **Safe as an addition** to hiatal repair (⊕⊕⊕⊕, strong). A **gastrostomy tube may facilitate postoperative care** in selected patients (⊕⊕, strong) | see cell |
-| **Gastropexy alone, no hiatal repair** | May be safe in the **high-risk** patient but carries **high recurrence** (⊕⊕, weak) — **formal repair is preferred** (⊕⊕⊕⊕, strong). One series: **22% radiologic recurrence at 3 months** | see cell |
-| **Revisional surgery** | **Can be done laparoscopically by experienced surgeons** (⊕⊕⊕, strong) — take the old wrap down entirely, expose both crura, excise the sac, restore intra-abdominal length. **Recurrence stays higher than after primary repair** | see cell |
+| Step | Position (grade) |
+|---|---|
+| **Approach** | Transabdominal or transthoracic (⊕⊕⊕⊕, strong); laparoscopy preferred for most (⊕⊕⊕⊕, strong), with much lower morbidity than open (⊕⊕, strong) |
+| **Hernia sac** | Dissect off mediastinum (⊕⊕, strong), then preferably excise (⊕⊕, weak) |
+| **Gastroesophageal junction (GEJ)** | Return below the diaphragm (⊕⊕⊕, strong) |
+| **Esophageal length** | ≥2–3 cm intra-abdominal (⊕⊕, weak), by mediastinal dissection and/or gastroplasty (⊕⊕⊕⊕, strong) |
+| **Fundoplication** | Mandatory in sliding (type I) repair; also important in paraesophageal hernia (PEH) repair (⊕⊕, weak) |
+| **Mesh, large hernia** | Reduces short-term recurrence (⊕⊕⊕, strong); long-term data inadequate for or against (ungraded) |
+| **Gastropexy** | Safe added to repair (⊕⊕⊕⊕, strong); gastrostomy tube may help selected patients (⊕⊕, strong) |
+| **Gastropexy alone** | May be safe if high-risk, but high recurrence (⊕⊕, weak); formal repair preferred (⊕⊕⊕⊕, strong) |
+| **Revision** | Laparoscopic by experienced surgeons (⊕⊕⊕, strong); recurrence higher than after primary repair |
 
-> [!pitfall] Mesh helps early and the benefit does not last
-> Primary sutured crural repair alone recurs in **42% and higher**, which is why mesh was proposed. Two randomized trials showed large early falls in radiographic recurrence (**22% → 0%** at 3.3 y with a defect >8 cm; **26% → 8%** at 1 y), but the longest trial found **59% vs 54% at 4.8 years (p=0.7)** with **both arms over 50%**. **No mesh-related complications occurred in any of the three.** **Avoid bridging synthetic mesh** — direct esophageal contact risks erosion. SAGES 2024 makes **no recommendation either way**. ([[sages-2013-hiatal-hernia]], [[sages-2024-hiatal-hernia-surgery]])
+> [!pitfall] Mesh benefit may not last
+> Longest trial (biologic porcine submucosa mesh): recurrence 59% vs 54% at 4.8 years (p=0.7). Avoid bridging synthetic mesh (erosion risk) ([[sages-2013-hiatal-hernia]]).
 
-- **Short esophagus:** extensive mediastinal mobilization alone usually achieves the 2–3 cm without tension and may remove the need for a lengthening procedure. If it does not, perform a **Collis gastroplasty** — but the gastric neoesophagus **does not peristalse**, so dysphagia is a real risk, and gastroplasty raised leak rates in some series. **Vagotomy as an alternative lengthening maneuver cannot be recommended** on the single available study.
-- **Recurrence predictors:** **obesity** (independent, for both development and recurrence); **hiatal surface area >5.6 cm²**, independent of height, weight and body mass index; early postoperative **gagging, belching and vomiting**.
-- **Mesh fixation:** no optimal technique is established, but **tacks must not breach the aorta or pericardium** when placed low on the left crus or near the anterior apex of the crura.
+- **SAGES 2024 (newer):** no recommendation for or against mesh in type II–IV repair; suggests adding fundoplication (conditional, low certainty). Asymptomatic and recurrent hernia: [[hiatal-hernia]] ([[sages-2024-hiatal-hernia-surgery]]).
+- **Short esophagus:** high mediastinal dissection may reduce the need for lengthening; if mobilization fails, Collis gastroplasty (neoesophagus has no peristalsis → dysphagia risk; higher leak rates in some series). Vagotomy for lengthening cannot be recommended ([[sages-2013-hiatal-hernia]]).
+- **Recurrence predictors:** obesity; hiatal surface area >5.6 cm²; early postoperative gagging, belching, vomiting.
+- **Mesh tacks:** keep clear of aorta and pericardium.
 
 #### Postoperative Course after Hiatal Hernia Repair
 
-- **Treat postoperative nausea and vomiting aggressively** (⊕, strong) — sudden rises in intra-abdominal pressure predispose to early anatomical failure and the need for revision.
-- **Early dysphagia occurs in up to 50%** — advance the diet slowly from liquids to soft solids, and attend to caloric and nutritional intake (⊕, strong).
-- Expect **10–15 lb (4.5–7 kg)** of weight loss. **Evaluate persistent dysphagia, or loss of more than 20 lb (>9 kg).**
-- **Routine postoperative contrast studies are not necessary in asymptomatic patients** (⊕⊕⊕, strong) — radiographic follow-up finds more recurrences than symptomatic follow-up, but most are small and not clinically significant.
-- **Decompress gastric distention early** — nasogastric tube, or venting through an intraoperatively placed gastrostomy.
+From [[sages-2013-hiatal-hernia]]:
+
+- Treat nausea and vomiting aggressively (⊕⊕, strong); pressure surges cause early failure.
+- Early dysphagia in up to 50%: advance liquids → soft solids slowly; watch nutrition (⊕, strong).
+- Expected weight loss 10–15 lb (4.5–7 kg). **Evaluate persistent dysphagia or loss >20 lb (>9 kg).**
+- No routine contrast study if asymptomatic (⊕⊕⊕, strong).
+- Decompress gastric distention early (nasogastric tube or gastrostomy venting).
+
+---
+
+## Other Antireflux Operations
+
+### Magnetic Sphincter Augmentation
+
+*Ring of magnetic titanium beads around the distal esophagus (LINX).* From [[acg-2021-gerd]]:
+
+- **Candidate:** regurgitation failing medical management (Strong / Moderate).
+- **Vs fundoplication:** similar outcomes, no randomized comparison; most reports show less gas-bloat and better ability to belch and vomit.
+- **Large hernia or severe esophagitis:** early contraindications; later short-term results similar. Large hernia needs more dissection and crural repair.
+- **Cautions:** dysphagia is the most frequent adverse event; **no magnetic resonance imaging (MRI) above 1.5 T**; erosion risk 0.3% at 4 years.
+
+### Roux-en-Y Gastric Bypass
+
+- **Candidate:** GERD with obesity, willing to accept risks and lifestyle demands (Conditional / Low; [[acg-2021-gerd]]). The recommendation sets no body mass index (BMI) threshold.
+- ACG commentary: arguably primarily a weight-loss operation that also controls reflux, rather than an antireflux operation first ([[acg-2021-gerd]]). See [[bariatric-surgery]].
 
 ---
 
 ## Endoscopic Alternatives
 
-**[[transoral-incisionless-fundoplication|TIF 2.0]]** — endoscopic reconstruction of the gastroesophageal flap valve; positioned by [[asge-2024-gerd]] as an alternative to long-term medical management in confirmed GERD with hernia ≤2 cm and Hill grade I/II (Conditional / Low). Cost sits between the alternatives: TIF 2.0 ~**$13,979** vs laparoscopic Nissen ~**$17,658** vs PPI ~**$10,931**; incremental cost-utility ratio (ICUR) $3,047/0.29 quality-adjusted life-year (QALY). *Efficacy, adverse-event and durability tables: [[transoral-incisionless-fundoplication]].* The older [[esge-2020-gi-motility-part-2|European Society of Gastrointestinal Endoscopy (ESGE) 2020]] guideline recommends **against widespread clinical use** of TIF (Strong, moderate quality) — details on the TIF page.
+### TIF 2.0
 
-**cTIF (hiatal hernia repair + TIF 2.0)** — hernia >2 cm, Hill III/IV; surgical hernia repair first, then TIF endoscopically, **multidisciplinary review required** (Conditional / Very Low, [[asge-2024-gerd]]). **No RCTs yet** (NCT04795934 ongoing) — all evidence from cohort studies. May serve as an alternative to surgical antireflux procedures in selected patients. *Operative determinants and outcome data: [[transoral-incisionless-fundoplication]].*
+- Endoscopic reconstruction of the gastroesophageal flap valve.
+- **Candidate:** confirmed GERD, hernia ≤2 cm, Hill I/II, plus ≥1 criterion above (Conditional / Low; [[asge-2024-gerd]]).
+- Efficacy, safety, durability: [[transoral-incisionless-fundoplication]].
 
-*TIF 2.0 technique and the fastener-safety rules, the cTIF operative sequence, and the postoperative antiemetic/diet/activity protocol live on [[transoral-incisionless-fundoplication]].*
+### cTIF
 
-**Stretta (radiofrequency energy to the lower esophageal sphincter [LES])** — Best Practice Advice only; hernia <2 cm, Hill I/II, **when TIF and surgical fundoplication are unavailable or infeasible** ([[asge-2024-gerd]]). **Not recommended by [[acg-2021-gerd|ACG 2021]]** (inconsistent, variable evidence); ASGE 2024 made no recommendation for or against Stretta (Best Practice Advice above only):
+- **Candidate:** confirmed GERD, hernia >2 cm, Hill III/IV; **multidisciplinary review** (Conditional / Very low; [[asge-2024-gerd]]).
+- Surgical hernia repair first, then TIF. No randomized trials.
+- Operative sequence and aftercare: [[transoral-incisionless-fundoplication]].
 
-- RCTs: **no statistically significant benefit** over sham/PPI for PPI discontinuation, AET reduction, or symptom resolution.
-- Cohort data: 47% PPI discontinuation at 25 months (vs 97% on PPI at baseline). High AE rate in RCTs (**42% vs 11.1%**), though serious AEs low (0.3% in a large cohort).
-- Reimbursement challenges and limited adoption — second-line only when preferred alternatives are unavailable.
-- **ESGE 2020 is slightly more permissive, with a stricter anatomic bar** (R14, wiki numbering; *Weak recommendation, moderate level of evidence; agreement 92.9 %*): Stretta **can be considered in selective patients only**, for symptom relief, **in the absence of erosive esophagitis and a hiatal hernia** — ESGE requires **no** hiatal hernia, ASGE allows <2 cm ([[esge-2020-gi-motility-part-2]]).
-  - ESGE evidence: 4 RCTs (3 vs sham, 1 vs PPI), low quality; RCT-only review — no difference vs sham or PPI in % time pH <4 over 24 h, LES pressure, PPI cessation, or QoL; a meta-analysis including cohorts found benefit on objective and subjective end points except basal LES pressure.
+### Stretta
 
-**No ASGE recommendation for or against** ([[asge-2024-gerd]]): GERDx (endoscopic full-thickness plication [EFTP]), Medigus ultrasonic surgical endostapler (MUSE), antireflux mucosectomy (ARMS), antireflux mucosal ablation (ARMA), resection and plication (RAP) — insufficient controlled data. ASGE's evidence review adds that ongoing MUSE use over safer options, including TIF 2.0, is not recommended (ungraded).
+*Radiofrequency energy to the lower esophageal sphincter.* US guidelines differ:
 
-- **ESGE 2020 recommends against both MUSE and ARMS** ([[esge-2020-gi-motility-part-2]]); the newer [[asge-2024-gerd|ASGE 2024]] guideline declined to make a recommendation on these novel therapies (insufficient controlled data):
-  - **MUSE** (R13): against use in clinical practice — insufficient effectiveness and safety data; **clinical trials only** (*Strong recommendation, low quality evidence; agreement 100 %*).
-  - **ARMS** (R15): against use in routine clinical practice — lack of data and potential complications (*Strong recommendation, low quality evidence; agreement 100 %*).
+- **ACG 2021:** cannot recommend as an alternative to medical or surgical antireflux therapy (Conditional / Low; [[acg-2021-gerd]]).
+- **ASGE 2025 (newer):** can be considered for confirmed GERD, hernia <2 cm, Hill I/II, **when TIF and surgical fundoplication are unavailable or infeasible** (Best Practice Advice; [[asge-2024-gerd]]).
+  - Randomized trials showed no significant benefit; cohort data suggest a modest one.
 
-| Investigational technique | Reported data |
-|---|---|
-| **ARMS** (antireflux mucosectomy) | 80.1% clinical response; 11.4% dysphagia/stricture; RCT underway. ESGE 2020: endoscopic mucosal resection at the cardia over 180–270° of the circumference; 3 case series, 39 PPI-refractory patients (no sliding hernia or hernia ≤2 cm) — clinical response 69 %–80 %, dysphagia 13 %, no controlled data |
-| **ARMA** (antireflux mucosal ablation) | 81% short-term success; RCT underway |
-| **GERDx** (EFTP) | Promising early RCT data — 62.8% off PPI at 23 months vs 11.4% |
-| **MUSE** | Serious AE **3.5%–13.9%** (empyema, hemorrhage, perforation) — **not recommended over TIF 2.0**. ESGE 2020: prospective multicenter trial (66 patients) — GERD health-related quality of life score improved >50 % off PPI at 6 months in 73 %, 2 severe complications (empyema, hemorrhage); non-randomized comparison: laparoscopic fundoplication more effective at 6 months, one esophageal perforation with MUSE; no sham-controlled or randomized trials |
+### Other Endoscopic Devices
+
+| Technique | ASGE 2025 ([[asge-2024-gerd]]) | European Society of Gastrointestinal Endoscopy (ESGE) 2020 ([[esge-2020-gi-motility-part-2]]) |
+|---|---|---|
+| Medigus ultrasonic surgical endostapler (MUSE) | No recommendation; its evidence review advises against it over safer options incl. TIF 2.0 (serious adverse events 3.5–13.9%) | **Against**; clinical trials only (strong, low quality) |
+| Antireflux mucosectomy (ARMS) | No recommendation | **Against** routine use (strong, low quality) |
+| Antireflux mucosal ablation (ARMA), resection and plication (RAP), GERDx full-thickness plication | No recommendation (insufficient controlled data) | — |
 
 ---
 
 ## Outcomes and Adverse Effects
 
-- **Gas-bloat** is the signature adverse effect: 12% more than medical management; worsened by short gastric division at 10–20 y.
-- **Dysphagia** is the signature trade-off of a complete wrap.
-- Post-ARS [[gerd|GERD]] recurrence, slipped/herniated wrap, and post-fundoplication outflow obstruction (PFOO) → see [[hrm-antireflux-surgery]].
+- **Gas-bloat:** more than with medical therapy; more with short gastric division long term.
+- **Dysphagia:** main cost of a complete wrap.
+- Recurrence, slipped or herniated wrap, post-fundoplication outflow obstruction: [[hrm-antireflux-surgery]].
 
 ---
 
 ## Postoperative Evaluation
 
-- New dysphagia + normal endoscopy after ARS → **timed barium swallow (with tablet) and [[flip-panometry|FLIP]] may help clarify the cause, particularly if manometry is equivocal** (93% agreement); HRM interpreted with the **Padova Classification** ([[hrm-antireflux-surgery]]).
-- **Post-ARS integrated relaxation pressure (IRP) runs higher than surgery-naive** — any IRP <15 mmHg (Medtronic) is consistent with normal, but a higher value may still be normal; the main text sets no post-ARS upper limit, while the supplement treats median IRP **>19 mmHg** (Medtronic) as elevated ([[padova-2025-hrm-antireflux]]). Cutoffs and post-op normative values: [[hrm-antireflux-surgery]].
-- **No manometric finding is an absolute indication for reoperation**; HRM aids the decision alongside endoscopy, pH monitoring, and barium studies (96% agreement).
+- **New [[dysphagia]] + normal endoscopy:** timed barium swallow (with tablet) and [[flip-panometry|functional lumen imaging probe (FLIP)]] may clarify, especially if manometry is equivocal; read HRM with the Padova classification ([[padova-2025-hrm-antireflux]]).
+- Integrated relaxation pressure runs higher after surgery; cutoffs: [[hrm-antireflux-surgery]].
+- **No manometric finding is an absolute indication for reoperation**; combine HRM with endoscopy, pH monitoring and barium studies.
 
 ### Endoscopic Assessment of the Post-Surgical GE Valve
 
-*[[afs-2024-ge-valve-after-antireflux-surgery|AFS 2024]] — the nomenclature for describing the valve **after** it has been surgically reconstructed. The Hill and AFS grades describe the **native, unoperated** valve; this schema is what makes one post-operative endoscopy comparable to the next in a patient with recurrent GERD or new late dysphagia. Consensus white paper, **no evidence grading** and **no validation data** — it establishes vocabulary, not accuracy.*
+AFS 2024 nomenclature for the surgically reconstructed valve; consensus white paper, **no evidence grading or validation** ([[afs-2024-ge-valve-after-antireflux-surgery]]). Hill and AFS grades describe the native valve.
 
-![[antireflux-2024-hernia-repair-to-nissen-02.png|700x230]]
-*Figure 1 — What the operation does to the retroflexed view, in one patient, left to right. **Pre-hernia repair:** AFS hiatus grade III (L0 cm, D2.5 cm, flap valve absent) — the scope sits in an open hiatus with no valve around it. **Post-hernia repair:** crural reapproximation alone has closed the hiatus around the scope, but there is still no constructed valve. **Post-Nissen:** a surgically formed gastroesophageal valve now wraps the scope. ([[afs-2024-ge-valve-after-antireflux-surgery]])*
+> [!howto] Avoid under-grading the valve
+> 1. Insufflate ~30–45 seconds, until fundic rugae flatten.
+> 2. Retroflex and rotate.
+> 3. Pull the retroflexed tip gently up along the grooves to provoke axial herniation.
+> 4. Keep ~2 cm of scope visible toward the greater curve; image the whole valve or each groove ([[afs-2024-ge-valve-after-antireflux-surgery]]).
 
-**Four attributes, all assessed in retroflexion after adequate gastric insufflation:**
-
-| # | Attribute | How it is graded / measured |
-|---|---|---|
-| 1 | **Depth of the anterior and posterior grooves** | **absent / shallow (groove visible) / deep (final depth hidden)** per Figure 9 (text also uses shallow / moderate / deep) — the discriminating feature between operations (table below) |
-| 2 | **Apposition of the valve collar to the endoscope** | Gauged **relative to the endoscope diameter**, along the **whole length** of the valve. The tightest point may be at the lip **or anywhere along the collar** — **it is the narrowest part that matters functionally**, and it may be proximal. **Record any resistance to passage of the scope** |
-| 3 | **Length of the valve** | **Apex of the angle of His → diaphragm.** (Intragastric fundoplication length = **lip to base** of the valve endoscopically) |
-| 4 | **Position of the squamocolumnar junction (SCJ) relative to the lip of the valve** | Reflects whether **intra-abdominal esophageal length** was restored. Read from retroflexion (SCJ vs valve lip from below) or antegrade (vs the caudal end of the esophagus/wrap) |
-
-Plus, after **any** procedure that included hiatal hernia repair: **the hiatal aperture should no longer be visible in the retroflexed view** (see [[hiatal-hernia]]).
-
-**The wording to use for each attribute** — the options the assessment algorithm offers, and the only descriptors the schema defines:
-
-| Attribute | Report it as one of |
+| Item | How to report |
 |---|---|
-| **No surgically constructed valve seen in retroflexion** | Stop and assign the **AFS hiatus grade** instead — graded I–IV on length from the SCJ to the diaphragm, hiatal diameter with distention in cm (scope diameters), and flap valve **+** or **−** (criteria on [[reflux-testing]]) |
-| **Hiatus visible** | **Completely open hiatus** · **partially open (crescent)** — if not visible, move on to the grooves |
-| **Anterior groove / posterior groove** (each scored separately) | **Absent** · **shallow — groove visible** · **deep — final depth hidden** |
-| **Apposition to the scope** | **Tight/snug to passage of the scope** · **loose with respiration** · **persistent gap along the length of the valve** |
-| **Valve length** | Measured **in cm, from the valve lip to the diaphragm at the apex of the angle of His** |
-| **SCJ at the lip of the valve?** | **Yes → intra-abdominal esophagus restored.** No → report the **distance in cm from the valve lip to the SCJ** |
+| **Constructed valve seen?** | No → assign the AFS hiatus grade ([[reflux-testing]]) instead |
+| **Hiatus** | Should not be visible after any hernia repair; if it is: completely open or partially open (crescent) |
+| **Anterior and posterior grooves** (score each) | Absent · shallow (groove visible) · deep (final depth hidden) |
+| **Apposition to scope** (whole length) | Tight/snug · loose with respiration · persistent gap. The narrowest point matters and may be proximal; record resistance to passage |
+| **Valve length** | cm from valve lip to diaphragm at the apex of the angle of His |
+| **Squamocolumnar junction (SCJ) at valve lip?** | Yes → intra-abdominal esophagus restored; no → distance in cm from lip to SCJ |
 
 ![[antireflux-2024-postop-egj-assessment-algorithm-10.png|700x400]]
-*Figure 2 — Assessment algorithm. The first branch point is whether a surgically constructed valve is seen in retroflexion: **no** (left limb) sends you to the AFS hiatus grade; **yes** runs down the centre through hiatus, grooves, apposition, length and SCJ position. The **blue boxes** are the permitted report wordings tabulated above. ([[afs-2024-ge-valve-after-antireflux-surgery]])*
+*Assessment algorithm: no constructed valve → AFS hiatus grade; valve present → hiatus, grooves, apposition, length, SCJ (blue boxes = report wording)*
+*Source: AFS 2024 white paper figure*
+*[[afs-2024-ge-valve-after-antireflux-surgery|AFS 2024 GE Valve White Paper]]*
+*AFS = American Foregut Society · SCJ = squamocolumnar junction · EGJ = esophagogastric junction · GE = gastroesophageal*
 
-- **Repairing a type II–IV (paraesophageal) hernia is a different decision set** — whether to add a fundoplication at all, whether to use mesh, whether to operate on an asymptomatic hernia, and when to convert a recurrence to Roux-en-Y gastric bypass. SAGES 2024 answers all four; they live on **[[hiatal-hernia]]** ([[sages-2024-hiatal-hernia-surgery]]). The one graded position: **add a fundoplication** (conditional, low certainty) — objective reflux relative risk 0.31, recurrence 0.55, leak 0.33, at the cost of late dysphagia (relative risk 2.94). **All the comparative data used a complete wrap**; partial-versus-complete in this population rests on indirect evidence only.
+![[antireflux-2024-hernia-repair-to-nissen-02.png|700x230]]
+*One patient, left to right: before repair (AFS grade III, L0 cm, D2.5 cm, flap valve absent); after crural repair (hiatus closed, no valve); after Nissen (constructed valve)*
+*Source: AFS 2024 white paper figure*
+*[[afs-2024-ge-valve-after-antireflux-surgery|AFS 2024 GE Valve White Paper]]*
+*AFS = American Foregut Society · L = axial length · D = hiatal diameter*
 
-⚠ **The radial reference point changes after surgery.** Endoscopic radial nomenclature is **anterior = 12 o'clock, posterior = 6 o'clock, greater curve = 3 o'clock, lesser curve = 9 o'clock**. The apex of the **angle of His sits at ~3–4 o'clock**, and every fundoplication begins there. The Collaborative adopted **the apex of the angle of His — not anatomic anterior/posterior — as the endoscopic point of reference**, which is why an operation called "posterior" laparoscopically does not map onto "posterior" endoscopically.
+**Orientation:** endoscopic anterior = 12 o'clock, greater curve = 3, posterior = 6, lesser curve = 9. Every fundoplication starts at the apex of the angle of His (~3–4 o'clock), which is the reference point; surgical "posterior" does not map to endoscopic "posterior".
 
 ![[antireflux-2024-intact-gefv-orientation-04.png|700x375]]
-*Figure 3 — Orientation and geometry of an intact gastroesophageal flap valve (GEFV), i.e. AFS hiatus grade 1. **Left:** schematic of the retroflexed scope hooked around the valve. **Centre:** the retroflexed photograph with the clock positions labelled — anterior 12, greater curve 3, lesser curve 9, posterior 6 o'clock; the yellow arrow marks the apex of the angle of His (AOH), which sits at ~3–4 o'clock. **Right:** transverse geometry — the fundus envelops the esophagus **anteriorly (green)** and **posteriorly (blue)** from the angle of His, leaving the **lesser curve of the esophagus (red)** uncovered. ([[afs-2024-ge-valve-after-antireflux-surgery]])*
+*Intact valve (AFS grade 1) with clock positions; yellow arrow = apex of the angle of His; fundus envelops anteriorly (green) and posteriorly (blue), lesser curve (red) uncovered*
+*Source: AFS 2024 white paper figure*
+*[[afs-2024-ge-valve-after-antireflux-surgery|AFS 2024 GE Valve White Paper]]*
+*AFS = American Foregut Society · AOH = angle of His · GEFV = gastroesophageal flap valve*
 
-**Technique — this is what prevents under-grading:**
+**Expected early appearance by operation:**
 
-- **Insufflate ~30–45 seconds**, or until the **fundic rugal folds flatten**. Adequate insufflation is the key to visualising the EGJ.
-- **Rotate in the retroflexed position**, and **gently pull up the tip of the retroflexed scope along the depths of the grooves** to induce potential axial hiatal herniation — this gives the most accurate read of the hiatal opening and extent of herniation.
-- **Without these maneuvers the valve is routinely under-graded**, which is a major source of interobserver variability.
-- Position toward the greater curvature with **~2 cm of endoscope visible**; image the whole valve, or take **separate anterior and posterior groove images**.
+| Operation | Geometry | Anterior / posterior groove | Notes |
+|---|---|---|---|
+| **Nissen** | 360°, ~2 cm long | Deep / deep | Snug. Seeing through the wrap into the esophagus = too loose (a gap at the lip alone is acceptable) |
+| **Toupet** (posterior partial) | 270°, fixed at 10 and 2 o'clock | Shallow / deep | Esophagus exposed between 10 and 2 o'clock |
+| **Dor** (anterior partial) | ~120–180°, to ~9–10 o'clock | Deep / shallow | Lip may be loose posteriorly, mucosa visible |
+| **Watson** (anterior partial) | ~230°, to ~7 o'clock | Deep / shallow | As for Dor |
+| **MSA** | No wrap | Shallow / shallow | Like a native valve, lip may look bulked; report AFS hiatus grade with flap valve present/absent (FV+/FV−) |
+| **cTIF** | ~270°, omega-shaped early | Moderate to deep / deep | Lip hugs scope (partly edema); fasteners visible, also antegrade in distal 2–3 cm of esophagus |
 
-**Expected appearance by operation** — anterior (Dor/Watson) and posterior (Toupet) wraps give **mirror-image groove patterns**:
-
-| Procedure | Wrap geometry | Anterior groove | Posterior groove | Endoscopic notes |
-|---|---|---|---|---|
-| **Nissen** (360°) | Circumferential; sutured ~10 o'clock with 3 sutures; **2 cm** long | **Deep** | **Deep** | Snug anteriorly and posteriorly. **You should not be able to see through the fundoplication into the esophagus — that is an overly loose valve** (a gap at the lip alone is acceptable). The lesser-curve portion is not visible endoscopically |
-| **Toupet** (posterior partial) | **270°** posterior, secured at **10 and 2 o'clock** | **Shallow** | **Deep** | "Partial" because the esophagus is exposed between 10 and 2 o'clock |
-| **Dor** (anterior partial) | Anterior plication to ~**9–10 o'clock**; ~**120°–180°** | **Deep** | **Shallow** | No posterior component → **lip may be loose around the scope posteriorly**, with visible esophageal mucosa where there is no wrap |
-| **Watson** (anterior partial) | Anterior plication to ~**7 o'clock**; ~**230°** | **Deep** | **Shallow** | As for Dor |
-| **MSA / LINX** | **No fundoplication is created** — device around the distal esophagus after crural repair | **Shallow** | **Shallow** | Resembles the **native flap valve**; implant hard to see, may look like a **"bulked-up" lip**. **Assess as in the non-operated patient** — revert to the AFS hiatus grade and denote **FV+ / FV−** (flap valve present/absent) |
-| **cTIF** | Started at the angle of His (3–4 o'clock); Esophyx rotated ~**135° posteriorly and 135° anteriorly**; ~**270°**, **omega-shaped** immediately post-op | **Moderate to deep** | **Deep** | Lip closely approximates the scope shaft (**partly edema**). **Fasteners** visible, and transmural fasteners also visible antegrade along the **distal 2–3 cm** of esophageal mucosa |
-
-*In Figures 4–8 the layout repeats: **left** = external wrap with a circular blow-up of the expected retroflexed view and a coronal/axial inset marking 12 o'clock, **centre** = a real retroflexed photograph, **right** = transverse geometry — **green** = fundus wrapped anteriorly, **blue** = wrapped posteriorly, **red** = uncovered lesser curve of the esophagus. All from [[afs-2024-ge-valve-after-antireflux-surgery]].*
+In the five figures below: left = external wrap, centre = retroflexed photograph, right = cross-section; green = anterior wrap, blue = posterior, red = uncovered lesser curve.
 
 ![[antireflux-2024-nissen-valve-06.png|700x400]]
-*Figure 4 — **Nissen 360° anterior/posterior.** Green and blue arrows meet all the way round, so both the anterior and the posterior groove are **deep**. The lesser-curve portion of the wrap (red) is **not visible endoscopically**. Esophageal mucosa is visible at the lip of the valve, confirming the wrap surrounds the distal esophagus.*
+*Nissen 360°: both grooves deep*
+*Source: AFS 2024 white paper figure*
+*[[afs-2024-ge-valve-after-antireflux-surgery|AFS 2024 GE Valve White Paper]]*
+*AFS = American Foregut Society · GE = gastroesophageal*
 
 ![[antireflux-2024-toupet-valve-07.png|700x415]]
-*Figure 5 — **Toupet 270° posterior partial.** The blue (posterior) wrap is much larger than the green (anterior) one, giving a **deep posterior and shallow anterior groove**. It is "partial" because the esophagus stays exposed between 10 and 2 o'clock — in the photograph the valve is **loose around the scope with visible esophageal mucosa** there.*
+*Toupet 270° posterior: deep posterior, shallow anterior groove*
+*Source: AFS 2024 white paper figure*
+*[[afs-2024-ge-valve-after-antireflux-surgery|AFS 2024 GE Valve White Paper]]*
+*AFS = American Foregut Society · GE = gastroesophageal*
 
 ![[antireflux-2024-dor-watson-valve-08.png|600x690]]
-*Figure 6 — **Anterior partial fundoplications.** **(a)** Dor, 120°–180°; **(b)** Watson, 230°. Only the anterior fundus (green) is plicated; the posterior fundus (blue) is not — hence a **deep anterior and shallow posterior groove**, and a lip that is **loose around the scope posteriorly with visible esophageal mucosa** where there is no wrap.*
+*Anterior partial wraps, (a) Dor and (b) Watson: deep anterior, shallow posterior groove*
+*Source: AFS 2024 white paper figure*
+*[[afs-2024-ge-valve-after-antireflux-surgery|AFS 2024 GE Valve White Paper]]*
+*AFS = American Foregut Society · GE = gastroesophageal*
 
 ![[antireflux-2024-msa-valve-09.png|700x395]]
-*Figure 7 — **Magnetic sphincter augmentation.** No fundoplication is made, so **both folds are shallow** and the valve resembles the native one; the inset at top right is the bead ring in place at laparoscopy. Esophageal mucosa visible at the lip of the valve confirms restored intra-abdominal esophageal length.*
+*Magnetic sphincter augmentation: both folds shallow; inset = bead ring at laparoscopy*
+*Source: AFS 2024 white paper figure*
+*[[afs-2024-ge-valve-after-antireflux-surgery|AFS 2024 GE Valve White Paper]]*
+*AFS = American Foregut Society · GE = gastroesophageal*
 
 ![[antireflux-2024-ctif-valve-09.png|700x430]]
-*Figure 8 — **cTIF.** Anterior (green) and posterior (blue) wrap are equal, with the esophagus exposed at 9 o'clock — a **reverse-C** in transverse section. Endoscopically the posterior groove is **deep** and the anterior groove **moderate to deep**; the rows of blue **fasteners** on the schematic are visible on the real valve.*
+*cTIF: equal anterior and posterior wrap, esophagus exposed at 9 o'clock; fasteners visible*
+*Source: AFS 2024 white paper figure*
+*[[afs-2024-ge-valve-after-antireflux-surgery|AFS 2024 GE Valve White Paper]]*
+*cTIF = combined hiatal hernia repair and transoral incisionless fundoplication*
 
-- **Successful anti-reflux surgery is by definition equivalent to an AFS hiatus grade 1** — no hiatal hernia, snug fit to the scope, native SCJ at the lip of the valve (**L0, D1, F+**). **If no surgically constructed valve is found, the assessment reverts to the AFS hiatus grade** — criteria and the LDF measurements on [[reflux-testing]] ([[afs-2022-egj-integrity-classification]]). A **grade 3 or 4** on that scale after surgery means the repair has failed anatomically: any axial hernia length at all forces grade 3 or worse.
-- **The dilated distal esophagus is the classic misread.** As the distal esophagus dilates it takes on gastric characteristics — apparent **rugal folds and glandular mucosa** ("cardiac mucosa": glandular tissue **without intestinal metaplasia or parietal cells** — the paper calls this "a very controversial topic"). The **SCJ then appears proximally in the distal tubular esophagus, mimicking a distally placed fundoplication**, so a correctly placed wrap can be called malpositioned. **Remedy: document the anatomy intraoperatively, after esophageal dissection and before creating the wrap**, when the end of the esophageal tube can be compared directly with the SCJ.
-- **Routinely perform intraoperative endoscopy to record the baseline post-operative valve appearance** as the comparator for future exams.
+- **Success** = equivalent of AFS hiatus grade 1: no hernia, snug on scope, native SCJ at the lip (L0, D1, F+).
+- **No surgically constructed valve:** grade with the AFS hiatus classification (AFS 2024); any axial hernia is at least grade 3 ([[afs-2022-egj-integrity-classification]]).
+
+> [!pitfall] Dilated distal esophagus mimics a slipped wrap
+> It grows gastric-like folds and mucosa, so the SCJ looks proximal and the wrap looks too distal. Document the SCJ–esophageal end relationship intraoperatively before making the wrap ([[afs-2024-ge-valve-after-antireflux-surgery]]).
+
+- Record a baseline post-operative appearance with intraoperative endoscopy.
 
 ![[antireflux-2024-ctif-valve-over-time-03.png|700x215]]
-*Figure 9 — Why the baseline exam matters: one patient's EGJ over time. **(A)** Baseline, AFS hiatus grade IV. **(B)** Immediately after cTIF — a valve is present. **(C)** Two years later, with recurrent reflux symptoms: wide-open hiatus and complete loss of the gastroesophageal valve. **(D)** After reoperative laparoscopic hiatal hernia repair and partial fundoplication, the antireflux barrier is restored. ([[afs-2024-ge-valve-after-antireflux-surgery]])*
-- The three things the endoscopist is checking were achieved: **(1)** restoration of intra-abdominal esophageal length by hernia reduction and repair, **(2)** reapproximation of the crural diaphragm, **(3)** modification of gastroesophageal anatomy to restore valve function — **except in MSA**, where that function is left to the implant.
-- ⚠ **Scope limits:** descriptions are of the **classic, typical *immediate* post-operative** appearance and may change with time; **Hill and Collis lengthening procedures were not examined**; groove depth rests on the brief visual anchors tabulated above — "moderate", used for cTIF, is not among them — and **no interobserver data** are reported.
+*Why baseline matters: (A) AFS grade IV; (B) after cTIF; (C) 2 years later, symptoms, valve lost; (D) after reoperative hernia repair and partial fundoplication*
+*Source: AFS 2024 white paper figure*
+*[[afs-2024-ge-valve-after-antireflux-surgery|AFS 2024 GE Valve White Paper]]*
+*AFS = American Foregut Society · EGJ = esophagogastric junction · cTIF = combined hiatal hernia repair and transoral incisionless fundoplication*
+
+- **Limits:** describes the typical immediate appearance, which may change; Hill repair and Collis lengthening not examined; no interobserver data.
 
 ---
 
@@ -271,7 +329,7 @@ Plus, after **any** procedure that included hiatal hernia repair: **the hiatal a
 
 1. [[sages-2021-gerd-surgery|SAGES 2021 Guidelines for Surgical Treatment of Gastroesophageal Reflux (GERD)]]
 2. [[acg-2021-gerd|ACG 2021 Clinical Guideline: Diagnosis and Management of GERD]]
-3. [[asge-2024-gerd|ASGE 2024: Diagnosis and Management of GERD]]
+3. [[asge-2024-gerd|ASGE 2025: Diagnosis and Management of GERD]]
 4. [[padova-2025-hrm-antireflux|Padova Consensus: High-Resolution Manometry Before and After Antireflux Surgery]]
 5. [[afs-2023-transoral-incisionless-fundoplication|American Foregut Society White Paper on Transoral Incisionless Fundoplication (2023)]]
 6. [[afs-2024-ge-valve-after-antireflux-surgery|American Foregut Society White Paper on the Endoscopic Assessment of the Gastroesophageal Valve After Anti-Reflux Surgery (2024)]]
