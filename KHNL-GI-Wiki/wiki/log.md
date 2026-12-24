@@ -6,6 +6,36 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-24] update | Card pass — dedup, UC re-card, card quality review
+
+**Dedup:** 3 candidate pairs. 1 merged: `gerd` [f01004] → [[antireflux-surgery]] [cf3002] (`{also:gerd}`). 2 judged distinct: linaclotide CIC vs IBS-C dose; rifaximin traveler's diarrhea vs IBS-D. All 3 marked in the ledger.
+
+**New / re-carded pages:**
+
+- [[ulcerative-colitis]] — re-carded against the 2026-12-24 verified page; 60 → 64 notes.
+  - Corrected: rescue-agent criteria (removed "no prior anti-TNF, normal albumin" and the "bridging, provider experience" splits; now prior immunomodulator failure and albumin <23 g/L vs thiopurine-naïve); cyclosporine maintenance no longer "thiopurine (preferred)"; >5.5 cm no longer credited to Rec 49, AGA 2026 >6 cm added; Oxford ≥8 re-sourced to AGA 2026; Truelove-Witts re-sourced to AGA 2026; 5-ASA stop grade → Conditional/Low; "appropriately dosed and/or" 5-ASA failure rule; sigmoidoscopy within 72 h, preferably 24 h; budesonide MMX marked induction only.
+  - Removed Back Extra lines that the slim had taken off the page: CRP sensitivity/PPV, rectal-stump incidence, VCE meta-analysis, CMV 16-sample line.
+  - Added: AGA 2023 biomarker action note, vedolizumab over adalimumab, early advanced therapy over step-up, withhold 5-ASA in ASUC. Infliximab card refocused on "add a thiopurine".
+  - Marked reviewed.
+- [[abnormal-liver-tests-after-liver-transplant]], [[hiv-aids-related-diarrhea]], [[noncardiac-chest-pain]] — page edits since the last carding were links and abbreviations only (NCCP's PPI-trial bullets had been deduplicated; still on the page). `page_updated:` bumped, no card change.
+- Skipped on purpose (standing): bristol-stool-form-scale, peginterferon-alfa-2a, li-rads-treatment-response, telemedicine-in-gastroenterology.
+
+**Card quality review** (GEP-NET skipped, NCCN):
+
+- [[defecation-disorders]] 16 → 15: cut dd0024 (test-performance percentages); trimmed an unsupported STARR Back Extra line.
+- [[exocrine-pancreatic-insufficiency]] 16 → 15: ef1004 merged into ef1010; trimmed ef1003, ef1009 and ef1011 Back Extra (duplicates and claims not on the page).
+- [[acute-lower-gi-bleeding]] 15 → 15: no change needed.
+- [[loperamide]] 15 → 13: 1c4010 merged into 1c4013; cut 1c4009 (constipation is self-evident); removed an off-page line from 1c4022.
+- [[semaglutide]] 14 → 14: removed the ESSENCE "no liver-enzyme discontinuations" Back Extra line (not on the page).
+- [[ibd-in-pregnancy]] 14 → 14: no change needed.
+- [[biofeedback-therapy]] 12 → 11: 20c9d6 merged into [[proctalgia-syndromes]] [f2a007] (`{also:biofeedback-therapy}`, ledger marked); 68% vs 70% moved out of the cloze.
+- [[proctalgia-syndromes]] 7 → 7: f2a008 Back Extra had overstated the evidence ("no evidence either way", botulinum "unresolved"); now reads as ACG's "no evidence supports".
+- [[obesity]] 10 → 10: no change needed.
+
+**Build:** clean apart from the standing "cards stale" backlog. No visuals added; every file that earned one already had it.
+
+---
+
 ## [2026-12-24] lint | Quality review — release sweep ($10 cap)
 
 **Skipped (NCCN EULA, awaiting Nick):** all 10 queue rows above `ulcerative-colitis` cite an NCCN source page (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, gastric-adenocarcinoma, cholangiocarcinoma, esophageal-cancer, plus lynch-syndrome, cirrhosis, HCC) and so cannot be stamped. The verify-only rows (esophageal-adenocarcinoma, proton-pump-inhibitors, GIST) cite NCCN too.
