@@ -6,6 +6,14 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-24] lint | Quality review — release sweep ($10 cap)
+
+**Skipped:** queue rows 1–10 (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, gastric-adenocarcinoma, cholangiocarcinoma, esophageal-cancer) — NCCN-sourced, EULA bars LLM use, awaiting Nick. First non-NCCN row taken: [[acute-pancreatitis]] (all 17 source pages already verified).
+
+**Pages:**
+
+---
+
 ## [2026-12-24] lint | Lint pass ($10 cap)
 
 **Ingest:** nothing qualified. No untracked files under `raw/`, no `raw/` commits since 2026-12-22, no source page has `ingest: partial`. Backlog mode stays off.
