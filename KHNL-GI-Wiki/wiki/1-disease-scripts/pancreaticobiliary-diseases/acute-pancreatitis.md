@@ -101,7 +101,7 @@ sources: [ueg-epc-2026-acute-pancreatitis-pain, acg-2024-acute-pancreatitis, asg
 |---|---|
 | Patient | Age **>55**; [[obesity]] (body mass index **>30 kg/m²**); altered mental status; comorbid disease |
 | **Systemic inflammatory response syndrome (SIRS)** (≥2 of; ACG Table 4 prints >2, Wu 2008 and Revised Atlanta define ≥2) | Pulse >90/min; respirations >20/min or arterial carbon dioxide partial pressure (PaCO₂) <32 mm Hg; temperature >38 °C or <36 °C; white blood cell count (WBC) >12,000 or <4,000 cells/mm³ or >10% bands |
-| Laboratory | **Blood urea nitrogen (BUN) >20** or rising; **hematocrit (HCT) >44** or rising; elevated creatinine. Also reported predictive: C-reactive protein (CRP) **≥150** (takes 48–72 h to become accurate; ACG prints mg/dL, [[iap-2025-acute-pancreatitis|IAP 2025]] uses >150 mg/L), creatinine **≥2 mg/dL** |
+| Laboratory | **Blood urea nitrogen (BUN) >20** or rising; **hematocrit (HCT) >44** or rising; elevated creatinine. Also reported predictive: C-reactive protein (CRP) **≥150** (takes 48–72 h to become accurate; ACG prints mg/dL, [[iap-2025-acute-pancreatitis\|IAP 2025]] uses >150 mg/L), creatinine **≥2 mg/dL** |
 | Radiology | Pleural effusions; pulmonary infiltrates; multiple or extensive extrapancreatic collections |
 
 - Higher risk → monitored bed; **organ failure and/or SIRS → preferably monitored bed** (Key concepts 5–6); intensive care if organ failure.

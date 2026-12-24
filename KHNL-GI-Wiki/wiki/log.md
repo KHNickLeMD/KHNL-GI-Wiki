@@ -6,6 +6,51 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-24] lint | 06:00 lint pass ($10 cap)
+
+**Ingest:** nothing qualified. No untracked files under `raw/`, no `raw/` commits since the previous pass, no source page has `ingest: partial`. Remaining uningested files are the standing skips (NCCN ×3 — EULA; IANS 2024 — no text layer; USMSTF twins; gated lectures). Backlog mode stays off.
+
+**Daily fetch:** nothing qualified — every `needed-sources.md` download row is 🔒 or 🌐; the two "awaiting ingest" rows are NCCN (EULA). Downloaded nothing.
+
+**Triage item closed — US beats non-US** ([[eus-guided-gallbladder-drainage]], flagged by the 12-24 card pass):
+- Pearl rebuilt on [[asge-2024-therapeutic-eus-biliary|ASGE 2024]] Rec 5a (EUS-GBD over PT-GBD, conditional, moderate) and Rec 5b (over ET-GBD, conditional, very low) for non-cholecystectomy candidates. Replaces the i-EUS 2025 Statement 4 pearl.
+- The ⚠ contradiction note now says the US documents govern. i-EUS 2025 (Strong) and Tokyo 2018 (percutaneous standard) are shown as non-US positions in opposite directions; "i-EUS governs the general case" is removed.
+- Route Choice: the duplicated ASGE sentence is removed. Added "avoid EUS-GBD in possible liver transplant candidates" (Rec 5a/5b), pointing to the three-route table on [[acute-cholecystitis]], which owns it.
+- **Verification:** a fresh sonnet checker reviewed the changed lines against the ASGE 2024, AGA 2023, i-EUS 2025, TG18 and ACG 2025 PDFs. All checked claims were supported.
+  - It flagged one scope problem (management): ASGE Table 2 and the scenario list put future surgical candidates and transplant candidates under ET-GBD, while the Rec 5a box puts future surgical candidates under PT-GBD. Confirmed in the PDF text.
+  - Resolved by linking to the owner table on [[acute-cholecystitis]], which already carries the Table 2 lists, instead of restating them.
+  - The gate's OTHER flag (L129 "56%") was checked by the verifier: all three numbers on that line are in AGA 2023, pp. 5–6, so the credit is correct.
+  - `verified:` re-stamped 2026-12-24.
+- **Cards:** 9b0006 re-sourced from i-EUS to ASGE 2024 (answer now "suggested over both percutaneous and transpapillary"; i-EUS appears only as Back Extra context). 9b0004 Back Extra: the i-EUS sentence is replaced by ASGE Rec 5b. `page_updated:` bumped.
+- **Copies:** grep for "governs the general case" / i-EUS-only-Strong found no other page carrying it. [[acute-cholecystitis]] already had ASGE as the operative position.
+
+**Stalest pages** (the 7 stalest are NCCN-sourced and skipped as in previous passes; one sonnet subagent; layout, link and abbreviation edits only):
+- [[abnormal-liver-tests-after-liver-transplant]] — ~17 inline first-mention links added (AIH, HCV/HBV, PBC, PSC, NAFLD, biliary strictures, portal hypertension, etc.), repeat links removed, AASLD/AST expanded in body and flowchart caption.
+- [[hiv-aids-related-diarrhea]] — See Also/Sources added to Contents, bowel-preparation linked, repeat *Cryptosporidium* link removed, "US" expanded.
+- [[noncardiac-chest-pain]] — 4 within-page duplicates removed: the prevalence summary (repeated the table), "subset within NCCP" ×2, and the two PPI-trial bullets (repeated the flowchart, Key Tests and Red Flags; checked that each fact remains). Chicago v4.0 and the motor-disorder entities linked.
+- **Gate:** `fidelity-check.py` reported 0 ABSENT/OTHER/NOMATCH on all three. Broken-link check and lost-number diff both empty. `verified:` kept (no clinical claim changed).
+
+**Slim:** [[polypectomy]] (sonnet subagent; page unverified, next in the quality-review queue).
+- 5,007 → 4,882 body words, still over the ceiling.
+- New `## Technique` section collects CO2, generator settings, Difficult Locations and Lesion Marking. The hot-snare current and mid-stalk position now link to [[electrosurgery]] (which already states both) instead of being restated.
+- Numbers dropped are odds ratios and study percentages only (1.91, 3.00, 4.27, 4.59, 4.7, 5.47, 8.27, 13.3, 14, 14.4, 22, 22.5, 28.5, 61, 95.9). The diff shows no new numbers. Every rewritten line was checked against its old wording: meaning unchanged.
+- No headings renamed, so inbound anchors are intact.
+- **Move candidates for Nick:**
+  - Malignant polyp section (~1,500 words) → a new malignant-polyp page. This is the cut that would bring the page under the ceiling.
+  - WEO curative-resection table → [[colorectal-esd]].
+  - Large-LST quality statements → [[colonoscopy-quality-indicators]].
+  - Post-LST follow-up → [[colonoscopy-surveillance]].
+  - Same-day discharge after EMR → [[endoscopic-mucosal-resection]].
+- **Cards:** polypectomy 8b6f2d (mid-stalk snare) is no longer on the page. Merged into electrosurgery [15ed82] (gains a c2 mid-stalk cloze, `{also:polypectomy}`) and retired here as `merged into electrosurgery [15ed82]`.
+
+**Hygiene:** one unescaped table alias pipe fixed ([[acute-pancreatitis]] L104, `iap-2025-acute-pancreatitis\|IAP 2025`); no `.DS_Store`.
+
+**Stubs:** none exist. **Coverage gaps:** nothing qualified (rows still carry "decide first" flags for Nick). **Quality review:** separate cron step, not run here.
+
+**Cards:** no new pages carded. Changes made in place: eus-guided-gallbladder-drainage (9b0006, 9b0004) and the polypectomy → electrosurgery merge. The deck was not rebuilt (`node` is blocked here); the 05:00 pass rebuilds.
+
+---
+
 ## [2026-12-24] update | Card pass — dedup, re-card 5 verified pages, card quality review
 
 **Dedup:** 8 candidate pairs. 1 merged: esophageal-adenocarcinoma [ea1002] → barretts-esophagus [6bd93e] (`{also:esophageal-adenocarcinoma}`). 7 distinct (PoPH vs transplant contraindications; JAK-inhibitor ×3; AMI vs colon-ischemia CTA; CMV ×2; IBD vs Barrett's chromoendoscopy). All marked in the ledger.

@@ -3,10 +3,10 @@ title: "EUS-Guided Gallbladder Drainage (EUS-GBD)"
 category: advanced-procedure
 tags: [eus-gbd, lams, acute-cholecystitis, gallbladder-drainage, cholecystoscopy, percutaneous-cholecystostomy, transpapillary-drainage, therapeutic-eus]
 created: 2026-07-23
-updated: 2026-12-09
+updated: 2026-12-24
 sources: [i-eus-2025-eus-gallbladder-drainage, aga-2023-eus-gallbladder-drainage, asge-2024-therapeutic-eus-biliary, acg-2025-eus-quality, tg18-2018-gallbladder-drainage]
 quality_reviewed: 2026-11-11
-verified: 2026-12-09
+verified: 2026-12-24
 ---
 
 # EUS-Guided Gallbladder Drainage (EUS-GBD)
@@ -28,8 +28,8 @@ EUS-guided gallbladder drainage (EUS-GBD) is transmural gallbladder decompressio
 
 ## Indications
 
-> [!pearl] In unfit-for-surgery acute cholecystitis, EUS-GBD is the preferred drainage route
-> **"EUS-GBD should be preferred over ET-GBD and/or PT-GBD in unfit-for-surgery patients with acute cholecystitis"** — the **only Strong recommendation, on the only moderate-quality evidence, at 100% agreement**, in the whole i-EUS consensus ([[i-eus-2025-eus-gallbladder-drainage]], Statement 4). Everything else in that document is conditional.
+> [!pearl] In unfit-for-surgery acute cholecystitis, EUS-GBD is the suggested drainage route
+> For acute cholecystitis in a patient **not a candidate for cholecystectomy**, the [[asge-2024-therapeutic-eus-biliary|American Society for Gastrointestinal Endoscopy (ASGE) 2024]] guideline suggests EUS-GBD **over PT-GBD** (Rec 5a — conditional, moderate quality) and **over ET-GBD** (Rec 5b — conditional, very low quality). Situations that favour another route: *[[#Route Choice]]*.
 
 | Indication | Who / when | Qualifiers |
 |---|---|---|
@@ -47,7 +47,7 @@ Statement numbers throughout are the consensus document's own ([[i-eus-2025-eus-
 
 ### Surgical Risk
 
-- **"High surgical risk" has no numeric definition.** The American Gastroenterological Association (AGA) Clinical Practice Update (CPU) gives it qualitatively — **"significant medical comorbidities that would make laparoscopic cholecystectomy excessively risky"** ([[aga-2023-eus-gallbladder-drainage]]); [[asge-2024-therapeutic-eus-biliary|American Society for Gastrointestinal Endoscopy (ASGE) 2024]] gives none either — its Recommendation 5a population is patients "not candidates for cholecystectomy."
+- **"High surgical risk" has no numeric definition.** The American Gastroenterological Association (AGA) Clinical Practice Update (CPU) gives it qualitatively — **"significant medical comorbidities that would make laparoscopic cholecystectomy excessively risky"** ([[aga-2023-eus-gallbladder-drainage]]); ASGE 2024 gives none either — its Recommendation 5a population is patients "not candidates for cholecystectomy."
 - **i-EUS prefers no one score and asks for a multidisciplinary evaluation** of surgical risk instead — to stratify prognosis, assess the preoperative risk of complications and decide the treatment strategy (Statement 1). The scores it names:
 
 | Score | What it estimates | Detail given |
@@ -72,11 +72,12 @@ Statement numbers throughout are the consensus document's own ([[i-eus-2025-eus-
 *Three-route comparison and the full route-selection algorithm, incl. failure cascades: [[acute-cholecystitis]].*
 
 - **Prefer ET-GBD first** when the patient already needs ERCP for another reason ([[choledocholithiasis]], suspected [[acute-cholangitis|cholangitis]]); is a **potential future cholecystectomy candidate** (it preserves normal anatomy for surgery); has **coagulopathy**, **large-volume [[ascites]]**, or comorbidities that would preclude optimal percutaneous drain placement *or* EUS-GBD; or needs drainage only as a **temporizing measure**. ([[aga-2023-eus-gallbladder-drainage]])
-- **Prefer EUS-GBD** when there is an **in-dwelling uncovered metal biliary stent obstructing the cystic duct takeoff** or malignant cystic duct obstruction; a **large cholelithiasis burden** or other indication for per-oral cholecystoscopy; or a poor candidate for repeat interventions. ([[aga-2023-eus-gallbladder-drainage]]) [[asge-2024-therapeutic-eus-biliary|ASGE 2024]] (conditional recommendation) likewise favors it over percutaneous cholecystostomy in nonsurgical candidates where expertise exists.
+- **Prefer EUS-GBD** when there is an **in-dwelling uncovered metal biliary stent obstructing the cystic duct takeoff** or malignant cystic duct obstruction; a **large cholelithiasis burden** or other indication for per-oral cholecystoscopy; or a poor candidate for repeat interventions. ([[aga-2023-eus-gallbladder-drainage]])
+- **Avoid EUS-GBD in possible liver transplant candidates** ([[asge-2024-therapeutic-eus-biliary]], Rec 5a/5b). ASGE's situations favouring PT-GBD or ET-GBD: the three-route comparison linked above.
 - **Acute cholecystitis plus [[choledocholithiasis|choledocholithiasis]] (~15% of cases): same-session ERCP and ET-GBD** (Statement 6) — 1-stage, with efficacy and safety similar to 2-stage plus organizational benefit. If ET-GBD fails, EUS-GBD combined with ERCP is a rescue with success comparable to EUS-GBD alone.
 - **Discussion with the surgical team before EUS-GBD is imperative** — later cholecystectomy requires fistula repair (postoperative leak risk); clarify future candidacy and the surgeon's comfort with a transmural stent. ([[aga-2023-eus-gallbladder-drainage]])
 
-> ⚠ **The documents pull in different directions on ET-GBD, and all positions are shown.** [[i-eus-2025-eus-gallbladder-drainage|i-EUS 2025]] recommends EUS-GBD over ET-GBD *and* PT-GBD here (Strong); [[aga-2023-eus-gallbladder-drainage|AGA 2023]] lists the four situations above for trying **ET-GBD first**. Being newer and dedicated to this exact question, **i-EUS governs the general case** — the AGA situations are narrowed rather than contradicted, and one is reinforced, since i-EUS itself keeps ET-GBD for concomitant choledocholithiasis and excludes fit-for-surgery patients. Older, and so outranked here, [[tg18-2018-gallbladder-drainage|Tokyo Guidelines 2018]] makes **percutaneous drainage the standard** and permits EUS-GBD only in high-volume institutes with skilled pancreaticobiliary endoscopists — the operative position where that expertise is absent ([[acute-cholecystitis]]).
+> ⚠ **The documents differ on route choice.** The US documents govern: ASGE 2024 (newest US guideline) suggests EUS-GBD over both PT-GBD and ET-GBD, and [[aga-2023-eus-gallbladder-drainage|AGA 2023]] lists the situations above for trying **ET-GBD first**. Two non-US documents differ in opposite directions: the international [[i-eus-2025-eus-gallbladder-drainage|i-EUS 2025]] consensus makes the same preference **Strong** (Statement 4), while [[tg18-2018-gallbladder-drainage|Tokyo Guidelines 2018]] makes **percutaneous drainage the standard** and permits EUS-GBD only in high-volume institutes with skilled pancreaticobiliary endoscopists ([[acute-cholecystitis]]).
 
 ## Contraindications
 

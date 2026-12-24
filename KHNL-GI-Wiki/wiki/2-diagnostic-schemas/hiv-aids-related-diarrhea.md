@@ -3,7 +3,7 @@ title: "HIV/AIDS-Related Diarrhea"
 category: diagnostic-schema
 tags: [hiv, aids, diarrhea, opportunistic-infections, cd4, immunocompromised]
 created: 2026-06-08
-updated: 2026-11-20
+updated: 2026-12-24
 sources: [acg-2016-acute-diarrhea, asge-2010-diarrhea, idsa-2017-infectious-diarrhea]
 quality_reviewed: 2026-11-20
 verified: 2026-11-20
@@ -20,6 +20,8 @@ verified: 2026-11-20
   - [[#Pathogen-Directed Therapy]]
   - [[#Empiric Antimicrobials]]
   - [[#Antidiarrheals]]
+- [[#See Also]]
+- [[#Sources]]
 
 ## Definition / Scope
 
@@ -74,7 +76,7 @@ flowchart TD
 *[[asge-2010-diarrhea|ASGE 2010 Endoscopy in Diarrhea]] · [[idsa-2017-infectious-diarrhea|IDSA 2017 Infectious Diarrhea]]*
 *HIV = human immunodeficiency virus · AIDS = acquired immunodeficiency syndrome · ASGE = American Society for Gastrointestinal Endoscopy · IDSA = Infectious Diseases Society of America · MAC = Mycobacterium avium complex · CMV = cytomegalovirus · EGD = esophagogastroduodenoscopy*
 
-- Severe diarrhea → bowel preparation may be omitted ([[asge-2010-diarrhea]]).
+- Severe diarrhea → [[bowel-preparation|bowel preparation]] may be omitted ([[asge-2010-diarrhea]]).
 - Persistent diarrhea + anal intercourse → consider endoscopy or proctoscopy (IDSA Rec 24, strong/low).
 - Duodenal aspirate may be considered in select people for suspected [[giardiasis|*Giardia*]], *Strongyloides*, *Cystoisospora*, or microsporidia (IDSA Rec 24, weak/low).
 
@@ -111,11 +113,11 @@ Not HIV, but the other immunocompromised host [[asge-2010-diarrhea|ASGE 2010]] a
 
 | Organism | First choice | Alternative | Comments |
 |---|---|---|---|
-| [[cryptosporidiosis\|*Cryptosporidium*]] | [[nitazoxanide\|Nitazoxanide]]; in HIV, combined with effective combination antiretroviral therapy (cART) | Effective cART — immune reconstitution may lead to microbiologic and clinical response | — |
+| *Cryptosporidium* | [[nitazoxanide\|Nitazoxanide]]; in HIV, combined with effective combination antiretroviral therapy (cART) | Effective cART — immune reconstitution may lead to microbiologic and clinical response | — |
 | *Cyclospora cayetanensis* | Trimethoprim-sulfamethoxazole (TMP-SMX) | Nitazoxanide (limited data) | HIV may need higher doses or longer TMP-SMX |
 | *Cystoisospora belli* | TMP-SMX | Pyrimethamine; second-line ciprofloxacin or nitazoxanide | — |
 | Microsporidia other than *Enterocytozoon bieneusi* / *Vittaforma corneae* (disseminated non-ocular and intestinal) | Albendazole after starting cART and resolution of signs and symptoms | Not applicable | Effective cART — immune reconstitution may lead to response |
-| *E. bieneusi* or *V. corneae* | Fumagillin (recommended for *E. bieneusi* in HIV-infected adults) | Not applicable | Systemic fumagillin unavailable in the US |
+| *E. bieneusi* or *V. corneae* | Fumagillin (recommended for *E. bieneusi* in HIV-infected adults) | Not applicable | Systemic fumagillin unavailable in the United States (US) |
 
 *Source: IDSA 2017 Table 6 ([[idsa-2017-infectious-diarrhea]]); it gives no doses. Microsporidia: expert consultation recommended.*
 
