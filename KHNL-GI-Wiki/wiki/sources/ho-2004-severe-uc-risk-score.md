@@ -72,9 +72,9 @@ The explicit aim distinguishes it from its predecessors: the authors note that t
 
 ## Relevance to Wiki
 
-- **[[ulcerative-colitis]]** — the ASUC section carries the **Oxford (Travis) index** at day 3 but had no second instrument. The Ho index is now beside it, with the point of difference stated: Travis calls a **binary** steroid-failure threshold, Ho triages into **three bands** and was built specifically to select patients for **rescue medical therapy** rather than straight to colectomy.
+- **[[ulcerative-colitis]]** — the ASUC section carries the **Oxford (Travis) index** at day 3 but had no second instrument. The Ho index is now beside it, with the point of difference stated: Travis calls a **binary** steroid-failure threshold, Ho triages into **three bands** and was built to aid early selection of patients for **second-line medical therapy or surgery**.
 - **Net-new to the page:** that **mean stool frequency over 3 days** beats any single day's count, and that **colonic dilatation ≥5.5 cm alone puts a patient in the high-risk band** (4 of the 4 points needed) — the page already cites the >5.5 cm transverse-colon measurement from [[acg-2025-uc]] as a marker of worse outcome, without a number attached to it.
-- Cross-links: [[toxic-megacolon]] (the dilatation threshold), [[albumin]] (hypoalbuminaemia as a severity marker), [[calcineurin-inhibitors]] (ciclosporin, the rescue therapy the score is meant to select for).
+- Cross-links: [[toxic-megacolon]] (the dilatation threshold), [[albumin]] (hypoalbuminaemia as a severity marker), [[calcineurin-inhibitors]] (ciclosporin, a second-line medical therapy).
 
 ## Contradictions / Open Questions
 

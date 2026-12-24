@@ -6,6 +6,56 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-24] lint | Quality review — release sweep ($10 cap)
+
+**Skipped (NCCN EULA, awaiting Nick):** all 10 queue rows above `ulcerative-colitis` cite an NCCN source page (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, gastric-adenocarcinoma, cholangiocarcinoma, esophageal-cancer, plus lynch-syndrome, cirrhosis, HCC) and so cannot be stamped. The verify-only rows (esophageal-adenocarcinoma, proton-pump-inhibitors, GIST) cite NCCN too.
+
+**Pages:**
+
+- [[ulcerative-colitis]] — reviewed + verified (`quality_reviewed:` and `verified:` 2026-12-24). All 23 source pages were already verified.
+  - **Review (ACG 2025 and AGA 2026 inpatient re-read from the raw PDFs) — fidelity fixes:**
+    - Budesonide MMX and prednisone are induction only; the High-quality grade applies to induction only.
+    - 5-ASA added to advanced therapy: Very low applies at induction (Rec 32); with anti-TNF maintenance it is Conditional/Low (Rec 34).
+    - Megacolon >5.5 cm is from the text, not Rec 49. Added AGA 2026's >6 cm.
+    - Oxford ≥8 (AGA 2026) vs >8 (ACG).
+    - Removed the unsourced "anti-TNF-naïve · normal albumin" favoring infliximab.
+    - Cyclosporine → thiopurine no longer marked "preferred".
+    - Pregnancy stop list now covers all S1P modulators.
+    - Corrected the intestinal ultrasound (IUS) table span.
+  - **Review — added:**
+    - AGA 2023 biomarker action table.
+    - ACG Rec 33, 48 and KC 25/32/38.
+    - Cyclosporine 2 mg/kg.
+    - The ACG Figure 3 "valacyclovir" vs text "ganciclovir/valganciclovir" discrepancy.
+  - **Sources:** removed `aga-2024-pouchitis` (no claim cited it).
+  - **Fidelity gate:** 1 OTHER resolved (ACG citation added). 2 NOMATCH (L213 efficacy tiers, L424 3-vs-5-y note) confirmed supported by the checkers.
+  - **Verification — two fresh sonnet checkers split by line range, raw files only; 14 findings, all confirmed and fixed:**
+    - ACG 2019 *does* set an interval (KC 44, 1–3 y). The page had said "no intervals", contradicting its own 3-vs-5-y note.
+    - Ho index selects for second-line medical therapy **or surgery**, not "rescue, not colectomy".
+    - Pregnancy: JAK inhibitors are also stopped ≥4 wk before conception (Global Consensus Recs 20–22; S1P/JAK unless no effective alternative).
+    - 5-ASA failure rule is "and/or", appropriately dosed (Rec 14, Conditional/Low, plus KC 24).
+    - Removed unsourced HBV vaccinate/antiviral-prophylaxis/no-live-vaccines text.
+    - CDI: initial episode, with vancomycin as the alternative.
+    - Rectal sparing: <5% is all adults at diagnosis.
+    - 5-ASA-failure qualifier restored on the 5-ASA add-on recommendations.
+    - Proactive TDM: "insufficient evidence in unselected remission" (KC 36).
+    - Removed the uncited MES response definition and the unsourced differential-table features (radiation/diversion/medication rows).
+    - Surveillance Rec 47 vs KC 42/43 attribution.
+    - SCENIC vs AGA 2026 lesion-description attribution.
+    - Tattoo limited to larger/complex lesions.
+    - AGA 2026 steroid dose restored to "optimal 40–60 mg; 40 mg can be considered if high AE risk" (the review had narrowed it to "only if").
+  - **Fix every copy:**
+    - [[ho-2004-severe-uc-risk-score]] Relevance section, 2 lines: "rescue medical therapy rather than colectomy" → "second-line medical therapy or surgery". Corrected from Ho p.1, which was open at the time.
+    - No other wiki copies found.
+    - **Card file not grepped:** `/cards` is outside this session's allowed paths. The UC card file now requeues for card review because the page gained `verified:`; the card pass should check it for the corrected facts above.
+  - **Still open for triage:** the page is still ~4,800 words, above the 2,500 ceiling.
+    - The main lever is moving "Colorectal Cancer Surveillance" (~900 words) to its own concept page. Inbound `#Colorectal Cancer Surveillance` anchors come from inflammatory-bowel-disease, ostomy-management, colonoscopy-quality-indicators, primary-sclerosing-cholangitis and crohns-disease. A new page is out of scope for this step.
+    - Also proposed: move the CMV biopsy and staining detail to [[infections-in-ibd]], and the SCCAI/Mayo tables to a scoring page.
+
+**Stopped:** budget. The next eligible queue page, [[autoimmune-hepatitis]] (~5,500 words), was not started.
+
+---
+
 ## [2026-12-24] lint | 06:00 lint pass ($10 cap)
 
 **Ingest:** nothing qualified. No untracked files under `raw/`, no `raw/` commits since the previous pass, no source page has `ingest: partial`. Remaining uningested files are the standing skips (NCCN ×3 — EULA; IANS 2024 — no text layer; USMSTF twins; gated lectures). Backlog mode stays off.
