@@ -5,8 +5,8 @@ tags: [meckels-diverticulum, small-bowel, gi-bleeding, ectopic-gastric-mucosa, p
 created: 2026-05-19
 updated: 2026-12-25
 sources: [acg-2015-small-bowel-bleeding, asge-2017-small-bowel-bleeding, asge-2026-lgib]
-quality_reviewed: 2026-11-12
-verified: 2026-11-16
+quality_reviewed: 2026-12-25
+verified: 2026-12-25
 ---
 
 A small-bowel diverticulum that bleeds from **diverticulum-associated ulceration** ([[asge-2017-small-bowel-bleeding|American Society for Gastrointestinal Endoscopy (ASGE) 2017]]). **Ectopic (heterotopic) gastric mucosa** — present in **10–60%** of Meckel's diverticula — is the tissue the diagnostic scan detects ([[acg-2015-small-bowel-bleeding|American College of Gastroenterology (ACG) 2015]]). A **rare** cause of small-bowel bleeding, especially seen in younger patients (ASGE 2017); ACG 2015 lists it among the **common** causes **under age 40 years**.
@@ -28,7 +28,7 @@ A small-bowel diverticulum that bleeds from **diverticulum-associated ulceration
 ### Establishing the Diagnosis
 
 - Presents as **overt or occult** small-bowel bleeding (definitions on the small-bowel bleeding page).
-- Test: **⁹⁹ᵐTc-pertechnetate (Meckel) scan**, which detects the ectopic gastric mucosa, in a younger patient whose small-bowel workup is unrevealing (see [[#Diagnostics]]).
+- Test: **⁹⁹ᵐTc-pertechnetate (Meckel) scan**, which detects the ectopic gastric mucosa, in a younger patient with overt bleeding whose small-bowel workup is unrevealing (see [[#Diagnostics]]).
 
 ### Severity Assessment
 
@@ -46,13 +46,13 @@ Age skews the list of small-bowel bleeding sources (ACG 2015):
 | Over 40 years | [[angioectasia\|Angioectasia]], [[nsaid-enteropathy\|nonsteroidal anti-inflammatory drug (NSAID) ulcers]] |
 | Either | Dieulafoy's lesion, neoplasia ([[gastrointestinal-stromal-tumor\|gastrointestinal stromal tumor (GIST)]], lymphoma, [[gastroenteropancreatic-neuroendocrine-tumors\|carcinoid]], adenocarcinoma) |
 
-- Rare: [[hereditary-hemorrhagic-telangiectasia|Osler–Weber–Rendu]], radiation enteropathy, small-bowel varices, aortoenteric fistula
+- Rare: [[hereditary-hemorrhagic-telangiectasia|Osler–Weber–Rendu]], radiation enteropathy, small-bowel varices, aortoenteric fistula (ACG 2015; ASGE 2017)
 
 ## Diagnostics
 
 ### Meckel Scan (⁹⁹ᵐTc-Pertechnetate)
 
-**When to order** — a younger patient with a negative workup:
+**When to order** — a younger patient with overt bleeding and a negative workup:
 
 | Source | Trigger | Force |
 |---|---|---|
@@ -69,7 +69,7 @@ Age skews the list of small-bowel bleeding sources (ACG 2015):
 | Overall; population not stated (ACG 2015) | 50–90% | 9–95% |
 | Pediatric patients and young adults (ASGE 2017) | 62–87.5% for ectopic gastric mucosa | Not reported |
 
-> [!pearl] Yield is highest in children
+> [!pearl] Yield appears highest in children
 > Diagnostic yield appears highest in children; results depend on the **quantity and functional quality** of the heterotopic gastric mucosa (ACG 2015).
 
 **Misleading results:**
@@ -83,7 +83,7 @@ Age skews the list of small-bowel bleeding sources (ACG 2015):
 
 - ACG 2015 trigger: VCE and enterography come **before** the Meckel scan.
 - Enterography: computed tomography (CT) preferred; magnetic resonance (MR) if CT is contraindicated or to avoid radiation in younger patients (ACG 2015, Rec 13 — conditional, very low).
-- Neither ACG 2015 nor ASGE 2017 gives a Meckel-specific sensitivity for VCE, CT enterography or deep enteroscopy.
+- Neither ACG 2015 nor ASGE 2017 gives a Meckel-specific sensitivity for VCE, CT enterography or [[device-assisted-enteroscopy|deep enteroscopy]].
 - Full test sequencing: see the small-bowel bleeding page.
 
 ## Therapeutics

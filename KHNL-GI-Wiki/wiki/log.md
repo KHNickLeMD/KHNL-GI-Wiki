@@ -45,6 +45,20 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
     - Card `endoscopic-management-of-perforation`: the Back Extra table's colon row put suturing under >2 cm (now "no size bands given"), and [ef701a] was reworded to "right colon, especially cecum, in a tortuous or unclean colon". `page_updated:` left unbumped.
     - Left as printed: [[colonoscopy]]'s "310 cases, 63.8%" of 744 reproduces the AGA text exactly (the arithmetic doesn't reconcile in the source itself).
 
+- [[meckels-diverticulum]]: re-reviewed by a sonnet reviewer, which re-read ACG 2015, ASGE 2017 and ASGE 2026 LGIB. A fresh sonnet checker then verified it. `quality_reviewed:` and `verified:` set to 2026-12-25.
+  - **Force and scope restored:**
+    - Massive bleeding → surgery "may be useful" (Rec 28).
+    - Rec 23 is "source found on VCE and/or deep enteroscopy → endoscopic therapy", no longer "reachable lesion" limited to deep enteroscopy.
+    - Recs 23/28/29 are labelled as general small-bowel bleeding recommendations.
+    - The ASGE 2017 scan trigger is "overt, prior tests negative and recurs, can be considered".
+    - Scan yield in children "appears" highest (callout title too). The scan is no longer said to "confirm" the diagnosis (specificity 9–95%).
+  - **ACG vs ASGE:** the difference ("should" with ongoing bleeding vs "can be considered" on recurrence) and the rare-vs-common-under-40 framing are now surfaced.
+  - **Decision gap:** Rec 13 added (CT enterography preferred; MR if CT is contraindicated or to avoid radiation in the young).
+  - **Visual:** the differential is now an age table.
+  - **Verifier:** about 35 claims checked; 1 minor finding confirmed and fixed. The Establishing and When-to-order lines dropped "overt" (ACG Rec 22: "ongoing overt bleeding").
+  - **Gate:** `fidelity-check.py` found 0 ABSENT/OTHER/NOMATCH.
+  - **Fix every copy:** no wiki or card copies of the corrected wording. Cards dc0001/0002/0004 and small-bowel-bleeding [b5b006] were checked and are consistent.
+
 ---
 
 ## [2026-12-25] lint | 06:00 lint pass ($10 cap) — tacrolimus re-review, stalest pages
