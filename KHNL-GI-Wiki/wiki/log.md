@@ -6,6 +6,47 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-25] lint | 06:00 lint pass ($10 cap) — tacrolimus re-review, stalest pages
+
+**Ingest:** nothing qualified. `git status` was clean (no untracked `raw/` files from the inbox sync, nothing to commit), and no source page carries `ingest: partial`. The audit of `raw/` against every source page's `raw:` list found 73 unreferenced files, all known: 7 USMSTF/ASGE twins (incl. ASGE 2025 Bowel Preparation Quality → [[usmstf-2025-bowel-prep]]), NCCN ×3 (EULA skip), IANS 2024 (no text layer), the 2 Aloysius DDW PNGs (already on [[aloysius-2026-ercp-timing-septic-shock-cholangitis]]), and 60 gated lectures (awaiting Nick's pick by name). Backlog mode stays off.
+
+**Daily fetch:** downloaded nothing. Every row in `needed-sources.md` is 🔒/🌐, a figure or legible-copy request inside an article already ingested, a file already in `raw/` (NCCN: EULA), or an open-ended request with no specific paper (paracentesis technique, PHG/GAVE and Cameron images, post-fundoplication normative values). None passes *What belongs on the download list*.
+
+**Hygiene:** no `.DS_Store` files, no unescaped alias pipes in tables, no `*Stub*` pages.
+
+**Quality review + verification:** the top of `review-queue.py` is still NCCN-cited pages (EULA, skipped as in earlier passes), so this pass took the next non-NCCN re-reviews.
+- [[tacrolimus]] — re-reviewed (sonnet reviewer; AASLD 2012 + AASLD/AST 2025 re-read), then verified by a fresh sonnet checker. `quality_reviewed:` and `verified:` 2026-12-25.
+  - Review fixes: monotherapy timing "from 3 months" → "after 3 months", stated as "should be considered" and only without contraindications (2025 Rec 29). Recs 30 and 33 now say "should be considered". MMF is "frequently combined" with TAC to cut exposure (it had said "the usual partner"). 2012 Rec 29 wording corrected to "an appropriate response". The steroid-withdrawal half of the glycemic line is now credited to 2012 Table 8, not Rec 34. Added the "Retrospective" ELTR qualifier, "if applicable / early or late" on the CSA→TAC switch, and "especially" on diabetes remission.
+  - Decision gaps filled from the raw files: 2025 Rec 25 (basiliximab to delay CNI start with renal dysfunction), Rec 45 (chronic ductopenic rejection on monotherapy → add MMF or mTOR inhibitor), Rec 51 (chronic AMR → raise TAC levels), Rec 64 (DAA interactions). From 2012: potassium monitoring with ACE inhibitor/ARB/renin inhibitor, a normal protein-to-creatinine ratio does not exclude CKD, and the pregnancy blood-volume dose adjustment.
+  - Verifier: about 75 claims checked; 1 finding confirmed and fixed. The page said neither guideline gives a trough interval outside pregnancy, but AASLD 2012 (PDF p.122) has a postpartum rule (weekly for ≥1 month or until stable). That rule is now on the page.
+  - Gate: `fidelity-check.py` 0 ABSENT/OTHER/NOMATCH; SIGN lines read by the checker off the rendered pages.
+- **Fix every copy:** "is the appropriate response" → "an appropriate response" (2012 PDF, Rec 29 list text) on [[calcineurin-inhibitors]] and in card `calcineurin-inhibitors` [ca1109]. Card `tacrolimus` [fc7004]: "from 3 months" → "after 3 months". `page_updated:` was left unbumped on both. The tacrolimus card file requeues for *Correlate*, since the page's `verified:` is now newer than its `cards_reviewed:`. The new Recs 25/45/51/64 facts are left for the card pass, after an owner-page check (the rejection pages and [[direct-acting-antivirals]] may own them).
+
+- [[hereditary-mixed-polyposis-syndrome]] — re-reviewed (sonnet reviewer; ACG 2015, USMSTF 2022 hamartomatous and ACG 2026 adenomatous re-read), then verified by a fresh sonnet checker. `quality_reviewed:` and `verified:` 2026-12-25.
+  - Review fixes: removed unsupported diagnostic rules ("recognised by its polyp mix… confirmed genetically", "suspect HMPS when more than one polyp histology occurs"); the pearl title no longer claims mixed histology "is the diagnosis" (neither guideline gives criteria). JPS polyps are not "uniformly juvenile": up to 50% contain adenomatous areas (ACG 2015). FAP is not "purely adenomatous": usually >100 adenomas, AFAP 10–100 (ACG 2026). "Late 20s" surveillance start is marked as narrative text, not a graded recommendation.
+  - Decision gap filled: ACG 2026 multigene panel thresholds (≥20 cumulative adenomas, strong/low, Rec 1; 10–19, conditional/low, Rec 2), the same pattern as the sibling polyposis pages.
+  - Visual: the differential is now a gene × polyp-phenotype table with a caption.
+  - Verifier: about 40 claims checked; 1 minor finding confirmed and fixed. The Ashkenazi/Lynch-criteria finding was co-cited to ACG 2026, which never mentions it, so the citation was moved to the MMR parenthetical it does support.
+  - Gate: `fidelity-check.py` 0 ABSENT/OTHER/NOMATCH.
+  - **Fix every copy:** no wiki copies of the removed wording. Card `hereditary-mixed-polyposis-syndrome`: [b9e001] Back Extra had the "recognised… confirmed genetically" line and [b9e003] had an unsourced "worth remembering when MMR testing is negative" clause; both cut. `page_updated:` left unbumped, so the file requeues.
+
+**Stalest pages** (NCCN-cited pages skipped; one sonnet subagent):
+- [[bismuth-quadruple-therapy]] — layout only: the repeated Rec 6 "14 days" bullet removed (Duration states it), duodenal ulcer linked to [[peptic-ulcer-disease]], IgE spelled out. `verified:` kept (no clinical change). The gate's tetracycline ABSENT/NOMATCH flag is on an unchanged row sourced from the ACG 2024 supplementary `.docx`, which the checker does not read.
+- [[lubiprostone]] — layout: hepatic-insufficiency dose moved out of the indication table into a bullet, repeat links removed. Two reviewer trims went too far and were restored by the main thread: the CIC "conditional (low certainty)" grade and the [[chronic-idiopathic-constipation]] pointer. Clinical fixes, confirmed in the PDFs:
+  - OIC row: 27.1% vs 18.9% belongs to the n=431 RCT and 3.3 vs 2.4 SBMs/wk to the n=418 RCT (AGA 2017 Table 4). They had read as pooled. The time-to-first-BM ↓50% is narrative text covering both trials (p.1344).
+  - IBS-C discontinuation: ACG's 1.2% vs 0.7% comes from an analysis of nausea across all IBS-C studies, not "from the trials".
+  - The verifier (fresh sonnet) confirmed every changed line. The only finding, the 50% attribution, was confirmed and fixed. `verified:` re-stamped 2026-12-25. The gate's ABSENT on the "month 2" pearl is a wrong-file match: ACG 2018 IBS says "did not reach statistical significance until month 2".
+
+**Fill coverage gaps:** queue row `per-oral-cholecystoscopy` closed without a page. Its only source ([[aga-2023-eus-gallbladder-drainage]]) has about three lines on it (timing 4–6 weeks, LAMS exchange, stone-clearance data), and the row's own warning said not to create a thin page; it stays on the gallbladder-drainage page. The remaining rows all carry "decide first" warnings and were not attempted.
+
+**Expand stubs:** nothing qualified (no stub pages).
+
+**Slim long pages:** not run. The longest pages are [[polypectomy]] (5,470 words, reviewed and verified today), [[liver-transplantation]] (4,812) and [[celiac-disease]] (4,658). Each slim needs a verification pass on the moved and condensed claims, and the remaining budget (~$4) was kept for commit and safety. Next pass: start with [[liver-transplantation]].
+
+**Cards:** no new cards (the 05:00 pass builds). Card edits listed above; `node` was not run.
+
+---
+
 ## [2026-12-25] lint | Quality review — release sweep ($10 cap)
 
 **Queue:** top 10 rows (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, gastroenteropancreatic-neuroendocrine-tumors, colorectal-cancer, hereditary-diffuse-gastric-cancer, li-rads, gastric-adenocarcinoma, cholangiocarcinoma, esophageal-cancer) all cite NCCN sources → skipped (EULA bars LLM use; needs Nick's decision). First non-NCCN row: `autoimmune-hepatitis` (review+verify; all 11 source pages already verified).

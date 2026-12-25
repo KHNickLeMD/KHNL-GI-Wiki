@@ -3,7 +3,7 @@ title: "Calcineurin Inhibitors"
 category: med
 tags: [calcineurin-inhibitor, tacrolimus, cyclosporine, immunosuppression, transplant, liver-transplant, nephrotoxicity, basiliximab, induction, cni-minimization]
 created: 2026-05-19
-updated: 2026-12-14
+updated: 2026-12-25
 sources: [aasld-2012-liver-transplant-long-term, aasld-ast-2025-liver-transplant-graft-complications, acg-2025-uc, global-consensus-2025-pregnancy-ibd]
 quality_reviewed: 2026-11-16
 verified: 2026-12-14
@@ -142,7 +142,7 @@ When CKD develops or is threatened:
 
 | Step | What it does | Source |
 |---|---|---|
-| **Reduce the CNI dose** | Lower TAC or CSA to the minimum effective dose | Reduction or withdrawal of CNI-based immunosuppression (IS) is the appropriate response to CKD; renal function is best preserved if withdrawal starts while estimated GFR is **40–50 mL/min/1.73 m²** (2012 Rec 29, grade 1, level A) |
+| **Reduce the CNI dose** | Lower TAC or CSA to the minimum effective dose | Reduction or withdrawal of CNI-based immunosuppression (IS) is an appropriate response to CKD; renal function is best preserved if withdrawal starts while estimated GFR is **40–50 mL/min/1.73 m²** (2012 Rec 29, grade 1, level A) |
 | **Add an antimetabolite or an mTOR inhibitor** | Allows reduced TAC exposure without more rejection | 2025 Rec 30, Strong, Level 3 — [[mycophenolate-mofetil\|mycophenolate mofetil (MMF)]] + reduced-dose TAC improves renal function without increasing graft rejection |
 | **Convert to or add an mTOR inhibitor** (everolimus or sirolimus) | Prevents progression of kidney disease | 2025 Rec 33, Strong, Level 2 — best implemented early, **~3 months** post-LT |
 | **Lower CNI exposure after LT for metabolic dysfunction–associated steatohepatitis (MASH)** | CNIs contribute to de novo diabetes and metabolic syndrome | 2025 Rec 74, Weak, Level 5 — may be considered, with or without concurrent MMF |

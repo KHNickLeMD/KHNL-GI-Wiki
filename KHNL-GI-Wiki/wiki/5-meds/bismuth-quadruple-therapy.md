@@ -3,7 +3,7 @@ title: "Bismuth Quadruple Therapy (BQT)"
 category: med
 tags: [h-pylori, eradication, bismuth, tetracycline, metronidazole, ppi, pylera]
 created: 2026-05-07
-updated: 2026-11-20
+updated: 2026-12-25
 quality_reviewed: 2026-11-20
 verified: 2026-11-20
 sources: [acg-2024-hp-treatment]
@@ -48,7 +48,7 @@ Optimized bismuth quadruple therapy (BQT) for [[helicobacter-pylori-infection|*H
 
 - Individually prescribed BQT is **not approved by the US Food and Drug Administration (FDA)**; two combination products are (Table 5 footnote c). Give either with a PPI **b.i.d.**
 - **Pylera** — bismuth subcitrate + metronidazole + tetracycline; FDA-approved with omeprazole; **dispensed only as a 10-day regimen** — "acceptable" (Table 6 footnote a).
-- **Helidac** — bismuth subsalicylate + metronidazole + tetracycline; **14-day** regimen; originally approved with a histamine-2 receptor antagonist (H2RA) for patients with a duodenal ulcer — ACG does not recommend H2RAs in *H. pylori* regimens. With a b.i.d. PPI for 14 days = "an appropriate selection" (Table 6 footnote a).
+- **Helidac** — bismuth subsalicylate + metronidazole + tetracycline; **14-day** regimen; originally approved with a histamine-2 receptor antagonist (H2RA) for patients with a [[peptic-ulcer-disease|duodenal ulcer]] — ACG does not recommend H2RAs in *H. pylori* regimens. With a b.i.d. PPI for 14 days = "an appropriate selection" (Table 6 footnote a).
 - No regimen is FDA-approved for persistent *H. pylori* infection (Table 6).
 
 ---
@@ -72,13 +72,12 @@ Regimen-selection algorithms (ACG 2024 Figures 1, 3 and 4): see the *H. pylori* 
 | Previous BQT | **Rifabutin triple** suggested (Rec 8); text: 14 days after previous *optimized* BQT | Conditional; low quality of evidence |
 | No previous *optimized* BQT | Optimized BQT **suggested over** quinolone-based therapy (Rec 9) | Conditional; low quality of evidence |
 
-- Rec 6 text: optimized BQT for **14 days** when not previously received optimized BQT.
 - Clarithromycin- or levofloxacin-containing salvage regimens are still less preferred than optimized BQT unless susceptibility is demonstrated (Rec 7 text).
 
 ### Penicillin Allergy
 
 - BQT contains no amoxicillin. Of the recommended and suggested first-line and salvage regimens, **only optimized BQT** is suitable for true penicillin allergy (Figure 1: "may require formal allergy testing").
-- Optimized BQT not appropriate + suspected penicillin allergy → **allergist referral** to confirm the allergy and consider penicillin desensitization (<1% of the population has true type 1 IgE-mediated penicillin allergy).
+- Optimized BQT not appropriate + suspected penicillin allergy → **allergist referral** to confirm the allergy and consider penicillin desensitization (<1% of the population has true type 1 immunoglobulin E (IgE)-mediated penicillin allergy).
 
 ---
 
