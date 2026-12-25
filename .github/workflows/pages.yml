@@ -30,7 +30,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
         with:
@@ -57,5 +57,18 @@ jobs:
         with:
           path: _site
 
+      # GitHub's artifact list can lag the upload by a few seconds, and deploy-pages
+      # then dies with 'No artifacts named "github-pages"' (seen repeatedly, 2026-12).
+      # Pause first, then retry once if the first attempt still fails.
+      - run: sleep 10
+
       - id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+
+      - id: retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
