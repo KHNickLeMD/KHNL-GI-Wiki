@@ -5,9 +5,9 @@
 // own title, description, canonical and the article pre-rendered by index.html's own
 // renderMd, plus sitemap.xml and robots.txt. The SPA boots on top and re-renders.
 // Output goes only into <siteDir> (the Actions deploy artifact), never the repo.
-import { readFileSync, writeFileSync, readdirSync, statSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync, statSync, mkdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { dirname, join, basename } from 'node:path';
+import { dirname, join, basename, relative } from 'node:path';
 import vm from 'node:vm';
 
 const ORIGIN = 'https://www.digestpedia.com';
@@ -45,7 +45,7 @@ const pages = files.map(p => {
     if (m) fm[m[1]] = m[2].trim().replace(/^["']|["']$/g, '');
   }
   const slug = basename(p, '.md');
-  return { slug, path: p, fm, body: fmM ? text.slice(fmM[0].length).trim() : text, title: fm.title || slug };
+  return { slug, path: p, text, fm, body: fmM ? text.slice(fmM[0].length).trim() : text, title: fm.title || slug };
 });
 
 const wikiData = Object.fromEntries(pages.map(p => [p.slug, {}]));
@@ -126,4 +126,24 @@ for (const [slug, title] of [['about', 'About'], ['how-to-use', 'How to Use'], [
 writeFileSync(join(out, 'sitemap.xml'), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
   urls.map(u => `  <url><loc>${esc(u.loc)}</loc>${u.lastmod ? `<lastmod>${u.lastmod}</lastmod>` : ''}</url>`).join('\n') + '\n</urlset>\n');
 writeFileSync(join(out, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${ORIGIN}/sitemap.xml\n`);
+// Data files for the SPA. The index (what the sidebar, home and section lists need) is the
+// only one fetched at startup; pages/<slug>.md is fetched when a page is opened, and the
+// bundle only for search and the graph. log.md is megabytes of maintenance notes: it stays
+// openable at /log but is left out of the bundle.
+const rel = p => relative(wikiDir, p.path).split('\\').join('/');
+const HEAD_KEYS = ['title', 'category', 'tags', 'created', 'updated'];
+const head = p => {
+  const fm = p.text.match(/^---\s*\n([\s\S]*?)\n---\s*\n/);
+  const keep = fm ? fm[1].split('\n').filter(l => HEAD_KEYS.includes((l.match(/^(\w+):/) || [])[1])) : [];
+  // Body lines the lists read: source type and stub marker.
+  const lines = [/^\*Stub.*$/m, /^.*stub — to be expanded.*$/im, /^- \*\*Type:\*\*.*$/m]
+    .map(re => (p.body.match(re) || [])[0]).filter(Boolean);
+  return `---\n${keep.join('\n')}\n---\n${lines.join('\n')}`;
+};
+const search = join(out, 'website_files/search'), pageDir = join(out, 'website_files/pages');
+mkdirSync(search, { recursive: true });
+mkdirSync(pageDir, { recursive: true });
+for (const p of pages) writeFileSync(join(pageDir, p.slug + '.md'), p.text);
+writeFileSync(join(search, 'wiki-index.json'), JSON.stringify({ files: pages.map(p => ({ path: rel(p), head: head(p) })) }));
+writeFileSync(join(search, 'wiki-bundle.json'), JSON.stringify({ files: pages.filter(p => p.slug !== 'log').map(p => ({ path: rel(p), text: p.text })) }));
 console.log(`build-seo: ${n} page stubs (${fallback} plain-text fallbacks), ${SECTIONS.length + 3} view stubs, ${urls.length} sitemap URLs`);

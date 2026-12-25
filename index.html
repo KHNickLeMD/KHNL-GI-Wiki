@@ -22,11 +22,9 @@
   }(window.location));
 </script>
 <script>
-  // Start the wiki bundle download now instead of after deferred scripts +
-  // DOMContentLoaded — it's the largest startup asset and loadWikiBundle()
-  // consumes this same promise. Rare custom-config visitors (who skip the
-  // bundle path) just pay one harmless extra download.
-  window.__bundleFetch = fetch('website_files/search/wiki-bundle.json').catch(() => null);
+  // Start the page index (titles, dates, tags; no article text) now instead of
+  // after DOMContentLoaded. loadWikiIndex() consumes this same promise.
+  window.__indexFetch = fetch('website_files/search/wiki-index.json').catch(() => null);
 </script>
 <title>Digestpedia</title>
 <!-- SEO: build-seo.mjs rewrites these four per page in the deploy; updateHead() keeps them current in the SPA. -->
@@ -1667,6 +1665,7 @@ function pathToView(path) {
 }
 // Record a navigation in the browser history (called by every show* function).
 function recordNav(view) {
+  _navSeq++;
   // notify decoupled listeners (social layer: per-page star/reviewed toggles)
   try { document.dispatchEvent(new CustomEvent('khnl:nav', { detail: { view: view } })); } catch (e) {}
   updateHead(view);
@@ -1899,7 +1898,8 @@ function saveConfig() {
 //  WIKI LOADING
 // ═══════════════════════════════════════════
 async function loadWiki() {
-  showLoading(true);
+  // Per-page stubs ship with the article already in the HTML: leave it readable.
+  showLoading(!document.getElementById('page-body').firstChild);
   try {
     await fetchWikiIndex();
     renderUI();
@@ -1915,8 +1915,10 @@ function rawUrl(filePath) {
 }
 
 async function fetchWikiIndex() {
-  // Fast path: one prebuilt bundle (built by the embeddings GitHub Action)
-  // instead of 1 tree call + ~470 raw.githubusercontent fetches.
+  // Fast path: the small index build-seo.mjs writes at deploy time; article text is
+  // fetched per page (loadPageBody) and in full only for search/graph (loadBodies).
+  // No index (local checkout) → the whole bundle; no bundle → GitHub, file by file.
+  if (await loadWikiIndex()) return;
   if (await loadWikiBundle()) return;
   const { username, repo, branch } = config;
   const treeUrl = `https://api.github.com/repos/${username}/${repo}/git/trees/${branch}?recursive=1`;
@@ -1933,12 +1935,49 @@ async function fetchWikiIndex() {
   }
 }
 
-async function loadWikiBundle() {
-  // Only valid when reading the default repo — a custom config must use the live GitHub path.
-  if (config.username !== DEFAULT_CONFIG.username || config.repo !== DEFAULT_CONFIG.repo || config.path !== DEFAULT_CONFIG.path) return false;
+// The prebuilt files are only valid for the default repo — a custom config must use the live GitHub path.
+function isDefaultRepo() {
+  return config.username === DEFAULT_CONFIG.username && config.repo === DEFAULT_CONFIG.repo && config.path === DEFAULT_CONFIG.path;
+}
+
+async function loadWikiIndex() {
+  if (!isDefaultRepo()) return false;
   try {
-    const early = window.__bundleFetch; window.__bundleFetch = null; // response body is single-use
-    const res = (early && await early) || await fetch('website_files/search/wiki-bundle.json');
+    const early = window.__indexFetch; window.__indexFetch = null; // response body is single-use
+    const res = (early && await early) || await fetch('website_files/search/wiki-index.json');
+    if (!res.ok) return false;
+    const data = await res.json();
+    if (!Array.isArray(data.files) || data.files.length === 0) return false;
+    for (const f of data.files) {
+      const slug = f.path.split('/').pop().replace('.md', '');
+      wikiData[slug] = parsePage(f.head, config.path + '/' + f.path, slug);
+      wikiData[slug].partial = true;   // body holds only the Type/Stub lines so far
+    }
+    return true;
+  } catch (e) { return false; }
+}
+
+// Full text of one page, fetched when it is opened.
+async function loadPageBody(page) {
+  let res = await fetch(`website_files/pages/${encodeURIComponent(page.slug)}.md`).catch(() => null);
+  if (!res || !res.ok) res = await fetch(rawUrl(page.filePath));
+  if (!res.ok) throw new Error('HTTP ' + res.status);
+  wikiData[page.slug] = parsePage(await res.text(), page.filePath, page.slug);
+}
+
+// Full text of every page — only search and the graph need it.
+let _bodiesPromise = null;
+function bodiesReady() { return !Object.values(wikiData).some(p => p.partial && p.slug !== 'log'); }
+function loadBodies() {
+  if (bodiesReady()) return Promise.resolve(true);
+  if (!_bodiesPromise) _bodiesPromise = loadWikiBundle().then(ok => { if (!ok) _bodiesPromise = null; return ok; });
+  return _bodiesPromise;
+}
+
+async function loadWikiBundle() {
+  if (!isDefaultRepo()) return false;
+  try {
+    const res = await fetch('website_files/search/wiki-bundle.json');
     if (!res.ok) return false;
     const data = await res.json();
     if (!Array.isArray(data.files) || data.files.length === 0) return false;
@@ -2835,6 +2874,7 @@ function buildSourcesTOC(pages) {
 }
 
 // ── Page view ──
+let _navSeq = 0;   // bumped by every navigation, so a slow page fetch can't override a newer click
 function navigateTo(slug) {
   let page = wikiData[slug];
   if (!page) {
@@ -2844,6 +2884,17 @@ function navigateTo(slug) {
     }
   }
   if (!page) { showMissingPage(slug); return; }
+  if (page.partial) {
+    // Get the text first, then run the normal synchronous render below.
+    const seq = ++_navSeq, suppress = _suppressPush;
+    loadPageBody(page).then(() => {
+      if (seq !== _navSeq) return;
+      const prev = _suppressPush;
+      _suppressPush = suppress;
+      try { navigateTo(slug); } finally { _suppressPush = prev; }
+    }).catch(e => { if (seq === _navSeq) showError(`Could not load "${page.title}": ${e.message}. Check your connection and try again.`); });
+    return;
+  }
 
   recordNav('page:' + slug);
   hideAllViews();
@@ -3450,7 +3501,7 @@ let _searchSeq = 0;  // guards async concept results against stale (outdated) qu
 
 // Warm up the concept-search model the first time the box is focused, so the
 // first query feels instant. Safe to call repeatedly — it inits only once.
-searchInput.addEventListener('focus', () => { ensureSemantic(); });
+searchInput.addEventListener('focus', () => { loadBodies(); ensureSemantic(); });
 
 // "/" to focus search (works identically on Mac and Windows)
 document.addEventListener('keydown', (e) => {
@@ -3479,7 +3530,13 @@ searchInput.addEventListener('input', () => {
   searchResultsEl.classList.add('active');
   navTreeNormal.classList.add('hidden');
   // 1) Instant keyword results — always shown, no waiting on any model.
-  renderSearchResults(keywordResults(q), q);
+  //    Titles and tags match at once; full-text matches join when the bodies land.
+  const quick = keywordResults(q);
+  if (quick.length || bodiesReady()) renderSearchResults(quick, q);
+  else searchResultsEl.innerHTML = '<div class="search-no-results">Searching…</div>';
+  if (!bodiesReady()) loadBodies().then(() => {
+    if (seq === _searchSeq && !_searchWasSemantic) renderSearchResults(keywordResults(q), q);
+  });
   // 2) Concept (semantic) results once the model + index are ready — upgrades
   //    the list in place. Silently does nothing if embeddings aren't built yet.
   _searchWasSemantic = false;
@@ -3573,6 +3630,7 @@ function ensureSemantic() {
 async function semanticSearch(rawQuery, q) {
   try { await ensureSemantic(); } catch { return null; }
   if (SEM.state !== 'ready') return null;
+  await loadBodies();   // result snippets need the text
   const out = await SEM.extractor(rawQuery, { pooling:'mean', normalize:true });
   const qv = out.data, dim = SEM.dim, n = SEM.chunks.length;
   // Best (max) cosine similarity per page across all of its chunks.
@@ -3859,10 +3917,12 @@ function showGraphView() {
   ensureD3(() => {
     if (!gState.built) {
       // Wait one frame so gv has layout dimensions
-      requestAnimationFrame(() => { requestAnimationFrame(() => {
+      // (edges come from links in the article text, so that has to be loaded first)
+      loadBodies().then(() => requestAnimationFrame(() => { requestAnimationFrame(() => {
+        if (gState.built || currentView !== 'graph') return;
         _buildGraphOnce();
         gState.built = true;
-      }); });
+      }); }));
     } else {
       // Just resize SVG to current container
       const W = gv.clientWidth, H = gv.clientHeight;
