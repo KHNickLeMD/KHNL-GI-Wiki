@@ -133,7 +133,7 @@ The update also names the procedures that carry increased perforation risk (BPA 
   4. Recognize and close muscularis propria injury or perforation **early**.
   5. When submucosal injection fails to lift the polyp, consider **full-thickness resection** with a full-thickness resection device.
 - **Management:** intraprocedural perforation in a **stable** patient with a **clean** site and no spillage → attempt endoscopic closure. A **rectal** perforation gives the most time and space for TTSC, OTSC, or suturing. In the systematic review, endoscopic clipping was used in **114 cases (15.4%)** and conservative management in **71 (9.1%)**; the remainder were surgical.
-- **Cecum / tortuous or unclean colon:** withdrawing the colonoscope to fit an OTSC may be difficult and dangerous, and suturing may not be reachable — **TTSC only** (BPA 14).
+- **Right colon, especially cecum:** management has been relegated to **TTSC only** because a suturing device or OTSC cannot reach the site if the colon is tortuous or unclean; withdrawing the colonoscope to fit an OTSC may be difficult and dangerous (BPA 14).
 - **Large tears** (text), hemodynamic instability or delayed perforation with peritoneal signs/frank peritonitis (BPA 15) → **surgery**.
 
 ### Figures in the source
@@ -148,7 +148,7 @@ The update also names the procedures that carry increased perforation risk (BPA 
 - [[ercp]] — perforation risk <1% with 7.8%–9.9% mortality, the named risk factors, the type 1/type 2 distinction, the sphincterotomy technique rules, and the "start with a forward-viewing scope in altered anatomy" tip.
 - [[endoscopic-submucosal-dissection]], [[polypectomy]] — gastric ESD perforation 3.02% with its risk-factor list; colon EMR 1.5%; the five-step EMR perforation-avoidance sequence including the target sign.
 - [[poem]] — delayed barrier failure 0.2%–1.1%, the four technique rules, posterior-over-anterior orientation, and the discouragement of stenting.
-- [[colonoscopy]] — perforation with polypectomy 0.8/1000, sigmoid as the dominant site (63.8%), and the right-colon TTSC-only constraint.
+- [[colonoscopy]] — perforation with polypectomy 0.8/1000, sigmoid as the dominant site (63.8%), and the right-colon (especially cecal) reliance on TTSC when the colon is tortuous or unclean.
 - [[eosinophilic-esophagitis]] — perforation 2.0%, with food impaction (OR 14.9) and focal stricture (OR 4.6) as risk factors; most EoE perforations are non-iatrogenic.
 - [[achalasia]] — pneumatic dilation perforation 0.4%–14%.
 - [[barretts-esophagus]] — EMR perforation 0%–3%.

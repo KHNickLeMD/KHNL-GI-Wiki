@@ -3,13 +3,13 @@ title: "Meckel's Diverticulum"
 category: disease-script
 tags: [meckels-diverticulum, small-bowel, gi-bleeding, ectopic-gastric-mucosa, pediatric]
 created: 2026-05-19
-updated: 2026-12-18
+updated: 2026-12-25
 sources: [acg-2015-small-bowel-bleeding, asge-2017-small-bowel-bleeding, asge-2026-lgib]
 quality_reviewed: 2026-11-12
 verified: 2026-11-16
 ---
 
-A small-bowel diverticulum that bleeds from **diverticulum-associated ulceration** ([[asge-2017-small-bowel-bleeding|American Society for Gastrointestinal Endoscopy (ASGE) 2017]]). **Ectopic (heterotopic) gastric mucosa** — present in **10–60%** of Meckel's diverticula — is the tissue the diagnostic scan detects ([[acg-2015-small-bowel-bleeding|American College of Gastroenterology (ACG) 2015]]). A **rare** cause of [[small-bowel-bleeding]] overall, but disproportionately represented in patients **under 40 years**.
+A small-bowel diverticulum that bleeds from **diverticulum-associated ulceration** ([[asge-2017-small-bowel-bleeding|American Society for Gastrointestinal Endoscopy (ASGE) 2017]]). **Ectopic (heterotopic) gastric mucosa** — present in **10–60%** of Meckel's diverticula — is the tissue the diagnostic scan detects ([[acg-2015-small-bowel-bleeding|American College of Gastroenterology (ACG) 2015]]). A **rare** cause of small-bowel bleeding, especially seen in younger patients (ASGE 2017); ACG 2015 lists it among the **common** causes **under age 40 years**.
 
 ## Contents
 - [[#Assessment]]
@@ -27,47 +27,50 @@ A small-bowel diverticulum that bleeds from **diverticulum-associated ulceration
 
 ### Establishing the Diagnosis
 
-- Presents as **overt or occult** small-bowel bleeding (definitions on [[small-bowel-bleeding]]).
-- Confirmed with a **⁹⁹ᵐTc-pertechnetate (Meckel) scan** detecting the ectopic gastric mucosa — ordered once the standard small-bowel workup is unrevealing in a younger patient (see [[#Diagnostics]]).
+- Presents as **overt or occult** small-bowel bleeding (definitions on the small-bowel bleeding page).
+- Test: **⁹⁹ᵐTc-pertechnetate (Meckel) scan**, which detects the ectopic gastric mucosa, in a younger patient whose small-bowel workup is unrevealing (see [[#Diagnostics]]).
 
 ### Severity Assessment
 
-- **No Meckel-specific severity score appears in the guidelines.** Severity is carried entirely by the bleeding phenotype, which is what sets the pathway on [[small-bowel-bleeding]]: **occult vs overt**, and within overt, **ongoing/massive vs intermittent**.
+- **No Meckel-specific severity score appears in the guidelines.** The bleeding phenotype sets the pathway: **occult vs overt**, and **stable vs unstable/brisk** (ASGE 2017).
 
 ## Differential Diagnosis
 
 *Workup: see [[small-bowel-bleeding]].*
 
-Age skews the list: patients **under 40 years** are more likely to have [[inflammatory-bowel-disease|inflammatory bowel disease (IBD)]] or Meckel's diverticulum, patients over 40 [[angioectasia]] or [[nsaid-enteropathy|nonsteroidal anti-inflammatory drug (NSAID) ulcers]] (ACG 2015). Other small-bowel bleeding sources to consider:
+Age skews the list of small-bowel bleeding sources (ACG 2015):
 
-- [[crohns-disease]] / other IBD
-- NSAID ulcers
-- Angioectasias / vascular lesions (Dieulafoy's lesion, [[hereditary-hemorrhagic-telangiectasia|Osler–Weber–Rendu]])
-- Small-bowel neoplasms ([[gastrointestinal-stromal-tumor|gastrointestinal stromal tumor (GIST)]], lymphoma, [[gastroenteropancreatic-neuroendocrine-tumors|carcinoid]], adenocarcinoma, polypoid lesions)
-- [[colorectal-polyposis|Polyposis syndromes]], radiation enteropathy, small-bowel varices, aortoenteric fistula
+| Age | Common causes |
+|---|---|
+| Under 40 years | [[inflammatory-bowel-disease\|inflammatory bowel disease (IBD)]] (incl. [[crohns-disease\|Crohn's disease]]), Meckel's diverticulum, [[colorectal-polyposis\|polyposis syndromes]] |
+| Over 40 years | [[angioectasia\|Angioectasia]], [[nsaid-enteropathy\|nonsteroidal anti-inflammatory drug (NSAID) ulcers]] |
+| Either | Dieulafoy's lesion, neoplasia ([[gastrointestinal-stromal-tumor\|gastrointestinal stromal tumor (GIST)]], lymphoma, [[gastroenteropancreatic-neuroendocrine-tumors\|carcinoid]], adenocarcinoma) |
+
+- Rare: [[hereditary-hemorrhagic-telangiectasia|Osler–Weber–Rendu]], radiation enteropathy, small-bowel varices, aortoenteric fistula
 
 ## Diagnostics
 
 ### Meckel Scan (⁹⁹ᵐTc-Pertechnetate)
 
-**When to order** — the scan is reserved for the young patient whose standard workup is negative:
+**When to order** — a younger patient with a negative workup:
 
-| Source | Trigger | Grade |
+| Source | Trigger | Force |
 |---|---|---|
-| ACG 2015, Rec 22 | Younger patient **and** ongoing overt bleeding **and** normal [[capsule-endoscopy\|video capsule endoscopy (VCE)]] **and** normal enterography — all four together | Conditional recommendation, very low quality of evidence |
-| ASGE 2017 | Younger patient in whom bleeding **recurs** after negative upper and lower endoscopy, VCE and [[device-assisted-enteroscopy\|device-assisted enteroscopy]]; named a useful test in pediatric patients and young adults with overt bleeding | Ungraded body text (not one of its numbered recommendations) |
+| ASGE 2017 (newer) | Overt bleeding, preceding tests negative **and** bleeding **recurs** | "Can be considered"; ungraded body text |
+| ACG 2015, Rec 22 | Ongoing overt bleeding **and** normal [[capsule-endoscopy\|video capsule endoscopy (VCE)]] **and** normal enterography | "Should be performed"; conditional recommendation, very low quality of evidence |
 
-Neither document defines "younger"; ACG 2015 splits the etiologies at **40 years**, and ASGE 2017 gives no age cut-off.
+- They differ: ACG 2015 asks for ongoing bleeding and says "should"; ASGE 2017 asks for recurrence and says "can be considered".
+- Neither defines "younger"; ACG 2015 splits the etiologies at **40 years**.
 
 **Diagnostic performance:**
 
 | Population | Sensitivity | Specificity |
 |---|---|---|
-| Not restricted by age (ACG 2015) | 50–90% | 9–95% |
+| Overall; population not stated (ACG 2015) | 50–90% | 9–95% |
 | Pediatric patients and young adults (ASGE 2017) | 62–87.5% for ectopic gastric mucosa | Not reported |
 
 > [!pearl] Yield is highest in children
-> Diagnostic yield from these scans is highest when they are performed in children, and the result depends on the **quantity and functional quality** of the heterotopic gastric mucosa (ACG 2015).
+> Diagnostic yield appears highest in children; results depend on the **quantity and functional quality** of the heterotopic gastric mucosa (ACG 2015).
 
 **Misleading results:**
 
@@ -78,14 +81,22 @@ Neither document defines "younger"; ACG 2015 splits the etiologies at **40 years
 
 ### Other Small-Bowel Tests
 
-- VCE and computed tomography (CT) or magnetic resonance (MR) enterography come **first** — a normal pair in a younger patient with ongoing overt bleeding is what triggers the Meckel scan.
-- Full sequencing of VCE, enterography, deep enteroscopy and the nuclear studies: [[small-bowel-bleeding]].
+- ACG 2015 trigger: VCE and enterography come **before** the Meckel scan.
+- Enterography: computed tomography (CT) preferred; magnetic resonance (MR) if CT is contraindicated or to avoid radiation in younger patients (ACG 2015, Rec 13 — conditional, very low).
+- Neither ACG 2015 nor ASGE 2017 gives a Meckel-specific sensitivity for VCE, CT enterography or deep enteroscopy.
+- Full test sequencing: see the small-bowel bleeding page.
 
 ## Therapeutics
 
-- **Reachable lesion with significant ongoing anemia or active bleeding** → endoscopic therapy at [[device-assisted-enteroscopy|deep enteroscopy]] (ACG 2015, Rec 23 — strong recommendation, low quality of evidence).
-- **Massive small-bowel bleeding** → surgery, greatly aided by presurgical localization with a **tattoo** marking the lesion (Rec 28 — strong, low). **Intraoperative enteroscopy should be available** at the time of surgery to help localize the source and deliver endoscopic therapy (Rec 29 — conditional, low).
-- A **bleeding Meckel's diverticulum** is one of the rare scenarios that might prompt **emergent laparotomy as the initial modality of choice** in [[acute-lower-gi-bleeding|acute lower gastrointestinal bleeding]] ([[asge-2026-lgib|ASGE 2026]], ungraded).
+General small-bowel bleeding recommendations (not Meckel-specific), ACG 2015:
+
+- **Source found on VCE and/or deep enteroscopy with significant ongoing anemia or active bleeding** → endoscopic therapy (Rec 23 — strong recommendation, low quality of evidence).
+- **Massive small-bowel bleeding** → surgery **may be useful**, greatly aided by presurgical localization with a **tattoo** marking the lesion (Rec 28 — strong, low).
+- **Intraoperative enteroscopy should be available** at surgery to localize the source and deliver endoscopic therapy (Rec 29 — conditional, low).
+
+Meckel-specific:
+
+- A **bleeding Meckel's diverticulum** is one of the rare cases that might prompt **emergent laparotomy as the initial modality of choice** in [[acute-lower-gi-bleeding|acute lower gastrointestinal bleeding]] ([[asge-2026-lgib|ASGE 2026]], ungraded).
 - The resection itself — diverticulectomy vs segmental resection — is not specified in these guidelines.
 
 ## See Also

@@ -6,6 +6,47 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-25] lint | Quality review sweep ($10 cap)
+
+**Skipped:** all 16 NCCN-cited pages at the top of `review-queue.py` (gallbladder-cancer through gastrointestinal-stromal-tumor). The NCCN EULA bars use with an LLM, so their source pages cannot be verified; this awaits Nick's decision. Took the first non-NCCN rows (all re-reviews).
+
+**Quality review + verification:**
+
+- [[fammm-syndrome]]: re-reviewed by a sonnet reviewer, which re-read ASGE 2022, CAPS 2020 and ACG 2015. A fresh sonnet checker then verified it. `quality_reviewed:` and `verified:` set to 2026-12-25.
+  - **Force corrected:** genetic referral is "should be considered". The CDKN2A testing line was rescoped to suspected familial pancreatic cancer and marked as an ungraded ACG summary statement; it had read "recommended".
+  - **Unsupported claims removed:** "Detected lesions are managed as pancreatic cancer", and "PALB2/ATM — lower RR" (now: screening starts at 50, per ASGE).
+  - **Decision gaps filled:**
+    - ASGE Rec 1: screening suggested over no screening (conditional / low).
+    - Rec 2: all three modality options, by patient preference and available expertise.
+    - CAPS: additional testing such as EUS-FNA, and Statement 22 (within 3 months for a main duct stricture not sent to surgery).
+    - ACG: counsel against smoking.
+    - ASGE start age 40 stated to apply over ACG's generic 50.
+  - **Verifier:** about 33 claims checked; 1 minor finding confirmed and fixed. ASGE names Peutz-Jeghers and FAMMM only as *examples* of RR ≥10 conditions. "The other very-high-risk syndrome" now reads "another".
+  - **Gate:** `fidelity-check.py` found 0 ABSENT/OTHER/NOMATCH.
+  - **Fix every copy:** card `fammm-syndrome` [fa5002] had "one of the two very-high-risk conditions" and "Peutz-Jeghers is the other". Both reworded; `page_updated:` was left unbumped so the file requeues. No wiki copies of the removed wording were found.
+
+- [[endoscopic-management-of-perforation]]: re-reviewed by a sonnet reviewer, which re-read AGA 2021, ASGE 2026 ERCP AEs and Stapfer 2000. A fresh sonnet checker then verified it (all three PDFs read in full). `quality_reviewed:` and `verified:` set to 2026-12-25. About 3,130 → 2,660 words.
+  - **Flowchart:** the two surgery questions are merged into one. The unsupported "tools unavailable → high-volume center" branch became a bullet, and every arrow now names its BPA.
+  - **Scope fixes:**
+    - Right colon/cecum is "usually TTSC only", with BPA 14's condition (tortuous or unclean colon). Esophageal stent examples were added (BPA 8 text).
+    - "Avoid uncovered SEMS" moved to the duodenal section. "Large tears → surgery" is credited to the review text, not BPA 15.
+    - Sigmoid as the most common site is limited to diagnostic colonoscopy. The ERCP 7.8–9.9% is mortality *of perforation*.
+    - Stapfer: nonsurgical failures were 3 of 8, not all type II/III. Surgical indication 3 needs a documented perforation plus stones or hardware. Type IV is "probably" no treatment. The table is headed "Stapfer's proposed management".
+  - **ASGE 2026 additions:** TTSC "can sometimes" close defects of about 10 mm or less, a multidisciplinary plan, and a wall check before ending ERCP.
+  - **Cut:** background detail (odds ratios, site percentages, length-of-stay figures, gastric closure yields).
+  - **Verifier:** about 150 claims checked; 2 minor findings confirmed and fixed.
+    - The colon row sat in the ≤2 cm column although BPA 13 gives no size; it now reads "No size bands given".
+    - Delayed perforation 0.4–0.7% covers gastric EMR **or** ESD, not ESD alone.
+    - A query on the OTSC 85.3%, which comes from a review of all OTSC-managed perforations, led to that qualifier being added.
+  - **Gate:** `fidelity-check.py` showed OTHER ×2 at L109, which is correct: 7.8–9.9% is explicitly credited to AGA on a row that also cites ASGE. NOMATCH ×2 at L14/L77 are paraphrases; the checker confirmed both, and the BPA 8/9 underlined "<" (= ≤2 cm) was read off rendered p.1.
+  - **Fix every copy:**
+    - [[aga-2021-gi-perforations-endoscopic-management]] source page: the "Cecum / tortuous or unclean colon → TTSC only" bullet and the "right-colon TTSC-only constraint" line were rewritten to BPA 14's wording.
+    - `index.md` row rewritten; it carried maintainer history ("created 2026-09-08… grepping…") and the overstated Stapfer "seal spontaneously".
+    - Card `endoscopic-management-of-perforation`: the Back Extra table's colon row put suturing under >2 cm (now "no size bands given"), and [ef701a] was reworded to "right colon, especially cecum, in a tortuous or unclean colon". `page_updated:` left unbumped.
+    - Left as printed: [[colonoscopy]]'s "310 cases, 63.8%" of 744 reproduces the AGA text exactly (the arithmetic doesn't reconcile in the source itself).
+
+---
+
 ## [2026-12-25] lint | 06:00 lint pass ($10 cap) — tacrolimus re-review, stalest pages
 
 **Ingest:** nothing qualified. `git status` was clean (no untracked `raw/` files from the inbox sync, nothing to commit), and no source page carries `ingest: partial`. The audit of `raw/` against every source page's `raw:` list found 73 unreferenced files, all known: 7 USMSTF/ASGE twins (incl. ASGE 2025 Bowel Preparation Quality → [[usmstf-2025-bowel-prep]]), NCCN ×3 (EULA skip), IANS 2024 (no text layer), the 2 Aloysius DDW PNGs (already on [[aloysius-2026-ercp-timing-septic-shock-cholangitis]]), and 60 gated lectures (awaiting Nick's pick by name). Backlog mode stays off.
