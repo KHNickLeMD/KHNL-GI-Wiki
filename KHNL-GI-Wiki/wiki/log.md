@@ -6,6 +6,32 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-25] update | Card pass — dedup, re-card verified pages, card quality review
+
+**Dedup:** 1 candidate pair (albumin [ab2007] vs baclofen [ba0004], cirrhosis muscle cramps): different drugs and doses, so marked distinct. Deck rebuilt.
+
+**Re-carded (stale after the 2026-12-25 re-verifications; page_updated → 2026-12-25):**
+
+- `endoscopic-management-of-perforation`: 17 → 18 notes. New [ef701b] suspected ERCP perforation → CT, preferably contrast-enhanced (ASGE 2026). [ef701a] right colon corrected to "usually TTSC only", which also clears the 14-word bullet build error. 3 Back Extra lines trimmed to page wording
+- `meckels-diverticulum`: 3 notes. [dc0002] Back Extra: unsupported causal claim dropped; yield "appears highest in children"
+- `hereditary-mixed-polyposis-syndrome`: 4 notes. [b9e001] front no longer names the syndrome ("mixed" gave away the answer). ACG 2026 GREM1 minimum panel added to [b9e003] Back Extra; [b9e004] Back Extra matched to page
+- `tacrolimus`: 9 notes. Postpartum weekly level monitoring added to [fc7009]
+- `calcineurin-inhibitors`: 8 notes. [ca1105] hypertension attribution and [ca1108] "may favour anti-TNF" matched to page
+- `fammm-syndrome`: 5 notes. [fa5002] rewritten to ASGE Rec 2 wording; [fa5004] "referral should be considered"; CAPS Statement 12 and newer ASGE start age noted
+- `bismuth-quadruple-therapy`, `lubiprostone`, `nitazoxanide`: no card change needed (layout or wording-only page edits). Nitazoxanide stays empty because drug choice is owned by the giardiasis and cryptosporidiosis pages
+- Skipped by standing rule: bristol-stool-form-scale, peginterferon-alfa-2a, li-rads-treatment-response, telemedicine-in-gastroenterology
+
+**Card quality review (cards_reviewed → 2026-12-25; notes before → after):**
+
+- `extraintestinal-manifestations-ibd` 13 → 13: [eab005] axial SpA "do not use" list completed with ozanimod (ECCO Table 7), table updated; [eab008] PG options no longer called "second-line"
+- `thiopurines` 11 → 11: 3 Back Extra wordings matched to page
+- `atrophic-gastritis` 11, `hepatitis-e` 12, `liver-disease-in-pregnancy` 12, `bariatric-surgery-leak` 11, `iron-deficiency-anemia` 11, `ursodeoxycholic-acid` 11, `juvenile-polyposis-syndrome` 10, `gallbladder-polyps` 10, `therapeutic-drug-monitoring-ibd` 10, `lubiprostone` 6, `nitazoxanide` 0: every note matched the page, no change
+- GEP-NET card file skipped (NCCN-sourced page)
+
+**Build:** 5,236 notes. The only problems left are 9 "cards stale" lines on other pages (known backlog).
+
+---
+
 ## [2026-12-25] lint | Quality review sweep ($10 cap)
 
 **Skipped:** all 16 NCCN-cited pages at the top of `review-queue.py` (gallbladder-cancer through gastrointestinal-stromal-tumor). The NCCN EULA bars use with an LLM, so their source pages cannot be verified; this awaits Nick's decision. Took the first non-NCCN rows (all re-reviews).
