@@ -3,10 +3,10 @@ title: "Recurrent Acute Pancreatitis"
 category: diagnostic-schema
 tags: [recurrent-acute-pancreatitis, idiopathic-pancreatitis, eus, mrcp, ercp, pancreas-divisum]
 created: 2026-07-29
-updated: 2026-11-20
+updated: 2026-12-25
 quality_reviewed: 2026-11-20
-verified: 2026-11-20
-sources: [aga-2022-recurrent-pancreatitis-endoscopy]
+verified: 2026-12-25
+sources: [aga-2022-recurrent-pancreatitis-endoscopy, rome-v-2026-gallbladder-sphincter-of-oddi]
 ---
 
 ## Contents
@@ -26,7 +26,7 @@ sources: [aga-2022-recurrent-pancreatitis-endoscopy]
 
 ## Differential Diagnosis
 
-- **Occult biliary lithiasis** — most common etiology found at [[endoscopic-ultrasound|endoscopic ultrasound (EUS)]]
+- **[[choledocholithiasis|Occult biliary lithiasis]]** — most common etiology found at [[endoscopic-ultrasound|endoscopic ultrasound (EUS)]]
 - Ductal anatomic variants: [[pancreas-divisum|pancreas divisum (PD)]], anomalous pancreaticobiliary union
 - [[sphincter-of-oddi-dysfunction|Pancreaticobiliary sphincter dysfunction or stenosis]] — proposed cause in standard ductal anatomy when EUS and/or [[mri-mrcp|magnetic resonance cholangiopancreatography (MRCP)]] is unrevealing
 - **Occult ampullary or pancreatobiliary malignancy** (see *Red Flags*)
@@ -59,20 +59,20 @@ flowchart TD
 ### Finding the Cause
 
 - EUS: potential etiology in **29–88%**; yield varies with patient demographics, tempo and pattern of RAP, and a priori likelihood of a biliary cause (liver biochemistries, gallbladder present).
-- Contrast MRI/MRCP: complementary, particularly if EUS is unrevealing; alternative when EUS expertise is not available (BPA 1). Test comparison → *Key Tests*.
+- Contrast MRI/MRCP and test comparison → *Key Tests*.
 
 > [!pearl] Wait 2–6 weeks after the attack for EUS
 > Optimal timing not concretely defined; most experts advise a short delay (2–6 weeks) after AP resolution — persistent inflammation may hide subtle lesions and underlying CP ([[aga-2022-recurrent-pancreatitis-endoscopy]]).
 
 ### ERCP to Reduce Attacks
 
-- **Pancreas divisum (BPA 2):** evidence-based predictors of response not yet defined. BPA 2 was written while a sham-controlled randomized trial of minor papilla sphincterotomy in PD with RAP was underway — its result, technique and detail → [[pancreas-divisum]].
+- **Pancreas divisum (BPA 2):** evidence-based predictors of response not yet defined. BPA 2 was written while a sham-controlled randomized trial of minor papilla sphincterotomy in PD with RAP was underway. That trial (SHARP, Sphincterotomy for Acute Recurrent Pancreatitis) has since reported no benefit associated with ERCP ([[rome-v-2026-gallbladder-sphincter-of-oddi|Rome V 2026]]). Trial detail and technique → the PD page.
 - **Standard ductal anatomy (BPA 3):** even more controversial; individualize to disease burden and potential for iatrogenesis.
 - **The numbers the discussion turns on** — benefit rests on uncontrolled series or small trials:
 
 | | Pancreas divisum | Standard ductal anatomy |
 |---|---|---|
-| **Benefit** | Uncontrolled retrospective series: RAP reduced or eliminated in **up to 60–80%**. Only randomized controlled trial (RCT) (**n = 19**): future AP **10% vs 67%** with minor papilla stenting vs controls (P < .05) | Jacob small open-label RCT: pancreatic duct stenting vs medical therapy alone → RAP **11% vs 53%** (P < .02). Observational study (≥10-year follow-up) suggested benefit with sphincterotomy; retrospective study (median 7 years) found no reduction. Coté RCT: pancreatic sphincterotomy may not add benefit over biliary sphincterotomy alone |
+| **Benefit** | Uncontrolled retrospective series: RAP reduced or eliminated in **up to 60–80%**. Only randomized controlled trial (RCT) (**n = 19**): future AP **10% vs 67%** with minor papilla stenting vs controls (P < .05) | Jacob small open-label RCT: pancreatic duct stenting vs medical therapy alone → RAP **11% vs 53%** (P < .02). Observational study (10-year follow-up) suggested benefit with sphincterotomy; retrospective study (median 7 years) found no reduction. Coté RCT: pancreatic sphincterotomy may not add benefit over biliary sphincterotomy alone |
 | **Harm** | **Post-ERCP pancreatitis 10–15%**; post-papillotomy stenosis (below) | Low but very real risk of severe post-ERCP pancreatitis |
 
 > [!pitfall] Minor papilla therapy can worsen RAP
@@ -84,13 +84,13 @@ flowchart TD
 |---|---|
 | Labs (initial evaluation) | Liver biochemistries, triglycerides, calcium |
 | **EUS** | Preferred test after an unrevealing initial evaluation (BPA 1). More likely than MRI to give a probable cause (meta-analysis odds ratio 3.79), driven mainly by sensitivity for occult biliary stones |
-| **MRI/MRCP with contrast** | Complementary or alternative to EUS, per local expertise and availability (BPA 1). Particularly helpful for ductal etiologies (PD, anomalous pancreaticobiliary union). Secretin-enhanced MRCP improves yield over standard MRI/MRCP, but limited by availability, secretin logistics, and variable acquisition/interpretation |
+| **MRI/MRCP with contrast** | Complementary (particularly if EUS is unrevealing) or alternative (when EUS expertise is not available) to EUS, per local expertise and availability (BPA 1). Particularly helpful for ductal etiologies (PD, anomalous pancreaticobiliary union). Secretin-enhanced MRCP improves yield over standard MRI/MRCP, but limited by availability, secretin logistics, and variable acquisition/interpretation |
 | **ERCP** | Role in RAP = reducing attack frequency — controversial (BPA 2–3); see *ERCP to Reduce Attacks* |
 
 ## Red Flags / Alarm Features
 
 - **Occult ampullary or pancreatobiliary malignancy** — up to **5%** after a single unexplained AP, up to **12%** with RAP.
-- Progression to CP (~35% of RAP) — irreversible fibroinflammatory disease: pain, [[exocrine-pancreatic-insufficiency|exocrine]] and endocrine insufficiency.
+- Progression to CP — irreversible fibroinflammatory disease: pain, [[exocrine-pancreatic-insufficiency|exocrine]] and endocrine insufficiency.
 
 ## See Also
 
@@ -101,3 +101,4 @@ flowchart TD
 ## Sources
 
 1. [[aga-2022-recurrent-pancreatitis-endoscopy|AGA Clinical Practice Update on the Endoscopic Approach to Recurrent Acute and Chronic Pancreatitis: Expert Review]]
+2. [[rome-v-2026-gallbladder-sphincter-of-oddi|Rome V (2026): Gallbladder and Sphincter of Oddi Disorders]]

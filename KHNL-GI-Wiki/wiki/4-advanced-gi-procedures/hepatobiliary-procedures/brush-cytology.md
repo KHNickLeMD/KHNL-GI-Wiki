@@ -3,7 +3,7 @@ title: "Brush Cytology"
 category: advanced-procedure
 tags: [brush-cytology, ercp, biliary-stricture, cholangiocarcinoma, tissue-acquisition]
 created: 2026-06-04
-updated: 2026-11-20
+updated: 2026-12-25
 sources: [asge-2023-indeterminate-biliary-strictures, acg-2023-biliary-strictures]
 quality_reviewed: 2026-11-20
 verified: 2026-11-20
@@ -21,7 +21,7 @@ verified: 2026-11-20
 
 ## When Brushing Is — and Is Not — the Right Test
 
-The indication depends on **stricture location and whether a mass is present** ([[acg-2023-biliary-strictures]]). Full location-by-location workup: [[biliary-stricture]].
+The indication depends on **stricture location and whether a mass is present** ([[acg-2023-biliary-strictures]]). Full location-by-location workup → biliary stricture page (linked above).
 
 | Setting | Where brushing sits |
 |---|---|
@@ -30,7 +30,7 @@ The indication depends on **stricture location and whether a mass is present** (
 | **Suspected malignant perihilar stricture** | **Multimodality sampling over brush cytology alone** at the index ERCP (Rec 3; strong, low-quality evidence) |
 
 > [!pitfall] Brushing plus a plastic stent where EUS is unavailable
-> In asymptomatic or minimally symptomatic patients with an extrahepatic stricture from an apparent or suspected pancreatic mass, ACG suggests single-session EUS and ERCP over ERCP alone (Key Concept 2, ungraded). Brush cytology yield is very low and most patients with a pancreatic mass are not resected without a tissue diagnosis, so refer or transfer to a center that can do both in one anesthesia session. Acute cholangitis or significant symptoms → expedient ERCP is justified ([[acg-2023-biliary-strictures]]).
+> In asymptomatic or minimally symptomatic patients with an extrahepatic stricture from an apparent or suspected pancreatic mass, ACG suggests single-session EUS and ERCP over ERCP alone (Key Concept 2, ungraded). Brush cytology yield is very low and most patients with a pancreatic mass are not resected without a tissue diagnosis, so refer or transfer to a center that can do both in one anesthesia session. [[acute-cholangitis|Acute cholangitis]] or significant symptoms → expedient ERCP is justified ([[acg-2023-biliary-strictures]]).
 
 - **Pre-test probability of malignancy is high:** ~**55%** in strictures without an obvious mass on cross-sectional imaging ([[asge-2023-indeterminate-biliary-strictures]]); **73%** in one large series of extrahepatic strictures referred for EUS-guided FNA, and **74%–87%** in 2 systematic reviews of suspected malignant strictures ([[acg-2023-biliary-strictures]]).
 
@@ -63,8 +63,8 @@ ACG: *"the performance characteristics of this diagnostic modality are inadequat
 ## Interpreting the Result
 
 - **The problem is false negatives.** In malignant perihilar strictures the primary diagnostic challenge is falsely negative results (low sensitivity); falsely positive samples (low specificity) are uncommon ([[acg-2023-biliary-strictures]]). Neither guideline gives a numeric specificity for biliary brush cytology.
-- **A negative brushing does not exclude malignancy:** brush cytology alone misses **58%** of malignancies ([[asge-2023-indeterminate-biliary-strictures]]).
-- A stricture still undiagnosed despite initial ERCP with intraductal sampling is **indeterminate**; further options are deployed selectively by clinical context, stricture characteristics and resource availability (ACG Key Concept 4, ungraded) → see [[biliary-stricture]].
+- **A negative brushing does not exclude malignancy** — miss rate in *Test Characteristics* ([[asge-2023-indeterminate-biliary-strictures]]).
+- A stricture still undiagnosed despite initial ERCP with intraductal sampling is **indeterminate**; further options are deployed selectively by clinical context, stricture characteristics and resource availability (ACG Key Concept 4, ungraded).
 
 ## Adding Other Sampling Modalities
 

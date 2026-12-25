@@ -6,6 +6,65 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-25] lint | Lint pass ($10 cap) — polypectomy quality review, stalest pages
+
+**Ingest:** nothing qualified. No untracked files under `raw/`, and no source page carries `ingest: partial`. The `raw/` audit against every source page's `raw:` list found only the known unreferenced files: 7 USMSTF twins, NCCN ×3 (EULA), IANS 2024 (no text layer), and 60 gated lectures awaiting Nick's pick by name. Backlog mode stays off. Daily fetch: not this pass's step.
+
+**Stalest pages** (NCCN-sourced pages skipped as in previous passes; one sonnet subagent; clinical concerns reported back to the main thread rather than edited):
+- [[recurrent-acute-pancreatitis]]:
+  - Layout and links: occult biliary lithiasis linked to [[choledocholithiasis]]; repeat PD link removed; the duplicate MRI/MRCP bullet folded into Key Tests (conditions kept); the second "~35%" removed (still in Definition / Scope).
+  - **Clinical (main thread):** the BPA 2 line said the sham-controlled trial was "underway". It now adds that SHARP has since reported no benefit with ERCP, citing [[rome-v-2026-gallbladder-sphincter-of-oddi|Rome V 2026]] p.12 (added to `sources:`). The AGA 2022 recommendation stays (US beats non-US), and the contradiction is surfaced as it already is on [[pancreas-divisum]] and [[ercp]].
+  - "≥10-year follow-up" corrected to "10-year follow-up" (AGA 2022 p.3).
+- [[brush-cytology]] — 2 repeat [[biliary-stricture]] links removed; acute cholangitis linked; the repeated 58% miss rate replaced by a pointer to Test Characteristics. No `## Technique` section: no source covers it.
+- **Gate:** `fidelity-check.py` reported 0 ABSENT/OTHER/NOMATCH on both pages. The SIGN lines are all on unchanged, previously verified claims.
+- **Verification (RAP changed lines):** a fresh sonnet checker confirmed both lines against the raw files: Rome V p.12, "no benefit associated with ERCP" (ref 75 is a DDW 2025 abstract), and AGA 2022 p.3, "with 10-year follow-up". `verified:` re-stamped 2026-12-25. On [[brush-cytology]] only links changed, so its `verified:` stands.
+- **Not acted on (owner page covers it):** ACG 2023 KC 3 (avoid EUS/percutaneous sampling of suspected perihilar cholangiocarcinoma) is not on [[brush-cytology]]; [[biliary-stricture]] carries the seeding point.
+
+**Quality review + verification:** [[polypectomy]] — `quality_reviewed:` and `verified:` 2026-12-25. It was the first non-NCCN page in `review-queue.py`; all 10 source pages were already verified.
+- **Review (one sonnet subagent; USMSTF 2020 removal, USMSTF 2020 malignant polyps, AGA 2024, AGA 2025 and WEO 2024 re-read from the raw PDFs) — fidelity fixes:**
+  - NICE 1 "leave in place" is limited to diminutive **hyperplastic** rectosigmoid lesions; serrated lesions >5 mm proximal to the sigmoid are removed.
+  - 6–9 mm: hot snare is no longer acceptable for <10 mm; cold snare gives *less* (not "no") coagulation syndrome.
+  - 10–19 mm: "consider" EMR (it had said "preferred"); cold or hot snare graded Conditional/low.
+  - Serrated polyposis syndrome (SPS): the Strong statement makes the cautery exception for dysplasia only; bulky SSL is commentary.
+  - LST subtype risk labels the source does not give were removed.
+  - Difficult-locations text rebuilt from the sources: unsupported "mandatory CO2", rectal-approach and avulsion lines removed; CO2 is Strong/moderate.
+  - Budding: USMSTF uses no Bd cut-off (the Bd 1 cell is credited to AGA 2025); "least reproducible" removed.
+  - Rec 6 wording is "suggest establishing".
+- **Non-US (WEO 2024) content brought under the US rule:**
+  - WEO's 2–3 mm sectioning and its 1–3 y follow-up after en bloc R0 removed; the US 6 mo / 1 y / 3 y schedule after piecemeal EMR is shown instead.
+  - The curability grid is flagged as non-US.
+  - The US Weak en bloc recommendation is now stated before WEO's Strong one.
+  - The WEO rectal strategy is labelled as one study's.
+- **Added:** documentation for all polyps (≥98% target); the granular/non-granular descriptor; ≥20 mm grades and single-session resection; WEO ESD-over-EMR (Strong) for the gap no US source covers; staging for suspected deep SMI; the AGA 2025 local-excision option; cold snare how-to; tattoo detail; pedunculated transection level; right-colon clip criteria. The Paris figure got its 4-line caption.
+- **Fidelity gate:** 2 ABSENT (L439/L442, budding cell counts) confirmed in AGA 2025 ("0–4 buds… Bd 1") and USMSTF 2020 p.14 ("5 or fewer", citing ITBCC "4 or fewer").
+- **Verification (two fresh sonnet checkers split at line 270; ~300 claims; raw files only):** 2 findings, both confirmed and fixed.
+  - L493 (management): the WEO line "inadvertent piecemeal resection of invasive cancer ≠ automatic failure" contradicted the USMSTF rule on L448 (any cancer in a piecemeal resection → surgery). Removed, since US beats non-US.
+  - L240 (minor): AGA 2024 BPA 6 says submucosal injection "may be helpful" for serrated lesions >10 mm with poorly delineated margins. The page had "add".
+- **Fix every copy:**
+  - Card file `polypectomy`:
+    - 91c5e0: Back Extra "least reproducible" removed; budding attribution reworded.
+    - 7a3bc4: WEO "softens this" Back Extra removed.
+    - 6c0a71: injection "may help".
+    - ac2401: "no" → "less" coagulation syndrome.
+    - 4b1d7e: WEO c3 cloze ("pinning in the endoscopy room") removed, as it is no longer on the page.
+    - a9e104 (WEO 1–3 y after en bloc R0) retired.
+    - `page_updated:` left unbumped, so the file requeues.
+  - `index.md` WEO row: non-US flag added.
+  - The WEO source page correctly reports WEO's own numbers; unchanged.
+  - No other wiki copies.
+- **Figures:** the Paris images come from USMSTF 2020 (all rights reserved) and are left for the licence sweep. No figure added.
+- **Still open for Nick:** the page is ~5,500 words. The Malignant Polyp section move (proposed 12-24) is still the cut that would bring it under the ceiling. Two unadded source nuances: AGA 2021 "generally avoid forceps >2 mm (jumbo ≤5 mm)" vs AGA 2024 1–3 mm; AGA 2025's note that the 1 mm margin threshold is debated.
+
+**Hygiene:** no unescaped table alias pipes, no broken links, no `.DS_Store`.
+
+**Paused / nothing qualified:**
+- Slim: nothing done; [[polypectomy]] is the longest candidate and its cut waits on Nick's malignant-polyp decision.
+- Stubs: none exist.
+- Coverage gaps: nothing qualified (rows still carry "decide first" flags).
+- Cards: no new pages carded; card fixes as above. Deck not rebuilt; the 05:00 pass rebuilds.
+
+---
+
 ## [2026-12-24] update | Card pass — dedup, UC re-card, card quality review
 
 **Dedup:** 3 candidate pairs. 1 merged: `gerd` [f01004] → [[antireflux-surgery]] [cf3002] (`{also:gerd}`). 2 judged distinct: linaclotide CIC vs IBS-C dose; rifaximin traveler's diarrhea vs IBS-D. All 3 marked in the ledger.
