@@ -3,10 +3,10 @@ title: "Anorectal Abscess"
 category: disease-script
 tags: [anorectal, abscess, cryptoglandular, incision-and-drainage, fistula, perianal]
 created: 2026-11-13
-updated: 2026-12-19
+updated: 2026-12-25
 sources: [ascrs-2022-anorectal-abscess-fistula]
-quality_reviewed: 2026-11-14
-verified: 2026-11-16
+quality_reviewed: 2026-12-25
+verified: 2026-12-25
 ---
 
 Acute pyogenic collection in one of the anorectal spaces. The generally accepted cause is **obstruction of an anal gland** — the cryptoglandular theory; the same process, once the drainage tract becomes chronically infected and epithelialized, produces [[anal-fistula|fistula-in-ano]] ([[ascrs-2022-anorectal-abscess-fistula|American Society of Colon and Rectal Surgeons (ASCRS) 2022]]). **Treatment is prompt incision and drainage; antibiotics are an adjunct reserved for selected patients.**
@@ -59,7 +59,7 @@ Location **generally** determines whether drainage should be internal or externa
 
 ## Differential Diagnosis
 
-[[anal-fissure]] · thrombosed [[hemorrhoids|hemorrhoid]] · pilonidal disease · hidradenitis suppurativa · anorectal neoplasia · [[crohns-disease|Crohn's disease]] · sexually transmitted infections ([[ascrs-2022-anorectal-abscess-fistula]]).
+[[anal-fissure]] · thrombosed [[hemorrhoids|hemorrhoid]] · pilonidal disease · hidradenitis suppurativa · anorectal neoplasia · Crohn's disease · sexually transmitted infections ([[ascrs-2022-anorectal-abscess-fistula]]).
 
 - Anorectal abscess and fistula can be a **manifestation of Crohn's disease** rather than a cryptoglandular process — in Crohn's disease they seem to result from **penetrating inflammation** rather than infection of an anal gland, and are managed multidisciplinarily ([[perianal-fistulizing-crohns-disease]]).
 - **Necrotizing soft tissue infection and Fournier's gangrene are beyond the scope of [[ascrs-2022-anorectal-abscess-fistula|ASCRS 2022]]**.
@@ -75,15 +75,15 @@ Location **generally** determines whether drainage should be internal or externa
 - **immunosuppression**
 - **anorectal Crohn's disease**
 
-| Modality | Performance for abscess | Notes |
+| Modality | Performance | Notes |
 |---|---|---|
-| Computed tomography (CT) | Sensitivity **77%** overall (113 patients); **70%** in immunosuppressed patients | Widely available |
+| Computed tomography (CT) | Sensitivity for abscess **77%** overall (113 patients); **70%** in immunosuppressed patients | — |
 | Magnetic resonance imaging (MRI) | **All** abscesses and 82% of fistulas correctly identified in 54 patients with anorectal Crohn's disease | Advantage over CT is its ability to identify **associated fistula tracts** |
 | Endoanal ultrasound (EAUS) | Concordance with operative findings **73–100%** | May be performed in 2 or 3 dimensions, with or without peroxide enhancement |
 | Transperineal ultrasound (TPUS) | Diagnostic accuracy nearly identical to EAUS and MRI in 23 patients with Crohn's disease | First-line candidate on availability, low cost, noninvasiveness — but **operator-dependent**, and has not gained widespread popularity |
 
-- **Examination under anesthesia (EUA):** in a 2001 blinded study of 34 patients with anorectal Crohn's disease, EUA was accurate in 91% of patients (EAUS 91%, MRI 87%), and combining **any 2** techniques gave **100%** accuracy.
-- **Routine culture of abscesses is not clinically useful** and does not affect management or outcomes. Culture **should be considered** in cases of **recurrent infection or nonhealing wounds**, and in patients with underlying human immunodeficiency virus (HIV) infection, in whom concomitant or atypical infections including tuberculosis may benefit from wound culture and targeted antibiotic treatment.
+- **Examination under anesthesia (EUA):** in a 2001 blinded study of anal fistula assessment in 34 patients with anorectal Crohn's disease, EUA was accurate in 91% of patients (EAUS 91%, MRI 87%), and combining **any 2** techniques gave **100%** accuracy.
+- **Routine culture of abscesses is not clinically useful** and does not affect management or outcomes. Culture **should be considered** in cases of **recurrent infection or nonhealing wounds**. Patients with underlying human immunodeficiency virus (HIV) infection with concomitant or atypical infections, including tuberculosis, **may also benefit** from wound culture and targeted antibiotic treatment.
 
 ---
 
@@ -93,7 +93,7 @@ Location **generally** determines whether drainage should be internal or externa
 
 **Patients with acute anorectal abscess should be treated promptly with incision and drainage** ([[ascrs-2022-anorectal-abscess-fistula]] rec 3, *strong recommendation, low-quality evidence, 1C*).
 
-> [!howto] Draining a simple perianal abscess
+> [!howto] Draining an anorectal abscess
 > 1. Make the incision **large enough to provide adequate drainage** while avoiding injury to the anal sphincter complex.
 > 2. Keep the perianal incision **as close as possible to the anal verge** — this minimizes the length of any subsequent fistula tract.
 > 3. Alternatively place a **surgical drain** (e.g. Pezzer, Malecot) into the abscess cavity if this provides adequate drainage — note that drains typically do **not** address loculations and omit primary fistulotomy.
@@ -105,15 +105,18 @@ Location **generally** determines whether drainage should be internal or externa
 
 **Abscess location generally determines whether drainage should be internal or external** ([[ascrs-2022-anorectal-abscess-fistula]]):
 
-| Abscess | Drainage route | Rationale |
-|---|---|---|
-| **Intersphincteric** | **Internal** — through the intersphincteric groove or into the anal canal via an internal sphincterotomy | May help prevent complex fistula formation |
-| **Supralevator arising from cephalad extension of an intersphincteric abscess** | **Internal** — incise the rectal wall | Prevents fistula formation |
-| **Supralevator arising from cephalad extension of an ischiorectal abscess** | **External** — through the perianal skin | Prevents fistula formation |
-| **Horseshoe (crossing the midline)** | Deep postanal space drainage with **counter incisions** to the ischiorectal spaces (Hanley procedure); or **modified Hanley** using a posterior midline partial sphincterotomy to unroof the postanal space **plus seton placement** | These most often involve the deep postanal space and extend laterally into the ischiorectal spaces |
+| Abscess | Typical drainage route |
+|---|---|
+| **Intersphincteric** | **Internal** — through the intersphincteric groove or into the anal canal via an internal sphincterotomy |
+| **Supralevator arising from cephalad extension of an intersphincteric abscess** | **Internal** — incise the rectal wall |
+| **Supralevator arising from cephalad extension of an ischiorectal abscess** | **External** — through the perianal skin |
+| **Horseshoe (crossing the midline)** | Deep postanal space drainage with **counter incisions** to the ischiorectal spaces (Hanley procedure); or **modified Hanley** using a posterior midline partial sphincterotomy to unroof the postanal space **plus seton placement** |
+
+- Matching the route to the abscess **may help prevent complex fistula formation**.
+- **Horseshoe abscesses** most often involve the deep postanal space and extend laterally into the ischiorectal spaces.
 
 - **ASCRS 2022 names a drainage route only for the abscesses above** — it does not specify one for ischiorectal or submucosal abscesses.
-- **Horseshoe abscesses: avoid primary lay-open fistulotomy** — these fistulas tend to be **transsphincteric**, so fistulotomy risks major sphincter injury.
+- **Horseshoe abscesses: primary lay-open fistulotomy should typically be avoided** — these fistulas tend to be **transsphincteric**, so fistulotomy risks major sphincter injury.
 - The Hanley procedure is effective in the setting of a horseshoe abscess **although it may negatively impact anal sphincter function**; the **modified Hanley** has a high rate of abscess resolution and has been reported to better preserve anorectal function than other operative interventions.
 
 ### Concomitant Fistulotomy
@@ -121,6 +124,7 @@ Location **generally** determines whether drainage should be internal or externa
 **Abscess drainage with concomitant fistulotomy may be performed in selected patients with simple anal fistulas** ([[ascrs-2022-anorectal-abscess-fistula]] rec 4, *weak recommendation, moderate-quality evidence, 2B*).
 
 - **"Simple" is the operative criterion:** intersphincteric or **low transsphincteric** fistula involving **<30% of the external anal sphincter**, with none of the complex features (>30% of the external sphincter, suprasphincteric, extrasphincteric, horseshoe, or associated with IBD, radiation, malignancy, preexisting fecal incontinence or chronic diarrhea) — full definitions on [[anal-fistula#Simple vs Complex|anal fistula]].
+- **May also be considered complex:** recurrent or branching fistulas; anterior fistulas in women.
 - **30–70%** of patients with an anorectal abscess have a concomitant fistula-in-ano; the role of primary fistulotomy at the time of drainage **remains controversial**, and the randomized studies are small with varied results.
 
 | Evidence | Recurrence / reoperation | Continence |
@@ -136,23 +140,24 @@ Location **generally** determines whether drainage should be internal or externa
 
 > [!pitfall] A complex fistula found at drainage is not a fistulotomy
 > Recommendation 4 covers **simple** fistulas only, and even there fistulotomy is performed in selected patients **provided the anticipated benefit of healing outweighs the potential risk of fecal incontinence** ([[ascrs-2022-anorectal-abscess-fistula]]).
+> Complex fistulas are often treated initially with a **draining seton** to control local sepsis, then a staged definitive procedure.
 
 ### Antibiotics
 
 **Antibiotics should typically be reserved for patients with an anorectal abscess complicated by cellulitis, systemic signs of infection, or underlying immunosuppression** ([[ascrs-2022-anorectal-abscess-fistula]] rec 5, *weak recommendation, moderate-quality evidence, 2B* — upgraded from 2C in the 2016 guideline).
 
 - **In a healthy patient with a routine, uncomplicated abscess, antibiotics after adequate incision and drainage do not improve healing or reduce recurrence and are typically not recommended.**
-- Patients with surrounding **cellulitis, induration, or signs of systemic sepsis** who did **not** receive antibiotics had a **2-fold increase** in rate of recurrent abscess (172 patients), although this did not reach statistical significance.
+- Patients with surrounding **cellulitis, induration, or signs of systemic sepsis** who did **not** receive antibiotics had a **2-fold increase** in rate of recurrent abscess (retrospective study of 172 patients with "uncomplicated" abscess), although this did not reach statistical significance.
 - **Immunocompromised and neutropenic patients:** those with a higher absolute neutrophil count (**>1000/mm³**) and fluctuance typically have high resolution rates with incision and drainage, whereas **immunosuppressed patients with lower absolute neutrophil counts and no fluctuance** on examination may initially be treated with **antibiotics alone**.
 - **Methicillin-resistant *Staphylococcus aureus* (MRSA)** has been reported in up to **33%** of patients; when it is isolated, drainage **plus** antibiotics directed against the organism is typically recommended for patients with **systemic signs of sepsis, leukocytosis, or leukopenia**.
-- **No agent, dose, or duration is specified.** The only regimens ASCRS 2022 reports are those of the trials it cites — 5–7 days of oral antibiotics after drainage, and a 7-day course of ciprofloxacin plus metronidazole.
+- **No agent, dose, or duration is specified.** The only regimens ASCRS 2022 reports are those of the studies it cites — 5–7 days of oral antibiotics after drainage (retrospective study), and a 7-day course of ciprofloxacin plus metronidazole (randomized trial).
 - The **effect of postoperative antibiotics on fistula formation is contested:** one randomized single-blinded trial of 307 patients found 14% fistula formation with a 7-day ciprofloxacin + metronidazole course vs 30% without (*p* < 0.001), while a larger randomized, placebo-controlled, double-blinded multicenter trial of 334 patients showed **no protective effect** ([[ascrs-2022-anorectal-abscess-fistula]] does not resolve the discrepancy).
 
 ### Recurrence and Follow-Up
 
 - **Abscess recurs in up to 44% of patients, most within 1 year** of the initial treatment.
 - **Risk factors for recurrent abscess:** inadequate drainage · presence of loculations · horseshoe-type abscess · not performing a primary fistulotomy.
-- Of patients who do **not** present with a concomitant fistula, approximately **30–50%** are ultimately diagnosed with a fistula in the months to years after abscess drainage — counsel patients to return for recurrent drainage or swelling (see [[anal-fistula]]).
+- Of patients who do **not** present with a concomitant fistula, approximately **30–50%** are ultimately diagnosed with a fistula in the months to years after abscess drainage (see [[anal-fistula]]).
 
 ---
 

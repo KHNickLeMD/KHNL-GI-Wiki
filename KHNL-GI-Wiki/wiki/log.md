@@ -6,6 +6,19 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-25] lint | Quality review — release sweep ($10 cap)
+
+**Queue:** top 10 rows (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, gastroenteropancreatic-neuroendocrine-tumors, colorectal-cancer, hereditary-diffuse-gastric-cancer, li-rads, gastric-adenocarcinoma, cholangiocarcinoma, esophageal-cancer) all cite NCCN sources → skipped (EULA bars LLM use; needs Nick's decision). First non-NCCN row: `autoimmune-hepatitis` (review+verify; all 11 source pages already verified).
+
+**Pages finished:**
+
+- [[anorectal-abscess]] — re-review + verified (ASCRS 2022 re-read). Review: supralevator route "prevents fistula" softened to the source's "may help prevent complex fistula formation"; horseshoe lay-open fistulotomy "should typically be avoided"; the 91% EUA accuracy re-scoped to anal fistula assessment; imaging-table header no longer claims abscess-specific performance; drainage callout not limited to simple perianal abscess; added the other complex-fistula criteria (recurrent/branching, anterior in women) and seton-first staging; removed 2 unsupported claims (counsel to return; CT "widely available"). Verifier (~75 claims, 3 minor): HIV wound culture is "may also benefit", not "should be considered"; the 172-patient cellulitis/sepsis figure is a retrospective whole cohort; 5–7-day oral course comes from a retrospective study, not a trial. Card copies fixed in place: anorectal-abscess [aa1002] Back Extra, [aa1005] HIV culture.
+- [[autoimmune-hepatitis]] — review + verified (sonnet reviewer, 5,460 → ~3,500 words; still over the ceiling, next slim candidate). Source priority fixed: the page had followed EASL 2025 over AASLD 2020; AASLD now leads, EASL fills gaps with its differences noted. Review fixes: MMF first-line (AASLD: insufficient data), budesonide + AZA allowed first-line without cirrhosis (AASLD Rec 1), IgG *normal* in 25–39% of acute severe AIH (AASLD; EASL prints "raised in 25–39%", now a surfaced contradiction), acute severe definition INR >1.5 to <2 (AASLD Table 2), LT evaluation at 1–2 weeks, fibrosis cutoffs 5.8/10.5/16 kPa, DEXA for at-risk adults, TPMT "consider", post-LT recurrence 17–50% (AASLD-AST Table 9). Added: first-line flowchart redrawn from AASLD Figure 4, AASLD-AST Rec 68, AIH–PBC overlap statement. 8 unsupported claims removed (grepped across all 11 raw files). Verifier (~230 claims, 2 management + 5 minor), all fixed: 6-TGN >223/low 6-MMP "no change" limited to complete biochemical response; "raise AZA to 2 mg/kg" moved from incomplete response to post-relapse; flowchart "consider AZA … check TPMT"; EASL ≥4-year duration is narrative "could be"; EASL watch-and-wait is a strong recommendation; budesonide 3 mg t.i.d. dose not in the EASL switch recommendation; AFLP/preeclampsia differential not in EASL. Copies fixed: `index.md` and `easl-2025-autoimmune-hepatitis` no longer say EASL supersedes AASLD; the EASL source page now flags the IgG conflict; card [a11019] "at least 4 years" demoted to Back Extra. **For the card pass:** the AIH card file goes stale with this stamp; re-check the EASL-sourced notes [a11007] (severity-tier timing), [a11008] (first-line dose), [a11014] (second-line agent), [a11038] (budesonide first-line), [a11039] against the AASLD-led page.
+
+**Not reached (budget):** `endoscopic-management-of-perforation` (re-review, 3,062 words) was skipped for the shorter anorectal-abscess; `tacrolimus` is next.
+
+---
+
 ## [2026-12-25] lint | Lint pass ($10 cap) — polypectomy quality review, stalest pages
 
 **Ingest:** nothing qualified. No untracked files under `raw/`, and no source page carries `ingest: partial`. The `raw/` audit against every source page's `raw:` list found only the known unreferenced files: 7 USMSTF twins, NCCN ×3 (EULA), IANS 2024 (no text layer), and 60 gated lectures awaiting Nick's pick by name. Backlog mode stays off. Daily fetch: not this pass's step.
