@@ -59,6 +59,22 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
   - **Gate:** `fidelity-check.py` found 0 ABSENT/OTHER/NOMATCH.
   - **Fix every copy:** no wiki or card copies of the corrected wording. Cards dc0001/0002/0004 and small-bowel-bleeding [b5b006] were checked and are consistent.
 
+- [[nitazoxanide]]: re-reviewed by a sonnet reviewer, which re-read ACG 2016 and IDSA 2017. A fresh sonnet checker then verified it. `quality_reviewed:` and `verified:` set to 2026-12-25.
+  - **Pitfall box:** the IDSA exception was added. In severe immunocompromise, including AIDS, an empiric trial may be considered (p.e69).
+  - **Unsupported framing removed:**
+    - ACG's "in contrast to empiric antiparasitic therapy".
+    - "Corroborated by ACG" across the whole pathogen table. ACG names nitazoxanide only for Giardia and Cryptosporidium, and TMP-SMX for Cyclospora and Cystoisospora.
+    - "Pediatric persistent-diarrhea series"; the reference is a perspective article.
+    - "Other steps come first".
+    - "Only" and "alone" in the HIV rows, which Table 6 does not say.
+  - **Definition added:** persistent = >14 days.
+  - **Layout:** stray `</content></invoke>` text and the maintainer phrase "what this page asserts" removed.
+  - **Verifier:** 24 claims checked; 1 minor finding confirmed and fixed. Checking therapeutic antimicrobial levels is something that "may be indicated" (p.e67), not a directive.
+  - **Gate:** `fidelity-check.py` found 0 ABSENT/OTHER/NOMATCH.
+  - **Fix every copy:** no wiki or card copies of the removed wording.
+
+**Not reached (budget):** the queue continues at [[abnormal-liver-tests-after-liver-transplant]], then [[loperamide]] (re-review).
+
 ---
 
 ## [2026-12-25] lint | 06:00 lint pass ($10 cap) — tacrolimus re-review, stalest pages
