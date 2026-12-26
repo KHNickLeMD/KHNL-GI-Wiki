@@ -6,6 +6,34 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-26] update | Card pass — dedup, re-carding 13 re-verified pages, card quality review
+
+**Dedup:** `anki-dupes.mjs` found 0 unjudged candidate pairs.
+
+**Re-carded (page_updated → 2026-12-26; no new notes, every new page fact already carded on its owner page or failing the high-yield test):**
+- remimazolam: c4a008 front now "might be worth it" in selected high-risk patients; c4a009 Back Extra matched to the page
+- loperamide: 1c4013 Back Extra now gives the IDSA 2017 vs ACG 2016 toxic-megacolon conflict, IDSA followed
+- ibd-in-malignancy: b14001 and b14006 Back Extra wording (insufficient data beyond thiopurines/anti-TNF; SAPPHIRE preliminary)
+- potassium-competitive-acid-blockers: a7b002 scoped to acid-related conditions
+- bismuth-quadruple-therapy: b91004 no longer says BQT is the "only" option in penicillin allergy (Table 6 levofloxacin-triple footnote)
+- angioectasia: a90006 Back Extra matches the reworded anticoagulation pitfall
+- unchanged notes, date only: noncardiac-chest-pain, liver-transplantation, abnormal-liver-tests-after-liver-transplant, hepatic-hemangioma, tegaserod, acute-mesenteric-ischemia, preprocedure-testing
+
+**Card quality review (cards_reviewed → 2026-12-26), notes before → after:**
+- RE-CHECK files (correlated above): noncardiac-chest-pain 1→1, hepatic-hemangioma 11→11, remimazolam 10→10, preprocedure-testing 9→9, angioectasia 8→8, bismuth-quadruple-therapy 7→7, ibd-in-malignancy 6→6, acute-mesenteric-ischemia 4→4, potassium-competitive-acid-blockers 2→2, liver-transplantation 45→45
+- loperamide 13→12: 1c4002 and 1c4015 Back Extra fixed (CDI stance; AGA 2017 vs 2022 urgency/pain); 1c4022 merged into shiga-toxin-producing-e-coli [ec0107]
+- opioid-induced-constipation 9→7: 0c1a09 merged into 0c3011 (one Rome V criteria note); 0c1a05 cut (trial rescue protocol); 0c1a06 Back Extra dose line fixed
+- focal-liver-lesions 9→8: b6f005 merged into b6f006
+- capsule-endoscopy 9→9: ca5007 retention rate moved to Back Extra
+- london-classification 8→7: e9a008 cut (high-yield test)
+- shiga-toxin-producing-e-coli 7→7 (ec0107 gains {also:loperamide}); direct-acting-antivirals 7→6: da1106 merged into da1109; brain-gut-behavioral-therapy 7→6: b91001 merged into b91002
+- no change needed: disconnected-pancreatic-duct-syndrome, hiv-aids-related-diarrhea, ibd-pain-management, anal-fistula
+- skipped: gastroenteropancreatic-neuroendocrine-tumors (NCCN-sourced, page unverified)
+
+**Build:** 0 problems besides 9 standing "cards stale" files whose pages are unverified.
+
+---
+
 ## [2026-12-26] lint | Quality review only ($10 cap, manual)
 
 **Skipped:** the queue's NCCN-cited rows (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, gastric-adenocarcinoma, cholangiocarcinoma, esophageal-cancer and more), pending Nick's EULA decision. [[abnormal-liver-tests-after-liver-transplant]] was already re-reviewed earlier today. Work then started at the first `re-review` rows.
