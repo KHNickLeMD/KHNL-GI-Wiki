@@ -36,6 +36,12 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
   - **Reviewer fixes:** flowchart biopsy box now covers dysphagia too; normal-workup end point split into functional chest pain vs reflux hypersensitivity (positive reflux–symptom association); "diagnosis of exclusion" scoped to functional chest pain; LA grade ≥B = GERD added; pH-impedance thresholds marked off PPI; callout "does not reliably separate".
   - **Verifier findings:** "every E-DGBI diagnosis eventually needs endoscopy and function testing, including after a PPI response" overstated Figure 1's "consider" on the PPI-response branch (management) → reworded; endoscopy table's "biopsy only if meal-triggered" now scoped to the functional chest pain criteria, with biopsy for dysphagia per Figure 1.
   - **Gate:** 0 ABSENT/OTHER/NOMATCH. [[functional-chest-pain]]'s "considered only if meal-triggered" matches the source body text (Table 1 says "required") — left.
+- [[bismuth-quadruple-therapy]]: re-reviewed (sonnet) against ACG 2024 H. pylori (Tables 5–6, Figure 1 rendered) + supplement; fresh sonnet verifier checked ~90 claims incl. bar-chart values, 1 minor finding confirmed and fixed. `quality_reviewed:` + `verified:` 2026-12-26.
+  - **Fixes:** "clarithromycin/levofloxacin regimens no longer appropriate empirically" → KC 3 wording (avoid without demonstrated susceptibility), since Rec 4/Figure 1 still list P-CAB–clarithromycin triple; penicillin allergy gains the Table 6 footnote (levofloxacin triple with metronidazole for amoxicillin only for a confirmed levofloxacin-sensitive strain) beside the text's "only optimized BQT"; Helidac "appropriate selection" scoped to salvage (Table 6 footnote a; treatment-naive section does not consider it).
+  - **Gate:** ABSENT/NOMATCH ×1 ("children <8 y" tetracycline enamel line) — in the supplement docx verbatim; resolved.
+  - **Fix every copy:** card `bismuth-quadruple-therapy` [b91007] Back Extra Helidac line scoped to salvage; `page_updated:` left unbumped. No wiki copies of the overbroad clarithromycin phrase.
+
+**Stopped:** budget cap. Next non-NCCN `re-review` rows: hiv-aids-related-diarrhea, low-fodmap-diet, tenapanor, postural-orthostatic-tachycardia-syndrome, tegaserod.
 
 ---
 

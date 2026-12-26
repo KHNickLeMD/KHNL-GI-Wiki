@@ -3,9 +3,9 @@ title: "Bismuth Quadruple Therapy (BQT)"
 category: med
 tags: [h-pylori, eradication, bismuth, tetracycline, metronidazole, ppi, pylera]
 created: 2026-05-07
-updated: 2026-12-25
-quality_reviewed: 2026-11-20
-verified: 2026-11-20
+updated: 2026-12-26
+quality_reviewed: 2026-12-26
+verified: 2026-12-26
 sources: [acg-2024-hp-treatment]
 ---
 
@@ -48,7 +48,7 @@ Optimized bismuth quadruple therapy (BQT) for [[helicobacter-pylori-infection|*H
 
 - Individually prescribed BQT is **not approved by the US Food and Drug Administration (FDA)**; two combination products are (Table 5 footnote c). Give either with a PPI **b.i.d.**
 - **Pylera** — bismuth subcitrate + metronidazole + tetracycline; FDA-approved with omeprazole; **dispensed only as a 10-day regimen** — "acceptable" (Table 6 footnote a).
-- **Helidac** — bismuth subsalicylate + metronidazole + tetracycline; **14-day** regimen; originally approved with a histamine-2 receptor antagonist (H2RA) for patients with a [[peptic-ulcer-disease|duodenal ulcer]] — ACG does not recommend H2RAs in *H. pylori* regimens. With a b.i.d. PPI for 14 days = "an appropriate selection" (Table 6 footnote a).
+- **Helidac** — bismuth subsalicylate + metronidazole + tetracycline; **14-day** regimen; originally approved with a histamine-2 receptor antagonist (H2RA) for patients with a [[peptic-ulcer-disease|duodenal ulcer]] — ACG does not recommend H2RAs in *H. pylori* regimens. As salvage therapy, with a b.i.d. PPI for 14 days = "an appropriate selection" (Table 6 footnote a); the treatment-naive section does not consider it further.
 - No regimen is FDA-approved for persistent *H. pylori* infection (Table 6).
 
 ---
@@ -61,7 +61,8 @@ Regimen-selection algorithms (ACG 2024 Figures 1, 3 and 4): see the *H. pylori* 
 
 - **Rec 1:** optimized BQT is **recommended** as a first-line treatment option — **strong recommendation; moderate quality evidence**; the guideline's only strong recommendation.
 - **Rec 5:** concomitant therapy is **not suggested over** BQT — conditional; low quality evidence.
-- No concern for clarithromycin resistance and **no pretreatment antimicrobial susceptibility testing** needed — its notable advantage over PPI–clarithromycin triple therapy; clarithromycin- and levofloxacin-containing regimens are no longer appropriate empirically.
+- No concern for clarithromycin resistance and **no pretreatment antimicrobial susceptibility testing** needed — its notable advantage over PPI–clarithromycin triple therapy.
+- Avoid clarithromycin- and levofloxacin-containing regimens without demonstrated susceptibility (Key Concept 3, ungraded).
 
 ### Treatment-Experienced
 
@@ -77,6 +78,7 @@ Regimen-selection algorithms (ACG 2024 Figures 1, 3 and 4): see the *H. pylori* 
 ### Penicillin Allergy
 
 - BQT contains no amoxicillin. Of the recommended and suggested first-line and salvage regimens, **only optimized BQT** is suitable for true penicillin allergy (Figure 1: "may require formal allergy testing").
+- Table 6 footnotes also allow levofloxacin triple with metronidazole replacing amoxicillin in true penicillin allergy — confirmed levofloxacin-sensitive strain only.
 - Optimized BQT not appropriate + suspected penicillin allergy → **allergist referral** to confirm the allergy and consider penicillin desensitization (<1% of the population has true type 1 immunoglobulin E (IgE)-mediated penicillin allergy).
 
 ---
