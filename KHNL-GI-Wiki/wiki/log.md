@@ -33,6 +33,12 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
   - **Gate:** `fidelity-check.py` flagged ABSENT ×2 (11,700 and 24,328); both are in the PDF, where citation superscripts are fused onto the numbers ("11,70058"). FAR "≤5 y" is the source's "within the past 5 years". SIGN lines were checked on the rendered pages by the verifier.
   - **Fix every copy:** [[aga-2024-ibd-malignancy]] source page carried the same "most biologics are warranted", which is now fixed. Its Contradictions section gained the NMSC text-vs-table bullet, and a stale "ICI colitis has no page" line was replaced with a link. Card `ibd-in-malignancy` [b14001] gained a Back Extra line for the softer NMSC text; `page_updated:` was left unbumped so the file requeues. No other card or wiki copies found.
 
+- [[potassium-competitive-acid-blockers]]: re-reviewed by a sonnet reviewer, which re-read AGA 2024 P-CAB in full and checked ACG 2024 H. pylori Recs 1/3/4/11, KC 3/5 and Tables 5–6. A fresh sonnet verifier then checked the 5 changed clinical lines and found all supported. `quality_reviewed:` and `verified:` set to 2026-12-26.
+  - **Scope restored:** BPA 1 is "initial therapy *for acid-related conditions*". "PPI fails to maintain healing → P-CAB should be employed" is limited to LA C/D, as in the source passage.
+  - **Added:** tegoprazan 50 mg twice-daily triple therapy was not significantly better than esomeprazole- or rabeprazole-based regimens. Short- and medium-term safety is comparable with PPIs. Pregnancy and lactation data are limited, with one animal study showing no maternal or developmental toxicity.
+  - **Gate:** `fidelity-check.py` flagged ABSENT ×2 (half-life 6–9 h / 1–2 h). Both are in AGA Table 1 ("h5–7 6–9 … 1–2" in the text layer). The ACG content was unchanged and matched.
+  - **Fix every copy:** [[aga-2024-pcab]] already carries the full BPA 1 scope. No other wiki copy of either phrasing was found. Card [a7b002] is consistent, so no card was changed.
+
 **Stalest pages:** the 6 stalest pages all cite NCCN and were skipped (EULA). Took the 3 stalest non-NCCN pages:
 
 - [[potassium-competitive-acid-blockers]]: gastric cancer linked to [[gastric-adenocarcinoma]]. Structure, abbreviations, See Also and Sources were in order; no clinical change.

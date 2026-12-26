@@ -5,11 +5,11 @@ tags: [pcab, vonoprazan, tegoprazan, acid-suppression, ppi, gerd, h-pylori, pept
 created: 2026-07-21
 updated: 2026-12-26
 sources: [aga-2024-pcab, acg-2024-hp-treatment]
-quality_reviewed: 2026-11-20
-verified: 2026-11-20
+quality_reviewed: 2026-12-26
+verified: 2026-12-26
 ---
 
-Potassium-competitive acid blockers (P-CABs) are a drug **class** of gastric acid suppressants that reversibly block the H⁺/K⁺-ATPase (proton pump) at its **potassium-binding site**. Agents: revaprazan, **[[vonoprazan]]** (AGA refers to a single P-CAB currently available in the United States [US]), tegoprazan, fexuprazan, linaprazan, zastaprazan, keverprazan ([[aga-2024-pcab]] Table 1). Agent-specific detail: [[vonoprazan]].
+Potassium-competitive acid blockers (P-CABs) are a drug **class** of gastric acid suppressants that reversibly block the H⁺/K⁺-ATPase (proton pump) at its **potassium-binding site**. Agents: revaprazan, **[[vonoprazan]]** (the American Gastroenterological Association [AGA] refers to a single P-CAB currently available in the United States [US]), tegoprazan, fexuprazan, linaprazan, zastaprazan, keverprazan ([[aga-2024-pcab]] Table 1). Agent-specific detail: [[vonoprazan]].
 
 ## Contents
 - [[#Mechanism vs PPIs]]
@@ -42,9 +42,9 @@ Potassium-competitive acid blockers (P-CABs) are a drug **class** of gastric aci
 
 ## When to Use — AGA 2024 Best Practice Advice
 
-The American Gastroenterological Association (AGA) 2024 Best Practice Advice (BPA) statements are ungraded and **apply only where P-CABs are an available option** ([[aga-2024-pcab]]).
+The AGA 2024 Best Practice Advice (BPA) statements are ungraded and **apply only where P-CABs are an available option** ([[aga-2024-pcab]]).
 
-- **BPA 1:** based on nonclinical factors (cost, greater obstacles to obtaining the drug, fewer long-term safety data), clinicians should generally **not use P-CABs as initial therapy where clinical superiority has not been shown**.
+- **BPA 1:** based on nonclinical factors (cost, greater obstacles to obtaining the drug, fewer long-term safety data), clinicians should generally **not use P-CABs as initial therapy for acid-related conditions where clinical superiority has not been shown**.
 - **BPA 2:** at current US costs, even modest superiority over **double-dose** PPIs may not make P-CABs cost-effective first-line (PPIs are cheaper, sold over the counter, and less often need prior authorization).
 
 ### GERD
@@ -69,7 +69,7 @@ The American Gastroenterological Association (AGA) 2024 Best Practice Advice (BP
 | Maintenance of healing, 24 wk | US/Europe | 10–20 mg: **75–77%** | 15 mg: **62%** |
 | Recurrence, 24 wk | Japan | 10–20 mg: **5–13%** | 15 mg: **39%** |
 
-- PPIs used as initial therapy that **fail to maintain healing** → a P-CAB should be employed ([[aga-2024-pcab]]).
+- LA C/D on initial PPI therapy that **fails to maintain healing** → a P-CAB should be employed ([[aga-2024-pcab]]).
 
 ### Helicobacter pylori
 
@@ -77,6 +77,7 @@ The American Gastroenterological Association (AGA) 2024 Best Practice Advice (BP
   - First-line eradication: systematic review of 7 Asian randomized controlled trials (RCTs) — vonoprazan **92%** vs PPI **80%**.
   - US/Europe trial (1,046 treatment-naive adults, 14 days): vonoprazan triple **81%** and dual **77%** vs lansoprazole triple **69%**; **clarithromycin-resistant** strains **66–70% vs 32%**. All arms <90%.
   - 14 days generally advised; short course reduces the cost/safety concerns.
+  - Some studied doses may be no better than PPIs: tegoprazan 50 mg twice daily triple therapy was not significantly better than esomeprazole- or rabeprazole-based regimens.
 - **American College of Gastroenterology (ACG) 2024** ([[acg-2024-hp-treatment]]) — all regimens 14 days; its only *strong* first-line recommendation is optimized [[bismuth-quadruple-therapy|bismuth quadruple therapy (BQT)]] (Recommendation [Rec] 1):
 
 | ACG 2024 | Population | Statement | Grade |
@@ -119,10 +120,12 @@ The American Gastroenterological Association (AGA) 2024 Best Practice Advice (BP
 
 - **Cost and access:** the US P-CAB costs markedly more than standard- or double-dose PPIs; more likely to need prior authorization ([[aga-2024-pcab]]).
 - **Safety** — long-term data less robust than for PPIs; acid-suppression concerns raised for PPIs are expected to be shared ([[aga-2024-pcab]]):
+  - Short- and medium-term RCT safety: generally well tolerated, comparable with PPIs.
   - [[clostridioides-difficile|*C. difficile*]]: association with vonoprazan comparable with, not beyond, PPIs (Japanese retrospective studies); other enteric infections expected to be similar to PPIs.
   - [[gastric-adenocarcinoma|Gastric cancer]]: Japanese population data suggest a possible increased risk vs histamine-2 receptor antagonists (adjusted hazard ratio <2); rates similar to PPIs.
   - Serum gastrin rises higher than with PPIs and stays elevated for the duration of use, falling toward baseline within weeks of stopping.
   - Whether more potent acid inhibition adds adverse effects beyond PPIs is unknown.
+  - Pregnancy and lactation: limited data; an animal study of vonoprazan showed no maternal or developmental toxicity.
 - **Before an H. pylori test of cure** (urea breath or fecal antigen test): PPIs are stopped **2 weeks** beforehand; ACG says the same will *probably* apply to P-CABs but this has not been adequately studied ([[acg-2024-hp-treatment]]).
 
 ---
