@@ -3,10 +3,10 @@ title: "Abdominal Migraine"
 category: disease-script
 tags: [abdominal-migraine, dgbi, abdominal-pain, episodic-syndromes, migraine, rome-v]
 created: 2026-11-14
-updated: 2026-12-24
+updated: 2026-12-26
 sources: [rome-v-2026-centrally-mediated-gi-pain, rome-v-2026-dgbi]
-quality_reviewed: 2026-11-20
-verified: 2026-11-20
+quality_reviewed: 2026-12-26
+verified: 2026-12-26
 ---
 
 ## Contents
@@ -45,6 +45,8 @@ verified: 2026-11-20
 
 **Timing:** criteria fulfilled for the **last 3 months**, with symptom onset at **6 months** before diagnosis.
 
+**In practice:** Rome V recommends its [[disorders-of-gut-brain-interaction#Rome Clinical Criteria (New in Rome V)|Rome clinical criteria]] over these research criteria — lower frequency permitted, 6-month duration not required ([[rome-v-2026-dgbi]]).
+
 **Clinical features beyond the criteria** ([[rome-v-2026-centrally-mediated-gi-pain]]):
 
 | Feature | As described |
@@ -71,7 +73,7 @@ verified: 2026-11-20
 - **CVS** — **the key distinction: in abdominal migraine the pain, not the vomiting, is dominant, and the vomiting is not repetitive.** Where episodic pain accompanies severe vomiting the two overlap, and **the predominant symptom directs the primary diagnosis and the treatment approach** ([[rome-v-2026-centrally-mediated-gi-pain]]).
 - [[irritable-bowel-syndrome|Irritable bowel syndrome (IBS)]] — abdominal migraine is **not associated with constipation or change in bowel function**, part of why Rome V made it a distinct entity; the two may overlap.
 - [[centrally-mediated-abdominal-pain-syndrome|Centrally mediated abdominal pain syndrome (CAPS)]] — **continuous** pain rather than paroxysmal episodes; the two may overlap.
-- [[inflammatory-bowel-disease|Inflammatory bowel disease]] and other chronic GI disease — **rarely follow this episodic, distinct pattern**; usually daily and ongoing.
+- [[inflammatory-bowel-disease|Inflammatory bowel disease]] and other chronic GI disease — **rarely follow this episodic, distinct pattern**; often daily and ongoing.
 - Migraine headache — the third overlapping episodic syndrome (figure below).
 
 ![[abdominal-migraine-2026-episodic-syndrome-overlap-10.png|750x369]]
@@ -121,7 +123,7 @@ Agents used for cephalic migraine, also used for abdominal migraine ([[rome-v-20
 - **Recommended as for any DGBI:**
   - **Neuromodulators** — tricyclic antidepressant (TCA; desipramine or amitriptyline) or serotonin–noradrenaline reuptake inhibitor (SNRI; duloxetine); dosing for painful DGBI on [[centrally-mediated-abdominal-pain-syndrome]] and [[disorders-of-gut-brain-interaction]]
   - **[[brain-gut-behavioral-therapy|Brain–gut behavioral therapies]] including cognitive behavioral therapy (CBT)**
-- Neuromodulators have been found effective for **migraine, abdominal migraine and CVS alike**, which is why the overlap matters therapeutically.
+- **Why the overlap matters:** migraine treatment strategies are effective in abdominal migraine, and neuromodulators have been found effective for **migraine, abdominal migraine and CVS alike**.
 - Clinical trials of newer antimigraine agents (lasmiditan, galcanezumab, erenumab, fremanezumab) in abdominal migraine are **expected**.
 
 ## See Also

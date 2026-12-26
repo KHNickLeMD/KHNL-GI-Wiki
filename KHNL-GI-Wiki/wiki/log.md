@@ -47,6 +47,16 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
     - No wiki copies: [[irritable-bowel-syndrome]], [[acg-2020-ibs]], [[aga-2022-ibs-c]] and `index.md` all correctly say women <65.
 - [[postural-orthostatic-tachycardia-syndrome]]: re-reviewed (sonnet) against AGA 2025 hEDS (PDF pp1–9 rendered) and AGA 2024 CVS. The reviewer wrote none of the page and checked all of it against the raw files, including the ≥30/≥40 beats/min thresholds, the fluid and salt targets, Table 2 and the BPA numbers. It found no fidelity errors, so no change was needed. The 2026-12-24 edits were wording and link changes. `quality_reviewed:` and `verified:` set to 2026-12-26.
   - The reviewer flagged the CVS ≥4 vs >4 episodes/yr inconsistency. It is already surfaced on [[cyclic-vomiting-syndrome]] and [[aga-2024-cvs]].
+- [[abdominal-migraine]]: re-reviewed (sonnet) against the Rome V Fukudo chapter, with the criteria box rendered on p9, and Rome V DGBI pp1–7. `quality_reviewed:` and `verified:` set to 2026-12-26.
+  - **Verification:** a fresh sonnet verifier checked the changed lines plus the criteria box and timing line, and found 0 errors.
+  - **Fixes:**
+    - IBD "usually daily and ongoing" → "often daily and ongoing" (source wording).
+    - The overlap line no longer says neuromodulator efficacy is "why the overlap matters". The source ties that to migraine treatment strategies being effective, and both facts are now stated.
+  - **Added:** a one-line pointer to the Rome clinical criteria. The reviewer's full block duplicated [[disorders-of-gut-brain-interaction#Rome Clinical Criteria (New in Rome V)]], so it was cut to a link.
+  - **Gate:** ABSENT ×1 (70%), which the source spells out as "Seventy percent of patients have a history of migraine headaches" (p10). Resolved.
+  - **Licence:** CC BY-NC-ND 4.0 confirmed on Fukudo p1; Figure 4 is embedded whole.
+  - **Contradiction surfaced:** [[rome-v-2026-dgbi]] says abdominal migraine was "initially described in the pediatric population", while the Fukudo chapter says it was "first described in adults more than 100 years ago". This is historical only; the bullet was added to the source page's Contradictions.
+  - **Copies:** none in the wiki; the card file does not carry the changed wording.
 
 **Stalest pages** (the 7 stalest all cite NCCN and were skipped):
 - [[tenapanor]]: prucalopride linked inline. Structure, abbreviations, See Also and Sources were in order. `updated:` bumped.

@@ -185,6 +185,7 @@ The article numbers no recommendations and assigns no grades or voting results (
 - **IBS criteria:** [[acg-2020-ibs|ACG 2020]] uses Rome IV (pain ≥1 day/week, onset ≥6 months); Rome V lowers frequency to ≥3 days/month, re-adds discomfort, requires non-continuous pain. Rome V newer → governs.
 - **Cannabinoid hyperemesis syndrome:** [[aga-2024-cvs]]/[[aga-2024-chs]] frame it as a cyclic vomiting syndrome subtype; Rome V lists it as a separate adult entity (B2c), still nested under cyclic vomiting syndrome in pediatrics (G3b.i).
 - **Brain–gut therapy candidacy:** Rome V recommends brain–gut behavioral treatment for motivated patients with moderate-to-severe symptoms; [[aga-2018-psychogastroenterology|American Gastroenterological Association (AGA) 2018]] holds these therapies are less effective with comorbid psychopathology and that pronounced emotional symptoms be treated first.
+- **Abdominal migraine origin:** this overview calls it a diagnosis "initially described in the pediatric population"; the Rome V centrally mediated GI pain chapter ([[rome-v-2026-centrally-mediated-gi-pain]]) says it "was first described in adults more than 100 years ago". Historical only — no management consequence; [[abdominal-migraine]] follows the chapter.
 - IBS severity strata (Table 4) are a "proposed" profile from a Rome Working Team report; the FBDSI/IBS-SSS item scoring is not reproduced.
 
 ## See Also
