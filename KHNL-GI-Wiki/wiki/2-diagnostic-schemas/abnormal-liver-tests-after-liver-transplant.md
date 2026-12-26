@@ -3,8 +3,8 @@ title: "Abnormal Liver Tests After Liver Transplant"
 category: diagnostic-schema
 tags: [liver-transplant, post-transplant, abnormal-liver-tests, graft-dysfunction, rejection, hepatic-artery-thrombosis, biliary-stricture, recurrent-disease, liver-biopsy, doppler-ultrasound]
 created: 2026-11-18
-updated: 2026-12-24
-quality_reviewed: 2026-11-20
+updated: 2026-12-26
+quality_reviewed: 2026-12-26
 verified: 2026-11-20
 sources: [aasld-2012-liver-transplant-long-term, aasld-ast-2025-liver-transplant-graft-complications]
 ---

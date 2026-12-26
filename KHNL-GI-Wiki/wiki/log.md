@@ -6,6 +6,45 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-26] lint | Lint pass ($10 cap) — ingest audit, quality review
+
+**Ingest:** nothing qualified. `git status` was clean, with no untracked `raw/` files from the inbox sync and nothing to commit. No source page carries `ingest: partial`. The audit of `raw/` against every source page's `raw:` list found 71 unreferenced files, all known: 7 USMSTF/ASGE twins, NCCN ×3 (EULA skip), IANS 2024 (no text layer) and 60 gated lectures, which await Nick's pick by name. Backlog mode stays off.
+
+**Daily fetch:** not run; this is not the 06:00 server pass.
+
+**Quality review** (`review-queue.py`; the 16 NCCN-cited rows at the top remain skipped pending Nick's EULA decision):
+
+- [[abnormal-liver-tests-after-liver-transplant]]: no change needed. It was reviewed and verified 2026-11-20, and every edit since (2026-12-05, 2026-12-24) was link- or abbreviation-only, confirmed by `git diff`. `quality_reviewed:` was set to 2026-12-26 and `verified:` was kept.
+- [[loperamide]]: re-reviewed in the main thread, which re-read AGA 2017 opioids, AGA 2022 IBS-D, ACG 2016 and IDSA 2017. The work closed the 2026-12-22 triage item.
+  - **Contradictions surfaced:** AGA 2017 lists improved urgency in IBS while AGA 2022 found none; the newer finding stays in the table. ACG 2016 judges toxic dilatation very unlikely once the colitis is on an antimicrobial, while IDSA 2017 Rec 47 makes no such exception; IDSA is newer and is followed.
+  - **Rec 8 force:** ACG 2016 prints "should be administered" in its summary list and "can be administered" in its body, and both are now shown.
+  - **Checks:** `fidelity-check.py` found 0 ABSENT/OTHER/NOMATCH; the 6 SIGN lines are on rows unchanged since the 11-16 verification. A fresh sonnet verifier checked every changed claim and found all supported, with 0 findings. `quality_reviewed:` and `verified:` set to 2026-12-26.
+  - **Source page:** the urgency/pain contradiction was added to [[aga-2017-opioids-in-gastroenterology]]. The ACG/IDSA contradiction was already on both source pages.
+  - **Cards:** none changed; [1c4013] already carries the ACG caveat.
+- [[ibd-in-malignancy]]: re-reviewed by a sonnet reviewer, which re-read AGA 2024 in full and checked AGA 2021 by grep. A fresh sonnet checker then verified the page against both PDFs (about 110 claims, Table 1 read rendered). `quality_reviewed:` and `verified:` set to 2026-12-26.
+  - **Qualifiers restored:** active inflammation and disease duration added as CRC risk factors. The AML/MDS signal is tied to "current use". Methotrexate data are "limited on monotherapy". SAPPHIRE is marked preliminary, and the chemotherapy remission finding is marked as a retrospective study of extraintestinal cancers.
+  - **Fidelity error:** "most biologics are warranted" now reads "IBD therapies, including most biologic agents, are warranted".
+  - **Decision inputs added:**
+    - There are insufficient data to alter IBD drugs other than thiopurines and anti-TNF.
+    - The CPU text vs Table 1 on NMSC ("consider stopping" for multiple or recurrent vs "stop").
+    - Symptom burden and quality of life during cancer treatment.
+    - AGA 2024 gives no minimum cancer-free interval before starting therapy.
+  - **Verifier:** 1 minor finding confirmed and fixed. The null melanoma meta-analysis compared biologics as a group with nonbiologic therapy, not anti-TNF specifically.
+  - **Gate:** `fidelity-check.py` flagged ABSENT ×2 (11,700 and 24,328); both are in the PDF, where citation superscripts are fused onto the numbers ("11,70058"). FAR "≤5 y" is the source's "within the past 5 years". SIGN lines were checked on the rendered pages by the verifier.
+  - **Fix every copy:** [[aga-2024-ibd-malignancy]] source page carried the same "most biologics are warranted", which is now fixed. Its Contradictions section gained the NMSC text-vs-table bullet, and a stale "ICI colitis has no page" line was replaced with a link. Card `ibd-in-malignancy` [b14001] gained a Back Extra line for the softer NMSC text; `page_updated:` was left unbumped so the file requeues. No other card or wiki copies found.
+
+**Stalest pages:** the 6 stalest pages all cite NCCN and were skipped (EULA). Took the 3 stalest non-NCCN pages:
+
+- [[potassium-competitive-acid-blockers]]: gastric cancer linked to [[gastric-adenocarcinoma]]. Structure, abbreviations, See Also and Sources were in order; no clinical change.
+- [[tegaserod]]: no change needed; `updated:` bumped.
+- [[loperamide]]: covered by the quality review above.
+
+**Expand stubs:** nothing qualified, because no stubs exist.
+
+**Coverage gaps:** nothing filled. All three queued rows (hepatic artery thrombosis, choledochal cyst, subepithelial-lesion siblings) carry a "decide first" flag that needs Nick's call.
+
+---
+
 ## [2026-12-25] update | Card pass — dedup, re-card verified pages, card quality review
 
 **Dedup:** 1 candidate pair (albumin [ab2007] vs baclofen [ba0004], cirrhosis muscle cramps): different drugs and doses, so marked distinct. Deck rebuilt.

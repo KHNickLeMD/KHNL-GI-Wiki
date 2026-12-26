@@ -3,7 +3,7 @@ title: "Potassium-Competitive Acid Blockers (P-CABs)"
 category: med
 tags: [pcab, vonoprazan, tegoprazan, acid-suppression, ppi, gerd, h-pylori, peptic-ulcer-disease]
 created: 2026-07-21
-updated: 2026-11-20
+updated: 2026-12-26
 sources: [aga-2024-pcab, acg-2024-hp-treatment]
 quality_reviewed: 2026-11-20
 verified: 2026-11-20
@@ -120,7 +120,7 @@ The American Gastroenterological Association (AGA) 2024 Best Practice Advice (BP
 - **Cost and access:** the US P-CAB costs markedly more than standard- or double-dose PPIs; more likely to need prior authorization ([[aga-2024-pcab]]).
 - **Safety** — long-term data less robust than for PPIs; acid-suppression concerns raised for PPIs are expected to be shared ([[aga-2024-pcab]]):
   - [[clostridioides-difficile|*C. difficile*]]: association with vonoprazan comparable with, not beyond, PPIs (Japanese retrospective studies); other enteric infections expected to be similar to PPIs.
-  - Gastric cancer: Japanese population data suggest a possible increased risk vs histamine-2 receptor antagonists (adjusted hazard ratio <2); rates similar to PPIs.
+  - [[gastric-adenocarcinoma|Gastric cancer]]: Japanese population data suggest a possible increased risk vs histamine-2 receptor antagonists (adjusted hazard ratio <2); rates similar to PPIs.
   - Serum gastrin rises higher than with PPIs and stays elevated for the duration of use, falling toward baseline within weeks of stopping.
   - Whether more potent acid inhibition adds adverse effects beyond PPIs is unknown.
 - **Before an H. pylori test of cure** (urea breath or fecal antigen test): PPIs are stopped **2 weeks** beforehand; ACG says the same will *probably* apply to P-CABs but this has not been adequately studied ([[acg-2024-hp-treatment]]).

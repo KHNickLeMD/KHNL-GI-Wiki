@@ -3,7 +3,7 @@ title: "Tegaserod"
 category: med
 tags: [ibs, ibs-c, 5-ht4-agonist, serotonin]
 created: 2026-07-26
-updated: 2026-11-20
+updated: 2026-12-26
 sources: [acg-2020-ibs, aga-2022-ibs-c]
 quality_reviewed: 2026-11-20
 verified: 2026-11-20

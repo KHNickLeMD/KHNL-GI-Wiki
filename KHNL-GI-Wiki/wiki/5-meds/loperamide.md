@@ -3,10 +3,10 @@ title: "Loperamide"
 category: med
 tags: [loperamide, antimotility, antidiarrheal, opioid-agonist]
 created: 2026-07-07
-updated: 2026-12-22
+updated: 2026-12-26
 sources: [acg-2016-acute-diarrhea, idsa-2017-infectious-diarrhea, aga-2022-ibs-d, acg-2021-anorectal-disorders, aga-2026-cdiff-ibd, aga-2026-cdiff-adults, aga-2017-opioids-in-gastroenterology, aga-2017-surgical-device-fecal-incontinence, aga-2022-short-bowel-syndrome, rome-v-2026-bowel-disorders]
-quality_reviewed: 2026-11-13
-verified: 2026-11-16
+quality_reviewed: 2026-12-26
+verified: 2026-12-26
 ---
 
 ## Contents
@@ -29,7 +29,7 @@ verified: 2026-11-16
 
 | Setting | Recommendation | Strength / evidence | Source |
 |---|---|---|---|
-| Traveler's diarrhea — **adjunct to antibiotics** | Administer: shortens diarrhea, increases chance of cure | Strong / moderate (Rec 8) | [[acg-2016-acute-diarrhea\|ACG 2016]] |
+| Traveler's diarrhea — **adjunct to antibiotics** | "Should" be administered (summary list) — "can" in the body text — to shorten diarrhea and increase the chance of cure | Strong / moderate (Rec 8) | [[acg-2016-acute-diarrhea\|ACG 2016]] |
 | Acute watery diarrhea, immunocompetent **adults** | May be given | Weak / moderate (Rec 47) | [[idsa-2017-infectious-diarrhea\|Infectious Diseases Society of America (IDSA) 2017]] |
 | [[fecal-incontinence\|Fecal incontinence (FI)]] — **only when FI is accompanied by diarrhea** | Antidiarrheals recommended — loperamide, diphenoxylate-atropine, bile-salt binders, anticholinergics, clonidine. The diarrhea qualifier *is* the indication; FI without diarrhea is not this recommendation | Strong / low (Rec 1) | [[acg-2021-anorectal-disorders\|ACG 2021]] |
 | [[irritable-bowel-syndrome\|Diarrhea-predominant irritable bowel syndrome (IBS-D)]] | Suggested for diarrhea control — improves abdominal pain and stool consistency, but **no benefit on global symptoms or urgency** | Conditional / **very low** (Rec 4) | [[aga-2022-ibs-d\|American Gastroenterological Association (AGA) 2022]] |
@@ -38,7 +38,12 @@ verified: 2026-11-16
 | [[clostridioides-difficile\|*C. difficile* infection (CDI)]] in [[inflammatory-bowel-disease\|inflammatory bowel disease (IBD)]] | May consider **only** once inflammation and infection are improving but diarrhea persists | Expert review (BPA 9) | [[aga-2026-cdiff-ibd\|AGA 2026 (IBD)]] |
 | CDI, general adults | **Not suggested.** If used at all: only **after anti-CDI therapy has started**, and for the **shortest duration** needed for symptom control | Expert review — narrative, not a numbered BPA | [[aga-2026-cdiff-adults\|AGA 2026 (adults)]] |
 
-*On IBS pain, the two AGA documents differ:* the 2017 update states loperamide does not significantly affect pain perception in IBS, though pain accompanying an attack of diarrhea may be reduced; the 2022 guideline — newer, and the finding stated in the table — found improvement in abdominal pain. AGA 2022 also leaves open **whether loperamide should be used in IBS-mixed type** during diarrheal episodes.
+*On IBS pain and urgency, the two AGA documents differ:*
+- **Pain:** the 2017 update states loperamide does not significantly affect pain perception in IBS, though pain accompanying an attack of diarrhea may be reduced. The 2022 guideline found improvement in abdominal pain.
+- **Urgency:** the 2017 update lists improved urgency among loperamide's effects in IBS diarrhea. The 2022 guideline noted no improvement in urgency.
+- The 2022 findings are newer and are the ones stated in the table.
+
+AGA 2022 also leaves open **whether loperamide should be used in IBS-mixed type** during diarrheal episodes.
 
 ## Dosing
 
@@ -64,6 +69,7 @@ There is no single ceiling — the cap and the duration belong to the setting. W
 
 - **Children <18 y with acute diarrhea — do NOT give** (Strong/moderate, [[idsa-2017-infectious-diarrhea]]). Deaths have been reported in 0.54% of children given loperamide, all in children <3 y.
 - **Avoid at any age** in suspected or proven cases where **[[toxic-megacolon|toxic megacolon]] may result** — inflammatory diarrhea, or diarrhea with fever (Strong/low, [[idsa-2017-infectious-diarrhea]]).
+  - **ACG 2016 differs:** it judges toxic dilatation very unlikely once the colitis is also being treated with an antimicrobial ([[#Adverse Effects]]). IDSA's statement makes no exception for concurrent antibiotics. IDSA 2017 is the newer guideline and is followed here.
 - **Antimotility agents are contraindicated in three named settings** ([[aga-2026-cdiff-adults]]): **untreated CDI**, **fulminant CDI**, and **severe colonic IBD** — the concern is toxin retention and toxic megacolon. "Untreated" is the operative qualifier: once anti-CDI antibiotics are running, brief use is permissible though still not suggested. Avoid while the workup is still under way ([[aga-2026-cdiff-ibd]]).
 
 > [!pitfall] Bloody diarrhea — do not reach for loperamide
