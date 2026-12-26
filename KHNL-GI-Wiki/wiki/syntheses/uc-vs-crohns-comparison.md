@@ -5,8 +5,8 @@ tags: [uc, crohns, ibd, comparison]
 created: 2026-05-16
 updated: 2026-12-26
 sources: [acg-2025-uc, acg-2025-crohns]
-quality_reviewed: 2026-11-20
-verified: 2026-11-20
+quality_reviewed: 2026-12-26
+verified: 2026-12-26
 ---
 
 # UC vs Crohn's Disease: Comparison

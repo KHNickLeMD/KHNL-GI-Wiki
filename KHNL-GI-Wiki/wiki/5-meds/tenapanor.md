@@ -5,8 +5,8 @@ tags: [tenapanor, nhe3-inhibitor, secretagogue, ibs-c, constipation]
 created: 2026-08-14
 updated: 2026-12-26
 sources: [aga-2022-ibs-c, aga-acg-2023-constipation, aga-2026-refractory-constipation, ibsrela-2025-tenapanor-label]
-quality_reviewed: 2026-11-20
-verified: 2026-11-20
+quality_reviewed: 2026-12-26
+verified: 2026-12-26
 ---
 
 ## Contents
@@ -29,15 +29,14 @@ verified: 2026-11-20
 
 | Indication | Dose | Guideline position |
 |---|---|---|
-| [[irritable-bowel-syndrome\|Irritable bowel syndrome (IBS)]] with constipation (IBS-C), adults — only US Food and Drug Administration (FDA)–approved indication | **50 mg orally twice daily** | American Gastroenterological Association (AGA) 2022 Rec 1: **suggests** tenapanor — **conditional, moderate certainty** ([[aga-2022-ibs-c]]) |
+| [[irritable-bowel-syndrome\|Irritable bowel syndrome (IBS)]] with constipation (IBS-C), adults — US Food and Drug Administration (FDA)–approved indication (Ibsrela label) | **50 mg orally twice daily** | American Gastroenterological Association (AGA) 2022 Rec 1: **suggests** tenapanor — **conditional, moderate certainty** ([[aga-2022-ibs-c]]) |
 | [[chronic-idiopathic-constipation\|Chronic idiopathic constipation (CIC)]] | — | **Not assessed** — AGA–American College of Gastroenterology (ACG) 2023 lists tenapanor among agents not included in its review ([[aga-acg-2023-constipation]]) |
-| Refractory constipation — **off-label** | No dose given | Best Practice Advice (BPA) 8, ungraded: "may also be considered when on-label agents have failed" ([[aga-2026-refractory-constipation]]) |
+| Refractory constipation — **off-label** | No dose given | AGA 2026 Clinical Practice Update, ungraded: commentary under Best Practice Advice (BPA) 8 says it "may also be considered when on-label agents have failed" (see [[#Place in Therapy]]) ([[aga-2026-refractory-constipation]]) |
 
 > [!pearl] Give it immediately before a meal
 > Take **immediately before breakfast (or first meal) and immediately before dinner**. Dosing 5–10 min before a meal increased 24-h stool sodium excretion vs dosing fed or fasting ([[ibsrela-2025-tenapanor-label]]).
 
 - **Missed dose:** skip it; next dose at the regular time; never 2 doses at once ([[ibsrela-2025-tenapanor-label]]).
-- **Refractory constipation (off-label):** only after failing available over-the-counter (OTC) and FDA-approved agents (BPA 8), tried alone or in combination (BPA 7) ([[aga-2026-refractory-constipation]]).
 - **Dose-ranging:** phase 2b tested 5, 20 and 50 mg twice daily; 50 mg twice daily is the approved dose ([[aga-2022-ibs-c]]).
 - **Durability:** benefit maintained beyond 12 weeks (T3MPO-2, 26 wk) ([[aga-2022-ibs-c]]). After 12 weeks, patients re-randomized to placebo worsened (still better than baseline); patients switched placebo → tenapanor improved ([[aga-2022-ibs-c]], [[ibsrela-2025-tenapanor-label]]).
 - **Who the trials enrolled:** outpatients **18–75 y**, Rome III IBS-C; over a 2-week baseline: abdominal pain **≥3 on a 0–10 scale**, **≤5 spontaneous bowel movements (SBMs)/week**, **<3 complete spontaneous bowel movements (CSBMs)/week** (≤3 in the AGA text), [[bristol-stool-form-scale|Bristol Stool Form Scale]] (BSFS) type **≤3**, no liquid stool for any SBM and no mushy stool for >1 SBM ([[aga-2022-ibs-c]], [[ibsrela-2025-tenapanor-label]]).
@@ -77,6 +76,7 @@ Three placebo-controlled randomized controlled trials (RCTs) ([[aga-2022-ibs-c]]
 - Other common (≥2%, more than placebo): abdominal distension, flatulence, dizziness ([[ibsrela-2025-tenapanor-label]]).
 - **Renal impairment** (baseline estimated glomerular filtration rate [eGFR] <90 mL/min/1.73 m², 31% of trial patients): diarrhea incl. severe **20% vs 13%** with normal renal function; rate did **not** track with severity of impairment ([[ibsrela-2025-tenapanor-label]]).
 - Serious adverse events (SAEs), 3 trials: 11 tenapanor vs 7 placebo; **only a diarrhea SAE judged "possibly related"**; **no deaths** ([[aga-2022-ibs-c]]).
+- **Hyperkalemia:** in a trial in another population (chronic kidney disease, eGFR 25–70 mL/min/1.73 m², plus type 2 diabetes), 3 serious hyperkalemia reactions led to hospitalization (2 tenapanor, 1 placebo) ([[ibsrela-2025-tenapanor-label]]).
 - Postmarketing: hypersensitivity (pruritus, rash, urticaria) ([[ibsrela-2025-tenapanor-label]]).
 
 ## Contraindications & Cautions
@@ -95,14 +95,14 @@ Three placebo-controlled randomized controlled trials (RCTs) ([[aga-2022-ibs-c]]
 | **Age ≥65 y** | 8% of trial patients; no overall difference in safety or effectiveness; greater sensitivity of some older individuals not ruled out |
 
 > [!pitfall] Boxed warning: dehydration in children
-> **Contraindicated <6 y** — deaths presumed from dehydration in young juvenile rats (<1 week old; human equivalent <2 y). **Avoid 6 to <12 y** — no data in older juvenile rats and no pediatric clinical data. Safety and effectiveness not established <18 y ([[ibsrela-2025-tenapanor-label]]).
+> **Contraindicated <6 y** — deaths presumed from dehydration in young juvenile rats (<1 week old; human equivalent <2 y). **Avoid 6 to <12 y** — no data in older juvenile rats and no pediatric clinical data. Safety and effectiveness not established <18 y. Counsel patients to store it securely, out of reach of children: accidental ingestion, especially <6 y, may cause severe diarrhea and dehydration ([[ibsrela-2025-tenapanor-label]]).
 
 **Drug interactions** — inhibits intestinal uptake transporter **OATP2B1**; substrates may lose exposure → monitor for loss of efficacy, adjust the other drug. **Enalapril:** peak exposure ↓ ~70%, total exposure ↓ ~50–65% (tenapanor 30 mg twice daily) → **monitor blood pressure, increase enalapril if needed** ([[ibsrela-2025-tenapanor-label]]).
 
 ## Place in Therapy
 
 - **IBS-C:** one of the **conditional** options — with [[plecanatide]], [[tegaserod]], [[lubiprostone]] (moderate certainty) and polyethylene glycol (PEG) laxatives (low certainty); [[linaclotide]] is the only **strong** recommendation ([[aga-2022-ibs-c]]).
-- **Refractory constipation:** off-label — may be considered when on-label agents have failed (text); AGA 2026 Figure 1 places it at the "switch or add prescription medication(s)" step beside the secretagogues, [[prucalopride]] and the ileal bile acid transporter (IBAT) inhibitor elobixibat (approved in several Asian countries), before combination and off-label therapies such as pyridostigmine ([[aga-2026-refractory-constipation]]). Escalation ladder: [[chronic-idiopathic-constipation]].
+- **Refractory constipation:** off-label — may be considered when on-label agents have failed (text); AGA 2026 Figure 1 (entry: unsatisfactory response to osmotic laxatives or conservative treatments, no evidence of a defecatory disorder) places it at the "switch or add prescription medication(s)" step beside the secretagogues, [[prucalopride]] and the ileal bile acid transporter (IBAT) inhibitor elobixibat (approved in several Asian countries), before combination and off-label therapies such as pyridostigmine; BPA 8 itself names pyridostigmine, not tenapanor ([[aga-2026-refractory-constipation]]). Escalation ladder: [[chronic-idiopathic-constipation]].
 
 ---
 

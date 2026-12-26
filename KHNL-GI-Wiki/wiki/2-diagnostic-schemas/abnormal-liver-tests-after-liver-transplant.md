@@ -5,7 +5,7 @@ tags: [liver-transplant, post-transplant, abnormal-liver-tests, graft-dysfunctio
 created: 2026-11-18
 updated: 2026-12-26
 quality_reviewed: 2026-12-26
-verified: 2026-11-20
+verified: 2026-12-26
 sources: [aasld-2012-liver-transplant-long-term, aasld-ast-2025-liver-transplant-graft-complications]
 ---
 
@@ -69,6 +69,7 @@ Causes of liver test abnormalities in the asymptomatic recipient ([[aasld-2012-l
 - Rejection timing, plasma cell-rich rejection, AMR, vascular, and biliary stricture rows: [[aasld-ast-2025-liver-transplant-graft-complications]] (text, Table 2, Rec 47). Late-onset cellular rejection liver tests, ductopenic rejection, NAFLD, and PBC rows: [[aasld-2012-liver-transplant-long-term]].
 - **"Late" rejection is defined differently:** the American Association for the Study of Liver Diseases/American Society of Transplantation (AASLD/AST) 2025 guideline defines late TCMR as occurring 6 months after LT; AASLD/AST 2012 defined late rejection as onset more than 90 days after LT. The 2025 definition is used here.
 - **Late arterial disease shows up in the bile ducts.** Hepatic artery thrombosis or stenosis may present after 3 months as intrahepatic non-anastomotic strictures and/or sterile or infected fluid collections (bilomas), ischemic cholangiopathy, or biliary cast syndrome. Elevated alkaline phosphatase, bilirubin, and aminotransferases may arise from late biliary anastomotic strictures due to hepatic artery thrombosis or stenosis, or from recurrent PSC or PBC ([[aasld-2012-liver-transplant-long-term]]).
+- **Recurrent AIH, PBC and PSC:** histologic and cholangiographic criteria (AASLD/AST 2025 Table 9) are on [[liver-transplantation#Recurrent Disease]].
 - **Rejection versus recurrent HCV:** the two can be hard to tell apart on histology and often coexist ([[aasld-2012-liver-transplant-long-term]]).
 
 ## Diagnostic Algorithm
@@ -82,7 +83,7 @@ flowchart TD
     C -- "Biliary stricture suspected (2025 Rec 15)" --> D["Magnetic resonance cholangiopancreatography (MRCP)"]
     C -- "High suspicion for biliary pathology or<br/>need for endoscopic intervention (2025 Rec 16)" --> E(["ERCP"])
     D -- "Negative, high clinical suspicion (2025 Rec 16)" --> E
-    C -- "Hepatic artery thrombosis or stenosis (2012 Rec 5)" --> F(["Angiography to confirm and plan therapy"])
+    C -- "Hepatic artery thrombosis or stenosis (2012 Rec 5)" --> F(["Angiography usually required<br/>to confirm and plan therapy"])
     C -- "Vascular abnormality suspected or<br/>Doppler inconclusive (2025 text)" --> G["CT angiography or venography;<br/>MRI if contrast CT contraindicated"]
     C -- "Parenchymal injury suspected (2012 Rec 3)" --> H["Liver biopsy before any rejection treatment;<br/>Banff criteria (2012 Rec 8)"]
     C -- "Unexplained graft dysfunction, thrombocytopenia,<br/>hypocomplementemia (2025 Rec 47)" --> J["Donor-specific antibodies (DSA) + liver biopsy<br/>with complement component 4d (C4d) staining"]

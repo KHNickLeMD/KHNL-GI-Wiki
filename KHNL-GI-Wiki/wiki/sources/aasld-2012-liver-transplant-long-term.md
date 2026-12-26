@@ -34,7 +34,7 @@ The guideline reflects the pre-DAA era for HCV treatment (peginterferon + ribavi
 - Imaging (magnetic resonance imaging [MRI]/computed tomography [CT]/endoscopic retrograde cholangiopancreatography [ERCP]/ultrasound) guided by liver test pattern (Rec 2).
 - Liver biopsy required when parenchymal injury suspected; do not assume immune-mediated damage without histology (Rec 3).
 - Bilomas/biliary cast syndrome managed at expert centers (Rec 4).
-- Hepatic artery thrombosis (HAT): Doppler ultrasound first, angiography to confirm and plan therapy (Rec 5).
+- Hepatic artery thrombosis (HAT): Doppler ultrasound first; angiography usually required to confirm and plan therapy (Rec 5).
 
 **Immunosuppression**
 

@@ -6,6 +6,31 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-26] lint | Quality review sweep ($10 cap)
+
+**Quality review** (`review-queue.py`). The NCCN-cited never-reviewed rows at the top of the queue were skipped again: gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, hereditary-diffuse-gastric-cancer, li-rads and the rest of the NCCN-cited rows. They wait on Nick's EULA decision. Work started at the first `re-review` rows.
+
+- [[abnormal-liver-tests-after-liver-transplant]]: re-reviewed (sonnet) against AASLD/AST 2025 and AASLD 2012. About 110 claims were checked on rendered pages. `quality_reviewed:` and `verified:` set to 2026-12-26.
+  - **Fix (minor):** the Mermaid node read "Angiography to confirm and plan therapy". It now reads "usually required", matching 2012 Rec 5.
+  - **Decision gap closed by link:** the recurrent AIH, PBC and PSC criteria (AASLD/AST 2025 Table 9) already live on [[liver-transplantation#Recurrent Disease]]. A one-line pointer was added.
+  - **Verification:** a fresh sonnet verifier checked the changed lines and found 0 errors.
+  - **Gate:** 0 ABSENT/OTHER/NOMATCH.
+  - **Copies:** [[aasld-2012-liver-transplant-long-term]] Key Findings had the same dropped "usually" and was fixed. Card [a17002] already said "usually required".
+- [[tenapanor]]: re-reviewed (sonnet) against the AGA 2022 IBS-C guideline, the AGA 2026 refractory-constipation CPU and the Ibsrela label, with the AGA–ACG 2023 guideline partly read. About 100 claims were checked. `quality_reviewed:` and `verified:` set to 2026-12-26.
+  - **Fidelity error (management):** a dosing bullet said tenapanor for refractory constipation is used "only after failing OTC and FDA-approved agents (BPA 8)". BPA 8 is a "suggest" about off-label agents and names pyridostigmine, not tenapanor. The tenapanor sentence is commentary ("may also be considered when on-label agents have failed"), and Figure 1 places it at the first prescription step. The bullet was deleted, since the table row and Place in Therapy already carry the position. The table row now credits the commentary, not the statement.
+  - **Other fixes:**
+    - "only FDA-approved indication" → "FDA-approved indication (Ibsrela label)".
+    - Figure 1 entry condition added (unsatisfactory response to osmotic laxatives or conservative treatment, no defecatory disorder).
+  - **Decision gaps filled from the label:**
+    - Hyperkalemia signal from the trial in chronic kidney disease plus type 2 diabetes.
+    - Secure-storage counselling against accidental ingestion by children.
+  - **Verification:** a fresh sonnet verifier checked the changed lines, including Figure 1 rendered on p4, and found 0 errors.
+  - **Gate:** 0 ABSENT/OTHER/NOMATCH.
+  - **Fix every copy:** card `tenapanor` [e2b002] tested "after OTC and FDA-approved agents, alone or combined, fail" and "approved only for IBS-C". Both were rewritten from the source; `page_updated:` was left unbumped. [[aga-2026-refractory-constipation]] states it correctly.
+- [[uc-vs-crohns-comparison]]: re-reviewed (sonnet) against ACG 2025 UC and ACG 2025 Crohn's, with PDF pp1–32 of each read rendered. About 60 claims were checked, including the FAR-flagged 6%–14% location change (KC 5), and 0 errors were found. No change was needed. `quality_reviewed:` and `verified:` set to 2026-12-26.
+
+---
+
 ## [2026-12-26] lint | 06:00 lint pass ($10 cap)
 
 **Ingest:** nothing qualified.
