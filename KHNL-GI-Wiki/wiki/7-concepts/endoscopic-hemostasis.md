@@ -3,9 +3,9 @@ title: "Endoscopic Hemostasis"
 category: concept
 tags: [hemostasis, gi-bleeding, ugib, lgib, clips, thermal, hemostatic-powder, over-the-scope-clip, hemostatic-forceps, band-ligation, endoscopy]
 created: 2026-09-06
-updated: 2026-11-21
-quality_reviewed: 2026-11-21
-verified: 2026-11-21
+updated: 2026-12-26
+quality_reviewed: 2026-12-26
+verified: 2026-12-26
 sources: [aga-2020-nvugib-endoscopic-therapies, acg-2021-ugib, acg-2023-lgib, acg-2025-egd-quality]
 ---
 
@@ -65,7 +65,7 @@ This page covers the **hemostatic devices themselves** — mechanism, settings, 
 | Monopolar hemostatic forceps (MHF), soft coagulation | Contact thermal | ACG **conditional** (Statement 9); difficult locations, rigid fibrotic base; [[endoscopic-submucosal-dissection\|endoscopic submucosal dissection (ESD)]]/[[endoscopic-mucosal-resection\|endoscopic mucosal resection (EMR)]] bleeding | Dissipated by a large overlying clot; relatively costly |
 | [[argon-plasma-coagulation\|APC]] | Noncontact thermal | ACG **conditional** (Statement 9); effective initial treatment for colonic angioectasias | Settings differ by site |
 | Through-the-scope clips | Mechanical | ACG **conditional** (Statement 9); typical treatment for postpolypectomy bleeding; diverticular SRH | Harder in some locations and on fibrotic or large ulcers |
-| Over-the-scope clips (OTSC) | Mechanical | ACG **conditional** for recurrent ulcer bleeding (Statement 12) | No head-to-head trials against each other, through-the-scope clips, or thermal therapy |
+| Over-the-scope clips (OTSC) | Mechanical | ACG **conditional** for recurrent ulcer bleeding (Statement 12) | The two OTSC devices have not been compared head to head; randomized trials against standard therapy are under [[#Over-the-Scope Clips]] |
 | [[endoscopic-band-ligation\|Endoscopic band ligation (EBL)]] | Mechanical | Diverticular SRH, with less rebleeding than clips; varices | Conventional variceal banding device on a gastroscope may limit use to the left colon |
 | TC-325 hemostatic powder | Topical | ACG **conditional** for actively bleeding ulcers (Statement 11); rescue | **Present <24 h**; adheres only to actively bleeding lesions |
 
@@ -165,7 +165,7 @@ Sources: [[aga-2020-nvugib-endoscopic-therapies]]; [[acg-2021-ugib]] (discussion
 
 ### Over-the-Scope Clips
 
-- **Two devices** with different designs: OTSC (Ovesco) and Padlock clip (Steris). **No head-to-head comparisons** between them, and **none against through-the-scope clips or thermal therapy** ([[aga-2020-nvugib-endoscopic-therapies]]).
+- **Two devices** with different designs: OTSC (Ovesco) and Padlock clip (Steris). **No head-to-head comparisons** between them; at the time of AGA 2020, **none against through-the-scope clips or thermal therapy** ([[aga-2020-nvugib-endoscopic-therapies]]) — randomized trials against standard therapy below.
 - **Placement:** cap with a single clip on the scope tip → approach lesion en face → suction it into the cap → release the clip ([[acg-2021-ugib]]).
 - **Recurrent ulcer bleeding** after previous successful hemostasis: suggested ([[acg-2021-ugib]] Statement 12, conditional, low-quality evidence); RCT further bleeding **15.2% vs 57.6%** with standard therapy (94% through-the-scope clips).
 - **AGA BPA 5:** consider in select patients when conventional electrosurgical coagulation and hemostatic clips are **unsuccessful or predicted to be ineffective**. Possible first-line use: **large, fibrotic ulcer bed with a large visible vessel** not amenable to through-the-scope clips, or where thermal therapy is predicted to fail. Rescue: small case series ([[aga-2020-nvugib-endoscopic-therapies]]).
@@ -251,7 +251,7 @@ flowchart TD
 
 ## Bleeding Caused by Endoscopy Itself
 
-**AGA BPA 8** — endoscopists must understand the bleeding risk of therapeutic interventions and be able to treat it. Higher-risk procedures: **[[endoscopic-mucosal-resection|EMR]], [[endoscopic-submucosal-dissection|ESD]], and endoscopic sphincterotomy** ([[ercp|endoscopic retrograde cholangiopancreatography (ERCP)]]). Bleeding may be **immediate/intraprocedural** or **delayed/postprocedural** ([[aga-2020-nvugib-endoscopic-therapies]]).
+**AGA BPA 8** — endoscopists should understand the bleeding risk of therapeutic interventions and be familiar with the tools and techniques to treat intraprocedural bleeding and minimize delayed bleeding. Higher-risk procedures: **[[endoscopic-mucosal-resection|EMR]], [[endoscopic-submucosal-dissection|ESD]], and endoscopic sphincterotomy** ([[ercp|endoscopic retrograde cholangiopancreatography (ERCP)]]). Bleeding may be **immediate/intraprocedural** or **delayed/postprocedural** ([[aga-2020-nvugib-endoscopic-therapies]]).
 
 - **During EMR or ESD:** thermal therapy, **particularly hemostatic forceps, may be preferable to hemoclips**, which may interfere with completing the resection.
 - **Post-sphincterotomy bleeding:** **biliary stents** may tamponade the site; clips and thermal therapy can be used, but clip placement through a duodenoscope is difficult and thermal therapy or errant clips can cause **pancreatitis**. Be prepared to perform **ERCP for all delayed post-sphincterotomy bleeds** (biliary and/or pancreatic duct stenting may be required).

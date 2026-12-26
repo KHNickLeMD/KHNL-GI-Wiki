@@ -58,7 +58,15 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
   - **Verification:** a fresh sonnet verifier checked the changed lines and found 1 minor finding (the *Yersinia* qualifier), which was fixed.
   - **Gate:** 0 ABSENT/OTHER. NOMATCH ×2 were cross-source comparison lines (ACG Figure 1 vs IDSA cutoff; ACG Rec 11/12 plus the IDSA conflict), with each side confirmed by the reviewer.
   - **Fix every copy:** card `acute-diarrhea` [ad9016] Back Extra carried the bare "any regimen may be combined with loperamide". The IDSA caveat was added; `page_updated:` was left unbumped. [[acg-2016-acute-diarrhea]] quotes the ACG footnote verbatim, which is correct as ACG's text. The HIV card [0a0007] states the Rec 32 combination correctly.
-- **Deferred for budget:** [[primary-sclerosing-cholangitis]] (10 sources) was passed over for the 4-source [[endoscopic-hemostasis]].
+- [[endoscopic-hemostasis]]: re-reviewed (sonnet) against AGA 2020 NVUGIB (all pages), ACG 2021 UGIB (pp7–16), ACG 2023 LGIB (pp2–3 and 9–15) and ACG 2025 EGD quality (pp11–14), all rendered. About 110 claims were checked; the Mermaid chart is new-style and matches AGA Figure 2. `quality_reviewed:` and `verified:` set to 2026-12-26.
+  - **Fix (minor, superseded):** the modality table said OTSC have "no head-to-head trials against each other, through-the-scope clips, or thermal therapy". Only the two OTSC devices remain uncompared; ACG 2021 and ACG 2025 cite RCTs against standard therapy. The table row was corrected. The OTSC section now scopes the AGA statement to AGA 2020 and points to the RCTs below.
+  - **Fix (minor):** AGA BPA 8 "must" → "should". Its second duty was restored: be familiar with tools to treat intraprocedural bleeding and minimize delayed bleeding.
+  - **Verification:** a fresh sonnet verifier checked the changed lines and found 2 minor wording findings. Both were applied in the source's own words.
+  - **Gate:** 0 ABSENT/OTHER/NOMATCH.
+  - **Fix every copy:** card `endoscopic-hemostasis` carried the same wording twice: line 70 Back Extra and the line 161 Back Extra table cell. Both were fixed; `page_updated:` was left unbumped. [[aga-2020-nvugib-endoscopic-therapies]] states it as AGA 2020's own position, which is correct for that source, so it was left.
+- **Deferred for budget:** [[primary-sclerosing-cholangitis]] (10 sources) was passed over for the 4-source [[endoscopic-hemostasis]], and requeues at the top of the `re-review` rows.
+
+**Summary:** 6 pages re-reviewed and verified: tenapanor, abnormal-liver-tests-after-liver-transplant, uc-vs-crohns-comparison, small-bowel-bleeding, acute-diarrhea, endoscopic-hemostasis. That includes 2 management-level fidelity errors (tenapanor BPA 8; acute-diarrhea loperamide superseded) and 4 card notes fixed in place. No pages were created and no raw files were ingested.
 
 ---
 
