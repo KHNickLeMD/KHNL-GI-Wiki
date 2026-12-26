@@ -39,6 +39,21 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
   - **Gate:** `fidelity-check.py` flagged ABSENT ×2 (half-life 6–9 h / 1–2 h). Both are in AGA Table 1 ("h5–7 6–9 … 1–2" in the text layer). The ACG content was unchanged and matched.
   - **Fix every copy:** [[aga-2024-pcab]] already carries the full BPA 1 scope. No other wiki copy of either phrasing was found. Card [a7b002] is consistent, so no card was changed.
 
+- [[acute-mesenteric-ischemia]]: re-reviewed by a sonnet reviewer, which re-read the ACG 2020 mesenteric sections in full and ACG 2015. A fresh sonnet verifier checked the 10 changed lines (Table 4 read rendered) and found 9 supported and 1 minor issue. `quality_reviewed:` and `verified:` set to 2026-12-26.
+  - **Added:**
+    - IRCI can later return as catastrophic AMI (ACG 2015 authors' experience, no data).
+    - CTA timing in IRCI.
+    - MRI Rec 4 grade (strong, very low).
+    - LMWH contraindicated in renal failure or dialysis (Table 4), and delay anticoagulation during active bleeding.
+    - Missing Rec 12 row (cirrhosis with chronic PVT).
+    - Key concept 14 (anticoagulation does not raise variceal bleeding).
+    - Neither guideline makes a recommendation on arterial revascularization or resection, or on nonocclusive AMI (absence confirmed by the verifier).
+  - **Wording fixed:** "the one controlled study" → "a small controlled study"; "did well without either" → "without angiography or stenting".
+  - **Verifier finding confirmed and fixed:** "a growing number" of IRCI patients with SMA thrombi → "a limited but increasing number" (ACG 2015).
+  - **Gate:** `fidelity-check.py` found 0 ABSENT/OTHER/NOMATCH.
+  - **Fix every copy:** card `acute-mesenteric-ischemia` [a3e007] Back Extra "the one controlled study" → "a small controlled study"; `page_updated:` left unbumped. No wiki copies found.
+  - **For triage:** the page states ACG 2020 Rec 10 maintenance (LMWH or warfarin), while [[portal-vein-thrombosis]] records AASLD 2021 allowing individualized DOACs. Adding AASLD 2021 / AGA 2025 as sources here, with the newer position, is for a later pass.
+
 **Stalest pages:** the 6 stalest pages all cite NCCN and were skipped (EULA). Took the 3 stalest non-NCCN pages:
 
 - [[potassium-competitive-acid-blockers]]: gastric cancer linked to [[gastric-adenocarcinoma]]. Structure, abbreviations, See Also and Sources were in order; no clinical change.
