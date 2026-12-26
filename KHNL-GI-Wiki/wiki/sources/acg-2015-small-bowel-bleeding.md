@@ -3,7 +3,7 @@ title: "ACG 2015: Diagnosis and Management of Small Bowel Bleeding"
 category: source
 tags: [small-bowel, gi-bleeding, capsule-endoscopy, deep-enteroscopy, obscure-gi-bleeding, mid-gi-bleeding, angioectasia, vce, dbe]
 created: 2026-05-19
-updated: 2026-11-20
+updated: 2026-12-26
 verified: 2026-11-20
 sources: []
 raw: "GI Guidelines/ACG/ACG 2015 Diagnosis & Management of Small Bowel Bleeding.pdf"
@@ -113,7 +113,7 @@ Therapeutically, endoscopic therapy is recommended for a small bowel source asso
 - Most common cause overall: angioectasia. Across 10 studies the prevalence of **small-bowel vascular lesions was 24%** on both VCE (N=371) and DBE (N=364); **inflammatory findings 18%** (VCE) / **16%** (DBE); **mass lesions 11%**.
 - Geographic difference: DBE in Asian countries more often finds **neoplastic** lesions; angioectasia is more common in Western countries.
 - Under age 40: IBD and Meckel's diverticulum predominate; over age 40: angioectasia and [[nsaid-enteropathy|NSAID ulcers]].
-- [[heydes-syndrome|Heyde's syndrome]]: aortic stenosis + angioectasia, mediated by acquired type 2 von Willebrand deficiency; aortic valve replacement may resolve bleeding.
+- [[heydes-syndrome|Heyde's syndrome]]: aortic stenosis + angioectasia — a controversial association, thought secondary to acquired type 2 von Willebrand deficiency; aortic valve replacement may resolve bleeding.
 - Left ventricular assist device (LVAD)-associated von Willebrand deficiency causes recurrent angioectasia bleeding.
 
 **Diagnostic Yields**
@@ -158,7 +158,7 @@ The choice among angiography, CTA and scintigraphy is a threshold decision, and 
 - **Rebleeding after endoscopic treatment of small-bowel vascular lesions** — the guideline reports these figures, and states outcomes "have been disappointing" with no significant decline despite deep enteroscopy:
   - Meta-analysis of 14 studies / 623 subjects treated endoscopically: **pooled rebleeding 34% (95% confidence interval [CI] 27–42%)** at a mean of 22 ± 13 months; **rises to 45%** when restricted to the 341 patients with small-bowel angioectasia.
   - French retrospective cohort (APC via DBE, 129/133 treated successfully): **46% (45/98) rebled at 36 months**.
-  - Two-center DBE series (n=274): at 12 months **23% recurrent overt bleeding**, 35% ongoing iron/transfusion need; at a mean of 30 months, **24% further overt bleeding**, 18% ongoing iron/transfusion need.
+  - Two-center series of 274 patients who underwent DBE: at 12 months **23% recurrent overt bleeding**, 35% ongoing iron/transfusion need; at a mean of 30 months, **24% further overt bleeding**, 18% ongoing iron/transfusion need.
   - **No trial has compared endoscopic therapy of angioectasia with sham**, so recurrence is used as a surrogate for effectiveness.
 - **Risk factors for recurrent bleeding from small-bowel angioectasia:** number of vascular lesions, age >65 y, jejunal location, cardiac valvular disease, chronic renal disease, anticoagulant use, and need for transfusion.
 - **Somatostatin analogs (octreotide)** — the guideline prints the protocol from the largest series (n=98, retrospective): **octreotide 100 µg subcutaneously three times daily for 1 month; at 2 weeks, depot 20 mg monthly for 6 months.** Reduced transfusion requirements over a mean 78-month follow-up — 40% complete responders, 32% partial, 26% non-responders. Independent predictors of poor outcome: age >65 y, male sex, antiplatelet therapy, chronic obstructive pulmonary disease (COPD), chronic renal failure. A meta-analysis "confirms the value of octreotide and its analogs."

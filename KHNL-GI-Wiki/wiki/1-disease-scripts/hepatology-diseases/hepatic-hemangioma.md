@@ -3,9 +3,9 @@ title: "Hepatic Hemangioma"
 category: disease-script
 tags: [hemangioma, liver, hpb, focal-liver-lesion, benign-liver, mri, cavernous-hemangioma, kasabach-merritt, sclerosed-hemangioma]
 created: 2026-05-07
-updated: 2026-12-24
-quality_reviewed: 2026-11-20
-verified: 2026-11-20
+updated: 2026-12-26
+quality_reviewed: 2026-12-26
+verified: 2026-12-26
 sources: [acg-2024-focal-liver-lesions]
 ---
 
@@ -42,7 +42,6 @@ sources: [acg-2024-focal-liver-lesions]
 
 - Believed to arise from a **congenital abnormality in vasculogenesis**, growing slowly from birth
 - Enlargement is due to **progressive ectasia of the vasculature**, not hypertrophy of the lesion
-- **No clear causative link to female sex hormones** (management consequence under [[#Hormones and Contraception]])
 
 **Presentation:**
 
@@ -53,11 +52,7 @@ sources: [acg-2024-focal-liver-lesions]
 
 ### Severity Assessment
 
-No grading system — hemangioma is uniformly benign. Three variables actually drive management:
-
-1. **Is the diagnosis confirmed on imaging?** (if not → monitor + multidisciplinary tumor board, Key Concept [KC] 25)
-2. **Does the patient have [[cirrhosis]], [[chronic-hepatitis-b|chronic hepatitis B]], or another malignancy risk?** — the only situation requiring surveillance
-3. **Is there a lesion-related complication?** — the clearest indication for treatment
+No grading system — hemangioma is benign. Management turns on imaging confirmation, malignancy risk ([[cirrhosis]], [[chronic-hepatitis-b|chronic hepatitis B]]) and lesion complications.
 
 ### Classification / Typing
 
@@ -65,8 +60,8 @@ No grading system — hemangioma is uniformly benign. Three variables actually d
 
 | Type | Size | Imaging behaviour | Why it matters |
 |---|---|---|---|
-| **Cavernous** | classic ultrasound (US) appearance usually seen **<3 cm**; a few mm to >20 cm | Homogeneous hyperechoic with posterior acoustic enhancement on US; **"avascular" on color Doppler** (slow flow in large vascular spaces); T2 light-bulb bright; peripheral nodular → centripetal fill-in | Classic type |
-| **Giant cavernous** | **>10 cm** (some authors use >4–5 cm) | Same features, but may also show **calcification, large central non-enhancement, heterogeneous post-contrast enhancement** | Asymptomatic large cavernous (generally >10 cm): **no resection** (KC 28) |
+| **Cavernous** | classic ultrasound (US) appearance usually seen **<3 cm** | Homogeneous hyperechoic with posterior acoustic enhancement on US; **"avascular" on color Doppler** (slow flow in large vascular spaces); T2 light-bulb bright; peripheral nodular → centripetal fill-in | Classic type |
+| **Giant cavernous** | **>10 cm** (some authors use >4–5 cm) | Same features, but may also show **calcification, large central non-enhancement, heterogeneous post-contrast enhancement** | Asymptomatic large cavernous (generally >10 cm): **no resection** (key concept [KC] 28) |
 | **Capillary ("flash-filling")** | usually **<1 cm** | Rapid **homogeneous** arterial-phase enhancement on computed tomography (CT)/[[mri-mrcp\|magnetic resonance imaging (MRI)]], persisting on portal venous and delayed phases; **may show vascular flow on US** (smaller vascular spaces) | Unlike cavernous, not "avascular" on US |
 | **Sclerosed** (thrombosed / hyalinized) | — | Usually a **degenerated cavernous** hemangioma with large amounts of fibrosis. **Thick peripheral rim** enhancement early, progressive enhancement that is **non-centripetal and non-nodular**; **heterogeneous** on T2; **increasing** restricted diffusion at high b-value; **upstream capsular retraction** | Mimics [[cholangiocarcinoma\|intrahepatic cholangiocarcinoma (iCCA)]] or hypovascular metastasis — a diagnostic dilemma |
 
@@ -81,9 +76,9 @@ No grading system — hemangioma is uniformly benign. Three variables actually d
 - **[[focal-nodular-hyperplasia|Focal nodular hyperplasia]] (FNH)** — homogeneous arterial hyperenhancement → isoenhancing on portal venous/delayed phases; central scar; almost always **hyperintense on the 20-minute hepatobiliary phase (HBP)**
 - **[[hepatocellular-adenoma|Hepatocellular adenoma]]** — usually devoid of signal on HBP MRI; hormonal risk factors
 - **[[hepatocellular-carcinoma|Hepatocellular carcinoma (HCC)]]** — always top of the differential with underlying liver disease. Early in malignant development a lesion can **mimic** a hemangioma — the reason cirrhosis or hepatitis B changes follow-up
-- **Hepatic metastases** — history of malignancy; suspected metastases → MRI with hepatobiliary contrast + diffusion-weighted imaging (KC 32)
+- **Hepatic metastases** — history of malignancy; suspected metastases → MRI with hepatobiliary contrast + diffusion-weighted imaging (DWI) (KC 32)
 - **iCCA / hypovascular metastasis** — share the rim-enhancement + capsular-retraction pattern of a **sclerosed hemangioma**; careful comparison with prior imaging (stable lesion, or a typical hemangioma in the same location) is required
-- **Hepatic angiosarcoma** — rare, aggressive; multiple masses to a single heterogeneous mass; CT hypoenhancing on all phases, MRI heterogeneous on all sequences
+- **Hepatic angiosarcoma** — rare, aggressive; multiple masses to a single heterogeneous mass; CT usually hypoenhancing on all postcontrast phases (unless hemorrhage), MRI heterogeneous on all sequences
 - **Hepatic epithelioid hemangioendothelioma** — rare; stage with whole-body contrast-enhanced CT or MRI; resect whenever possible, and if not feasible, [[liver-transplantation|liver transplantation]] offers the best survival even with extrahepatic disease (KC 34–35)
 
 ---
@@ -97,19 +92,19 @@ flowchart TD
     A(["Suspected hemangioma on US"]) --> B["All KC 24a criteria met?<br/>Echogenic, avascular, less than 2 cm,<br/>well-defined borders, normal liver,<br/>no medical history or risk factors<br/>for liver disease or malignancy"]
     B -- "Yes (KC 24a)" --> D["Hemangioma on imaging"]
     B -- "No (KC 24b)" --> C["Multiphasic contrast-enhanced imaging:<br/>contrast-enhanced ultrasound (CEUS),<br/>CT or MRI"]
-    C -- "Confirmed" --> D
-    C -- "Not confirmed (KC 25)" --> M(["Monitor + review at<br/>multidisciplinary tumor board"])
+    C -- "Confirmed (KC 24b)" --> D
+    C -- "Not confirmed (KC 25)" --> M(["Monitor + multidisciplinary tumor board<br/>(imaging usually every 3–6 months)"])
     D -- "No cirrhosis or other malignancy risk (KC 27a)" --> N(["No follow-up imaging, any size,<br/>incl. pregnancy (KC 27b, 28)"])
-    D -- "Cirrhosis or chronic hepatitis B meeting<br/>HCC surveillance criteria (Rec 11)" --> S(["Imaging every 3–6 months<br/>for at least 1 year"])
+    D -- "Cirrhosis or other malignancy risk,<br/>e.g. hepatitis B (KC 27a)" --> S(["Follow-up imaging as for focal liver lesions<br/>in the AASLD HCC Guidance"])
     class A start
     class B,C,D test
     class N,S act
     class M stop
 ```
 *Suspected hepatic hemangioma: imaging workup and follow-up*
-*Source: built from American College of Gastroenterology (ACG) 2024 Key Concepts 24a, 24b, 25, 27a, 27b and 28 and Recommendation 11 (the guideline's Figure 1a shows hemangioma only as asymptomatic vs symptomatic)*
+*Source: built from American College of Gastroenterology (ACG) 2024 Key Concepts 24a, 24b, 25, 27a, 27b and 28 and Figure 1a (3–6 months when diagnosis not made)*
 *[[acg-2024-focal-liver-lesions|ACG 2024 Focal Liver Lesions Guideline]]*
-*KC = key concept · CEUS = contrast-enhanced ultrasound · CT = computed tomography · MRI = magnetic resonance imaging · Rec = recommendation · HCC = hepatocellular carcinoma · US = ultrasound · ACG = American College of Gastroenterology*
+*KC = key concept · CEUS = contrast-enhanced ultrasound · CT = computed tomography · MRI = magnetic resonance imaging · HCC = hepatocellular carcinoma · AASLD = American Association for the Study of Liver Diseases · US = ultrasound · ACG = American College of Gastroenterology*
 
 - US alone is sometimes diagnostic, but most suspected hemangiomas need cross-sectional imaging — especially with hepatitis B, cirrhosis or a history of malignancy
 
@@ -129,7 +124,7 @@ flowchart TD
 - **Non-contrast:** hypodense on CT / T1-hypointense on MRI
 - **Arterial phase:** peripheral **nodular** enhancement
 - **Portal venous / delayed phases:** progressive **centripetal fill-in**, following the arterial blood pool
-- **Diffusion:** hyperintense on **low** b-value diffusion-weighted imaging (DWI) with **decreasing** signal as b-value increases — useful in atypical lesions
+- **Diffusion:** hyperintense on **low** b-value DWI with **decreasing** signal as b-value increases — useful in atypical lesions
 
 ### Biopsy
 
@@ -143,10 +138,11 @@ flowchart TD
 
 ### Follow-Up — Almost Never
 
-- Who needs follow-up, and how often: [[#Diagnostic Pathway]]
+- Who needs follow-up: [[#Diagnostic Pathway]]
 - **Asymptomatic hemangiomas: no intervention or follow-up regardless of size**
-- **The one exception — malignancy risk (Rec 11, strong recommendation, low quality of evidence):** applies to cirrhosis or chronic hepatitis B meeting criteria for [[hcc-surveillance|HCC surveillance]] with a **suspected** hemangioma
-  - These patients follow the American Association for the Study of Liver Diseases (AASLD) HCC Guidance imaging for focal liver lesions
+- **The exception — malignancy risk:**
+  - **Confirmed** hemangioma with cirrhosis or risk of HCC (KC 27a): follow-up imaging as recommended for focal liver lesions in the American Association for the Study of Liver Diseases (AASLD) HCC Guidance — lesions can mimic hemangioma early in malignancy development
+  - **Suspected** hemangioma in cirrhosis or chronic hepatitis B meeting criteria for [[hcc-surveillance|HCC surveillance]] (Rec 11, strong recommendation, low quality of evidence): continued imaging surveillance **every 3–6 months for at least 1 year**
 
 ### When to Treat (KC 29)
 
@@ -160,12 +156,12 @@ The clearest indications for treatment are **complications of the lesion**, all 
 - Consumptive coagulopathy (**Kasabach–Merritt**)
 - Organ or vessel compression
 
-The guideline's summary flowchart (Figure 1a) sends "symptomatic" hemangiomas to resection or alternative therapy; its text and KC 29 define the indications as the complications above.
+Figure 1a says only "symptomatic" → resection or alternative therapy; the text and KC 29 define indications as the complications above.
 
 ### How to Treat
 
 - **Surgery** — open or laparoscopic; **enucleation** is the most common operation, non-anatomical resection second. Lesions **>15 cm** are more likely to have surgical complications (blood loss, transfusion, prolonged recovery)
-- **If not a surgical candidate** (anatomy or comorbidity) — options are **[[radiofrequency-ablation|ablation]] (radiofrequency or microwave) for lesions <3.5 cm**, radiation therapy, **transarterial embolization**, and — in a few reports of life-threatening Kasabach–Merritt — **liver transplantation**. Decide these at a **multidisciplinary tumor board** (KC 30)
+- **Complications but not a surgical candidate** (anatomy or comorbidity) — options are **[[radiofrequency-ablation|ablation]] (radiofrequency or microwave) for lesions <3.5 cm**, radiation therapy, **transarterial embolization**, and — in a few reports of life-threatening Kasabach–Merritt — **liver transplantation**. Decide these at a **multidisciplinary tumor board** (KC 30)
 
 ### Hormones and Contraception
 

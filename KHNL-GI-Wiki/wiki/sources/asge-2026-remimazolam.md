@@ -3,7 +3,7 @@ title: "Role of Remimazolam in Gastrointestinal Endoscopy: American Society for 
 category: source
 tags: [remimazolam, sedation, endoscopy-sedation, benzodiazepine, propofol, midazolam, flumazenil, asge]
 created: 2026-11-04
-updated: 2026-11-20
+updated: 2026-12-26
 verified: 2026-11-20
 sources: []
 raw: "GI Guidelines/ASGE/ASGE 2026 CPU Remimazolam in GI Endoscopy (Ramai).pdf"
@@ -26,7 +26,7 @@ The pharmacologic case is organ-independent metabolism: remimazolam is hydrolyse
 
 The efficacy–safety trade-off is consistent across the pooled data: **propofol is marginally better at achieving sedation** (sedation success 99.1% vs 98.2%, a statistically robust but ~1% absolute difference) and faster to induce, while **remimazolam is substantially safer hemodynamically and respiratorily** — roughly half the risk of respiratory depression, hypotension and bradycardia, and a quarter the risk of hypotension requiring vasopressor treatment. Time to recovery, time to discharge, procedure duration and patient satisfaction do not differ meaningfully.
 
-The committee is careful about scope: this is guidance on remimazolam **within moderate (conscious) sedation performed by endoscopists and endoscopy staff**, and is **explicitly not** guidance on replacing anesthesiologist-administered propofol. It names cost as the main barrier — acquisition cost is substantially higher than propofol, with no US cost-effectiveness study published — and suggests the drug is most defensible in **ASA III–IV patients, those ≥65, and patients with cardiovascular, renal or mild-to-moderate hepatic impairment**, where hemodynamic stability justifies the price.
+The committee is careful about scope: this is guidance on remimazolam **within moderate (conscious) sedation performed by endoscopists and endoscopy staff**, and is **explicitly not** guidance on replacing anesthesiologist-administered propofol. It names cost as the main barrier — acquisition cost is substantially higher than propofol, with no US cost-effectiveness study published — and says it might, however, be a valuable alternative in selected high-risk patients — **ASA III–IV patients, those ≥65, and patients with cardiovascular, renal or mild-to-moderate hepatic impairment**, where hemodynamic stability justifies the price.
 
 ## Grading System
 
@@ -103,7 +103,7 @@ The committee is careful about scope: this is guidance on remimazolam **within m
 - **Elderly (≥60 y):** meta-analysis of 7 RCTs — sedation success comparable to propofol with **fewer cardiorespiratory adverse events**; significantly lower risk of **bradycardia** (*P* = .02), **hypoxemia** (*P* < .00001) and **injection-site pain** (*P* < .00001). Onset slower than propofol, recovery similar.
 - **Renal impairment:** **no dose adjustment needed.** Plasma clearance and peak concentrations are comparable to healthy individuals because metabolism is by tissue esterases. The inactive metabolite **CNS7054** has a longer half-life in renal dysfunction but this does not affect sedation quality or recovery; effective sedation is documented in chronic kidney disease and kidney transplant patients.
 - **Contraindicated:** **hypersensitivity to remimazolam, other benzodiazepines, or dextran 40** — risk of serious allergic reactions including anaphylaxis.
-- **Pregnancy and lactation:** **avoid.** Remimazolam crosses the placenta (neonatal sedation/withdrawal risk) and is excreted into breast milk; it is **not explicitly approved for use in pregnancy** and safety data are lacking.
+- **Pregnancy and lactation:** **avoid.** Remimazolam crosses the placenta (neonatal sedation/withdrawal risk) and its excretion into breast milk is uncertain; it is **not explicitly approved for use in pregnancy** and safety data are lacking.
 
 ### Periprocedural care (restated within this document)
 
@@ -118,7 +118,7 @@ The committee is careful about scope: this is guidance on remimazolam **within m
 - **Training** is not expected to be extensive, since most members are already qualified to perform moderate sedation; it should include life-support skills (advanced cardiac life support) that almost all gastroenterologists already have.
 - **Cost is the main barrier** — acquisition cost substantially higher than propofol, **no US cost-effectiveness study published**. A Danish study suggested economically meaningful savings versus midazolam and propofol for colonoscopy sedation. The committee argues the cost is most justifiable in **ASA III–IV, ≥65, and cardiovascular/renal/mild-to-moderate hepatic impairment**.
 - **Diphenhydramine** is used alongside an opioid and benzodiazepine in some practices, but **no data evaluate it as an adjunct to remimazolam-based regimens** and its role is undefined.
-- **External validity caveat the document raises itself:** most studies were conducted in Asia, using **alfentanil and sufentanil** as opioid adjuncts, whereas **fentanyl predominates in the US**. Subgroup analyses showed no significant opioid-adjunct interaction, so opioid choice alone is unlikely to explain the differences — the concern is **diet, body habitus and cardiovascular risk profile** in Asian versus Western populations. More Western studies are needed.
+- **External validity caveat the document raises itself:** most studies were conducted in Asia, using **alfentanil and sufentanil** as opioid adjuncts, whereas **fentanyl predominates in the US**. Subgroup analyses showed no significant opioid-adjunct interaction, so opioid choice alone is unlikely to explain the differences — the concern is **body habitus and cardiovascular risk profile** in Asian versus Western populations. More Western studies are needed.
 - **Hypotensive episodes were temporally associated with concomitant alfentanil use** rather than remimazolam alone in the continuous-infusion registry, underscoring the hemodynamic contribution of the opioid.
 - **Sustainability:** moderate sedation with remimazolam is a lower-intensity pathway than propofol-based sedation with monitored anesthesia care, associated with lower environmental impact and carbon emissions (fewer personnel, less monitoring and equipment); lower rates of respiratory depression and hypotension may further reduce interventions and consumables.
 - **Table 1** reproduces the standard ASA physical-status classification (I–V plus the "E" emergency suffix) — already on [[endoscopy-sedation]] and not duplicated.

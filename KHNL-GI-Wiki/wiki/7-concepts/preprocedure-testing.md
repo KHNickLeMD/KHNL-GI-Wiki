@@ -3,9 +3,9 @@ title: "Preprocedure Laboratory Testing Before Endoscopy"
 category: concept
 tags: [preprocedure, laboratory-testing, coagulation, pregnancy-testing, sedation, periendoscopic]
 created: 2026-07-01
-updated: 2026-11-20
-quality_reviewed: 2026-11-20
-verified: 2026-11-20
+updated: 2026-12-26
+quality_reviewed: 2026-12-26
+verified: 2026-12-26
 sources: [asge-2014-lab-testing-endoscopy]
 ---
 
@@ -23,8 +23,7 @@ sources: [asge-2014-lab-testing-endoscopy]
 
 - **Routine testing** = a set panel ordered for every patient undergoing a given procedure, **irrespective of the history and physical** ([[asge-2014-lab-testing-endoscopy|American Society for Gastrointestinal Endoscopy (ASGE) 2014]]).
 - Insufficient data on routine testing before endoscopy → evidence extrapolated from surgical series and nonsurgical interventions.
-  - 2000-patient surgical study: only 40% of preoperative tests had a recognizable indication; less than 1% showed abnormalities that would have influenced perioperative management.
-  - Tests ordered on clinical considerations: up to 30% abnormal, and may substantially change management.
+  - Surgical data: tests ordered on clinical grounds are abnormal in up to 30%, and may substantially change management.
 - Before ordering, weigh: frequency of abnormal results in that population, test accuracy, procedure risk, **moderate [[endoscopy-sedation|sedation]] vs anesthesia**, and whether an abnormal result would change the decision to scope or periprocedural management/outcome.
 - Cost: follow-up testing of minor abnormalities seldom improves care; falsely abnormal results can delay endoscopy and add risk.
 
@@ -53,19 +52,20 @@ Grading of Recommendations Assessment, Development and Evaluation (GRADE) eviden
 | Blood type & screen | Transfusion considered likely, in patients with active bleeding or anemia. Not routine before elective endoscopy | Rec 6 — **recommend** (⊕⊕⊕⊕) |
 | | Typing, screening, and cross-matching: consider for endoscopy to evaluate/manage **acute gastrointestinal (GI) bleeding** ([[upper-gi-bleeding]], [[acute-lower-gi-bleeding]]) | Text, ungraded |
 | Chemistry panel | Significant endocrine, renal, or hepatic dysfunction, **before using medications that may further impair function** | Rec 8 — **suggest** (⊕⊕◯◯) |
-| | Blood glucose may be warranted in known **insulin-requiring diabetes** | Text, ungraded |
-| Pregnancy test | Before endoscopy and fluoroscopy use in female patients of childbearing age with an uncertain pregnancy history or a history suggestive of current pregnancy — *unless* previous total hysterectomy, bilateral tubal ligation, or absent menses for 1 year (menopause). **Lower the threshold when fluoroscopy is planned** | Rec 3 — **suggest** (⊕⊕◯◯) |
+| | Testing may be indicated: history of endocrine, renal, or hepatic dysfunction; medications that may further impair function. Blood glucose may be warranted in known **insulin-requiring diabetes** | Text, ungraded |
+| Pregnancy test | **Consider** before endoscopy and fluoroscopy use in female patients of childbearing age with an uncertain pregnancy history or a history suggestive of current pregnancy — *unless* previous total hysterectomy, bilateral tubal ligation, or absent menses for 1 year (menopause). **Lower the threshold when fluoroscopy is planned** | Rec 3 — **suggest** (⊕⊕◯◯) |
 | Chest radiograph | New respiratory signs/symptoms or decompensated heart failure | Rec 5 — **suggest** (⊕⊕◯◯) |
 | ECG | **Not routine**; no consensus on a minimum age, and age alone is a poor indicator. **Exception: droperidol considered for sedation** — prolongs the QT interval; contraindicated with a prolonged QT interval (see [[endoscopy-sedation]]) | Rec 2 (against routine); exception in text |
 | Urinalysis | **Not routine before endoscopy** — abnormal results rarely affect care; no data that urinary tract infections affect endoscopic outcome | Rec 2 (against routine) |
 
 - Pregnancy is not a contraindication to endoscopy or moderate sedation, but its status may change fluoroscopy use and choice of sedation agents.
+- Pregnant: when possible, avoid or delay elective endoscopy until after delivery; if delay is not possible, take measures to lessen fetal risk.
 
 ### Coagulation Testing
 
-- In patients without a bleeding disorder or coagulopathy, **PT, INR, and PTT neither predict nor correlate with intraoperative or postoperative hemorrhage**; when bleeding does occur, it is typically in patients with *normal* parameters.
+- In patients without a bleeding disorder or coagulopathy, **PT, INR, and PTT neither predict nor correlate with intraoperative or postoperative hemorrhage**; when bleeding does occur, it is typically in patients with *normal* parameters and no clinical risk factors.
 
-> [!pearl] The history finds the bleeders, not the PTT
+> [!pearl] A routine PTT adds nothing to the history
 > An abnormal PTT does not reliably predict perioperative hemorrhage; in a 1000-patient study, every patient with a prolonged PTT already had clinical risk factors for bleeding ([[asge-2014-lab-testing-endoscopy]]).
 
 - Children undergoing endoscopy: abnormal PT and/or PTT in 16.8%; did not predict bleeding episodes.
@@ -88,8 +88,6 @@ Prevalence of abnormal results vs how often care actually changes (mostly preope
 | Chemistry (routine preoperative screening) | 0.2–1.0% unsuspected | No evidence of altered anesthetic/surgical treatment or adverse outcome |
 
 - **Hemoglobin:** severe anemia in less than 1% of asymptomatic patients; mild decreases are relatively common.
-  - Baseline hemoglobin predicts transfusion need in surgery with significant blood loss; a hemoglobin "less than 8 mg/dL" (unit as printed in ASGE 2014) has been associated with cardiac morbidity and operative death.
-  - Surgery: baseline hemoglobin/hematocrit recommended before major surgery with anticipated significant blood loss, not for minor surgery without clinical findings of anemia.
 - **Renal function:** suggested in surgical patients older than 40 y to adjust perioperative drug doses; creatinine **>1.9 mg/dL** correlates with poor outcome after *major surgery* — **no data support this in endoscopy**; mild renal impairment appears to have no bearing on outcome with moderate and deep sedation.
 
 ## See Also

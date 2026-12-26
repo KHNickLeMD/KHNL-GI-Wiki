@@ -6,6 +6,39 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-26] lint | Quality review only ($10 cap, manual)
+
+**Skipped:** the queue's NCCN-cited rows (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, gastric-adenocarcinoma, cholangiocarcinoma, esophageal-cancer and more), pending Nick's EULA decision. [[abnormal-liver-tests-after-liver-transplant]] was already re-reviewed earlier today. Work then started at the first `re-review` rows.
+
+**Quality review:**
+
+- [[remimazolam]]: re-reviewed (sonnet) against ASGE 2026 CPU in full; fresh sonnet verifier checked ~95 claims, 1 minor finding confirmed and fixed. `quality_reviewed:` + `verified:` 2026-12-26.
+  - **Fidelity fixes:** breast-milk excretion is "uncertain" (page said excreted); cost stance softened to the source's "might, however, represent a valuable alternative in selected high-risk patients"; "diet" removed from the external-validity concern (source names body habitus and cardiovascular risk only).
+  - **Added:** midazolam-alternative positioning (not a complete replacement), continuous infusion for longer procedures, ASA III–IV trial AEs comparable vs midazolam, ACLS training wording. Intro condensed; duplicate dose-reduction bullet merged.
+  - **Gate:** `fidelity-check.py` 0 ABSENT/OTHER/NOMATCH; SIGN lines read on rendered pages by the verifier.
+  - **Fix every copy:** [[asge-2026-remimazolam]] carried all three errors (breast milk, "most defensible", "diet") — fixed. Card `remimazolam` pregnancy/lactation note Back Extra breast-milk line fixed; `page_updated:` left unbumped.
+- [[angioectasia]]: re-reviewed (sonnet) against ACG 2015 small-bowel bleeding; fresh sonnet verifier checked ~65 claims, 0 findings. `quality_reviewed:` + `verified:` 2026-12-26.
+  - **Fixes:** Heyde's described as a controversial association "thought due to" acquired type 2 von Willebrand deficiency; pitfall retitled "benefit of stopping antithrombotics is unproven" (guideline never calls anticoagulants a weak predictor); rebleeding table population corrected (274 patients who underwent DBE) with each "no further bleeding" definition shown; octreotide-LAR row now names the 15-patient mixed-site series and that no dose is given; thalidomide trial population added. Trims kept the word count flat.
+  - **Gate:** 0 ABSENT/OTHER/NOMATCH.
+  - **Fix every copy:** [[acg-2015-small-bowel-bleeding]] Heyde line ("mediated by") and DBE-series label fixed. Card `angioectasia` summary-statement-3 Back Extra now says "thought to work through … a controversial association"; `page_updated:` left unbumped.
+  - **Noted, not changed:** the source's site counts for the octreotide series (6+9+3) add to 18 of 15 patients, so the page gives no counts.
+- [[hepatic-hemangioma]]: re-reviewed (sonnet) against ACG 2024 focal liver lesions; fresh sonnet verifier checked ~80 claims, 1 management finding confirmed against PDF p19 and fixed. `quality_reviewed:` + `verified:` 2026-12-26.
+  - **Verifier finding (management, scope):** the page applied Rec 11 (3–6 mo × ≥1 y) to *confirmed* hemangioma in cirrhosis/HBV. Rec 11 covers *suspected* hemangioma; a *confirmed* one with cirrhosis or HCC risk gets follow-up per the AASLD HCC Guidance for focal liver lesions (KC 27a). Flowchart branch, caption and Follow-Up section rebuilt as two bullets.
+  - **Reviewer fixes:** angiosarcoma "usually hypoenhancing on all postcontrast phases (unless hemorrhage)"; non-diagnosed lesion branch gains "imaging usually every 3–6 months" (Figure 1a); KC 30 condition "complications but not a surgical candidate"; duplicates trimmed.
+  - **Gate:** 0 ABSENT/OTHER/NOMATCH.
+  - **Fix every copy:** `index.md` hemangioma row carried the same scope error — fixed. Card `hepatic-hemangioma` [b8e009] Back Extra "Afterwards follow the AASLD guidance" → confirmed-hemangioma wording (KC 27a); `page_updated:` left unbumped. [[focal-liver-lesions]] and [[acg-2024-focal-liver-lesions]] already scope Rec 11 to suspected hemangioma.
+- [[preprocedure-testing]]: re-reviewed (sonnet) against ASGE 2014 lab testing in full (p4 rendered); fresh sonnet verifier checked ~55 claims, 1 minor finding confirmed and fixed. `quality_reviewed:` + `verified:` 2026-12-26.
+  - **Fixes:** pregnancy test row now "consider" (Rec 3 "suggest … be considered"); coagulation bleeding "in patients with normal parameters *and no clinical risk factors*" qualifier restored; pearl retitled "A routine PTT adds nothing to the history" (old title claimed the history identifies bleeders, contradicting the source).
+  - **Added:** avoid/delay elective endoscopy in pregnancy when possible; chemistry testing may be indicated with endocrine/renal/hepatic dysfunction or function-impairing drugs.
+  - **Cut (surgical data, no endoscopy decision):** 2000-patient study figures, surgical hemoglobin bullets. 1,185 → ~1,160 words.
+  - **Gate:** 0 ABSENT/OTHER/NOMATCH; creatinine >1.9 mg/dL read on the rendered page. No copies elsewhere; card file unaffected.
+- [[noncardiac-chest-pain]]: re-reviewed (sonnet) against Rome V 2026 esophageal disorders (Figure 1 read rendered); fresh sonnet verifier checked ~45 claims incl. every flowchart box/arrow, 2 findings (1 management) confirmed and fixed. `quality_reviewed:` + `verified:` 2026-12-26.
+  - **Reviewer fixes:** flowchart biopsy box now covers dysphagia too; normal-workup end point split into functional chest pain vs reflux hypersensitivity (positive reflux–symptom association); "diagnosis of exclusion" scoped to functional chest pain; LA grade ≥B = GERD added; pH-impedance thresholds marked off PPI; callout "does not reliably separate".
+  - **Verifier findings:** "every E-DGBI diagnosis eventually needs endoscopy and function testing, including after a PPI response" overstated Figure 1's "consider" on the PPI-response branch (management) → reworded; endoscopy table's "biopsy only if meal-triggered" now scoped to the functional chest pain criteria, with biopsy for dysphagia per Figure 1.
+  - **Gate:** 0 ABSENT/OTHER/NOMATCH. [[functional-chest-pain]]'s "considered only if meal-triggered" matches the source body text (Table 1 says "required") — left.
+
+---
+
 ## [2026-12-26] lint | Lint pass ($10 cap) — ingest audit, quality review
 
 **Ingest:** nothing qualified. `git status` was clean, with no untracked `raw/` files from the inbox sync and nothing to commit. No source page carries `ingest: partial`. The audit of `raw/` against every source page's `raw:` list found 71 unreferenced files, all known: 7 USMSTF/ASGE twins, NCCN ×3 (EULA skip), IANS 2024 (no text layer) and 60 gated lectures, which await Nick's pick by name. Backlog mode stays off.

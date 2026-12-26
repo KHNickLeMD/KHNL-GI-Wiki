@@ -3,9 +3,9 @@ title: "Angioectasia (Angiodysplasia)"
 category: disease-script
 tags: [angioectasia, angiodysplasia, small-bowel, gi-bleeding, vascular-lesion, heydes-syndrome, lvad]
 created: 2026-05-19
-updated: 2026-12-23
-quality_reviewed: 2026-11-20
-verified: 2026-11-20
+updated: 2026-12-26
+quality_reviewed: 2026-12-26
+verified: 2026-12-26
 sources: [acg-2015-small-bowel-bleeding]
 ---
 
@@ -34,7 +34,7 @@ sources: [acg-2015-small-bowel-bleeding]
 **Risk factors for angioectasia** (American College of Gastroenterology [ACG] 2015 summary statement 3):
 
 - Advancing age
-- Aortic stenosis ([[heydes-syndrome|Heyde's syndrome]] — acquired type 2 von Willebrand deficiency)
+- Aortic stenosis ([[heydes-syndrome|Heyde's syndrome]] — controversial association, thought due to acquired type 2 von Willebrand deficiency)
 - Left ventricular assist devices (LVADs — acquired von Willebrand deficiency syndrome)
 - Chronic renal failure
 - Other hereditary disorders (not named in the statement). [[hereditary-hemorrhagic-telangiectasia|Hereditary hemorrhagic telangiectasia (HHT; Osler-Weber-Rendu)]] is listed separately as a rare cause of SBB that a skin exam can suggest.
@@ -51,8 +51,8 @@ sources: [acg-2015-small-bowel-bleeding]
 - [[anticoagulation-gi-bleeding|Anticoagulant use]]
 - Need for transfusion
 
-> [!pitfall] Anticoagulant use is a weak rebleeding predictor
-> No prospective data show that withdrawing anticoagulation helps, and no data show that stopping antiplatelet therapy reduces rebleeding; in two cohorts (2009, 2010) anticoagulant use did *not* predict rebleeding ([[acg-2015-small-bowel-bleeding]]).
+> [!pitfall] Benefit of stopping antithrombotics is unproven
+> Anticoagulation is linked to rebleeding, but two cohorts (2009, 2010) found it *not* predictive. No prospective data show withdrawing it helps; no data show stopping antiplatelets reduces rebleeding ([[acg-2015-small-bowel-bleeding]]).
 
 **Thresholds the guideline does and does not give:**
 
@@ -64,13 +64,13 @@ sources: [acg-2015-small-bowel-bleeding]
 
 ## Differential Diagnosis
 
-*Workup: see [[small-bowel-bleeding]].* The differential and staged diagnostic algorithm for the bleeding presentation live on that schema.
+*Workup: see [[small-bowel-bleeding]].* It holds the differential and staged algorithm.
 
 ## Diagnostics
 
 - Identified at VCE and deep enteroscopy during the SBB workup; deep enteroscopy also enables concurrent treatment (below).
 - **Angioectasias in the stomach and colon may be markers for small bowel angioectasia.**
-- VCE yield depends on timing and bleeding pattern (overt vs occult, Hb, days from the bleed) — thresholds on the SBB schema linked above.
+- VCE yield depends on timing and bleeding pattern — thresholds on the SBB schema.
 
 ## Therapeutics
 
@@ -86,23 +86,23 @@ sources: [acg-2015-small-bowel-bleeding]
 | Heyde's syndrome (aortic stenosis + angioectasia) with **ongoing bleeding** | **Aortic valve replacement** | 30 · conditional, moderate |
 | **Recurrence** of SBB | **Endoscopic management can be considered**, depending on the clinical course and the response to prior therapy | 31 · conditional, moderate |
 
-*Recommendation numbers follow ACG 2015 Table 1 (numbered 1–9 within the guideline's treatment section).*
+*Recommendation numbers follow ACG 2015 Table 1.*
 
 - Pre-capsule data (stomach and colon angioectasias): non-bleeding lesions were not treated; actively bleeding ones were treated endoscopically.
 
 ### Endoscopic therapy
 
-- **[[argon-plasma-coagulation|Argon plasma coagulation (APC)]]** has been primarily used as the treatment of choice since 2001 (replacing monopolar/bipolar electrocoagulation probes and laser).
+- **[[argon-plasma-coagulation|Argon plasma coagulation (APC)]]** has been primarily used as the treatment of choice since 2001.
 - Recurrence after treating vascular lesions ranges **20% to nearly 50%**. Meta-analysis (14 studies, 623 subjects): pooled rebleeding **34% (95% confidence interval [CI] 27–42%)** at a mean of **22 ± 13 months**, rising to **45%** in the 341 small-bowel angioectasia patients.
 - Rebleeding rates **have not declined significantly** since deep enteroscopy was introduced after 2004. No published trial compares endoscopic therapy against sham, or treating only actively bleeding or certain-size lesions vs all visualized lesions.
 
 | Cohort · time point | No further bleeding | Recurrent overt bleeding | Ongoing iron/transfusion need |
 |---|---|---|---|
 | French tertiary center, APC via DBE (129/133 [97%] treated successfully) · 36 months | — | **45/98 (46%)** | — |
-| Two-center DBE series (n=274) · 12 months (n=101) | 43% | 23% | 35% |
-| Same series · mean 30 months (n=85) | 59% | 24% | 18% |
+| 274 patients who had DBE, two centers · 12 months (n=101) | 43% (no overt bleeding) | 23% | 35% |
+| Same series · mean 30 months (n=85) | 59% (no overt bleeding or iron/transfusion need) | 24% | 18% |
 
-*Rebleeding after endoscopic therapy of small-bowel vascular lesions*
+*Rebleeding after DBE and endoscopic therapy*
 *Source: data from the two cohorts as reported in ACG 2015*
 *[[acg-2015-small-bowel-bleeding|ACG 2015 Small Bowel Bleeding Guideline]]*
 *APC = argon plasma coagulation · DBE = double-balloon enteroscopy*
@@ -113,8 +113,8 @@ sources: [acg-2015-small-bowel-bleeding]
 |---|---|---|
 | **Iron** (oral or IV) ± packed red blood cell transfusion | Supportive care | Mainstay for **mild** bleeding — maintains Hb and, in more severe cases, reduces transfusion frequency. Transfusion is essential in more severe bleeding, particularly when mechanistic and medical methods fail |
 | **Octreotide** | **100 µg subcutaneous (SC) three times daily × 1 month**; from week 2, **depot 20 mg monthly × 6 months** | Retrospective series (n=98, mean 78-mo follow-up): **40% complete responders, 32% partial, 26% non-responders**. Predictors of **poor** outcome: age >65, male sex, antiplatelet therapy, chronic obstructive pulmonary disease (COPD), chronic renal failure |
-| **Octreotide long-acting release (LAR) / lanreotide** — for *refractory* bleeding as defined in the threshold table above | Depot **octreotide LAR intramuscular (IM) monthly** or **lanreotide 90 mg monthly**, mean 12 months (range 6–36) | Transfusion requirement **10 (6–24) → 2 (0–14)** (*P*<0.001); patients with a bleeding episode **73% → 20%** (*p*=0.001) |
-| **Thalidomide** (antiangiogenic) | Open-label randomized controlled trial (RCT): **25 mg four times daily × 4 months** vs. iron 100 mg daily, ≥12-mo follow-up; entry required ≥6 bleeding episodes (positive immunoassay fecal occult blood test) | ≥50% reduction in bleeding episodes in **20/28 (71%) vs. 1/27 (4%)** on iron (*p*<0.001). **Adverse events (fatigue, constipation, somnolence) in 73% vs. 34%** |
+| **Octreotide long-acting release (LAR) / lanreotide** — for *refractory* bleeding as defined in the threshold table above | Depot **octreotide LAR intramuscular (IM) monthly** (dose not stated) or **lanreotide 90 mg monthly**, mean 12 months (range 6–36) | 15-patient series (stomach, small bowel, colon): transfusion requirement **10 (6–24) → 2 (0–14)** (*P*<0.001); patients with a bleeding episode **73% → 20%** (*p*=0.001) |
+| **Thalidomide** (antiangiogenic) | Open-label randomized controlled trial (RCT), gastrointestinal vascular malformations (mostly small bowel): **25 mg four times daily × 4 months** vs. iron 100 mg daily, ≥12-mo follow-up; entry required ≥6 bleeding episodes (positive immunoassay fecal occult blood test) | ≥50% reduction in bleeding episodes in **20/28 (71%) vs. 1/27 (4%)** on iron (*p*<0.001). **Adverse events (fatigue, constipation, somnolence) in 73% vs. 34%** |
 | **Thalidomide** — after **endoscopic** therapy fails | **200 mg daily × 4 months** | **9/12 (75%)** benefited; mean Hb **6.5 → 12.1 g/dL**; **3 withdrawals** for adverse effects |
 | **Hormonal therapy** | — | **Not effective** — RCT vs. placebo showed a nonsignificant 7% difference in rebleeding after a mean 412 days; meta-analysis gives it no support |
 
@@ -126,7 +126,7 @@ sources: [acg-2015-small-bowel-bleeding]
 - In **massive** SBB, surgery may be useful; **tattoo the lesion before surgery** to localize it (Recommendation 28 · strong, low), and have **intraoperative enteroscopy (IOE) available** at the procedure to localize and treat (Recommendation 29 · conditional, low).
 - Angiographic option: catheter placed at angiography is left in place; at laparotomy, methylene blue injected through it highlights the segment to resect.
 - Multiple (diffuse) angioectasias are usually treated endoscopically at operation — rebleeding expected to be similar to deep/push enteroscopy; no long-term follow-up data.
-- IOE as a diagnostic test (yield, mortality, who qualifies): [[small-bowel-bleeding#Intraoperative Enteroscopy (IOE)]].
+- IOE as a diagnostic test: [[small-bowel-bleeding#Intraoperative Enteroscopy (IOE)]].
 
 ## See Also
 
