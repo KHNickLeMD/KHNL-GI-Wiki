@@ -3,9 +3,9 @@ title: "Small Bowel Bleeding"
 category: diagnostic-schema
 tags: [small-bowel, gi-bleeding, obscure-gi-bleeding, mid-gi-bleeding, capsule-endoscopy, deep-enteroscopy, angioectasia, vce, dbe, iron-deficiency-anemia]
 created: 2026-05-19
-updated: 2026-11-21
-quality_reviewed: 2026-11-21
-verified: 2026-11-21
+updated: 2026-12-26
+quality_reviewed: 2026-12-26
+verified: 2026-12-26
 sources: [acg-2015-small-bowel-bleeding, aga-2020-ida, asge-2017-small-bowel-bleeding]
 ---
 
@@ -139,7 +139,7 @@ sources: [acg-2015-small-bowel-bleeding, aga-2020-ida, asge-2017-small-bowel-ble
     - Does not apply (VCE may be indicated) with: symptoms suggesting small bowel disease; higher risk of small bowel pathology (e.g., propensity for angioectasias); anticoagulant or antiplatelet use; anemia refractory to adequate iron; hospitalized patients with acute or acute-on-chronic anemia.
 
 > [!pearl] Many "small bowel" sources are within reach of a standard scope
-> Repeat EGD finds a source in 2–25% and repeat colonoscopy in 6–23% ([[acg-2015-small-bowel-bleeding]]). A source within reach of a standard EGD was found in 26% of push enteroscopy studies and 13.1% of [[device-assisted-enteroscopy|device-assisted enteroscopy (DAE)]] patients ([[asge-2017-small-bowel-bleeding]]). Large hiatal hernias, hematemesis and NSAID use raise the yield of repeat EGD.
+> Repeat EGD finds a source in 2–25% and repeat colonoscopy in 6–23% ([[acg-2015-small-bowel-bleeding]]). A source within reach of a standard EGD was found in 26% of patients in push enteroscopy studies and 13.1% of [[device-assisted-enteroscopy|device-assisted enteroscopy (DAE)]] patients ([[asge-2017-small-bowel-bleeding]]). Large hiatal hernias, hematemesis and NSAID use raise the yield of repeat EGD.
 
 ### Step 2: Small Bowel Evaluation
 
@@ -289,7 +289,7 @@ flowchart TD
 - **Better for masses:** CTE detected 9/9 small bowel tumors vs 3/9 for VCE (ACG); 16/17 vs 6/17 (ASGE).
 - **VCE better for vascular lesions** (ACG). Pooled yield: CTE 40% vs VCE 53% (18 studies).
 - **Complementary:**
-  - CTE after a nondiagnostic VCE was positive in 50%.
+  - CTE after a nondiagnostic VCE was positive in 50% of patients with overt small bowel bleeding.
   - VCE after a negative CTE was positive in 57%.
 - Also screens for capsule contraindications: 11% were excluded from VCE for high-grade strictures on MRE ([[acg-2015-small-bowel-bleeding]]).
 - Multiphase CTE can show whether antegrade or retrograde DAE fits better ([[asge-2017-small-bowel-bleeding]]).
@@ -297,7 +297,7 @@ flowchart TD
 ### CT Angiography (CTA)
 
 - Multiphasic CT without oral contrast. The patient must be actively bleeding at the time of the scan.
-- Pooled sensitivity 89%, specificity 85% (9 studies, 198 patients).
+- Pooled sensitivity 89%, specificity 85% for acute GI bleeding anywhere in the GI tract (9 studies, 198 patients).
 - One study of 86 CTAs: 64 negative, of whom 92% needed no further intervention; no negative CTA was followed by a positive conventional angiogram within 24 h ([[acg-2015-small-bowel-bleeding]]).
 
 ### Tagged RBC Scintigraphy (⁹⁹ᵐTc-labeled RBCs)
@@ -384,7 +384,7 @@ flowchart TD
 - Bleeding persists or recurs, or the lesion cannot be localized → consider iron, somatostatin analogs or antiangiogenic therapy (ACG Rec 26 · strong, moderate).
 - ASGE: octreotide and low-dose thalidomide for patients who are not candidates for endoscopic therapy or who keep bleeding after it.
 - **[[somatostatin-analogs|Somatostatin analogs]]** (ACG):
-  - Refractory bleeding (>5 U within 3 months) was treated with depot octreotide long-acting release intramuscularly monthly, or lanreotide 90 mg monthly, for a mean of 12 months (range 6–36).
+  - Refractory bleeding (>5 U within 3 months after conventional treatment) was treated with depot octreotide long-acting release intramuscularly monthly, or lanreotide 90 mg monthly, for a mean of 12 months (range 6–36).
   - Octreotide protocol in a 98-patient series: 100 µg subcutaneously three times daily for 1 month, plus depot 20 mg monthly for 6 months starting at 2 weeks.
   - Predictors of poor response: age >65 y, male sex, antiplatelet therapy, chronic obstructive pulmonary disease, chronic renal failure.
 - **Thalidomide** (ACG):

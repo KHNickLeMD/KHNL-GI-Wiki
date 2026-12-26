@@ -28,6 +28,37 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
   - **Gate:** 0 ABSENT/OTHER/NOMATCH.
   - **Fix every copy:** card `tenapanor` [e2b002] tested "after OTC and FDA-approved agents, alone or combined, fail" and "approved only for IBS-C". Both were rewritten from the source; `page_updated:` was left unbumped. [[aga-2026-refractory-constipation]] states it correctly.
 - [[uc-vs-crohns-comparison]]: re-reviewed (sonnet) against ACG 2025 UC and ACG 2025 Crohn's, with PDF pp1–32 of each read rendered. About 60 claims were checked, including the FAR-flagged 6%–14% location change (KC 5), and 0 errors were found. No change was needed. `quality_reviewed:` and `verified:` set to 2026-12-26.
+- [[small-bowel-bleeding]]: re-reviewed (sonnet) against ACG 2015 (pp1–17), ASGE 2017 (pp1–10) and AGA 2020 IDA (pp3–8), all rendered. About 190 claims were checked, including all three Mermaid flowcharts, which are new-style and match ASGE Figure 1 and ACG Figures 2–3. `quality_reviewed:` and `verified:` set to 2026-12-26.
+  - **Fixes (all minor):**
+    - 26% → "of patients in push enteroscopy studies" (it had read as "of studies").
+    - CTE 50% yield scoped to overt small bowel bleeding.
+    - CTA 89%/85% scoped to acute GI bleeding anywhere in the tract.
+    - Refractory bleeding ">5 U within 3 months" given its "after conventional treatment" qualifier.
+  - **Verification:** a fresh sonnet verifier checked the changed lines and found 0 errors.
+  - **Gate:** 0 ABSENT/OTHER/NOMATCH.
+  - **Copies:** none in the wiki or the deck.
+  - **For triage:** the body is about 3,700 words, over the 2,500 ceiling, so it is a slim candidate for a later pass.
+- [[acute-diarrhea]]: re-reviewed (sonnet) against ACG 2016 (pp1–20), IDSA 2017 (all recommendations and Tables 1–7) and AGA 2020 probiotics Rec 7. About 170 claims were checked. `quality_reviewed:` and `verified:` set to 2026-12-26.
+  - **Fidelity error (management, superseded):** the traveler's-diarrhea regimens said "any regimen may be combined with loperamide", next to azithromycin for dysentery or febrile diarrhea. That is ACG Table 4. The newer IDSA Rec 47 says avoid loperamide with fever or inflammatory diarrhea, and IDSA wins; the line now says both.
+  - **Scope fixes:**
+    - Dehydration assessment applies at all ages (IDSA Rec 5), not only young and old.
+    - Enteric fever trigger: food prepared by people with recent endemic exposure added (Rec 4).
+    - *Yersinia*: "fever with epidemiologic risk", with raw pork as an example, and "especially school-aged children" for the right lower quadrant pain (Rec 10a).
+    - Rec 32 restored as a combination (immunocompromised with severe illness **and** bloody diarrhea).
+    - Rec 13 split: *C. difficile* testing applies to antimicrobial-treated travelers and carries no 14-day condition.
+  - **Conflicts surfaced:**
+    - The ACG flowchart's empiric azithromycin for non-travel febrile dysentery vs IDSA Rec 30.
+    - ACG Rec 12 (no endoscopy after a negative workup) vs IDSA Rec 24.
+  - **Decision gaps filled from IDSA:**
+    - Loperamide may be given to immunocompetent adults with watery diarrhea (Rec 47; weak, moderate).
+    - *C. difficile* testing in persistent unexplained diarrhea without risk factors (Rec 18; weak, low).
+    - Imaging for invasive *Salmonella*/*Yersinia* complications (Rec 25).
+    - Follow-up stool testing not recommended (Rec 26).
+    - Adult ORS 2–4 L (Table 7).
+  - **Verification:** a fresh sonnet verifier checked the changed lines and found 1 minor finding (the *Yersinia* qualifier), which was fixed.
+  - **Gate:** 0 ABSENT/OTHER. NOMATCH ×2 were cross-source comparison lines (ACG Figure 1 vs IDSA cutoff; ACG Rec 11/12 plus the IDSA conflict), with each side confirmed by the reviewer.
+  - **Fix every copy:** card `acute-diarrhea` [ad9016] Back Extra carried the bare "any regimen may be combined with loperamide". The IDSA caveat was added; `page_updated:` was left unbumped. [[acg-2016-acute-diarrhea]] quotes the ACG footnote verbatim, which is correct as ACG's text. The HIV card [0a0007] states the Rec 32 combination correctly.
+- **Deferred for budget:** [[primary-sclerosing-cholangitis]] (10 sources) was passed over for the 4-source [[endoscopic-hemostasis]].
 
 ---
 

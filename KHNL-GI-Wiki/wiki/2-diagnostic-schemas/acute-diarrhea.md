@@ -3,9 +3,9 @@ title: "Acute Diarrhea"
 category: diagnostic-schema
 tags: [diarrhea, infectious-diarrhea, travelers-diarrhea, gastroenteritis, acute, dysentery, loperamide, antibiotic, prevention]
 created: 2026-05-19
-updated: 2026-11-21
-quality_reviewed: 2026-11-21
-verified: 2026-11-21
+updated: 2026-12-26
+quality_reviewed: 2026-12-26
+verified: 2026-12-26
 sources: [acg-2016-acute-diarrhea, idsa-2017-infectious-diarrhea, aga-2020-probiotics, acg-2021-cdiff]
 ---
 
@@ -148,12 +148,15 @@ flowchart TD
 > ACG 2016 Figure 1 allows ≤48 h of [[loperamide]] in non-travel watery diarrhea with fever ≥101°F for <72 h. The newer IDSA 2017 says to avoid loperamide at any age with fever, inflammatory diarrhea, or possible [[toxic-megacolon|toxic megacolon]] (Rec 47; strong, low) — IDSA wins ([[idsa-2017-infectious-diarrhea]]).
 
 - ACG branches on "no or low-grade fever (≤100°F)" vs "fever (≥101°F)"; temperatures between those two cutoffs fall on neither branch. The IDSA travel cutoff (≥38.5°C) is a separate rule — don't cross-apply.
+- ACG's empiric azithromycin for non-travel severe febrile dysentery (after microbiologic assessment) conflicts with the newer IDSA Rec 30: no empiric antibiotics for bloody diarrhea in immunocompetent people awaiting results, except the listed groups ([[#Empiric Antibiotics]]). IDSA wins.
 
 ### Persistent Diarrhea (14–30 Days)
 
 - Stool culture and/or culture-independent testing, then treatment directed to the cause (ACG Figure 1).
-- **Not recommended:** serologic and clinical laboratory testing (ACG Rec 11; strong, very low); endoscopy once the stool workup is negative (ACG Rec 12; strong, very low).
-- Travelers with diarrhea ≥14 days → test for intestinal parasites; test for *C. difficile* if antimicrobials in the preceding 8–12 weeks; consider IBD and [[postinfectious-ibs|postinfectious IBS]] (IDSA Rec 13; strong, moderate).
+- **Not recommended:** serologic and clinical laboratory testing (ACG Rec 11; strong, very low); endoscopy once the stool workup is negative (ACG Rec 12; strong, very low) — the newer IDSA Rec 24 below says consider it in listed groups; IDSA wins.
+- Travelers with diarrhea ≥14 days → test for intestinal parasites (IDSA Rec 13; strong, moderate).
+- Travelers treated with antimicrobials in the preceding 8–12 weeks → test for *C. difficile* (IDSA Rec 13).
+- Also consider gastrointestinal disease, including IBD and [[postinfectious-ibs|postinfectious IBS]] (IDSA Rec 13).
 - Reassess fluid/electrolyte balance, nutrition, and antimicrobial dose and duration (IDSA Rec 29; strong, high). No empiric antibiotics for persistent watery diarrhea ≥14 days (IDSA Rec 36; strong, low).
 - **Endoscopy or proctoscopy — consider** (IDSA Rec 24; strong, low) in:
   - persistent, unexplained diarrhea with AIDS
@@ -178,13 +181,15 @@ Most uncomplicated acute watery diarrhea needs no testing.
 | Fever, bloody or mucoid stools, severe abdominal cramping or tenderness, or sepsis signs | Stool testing for *Salmonella*, *Shigella*, *Campylobacter*, *Yersinia*, *C. difficile*, STEC | IDSA Rec 8 (strong, moderate) |
 | Uncomplicated TD | No testing unless treatment is indicated | IDSA Rec 13 (strong, moderate) |
 | Immunocompromised | Broad: culture, viral studies, parasite examination; AIDS with persistent diarrhea → add *Cryptosporidium*, *Cyclospora*, *Cystoisospora*, microsporidia, *M. avium* complex, CMV | IDSA Rec 12 (strong, moderate) |
-| Age >2 y with diarrhea after antimicrobials, or healthcare-associated diarrhea | *C. difficile* testing may be considered — one diarrheal specimen; method on [[clostridioides-difficile]] | IDSA Rec 18 (weak, high) |
+| Age >2 y with diarrhea after antimicrobials, or healthcare-associated diarrhea | *C. difficile* testing may be considered (weak, high); also may be considered in persistent diarrhea without an etiology or recognized risk factors (weak, low) — one diarrheal specimen; method on [[clostridioides-difficile]] | IDSA Rec 18 |
 | Large-volume rice-water stools, salty/brackish water, raw shellfish, or cholera-endemic travel ≤3 days before onset | *Vibrio* | IDSA Rec 10 (strong, low) |
-| Persistent abdominal pain (right lower quadrant pain mimicking appendicitis), or fever with raw-pork exposure | *Yersinia enterocolitica* | IDSA Rec 10 (strong, low) |
+| Persistent abdominal pain (especially school-aged children with right lower quadrant pain mimicking appendicitis), or fever with epidemiologic risk for yersiniosis (e.g., infants exposed to raw or undercooked pork) | *Yersinia enterocolitica* | IDSA Rec 10 (strong, low) |
 | Infant <3 mo; septicemia; suspected enteric fever; systemic infection; immunocompromised; hemolytic anemia; febrile illness after travel to (or contact with travelers from) enteric-fever areas | **Blood cultures** | IDSA Rec 9 (strong, moderate) |
 
 - Bloody stools are **not** an expected feature of *C. difficile* (IDSA Rec 8).
-- Enteric fever: think of it in a febrile traveler from an endemic area (diarrhea uncommon) or with *Salmonella* Typhi/Paratyphi laboratory exposure (IDSA Rec 4) → workup on [[salmonella-infection]], [[fever-returning-traveler]].
+- Enteric fever: think of it in a febrile person with travel to an endemic area (diarrhea uncommon), who ate food prepared by people with recent endemic exposure, or with *Salmonella* Typhi/Paratyphi laboratory exposure (IDSA Rec 4) → workup on [[salmonella-infection]], [[fever-returning-traveler]].
+- Imaging (ultrasonography, computed tomography or magnetic resonance imaging) may be considered for aortitis, mycotic aneurysm, peritonitis, free air, toxic megacolon or extravascular foci in older people with invasive *Salmonella* or *Yersinia* infection if fever or bacteremia persists despite adequate antimicrobials, or with underlying atherosclerosis or recent-onset chest, back or abdominal pain (IDSA Rec 25; weak, low).
+- Follow-up stool testing after diarrhea resolves — not recommended in most people (IDSA Rec 26; strong, moderate); local health authorities recommend serial stool cultures in certain situations to enable return to child care, employment or group social activities.
 
 ### Which Test
 
@@ -208,7 +213,7 @@ Most uncomplicated acute watery diarrhea needs no testing.
 ## Red Flags / Alarm Features
 
 - **Severe dehydration, shock, altered mental status, oral rehydration failure, or ileus** → isotonic intravenous (IV) fluids (IDSA Rec 41; strong, high; ileus strong, moderate).
-- **Young children and older adults** → assess for dehydration; highest risk of life-threatening illness and death (IDSA Rec 5; strong, high).
+- **All ages** → assess for dehydration, which raises the risk of life-threatening illness and death, especially in young children and older adults (IDSA Rec 5; strong, high).
 - **Bloody stools, fever, sepsis, immunocompromise, symptoms >7 days** → test ([[#Who to Test]]); empiric antibiotics only per [[#Empiric Antibiotics]].
 - **Known STEC** (especially Shiga toxin 2 or bloody diarrhea) → frequent hemoglobin, platelets, electrolytes, blood urea nitrogen, creatinine; smear for red-cell fragments if HUS suspected (IDSA Rec 23; strong, high) → [[shiga-toxin-producing-e-coli]].
 - **Food handler, health-care or child-care worker** → follow jurisdictional reporting and infection-control rules (IDSA Rec 2; strong, high).
@@ -224,14 +229,14 @@ Most uncomplicated acute watery diarrhea needs no testing.
 
 - Most adults keep up with water, juices, sports drinks, soups and saltine crackers (ACG Rec 5).
 - **Balanced oral rehydration solution (ORS)** — sodium 60–75 mEq/L, glucose 75–90 mmol/L — for the elderly with severe diarrhea and any traveler with cholera-like watery diarrhea (ACG Rec 5; strong, moderate).
-- Reduced-osmolarity ORS = first line for mild–moderate dehydration at any age, any cause (IDSA Rec 39; strong, moderate); isotonic IV fluids (lactated Ringer's, normal saline) per [[#Red Flags / Alarm Features]] (IDSA Rec 41).
+- Reduced-osmolarity ORS = first line for mild–moderate dehydration at any age, any cause (IDSA Rec 39; strong, moderate) — adolescents and adults (≥30 kg): ORS 2–4 L (IDSA Table 7); isotonic IV fluids (lactated Ringer's, normal saline) per [[#Red Flags / Alarm Features]] (IDSA Rec 41).
 - Resume an age-appropriate usual diet during or right after rehydration (IDSA Rec 45; strong, low).
 
 ### Symptomatic Agents
 
 | Agent | Use | Source |
 |---|---|---|
-| [[loperamide\|Loperamide]] | 4 mg, then 2 mg after each loose stool; ≤8 mg/day (≤16 mg/24 h with a TD antibiotic); not >48 h. Adjunct to antibiotics for TD (Rec 8; strong, moderate). **Not** for age <18 y (strong, moderate) or with fever, inflammatory diarrhea or possible toxic megacolon (strong, low) | ACG Rec 8, Table 4; IDSA Rec 47 |
+| [[loperamide\|Loperamide]] | 4 mg, then 2 mg after each loose stool; ≤8 mg/day (≤16 mg/24 h with a TD antibiotic); not >48 h. Adjunct to antibiotics for TD (Rec 8; strong, moderate). May be given to immunocompetent adults with acute watery diarrhea (IDSA; weak, moderate). **Not** for age <18 y (strong, moderate) or with fever, inflammatory diarrhea or possible toxic megacolon (strong, low) | ACG Rec 8, Table 4; IDSA Rec 47 |
 | Bismuth subsalicylate (BSS) — treatment | 30 mL (525 mg) liquid or 2 tablets (263 mg each), chewed, every 30–60 min; ≤8 doses/24 h. Cuts stools passed by ~40% | ACG Rec 7 (strong, high) |
 | BSS — contraindications | Other salicylates already taken; IBD or human immunodeficiency virus (HIV) infection (bismuth encephalopathy). Black stool and tongue are harmless | [[acg-2016-acute-diarrhea]] |
 | Adsorbents (kaolin, pectin, charcoal, attapulgite) | Not recommended — change stool form, not duration | [[acg-2016-acute-diarrhea]] |
@@ -258,7 +263,7 @@ Most uncomplicated acute watery diarrhea needs no testing.
 | Persistent watery diarrhea ≥14 days | **Avoid** | IDSA Rec 36 (strong, low) |
 | Moderate–severe TD; severe travel-associated dysentery with fever | **Yes** — regimens below; dysentery → azithromycin (flowchart) | ACG Rec 9, Figure 1 |
 | Bloody diarrhea, immunocompetent, awaiting results | **No** (strong, low), except (weak, low): infant <3 mo with suspected bacterial cause · ill patient with fever documented in a medical setting, abdominal pain, bloody diarrhea and bacillary dysentery (frequent scant bloody stools, fever, cramps, tenesmus) presumed [[shigellosis\|*Shigella*]] · recent international travel with temperature ≥38.5°C and/or sepsis signs | IDSA Rec 30 |
-| Immunocompromised, severe illness, bloody diarrhea | **Consider** | IDSA Rec 32 (strong, low) |
+| Immunocompromised with severe illness **and** bloody diarrhea | **Consider** | IDSA Rec 32 (strong, low) |
 | Sepsis with suspected enteric fever | **Broad-spectrum**, after blood, stool and urine cultures; narrow on susceptibilities | IDSA Rec 34 (strong, low; narrowing strong, high) |
 | Asymptomatic contacts | **No** — infection-control measures only | IDSA Rec 33, 37 (strong, moderate) |
 
@@ -281,7 +286,7 @@ Most uncomplicated acute watery diarrhea needs no testing.
 *FQ = fluoroquinolone · ETEC = enterotoxigenic Escherichia coli*
 
 - Single dose not resolved after 24 h → complete a 3-day course (Table 4). 3-day therapy for fever or dysentery; *Shigella dysenteriae* may need 5 days ([[acg-2016-acute-diarrhea]]).
-- Any regimen may be combined with loperamide (≤16 mg/24 h).
+- ACG Table 4: any regimen may be combined with loperamide (≤16 mg/24 h). The newer IDSA Rec 47 says avoid loperamide with fever or inflammatory diarrhea — so not with febrile diarrhea or dysentery (IDSA wins).
 - **Chemoprophylaxis** — may be considered in high-risk groups, short term only (ACG Rec 18; strong, high): protective efficacy 67% for rifaximin, 88% for FQs; FQ concerns = resistance, tendinopathy, *C. difficile*.
 - BSS prophylaxis (ACG Rec 16; strong, high): 2 tablets four times daily (2.1 g/day) at meals and bedtime, ≥60% protection; trips up to 2 weeks only; for travelers without contraindications who can keep to the dosing.
 
