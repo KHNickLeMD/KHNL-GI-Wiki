@@ -6,6 +6,67 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-26] lint | 06:00 lint pass ($10 cap)
+
+**Ingest:** nothing qualified.
+- `git status` was clean after `git pull --rebase`: no untracked `raw/` files from the inbox sync, nothing to commit. No `raw/` file was added in any commit since 2026-12-24.
+- No source page carries `ingest: partial`.
+- The remaining unreferenced files are the known set: 7 USMSTF/ASGE twins, NCCN ×3 (EULA skip), IANS 2024 (no text layer) and the gated lectures, which await Nick's pick by name. Backlog mode stays off.
+
+**Daily fetch:** nothing downloaded. Every scores and guidelines row in `needed-sources.md` is 🔒 or 🌐. The two "in `raw/`" rows are NCCN files (EULA skip). No label rows are open.
+
+**Quality review** (`review-queue.py`). The NCCN-cited never-reviewed and verify-only rows were skipped pending Nick's EULA decision, including esophageal-adenocarcinoma, proton-pump-inhibitors and gastrointestinal-stromal-tumor. Work started at the first `re-review` rows.
+
+- [[hiv-aids-related-diarrhea]]: re-reviewed (sonnet) against IDSA 2017, ACG 2016 and ASGE 2010. A fresh sonnet verifier checked about 90 claims, with every sign-dependent claim read on the rendered page, and found 0 errors. `quality_reviewed:` and `verified:` set to 2026-12-26.
+  - **Fixes:**
+    - IDSA Rec 27 force restored ("reevaluation *may be indicated*").
+    - Bismuth line now reads "concern that excessive absorption causes encephalopathy" (ACG "fear of").
+    - The scope line was a maintainer note and now reads as a reader-facing statement.
+    - Mermaid blood-culture box scoped to "if immunocompromised" (Rec 9 population, the verifier's optional point).
+  - **Decision gaps filled:** *Campylobacter* and nontyphoidal *Salmonella* rows in Pathogen-Directed Therapy (IDSA Table 6 and its footnote b, treatment in immunocompromised hosts).
+  - **Contradiction surfaced:** ACG 2016 Rec 6 (against probiotics except postantibiotic illness) vs IDSA 2017 Rec 49; the newer IDSA position stays.
+  - **Gate:** `fidelity-check.py` found 0 ABSENT/OTHER/NOMATCH. All 7 SIGN lines were read rendered by the verifier.
+  - **Copies:** [[acute-diarrhea]]'s terse bismuth line is not wrong, so it was left. The card file carries none of the changed wording.
+- [[low-fodmap-diet]]: re-reviewed (sonnet) against AGA 2022 diet CPU in full, plus ACG 2018 and AGA 2018. A fresh sonnet verifier checked about 75 claims, including every Mermaid box and arrow on rendered pp4–5, and found 0 errors. `quality_reviewed:` and `verified:` set to 2026-12-26.
+  - **Fidelity error:** "eating-disorder and malnutrition screening: on [[irritable-bowel-syndrome]]" pointed to content that page lacks. It was replaced with the BPA 2 screening block: dietary history for disordered eating and ARFID, the 2-question Malnutrition Screening Tool, and the Figure 1 referral path.
+  - **Added:** BPA 1 candidate (insight and motivation; dietitian referral) and the BPA 4 ≥3-day food and symptom diary. Figure 1's no-dietitian branch was also added (traditional advice plus resources).
+  - **ACG wording corrected:** the committee view "favors" a trained GI dietitian became "requires" one, with "not evidence-based" kept beside it.
+  - **Gate:** 0 ABSENT/OTHER/NOMATCH. FAR ×2 (>80%) read on rendered Figure 2.
+  - **Copies:** no other wiki copies. The card file is AGA-sourced and unaffected.
+  - **For triage:** [[irritable-bowel-syndrome]] has no pre-restriction eating-disorder screening line. A one-line link to [[low-fodmap-diet#Who Is a Candidate]] would close it in a later pass.
+- [[tegaserod]]: re-reviewed (sonnet) against AGA 2022 IBS-C and ACG IBS (Table 2, plus supplement Table 2). A fresh sonnet verifier checked about 75 claims, with every sign-dependent claim read rendered, and found 0 errors. `quality_reviewed:` and `verified:` set to 2026-12-26.
+  - **Fidelity error (management):** "**Men and women ≥65 y** — outside the approved population" implied that men under 65 are eligible. It now reads "Men, and women ≥65 y" (approved for women <65 only).
+  - **Other fixes:**
+    - "Basis for the ≤1 cutoff" relabelled "Risk-factor data", because the guideline never calls the 14-patient finding the basis.
+    - The 6 mg-only pain/discomfort finding is scoped to one 12-week trial (n=881), in which both doses met the primary global-relief endpoint.
+    - "Risk predominantly in patients with prior CV events or risk factors" split from the epidemiological studies and credited to the later review of trial data (AGA).
+  - **Gate:** 0 ABSENT/OTHER/NOMATCH.
+  - **Noted, not changed:** AGA's 2007 event subtypes add to 14 against its stated 13. The page copies AGA as printed.
+  - **Fix every copy:**
+    - Card `tegaserod` [7e9a03] Back Extra carried the unscoped 6 mg claim and was fixed; `page_updated:` was left unbumped.
+    - No wiki copies: [[irritable-bowel-syndrome]], [[acg-2020-ibs]], [[aga-2022-ibs-c]] and `index.md` all correctly say women <65.
+- [[postural-orthostatic-tachycardia-syndrome]]: re-reviewed (sonnet) against AGA 2025 hEDS (PDF pp1–9 rendered) and AGA 2024 CVS. The reviewer wrote none of the page and checked all of it against the raw files, including the ≥30/≥40 beats/min thresholds, the fluid and salt targets, Table 2 and the BPA numbers. It found no fidelity errors, so no change was needed. The 2026-12-24 edits were wording and link changes. `quality_reviewed:` and `verified:` set to 2026-12-26.
+  - The reviewer flagged the CVS ≥4 vs >4 episodes/yr inconsistency. It is already surfaced on [[cyclic-vomiting-syndrome]] and [[aga-2024-cvs]].
+
+**Stalest pages** (the 7 stalest all cite NCCN and were skipped):
+- [[tenapanor]]: prucalopride linked inline. Structure, abbreviations, See Also and Sources were in order. `updated:` bumped.
+- [[uc-vs-crohns-comparison]]: `---` separator added before See Also, otherwise in order. `updated:` bumped.
+- [[low-fodmap-diet]]: covered by the quality review above.
+
+**Slim long pages:** nothing kept.
+- [[polypectomy]] (5,470 words) waits on Nick's malignant-polyp decision, and [[liver-transplantation]] (4,692) needs new owner pages, a design call.
+- A sonnet slim of [[celiac-disease]] cut only 4,640 → 4,508 words but reworded 28 clinical lines, one of which dropped the qualifier "already" on a GFD. It was reverted: re-verifying that many lines costs more than the cut is worth.
+- The page can only get under the ceiling if a `refractory-celiac-disease` owner page (none exists yet) is created (source [[aga-2022-refractory-celiac]]) and the refractory block moved there. This is for Nick's triage.
+- The slim subagent also noticed that the celiac pitfall says AGA 2022 gives no steroid taper schedule, while the therapy table lists prednisone "slow taper over several months". This was not checked this pass and is for the next celiac review.
+
+**Expand stubs:** nothing qualified, because no stubs exist.
+
+**Coverage gaps:** nothing filled. All three queued rows still carry Nick's "decide first" flag.
+
+**Health:** no broken table-cell alias pipes.
+
+---
+
 ## [2026-12-26] update | Card pass — dedup, re-carding 13 re-verified pages, card quality review
 
 **Dedup:** `anki-dupes.mjs` found 0 unjudged candidate pairs.

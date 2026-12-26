@@ -3,10 +3,10 @@ title: "HIV/AIDS-Related Diarrhea"
 category: diagnostic-schema
 tags: [hiv, aids, diarrhea, opportunistic-infections, cd4, immunocompromised]
 created: 2026-06-08
-updated: 2026-12-24
+updated: 2026-12-26
 sources: [acg-2016-acute-diarrhea, asge-2010-diarrhea, idsa-2017-infectious-diarrhea]
-quality_reviewed: 2026-11-20
-verified: 2026-11-20
+quality_reviewed: 2026-12-26
+verified: 2026-12-26
 ---
 
 ## Contents
@@ -27,7 +27,7 @@ verified: 2026-11-20
 
 - Diarrhea in a person with human immunodeficiency virus (HIV) infection or acquired immunodeficiency syndrome (AIDS): wider infectious differential than in immunocompetent hosts; endoscopy with biopsy may find a pathogen despite negative stool studies ([[asge-2010-diarrhea|American Society for Gastrointestinal Endoscopy (ASGE) 2010]]).
 - Duration terms ([[idsa-2017-infectious-diarrhea|Infectious Diseases Society of America (IDSA) 2017]]): acute <7 days · prolonged 7–13 days · **persistent 14–29 days** · chronic ≥30 days.
-- Scope: what the gastrointestinal (GI) infectious-diarrhea guidelines cover. The full CD4-stratified opportunistic-infection differential and its treatment are outside this page's sources.
+- Scope: what the gastrointestinal (GI) infectious-diarrhea guidelines cover. These guidelines give no full CD4-stratified differential and no *Mycobacterium avium* complex or cytomegalovirus treatment regimen.
 
 ## Differential Diagnosis
 
@@ -54,7 +54,7 @@ verified: 2026-11-20
 - Lymphoma — proximal-colon yield in [[#Key Tests]].
 - Noninfectious ([[idsa-2017-infectious-diarrhea|IDSA]]):
   - Adverse effects of antiretroviral therapy or chemotherapy.
-  - No response to initial therapy → reevaluate, including lactose intolerance (Rec 27, weak/low).
+  - No response to initial therapy → clinical and laboratory reevaluation may be indicated, including for lactose intolerance (Rec 27, weak/low).
   - Symptoms ≥14 days, no source found → consider [[inflammatory-bowel-disease|inflammatory bowel disease (IBD)]] and [[irritable-bowel-syndrome|irritable bowel syndrome (IBS)]] (Rec 28, strong/moderate).
 - General causes of [[acute-diarrhea|acute diarrhea]] and [[chronic-diarrhea|chronic diarrhea]] still apply.
 
@@ -62,7 +62,7 @@ verified: 2026-11-20
 
 ```mermaid
 flowchart TD
-    A(["Diarrhea in a person with HIV"]) --> B["Stool and laboratory tests first<br/>(ASGE Rec 1: moderate quality)<br/>Stool culture, viral studies, parasite exam<br/>(IDSA Rec 12: strong/moderate)<br/>Blood cultures (IDSA Rec 9: strong/moderate)"]
+    A(["Diarrhea in a person with HIV"]) --> B["Stool and laboratory tests first<br/>(ASGE Rec 1: moderate quality)<br/>Stool culture, viral studies, parasite exam<br/>(IDSA Rec 12: strong/moderate)<br/>Blood cultures if immunocompromised<br/>(IDSA Rec 9: strong/moderate)"]
     B -- "AIDS with persistent diarrhea<br/>(IDSA Rec 12: strong/moderate)" --> C["Add Cryptosporidium, Cyclospora,<br/>Cystoisospora, microsporidia, MAC, CMV"]
     B -- "Nondiagnostic<br/>(ASGE Rec 8: suggest, low quality)" --> D["Flexible sigmoidoscopy or colonoscopy"]
     C -- "Persistent, unexplained<br/>(ASGE Rec 8; IDSA Rec 24: strong/low)" --> D
@@ -118,6 +118,8 @@ Not HIV, but the other immunocompromised host [[asge-2010-diarrhea|ASGE 2010]] a
 | *Cystoisospora belli* | TMP-SMX | Pyrimethamine; second-line ciprofloxacin or nitazoxanide | — |
 | Microsporidia other than *Enterocytozoon bieneusi* / *Vittaforma corneae* (disseminated non-ocular and intestinal) | Albendazole after starting cART and resolution of signs and symptoms | Not applicable | Effective cART — immune reconstitution may lead to response |
 | *E. bieneusi* or *V. corneae* | Fumagillin (recommended for *E. bieneusi* in HIV-infected adults) | Not applicable | Systemic fumagillin unavailable in the United States (US) |
+| [[campylobacter-infection\|*Campylobacter*]] | Azithromycin | Ciprofloxacin | Immunocompromised: reasonable to treat even if otherwise uncomplicated, despite lack of evidence (IDSA evidence summary) |
+| Nontyphoidal [[salmonella-infection\|*Salmonella*]] | With immunosuppression, consider antimicrobial therapy (usually not indicated if uncomplicated); if susceptible: ceftriaxone, ciprofloxacin, TMP-SMX, or amoxicillin | Not applicable | Invasive disease suspected or confirmed → ceftriaxone preferred over ciprofloxacin (resistance) |
 
 *Source: IDSA 2017 Table 6 ([[idsa-2017-infectious-diarrhea]]); it gives no doses. Microsporidia: expert consultation recommended.*
 
@@ -138,8 +140,9 @@ Default in [[idsa-2017-infectious-diarrhea|IDSA 2017]] is *no* empiric therapy; 
 
 ### Antidiarrheals
 
-- **Bismuth subsalicylate** — persons with HIV should not receive it: excessive absorption → bismuth encephalopathy ([[acg-2016-acute-diarrhea]]).
+- **Bismuth subsalicylate** — persons with HIV should not receive it: concern that excessive absorption causes bismuth encephalopathy ([[acg-2016-acute-diarrhea]]).
 - [[loperamide|Loperamide]] may be given to **immunocompetent adults** with acute watery diarrhea (Rec 47, weak/moderate) and [[probiotics]] may be offered to **immunocompetent** adults and children (Rec 49, weak/moderate); loperamide avoided at any age with inflammatory or febrile diarrhea where [[toxic-megacolon|toxic megacolon]] may result (Rec 47, strong/low).
+- Probiotics conflict: ACG 2016 recommends against them for acute diarrhea in adults except postantibiotic-associated illness (Rec 6, strong/moderate); the newer IDSA 2017 Rec 49 is stated above.
 
 ## See Also
 

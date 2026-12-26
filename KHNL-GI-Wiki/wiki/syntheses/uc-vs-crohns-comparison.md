@@ -3,7 +3,7 @@ title: "UC vs Crohn's Disease: Comparison"
 category: synthesis
 tags: [uc, crohns, ibd, comparison]
 created: 2026-05-16
-updated: 2026-11-20
+updated: 2026-12-26
 sources: [acg-2025-uc, acg-2025-crohns]
 quality_reviewed: 2026-11-20
 verified: 2026-11-20
@@ -58,6 +58,8 @@ verified: 2026-11-20
 |---|---|---|
 | **Guidance** | **Against** serologic antibody testing to establish or rule out UC (Recommendation 2) or to determine prognosis (Recommendation 3) — both strong recommendation, very low quality of evidence | Routine serologic markers **not indicated** to establish CD (KC 23) |
 | **Markers** | Perinuclear antineutrophil cytoplasmic antibody (pANCA) in up to 70%; negative anti-*Saccharomyces cerevisiae* antibody (ASCA) + elevated pANCA proposed for UC, but pooled sensitivity is low; pANCA–refractory UC link rests on limited evidence | Anti-glycan antibodies more prevalent in CD than UC but low sensitivity; combined serologic, genetic and inflammatory panels have not improved screening usefulness |
+
+---
 
 ## See Also
 

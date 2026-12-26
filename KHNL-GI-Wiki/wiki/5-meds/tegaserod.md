@@ -5,8 +5,8 @@ tags: [ibs, ibs-c, 5-ht4-agonist, serotonin]
 created: 2026-07-26
 updated: 2026-12-26
 sources: [acg-2020-ibs, aga-2022-ibs-c]
-quality_reviewed: 2026-11-20
-verified: 2026-11-20
+quality_reviewed: 2026-12-26
+verified: 2026-12-26
 ---
 
 ## Contents
@@ -53,12 +53,12 @@ verified: 2026-11-20
 ## Contraindications
 - **More than 1 CV risk factor — contraindicated** ([[acg-2020-ibs|ACG 2020]]: "It is contraindicated in patients with more than 1 CV risk factors").
 - **History of CV ischemic events** (MI, stroke, TIA, angina) — outside the FDA reapproval ([[aga-2022-ibs-c|AGA 2022]]).
-- **Men and women ≥65 y** — outside the approved population (adult women <65 y) ([[acg-2020-ibs|ACG 2020]]; [[aga-2022-ibs-c|AGA 2022]]).
-- *Basis for the ≤1 cutoff:* in the first adjudication of the trial database, **all 14 patients with confirmed CV ischemic events had ≥1 CV risk factor, and 11 had ≥2** ([[acg-2020-ibs]]).
+- **Men, and women ≥65 y** — outside the approved population (adult women <65 y) ([[acg-2020-ibs|ACG 2020]]; [[aga-2022-ibs-c|AGA 2022]]).
+- *Risk-factor data:* in the first adjudication of the trial database, **all 14 patients with confirmed CV ischemic events had ≥1 CV risk factor, and 11 had ≥2** ([[acg-2020-ibs]]).
 
 ## Dosing
 - **6 mg twice daily** — the currently approved dose ([[acg-2020-ibs|ACG 2020]]; [[aga-2022-ibs-c|AGA 2022]]).
-- 2 mg twice daily was also studied: at 12 weeks only the 6 mg arm (not 2 mg) reported improvement in individual symptoms of pain/discomfort; 9 of the 11 randomized controlled trials (RCTs) in the Ford meta-analysis used 6 mg twice daily ([[acg-2020-ibs]]).
+- 2 mg twice daily was also studied: in one 12-week trial (n=881), both doses met the primary global-relief endpoint, but only 6 mg (not 2 mg) improved individual symptoms of pain/discomfort; 9 of the 11 randomized controlled trials (RCTs) in the Ford meta-analysis used 6 mg twice daily ([[acg-2020-ibs]]).
 - **Duration:** trials ran **12 weeks**.
 - **Retreatment:** recurrence of IBS-C symptoms after initial response to **4 weeks** of tegaserod → may benefit from a **second course** ([[aga-2022-ibs-c]]).
 
@@ -92,7 +92,8 @@ verified: 2026-11-20
 
 - 2007 analysis events (AGA): MI (n=3), stroke (n=3), CV death (n=1), unstable angina (n=6), TIA (n=1).
 - No evidence of increased proarrhythmic risk or platelet aggregation in these analyses ([[acg-2020-ibs]]).
-- Large epidemiological studies **failed to find a difference** in CV events vs matched non-users; risk occurred **predominantly in patients with prior CV ischemic events or known CV risk factors** ([[aga-2022-ibs-c]]).
+- Large epidemiological studies **failed to find a difference** in CV events vs matched non-users ([[aga-2022-ibs-c]]).
+- Later review of the trial data: risk occurred **predominantly in patients with prior CV ischemic events or known CV risk factors** ([[aga-2022-ibs-c]]).
 
 ## See Also
 

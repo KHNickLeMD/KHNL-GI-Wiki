@@ -3,9 +3,9 @@ title: "Postural Orthostatic Tachycardia Syndrome (POTS)"
 category: disease-script
 tags: [pots, dysautonomia, orthostatic-intolerance, dgbi, gastroparesis, motility, heds]
 created: 2026-10-17
-updated: 2026-12-24
-quality_reviewed: 2026-11-20
-verified: 2026-11-20
+updated: 2026-12-26
+quality_reviewed: 2026-12-26
+verified: 2026-12-26
 sources: [aga-2025-heds-gi, aga-2024-cvs]
 ---
 

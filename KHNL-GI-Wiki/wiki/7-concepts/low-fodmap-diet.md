@@ -3,10 +3,10 @@ title: "Low-FODMAP Diet"
 category: concept
 tags: [ibs, diet, fodmap, low-fodmap, dietitian, dgbi, functional]
 created: 2026-09-10
-updated: 2026-11-20
+updated: 2026-12-26
 sources: [aga-2022-diet-ibs, acg-2020-ibs, aga-2018-functional-gi-symptoms-ibd]
-quality_reviewed: 2026-11-20
-verified: 2026-11-20
+quality_reviewed: 2026-12-26
+verified: 2026-12-26
 ---
 
 ## Contents
@@ -35,12 +35,19 @@ verified: 2026-11-20
 ## Who Is a Candidate
 
 - **Entry criteria:** top box of the flowchart under [[#The 3 Phases]] (AGA 2022 Figure 2); not met → alternative treatment.
+- **Ideal patient (BPA 1):** has insight into meal-related symptoms and is motivated to make changes.
+  - Refer to a registered dietitian nutritionist (RDN) if willing to collaborate with one, or unable to make beneficial dietary changes alone.
 - **Poor candidates for a restrictive diet (BPA 2):** few culprit foods eaten, risk for malnutrition, food insecurity, eating disorder, or uncontrolled psychiatric disorder.
   - Diet already minimal in FODMAP-containing foods → little benefit from trialing the LFD.
-  - Eating-disorder and malnutrition screening: on [[irritable-bowel-syndrome]].
-- **Delivery:** a registered dietitian nutritionist (RDN) with gastrointestinal (GI) expertise — the LFD is complex, potentially costly, and many patients with IBS already eat a nutritionally inadequate diet ([[aga-2022-diet-ibs]]).
+- **Screen before restricting:**
+  - Careful dietary history for disordered eating and eating disorders, including avoidant/restrictive food intake disorder (ARFID) (BPA 2); practical questions in Table 1 of [[aga-2022-diet-ibs]].
+  - Consider malnutrition screening, e.g., Malnutrition Screening Tool (2 questions: appetite, weight loss); higher score → dietary restriction not appropriate, refer to RDN for nutritional assessment.
+  - Possible eating or psychiatric disorder → psychologist and/or psychiatrist, plus dietitian; confirmed eating disorder → eating disorders specialist (AGA 2022 Figure 1).
+- **Delivery:** an RDN with gastrointestinal (GI) expertise — the LFD is complex, potentially costly, and many patients with IBS already eat a nutritionally inadequate diet ([[aga-2022-diet-ibs]]).
+  - Before the RDN visit (BPA 4): patient provides dietary information — food diary of at least 3 days with a symptom chart.
+  - No access or coverage to see a dietitian → traditional IBS dietary advice and dietary resources (AGA 2022 Figure 1).
   - No GI RDN → community RDN with an interest in digestive disorders; reliable educational materials and digital tools can supplement, but never implement the diet on a brief document or mobile app alone.
-  - [[acg-2020-ibs|American College of Gastroenterology (ACG)]]: committee view (stated as not evidence-based) favors a trained GI dietitian; none available or unaffordable → high-quality teaching materials.
+  - [[acg-2020-ibs|American College of Gastroenterology (ACG)]]: committee view (stated as not evidence-based) is that the LFD requires a properly trained GI dietitian; none available or unaffordable → high-quality teaching materials.
 
 > [!pitfall] No LFD in an eating disorder
 > Restrictive diets like the LFD should be avoided in patients with an eating disorder; screen by careful dietary history before prescribing ([[aga-2022-diet-ibs]], BPA 2).
