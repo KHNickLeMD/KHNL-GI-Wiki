@@ -3,9 +3,9 @@ title: "Liver Transplantation — Candidacy and Post-Transplant Management"
 category: disease-script
 tags: [liver-transplant, liver-transplantation, immunosuppression, tacrolimus, calcineurin-inhibitor, ckd, metabolic-syndrome, rejection, tcmr, pcr, amr, biliary-stricture, vascular-complications, machine-perfusion, dcd, ldlt, ead, hbv, hcv, pbc, psc, autoimmune-hepatitis, hcc, masld, ald, de-novo-malignancy, post-transplant, bone-health, vaccination, cmv, cancer-surveillance, glp-1, bariatric-surgery, aasld]
 created: 2026-05-19
-updated: 2026-12-23
+updated: 2026-12-26
 quality_reviewed: 2026-12-23
-verified: 2026-12-23
+verified: 2026-12-26
 sources: [aasld-2012-liver-transplant-long-term, aasld-ast-2025-liver-transplant-graft-complications, aasld-ast-2025-liver-transplant-candidate-evaluation, aasld-ast-2025-liver-transplant-non-graft-complications, asge-2023-post-transplant-biliary-strictures, aasld-easl-2026-aclf-global-consensus, esge-2026-biliary-strictures, easl-2025-autoimmune-hepatitis]
 ---
 
@@ -100,7 +100,7 @@ flowchart TD
 *[[aasld-ast-2025-liver-transplant-candidate-evaluation|AASLD/AST 2025: Liver Transplant Candidate Evaluation]]*
 *\*Risk factors: dyslipidemia, hypertension, CKD, left ventricular hypertrophy, family history of premature coronary heart disease, active or past tobacco use, coronary calcium score >0 · LT = liver transplant · CAD = coronary artery disease · TTE = transthoracic echocardiogram · ECG = electrocardiogram · CCTA = coronary computed tomography angiography · MASLD = metabolic dysfunction–associated steatotic liver disease · METs = metabolic equivalents*
 
-- The figure's risk-factor cut-off is looser than Rec 14 (any one risk factor → advanced testing).
+- The figure and Rec 14 use different risk-factor cut-offs. The figure goes straight to CCTA only with more than 2 risk factors (or diabetes or MASLD). Rec 14 calls for advanced testing with any one risk factor.
 
 ### Contraindications and Special Situations
 
@@ -124,11 +124,7 @@ From [[aasld-ast-2025-liver-transplant-candidate-evaluation]].
 
 ### Acute-on-Chronic Liver Failure
 
-Definition, grading, futility, candidacy factors: [[acute-on-chronic-liver-failure]]. From the 2026 multisociety consensus ([[aasld-easl-2026-aclf-global-consensus]]):
-
-- **Severe ACLF → expedited multidisciplinary assessment and rapid access to LT** (Statement 54, B1); ideally LT within 1 week. MELD underestimates death risk (Statement 55, C2).
-- **Offer LT only with expected 1-year survival >75–80%** (Statement 58, B1).
-- **LDLT** outcomes may match deceased-donor LT in experienced centres (Statement 61, C2); see Rec 53 above (consider in all, including higher MELD, with caution).
+Severe ACLF → expedited multidisciplinary assessment and rapid access to LT (Statement 54, B1); offer only with expected 1-year survival **>75–80%** (Statement 58, B1; [[aasld-easl-2026-aclf-global-consensus]]). Grading, futility, barriers, timing: [[acute-on-chronic-liver-failure#Liver Transplantation in ACLF]].
 
 ### Establishing the Diagnosis — Graft Dysfunction
 
@@ -139,7 +135,7 @@ Definition, grading, futility, candidacy factors: [[acute-on-chronic-liver-failu
 
 - **Early allograft dysfunction (EAD)** ([[aasld-ast-2025-liver-transplant-graft-complications]]):
   - Olthoff (binary): peak aminotransferases **>2000 U/L** in the first 7 days, or bilirubin **≥10 mg/dL** or international normalized ratio (INR) **≥1.6** on postoperative day (POD) 7.
-  - **Use a continuous model** to predict outcome (Rec 11, strong); both beat Olthoff for 3-month graft failure:
+  - **Use a continuous model** to predict outcome (Rec 11, strong):
     - **Liver Graft Assessment Following Transplantation (L-GrAFT):** bilirubin, INR, platelets through POD 7 or 10.
     - **Early Allograft Failure Simplified Estimation (EASE):** dynamic aspartate aminotransferase, bilirubin, platelets + recipient MELD, red-cell transfusion, early hepatic-vessel thrombosis, centre volume.
   - No routine N-acetylcysteine or prostaglandins (Rec 12, weak).
@@ -174,7 +170,7 @@ From [[aasld-ast-2025-liver-transplant-graft-complications]] unless noted.
 From [[aasld-ast-2025-liver-transplant-graft-complications]].
 
 - **LDLT** (Recs 1–3): survival comparable to deceased-donor LT, earlier LT at lower MELD.
-  - **More biliary (odds ratio 2.23) and vascular (2.0) complications** → closer postoperative vigilance.
+  - **More biliary and vascular complications** → closer postoperative vigilance.
   - Leak risk: multiple duct anastomoses, Roux-en-Y hepaticojejunostomy, prior abdominal surgery.
   - Stricture risk: ABO incompatibility, blood loss **>1 L**, prior abdominal surgery.
 - **Donation after circulatory death (DCD):** 1-year survival comparable to brain-death donors at experienced programs, particularly with machine or normothermic regional perfusion (Rec 4).
@@ -183,13 +179,13 @@ From [[aasld-ast-2025-liver-transplant-graft-complications]].
 
 ### Vascular Complications
 
-| Complication | Incidence | Early | Late |
-|---|---|---|---|
-| Hepatic artery thrombosis | 2–10% (mostly detected within 5 days) | Surgical thrombectomy + revascularization with anticoagulation; endovascular if surgery precluded; retransplantation (re-LT) | Interventional radiology thrombolysis, possible stenting and/or anticoagulation; re-LT |
-| Hepatic artery stenosis | 2–9% | Surgical revision with anticoagulation | Anticoagulation, percutaneous transluminal angioplasty, stenting |
-| Portal vein thrombosis | 1–2.6% | Thrombectomy with surgical revision and anticoagulation | Anticoagulation, percutaneous thrombolysis, stent, [[tips\|transjugular intrahepatic portosystemic shunt (TIPS)]] |
-| Portal vein stenosis | 2–3% | Percutaneous transluminal angioplasty and stenting with anticoagulation | Same |
-| Hepatic vein / inferior vena cava outflow obstruction | <5% (piggy-back > bi-caval) | Angioplasty, stenting with anticoagulation, surgical revision | Same |
+| Complication | Early | Late |
+|---|---|---|
+| Hepatic artery thrombosis | Surgical thrombectomy + revascularization with anticoagulation; endovascular if surgery precluded; retransplantation (re-LT) | Interventional radiology thrombolysis, possible stenting and/or anticoagulation; re-LT |
+| Hepatic artery stenosis | Surgical revision with anticoagulation | Anticoagulation, percutaneous transluminal angioplasty, stenting |
+| Portal vein thrombosis | Thrombectomy with surgical revision and anticoagulation | Anticoagulation, percutaneous thrombolysis, stent, [[tips\|transjugular intrahepatic portosystemic shunt (TIPS)]] |
+| Portal vein stenosis | Percutaneous transluminal angioplasty and stenting with anticoagulation | Same |
+| Hepatic vein / inferior vena cava outflow obstruction | Angioplasty, stenting with anticoagulation, surgical revision | Same |
 
 *Vascular complications after liver transplantation and their treatment by timing*
 *Source: recreated from Table 2 of the AASLD/AST 2025 graft-complications guideline*
@@ -202,7 +198,7 @@ From [[aasld-ast-2025-liver-transplant-graft-complications]].
 
 ### Biliary Complications
 
-Strictures follow up to **15%** of deceased-donor LTs and **40%** of LDLTs. Route, stent, antibiotics: [[biliary-stricture#Post–Liver Transplant Biliary Stricture]]. From [[aasld-ast-2025-liver-transplant-graft-complications]] unless noted.
+Route, stent, antibiotics: [[biliary-stricture#Post–Liver Transplant Biliary Stricture]]. From [[aasld-ast-2025-liver-transplant-graft-complications]] unless noted.
 
 - **Anastomotic** (duct-to-duct or choledochoduodenostomy):
   - ERCP with balloon dilation and stenting first-line (Rec 17, strong).
@@ -213,15 +209,14 @@ Strictures follow up to **15%** of deceased-donor LTs and **40%** of LDLTs. Rout
 - **Non-anastomotic / ischemic cholangiopathy:**
   - Risk: DCD, long cold or warm ischemia, hepatic artery insufficiency or thrombosis, primary sclerosing cholangitis (PSC) as indication, Roux-en-Y reconstruction, long operation ([[esge-2026-biliary-strictures]]).
   - ERCP + stenting first if location allows (Rec 22, strong) → PTBD if failed or progressing despite multiple endoscopic interventions (Rec 23, weak) → **re-LT** for irreversible symptomatic disease or progressive ischemic cholangiopathy (Rec 24, strong).
-  - Technique (European Society of Gastrointestinal Endoscopy [ESGE] 2026; [[esge-2026-biliary-strictures]]): selectively cannulate intrahepatic radicles, balloon-dilate (commonly **4–6 mm**), place MPSs; exchange every 3–4 months over 1 year, or until resolution. Resolution 41–60% short-term, **21% at 1–8 years**; cholangitis during stenting in up to **74%**.
+  - Technique (European Society of Gastrointestinal Endoscopy [ESGE] 2026; [[esge-2026-biliary-strictures]]): selectively cannulate intrahepatic radicles, balloon-dilate (commonly **4–6 mm**), place MPSs; exchange every 3–4 months over 1 year, or until resolution.
 - **DCD waitlist priority** with **2 of:** persistent cholestasis with bilirubin **>2 mg/dL**; recurrent cholangitis with bacteremia; non-anastomotic strictures unresponsive to treatment.
 
 | Cholangiographic pattern | Expectation |
 |---|---|
 | Confluence-dominant | Manageable with MPSs |
 | Minor form | Rarely needs stenting |
-| Diffuse necrosis | Largely stent-dependent; re-LT almost always required |
-| Multifocal progressive | Largely stent-dependent; re-LT almost always required |
+| Diffuse necrosis or multifocal progressive | Largely stent-dependent; re-LT almost always required |
 
 *Ischemic cholangiopathy patterns after liver transplantation and what each implies*
 *Source: recreated from the non-anastomotic stricture section of the ESGE 2026 guideline*
@@ -257,13 +252,13 @@ Doses, troughs, adverse effects, interactions (2025 Table 4): [[tacrolimus]], [[
 
 ### Recurrent Disease
 
-| Disease | Recurrence | Diagnostic criteria (all need the disease confirmed before LT) |
-|---|---|---|
-| AIH | 17–50% | Plasma cell–predominant hepatitis of portal tracts, without the endothelial and bile duct damage typical of acute cellular rejection |
-| [[primary-biliary-cholangitis\|Primary biliary cholangitis (PBC)]] | 17–53% | Granulomatous cholangitis with bile duct injury and portal inflammation, rejection histology excluded |
-| [[primary-sclerosing-cholangitis\|PSC]] | 10–37% | Cholangiography with intra- and/or extrahepatic stricturing, beading, irregularity **>90 days** after LT, **or** fibrous cholangitis / fibro-obliterative lesions ± ductopenia, biliary fibrosis or cirrhosis — after excluding hepatic artery thrombosis/stenosis, established ductopenic rejection, anastomotic strictures alone, non-anastomotic strictures before day 90, ABO incompatibility, DCD cholangiopathy, COVID cholangiopathy, other ischemic cholangiopathy, IgG4 disease |
+| Disease | Diagnostic criteria (all need the disease confirmed before LT) |
+|---|---|
+| AIH | Plasma cell–predominant hepatitis of portal tracts, without the endothelial and bile duct damage typical of acute cellular rejection |
+| [[primary-biliary-cholangitis\|Primary biliary cholangitis (PBC)]] | Granulomatous cholangitis with bile duct injury and portal inflammation, rejection histology excluded |
+| [[primary-sclerosing-cholangitis\|PSC]] | Cholangiography with intra- and/or extrahepatic stricturing, beading, irregularity **>90 days** after LT, **or** fibrous cholangitis / fibro-obliterative lesions ± ductopenia, biliary fibrosis or cirrhosis — after excluding hepatic artery thrombosis/stenosis, established ductopenic rejection, anastomotic strictures alone, non-anastomotic strictures before day 90, ABO incompatibility, DCD cholangiopathy, COVID cholangiopathy, other ischemic cholangiopathy, IgG4 disease |
 
-*Frequency and diagnostic criteria for recurrent autoimmune liver disease after LT*
+*Diagnostic criteria for recurrent autoimmune liver disease after LT*
 *Source: recreated from Table 9 of the AASLD/AST 2025 graft-complications guideline (PSC row modified from the Graziadei criteria)*
 *[[aasld-ast-2025-liver-transplant-graft-complications|AASLD/AST 2025: Graft-Related Complications]]*
 *AIH = autoimmune hepatitis · PBC = primary biliary cholangitis · PSC = primary sclerosing cholangitis · DCD = donation after circulatory death · LT = liver transplant · IgG4 = immunoglobulin G4*
@@ -283,7 +278,7 @@ From [[aasld-ast-2025-liver-transplant-graft-complications]] unless noted.
   - **Prophylactic UDCA may be considered** (Rec 70, weak) — reverses 2012 Rec 84.
   - Do not use cyclosporine instead of tacrolimus to lower recurrence (Rec 69, strong).
   - Elafibranor, seladelpar for recurrence: safety and efficacy unknown.
-- **PSC:** individualize IS (Rec 71); no effective medical therapy, including UDCA. TCMR episodes raise recurrence. 2025 cites studies where pre-LT colectomy was protective; 2012 said prophylactic colectomy (with ulcerative colitis) does not reduce recurrence.
+- **PSC:** individualize IS (Rec 71); no effective medical therapy, including UDCA. TCMR episodes raise recurrence. Pre-LT colectomy conflicts: protective in studies 2025 cites; 2012 said prophylactic colectomy (with ulcerative colitis) does not reduce recurrence.
 - **ALD:** monitor alcohol use; multidisciplinary relapse care; alcohol use disorder medications may be considered (Recs 75–77) → [[alcohol-associated-liver-disease]].
 - **MASLD / metabolic dysfunction–associated steatohepatitis (MASH):** outcomes match non-MASH up to 10 years (Rec 72); **avoid corticosteroids beyond 3–6 months** (Rec 73, strong); consider lower CNI exposure ± mycophenolate (Rec 74, weak); biopsy is the diagnostic gold standard.
 
@@ -291,9 +286,9 @@ From [[aasld-ast-2025-liver-transplant-graft-complications]] unless noted.
 
 From [[aasld-ast-2025-liver-transplant-non-graft-complications]] unless noted.
 
-- **Timing:** donor-derived in the first month; CMV, *Pneumocystis jirovecii*, tuberculosis at 1–12 months; community-acquired usually after 6 months.
+- **Timing:** donor-derived month 1; CMV, *Pneumocystis jirovecii*, tuberculosis months 1–12; community-acquired usually after 6 months.
 - **Suspected donor-derived infection:** report within 24 hours to the Organ Procurement and Transplantation Network safety portal (Statement 33); infectious diseases consult (Statement 35).
-- **CMV risk:** donor-positive/recipient-negative (D+/R−) highest; D+/R+ or D−/R+ intermediate; D−/R− low (<2%).
+- **CMV risk:** donor-positive/recipient-negative (D+/R−) highest; D+/R+ or D−/R+ intermediate; D−/R− low.
 - **CMV prevention** (donor or recipient seropositive):
   - Preferred: **weekly CMV polymerase chain reaction (PCR) for 100 days**, if reliably feasible (Statement 36).
   - Otherwise **valganciclovir 900 mg daily** (renally adjusted): **D±/R+ 3 months; D+/R− 6 months** (Statement 37).
@@ -372,7 +367,7 @@ From [[aasld-ast-2025-liver-transplant-non-graft-complications]] (Statements 23�
 
 From [[aasld-ast-2025-liver-transplant-non-graft-complications]] (Statements 44–52).
 
-- Cancer risk **2.45×** general population; highest relative risk non-Hodgkin lymphoma, highest absolute risk non-melanoma skin cancer.
+- Highest relative risk non-Hodgkin lymphoma, highest absolute risk non-melanoma skin cancer.
 - **All:** age-appropriate screening per US Preventive Services Task Force; **yearly full-body skin exam** (more often after skin cancer); tobacco cessation.
 - **May consider:**
   - Yearly pelvic exam + cervical and anal Pap: women ≥21 or sexually active with positive human papillomavirus (HPV).
@@ -402,8 +397,7 @@ From [[aasld-ast-2025-liver-transplant-non-graft-complications]] (Statements 53�
 | **Uncontrolled hypertension** despite aggressive therapy | **Cyclosporine → tacrolimus** (weak) |
 | **Hyperlipidemia** despite aggressive therapy | **CNI minimization ± antimetabolite** (weak) |
 
-> [!pearl] The two CNI switches run in opposite directions
-> Glucose uncontrolled → tacrolimus to cyclosporine; blood pressure uncontrolled → cyclosporine to tacrolimus (Statements 55–56; [[aasld-ast-2025-liver-transplant-non-graft-complications]]).
+- The two CNI switches, which run in opposite directions, are Statements 55–56.
 
 | Problem | First-line | Notes |
 |---|---|---|

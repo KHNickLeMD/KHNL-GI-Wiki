@@ -39,6 +39,22 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 - [[tegaserod]]: no change needed; `updated:` bumped.
 - [[loperamide]]: covered by the quality review above.
 
+**Slim long pages:** [[liver-transplantation]], cut by a sonnet subagent from about 4,800 to about 4,600 body words. The subagent condensed in place and moved nothing to other pages. The rest is mostly criteria tables, thresholds, doses and rec numbers, and no owner pages exist for the big subtopics (pre-transplant evaluation, recurrent disease, infection, cardiometabolic). Getting under the ceiling needs new owner pages, which is a design call for Nick.
+- **Cut (background only):**
+  - Incidence column of the vascular-complication table.
+  - Recurrence-rate column of the recurrent autoimmune disease table.
+  - Stricture incidence (15% / 40%).
+  - ESGE stenting outcome percentages.
+  - LDLT odds ratios.
+  - "Both beat Olthoff".
+  - Cancer risk 2.45×.
+  - CMV D−/R− "<2%".
+- **ACLF cuts:** ACLF Statements 55 and 61 and "ideally within 1 week" were removed because [[acute-on-chronic-liver-failure#Liver Transplantation in ACLF]] owns them.
+- **Merged:** the two identical ischemic-cholangiopathy rows became one, and the redundant CNI-switch callout was dropped (the table keeps both directions).
+- **Fixed in the main thread:** "The figure's risk-factor cut-off is looser than Rec 14" was misleading. Figure 3 goes straight to CCTA only at >2 risk factors (or DM or MASLD), while Rec 14 triggers advanced testing on any one, and the line now says so. The subagent's ambiguous "African American, lower-income patients" was reverted.
+- **Gate:** `fidelity-check.py` found 0 ABSENT/OTHER/NOMATCH. A fresh sonnet verifier checked all 8 reworded items against the raw PDFs, including Figure 3 rendered on p.9, and found all supported. `verified:` was re-stamped 2026-12-26; `quality_reviewed:` stays 2026-12-23.
+- **Cards:** the `liver-transplantation` Back Extra on [1a3037], [1a3020] and [1a3029] was trimmed of figures no longer on the page (ESGE resolution/cholangitis %, CMV <2%, 2.45×). `page_updated:` was left unbumped.
+
 **Expand stubs:** nothing qualified, because no stubs exist.
 
 **Coverage gaps:** nothing filled. All three queued rows (hepatic artery thrombosis, choledochal cyst, subepithelial-lesion siblings) carry a "decide first" flag that needs Nick's call.
