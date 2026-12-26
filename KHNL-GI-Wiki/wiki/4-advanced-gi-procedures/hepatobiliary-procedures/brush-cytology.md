@@ -3,10 +3,10 @@ title: "Brush Cytology"
 category: advanced-procedure
 tags: [brush-cytology, ercp, biliary-stricture, cholangiocarcinoma, tissue-acquisition]
 created: 2026-06-04
-updated: 2026-12-25
+updated: 2026-12-26
 sources: [asge-2023-indeterminate-biliary-strictures, acg-2023-biliary-strictures]
-quality_reviewed: 2026-11-20
-verified: 2026-11-20
+quality_reviewed: 2026-12-26
+verified: 2026-12-26
 ---
 
 **Brush cytology** is transpapillary sampling of a [[biliary-stricture|biliary stricture]] during [[ercp|endoscopic retrograde cholangiopancreatography (ERCP)]]. The American College of Gastroenterology (ACG) calls it the "traditional cornerstone" of initial stricture sampling because of its relative technical ease and widespread availability, including standard cytopathological handling and interpretation ([[acg-2023-biliary-strictures]]). Its sensitivity is low, so it is paired with other sampling modalities, and it is not the first test when a pancreatic mass is present.
@@ -64,7 +64,7 @@ ACG: *"the performance characteristics of this diagnostic modality are inadequat
 
 - **The problem is false negatives.** In malignant perihilar strictures the primary diagnostic challenge is falsely negative results (low sensitivity); falsely positive samples (low specificity) are uncommon ([[acg-2023-biliary-strictures]]). Neither guideline gives a numeric specificity for biliary brush cytology.
 - **A negative brushing does not exclude malignancy** — miss rate in *Test Characteristics* ([[asge-2023-indeterminate-biliary-strictures]]).
-- A stricture still undiagnosed despite initial ERCP with intraductal sampling is **indeterminate**; further options are deployed selectively by clinical context, stricture characteristics and resource availability (ACG Key Concept 4, ungraded).
+- A stricture still undiagnosed despite initial ERCP with intraductal sampling is **indeterminate**; further options are deployed selectively by clinical context, stricture characteristics and resource availability (ACG Key Concept 4, ungraded) — the options and when to use them: [[biliary-stricture#Indeterminate Stricture|Indeterminate Stricture]].
 
 ## Adding Other Sampling Modalities
 

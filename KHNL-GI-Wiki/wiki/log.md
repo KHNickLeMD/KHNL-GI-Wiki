@@ -57,6 +57,10 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
   - **Licence:** CC BY-NC-ND 4.0 confirmed on Fukudo p1; Figure 4 is embedded whole.
   - **Contradiction surfaced:** [[rome-v-2026-dgbi]] says abdominal migraine was "initially described in the pediatric population", while the Fukudo chapter says it was "first described in adults more than 100 years ago". This is historical only; the bullet was added to the source page's Contradictions.
   - **Copies:** none in the wiki; the card file does not carry the changed wording.
+- [[brush-cytology]]: re-reviewed (sonnet) against ASGE 2023 indeterminate strictures and ACG 2023 biliary strictures. Test characteristics, ACG Rec 1/3, ASGE Rec 1 and the pre-test probabilities were read on rendered pages. `quality_reviewed:` and `verified:` set to 2026-12-26.
+  - **Result:** the reviewer wrote none of the page and found no fidelity errors.
+  - **Additions not kept:** the reviewer added ASGE Rec 2/3, the 15% EUS increment, ACG Key Concept 3 and the 2-negative-sessions tumor board rule. All of these are owned by [[biliary-stricture#Indeterminate Stricture]], and the Key Concept 3 line had dropped the non-transplant exception. The additions were reverted and replaced by a single link (one home per fact).
+  - **Technique:** neither source describes how to perform brushing, so no `## Technique` section was added.
 
 **Stalest pages** (the 7 stalest all cite NCCN and were skipped):
 - [[tenapanor]]: prucalopride linked inline. Structure, abbreviations, See Also and Sources were in order. `updated:` bumped.
@@ -74,6 +78,8 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 **Coverage gaps:** nothing filled. All three queued rows still carry Nick's "decide first" flag.
 
 **Health:** no broken table-cell alias pipes.
+
+**Stopped:** budget reserve. The next non-NCCN `re-review` rows are uc-vs-crohns-comparison and those after it in `review-queue.py --pages`.
 
 ---
 
