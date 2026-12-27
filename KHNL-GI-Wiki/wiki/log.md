@@ -6,6 +6,34 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-27] update | Anki card pass — dedup, re-card stale verified pages, card quality review ($6 cap)
+
+**Dedup:** `anki-dupes.mjs` → 0 unjudged pairs; nothing to merge.
+
+**Re-carded (page re-verified 2026-12-27; `page_updated:` → 2026-12-27, all cards correlated with the verified page):**
+
+- [[globus]]: table caption no longer defines "Symptoms/Patients" response metrics (page says Rome V does not); dash restored; +[e40007] IEM is the one motor finding that still allows globus. 6 → 7 notes.
+- [[functional-dysphagia]]: all 7 notes match; no change.
+- [[primary-sclerosing-cholangitis]]: [54ed7c] ABCB4 card re-sourced EASL 2024 → AASLD 2022 (page dropped the EASL source; front now "small-duct PSC without IBD"); off-page T-score sentence removed from [5c0023]; [5c0030] Statement 22/29 attribution + AASLD every 1–2 y from age 15; Figure 5 table gains the 6-month row; +[5c0031] refer for LT at MELD >14 (ACG 2015), +[5c0032] post-LT histology + cholangiography (GS 31) with rPSC criteria. 30 → 32 notes.
+- [[celiac-disease]]: [ce1017] no longer lists DXA as a baseline test (conflicted with [ce101a] and the page — DXA timing sits under Preventive Care); cladribine harm reworded to EATL. 29 notes.
+- [[ibd-preventive-care]]: [1bd20d] front scoped to melanoma screening; +[1bd216] annual NMSC screening drug list (ACG Rec 10), +[1bd217] HBV vaccination before anti-TNF + anti-HBs 1–3 months after series. 23 → 25 notes.
+- [[nausea-and-vomiting-of-pregnancy]]: [e4b00a] bullet shortened (build cap). 9 notes.
+- [[colonic-volvulus]]: [0b0007] cut to ≤40 words (build cap). 8 notes.
+- [[focal-nodular-hyperplasia]]: table row "Late arterial" → "Arterial" (page wording); off-page "single feeding artery" sentence removed from [b0d00a]. 9 notes.
+- [[heller-myotomy]], [[peutz-jeghers-syndrome]]: all notes match; PJS "average" → "mean" polyp size.
+- [[london-classification]]: [e9a004] Back Extra rewritten to the page's wording (dyssynergia overlaps healthy volunteers); +[e9a009] rectoanal areflexia → exclude aganglionosis. 7 → 8 notes.
+
+**Card quality review (`cards_reviewed:` 2026-12-27):**
+
+- All 11 files above (the RE-CHECK queue). Visuals added: [1bd206] pneumococcal schedule table, [1bd203] low- vs higher-level immunosuppression table.
+- [[acute-liver-failure]]: 26 notes; cloze leaks fixed — [a1f009] "stop at grade 3–4" and [a1f013] "52% vs 30%" moved to Back Extra; SURFASA inputs/timing confirmed in the ACG 2023 PDF. No visuals added (KCC table already present).
+- [[bowel-preparation]]: 26 → 25 notes; [b4c1e5] (4 L after prior inadequate prep) merged into [b4c1b2]; 54% effluent figure credited to ACG 2014.
+- [[eoe-therapies]]: 20 notes; every number and stance matches the page; no change.
+
+**Build:** `build-anki.mjs` → 5,242 notes; only the standing cards-stale problems on other pages remain. Skipped: GEP-NET card file (NCCN-sourced, standing skip).
+
+---
+
 ## [2026-12-27] lint | Quality review — release sweep (manual, $10 cap)
 
 **Queue:** top 10 `review+verify` rows all cite NCCN (skipped, awaiting Nick's EULA decision); the 3 `verify-only` rows also cite NCCN. Worked single-source `re-review` rows instead, cheapest first.
