@@ -6,6 +6,36 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-27] lint | Quality review — release sweep (manual, $10 cap)
+
+**Queue:** top 10 `review+verify` rows all cite NCCN (skipped, awaiting Nick's EULA decision); the 3 `verify-only` rows also cite NCCN. Worked single-source `re-review` rows instead, cheapest first.
+
+**Pages:**
+
+- [[colonic-volvulus]]: re-reviewed (sonnet) against ASGE 2020 ACPO/volvulus (all pages). `quality_reviewed:` + `verified:` 2026-12-27.
+  - **Force/scope fixes (minor):** Rec 2 surgical consult now "we suggest" (+++); decompression tube "consider", only after successful detorsion; aggressive decompression only once through the twist; PEC/sigmoidopexy marked as case-series options, not a recommendation. Rec 3 and Rec 4 forces/grades added. Flowchart arrows now cite their Rec or "guideline text".
+  - **Verification:** 55 claims, 1 minor finding (small-bowel obstruction listed as a differential; source names only "mechanical obstruction other than volvulus") → DDx reworded, SBO line removed. Gate: 0 ABSENT/OTHER/NOMATCH.
+  - **Fix every copy:** card [0b0007] front scoped to "scope passed through the twisted segment"; `page_updated:` left unbumped.
+- [[nausea-and-vomiting-of-pregnancy]]: re-reviewed (sonnet) against AGA 2024 pregnancy CPU. `quality_reviewed:` + `verified:` 2026-12-27.
+  - **Fixes:** PUQE nausea item is hours over the past 12 h, not h/day (management, p3); ginger / B6 / doxylamine are parallel step-2 options, not ranked; metoclopramide≈promethazine data scoped to patients hospitalized for HG; ondansetron case-by-case applies to persistent symptoms before 10 weeks; antacids not called "routine" (H2 blockers are); ICP removed from NVP differential (Table 3 lists pruritus/jaundice); several "will" → "may" softenings.
+  - **Gaps filled:** HG associations; AFLP/HELLP onset timing (Table 3); IV glucocorticoid row (BPA 4). Tables captioned.
+  - **Verification:** ~65 claims, 0 findings. Gate: ABSENT ×1 ("2 weeks" taper) confirmed on p4 text ("tapering over 2 weeks").
+  - **Fix every copy:** card [e4b006] cloze → "persistent symptoms before 10 weeks — decide case by case"; [e4b005] front scoped to hospitalized HG; [e4b004] Back Extra table/steps unranked; [e4b00a] routine = H2 blockers, PPI if lifestyle + antacids fail. `page_updated:` left unbumped.
+- [[focal-nodular-hyperplasia]]: re-reviewed (sonnet) against ACG 2024 focal liver lesions. `quality_reviewed:` + `verified:` 2026-12-27.
+  - **Fixes:** redrawn Figure 1a flowchart gained the missing "history of malignancy" arm (management) and the "diagnosis not made → multidisciplinary discussion" branch; underlying-liver-disease surveillance added; surveillance trigger restated as "not characterized on imaging and not amenable to biopsy"; imaging phase "late arterial" → "arterial".
+  - **Reviewer removal reversed:** it deleted "any lesion in cirrhosis is HCC until proven otherwise" as not in source; ACG 2024 states it in the adenoma section — restored.
+  - **Verification:** ~50 claims, 3 minor findings, all fixed ("not a true neoplasm" → "favored to arise as a reaction"; FLHCC "typically" non-cirrhotic; HBP-hyperintense atypical lesion "should", not "must", be followed). Gate: 0 ABSENT/OTHER/NOMATCH. No card copies.
+- [[functional-dysphagia]]: re-reviewed (sonnet) against Rome V 2026 functional esophageal disorders. `quality_reviewed:` + `verified:` 2026-12-27.
+  - **Fixes (minor):** GERD/EoE "typically" excluded; FLIP-impaired distensibility scoped to a subset; hedges restored. **Gap:** motor testing = HRM complemented by FLIP or timed barium esophagogram. **Visual:** flowchart redrawn from the dysphagia arm of Rome V Figure 1 (role classes, 4-line caption). 1,429 → 1,414 words.
+  - **Verification:** ~55 claims, 0 findings. Gate clean.
+  - **Fix every copy:** [[rome-v-2026-functional-esophageal-disorders]] line now "typically ruled out" (source page keeps `verified:`, wording-only scope fix).
+- [[globus]]: re-reviewed (sonnet) against Rome V 2026. `quality_reviewed:` + `verified:` 2026-12-27.
+  - **Fixes (minor):** symptom "frequently" (not characteristically) improved by eating; hypersensitivity "a key mechanism"; HRM may rule out a major motor disorder; Figure 1 specifies no biopsy; "consider endoscopy" in flowchart. **Gaps:** 4–8-week PPI trial vs ≥8 weeks required by criteria; dysphagia as warning sign → endoscopy with biopsy (Fig 1); inlet-patch evidence low quality. Flowchart arrows now name their source.
+  - **Verification:** ~70 claims, 0 findings. Gate clean.
+  - **Fix every copy:** Rome V source page "benign course" line scoped to idiopathic globus.
+
+---
+
 ## [2026-12-27] lint | Lint pass ($10 cap)
 
 **Ingest:** nothing qualified.
