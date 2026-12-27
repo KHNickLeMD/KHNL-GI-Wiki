@@ -3,10 +3,10 @@ title: "Primary Sclerosing Cholangitis"
 category: disease-script
 tags: [psc, cholestasis, biliary, ibd, cholangiocarcinoma, liver-transplant, dominant-stricture, igg4, udca, mrcp, fish, liver-stiffness]
 created: 2026-05-19
-updated: 2026-11-28
-quality_reviewed: 2026-11-21
-verified: 2026-11-21
-sources: [aasld-2022-psc, acg-2015-psc, aga-2019-psc-cancer-surveillance, asge-2025-ibd-endoscopy-consensus, acg-2026-preventive-care-cirrhosis, ecco-2024-eim-ibd, esge-2026-biliary-strictures, easl-2025-autoimmune-hepatitis, sru-2022-gallbladder-polyps, easl-2024-genetic-cholestatic-liver-diseases]
+updated: 2026-12-27
+quality_reviewed: 2026-12-27
+verified: 2026-12-27
+sources: [aasld-2022-psc, acg-2015-psc, aga-2019-psc-cancer-surveillance, asge-2025-ibd-endoscopy-consensus, acg-2026-preventive-care-cirrhosis, ecco-2024-eim-ibd, esge-2026-biliary-strictures, easl-2025-autoimmune-hepatitis, sru-2022-gallbladder-polyps]
 ---
 
 ## Contents
@@ -35,8 +35,7 @@ sources: [aasld-2022-psc, acg-2015-psc, aga-2019-psc-cancer-surveillance, asge-2
 - Consider PSC in every patient with cholestasis, especially with IBD
 - IBD in ≥70–80% of PSC: two-thirds [[ulcerative-colitis|ulcerative colitis (UC)]], one-third [[crohns-disease|Crohn's disease]] or indeterminate colitis
 - PSC–[[autoimmune-hepatitis|autoimmune hepatitis (AIH)]] overlap: up to 35% of children, 5% of adults
-- **From the IBD side** ([[ecco-2024-eim-ibd|European Crohn's and Colitis Organisation (ECCO) 2024]] Statement 9, *EL2*): persistent cholestatic enzyme elevation **plus** cholestatic symptoms (e.g. pruritus) **or** prominent perihilar lymphadenopathy → high-quality MRCP. Liver-test schedule in IBD: [[extraintestinal-manifestations-ibd]]
-- PSC-IBD → hepatologist with PSC expertise at diagnosis, then joint care (ECCO Statement 11, *EL5*)
+- PSC-IBD → hepatologist with PSC expertise at diagnosis, then joint care ([[ecco-2024-eim-ibd|European Crohn's and Colitis Organisation (ECCO) 2024]] Statement 11, *EL5*). Liver-test schedule in IBD: [[extraintestinal-manifestations-ibd]]
 
 **Labs** ([[aasld-2022-psc]] unless noted):
 
@@ -100,7 +99,7 @@ flowchart TD
 | Type | Features | Course / management |
 |---|---|---|
 | **Large-duct PSC** | Multifocal strictures on cholangiogram | Standard surveillance ([[#Cancer Surveillance]]) |
-| **Small-duct PSC** (≈5%, [[acg-2015-psc]]) | Normal cholangiogram + typical cholestatic and histologic PSC features | Longer time to cirrhosis, lower hepatobiliary malignancy risk; 23% progress to large-duct over 5–14 y → **MRI/MRCP every 3–5 y** (GS 7); no cholangiocarcinoma surveillance. Young patients: *ABCB4* testing can be considered ([[easl-2024-genetic-cholestatic-liver-diseases\|EASL 2024]]; [[progressive-familial-intrahepatic-cholestasis\|MDR3 deficiency]]) |
+| **Small-duct PSC** (≈5%, [[acg-2015-psc]]) | Normal cholangiogram + typical cholestatic and histologic PSC features | Longer time to cirrhosis, lower hepatobiliary malignancy risk; 23% progress to large-duct over 5–14 y → **MRI/MRCP every 3–5 y** (GS 7); no cholangiocarcinoma surveillance. Suspected small-duct PSC without IBD → exclude *ABCB4* variants ([[aasld-2022-psc]]; [[progressive-familial-intrahepatic-cholestasis\|MDR3 deficiency]]) |
 | **PSC–AIH overlap** | PSC cholangiography + clinical, biochemical and histologic AIH features | Treat per AASLD AIH guidance (GS 14) — [[autoimmune-hepatitis]] |
 | **IgG4-SC** | IgG4-positive plasma cells in tissue + serum IgG4 elevation, often pancreatic involvement | Immunosuppression — [[igg4-related-cholangitis]] |
 
@@ -144,7 +143,7 @@ flowchart TD
 
 **Stricture terminology** ([[aasld-2022-psc]] Table 1):
 
-- **Dominant stricture** — on ERCP: ≤1.5 mm in the common bile duct or ≤1 mm in a hepatic duct ([[aga-2019-psc-cancer-surveillance|AGA 2019]]: hepatic duct within 2 cm of the confluence). Present in up to half at diagnosis; up to 45% develop one. **Not for MRI reports** (resolution; ERCP injects under pressure)
+- **Dominant stricture** — on ERCP: ≤1.5 mm in the common bile duct or ≤1 mm in a hepatic duct ([[aga-2019-psc-cancer-surveillance|American Gastroenterological Association (AGA) 2019]]: hepatic duct within 2 cm of the confluence). Present in up to half at diagnosis; up to 45% develop one. **Not for MRI reports** (resolution; ERCP injects under pressure)
 - **High-grade stricture** — MRI/MRCP counterpart: >75% lumen reduction in the common bile or hepatic ducts
 - **Relevant stricture** — any common bile or hepatic duct stricture with signs/symptoms of obstructive cholestasis and/or bacterial cholangitis
 
@@ -162,9 +161,11 @@ flowchart TD
   - Withdrawal → more fatigue, pruritus, worse liver biochemistries and Mayo PSC risk score
 - **Oral vancomycin:** insufficient evidence to recommend (GS 13)
 - **Bacterial cholangitis:** antibiotics + consider MRCP for a relevant stricture (GS 15); ERCP if inadequate response (GS 16); rotating antibiotics in rare recurrent cases
-- **AIH-side screening for PSC** ([[easl-2025-autoimmune-hepatitis|European Association for the Study of the Liver (EASL) 2025]]):
-  - Every child with AIH → magnetic resonance cholangiography at diagnosis regardless of cholestatic enzymes (not needed <6 y with normal GGT); repeat if activity or cholestasis persists. Young adults with cholestasis or incomplete biochemical response → same
-  - Adults with AIH + cholestatic features → PBC-specific autoantibodies first; magnetic resonance cholangiography if negative
+- **PSC ↔ AIH screening** ([[acg-2015-psc|American College of Gastroenterology (ACG) 2015]], both *conditional, moderate*):
+  - PSC at age <25 y, or aminotransferases usually 5× ULN → test further for AIH
+  - AIH at age <25 y with ALP usually >2× ULN → MRCP
+  - [[easl-2025-autoimmune-hepatitis|European Association for the Study of the Liver (EASL) 2025]] (non-US) differs: magnetic resonance cholangiography for **every** child with AIH, regardless of cholestatic enzymes, and for young adults with cholestasis or incomplete biochemical response; repeat if activity or cholestasis persists
+  - Adults with AIH + cholestatic features (EASL 2025) → PBC-specific autoantibodies first; magnetic resonance cholangiography if negative
   - AIH/PSC variant treatment: [[autoimmune-hepatitis]]
 - **[[portal-hypertension|Portal hypertension]] / [[cirrhosis]]:** managed as in other chronic liver disease
   - Varix screening per GS 17 ([[#Diagnostics]]): Baveno VI criteria had 0% false negatives for varices needing treatment in 80 PSC patients with compensated cirrhosis; 30% of esophagogastroduodenoscopies avoidable
@@ -207,7 +208,7 @@ flowchart TD
   - Plastic stent, if placed → remove within 4 weeks; self-expanding metal stents: role unclear, select cases
   - [[esge-2026-biliary-strictures|European Society of Gastrointestinal Endoscopy (ESGE) 2026]] (non-US) differs: balloon dilation alone for high-grade strictures, stent only in rare cases and removed within 1–2 weeks (*conditional, low quality*)
 - Sphincterotomy: controversial; for difficult cannulation or anticipated repeat ERCPs; weigh bleeding risk with portal hypertension/coagulopathy
-- **Post-ERCP pancreatitis prophylaxis:** rectal indomethacin 100 mg (or diclofenac) considered in all without contraindication; lactated Ringer's i.v. periprocedurally; prophylactic pancreatic duct stent whenever the pancreatic duct is accessed or injected. Portal hypertension, coagulopathy, renal dysfunction and volume overload may affect the choice
+- **Post-ERCP pancreatitis prophylaxis:** rectal indomethacin 100 mg (or diclofenac) considered in all without contraindication; lactated Ringer's i.v. periprocedurally; consider a prophylactic pancreatic duct stent whenever the pancreatic duct is accessed or injected. Portal hypertension, coagulopathy, renal dysfunction and volume overload may affect the choice
 - Persistent relevant stricture → repeat therapy if it causes symptoms or significant liver test abnormalities; refractory → experienced center or LT
 
 ```mermaid
@@ -240,13 +241,15 @@ flowchart TD
 | **CCA + [[gallbladder-cancer\|gallbladder cancer]]** | PSC, **not** <18 y or small-duct | **Annual** imaging, preferably MRI/MRCP, ± CA 19-9 (GS 18) |
 | **[[gallbladder-polyps\|Gallbladder polyp]] ≤8 mm** | PSC | May be monitored by US every 6 months (GS 20) |
 | **Gallbladder polyp >8 mm** | PSC | **Cholecystectomy should be considered**, at an experienced center if advanced disease (GS 20) |
-| **[[hcc-surveillance\|Hepatocellular carcinoma (HCC)]]** | PSC + cirrhosis | Per AASLD HCC guidance (GS 21); US, computed tomography (CT) or MRI ± alpha-fetoprotein every 6 months ([[aga-2019-psc-cancer-surveillance\|American Gastroenterological Association (AGA) 2019]] Best Practice Advice [BPA] 8) |
+| **[[hcc-surveillance\|Hepatocellular carcinoma (HCC)]]** | PSC + cirrhosis | Per AASLD HCC guidance (GS 21); if a candidate for HCC therapy: ultrasound + alpha-fetoprotein every 6 months ([[acg-2026-preventive-care-cirrhosis\|ACG 2026]] Rec 7, *strong, low*); older [[aga-2019-psc-cancer-surveillance\|AGA 2019]] BPA 8 also allowed CT or MRI |
 | **[[colorectal-cancer\|Colorectal cancer (CRC)]]** | PSC + IBD | High-definition colonoscopy with biopsies from **age 15**, every **1–2 y** (GS 22); American Society for Gastrointestinal Endoscopy (ASGE) 2025: yearly (below) |
 | **CRC** | PSC without IBD | Ileocolonoscopy with biopsies at PSC diagnosis; consider repeat at 5-year intervals or with IBD symptoms (GS 6) |
+| **Pouch neoplasia** | PSC-IBD with ileal pouch | Pouchoscopy every **1–3 y**; **yearly** if colitis-associated neoplasia before colectomy (ASGE 2025 Statements 25–26) |
 
 **CCA and gallbladder:**
 
-- [[aga-2019-psc-cancer-surveillance|AGA 2019]] (older): US, CT or MRI ± CA 19-9 every 6–12 months in all adults regardless of stage (BPA 1–2); none if small-duct or <20 y (BPA 6); ERCP with brush cytology **not** for routine surveillance (BPA 3) but for worsening symptoms, cholestasis or a dominant stricture (BPA 4); annual gallbladder US for all patients with PSC. AASLD 2022 governs interval, age and modality; [[acg-2015-psc|American College of Gastroenterology (ACG) 2015]] also advises gallbladder US at least annually
+- [[aga-2019-psc-cancer-surveillance|AGA 2019]] (older) differs: ultrasound, computed tomography (CT) or MRI ± CA 19-9 every 6–12 months, considered in all adults; none if small-duct or <20 y (Best Practice Advice [BPA] 1, 2, 6). AASLD 2022 governs interval and age
+- ERCP with brush cytology **not** for routine surveillance (AGA BPA 3); use for worsening symptoms, worsening cholestasis or a dominant stricture (BPA 4)
 - **CA 19-9:** 129 U/ml → sensitivity 78%, specificity 98%; 20 U/ml → 78% / 67%. Up to one-third of elevations are not CCA; up to 10% of people do not express CA 19-9; fucosyltransferase 2/3 genotype shifts levels
 - CCA risk highest in year 1 (2.5%), then 1–1.5%/y. Risk factors: older age (most consistent), male sex, dominant stricture, IBD, elevated bilirubin; rare in children and small-duct PSC
 - Polyp >8 mm: weigh liver function and perioperative decompensation risk (40% postoperative complications in advanced PSC); adenocarcinoma in 18–56% of cholecystectomy specimens with a polyp or mass
@@ -256,7 +259,7 @@ flowchart TD
 
 - Risk 5–12× general population, **4–5× IBD without PSC**; endoscopically invisible dysplasia more frequent; low-grade dysplasia progresses faster. Children develop CRC at rates similar to adults (5% at 10 years); 5% of children with PSC and no known IBD have quiescent colitis → ileocolonoscopy at diagnosis includes children
 - Chromoendoscopy when only standard-definition (640×480 pixels) colonoscopy is available; biopsy-proven invisible low-grade dysplasia → high-definition colonoscopy with chromoendoscopy
-- [[asge-2025-ibd-endoscopy-consensus|ASGE 2025]] (newer, ungraded consensus): **yearly** colonoscopy in PSC with UC or large-bowel Crohn's, regardless of IBD extent and duration, with narrow-band imaging or chromoendoscopy **and** mucosal biopsy sampling (Seattle-protocol random biopsies likely add value to targeted sampling in PSC). Take the annual interval. Technique and interval grid: [[ulcerative-colitis#Colorectal Cancer Surveillance]]
+- [[asge-2025-ibd-endoscopy-consensus|ASGE 2025]] (newer, ungraded consensus): **yearly** colonoscopy in PSC with UC or large-bowel Crohn's, regardless of IBD extent and duration, with narrow-band imaging or chromoendoscopy (Statement 22) and **targeted and random** biopsies (Statement 29). Take the annual interval. Technique and interval grid: [[ulcerative-colitis#Colorectal Cancer Surveillance]]
 
 > [!pitfall] CA 19-9 alone never diagnoses CCA
 > Up to one-third of PSC patients with a raised CA 19-9 have no cancer, and up to 10% of people cannot make it (GS 32, [[aasld-2022-psc]]).
@@ -264,10 +267,12 @@ flowchart TD
 ### Surgical / Liver Transplantation
 
 - **[[liver-transplantation|LT]] indications (GS 30):** complications of end-stage liver disease, recurrent cholangitis, intractable pruritus, early-stage hepatobiliary cancer
+- Refer for LT when MELD exceeds 14 ([[acg-2015-psc|ACG 2015]], *conditional, moderate*)
+- Perihilar CCA in PSC: transplant preferred over resection ([[aasld-2022-psc]])
 - **MELD exception points:**
   - **Cholangitis:** PSC with cirrhosis + ≥2 admissions within 1 year for acute cholangitis with documented bloodstream infection or sepsis with hemodynamic instability requiring vasopressors
   - **CCA:** malignant-appearing stricture and cytology/biopsy, CA 19-9 >100 U/ml without cholangitis, aneuploidy, or hilar mass <3 cm radial diameter
-- LT after neoadjuvant therapy for perihilar CCA ≤3 cm, unresectable or arising in PSC (GS 48); no percutaneous or [[endoscopic-ultrasound|endoscopic ultrasound]]-guided aspiration of a perihilar mass in LT candidates (GS 44) — protocol on [[cholangiocarcinoma]]
+- LT after neoadjuvant therapy for perihilar CCA ≤3 cm, unresectable or arising in PSC (GS 48); no [[endoscopic-ultrasound|endoscopic ultrasound]]-guided fine-needle aspiration or percutaneous biopsy of a perihilar mass in LT candidates (GS 44) — protocol on [[cholangiocarcinoma]]
 - Living donor LT: an option; does not appear to raise recurrence risk, even with first-degree relative donors
 - Outcomes comparable to other indications; quality of life improves; fatigue persists in many women; rejection more frequent and steroid-refractory
 - **Biliary reconstruction:** Roux-en-Y choledochojejunostomy preferred (stricture and CCA risk in the remnant duct); some centers use duct-to-duct if the duct looks normal **or** high-grade dysplasia is absent — less post-LT cholangitis, same graft outcomes
@@ -299,8 +304,8 @@ flowchart TD
 ```mermaid
 flowchart TD
     A(["PSC bone disease,<br/>normal vitamin D levels"]) -- "Osteopenia<br/>(T-score −2.5 to −1)" --> B(["Vitamin D 2,000 IU/day +<br/>calcium 1–1.5 g/day"])
-    A -- "Osteoporosis (T-score ≤−2.5),<br/>no esophageal varices" --> C(["Vitamin D + calcium +<br/>oral bisphosphonate"])
-    A -- "Osteoporosis,<br/>esophageal varices" --> D(["Vitamin D + calcium +<br/>parenteral bisphosphonate"])
+    A -- "Osteoporosis (T-score ≤−2.5),<br/>no esophageal varices" --> C(["Vitamin D 2,000 IU/day +<br/>calcium 1–1.5 g/day +<br/>oral bisphosphonate"])
+    A -- "Osteoporosis,<br/>esophageal varices" --> D(["Vitamin D 2,000 IU/day +<br/>calcium 1–1.5 g/day +<br/>parenteral bisphosphonate"])
     class A start
     class B,C,D act
 ```
@@ -314,7 +319,7 @@ flowchart TD
 ### Pregnancy
 
 - Maternal and fetal outcomes similar to the general population; more preterm birth and cesarean section with raised maternal bile acids and alanine aminotransferase
-- UDCA safe in pregnancy and may be continued
+- UDCA safe in pregnancy and lactation; may be continued in pregnancy
 - Suspected obstruction: US first; MRCP without gadolinium if US inconclusive; ERCP only if intervention likely, preferably 2nd or 3rd trimester
 - Portal hypertension in pregnancy: managed as in other chronic liver diseases
 
@@ -337,4 +342,3 @@ flowchart TD
 7. [[esge-2026-biliary-strictures|Biliary Stricture Management: European Society of Gastrointestinal Endoscopy (ESGE) Guideline (2026)]]
 8. [[easl-2025-autoimmune-hepatitis|EASL Clinical Practice Guidelines on the management of autoimmune hepatitis (2025)]]
 9. [[sru-2022-gallbladder-polyps|Management of Incidentally Detected Gallbladder Polyps: Society of Radiologists in Ultrasound Consensus Conference Recommendations (2022)]]
-10. [[easl-2024-genetic-cholestatic-liver-diseases|EASL Clinical Practice Guidelines on Genetic Cholestatic Liver Diseases (2024)]]

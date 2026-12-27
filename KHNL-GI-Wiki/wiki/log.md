@@ -29,6 +29,24 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
   - **Verification:** a fresh sonnet verifier checked every changed line and found 0 page errors. **Gate:** 0 ABSENT/OTHER; NOMATCH ×1 on an unchanged, previously verified line.
   - **Fix every copy:** [[acg-2025-ibd-preventive-care]] carried "never-smokers", which was fixed. The verifier also found that line unscoped (the data are a CD cohort), so it now reads "(CD cohort)"; `verified:` re-stamped 2026-12-27. No card copies.
   - **For the card pass:** new pregnancy-vaccine timing facts are on a verified page; the card file's `page_updated:` is now stale.
+- [[primary-sclerosing-cholangitis]]: re-reviewed (sonnet) against AASLD 2022, ACG 2015 and AGA 2019 in full, plus the cited pages of ASGE 2025, ACG 2026, ECCO 2024 and EASL 2025. `quality_reviewed:` and `verified:` set to 2026-12-27.
+  - **Source priority (US beats non-US):**
+    - ECCO Statement 9 (MRCP only with cholestatic symptoms or perihilar nodes) was deleted from the page, because AASLD governs.
+    - EASL 2024 *ABCB4* line replaced by AASLD's "suspected small-duct PSC without IBD → exclude *ABCB4* variants"; EASL 2024 dropped from `sources:`.
+    - AIH↔PSC screening now leads with ACG 2015 (PSC <25 y or aminotransferases usually 5× ULN → test for AIH; AIH <25 y with ALP usually >2× ULN → MRCP; both conditional, moderate), with EASL 2025's every-child/young-adult MRC kept as a non-US difference.
+  - **HCC surveillance:** now ACG 2026 Rec 7 (ultrasound + AFP every 6 months if a candidate for HCC therapy; strong, low). The verifier confirmed the old AGA 2019 BPA 8 credit (US, CT or MRI ± AFP) was accurate, so it stays as the older difference.
+  - **Fixes:**
+    - ASGE 2025 Statement 29: targeted **and** random biopsies (the page had "random biopsies likely add value"; management).
+    - Pancreatic duct stent → "consider" (AASLD).
+    - GS 44 wording → EUS-guided FNA or percutaneous biopsy.
+    - AGA 2019 "in all adults" → "considered in all adults".
+    - BPA 4 "worsening cholestasis".
+  - **Gaps filled:** pouchoscopy every 1–3 y, or yearly after colitis-associated neoplasia (ASGE Statements 25–26); refer for LT when MELD >14 (ACG 2015); transplant preferred over resection for perihilar CCA in PSC (AASLD); vitamin D 2,000 IU/day + calcium 1–1.5 g/day in the osteoporosis flowchart; UDCA safe in lactation.
+  - **Reverted:** the reviewer had written "adults aged ≥25 y" into the EASL adult line, but EASL gives no age. It now reads "Adults".
+  - **Verification:** a fresh sonnet verifier checked all 12 changed blocks and found 0 errors. It confirmed the ACG box prints "usually 5×" with no sign (the narrative has ">5×") and found the EASL passages on PDF p4. Its two optional scope points were applied.
+  - **Gate:** ABSENT ×1 and OTHER ×3 were all on unchanged lines and were resolved: FISH "five or more cells with gains" (AASLD); ACG p343 "3- to 5-day course"; L146 numbers are AASLD's, with only the hepatic-duct qualifier credited to AGA.
+  - **Fix every copy:** card `primary-sclerosing-cholangitis` Back Extra "random biopsies likely add value" → "targeted and random biopsies (Statement 29)"; `page_updated:` left unbumped. ECCO Statement 9 on [[extraintestinal-manifestations-ibd]], its card and [[ecco-2024-eim-ibd]] is correctly attributed to ECCO, so it was left; whether a US source should replace it is for that page's review.
+  - **For triage:** the page body is still about 3,500 words, over the 2,500 ceiling.
 
 ---
 
