@@ -3,9 +3,9 @@ title: "Peutz-Jeghers Syndrome"
 category: disease-script
 tags: [peutz-jeghers, pjs, stk11, lkb1, hamartoma, hereditary-crc, pancreatic-cancer, small-bowel, intussusception, genetic-testing]
 created: 2026-05-19
-updated: 2026-11-21
-quality_reviewed: 2026-11-21
-verified: 2026-11-21
+updated: 2026-12-27
+quality_reviewed: 2026-12-27
+verified: 2026-12-27
 sources: [acg-2015-hereditary-gi-cancer, aga-2022-hamartomatous-polyposis, asge-2022-pancreatic-cancer-screening, caps-2020-pancreatic-surveillance]
 ---
 
@@ -101,7 +101,7 @@ xychart-beta
 
 - ACG 2015 (Tables 5 and 7) gives the same PJS risks and ages, except cervix **10%** [[acg-2015-hereditary-gi-cancer]]
 - **Breast:** both guidelines' narrative text prints **24–54%**; risk overlaps [[brca-pathogenic-variants|BRCA1/BRCA2]] carriers (40–85%) [[aga-2022-hamartomatous-polyposis]]
-- **Ovary/testis:** almost all women develop SCTAT, ~20% become malignant; 10–20% of benign Sertoli cell tumors become malignant [[acg-2015-hereditary-gi-cancer]]. Sertoli cell tumors present as testicular masses; may cause gynecomastia, hyperestrogenism, accelerated height growth [[aga-2022-hamartomatous-polyposis]]
+- **Ovary/testis:** almost all women develop SCTAT, ~20% become malignant; 10–20% of benign Sertoli cell tumors become malignant [[acg-2015-hereditary-gi-cancer]]. Sertoli cell tumors present as testicular masses; may cause gynecomastia, hyperestrogenism and occasionally virilization and/or accelerated height growth [[aga-2022-hamartomatous-polyposis]]
 - **Pancreas:** relative risk (RR) up to **132-fold** [[acg-2015-hereditary-gi-cancer]]; highest RR of the pancreatic cancer syndromes **except hereditary pancreatitis**; 95% of cases after age 24 [[aga-2022-hamartomatous-polyposis]]
 - **Lung:** cumulative risk >5% by age 55; RR similar to a >30 pack-year smoker who quit 10–15 years ago; never adjusted for smoking status [[aga-2022-hamartomatous-polyposis]]
 
@@ -149,6 +149,8 @@ xychart-beta
 *[[aga-2022-hamartomatous-polyposis|USMSTF 2022 GI Hamartomatous Polyposis Syndromes]]*
 *VCE = video capsule endoscopy · MRE = magnetic resonance enterography · EGD = esophagogastroduodenoscopy*
 
+- Very-early-onset cancer in the family: USMSTF 2022 recommendations may be modified to start surveillance **10 years earlier than the youngest cancer diagnosis in the family** [[aga-2022-hamartomatous-polyposis]]
+
 > [!pearl] Small-bowel surveillance is about intussusception
 > Adult small-bowel imaging continues every 2–3 years for life because of intussusception risk ([[aga-2022-hamartomatous-polyposis]]).
 
@@ -172,7 +174,7 @@ xychart-beta
 - **US guidelines start at 35**; CAPS 2020 (non-US) says 40 — US sources govern. USMSTF chose 35 because PJS pancreatic cancers have been reported before age 40 [[aga-2022-hamartomatous-polyposis]]
 - Early pancreatic cancer in a relative → ASGE's "10 years earlier" clause can start screening before 35 [[asge-2022-pancreatic-cancer-screening]]
 - **Modality** [[asge-2022-pancreatic-cancer-screening]]: PJS is very high risk (with [[fammm-syndrome|familial atypical multiple mole melanoma (FAMMM)]]) → **EUS may be preferred** as the initial test and when combinable with screening EGD/colonoscopy; **MRI may be preferred** when combinable with enterography, or with higher anesthesia/procedural risk
-- CAPS adds fasting glucose and/or hemoglobin A1c (HbA1c) at baseline; USMSTF 2022 awaits definitive data before making a recommendation on this [[aga-2022-hamartomatous-polyposis]] [[caps-2020-pancreatic-surveillance]]
+- CAPS adds fasting glucose and/or hemoglobin A1c (HbA1c) at baseline and during follow-up; USMSTF 2022 awaits definitive data before making a recommendation on this [[aga-2022-hamartomatous-polyposis]] [[caps-2020-pancreatic-surveillance]]
 
 **Extraintestinal surveillance** — not graded USMSTF recommendations: the task force limits its recommendations to GI cancers and reviews other expert groups' advice for the remaining organs [[aga-2022-hamartomatous-polyposis]]:
 
@@ -206,6 +208,7 @@ xychart-beta
 | **Small bowel** | **Symptomatic or ≥10 mm** — prevents intussusception and bleeding *(Strong, low)*; preferably by [[device-assisted-enteroscopy\|enteroscopy]] |
 | **Stomach and colorectum** | **>0.5 cm**; attempt to remove all polyps if endoscopically feasible |
 
+- Small bowel, USMSTF 2022 narrative (expert recommendations it cites): also remove **rapidly growing** polyps; asymptomatic cutoff given there as >1.0–1.5 cm [[aga-2022-hamartomatous-polyposis]]
 - ACG 2015 (older): remove probably all polyps >0.5 or 1 cm at EGD/colonoscopy [[acg-2015-hereditary-gi-cancer]]
 - Balloon enteroscopy and MRE: similar diagnostic yield for lesions ≥15 mm, but endoscopy permits removal [[aga-2022-hamartomatous-polyposis]]
 - Clearing all polyps preferable but not always possible [[acg-2015-hereditary-gi-cancer]]

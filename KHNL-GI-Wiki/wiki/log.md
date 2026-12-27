@@ -47,6 +47,24 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
   - **Gate:** ABSENT ×1 and OTHER ×3 were all on unchanged lines and were resolved: FISH "five or more cells with gains" (AASLD); ACG p343 "3- to 5-day course"; L146 numbers are AASLD's, with only the hepatic-duct qualifier credited to AGA.
   - **Fix every copy:** card `primary-sclerosing-cholangitis` Back Extra "random biopsies likely add value" → "targeted and random biopsies (Statement 29)"; `page_updated:` left unbumped. ECCO Statement 9 on [[extraintestinal-manifestations-ibd]], its card and [[ecco-2024-eim-ibd]] is correctly attributed to ECCO, so it was left; whether a US source should replace it is for that page's review.
   - **For triage:** the page body is still about 3,500 words, over the 2,500 ceiling.
+- [[peutz-jeghers-syndrome]]: re-reviewed (sonnet) against AGA 2022 (USMSTF) PJS sections, ACG 2015 PJS section and Rec 23, and the PJS pages of ASGE 2022 and CAPS 2020. No wrong numbers, ages, grades or recommendation numbers. `quality_reviewed:` and `verified:` set to 2026-12-27.
+  - **Gaps filled (AGA 2022):** surveillance may start 10 years before the youngest cancer diagnosis with very-early-onset family cancer (Table 1 note, covers PJS); narrative small-bowel removal of rapidly growing polyps and the asymptomatic >1.0–1.5 cm cutoff, kept separate from the graded symptomatic/≥10 mm recommendation; Sertoli cell tumors occasionally cause virilization.
+  - **CAPS:** glucose/HbA1c "at baseline and during follow-up" (Table 3). The reviewer also filled the CAPS row's imaging interval. It was reverted, because ASGE 2022 (US) already sets the interval and CAPS is an international consortium, so it fills gaps only.
+  - **Verification:** a fresh sonnet verifier checked all 4 kept changes, with the >1.0–1.5 cm sign read on rendered p11, and found 0 errors. **Gate:** 0 ABSENT/OTHER/NOMATCH.
+  - **Copies:** the changes add detail to accurate lines; there are no wrong copies to fix.
+  - **For Nick:** the CAPS 2020 PDF carries a publisher notice reserving rights for "text and data mining, AI training, and similar technologies", which is similar in kind to the NCCN EULA question.
+
+**Stalest pages:** the 7 stalest pages all cite NCCN and were skipped. The next two, [[heller-myotomy]] and [[ibd-preventive-care]], were covered by the quality review above.
+
+**Slim long pages:** nothing done; the budget went to verification. Standing candidates: [[polypectomy]], [[liver-transplantation]], [[celiac-disease]] and [[primary-sclerosing-cholangitis]] (design calls noted in earlier entries), plus [[small-bowel-bleeding]].
+
+**Expand stubs:** nothing qualified, because no stubs exist.
+
+**Coverage gaps:** nothing filled. All three queued rows still carry Nick's "decide first" flag.
+
+**Health:** no broken table-cell alias pipes, no `.DS_Store`.
+
+**Summary:** 4 pages re-reviewed and verified (heller-myotomy, ibd-preventive-care, primary-sclerosing-cholangitis, peutz-jeghers-syndrome), plus 1 triage fix on celiac-disease. Two source pages were corrected and re-stamped ([[acg-2025-ibd-preventive-care]]), and 3 card notes were fixed in place (celiac ce1014, heller c8a005, PSC). No raw files were ingested; nothing qualified. Stopped at the budget reserve; the next non-NCCN `re-review` rows are diverticulitis and centrally-mediated-abdominal-pain-syndrome.
 
 ---
 
