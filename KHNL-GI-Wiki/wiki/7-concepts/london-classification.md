@@ -3,10 +3,10 @@ title: "London Classification of Anorectal Function"
 category: concept
 tags: [london-classification, iapwg, anorectal-manometry, balloon-expulsion-test, rectal-sensory-test, dyssynergia, rectal-hyposensitivity, fecal-incontinence, constipation]
 created: 2026-10-20
-updated: 2026-11-28
-quality_reviewed: 2026-11-28
-verified: 2026-11-28
+updated: 2026-12-27
 sources: [london-2020-anorectal-classification]
+quality_reviewed: 2026-12-27
+verified: 2026-12-27
 ---
 
 ## Contents
@@ -26,7 +26,7 @@ sources: [london-2020-anorectal-classification]
 - Consensus scheme of the **International Anorectal Physiology Working Group (IAPWG)** for describing results of **[[anorectal-manometry|anorectal manometry (ARM)]]**, the **rectal sensory test (RST)** and the **balloon expulsion test (BET)**. ([[london-2020-anorectal-classification]])
 - Modeled on [[chicago-classification-v4|the Chicago Classification]] (esophageal motility) and the Lyon Consensus (reflux): a **common language** for test results, complementary to disease classifications such as Rome.
 - **Four parts; one study may return a diagnosis under more than one part.** Every result is interpreted in the context of adjunctive testing. Protocol and measurements: [[anorectal-manometry]].
-- **Decision points are set against the lab's limits of normal — above the upper limit of normal (ULN) or below/above the lower limit of normal (LLN) — or present/absent (RAIR); no numeric normal values are recommended** (equipment, protocol and practice vary). The lab supplies them:
+- **Decision points are set against the lab's limits of normal — above the upper limit of normal (ULN) or below/above the lower limit of normal (LLN) — or present/absent (rectoanal inhibitory reflex, RAIR); no numeric normal values are recommended** (equipment, protocol and practice vary). The lab supplies them:
   - From published data → equipment setup and procedure **identical** to the reference study (C1).
   - From a local healthy-volunteer study → allow for **sex (C1), parity (C2) and age (C2)**.
   - C1 = >90% unanimity · C2 = 75%–90% (consensus levels, not evidence grades).
@@ -38,7 +38,7 @@ sources: [london-2020-anorectal-classification]
 |---|---|---|
 | **Major** | Pattern **not seen in control subjects**; likely represents a physiological alteration associated with symptom generation | Rectoanal areflexia · combined anal hypotension and hypocontractility · anal hypotension with normal contractility · anal normotension with hypocontractility · rectal hyposensitivity · rectal hypersensitivity |
 | **Minor** | Seen in patients with anorectal symptoms **but also in controls**; may represent a physiological alteration associated with symptom generation | Anal hypertension · abnormal expulsion with dyssynergia · abnormal expulsion with poor propulsion · abnormal expulsion with poor propulsion and dyssynergia |
-| **Inconclusive** | Seen in patients **and** in controls; may be associated with symptom generation, **relevance not yet determined** | Borderline rectal hyposensitivity · abnormal expulsion with a normal manometric pattern · normal expulsion with an abnormal manometric pattern |
+| **Inconclusive** | Seen in patients **and** in controls; may be associated with symptom generation, **relevance not yet determined** — confirm with additional testing | Borderline rectal hyposensitivity · abnormal expulsion with a normal manometric pattern · normal expulsion with an abnormal manometric pattern |
 
 **Terminology fixed by the classification:** *(hypo/hyper)tension* = anal resting tone · *(hypo)contractility* = anal squeeze · *expulsion* = ability to expel a rectal balloon · *propulsion* = adequate rise in rectal pressure during push · *dyssynergia* = failure of coordinated anal relaxation during push · *(hypo/hyper)sensitivity* = rectal sensation.
 
@@ -48,7 +48,7 @@ sources: [london-2020-anorectal-classification]
 
 ```mermaid
 flowchart TD
-    A(["ARM: rectoanal inhibitory reflex (RAIR)"]) --> B["RAIR not elicited?"]
+    A(["ARM: rapid rectal distension"]) --> B["RAIR not elicited?"]
     B -- "Yes" --> C(["Rectoanal areflexia<br/>MAJOR"])
     B -- "No" --> D(["No disorder of the<br/>rectoanal inhibitory reflex"])
     class A start
@@ -158,8 +158,8 @@ flowchart TD
 
 ## What the Classification Deliberately Leaves Out
 
-- **Cough and long (endurance) squeeze.** In the IAPWG protocol, but **not part of the diagnostic classification** — inclusion was not considered justified at present.
-- **Rao dyssynergia criteria.** Named only as an area for future investigation; recent evidence questions **quantitative metrics such as the rectoanal pressure gradient**, given significant overlap between findings in dyssynergia and in healthy volunteers.
+- **Cough and long (endurance) squeeze.** In the protocol, **not in the classification** — inclusion not yet justified.
+- **Rao dyssynergia criteria.** Not part of the classification; current coordination descriptions need re-evaluation and further study. Qualitative Rao description: long-standing, applied successfully in high-resolution ARM. Recent evidence questions **quantitative metrics (e.g., rectoanal pressure gradient)** — dyssynergia overlaps healthy volunteers.
 - **Disease definitions.** The classification describes physiology; **what is not normal does not necessarily constitute disease**. Disease criteria: [[defecation-disorders]].
 - **Biofeedback guidance.** Explicitly out of scope.
 

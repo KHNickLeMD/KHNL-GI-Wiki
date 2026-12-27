@@ -33,6 +33,11 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
   - **Fixes (minor):** symptom "frequently" (not characteristically) improved by eating; hypersensitivity "a key mechanism"; HRM may rule out a major motor disorder; Figure 1 specifies no biopsy; "consider endoscopy" in flowchart. **Gaps:** 4–8-week PPI trial vs ≥8 weeks required by criteria; dysphagia as warning sign → endoscopy with biopsy (Fig 1); inlet-patch evidence low quality. Flowchart arrows now name their source.
   - **Verification:** ~70 claims, 0 findings. Gate clean.
   - **Fix every copy:** Rome V source page "benign course" line scoped to idiopathic globus.
+- [[london-classification]]: re-reviewed (sonnet) against London Classification 2020 (IAPWG). `quality_reviewed:` + `verified:` 2026-12-27.
+  - All four flowcharts matched Figures 2–5 branch by branch. **Gap:** "Inconclusive" tier → confirm with additional testing (p8). RAIR expanded at first use.
+  - **Verification:** ~60 claims, 1 minor finding — Rao criteria were called "future research only"; source says current coordination descriptions need re-evaluation and that the qualitative Rao description has been applied successfully in HR-ARM → reworded. Gate: 0 ABSENT/OTHER/NOMATCH. No copies elsewhere.
+
+**Summary:** 6 pages reviewed + verified (all single-source re-reviews); 2 Rome V source-page wording copies fixed; 5 NVP and 1 volvulus card notes fixed. One reviewer "not in source" removal (FNH, HCC-in-cirrhosis) was false and reversed — keep grepping before accepting removals. Next cheapest NCCN-free rows: fatty-pancreas (32-pp consensus), zenkers-diverticulum (ESGE), endoscopy-ergonomics, sclerosing-mesenteritis.
 
 ---
 
