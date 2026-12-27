@@ -3,10 +3,10 @@ title: "MetALD (Metabolic Dysfunction– and Alcohol-Associated Liver Disease)"
 category: disease-script
 tags: [metald, masld, ald, sld, steatotic-liver-disease, liver, alcohol, aud, fibrosis, fib-4, vcte, peth, glp-1, bariatric]
 created: 2026-11-08
-updated: 2026-11-24
+updated: 2026-12-27
 sources: [aga-2026-metald, aasld-2023-masld-nomenclature]
-quality_reviewed: 2026-11-22
-verified: 2026-11-22
+quality_reviewed: 2026-12-27
+verified: 2026-12-27
 ---
 
 # MetALD (Metabolic Dysfunction– and Alcohol-Associated Liver Disease)
@@ -45,8 +45,8 @@ Metabolic dysfunction– and alcohol-associated liver disease (MetALD) = **hepat
 | CMRF | ≥1 required | ≥1 required | almost always present (97%–98%) |
 
 *Steatotic liver disease subclasses by weekly alcohol intake*
-*Source: data from AGA 2026 Figure 1 and BPA 1; daily equivalents from AASLD 2023*
-*[[aga-2026-metald|AGA 2026 MetALD Clinical Practice Update]] · [[aasld-2023-masld-nomenclature|AASLD 2023 MASLD nomenclature]]*
+*Source: data from AGA 2026 Figure 1 and BPA 1*
+*[[aga-2026-metald|AGA 2026 MetALD Clinical Practice Update]]*
 *MASLD = metabolic dysfunction–associated steatotic liver disease · MetALD = metabolic dysfunction– and alcohol-associated liver disease · ALD = alcohol-associated liver disease · CMRF = cardiometabolic risk factor*
 
 - **Daily equivalents** ([[aasld-2023-masld-nomenclature]]): MetALD = average **20–50 g/day (women), 30–60 g/day (men)**. MASLD excludes >20 g/30 g per day. **>50 g (women) / >60 g (men) daily, or weekly equivalent → ALD**, not MetALD — alcohol is likely the dominant driver.
@@ -54,7 +54,7 @@ Metabolic dysfunction– and alcohol-associated liver disease (MetALD) = **hepat
 - One standard drink ≈ **14 g** pure alcohol (12 fl oz of 5% beer, 5 fl oz of 12% wine, 1.5 fl oz of 40% spirits) ([[aga-2026-metald]]).
 
 > [!pitfall] Re-ask about alcohol every year — the category moves
-> Up to **30% of patients shift SLD category within 1 year**; misclassification affects management and trial eligibility. **BPA 2:** assess alcohol **initially and at least annually** by interview, validated questionnaire, and/or serum/urine biomarker ([[aga-2026-metald]]).
+> Up to **30% of patients shift SLD category within 1 year**; misclassification affects management and trial eligibility. **BPA 2:** in **all SLD patients**, assess alcohol **initially and at least annually** by interview, validated questionnaire, and/or serum/urine biomarker ([[aga-2026-metald]]).
 
 ### Severity Assessment
 
@@ -79,7 +79,7 @@ Metabolic dysfunction plus intermediate alcohol exposure raises the risk of adva
 
 - [[nafld-masld|MASLD]] — CMRF present, alcohol below the MetALD range.
 - [[alcohol-associated-liver-disease|ALD]] — alcohol above the MetALD range.
-- **Specific-etiology SLD** — exclude, especially without overt CMRFs ([[aasld-2023-masld-nomenclature]]): [[drug-induced-liver-injury]], lysosomal acid lipase deficiency, [[wilson-disease]], hypobetalipoproteinemia, inborn errors of metabolism, [[hepatitis-c|hepatitis C]] genotype 3, malnutrition, [[celiac-disease]], human immunodeficiency virus, environmental exposures (e.g., hydrocarbon inhalation).
+- **Specific-etiology SLD** — without overt CMRFs, other etiologies must be excluded ([[aasld-2023-masld-nomenclature]]): [[drug-induced-liver-injury]], lysosomal acid lipase deficiency, [[wilson-disease]], hypobetalipoproteinemia, inborn errors of metabolism, [[hepatitis-c|hepatitis C]] genotype 3, malnutrition, [[celiac-disease]], human immunodeficiency virus, environmental exposures (e.g., hydrocarbon inhalation).
 - **Coexisting liver disease** — e.g., MASLD plus [[autoimmune-hepatitis]] or viral hepatitis ([[aasld-2023-masld-nomenclature]]); atypical serologic or imaging findings → consider autoimmune hepatitis, [[hereditary-hemochromatosis|hemochromatosis]], cholestatic disease ([[aga-2026-metald]]). Alcohol drives dose-dependent fibrosis progression in viral hepatitis (e.g., [[chronic-hepatitis-b]]) and genetic liver diseases too.
 
 > [!pearl] Histology cannot tell you which etiology predominates
@@ -131,14 +131,15 @@ flowchart TD
 *Initial fibrosis assessment in MetALD*
 *Source: redrawn from the liver fibrosis branch of AGA 2026 Figure 2*
 *[[aga-2026-metald|AGA 2026 MetALD Clinical Practice Update]]*
-*FIB-4 = Fibrosis-4 Index · VCTE = vibration-controlled transient elastography · LSM = liver stiffness measurement · NIT = noninvasive test*
+*MetALD = metabolic dysfunction– and alcohol-associated liver disease · FIB-4 = Fibrosis-4 Index · VCTE = vibration-controlled transient elastography · LSM = liver stiffness measurement · NIT = noninvasive test*
 
+- Figure 2 gives no action for LSM <8 kPa.
 - Figure 2 does not name the agent for LSM >12 kPa; approved MASLD drugs are not formally studied in MetALD ([[#MASLD Drug Therapy in MetALD]]).
 - Text pathway: FIB-4 to exclude advanced fibrosis in primary care (very low scores can defer further workup) → elastography and/or ELF if indeterminate or high → **discordant or high-risk noninvasive profile → hepatology referral and consideration of biopsy**.
 - **BPA 5:** [[liver-stiffness-measurement|VCTE]] and magnetic resonance–based techniques objectively assess fibrosis stage and steatosis; interpret stiffness cautiously with active drinking.
 - VCTE is **generally preferred over ultrasound shear wave elastography** — more standardized, better-established cutoffs; shear wave is more platform- and operator-dependent.
 - Magnetic resonance elastography (MRE) and magnetic resonance imaging–proton density fat fraction perform at least as well, often better.
-- **AGILE 3+** (≥F3) = LSM by VCTE + aspartate aminotransferase (AST), alanine aminotransferase (ALT), AST/ALT ratio, platelet count, diabetes (yes/no), age, sex. **AGILE 4** (F4) = the same without age. Both improve rule-in/rule-out over LSM alone.
+- **AGILE 3+** (≥F3) = LSM by VCTE + aspartate aminotransferase (AST), alanine aminotransferase (ALT), AST/ALT ratio, platelet count, diabetes (yes/no), age, sex. **AGILE 4** (F4) = the same without age. Both, tested in MASLD pathways, improve rule-in/rule-out over LSM alone.
 - Steatosis quantification is **not** linked to liver-related events; a fall in steatosis can serve as an early biomarker of improvement.
 
 | Test | ≥F2 | ≥F3 | F4 |
@@ -152,12 +153,12 @@ flowchart TD
 | ELF | 0.84 (ALD) | 0.80–0.81 · 0.92 (ALD) | 0.94 (ALD) |
 
 *Area under the receiver operating characteristic curve (AUROC) of noninvasive fibrosis tests in MetALD*
-*Source: data from AGA 2026 Table 3 (pooled from different cohorts; MASLD/ALD = population studied where stated; 95% confidence intervals omitted)*
+*Source: data from AGA 2026 Table 3 (values from different cohorts; MASLD/ALD = population studied where stated; 95% confidence intervals omitted)*
 *[[aga-2026-metald|AGA 2026 MetALD Clinical Practice Update]]*
 *VCTE = vibration-controlled transient elastography · MRE = magnetic resonance elastography · 2D-SWE = two-dimensional shear wave elastography · FIB-4 = Fibrosis-4 Index · ELF = Enhanced Liver Fibrosis · MASLD = metabolic dysfunction–associated steatotic liver disease · ALD = alcohol-associated liver disease*
 
 > [!pitfall] Active drinking inflates liver stiffness
-> Alcohol-associated steatohepatitis, severe necroinflammation, extrahepatic cholestasis or hemodynamic congestion can push stiffness into the **cirrhotic range despite only moderate fibrosis on biopsy**. Measure LSM after **≥2–4 weeks** of reduction or abstinence, with serum PEth or uEtG **at the time of LSM**. Discordance (high stiffness with low FIB-4 and ELF, or preserved platelets and synthetic function) → reassess over time, integrate serum scores, biopsy in selected cases ([[aga-2026-metald]]).
+> Alcohol-associated steatohepatitis, severe necroinflammation, extrahepatic cholestasis or hemodynamic congestion can push stiffness into the **cirrhotic range despite only moderate fibrosis on biopsy**. Ideally measure LSM after **≥2–4 weeks** of reduction or abstinence, with serum PEth or uEtG **at the time of LSM**. Discordance (high stiffness with low FIB-4 and ELF, or preserved platelets and synthetic function) → reassess over time, integrate serum scores, biopsy in selected cases ([[aga-2026-metald]]).
 
 ### Liver Biopsy
 
@@ -172,15 +173,15 @@ flowchart TD
 - **BPA 3:** alcohol increases steatosis and fibrosis progression **dose-dependently**; advise **all** patients to **discontinue** alcohol, recognizing abstinence may be preceded by periods of reduction and intermittent use ([[aga-2026-metald]]).
 - **No identifiable safe alcohol threshold** in SLD, especially once fibrosis is established → counsel **abstinence or near-abstinence, not "safe limits."**
 - Alcohol worsens both components: weight gain, hypertension, hypertriglyceridemia, impaired glycemic control, plus hepatic injury.
-- **Hazardous use not meeting AUD criteria, or milder AUD → brief intervention**: 10–15 minutes, led by the medical provider — education on alcohol harm, benefits of reducing/abstaining, goal setting.
-- **More severe AUD → Screening, Brief Intervention (motivational interviewing), Referral to Specialty Treatment (SBIRT).**
+- **Hazardous use not meeting AUD criteria, or milder AUD → brief intervention may be appropriate**: 10–15 minutes, led by the medical provider — education on alcohol harm, benefits of reducing/abstaining, goal setting.
+- **More severe AUD → consider Screening, Brief Intervention (motivational interviewing), Referral to Specialty Treatment (SBIRT).**
 
 | Behavioral modality | Delivered by |
 |---|---|
 | SBIRT | Any clinician |
 | Cognitive behavioral therapy | Mental health / substance use disorder clinician |
 | Motivational enhancement therapy · motivational interviewing | Mental health / substance use disorder clinician · any clinician |
-| Mutual aid societies (e.g., Alcoholics Anonymous, SMART) | Community peers |
+| Mutual aid societies (e.g., Alcoholics Anonymous, Self-Management And Recovery Training [SMART]) | Community peers |
 | Contingency management | Mental health / substance use disorder clinician |
 | Community Reinforcement and Family Training (aimed at support persons; no efficacy data in liver disease) | Mental health / substance use disorder clinician |
 
@@ -213,7 +214,7 @@ flowchart TD
 
 **BPA 8:** MetALD with **moderate or severe AUD** (≥4 criteria by Table 1; ≥3 by its text) → AUD pharmacotherapy **plus** behavioral approaches ([[aga-2026-metald]]).
 
-- **Agent choice:** patient and clinician preference, psychiatric comorbidity, **renal and hepatic function**, ease of administration and monitoring — not a structured tiered approach. Pharmacotherapy + psychotherapy is of particular value in moderate-to-severe AUD.
+- **Agent choice:** patient and clinician preference, psychiatric comorbidity, **renal and hepatic function**, ease of administration and monitoring — not a structured tiered approach. Pharmacotherapy + psychotherapy may be of value, particularly in moderate-to-severe AUD.
 - **Doses, metabolism and per-drug liver cautions (AGA 2026 Table 4) live on [[alcohol-associated-liver-disease|alcohol-associated liver disease → Alcohol Use Disorder Treatment]].**
 - **[[hepatic-encephalopathy|Hepatic encephalopathy (HE)]]:** use [[baclofen]] and gabapentin with caution; pregabalin could worsen or confound HE. **Disulfiram is not recommended in advanced liver disease** (severe [[drug-induced-liver-injury]]).
 - AUD treatment is increasingly embedded in hepatology care; prescribing in liver disease is still too low.
@@ -221,8 +222,9 @@ flowchart TD
 ### MASLD Drug Therapy in MetALD
 
 - **BPA 7:** [[resmetirom]] and [[semaglutide]] (approved for noncirrhotic MASLD) **have not been formally studied in MetALD** — their pivotal trials excluded significant alcohol intake ([[aga-2026-metald]]).
+- Semaglutide is approved for metabolic dysfunction–associated steatohepatitis with **F2–F3** fibrosis ([[aga-2026-metald]]).
 - MAESTRO-NASH subgroup: **~75 patients (9.6%)** met PEth and carbohydrate-deficient transferrin criteria for MetALD and responded to resmetirom similarly to metabolic dysfunction–associated steatohepatitis alone — preliminary; further studies needed.
-- **BPA 7:** preliminary data — [[glp-1-receptor-agonists|glucagon-like peptide-1 (GLP-1)]] and glucose-dependent insulinotropic polypeptide receptor agonists **may reduce alcohol cravings and consumption** and improve hepatic parameters. Hypothesis: central GLP-1 receptors (nucleus accumbens, ventral tegmental area) blunt alcohol reward via GABA release.
+- **BPA 7:** preliminary data — [[glp-1-receptor-agonists|glucagon-like peptide-1 (GLP-1)]] and glucose-dependent insulinotropic polypeptide receptor agonists **may reduce alcohol cravings and consumption** and improve hepatic parameters. Hypothesis: central GLP-1 receptors (nucleus accumbens, ventral tegmental area) blunt alcohol reward by modulating gamma-aminobutyric acid (GABA) release.
 - Ongoing: **Semaglutide Therapy for Alcohol Reduction (STAR)** (phase II), **SEMALCO**, planned **Cessation or Reduction of Alcohol use in Veterans (CRAVE)** (phase II). Resmetirom + semaglutide combination: no MetALD data.
 
 ### Bariatric and Endobariatric Surgery
@@ -230,7 +232,7 @@ flowchart TD
 > [!pitfall] Bariatric surgery is not advisable in MetALD
 > **BPA 9:** endobariatric and bariatric surgery — **no safety or efficacy data in MetALD**, and concern for accelerated liver disease progression with continued alcohol use after surgery ([[aga-2026-metald]]).
 
-- **Why:** metabolic [[bariatric-surgery]] speeds gastric emptying of liquids and reduces gastric mucosal alcohol metabolism → **earlier and higher blood alcohol levels**; most pronounced after Roux-en-Y gastrojejunostomy, also with sleeve gastrectomy. Drinkers after surgery have more perioperative complications, intoxication and AUD, and more severe, rapidly progressive SLD with poorer survival.
+- **Why:** metabolic [[bariatric-surgery]] speeds gastric emptying of liquids and reduces gastric mucosal alcohol metabolism → **earlier and higher blood alcohol levels**; most pronounced after Roux-en-Y gastrojejunostomy, also with sleeve gastrectomy. Surgical patients who drink have more perioperative complications, intoxication and AUD than those who do not; more severe, rapidly progressive SLD with poorer survival than drinkers without bariatric surgery.
 - **Candidates for metabolic bariatric surgery or [[endoscopic-sleeve-gastroplasty|endoscopic sleeve gastroplasty]]:** abstain **before and after surgery indefinitely**; thorough preoperative medical, psychiatric and substance-use assessment; screen with history, AUD questionnaires and **objective alcohol biomarkers** before and after surgery.
 - Known or suspected AUD → **treated and in stable remission ≥2 years** before surgery is considered (binge drinking at surgery is associated with liver disease, suicide and long-term mortality).
 - MetALD → **no elective bariatric or endobariatric surgery until sustained alcohol abstinence is demonstrated**.

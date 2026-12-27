@@ -24,6 +24,26 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 - [[hypermobile-ehlers-danlos-syndrome]]: re-reviewed (sonnet) against AGA 2025 hEDS CPU. `quality_reviewed:` + `verified:` 2026-12-27.
   - **Fixes:** BPA 4 heart-rate rise ≥30 beats/min scoped to adults, ≥40 in adolescents 12–19 (management, p5); BPA 13 "only if they fail" → "consider pharmacologic treatment … if no response"; BPA 14 qualifiers. **Gaps:** symptom-guided motility testing; diet/lifestyle/distress/opioid contributors; brain-gut behavioral therapy for distress.
   - **Verification:** ~30 claims, 0 findings; Beighton rows read off rendered Figure 1 (gate NOMATCH ×3 = raster figure, confirmed). Source inconsistency noted (BPA 3 box "may consider" vs body "should consider"; page follows box). No card copies.
+- [[shiga-toxin-producing-e-coli]]: re-reviewed (sonnet) against IDSA 2017 and ACG 2016. `quality_reviewed:` + `verified:` 2026-12-27.
+  - **Fixes:** empiric-therapy line said presumed *Shigella* dysentery was the "only" exception (Rec 30b); IDSA Rec 30 has three → new "Empiric Therapy Before Results" section (Recs 30, 32, 33, 38) (management); ACG Figure 1 empiric azithromycin for severe dysentery with fever ≥101°F surfaced as a contradiction, IDSA (newer) wins; antimicrobial avoidance scoped to O157 / Shiga toxin 2 / unknown genotype.
+  - **Gaps:** WBC "may be useful clinically" (Rec 22); Shiga toxin testing on broth culture or by gene detection; rectal swab (Rec 19); culture positive culture-independent tests (Rec 15); prolonged shedding, avoid swimming/sexual contact while symptomatic (Rec 56).
+  - **Verification:** ~85 claims, 0 findings (Figure 1 thresholds and Rec 30 read off rendered pages). Gate: ABSENT ×1 (>10,000 cells/µL, unchanged line) and NOMATCH ×1 (Rec 38) both confirmed by the verifier. No wiki or card copies of the "only" wording.
+- [[laryngopharyngeal-symptoms]]: re-reviewed (sonnet) against AGA 2023 extraesophageal GERD CPU and San Diego 2025. `quality_reviewed:` + `verified:` 2026-12-27.
+  - **Fixes (management):** AGA Figure 1 after-response (titrate to lowest dose; off-therapy endoscopy or reflux testing) and failure paths added; BPA 10 no longer says surgery "only" (box: shared decision-making before referral when GERD is objectively defined) + AGA's highly-selected criteria; no clear evidence for empiric PPI when extraesophageal symptoms occur alone; hold PPI 2–4 weeks before endoscopy; BPA 3, 7, 8, 9 added; 24-h impedance "no information on" day-to-day variability. **Minor:** granuloma reflux link uncertain; epithelial lesions "can present" (neoplasia rare); several "may" restorations; baclofen not routinely recommended.
+  - **Verification:** ~75 claims, 0 findings (Table 3 wireless-pH row, Figure 1 and Table 1 read off rendered pages). Gate: ABSENT ×2 on the Table 3 row and OTHER ×1 (93% is San Diego's, credited correctly) resolved by the verifier.
+  - **For triage:** [[extraesophageal-reflux]] L193 and its card still say anti-reflux surgery "only with clear, objectively defined GERD", co-credited to AGA BPA 10 and ACG 2021 Rec 6. AGA's box has no "only"; whether ACG Rec 6 supports it was not checked this pass, so it was left.
+- [[metald]]: re-reviewed (sonnet) against AGA 2026 MetALD CPU and AASLD 2023 nomenclature. `quality_reviewed:` + `verified:` 2026-12-27.
+  - **Fixes (minor):** BPA 2 scoped to all SLD patients; brief intervention "may be appropriate", "consider SBIRT"; LSM "ideally" after ≥2–4 weeks of reduction/abstinence; topiramate "may be of value, particularly in moderate-to-severe AUD"; table caption no longer credits AASLD for daily equivalents; bariatric outcome comparators separated. **Gaps:** Figure 2 gives no action for LSM <8 kPa; semaglutide approved for MASH F2–F3.
+  - **Verification:** ~65 claims, 0 findings (Figure 2 branches read off rendered p10). Gate: ABSENT/NOMATCH on the Figure 2 lines confirmed.
+  - **For the card pass:** card [metald] "provider-led brief intervention" cloze is still accurate; the page's force is now "may be appropriate" — soften on next card review.
+
+**Stalest pages:** the stalest pages all cite NCCN (skipped); the quality review above covered the next ones.
+
+**Slim long pages / expand stubs / coverage gaps:** nothing done. The budget went to verification; there are no stubs; the queued coverage-gap rows still carry Nick's "decide first" flag.
+
+**Health:** no broken table-cell alias pipes, no `.DS_Store`.
+
+**Summary:** 6 pages re-reviewed and verified (colonic-stricture, brain-gut-behavioral-therapy, hypermobile-ehlers-danlos-syndrome, shiga-toxin-producing-e-coli, laryngopharyngeal-symptoms, metald), with management fixes on 4 of them. Verifiers found 1 minor error in 6 pages. 1 card note fixed in place (brain-gut [b91007]). No raw files ingested and no downloads; nothing qualified. Next non-NCCN `re-review` rows: diverticulitis, centrally-mediated-abdominal-pain-syndrome, hiatal-hernia, functional-dyspepsia.
 
 ---
 

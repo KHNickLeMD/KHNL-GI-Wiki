@@ -3,9 +3,9 @@ title: "Laryngopharyngeal Symptoms (LPS) and Laryngopharyngeal Reflux Disease (L
 category: diagnostic-schema
 tags: [lpr, lprd, laryngopharyngeal-reflux, gerd, extraesophageal-reflux, cough, dysphonia, throat-clearing, ph-impedance, foregut]
 created: 2026-05-15
-updated: 2026-11-21
-quality_reviewed: 2026-11-21
-verified: 2026-11-21
+updated: 2026-12-27
+quality_reviewed: 2026-12-27
+verified: 2026-12-27
 sources: [san-diego-2025-lprd, aga-2023-extraesophageal-gerd]
 ---
 
@@ -45,7 +45,7 @@ sources: [san-diego-2025-lprd, aga-2023-extraesophageal-gerd]
 **Agreed LPS** (San Diego, % agreement):
 
 - Cough (89%), regurgitation (89%), throat pain/sore throat (89%), throat clearing (86%), excess throat phlegm (82%), hoarseness/voice change (80%)
-- Globus: approached but did not reach agreement as an LPS; still warrants evaluation and management (88%); often a *negative* predictor of reflux physiology
+- Globus: warrants evaluation and management (88%); often a *negative* predictor of reflux physiology. The consensus is internally inconsistent — its statement table calls globus a laryngopharyngeal symptom, its text says it did not reach agreement as an LPS
 - Did not reach agreement as LPS: tongue burning, nasal burning, post-nasal drip, halitosis, [[abdominal-bloating-and-distention|belching]], [[dysphagia]]
 
 ---
@@ -57,11 +57,11 @@ Multiple mechanisms cause LPS; reflux is one of several ([[san-diego-2025-lprd]]
 | Mechanism | Causes |
 |---|---|
 | Reflux-mediated (LPRD) | Direct laryngopharyngeal injury (acid, pepsin, bile salts); indirect injury from vagally mediated or reactive cough and throat clearing; micro-aspiration (reflux pathway) or vagally mediated airway stimulation (reflex pathway) |
-| Laryngeal, non-reflux (found on laryngoscopy) | Benign vocal fold lesions; epithelial lesions (keratotic, pre-malignant dysplastic, malignant); glottic pathology/insufficiency; spontaneous vocal process granuloma; allergy |
+| Laryngeal, non-reflux (found on laryngoscopy) | Benign vocal fold lesions; epithelial lesions (keratotic, pre-malignant dysplastic, malignant); glottic pathology/insufficiency; allergy; vocal process granuloma (reflux link uncertain) |
 | Neurogenic / behavioral | Laryngeal hyperresponse (repetitive throat clearing, coughing, breath-holding, vocal-fold strain altering the voice); laryngeal hypervigilance and symptom-specific anxiety; vagal hypersensitivity (chronic cough) |
 | Airway / other | Asthma and other pulmonary disorders (reported with both LPS and LPRD) |
 
-- Full non-reflux ear, nose and throat (ENT) and pulmonary differential, with the specialty to involve for each (AGA 2023 Table 1): [[extraesophageal-reflux#Differential Diagnosis]]
+- Broader (non-exhaustive) non-reflux ear, nose and throat (ENT) and pulmonary differential, with multidisciplinary teams (AGA 2023 Table 1): [[extraesophageal-reflux#Differential Diagnosis]]
 
 ---
 
@@ -71,10 +71,10 @@ Multiple mechanisms cause LPS; reflux is one of several ([[san-diego-2025-lprd]]
 
 - **Perform before further diagnostic evaluation and/or LPRD treatment** — primary role is to find non-reflux causes incl. malignancy (93% agreement) ([[san-diego-2025-lprd]])
 - Cannot diagnose LPRD on its own (89%)
-- Hoarseness not explained by white-light flexible laryngoscopy → **videostroboscopy** (symmetry, amplitude, mucosal wave, glottic closure) (89%)
+- Hoarseness not explained by white-light flexible laryngoscopy → **videostroboscopy** (symmetry, amplitude, mucosal wave, glottic closure) before further evaluation and/or LPRD treatment (89%)
 - Reflux Finding Score (RFS) and Reflux Sign Assessment (RSA): not diagnostic of LPRD — suboptimal specificity (86%)
 - White-light findings often ascribed to reflux (infraglottic edema, interarytenoid mucosal hypertrophy, erythema, post-cricoid edema) are **non-specific** — also seen with other laryngeal inflammation and in healthy asymptomatic people
-- Vocal process granuloma is **not** pathognomonic for LPRD — surveyed laryngologists ranked phonotrauma (88%) above reflux (67%) and glottic insufficiency (48%)
+- Spontaneous (non-intubation) vocal process granuloma: LPRD link uncertain despite historically being called pathognomonic — surveyed academic laryngologists ranked phonotrauma (88%) above reflux (67%) and glottic insufficiency (48%)
 
 ### Step 2: Assess for Concurrent Esophageal Reflux Symptoms
 
@@ -106,6 +106,7 @@ flowchart TD
 *[[san-diego-2025-lprd|San Diego Consensus 2025 (LPS/LPRD)]]*
 *LPS = laryngopharyngeal symptoms · GI = gastrointestinal · LPRD = laryngopharyngeal reflux disease · PPI = proton pump inhibitor · GERD = gastroesophageal reflux disease · SLP = speech-language pathology · LRT = laryngeal recalibration therapy*
 
+- PPI dose and length in the flowchart are San Diego's; the AGA dose (followed here) differs — see the Branch A table
 - Dashed arrow: disordered laryngeal behaviors can coexist with objective GERD/LPRD and drive symptoms; partial/no responders also get this considered ([[san-diego-2025-lprd]])
 - AGA 2023's general EER algorithm (which, without typical GERD symptoms, considers non-GI evaluation by ENT, pulmonary or allergy before endoscopy): [[extraesophageal-reflux#Diagnostic Algorithm]]
 
@@ -119,10 +120,11 @@ flowchart TD
 | Trial length | Up to 12 weeks (BPA 6); 8–12 weeks in text and Figure 1 | 3 months |
 | Add-ons | Lifestyle; alginate-containing antacids among alternatives to acid suppression (BPA 9) | Alginate four times daily (after meals and at bedtime); diet + lifestyle |
 | A response means | Suggests reflux as a contributor; **not confirmation of GERD** (BPA 5) | Esophageal + LPS response = objective evidence supporting LPRD ("likely LPRD") |
-| Failure | Objective testing for pathologic reflux; further trials of different PPIs are low yield (BPA 6) | Objective esophageal testing |
+| After response | Titrate PPI to lowest effective dose; consider endoscopy or reflux testing off therapy, incl. to support long-term PPI (Figure 1) | Continue management; test before invasive therapy, consider testing if long-term management planned |
+| Failure | Objective testing for pathologic reflux; further trials of different PPIs are low yield (BPA 6); Figure 1: endoscopy, then off-PPI reflux monitoring | Objective esophageal testing |
 
 - Lifestyle (San Diego): weight loss, avoid tight abdominal clothing (↓ intragastric pressure); stay upright / no recumbency 2–3 h after meals, diaphragmatic breathing (↓ post-prandial reflux); head-of-bed elevation, left lateral sleep (nocturnal reflux); avoid trigger foods
-- Response categories and next steps: flowchart above — responders still need objective testing before invasive anti-reflux therapy, and it should be considered if long-term management is planned
+- Response categories (likely LPRD · likely GERD overlap · partial/none): flowchart above
 
 > [!pitfall] A PPI response does not prove GERD
 > Improvement of extraesophageal symptoms on a PPI may come from mechanisms other than acid suppression and should not be regarded as confirmation of GERD ([[aga-2023-extraesophageal-gerd]] BPA 5).
@@ -130,19 +132,21 @@ flowchart TD
 #### Branch B: Isolated LPS (No Esophageal Symptoms)
 
 - **No acid-reducing medication first-line** without diagnostic evidence of reflux; reflux testing personalizes management better than empiric trials (81%) ([[san-diego-2025-lprd]])
-  - AGA 2023 agrees: consider reflux testing before starting a PPI when typical GERD symptoms are absent (BPA 4)
+  - AGA 2023 agrees: consider reflux testing before starting a PPI when typical GERD symptoms are absent (BPA 4); no clear evidence for empiric PPI when extraesophageal symptoms occur alone ([[aga-2023-extraesophageal-gerd]])
 - Consider laryngeal hyperresponsiveness and hypervigilance (Step 4)
-- **[[reflux-testing|Objective esophageal testing]] before any anti-reflux therapy** — abnormal reflux burden required before escalating anti-reflux management (86%)
+- **[[reflux-testing|Objective esophageal testing]] suggested before any anti-reflux therapy** (San Diego Figure 1) — evidence of abnormal reflux burden is required before escalating anti-reflux management (86%)
 
 ### Step 3: Esophageal Evaluation
 
 Next step for isolated LPS and for LPS with esophageal symptoms that do not respond to the empiric trial ([[san-diego-2025-lprd]]).
 
+- **No single test conclusively identifies reflux as the cause** — judge on symptoms, response to reflux therapy, endoscopy and reflux testing together ([[aga-2023-extraesophageal-gerd]] BPA 3); tailor initial testing to the presentation (BPA 7)
+
 **[[upper-endoscopy|Upper GI endoscopy]]:**
 
-- Ideally off antisecretory therapy in unproven GERD
+- Ideally off antisecretory therapy in unproven GERD — hold PPI 2–4 weeks to raise esophagitis yield ([[aga-2023-extraesophageal-gerd]])
 - Conclusive GERD evidence: LA grade B, C or D esophagitis and/or biopsy-proven Barrett's esophagus (Table 3 also lists peptic stricture); LA grade criteria: [[reflux-testing]]
-- Supplementary, not conclusive (86%): disrupted esophagogastric junction (EGJ) — [[hiatal-hernia|hiatal hernia]], Hill grade, AFS grade
+- Supplementary, not conclusive (86%): disrupted esophagogastric junction (EGJ) — [[hiatal-hernia|hiatal hernia]], Hill grade, American Foregut Society (AFS) grade
 - Up to 47% of LPS patients had erosive findings and/or hiatal hernia — in isolated LPS as well as LPS with esophageal symptoms
 - Office-based transnasal esophagoscopy (TNE): with coexisting esophageal symptoms, can screen for erosive esophagitis and Barrett's (82%); similar diagnostic performance for Barrett's; done by providers with specialized esophageal-endoscopy training
 - **Cervical inlet patch** (heterotopic gastric mucosa in the proximal esophagus; may secrete acid, mucus, pepsin): associated with LPS and globus; ablation reduced LPS only in small case series → **no agreement** on the value of finding or treating it
@@ -156,16 +160,18 @@ Next step for isolated LPS and for LPS with esophageal symptoms that do not resp
 - Required before invasive (endoscopic or surgical) anti-reflux management (93%); consider before long-term medical anti-reflux therapy (86%)
 - pH-impedance and wireless pH measure different properties and are not mutually exclusive (82%)
 - Distal AET (both modalities): **>6.0% = proven GERD** (93%); **<4.0% = physiologic**, especially on all 4 days of a 96-hour study — which predicts low likelihood of symptom response to antisecretory therapy (89%)
-- Positive reflux event–LPS association on 96-hour wireless pH strengthens confidence in LPRD (93%)
+- Positive reflux event–LPS association on 96-hour wireless pH strengthens confidence in LPRD (93%); AGA: strongest confidence = pathologic acid exposure **plus** positive symptom–reflux association, on any modality ([[aga-2023-extraesophageal-gerd]])
+- Established GERD not responding to high-dose acid suppression → testing can be considered, e.g., pH-impedance **on** therapy for ongoing acid or non-acid reflux ([[aga-2023-extraesophageal-gerd]] BPA 8)
 
 | Modality | Best use | Limits |
 |---|---|---|
-| 24-hour pH-impedance, incl. hypopharyngeal-esophageal multichannel intraluminal impedance with dual pH (HEMII-pH) | Isolated LPS (82%); mechanism — reflux-mediated vs reflex; detects proximal, weakly acidic and non-acidic events | No day-to-day variability; suboptimal for ruling out reflux disease; GERD yield in LPS **27%** |
+| 24-hour pH-impedance, incl. hypopharyngeal-esophageal multichannel intraluminal impedance with dual pH (HEMII-pH) | Isolated LPS (82%); mechanism — reflux-mediated vs reflex; detects proximal, weakly acidic and non-acidic events | No information on day-to-day variability; suboptimal for ruling out reflux disease; may not best guide anti-reflux management; GERD yield in LPS **27%** |
 | 96-hour wireless pH | Concomitant esophageal reflux symptoms; before escalating reflux management (82% each); recent guidance cited by San Diego makes it the preferred test (off therapy) for unproven GERD | Placed at sedated endoscopy; no proximal/pharyngeal data or baseline impedance; cannot directly ascribe LPS to reflux; GERD yield in LPS **50%** |
 | Oropharyngeal pH (Restech) | Not supported as a stand-alone tool — poor specificity (93%) | Misses weakly acidic/non-acidic reflux; poor concordance with pH-impedance; no correlation with outcomes |
 
 - Yields: multicenter study of 813 patients referred for LPS ([[san-diego-2025-lprd]])
 - Near (not full) agreement that HEMII-pH helps when standard monitoring is inconclusive and suspicion of a reflux mechanism stays high
+- AGA 2023: oropharyngeal pH and salivary pepsin tests are currently unlikely to be reliable or accurate enough for extraesophageal reflux ([[aga-2023-extraesophageal-gerd]])
 
 **Table 3 — Role of tools in diagnosing GERD and/or LPRD** ([[san-diego-2025-lprd]])
 
@@ -206,11 +212,11 @@ Next step for isolated LPS and for LPS with esophageal symptoms that do not resp
 
 ## Red Flags / Alarm Features
 
-- **Laryngoscopy for every LPS patient before further evaluation or treatment** — keratotic, pre-malignant dysplastic and malignant epithelial lesions are common and present with dysphonia, throat clearing and globus often ascribed to reflux ([[san-diego-2025-lprd]])
+- **Laryngoscopy for every LPS patient before further evaluation or treatment** — keratotic, pre-malignant dysplastic and malignant epithelial lesions can present with dysphonia, throat clearing and globus often ascribed to reflux (neoplasia is rare) ([[san-diego-2025-lprd]])
 - **Hoarseness unexplained by white-light laryngoscopy** → videostroboscopy
 - **Dysphagia did not reach agreement as an LPS** ([[san-diego-2025-lprd]]); AGA treats it as an alarm symptom favoring upper endoscopy first ([[aga-2023-extraesophageal-gerd]]) → [[extraesophageal-reflux#Red Flags / Alarm Features]]
 
-> [!pitfall] Don't escalate acid suppression for non-response
+> [!pitfall] Don't cycle PPIs after a failed trial
 > After one failed PPI trial (up to 12 weeks), further trials of different PPIs are low yield → objective testing ([[aga-2023-extraesophageal-gerd]] BPA 6) and the non-reflux differential ([[san-diego-2025-lprd]]).
 
 ---
@@ -219,28 +225,32 @@ Next step for isolated LPS and for LPS with esophageal symptoms that do not resp
 
 ### Anti-reflux Therapy
 
-San Diego 2025 makes no formal reflux-*management* recommendations; these points come from its discussion ([[san-diego-2025-lprd]]).
+San Diego 2025 places reflux-*management* recommendations beyond its scope (apart from the empiric-trial statements); the acid-blocker and alginate points below come from its discussion ([[san-diego-2025-lprd]]).
 
 - Empiric trial (dose, length, add-ons): [[#Branch A: LPS + Concurrent Esophageal Reflux Symptoms]]
 - [[potassium-competitive-acid-blockers|Potassium-competitive acid blockers (PCABs)]]: approved for non-erosive reflux disease and erosive esophagitis; could be used in place of a PPI; LPS outcome data pending
 - Alginates: inexpensive, well tolerated, may reduce globus perception, may add benefit over PPI monotherapy
 - Invasive anti-reflux therapy (endoscopic or surgical fundoplication, magnetic sphincter augmentation) only after LPRD is diagnosed objectively ([[#Step 3: Esophageal Evaluation]])
-  - AGA 2023 BPA 10: shared decision-making before referral, only with clear, objectively defined GERD; lack of PPI response predicts lack of response to anti-reflux surgery ([[aga-2023-extraesophageal-gerd]]) — details on [[extraesophageal-reflux#Treatment Framework]]
+  - AGA 2023 BPA 10: shared decision-making before referring for anti-reflux surgery when GERD is clearly, objectively defined; lack of PPI response predicts lack of response to surgery ([[aga-2023-extraesophageal-gerd]])
+  - AGA: surgery only in highly selected patients, e.g., concomitant heartburn/regurgitation, prior PPI response and high acid burden on pH monitoring — details on [[extraesophageal-reflux#Treatment Framework]]
+- AGA 2023 BPA 9 alternatives to acid suppression that may help: lifestyle changes, alginate-containing antacids, external upper esophageal sphincter compression device, cognitive behavioral therapy, neuromodulators ([[aga-2023-extraesophageal-gerd]])
+- Histamine-2 receptor antagonists: limited to faster onset of action or nocturnal breakthrough reflux on PPI ([[aga-2023-extraesophageal-gerd]])
 
 ### Behavioral Therapy
 
 - **LRT** — initial option, by a voice-specialized speech-language pathologist (83%): voice therapy techniques + autonomic regulation (heart-rate-variability biofeedback) + cognitive reframing / acceptance and commitment therapy (85%)
   - LPS + typical reflux symptoms: LRT can follow a diet/lifestyle + acid-suppression trial (80%)
-- **Cognitive behavioral therapy (CBT)** — ongoing hypervigilance, anxiety, depression or LPS after LRT or neuromodulation (80%); targets symptom-specific processes, not general mental-health disorders; delivered by a mental health professional with health-psychology training
+- **Cognitive behavioral therapy (CBT)** — ongoing hypervigilance, anxiety, depression or LPS after LRT or neuromodulation may benefit (80%); targets symptom-specific processes, not general mental-health disorders; delivered by a mental health professional with health-psychology training
 - Behavioral therapies can be used alone or with LRT, neuromodulators or dietary management (85%); of value independent of the underlying mechanism
+- Hypnotherapy (or neuromodulation) may help symptoms driven by laryngeal hypersensitivity and hypervigilance; sparse data ([[aga-2023-extraesophageal-gerd]])
 
 ### Neuromodulators
 
-- **When:** isolated LPS with negative reflux testing and persistent symptoms after LRT (83%); LPRD with partial or poor response to acid suppression, together with LRT (83%)
+- **When (may be helpful):** isolated LPS with negative reflux testing and persistent symptoms after LRT (83%); LPRD with partial or poor response to acid suppression, together with LRT (83%)
 - **Gabapentin, pregabalin:** may be an effective adjunct to LRT, especially for cough (92%); evidence mainly in chronic cough (vagal hypersensitivity)
 - **Tricyclic antidepressants (TCAs):** may help (92%); use with caution — anticholinergic dry mouth (xerostomia) may aggravate LPS
 - **Selective serotonin reuptake inhibitors (SSRIs) / serotonin–norepinephrine reuptake inhibitors (SNRIs):** not studied in LPS; may benefit patients with clinical anxiety and/or depression (80%)
-
+- **Baclofen:** not routinely recommended as primary or adjunctive therapy — challenging side effects ([[aga-2023-extraesophageal-gerd]])
 ---
 
 ## See Also
