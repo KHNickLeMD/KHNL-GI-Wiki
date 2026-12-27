@@ -3,9 +3,9 @@ title: "Hepatitis A"
 category: disease-script
 tags: [hepatitis-a, hav, viral-hepatitis, hepatology, vaccination, postexposure-prophylaxis, immune-globulin, travel, chronic-liver-disease, hiv]
 created: 2026-11-22
-updated: 2026-11-25
-quality_reviewed: 2026-11-25
-verified: 2026-11-25
+updated: 2026-12-27
+quality_reviewed: 2026-12-27
+verified: 2026-12-27
 sources: [acip-2020-hepatitis-a, acg-2026-preventive-care-cirrhosis]
 ---
 
@@ -101,7 +101,7 @@ ACIP addresses prevention only — it gives no treatment for acute infection.
 ### Who to Vaccinate
 **Routine hepatitis A (HepA) vaccination (ACIP BOX, p. 17; pp. 18–20):**
 - **Children:** all at **12–23 months**; catch-up for all unvaccinated **2–18 years** (new 2020)
-- **Increased risk of infection:** international travelers to high/intermediate endemicity · men who have sex with men (MSM) · persons who use injection or noninjection drugs (do a thorough risk-factor assessment) · occupational (nonhuman primates, HAV research laboratory only) · anticipated close contact with an international adoptee from a high/intermediate-endemicity country in the first **60 days** after arrival (first dose as soon as adoption is planned, ideally **≥2 weeks** before arrival) · persons **≥1 year** experiencing homelessness
+- **Increased risk of infection:** international travelers to high/intermediate endemicity · men who have sex with men (MSM) · persons who use injection or noninjection drugs (do a thorough risk-factor assessment) · occupational (HAV-infected nonhuman primates, HAV research laboratory only) · anticipated close contact with an international adoptee from a high/intermediate-endemicity country in the first **60 days** after arrival (first dose as soon as adoption is planned, ideally **≥2 weeks** before arrival) · persons **≥1 year** experiencing homelessness
 - **Increased risk of severe disease:**
   - **Chronic liver disease** (conditions in the [[#Severity Assessment]] table; enzyme criterion here: ALT or AST **persistently >2×** upper limit of normal) → **routine vaccination**; seroprotection similar to healthy adults (p. 15)
   - **HIV, age ≥1 year** → routine vaccination (new 2020)
@@ -193,7 +193,7 @@ For susceptible travelers to high or intermediate endemicity (pp. 18, 35):
 *[[acip-2020-hepatitis-a|ACIP 2020 Hepatitis A Recommendations]]*
 *IG = immune globulin · HepA = hepatitis A vaccine · MMR = measles, mumps and rubella vaccine · CDC = Centers for Disease Control and Prevention*
 
-- One prior dose ≥6 months ago → give dose 2; prior dose within 6 months → no extra dose for travel (p. 35)
+- One prior dose of **single-antigen** HepA vaccine ≥6 months ago → give dose 2; single-antigen dose within 6 months → no extra dose for travel (p. 35)
 - Preexposure protection can be considered for anyone ≥12 months traveling to **any** area (p. 35)
 - Age floor for the immunocompromised/chronic-liver-disease and declined/contraindicated rows differs in ACIP: >6 months (Table 4) vs ≥12 months (text) (pp. 18–19)
 

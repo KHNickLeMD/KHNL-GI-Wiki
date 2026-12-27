@@ -3,9 +3,9 @@ title: "FISH (Fluorescence In Situ Hybridization)"
 category: diagnostic-test
 tags: [fish, cytology, biliary-stricture, cholangiocarcinoma, primary-sclerosing-cholangitis, polysomy, tissue-acquisition]
 created: 2026-06-04
-updated: 2026-11-22
-quality_reviewed: 2026-11-22
-verified: 2026-11-22
+updated: 2026-12-27
+quality_reviewed: 2026-12-27
+verified: 2026-12-27
 sources: [acg-2023-biliary-strictures, asge-2023-indeterminate-biliary-strictures, barr-fritcher-2015-pancreatobiliary-fish-probes]
 ---
 
