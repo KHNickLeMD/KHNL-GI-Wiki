@@ -11,6 +11,13 @@ sources: [acg-2023-biliary-strictures, asge-2023-indeterminate-biliary-stricture
 
 **Fluorescence in situ hybridization (FISH)** is a cytogenetic adjunct applied to [[brush-cytology|biliary brush cytology]] specimens during [[ercp|endoscopic retrograde cholangiopancreatography (ERCP)]], used to raise the diagnostic yield of cytology in [[biliary-stricture|biliary strictures]] of undetermined etiology.
 
+## Contents
+- [[#Principle]]
+- [[#Which Probe Set — and the Cytogenetic Definitions]]
+- [[#Test Performance]]
+- [[#Limitations — what FISH cannot decide]]
+- [[#Role in Multimodality Sampling]]
+
 ## Principle
 
 - Fluorescently labeled DNA probes assess brushed cells for **chromosomal abnormalities**, which are associated with malignancy ([[acg-2023-biliary-strictures]]).
@@ -71,13 +78,15 @@ Per [[acg-2023-biliary-strictures]] (study of ~500 consecutive patients undergoi
 | [[cholangiocarcinoma\|Cholangiocarcinoma]] | 66 | 10 (15%) | 26 (39%) | **41 (62%)** |
 | [[pancreatic-cancer\|Pancreatic carcinoma]] | 6 | 4 (67%) | 4 (67%) | 5 (83%) |
 | Metastatic to pancreatobiliary tract | 6 | 1 (17%) | 3 (50%) | 4 (67%) |
+| [[gallbladder-cancer\|Gallbladder adenocarcinoma]] | 4 | 1 (25%) | 3 (75%) | 3 (75%) |
+| Ampullary adenocarcinoma | 3 | 0 (0%) | 2 (67%) | 2 (67%) |
 
 - PB FISH sensitivity exceeded both UroVysion and routine cytology (each P < .001) — a **19% increase in cancer detection** over UroVysion.
 - **Positive routine cytology was 100% predictive** of cancer within 2 years in this cohort (all 16 patients).
 - Independent predictors of malignancy (multivariable): **PB FISH polysomy (odds ratio 13.96)**, **a mass on cross-sectional imaging (OR 13.91)**, positive routine cytology (OR not estimable), and absence of [[primary-sclerosing-cholangitis|primary sclerosing cholangitis (PSC)]] (OR 0.18 for PSC — see below).
 
 > [!pitfall] A negative FISH does not exclude cancer
-> Even PB FISH polysomy missed about a third of cancers in validation (sensitivity 64.7%); UroVysion missed more than half (45.9%) ([[barr-fritcher-2015-pancreatobiliary-fish-probes]]).
+> Even PB FISH polysomy missed about a third of cancers in validation (sensitivity 64.7%); UroVysion missed more than half (sensitivity 45.9%) ([[barr-fritcher-2015-pancreatobiliary-fish-probes]]).
 
 ## Limitations — what FISH cannot decide
 
@@ -90,14 +99,15 @@ Two caveats are decision-critical ([[acg-2023-biliary-strictures]]):
 - ACG 2023: performance **attenuated** in PSC (caveat 1 above).
 - [[asge-2023-indeterminate-biliary-strictures|ASGE 2023]]: PSC is future direction #2, "because the diagnostic algorithm may change in this patient population where fluorescence in situ hybridization analysis plays a **higher** role." ASGE makes no recommendation on FISH.
 - Both are 2023 US guidelines; ACG speaks to measured test performance, ASGE to an anticipated role.
-- Primary data on probe sets within PSC ([[barr-fritcher-2015-pancreatobiliary-fish-probes]]): **PB FISH 62% vs UroVysion 41%** sensitivity (P = .008); in the 101 PSC patients without a mass lesion, PB FISH detected **19% more cancers** than UroVysion while maintaining high specificity. This compares two assays, not PSC with non-PSC strictures.
+- Primary data on probe sets within PSC ([[barr-fritcher-2015-pancreatobiliary-fish-probes]]): **PB FISH 62% vs UroVysion 41%** sensitivity (P = .008); in the 101 PSC patients without a mass lesion, sensitivity was **65% for PB FISH vs 44% for UroVysion**, with PB FISH maintaining high specificity. These figures compare two assays, not PSC with non-PSC strictures.
+- **All 7 false-positive PB FISH polysomy results** in the validation cohort (cancer status at 2 years) were in PSC patients ([[barr-fritcher-2015-pancreatobiliary-fish-probes]]).
 
-> [!pitfall] The PSC odds ratio is about prevalence, not accuracy
-> PSC's OR of 0.18 for malignancy reflects the **lower cancer prevalence in this screening population**, not worse test accuracy ([[barr-fritcher-2015-pancreatobiliary-fish-probes]]).
+> [!pitfall] PSC odds ratio reflects lower cancer prevalence
+> PSC's OR of 0.18 is for the odds of malignancy, not FISH accuracy: it reflects **lower cancer prevalence in this screening population** than in non-PSC patients presenting with a stricture ([[barr-fritcher-2015-pancreatobiliary-fish-probes]]).
 
 ## Role in Multimodality Sampling
 
-- Fluoroscopy-directed biopsies, [[cholangioscopy]]-directed biopsies, and FISH **each** add diagnostic value over brush cytology alone.
+- Fluoroscopy-directed biopsies, [[cholangioscopy]]-directed biopsies, and FISH **each** appear to add diagnostic value over brush cytology alone ([[acg-2023-biliary-strictures]]).
 - On that basis ACG 2023 **Rec 3** (Strong, low quality): *"In patients with suspected malignant perihilar stricture, we recommend multimodality sampling over brush cytology alone at the time of the index ERCP."* The narrative operationalizes this as **at least 2 diagnostic sampling modalities** at the time of ERCP-based biliary stricture evaluation, and the same principles **also apply to extrahepatic strictures without an associated mass**.
 - **How many modalities:** there is a rationale to use **3–4** of these modalities at the initial evaluation if they can be performed safely; **trimodality sampling is supported by retrospective data** ([[acg-2023-biliary-strictures]]).
 - The strong recommendation despite low-quality evidence is justified by the **safety of adding another sampling modality** during ERCP set against the **low yield of brush cytology alone**.

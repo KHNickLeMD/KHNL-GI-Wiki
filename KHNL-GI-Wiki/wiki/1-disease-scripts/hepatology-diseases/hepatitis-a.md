@@ -34,7 +34,7 @@ sources: [acip-2020-hepatitis-a, acg-2026-preventive-care-cirrhosis]
 ### Establishing the Diagnosis
 - **Cannot be diagnosed on clinical or epidemiologic features alone** → immunoglobulin M (IgM) anti-HAV in serum, or HAV ribonucleic acid (RNA) in serum or stool (p. 5)
 - Transmission: fecal-oral — person to person, contaminated food or water (p. 4)
-- **Incubation:** average 28 days (range 15–50) (p. 5)
+- **Incubation:** average 28 days (range 15–50) (p. 4)
 - Presentation: abrupt fever, malaise, anorexia, nausea, abdominal discomfort, then within days to a week dark urine, pale stools, jaundice (p. 5)
 - **Age decides symptoms:** children <6 years — 70% asymptomatic, usually no jaundice; older children and adults — usually symptomatic, jaundice in >70% (p. 5)
 - Course: resolves within 2–3 months; complete recovery within 6 months; **no chronic infection** (p. 5)
@@ -43,10 +43,10 @@ sources: [acip-2020-hepatitis-a, acg-2026-preventive-care-cirrhosis]
 ### Severity Assessment
 - **Fulminant hepatic failure:** <1% of cases; a higher proportion in the outbreaks that began in 2016 (p. 5) → see [[acute-liver-failure]]
 - Severity rises with age — adults >40 years are more often hospitalized (p. 9)
-- **Chronic liver disease** does not raise the risk of acquiring HAV, but [[chronic-hepatitis-b|hepatitis B virus (HBV)]], [[hepatitis-c|hepatitis C virus (HCV)]], [[cirrhosis]], [[nafld-masld|fatty liver disease]], [[alcohol-associated-liver-disease|alcoholic liver disease]] and [[autoimmune-hepatitis|autoimmune hepatitis]] are associated with **increased risk of fulminant hepatitis** (p. 8)
+- **Chronic liver disease:** no higher risk of acquiring HAV, but **higher risk of fulminant hepatitis** (p. 8)
 - **Human immunodeficiency virus (HIV):** infection is prolonged, may increase HIV replication and lengthen HAV transmission (p. 8)
 
-ACIP Table 3 (p. 15) = the risk assessment for immune globulin (IG) and revaccination decisions; not every group is a routine vaccine indication (Table 3 footnote):
+Risk assessment for immune globulin (IG) and revaccination decisions; not every group is a routine vaccine indication (p. 15):
 
 | Type of risk | Risk category | Examples |
 |---|---|---|
@@ -55,7 +55,7 @@ ACIP Table 3 (p. 15) = the risk assessment for immune globulin (IG) and revaccin
 | | Persons who use drugs · settings serving adults | Injection or noninjection drug use (all illegal drugs) · group settings for persons with developmental disabilities · homeless shelters · syringe services programs · correctional facilities during outbreaks |
 | | International travelers | Travel to or work in countries with high or intermediate endemicity |
 | Increased risk for severe disease | Immunocompromised | Congenital or acquired immunodeficiency · HIV · chronic renal failure on dialysis · solid organ, bone marrow or stem cell transplant · immunosuppressive drugs/biologics (e.g., [[anti-tnf-agents\|tumor necrosis factor-alpha inhibitors]]), long-term systemic corticosteroids, radiation therapy |
-| | Chronic liver disease | HBV · HCV · cirrhosis (any etiology) · fatty liver disease · alcoholic liver disease · autoimmune hepatitis · alanine aminotransferase (ALT) or aspartate aminotransferase (AST) >2× the upper limit of normal or persistently elevated for 6 months |
+| | Chronic liver disease | [[chronic-hepatitis-b\|Hepatitis B virus (HBV)]] · [[hepatitis-c\|hepatitis C virus (HCV)]] · [[cirrhosis]] (any etiology) · [[nafld-masld\|fatty liver disease]] · [[alcohol-associated-liver-disease\|alcoholic liver disease]] · [[autoimmune-hepatitis\|autoimmune hepatitis]] · alanine aminotransferase (ALT) or aspartate aminotransferase (AST) >2× the upper limit of normal or persistently elevated for 6 months |
 | | Age | Adults >40 years |
 
 *Groups at higher risk of hepatitis A infection or severe disease*
@@ -67,7 +67,7 @@ ACIP Table 3 (p. 15) = the risk assessment for immune globulin (IG) and revaccin
 
 ## Differential Diagnosis
 *Workup: see [[abnormal-liver-chemistries]] and [[jaundice]].*
-- Other acute viral hepatitis — hepatitis B, hepatitis C, [[hepatitis-e|hepatitis E]]: HAV is clinically indistinguishable; serology decides (p. 5)
+- Other acute viral hepatitis — hepatitis B, hepatitis C, [[hepatitis-e|hepatitis E]]: HAV is clinically indistinguishable; serology decides (pp. 4–5)
 
 ## Diagnostics
 
@@ -103,12 +103,13 @@ ACIP addresses prevention only — it gives no treatment for acute infection.
 - **Children:** all at **12–23 months**; catch-up for all unvaccinated **2–18 years** (new 2020)
 - **Increased risk of infection:** international travelers to high/intermediate endemicity · men who have sex with men (MSM) · persons who use injection or noninjection drugs (do a thorough risk-factor assessment) · occupational (nonhuman primates, HAV research laboratory only) · anticipated close contact with an international adoptee from a high/intermediate-endemicity country in the first **60 days** after arrival (first dose as soon as adoption is planned, ideally **≥2 weeks** before arrival) · persons **≥1 year** experiencing homelessness
 - **Increased risk of severe disease:**
-  - **Chronic liver disease** — incl. HBV, HCV, cirrhosis, fatty liver disease, alcoholic liver disease, autoimmune hepatitis, ALT or AST persistently >2× upper limit of normal → **routine vaccination**; seroprotection similar to healthy adults (p. 15)
+  - **Chronic liver disease** (conditions in the [[#Severity Assessment]] table; enzyme criterion here: ALT or AST **persistently >2×** upper limit of normal) → **routine vaccination**; seroprotection similar to healthy adults (p. 15)
   - **HIV, age ≥1 year** → routine vaccination (new 2020)
 - **Pregnant women** at risk of infection or a severe outcome → vaccinate during pregnancy if not previously vaccinated (new 2020)
 - **Anyone who asks** — no risk factor need be disclosed ("may" receive)
 - **Outbreaks:** **1 dose** for all unvaccinated persons **≥1 year** at risk of infection or severe disease; a single dose is adequate for outbreak control (p. 22)
 - Settings serving adults with many risk factors (drug-use health care settings, group homes/day care for developmental disabilities): providers **may assume** unvaccinated adults **≥19 years** are at risk; consider standing orders (pp. 20–21)
+- Facilities where hygiene is hard to maintain (developmental-disability group homes, homeless shelters): consider vaccinating residents and staff (p. 21)
 
 **Not recommended routinely:** blood-product recipients for clotting disorders (no longer recommended, 2020), food handlers, health care personnel, sewage workers (pp. 9–10).
 
@@ -136,7 +137,7 @@ ACIP addresses prevention only — it gives no treatment for acute infection.
 - **IG = GamaSTAN** (only US Food and Drug Administration [FDA]-approved product), intramuscular, weight-based with **no maximum dose** (Table 2, p. 12):
   - PEP: **0.1 mL/kg** within 2 weeks of exposure
   - Travel up to 1 month: 0.1 mL/kg · up to 2 months: 0.2 mL/kg · ≥2 months: 0.2 mL/kg **every 2 months**
-  - Live vaccines (measles, mumps and rubella [MMR], varicella) **≥2 weeks before or ≥6 months after IG** (pp. 12–13, 24)
+  - Live vaccines (measles, mumps and rubella [MMR], varicella) **≥2 weeks before or ≥6 months after IG**; IG needed <2 weeks after one → revaccinate ≥6 months after IG, unless serology shows a response (pp. 12–13, 24)
 
 ### Postexposure Prophylaxis
 Give **as soon as possible and within 2 weeks** of exposure (sexual or household contact, known contaminated food) to anyone not previously vaccinated; efficacy beyond 2 weeks is not established (p. 21). Healthy persons who completed the series at any time need no PEP (Appendix B, p. 36).
@@ -154,7 +155,7 @@ Give **as soon as possible and within 2 weeks** of exposure (sexual or household
 *[[acip-2020-hepatitis-a|ACIP 2020 Hepatitis A Recommendations]]*
 *HepA = hepatitis A vaccine · IG = immune globulin*
 
-- PEP dose = first dose → second dose at least 6 months later for long-term immunity, not needed for PEP (Table 4 footnote †)
+- PEP was the first-ever dose → dose 2 at ≥6 months for long-term immunity (not needed for PEP) (p. 21)
 - Only one product available → give it now; return for the other within the 2-week window (pp. 24, 36)
 - Severely immunocompromised persons vaccinated in the past → assess individually for PEP (p. 21)
 - *CDC clinical guidance:* consider IG in addition to vaccine for special risk factors (Tables 3–4) (p. 21)
@@ -166,8 +167,9 @@ Give **as soon as possible and within 2 weeks** of exposure (sexual or household
 | | Case(s) among employees | Consider for other staff and attendees by duties, hygiene and symptoms at work |
 | Food handler case | Patrons in general | Typically not indicated |
 | | Handler **both** handled food without gloves **and** had diarrhea or poor hygiene while likely infectious | May be considered for exposed patrons and co-workers: vaccine if ≥12 months; IG may be added if immunocompromised or chronic liver disease |
+| | Possible repeated exposures (e.g., institutional cafeteria) | Consider vaccine, IG or both |
 | School, office, workplace | Single case, source outside the setting | Not routine; transmission within the setting → close contacts |
-| Congregate (correctional facility, homeless shelter, psychiatric facility, group home) | Confirmed case | Consider for all unvaccinated residents and employees |
+| Congregate (correctional facility, homeless shelter, psychiatric facility, group home) | Confirmed case | Consider for all unvaccinated residents and employees; separate enclosed units → limit to areas with exposure risk |
 | Hospital | Admitted patient with HAV | Staff not routinely; contact precautions for diapered or incontinent patients; case by case if exposure risk high |
 
 *Hepatitis A postexposure prophylaxis by setting*
@@ -191,26 +193,48 @@ For susceptible travelers to high or intermediate endemicity (pp. 18, 35):
 *[[acip-2020-hepatitis-a|ACIP 2020 Hepatitis A Recommendations]]*
 *IG = immune globulin · HepA = hepatitis A vaccine · MMR = measles, mumps and rubella vaccine · CDC = Centers for Disease Control and Prevention*
 
-- One prior dose ≥6 months ago → give dose 2; prior dose within 6 months → no extra dose for travel (Appendix A, p. 35)
-- Table 4 labels the immunocompromised/chronic-liver-disease and declined/contraindicated travel rows ">6 months"; the text places these groups under ≥12 months (p. 18)
+- One prior dose ≥6 months ago → give dose 2; prior dose within 6 months → no extra dose for travel (p. 35)
+- Preexposure protection can be considered for anyone ≥12 months traveling to **any** area (p. 35)
+- Age floor for the immunocompromised/chronic-liver-disease and declined/contraindicated rows differs in ACIP: >6 months (Table 4) vs ≥12 months (text) (pp. 18–19)
 
 ### Testing Before and After Vaccination
 - **Prevaccination testing: not routinely recommended** — may be considered to save cost (most useful in adults born or long resident in high/intermediate-endemicity areas); never a barrier to vaccinating; **not indicated in children**; if done → total or IgG anti-HAV (p. 22)
 - **Postvaccination testing:** not after routine vaccination; **recommended for HIV and other immunocompromised persons** (hematopoietic cell or solid organ transplant, chemotherapy) (p. 22)
-- **HIV** (*CDC guidance*, p. 20): test **≥1 month** after the series (protective = IgG anti-HAV **≥10 mIU/mL**); don't delay vaccination for a CD4 threshold; nonresponders → consider revaccination (repeat series), retest ≥1 month later, still <10 mIU/mL → stop and counsel about IG after exposure
+- **HIV** (*CDC guidance*, p. 20):
+  - Don't delay vaccination for a CD4 threshold
+  - Test **≥1 month** after the series (protective = IgG anti-HAV **≥10 mIU/mL**)
+  - Nonresponder → consider revaccination (repeat series), especially after immune status improves; retest ≥1 month later; still <10 mIU/mL → no more doses, counsel on IG after exposure
+  - **Any test result:** protection may not be long-term; IG may be needed after high-risk exposure
 - **Revaccination:** not for healthy persons; may be considered after HIV- or chemotherapy-related nonresponse, with the same retest rule (pp. 22–23)
-- Solid organ transplant candidates, particularly [[liver-transplantation|liver transplant]] candidates (Infectious Diseases Society of America [IDSA] guidance quoted by ACIP, p. 14): unvaccinated, undervaccinated or seronegative candidates aged 12–23 months and ≥2 years should receive a HepA series
+- **Hematopoietic cell transplant:** vaccinate or revaccinate after transplant, even if vaccinated before (p. 14)
+- **Solid organ transplant candidates**, particularly [[liver-transplantation|liver transplant]] (Infectious Diseases Society of America [IDSA] guidance quoted by ACIP, p. 14): unvaccinated, undervaccinated or seronegative, aged ≥12 months → HepA series
 
 > [!pearl] In cirrhosis, test immunity and vaccinate
 > American College of Gastroenterology (ACG) 2026 Rec 10: HAV vaccination in cirrhosis (strong; low certainty); its text and summary table add immunity testing first ([[acg-2026-preventive-care-cirrhosis]]). This newer rule governs in cirrhosis over ACIP's optional prevaccination testing — see [[cirrhosis]].
 
 ### Schedule Rules
 - Interrupted series → **do not restart** (p. 23)
-- Doses <6 months apart → dose 2 invalid; repeat 6 months after the invalid dose (p. 23)
+- Single-antigen doses <6 months apart → dose 2 invalid; repeat 6 months after the invalid dose. A repeat given ≥6 months after dose 1 (age-appropriate dose) also completes the series (p. 23)
 - Doses ≤4 days early are valid, except the first 3 accelerated Twinrix doses (p. 23)
-- Adults ≥19 years: never 2 pediatric doses in place of 1 adult dose (p. 23)
-- Brands interchangeable if the same one is unavailable or unknown (p. 23)
-- Missing records → don't postpone; treat as susceptible (p. 23)
+- Adults ≥19 years: 2 pediatric doses in place of 1 adult dose is not recommended (p. 23)
+- Same manufacturer preferred; unavailable or unknown → give what is on hand (p. 23)
+- Missing records → try to locate; none within a reasonable time → treat as susceptible and vaccinate (pp. 23–24)
+- Start the series even if completion is uncertain (p. 24)
+
+Finishing a mixed Twinrix and single-antigen series in adults (p. 23):
+
+| Already given | To complete |
+|---|---|
+| 1 Twinrix dose (age >19 years) | 2 adult HepA doses ≥5 months apart |
+| 2 Twinrix doses | 1 adult HepA or Twinrix dose 5 months after dose 2 |
+| Single-antigen HepA started (age ≥19 years) | 2 Twinrix doses or 1 adult HepA dose |
+
+*Completing a mixed hepatitis A series*
+*Source: built from ACIP 2020 vaccine interchangeability guidance (p. 23)*
+*[[acip-2020-hepatitis-a|ACIP 2020 Hepatitis A Recommendations]]*
+*HepA = hepatitis A vaccine*
+
+- Age 18 years: same scheme as adults, with pediatric HepA formulations (p. 23)
 
 ## See Also
 [[chronic-hepatitis-b]], [[hepatitis-c]], [[hepatitis-d]], [[hepatitis-e]], [[acute-liver-failure]], [[cirrhosis]], [[nafld-masld]], [[alcohol-associated-liver-disease]], [[abnormal-liver-chemistries]], [[jaundice]], [[ibd-preventive-care]], [[liver-transplantation]]

@@ -20,6 +20,10 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 - [[fecal-immunochemical-test]]: re-reviewed (sonnet) against USMSTF 2016 FIT and ACG 2021 CRC screening. `quality_reviewed:` + `verified:` 2026-12-27.
   - **Fixes (minor):** pooled 79%/94% now scoped to ACG's 20 µg/g cut-off (USMSTF states none); PPV range scoped to 1-time FIT; CTC 89% sensitivity scoped to adenomas ≥6 mm; missing USMSTF citations added.
   - **Verification:** ~100 claims, 0 findings (threshold table, recommendation table and Figure 1 flowchart read off rendered pages). Gate: 0 ABSENT/OTHER/NOMATCH. No wiki or card copies of the old wording.
+- [[endoscopic-full-thickness-resection]]: re-reviewed (sonnet) against AGA 2024 full-thickness resection CPU and ASGE 2017 subepithelial lesions. `quality_reviewed:` + `verified:` 2026-12-27.
+  - **Fixes (management):** ASGE Figure 3 gives no branch for a symptomatic/growing/suspicious 4th-layer lesion <2 cm (stated); Rec 3 GIST >2 cm noted as narrower than the figure's non-GIST-specific 2–4 cm options; laparoscopic resection the standard of care for malignant lesions. **Minor:** neuromuscular relaxation "may be desirable"; lesion depth also affects FTRD outcomes; ASGE expanded at first visible use.
+  - **Verification:** ~95 claims, 4 minor findings, all confirmed and fixed — stomach "may be" best suited for exposed EFTR; FTRD "appears" effective/safe for NETs <10 mm; device malfunction list = clip slippage, inadequate closure, failed deployment (Table 1); hospital unit "allows" surgical backup (not a requirement). Gate: NOMATCH ×1 (L91 "up to 4 cm", unchanged) confirmed by verifier (ASGE p1127).
+  - **Fix every copy:** card [ef5002] front "the site best suited" → "the site that may be best suited"; Back Extra hospital-unit line softened to "allows surgical backup if needed"; `page_updated:` left unbumped. No other wiki copies.
 
 ---
 

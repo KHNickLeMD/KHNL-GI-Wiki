@@ -3,9 +3,9 @@ title: "Endoscopic Full-Thickness Resection (EFTR)"
 category: advanced-procedure
 tags: [eftr, subepithelial-lesion, resection, ster, ftrd, gist, neuroendocrine-tumor]
 created: 2026-07-23
-updated: 2026-11-22
-quality_reviewed: 2026-11-22
-verified: 2026-11-22
+updated: 2026-12-27
+quality_reviewed: 2026-12-27
+verified: 2026-12-27
 sources: [aga-2024-full-thickness-resection, asge-2017-subepithelial-lesions]
 ---
 
@@ -41,7 +41,7 @@ Endoscopic full-thickness resection (EFTR) — a less invasive alternative to su
 
 ## Indications
 
-- **Layer of origin:** SELs **arising from or infiltrating the muscularis propria — especially [[gastrointestinal-stromal-tumor|gastrointestinal stromal tumor (GIST)]] — require a full-thickness resection** for reliable and complete removal ([[asge-2017-subepithelial-lesions]]).
+- **Layer of origin:** SELs **arising from or infiltrating the muscularis propria — especially [[gastrointestinal-stromal-tumor|gastrointestinal stromal tumor (GIST)]] — require a full-thickness resection** for reliable and complete removal ([[asge-2017-subepithelial-lesions|American Society for Gastrointestinal Endoscopy (ASGE) 2017]]).
 - **Expert-opinion indication (exposed EFTR):** consider when **other methods ([[endoscopic-mucosal-resection|endoscopic mucosal resection (EMR)]], [[endoscopic-submucosal-dissection|ESD]], nonexposed EFTR) cannot reliably and completely excise the SEL** due to larger size or difficult location ([[aga-2024-full-thickness-resection]]).
 - **Preoperative evaluation (all patients):** endoscopy, EUS, cytology, histopathology, and cross-sectional imaging when indicated, per the American Gastroenterological Association (AGA) clinical practice update (CPU) on SELs ([[aga-2024-full-thickness-resection]]).
 - **Multidisciplinary approach strongly advised** — surgeons, pathologists, radiologists, oncologists, gastroenterologists.
@@ -66,14 +66,16 @@ flowchart TD
 *[[asge-2017-subepithelial-lesions|ASGE 2017 Subepithelial Lesions]]*
 *EUS = endoscopic ultrasound · ESD = endoscopic submucosal dissection · STER = submucosal tunneling with endoscopic resection · EFTR = endoscopic full-thickness resection · FNA = fine-needle aspiration · FNB = fine-needle biopsy · SINK = single-incision needle-knife*
 
-- **American Society for Gastrointestinal Endoscopy (ASGE) 2017 Rec 3:** *recommend* surgery for **gastric and colorectal GIST >2 cm** and those with high-risk features (moderate quality). GIST-specific resection thresholds: GIST disease script (linked above).
+- ASGE 2017 Figure 3 gives no branch for a symptomatic, growing, or suspicious 4th-layer lesion **<2 cm**.
+- **ASGE 2017 Rec 3:** *recommend* surgery for **gastric and colorectal GIST >2 cm** and those with high-risk features (moderate quality) — narrower than the figure's 2–4 cm options, which are not specific to GIST.
+- **Malignant lesions:** laparoscopic resection remains the standard of care ([[asge-2017-subepithelial-lesions|ASGE 2017]]).
 - **ASGE 2017 Rec 11:** *suggest* lesions with malignant potential requiring treatment be removed **endoscopically or surgically** based on lesion type, size, location, patient preference, and available expertise (low quality).
 
 ### Site Selection
 
 | Site | Exposed EFTR |
 |---|---|
-| Stomach | **Best suited** ([[aga-2024-full-thickness-resection\|AGA 2024]]); EFTR (technique not specified) reaches difficult locations such as the **fundus and proximal body** ([[asge-2017-subepithelial-lesions\|ASGE 2017]]) |
+| Stomach | **May be best suited** ([[aga-2024-full-thickness-resection\|AGA 2024]]); EFTR (technique not specified) reaches difficult locations such as the **fundus and proximal body** ([[asge-2017-subepithelial-lesions\|ASGE 2017]]) |
 | Rectum | Alternative to other endoscopic approaches |
 | Esophagus | **Avoid** — leak consequences can be devastating; endoscopic closure notoriously challenging |
 | Duodenum | **Avoid** — same rationale |
@@ -84,7 +86,7 @@ flowchart TD
 |---|---|
 | **Exposed EFTR/ESD** | **Any size** ([[aga-2024-full-thickness-resection\|AGA 2024]] Table 1) |
 | **STER / peroral endoscopic tunnel resection (POET)** | **≤3 cm** (Table 1); SELs **>3–4 cm** can be difficult to resect en bloc and often require conversion to exposed EFTR; one small study proposed **≤30 mm** in the axis perpendicular to the cranio-caudal length on cross-sectional imaging |
-| **Full-thickness resection device (FTRD)** | SELs **<15 mm** (Table 1); SELs **≥15 mm** → higher risk of incomplete resection; effective and safe for **[[gastroenteropancreatic-neuroendocrine-tumors\|neuroendocrine tumors]] <10 mm**; for comparison, generally accepted for **mucosal** lesions **≤20 mm** |
+| **Full-thickness resection device (FTRD)** | SELs **<15 mm** (Table 1); SELs **≥15 mm** → higher risk of incomplete resection; appears effective and safe for **[[gastroenteropancreatic-neuroendocrine-tumors\|neuroendocrine tumors]] <10 mm**; for comparison, generally accepted for **mucosal** lesions **≤20 mm** |
 
 - Older, less specific ceiling: [[asge-2017-subepithelial-lesions|ASGE 2017]] describes EFTR (techniques not separated) as applicable to large tumors **up to 4 cm** (see also [[#Fourth-Layer Lesions — EFTR vs Surgery]]).
 
@@ -92,11 +94,11 @@ flowchart TD
 
 - **[[endoscopy-sedation|General anesthesia with endotracheal intubation]]** (as with other third-space interventions).
 - **Positive-pressure ventilation** to reduce effects of capnoperitoneum/capnomediastinum.
-- **Constant neuromuscular relaxation** to reduce respiratory variability/movement.
+- **Constant neuromuscular relaxation** may be desirable to reduce respiratory variability/movement.
 - **Peak airway pressures** monitored as surrogate for raised intra-abdominal pressure → may signal need for **needle decompression**.
 - **[[antibiotic-prophylaxis-endoscopy|Prophylactic intravenous antibiotics]]** recommended at time of procedure (peritoneal/mediastinal contamination risk).
 - **CO₂ insufflation mandatory** (faster absorption than air, lower adverse event [AE] risk).
-- Perform in a **hospital-based endoscopy unit** with surgical backup readily available.
+- A **hospital-based endoscopy unit** allows readily available surgical backup if needed.
 - Fully equipped with ESD devices: single- and dual-channel gastroscopes, distal attachments, [[electrosurgery|electrosurgical]] knives, hemostatic forceps, closure devices (over-the-scope clips, through-the-scope clips, suture devices), peritoneal decompression needles — ideally on a **dedicated cart**.
 
 ## Technique
@@ -129,7 +131,8 @@ flowchart TD
 - **Maneuverability:** wide outer cap diameter can make passage through upper GI tract or colon challenging, if not prohibitive, in selected cases.
   - **Older position:** [[asge-2017-subepithelial-lesions|ASGE 2017]] reported the device's **21-mm outer diameter** made per-oral passage difficult, limiting it to **colon lesions**; the upper-GI approval above is from the newer [[aga-2024-full-thickness-resection|AGA 2024 CPU]].
 - **Precursor over-the-scope clip technique** (clip over the lesion in esophagus/stomach/duodenum/rectum, then snare above the clip): complete (R0) resection in **87.5% (7/8)**, but full-thickness resection in only **25%**; mean lesion size **13.4 mm** (cap size limits lesion size); no adverse events ([[asge-2017-subepithelial-lesions]]).
-- **Main limitation = lesion size.** Adjunctive **unroofing before FTRD** reported but **not well studied**.
+- **Main limitation = lesion size**; lesion **depth** also affects resection outcomes ([[aga-2024-full-thickness-resection|AGA 2024]]).
+- Adjunctive **unroofing before FTRD** reported but **not well studied**.
 - Short learning curve; case-by-case decision on patient- and lesion-related characteristics.
 
 > [!pitfall] Bulky SELs slip out of the cap
@@ -172,7 +175,7 @@ flowchart TD
 |---|---|---|
 | **Exposed — EFTR/ESD** | Any size; any wall layer | High likelihood of full-thickness defect (muscularis propria lesions) needing complex closure; peritoneal/mediastinal contamination risk; hypothetical tumor spillage; compromised insufflation |
 | **Nonexposed — STER** | Tunnel gives resection stability; easier tunnel-incision closure; mucosal flap limits extraluminal leak/contamination | Size-limited (see [[#Size Limits & Patient Selection]]); not feasible if overlying mucosa compromised; tunneling not feasible in all locations |
-| **Nonexposed — FTRD / device-assisted** | Any wall layer; short learning curve | Size-limited (see [[#Size Limits & Patient Selection]]); device malfunction (clip slippage, inadequate/failed closure); high incomplete-resection rates |
+| **Nonexposed — FTRD / device-assisted** | Any wall layer; short learning curve | Size-limited (see [[#Size Limits & Patient Selection]]); device malfunction (clip slippage, inadequate closure, failed deployment); high incomplete-resection rates |
 
 ---
 
