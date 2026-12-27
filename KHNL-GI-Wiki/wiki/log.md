@@ -6,6 +6,28 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-27] update | Card pass — dedup, re-carding of re-verified pages, card quality review
+
+**Dedup:** 5 candidate pairs, all marked distinct (different disease or different fact): functional dysphagia vs globus (IEM), hepatic hydrothorax vs PSC (transplant MELD), IBD pregnancy vs IBD skin-cancer screening, PSC biopsy vs ABCB4, PBC vs PSC (transplant MELD). 0 candidates left.
+
+**Re-carded (stale card files on verified pages; page diffed since last card write):**
+- `colonic-stricture` — FCSEMS scope now includes Crohn's/long anastomotic strictures; LAMS "not first-line"; 28% migration "pooled across mixed metal stent types"; "a common error" (Back Extra + table).
+- `metald` — "ideally" measure LSM after ≥2–4 weeks; brief intervention "may be appropriate". Alcohol-range definition already owned by `nafld-masld` [a4c91e].
+- `hepatitis-a` — [a4a007] scoped to single-antigen series, repeat ≥6 months after dose 1 also completes it; [a4a00d] HIV nonresponder wording (no more doses; protection may not be long-term).
+- `laryngopharyngeal-symptoms` — globus consensus inconsistency, "can cause … (neoplasia is rare)", testing "suggested", AGA no empiric PPI for isolated symptoms, neuromodulators "may help". New AGA facts already owned by `extraesophageal-reflux` / `baclofen`.
+- `endoscopic-full-thickness-resection` — [ef5005] neuromuscular relaxation moved out of the cloze ("may be desirable"); [ef5009] no Figure 3 branch <2 cm, laparoscopic resection standard for malignant lesions.
+- `hepatic-cysts`, `infectious-esophagitis` (nystatin "may be used", IDSA Rec 131 contrast), `fecal-immunochemical-test` (79%/94% cut-off scope, 1-time FIT PPV), `brain-gut-behavioral-therapy` ("could identify") — wording aligned.
+- `hypermobile-ehlers-danlos-syndrome`, `fish`, `shiga-toxin-producing-e-coli` — no card-facing change (STEC empiric therapy owned by `acute-diarrhea` [ad9004]); `page_updated:` bumped.
+- Standing skips left: bristol-stool-form-scale, peginterferon-alfa-2a, telemedicine, li-rads-treatment-response. No other verified page eligible.
+
+**Fix every copy:**
+- [[liver-stiffness-measurement]] alcohol line: "ideally" measure after ≥2–4 weeks; PEth/uEtG at the scan "advisable"; within-days stiffness fall scoped to ALD cohorts with aminotransferase normalization (all minor). Fresh verifier checked the changed line against the AGA 2026 MetALD PDF (p6–7): supported after fixes. Gate: SIGN ≥ only (source "at least"). `verified:` + `updated:` 2026-12-27.
+- Card [7a1b27] (`liver-stiffness-measurement`) aligned, front shortened to the 40-word cap; `page_updated:` 2026-12-27.
+
+**Card quality review:** 18 files `cards_reviewed:` 2026-12-27 — the 12 re-carded files above (all RE-CHECK rows) plus `liver-stiffness-measurement`; and, correlated note by note with no change needed: `hepatopulmonary-syndrome-portopulmonary-hypertension` (25 notes), `immune-checkpoint-inhibitor-colitis` (20), `nutrition-in-hospitalized-patients` (20), `abdominal-bloating-and-distention` (18), `progressive-familial-intrahepatic-cholestasis` (11). GEP-NET skipped (NCCN). Notes 5242 → 5242; build clean except the known stale backlog (9 unverified pages).
+
+---
+
 ## [2026-12-27] lint | Quality review sweep (manual, $10 cap)
 
 **Quality review** (`review-queue.py`): all `review+verify` and `verify-only` rows still cite an NCCN source page (EULA decision pending) → skipped; worked low-source-count `re-review` rows. 6 pages finished; stopped with ~$2.7 left rather than start a page that could not reach its verification check.

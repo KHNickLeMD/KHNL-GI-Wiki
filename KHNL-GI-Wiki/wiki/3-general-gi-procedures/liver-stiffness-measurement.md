@@ -3,9 +3,9 @@ title: "Liver Stiffness Measurement (Elastography)"
 category: general-procedure
 tags: [liver-stiffness, elastography, transient-elastography, vcte, fibroscan, spleen-stiffness, cACLD, CSPH, noninvasive, portal-hypertension, fibrosis]
 created: 2026-08-01
-updated: 2026-11-22
+updated: 2026-12-27
 quality_reviewed: 2026-11-22
-verified: 2026-11-22
+verified: 2026-12-27
 sources: [easl-2025-autoimmune-hepatitis, aga-2026-metald, baveno-viii-2026-portal-hypertension, baveno-vii-2022-portal-hypertension, aasld-2024-nilda-portal-htn, aasld-2023-portal-hypertension, aga-2017-elastography-liver-fibrosis]
 ---
 
@@ -42,7 +42,7 @@ VCTE ([[aga-2017-elastography-liver-fibrosis]] unless noted):
 - Reportable range **2.5–75 kPa**.
 - **Technical limits:** narrow intercostal space; obesity.
 - LSM must not drive decisions without confirmed high study quality and adequately trained operators ([[aasld-2023-portal-hypertension]]).
-- **Alcohol:** in [[metald|metabolic dysfunction– and alcohol-associated liver disease (MetALD)]] and alcohol-related disease, measure **after ≥2–4 weeks of alcohol reduction or abstinence**; check serum phosphatidylethanol (PEth) or urinary ethyl glucuronide **at the time of the scan**. Stiffness falls substantially **within days** of withdrawal ([[aga-2026-metald]]).
+- **Alcohol:** in [[metald|metabolic dysfunction– and alcohol-associated liver disease (MetALD)]] and alcohol-related disease, ideally measure **after ≥2–4 weeks of alcohol reduction or abstinence**; checking serum phosphatidylethanol (PEth) or urinary ethyl glucuronide **at the time of the scan** is advisable. In alcohol-associated liver disease cohorts, stiffness falls substantially **within days** of alcohol withdrawal and aminotransferase normalization ([[aga-2026-metald]]).
 
 ## Thresholds (VCTE)
 
