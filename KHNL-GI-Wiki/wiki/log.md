@@ -6,6 +6,23 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-27] lint | Quality review sweep (manual, $10 cap)
+
+**Quality review** (`review-queue.py`): all `review+verify` and `verify-only` rows still cite an NCCN source page (EULA decision pending) → skipped; worked low-source-count `re-review` rows.
+
+- [[hepatic-cysts]]: re-reviewed (sonnet) against ACG 2024 focal liver lesions. `quality_reviewed:` + `verified:` 2026-12-27.
+  - **Fixes:** simple-cyst "no follow-up" scoped to asymptomatic (Rec 12) (management); up-to-2-septa pearl now notes Rec 13 lists septations as high-risk without a number; "up to" 60%–80% hepatic cysts in ADPKD; PCLD least-invasive-procedure aim; transplant survival phrasing; somatostatin-analog discontinuation "for intolerance or adverse events"; hydatid volume qualifier; ACG expanded in caption.
+  - **Verification:** ~150 claims, 0 findings (Tables 2, 3, 6, 7 and Figure 1b read off rendered pages). Gate: 0 ABSENT/OTHER/NOMATCH.
+  - **Fix every copy:** card file hepatic-cysts Back Extra "60%–80%" → "Up to 60%–80%"; `page_updated:` left unbumped. No other wiki copies.
+- [[infectious-esophagitis]]: re-reviewed (sonnet) against AGA 2024 esophageal immunity/infection CPU and IDSA 2016 candidiasis. `quality_reviewed:` + `verified:` 2026-12-27.
+  - **Fixes (minor):** nystatin force restored ("may be used" as prophylaxis / "considered" when colonization vs infection unclear); asymptomatic-candidiasis bullet now notes IDSA Rec 131 does not address it separately; pitfall retitled "Don't use thrush dosing for esophageal Candida"; AGA expanded; missing AGA citations added; pointer to AGA Figure 1D (not CC → no capture).
+  - **Verification:** ~75 claims, 1 minor finding — opening line credited "chest pain" to infection; AGA lists it only among general esophageal-dysfunction symptoms → removed. IDSA Recs 131–140 and Rec 124 read off rendered pages. Gate: 0 ABSENT/OTHER/NOMATCH. No wiki or card copies.
+- [[fecal-immunochemical-test]]: re-reviewed (sonnet) against USMSTF 2016 FIT and ACG 2021 CRC screening. `quality_reviewed:` + `verified:` 2026-12-27.
+  - **Fixes (minor):** pooled 79%/94% now scoped to ACG's 20 µg/g cut-off (USMSTF states none); PPV range scoped to 1-time FIT; CTC 89% sensitivity scoped to adenomas ≥6 mm; missing USMSTF citations added.
+  - **Verification:** ~100 claims, 0 findings (threshold table, recommendation table and Figure 1 flowchart read off rendered pages). Gate: 0 ABSENT/OTHER/NOMATCH. No wiki or card copies of the old wording.
+
+---
+
 ## [2026-12-27] lint | 06:00 lint pass ($10 cap)
 
 **Daily source fetch:** nothing qualified. All score/guideline rows in `needed-sources.md` are 🔒 or 🌐; the two "in `raw/`" rows are NCCN (EULA skip); no label rows. Downloaded nothing.

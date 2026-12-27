@@ -3,13 +3,13 @@ title: "Infectious Esophagitis"
 category: disease-script
 tags: [esophagus, candida, hsv, cmv, odynophagia, dysphagia, immunocompromise, infectious-esophagitis]
 created: 2026-07-28
-updated: 2026-11-23
+updated: 2026-12-27
 sources: [aga-2024-esophageal-immunity-infection, idsa-2016-candidiasis]
-quality_reviewed: 2026-11-23
-verified: 2026-11-23
+quality_reviewed: 2026-12-27
+verified: 2026-12-27
 ---
 
-Esophageal infection causing dysphagia, odynophagia, and chest pain. Most common organisms: **Candida, herpes simplex virus (HSV), cytomegalovirus (CMV)**. More common in immunosuppressed hosts but can occur in the immunocompetent. Candida esophagitis is the **most commonly encountered** infectious esophagitis. ([[aga-2024-esophageal-immunity-infection]])
+Esophageal infection causing dysphagia or odynophagia. Most common organisms: **Candida, herpes simplex virus (HSV), cytomegalovirus (CMV)**. More common in immunosuppressed hosts but can occur in the immunocompetent. Candida esophagitis is the **most commonly encountered** infectious esophagitis. ([[aga-2024-esophageal-immunity-infection]])
 
 ## Contents
 - [[#Assessment]]
@@ -50,25 +50,26 @@ Esophageal infection causing dysphagia, odynophagia, and chest pain. Most common
 | **Candida** | White nummular plaques/lesions; may carpet the entire esophagus in severe cases | Cytobrush or biopsy → fungal forms |
 | **HSV** | Multiple small, shallow, well-circumscribed ulcers | Biopsy → intranuclear eosinophilic inclusions |
 | **CMV** | Few large cratered ulcers; **deep** ulceration(s) | Biopsy → large eosinophilic **or** basophilic intranuclear inclusions |
-| **Human immunodeficiency virus (HIV)** | A few discrete esophageal ulcerations | AGA 2024 gives no diagnostic criteria |
+| **Human immunodeficiency virus (HIV)** | A few discrete esophageal ulcerations | American Gastroenterological Association (AGA) 2024 gives no diagnostic criteria |
 
 *Source: [[aga-2024-esophageal-immunity-infection]] (text and Table 1)*
+*See Figure 1, panel D, in [[aga-2024-esophageal-immunity-infection]] for an example image of Candida esophagitis.*
 
 ### Risk Factors (candida esophagitis)
 
 - Recent antibiotics; local or systemic steroids/immunosuppression; malignancy
 - [[proton-pump-inhibitors|Proton pump inhibitor (PPI)]] use; older age; chronic alcohol use
-- Chronic kidney disease; diabetes; motility disorders causing esophageal stasis
+- Chronic kidney disease; diabetes; motility disorders causing esophageal stasis ([[aga-2024-esophageal-immunity-infection]])
 - Esophageal candidiasis typically occurs at **lower CD4 counts** than oropharyngeal disease; effective antiretroviral therapy has sharply reduced it in HIV ([[idsa-2016-candidiasis]])
 
 ## Differential Diagnosis
 
 *Workup: see [[dysphagia]].*
 
-- **Pill (medication-induced) esophagitis** — e.g. doxycycline after recent antibiotics: **1–2 well-marked ulcerations**
-- [[eosinophilic-esophagitis|Eosinophilic esophagitis (EoE)]] and [[lymphocytic-esophagitis|lymphocytic esophagitis (LyE)]] — edema, rings, furrows, exudates
-- [[esophageal-dysfunction-systemic-disease|Esophageal involvement of systemic disease]] — lichen planus (thick white exudates, peeling/sloughing mucosa), bullous dermatoses (sloughing/blistering), [[crohns-disease|esophageal Crohn's disease]] (ulcerations)
-- **Secondary [[achalasia]]** — consider infectious and inflammatory causes at initial evaluation; ask about recent coronavirus disease (COVID) infection, Chagas risk, eosinophilic disease (BPA 10)
+- **Pill (medication-induced) esophagitis** — e.g. doxycycline after recent antibiotics: **1–2 well-marked ulcerations** ([[aga-2024-esophageal-immunity-infection]])
+- [[eosinophilic-esophagitis|Eosinophilic esophagitis (EoE)]] and [[lymphocytic-esophagitis|lymphocytic esophagitis (LyE)]] — edema, rings, furrows, exudates ([[aga-2024-esophageal-immunity-infection]])
+- [[esophageal-dysfunction-systemic-disease|Esophageal involvement of systemic disease]] — lichen planus (thick white exudates, peeling/sloughing mucosa), bullous dermatoses (sloughing/blistering), [[crohns-disease|esophageal Crohn's disease]] (ulcerations) ([[aga-2024-esophageal-immunity-infection]])
+- **Secondary [[achalasia]]** — consider infectious and inflammatory causes at initial evaluation; ask about recent coronavirus disease (COVID) infection, Chagas risk, eosinophilic disease (BPA 10, [[aga-2024-esophageal-immunity-infection]])
 
 ## Diagnostics
 
@@ -104,10 +105,11 @@ Infection rows of AGA 2024 Table 1; the full table (systemic, dermatologic, alle
 | **HIV infection** | Antiretroviral therapy strongly recommended to reduce recurrent infections | 140 · strong; high-quality |
 
 - Echinocandins work as well as fluconazole but relapse more often → higher echinocandin doses for esophageal disease than for candidemia ([[idsa-2016-candidiasis]]).
-- **Nystatin:** prophylaxis for patients at high risk of Candida esophagitis; or consider when it is unclear whether infection or colonization is present ([[aga-2024-esophageal-immunity-infection]]).
+- **Nystatin:** may be used as prophylaxis for patients at high risk of Candida esophagitis, or considered when it is unclear whether infection or colonization is present ([[aga-2024-esophageal-immunity-infection]]).
 - **Asymptomatic or immunocompetent:** Candida may resolve on its own once the inciting risk is removed in immunocompetent hosts; whether asymptomatic candidiasis needs treatment is unclear (one study: it rarely becomes symptomatic) ([[aga-2024-esophageal-immunity-infection]]).
+  - Contrasts with Rec 131 ("always required"), which does not address asymptomatic disease separately ([[idsa-2016-candidiasis]]).
 
-> [!pitfall] Thrush doses do not treat the esophagus
+> [!pitfall] Don't use thrush dosing for esophageal Candida
 > Esophageal candidiasis takes **higher doses and longer courses** than moderate–severe oropharyngeal disease (fluconazole 200–400 mg × 14–21 days vs 100–200 mg × 7–14 days) ([[idsa-2016-candidiasis]]).
 
 ### HSV and CMV

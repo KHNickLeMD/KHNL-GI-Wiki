@@ -3,9 +3,9 @@ title: "Hepatic Cysts"
 category: disease-script
 tags: [hepatic-cysts, liver, hpb, focal-liver-lesion, simple-cyst, complex-cyst, polycystic-liver, pcld, adpkd, mcn-l, hydatid, echinococcus, choledochal-cyst, caroli]
 created: 2026-05-07
-updated: 2026-11-26
-quality_reviewed: 2026-11-26
-verified: 2026-11-26
+updated: 2026-12-27
+quality_reviewed: 2026-12-27
+verified: 2026-12-27
 sources: [acg-2024-focal-liver-lesions]
 ---
 
@@ -48,7 +48,7 @@ sources: [acg-2024-focal-liver-lesions]
 **The diagnostic question is simple vs complex.** High-risk US features — **septations, fenestrations, calcifications, mural thickening or nodularity, heterogeneity, daughter cysts** — separate a simple cyst from lesions with malignant or infectious potential (next step under [[#Diagnostics]]).
 
 > [!pearl] Up to 2 septa can still be a simple cyst
-> **2.5%–5% of simple cysts have up to 2 septa** (congenital cysts, Caroli disease, biliary hamartomas, polycystic liver disease). Seen on US with these characteristics → **no further imaging or follow-up** ([[acg-2024-focal-liver-lesions]]).
+> **2.5%–5% of simple cysts have up to 2 septa** (congenital cysts, Caroli disease, biliary hamartomas, polycystic liver disease). Simple cyst on US with these characteristics → **no further imaging or follow-up**; yet Rec 13 lists septations among high-risk features without giving a number ([[acg-2024-focal-liver-lesions]]).
 
 ### Severity Assessment
 
@@ -58,7 +58,7 @@ No score. Management turns on **simple vs complex** on US, **symptoms**, and, in
 
 | Type | Key features | Malignant potential |
 |---|---|---|
-| **Simple hepatic cyst** | See [[#Establishing the Diagnosis]] and [[#Imaging Appearance of a Simple Cyst]] | No follow-up needed (Rec 12) |
+| **Simple hepatic cyst** | See [[#Establishing the Diagnosis]] and [[#Imaging Appearance of a Simple Cyst]] | Benign; no follow-up if asymptomatic (Rec 12) |
 | **PCLD** | **At least >10–20** hepatic cysts with simple-cyst characteristics; few or no kidney cysts; no biliary connection; a ciliopathy. Isolated (autosomal dominant PCLD) or with **autosomal dominant polycystic kidney disease (ADPKD)** | None |
 | **Mucinous cystic neoplasm of the liver (MCN-L)** | Formerly biliary cystadenoma/cystadenocarcinoma (2019 World Health Organization [WHO] reclassification); ± **ovarian-type subepithelial stroma**; multilocular (90%); **no biliary communication**; **<5% of liver cysts** | **Up to 10%** with the updated 2010 WHO criteria; historically 20%–30% |
 | **Choledochal cyst (Todani I–V)** | Cystic dilation of the intrahepatic and/or extrahepatic bile ducts; types under [[#Choledochal Cysts]] | **7.5%–30%**; types I and IV highest |
@@ -137,9 +137,9 @@ flowchart TD
     class C,E,K stop
 ```
 *Management of a focal cystic liver lesion by cyst type*
-*Source: redrawn from Figure 1b of the ACG 2024 focal liver lesions guideline; its choledochal-cyst branch is the Todani table below*
+*Source: redrawn from Figure 1b of the American College of Gastroenterology (ACG) 2024 focal liver lesions guideline; its choledochal-cyst branch is the Todani table below*
 *[[acg-2024-focal-liver-lesions|ACG Clinical Guideline: Focal Liver Lesions (2024)]]*
-*AASLD = American Association for the Study of Liver Diseases · MCN-L = mucinous cystic neoplasm of the liver · PAIR = puncture, aspiration, injection of scolicidal agent, reaspiration · PCLD = polycystic liver disease*
+*AASLD = American Association for the Study of Liver Diseases · ACG = American College of Gastroenterology · MCN-L = mucinous cystic neoplasm of the liver · PAIR = puncture, aspiration, injection of scolicidal agent, reaspiration · PCLD = polycystic liver disease*
 
 ### Simple Hepatic Cysts
 
@@ -159,7 +159,7 @@ flowchart TD
 
 **Screening and genetics:**
 
-- **ADPKD → screen for PCLD with abdominal US** (60%–80% have hepatic cysts); **PCLD → initial kidney US to exclude ADPKD**
+- **ADPKD → screen for PCLD with abdominal US** (up to 60%–80% have hepatic cysts); **PCLD → initial kidney US to exclude ADPKD**
 - **Genetic testing generally not recommended** (the 6 known PCLD genes explain only **30%–45%**); may help exclude ADPKD in a **young patient with PCLD and few renal cysts who does not meet diagnostic criteria**
 - Isolated PCLD: prevalence **1–10 per million**; no extrarenal ADPKD manifestations (e.g. intracranial aneurysms). ADPKD carries germline **PKD1** or **PKD2** mutations
 - **Female predominance (>80%)**; associated with pregnancy and OCP use — estrogen-containing OCPs in premenopausal women → **15.5% higher height-adjusted total liver volume per 10 years of use**
@@ -170,7 +170,7 @@ flowchart TD
 - **Liver enzymes and synthetic function usually preserved** except in advanced cases; commonest elevations **gamma-glutamyltransferase (GGT) and alkaline phosphatase**
 - **No imaging surveillance in asymptomatic PCLD** — no malignant potential
 
-**Treatment** — goals are **symptom relief and preservation of QoL** (KC 42); choice by cyst characteristics, underlying hepatic reserve, and center expertise (KC 43):
+**Treatment** — goals are **symptom relief and preservation of QoL** (KC 42); choice by cyst characteristics, underlying hepatic reserve, and center expertise (KC 43); aim for the **least invasive** procedure that gives the most effective result:
 
 | Option | Detail |
 |---|---|
@@ -178,13 +178,13 @@ flowchart TD
 | **Aspiration + sclerotherapy** | Primarily for **large** cysts; immediately effective but **high recurrence** |
 | **Surgical fenestration** | Significant volume reduction and immediate relief, but **30% recurrence**; complications — [[ascites]], bile leak, pleural effusion, bleeding |
 | **Hepatic resection** | When fenestration is unlikely to succeed and transplant is not required; **laparoscopic preferred** when feasible; outcomes excellent |
-| **[[liver-transplantation\|Liver transplantation]] ± simultaneous kidney transplant** | The **only curative option** — consider for **refractory symptoms from significant cyst burden** (KC 44); excellent long-term survival with marked synthetic dysfunction, malnutrition, or major QoL impairment |
+| **[[liver-transplantation\|Liver transplantation]] ± simultaneous kidney transplant** | The **only curative option** — consider for **refractory symptoms from significant cyst burden** (KC 44); excellent long-term survival in patients with marked synthetic dysfunction, malnutrition, or major QoL impairment |
 | **[[somatostatin-analogs\|Somatostatin analogs]]** | **Rec 16 (Strong / Moderate)** — **numerous small- to medium-sized cysts throughout the liver not amenable to surgical resection, cyst fenestration, or aspiration sclerotherapy**, or **symptomatic ADPKD with concurrent PCLD** |
 
 **Somatostatin analogs — what to expect** ([[acg-2024-focal-liver-lesions]]):
 
 - Largest randomized controlled trial (RCT): **lanreotide long-acting release (LAR) 120 mg intramuscularly every 4 weeks** → height-adjusted liver volume down **almost 6%** (≈ **140 mL**); symptom improvement has been shown with decreases **>100 mL**
-- Biggest reductions in the **first 6 months**, lasting up to **2–4 years**; **symptoms recur after discontinuation**; **<5% discontinue**; steatorrhea-type symptoms commonest, self-limited
+- Biggest reductions in the **first 6 months**, lasting up to **2–4 years**; **symptoms recur after discontinuation**; **<5% discontinue** for intolerance or adverse events; steatorrhea-type symptoms commonest, self-limited
 - Not effective: everolimus (a mammalian target of rapamycin [mTOR] inhibitor) added to octreotide; ursodiol in isolated PCLD (RCTs)
 
 **Model for End-Stage Liver Disease (MELD) exception points (Table 6)** — PCLD **not clinically eligible for resection/fenestration or alternative therapy**, with **severe PCLD-related symptoms plus any one of**:
@@ -231,7 +231,7 @@ flowchart TD
 ### Hydatid / Echinococcal Cysts
 
 - Cystic echinococcosis (CE); rural sheep-grazing areas; **liver 70%**, lungs 20%
-- Large cysts are **high-pressure** with **over a liter of highly antigenic fluid** → **rupture after trauma or surgical manipulation** → **anaphylaxis**, peritonitis, septic shock; bile duct compression → obstructive jaundice or [[acute-cholangitis|cholangitis]]
+- Cysts are often **high-pressure**; larger ones may hold **over a liter of highly antigenic fluid** → **rupture after trauma or surgical manipulation** → **anaphylaxis**, peritonitis, septic shock; bile duct compression → obstructive jaundice or [[acute-cholangitis|cholangitis]]
 - Diagnosis is by imaging (serology useful but limited by availability and assay heterogeneity): initial phase — anechoic, well-defined, small floating echogenic foci; active — septated with daughter cysts, enhancing walls/septa; **"water-lily" sign** = floating membranes from a **detached endocyst**; inactive — dense rim or septal calcification
 
 **WHO Informal Working Group on Echinococcosis (WHO-IWGE) classification and treatment (Table 7)** ([[acg-2024-focal-liver-lesions]]):

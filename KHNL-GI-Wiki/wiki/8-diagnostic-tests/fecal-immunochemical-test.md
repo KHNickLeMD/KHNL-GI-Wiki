@@ -3,10 +3,10 @@ title: "Fecal Immunochemical Test (FIT)"
 category: diagnostic-test
 tags: [fit, crc-screening, colorectal-cancer, stool-test, screening, quality-indicators]
 created: 2026-11-01
-updated: 2026-11-23
+updated: 2026-12-27
 sources: [usmstf-2016-fit-screening, acg-2021-crc-screening]
-quality_reviewed: 2026-11-23
-verified: 2026-11-23
+quality_reviewed: 2026-12-27
+verified: 2026-12-27
 ---
 
 The fecal immunochemical test (FIT) as a **primary screening modality for average-risk individuals** — performance, threshold, sampling, interval, positive-test follow-up and programmatic quality. Where FIT sits among the screening options, and the start/stop ages, belong to [[colorectal-cancer-screening]]; post-polypectomy and post-resection use is on [[colonoscopy-surveillance]] and [[colorectal-cancer]].
@@ -39,6 +39,7 @@ The fecal immunochemical test (FIT) as a **primary screening modality for averag
 
 - Pooled sensitivity: **~79%** (95% confidence interval (CI), 0.69–0.86)
 - Pooled specificity: **~94%** (95% CI, 0.92–0.95)
+  - ACG 2021 quotes this pooled pair at a cut-off of 20 µg hemoglobin/g stool [[acg-2021-crc-screening]]; USMSTF 2016 states no single cut-off for it (results by cut-off under [[#Threshold (Hemoglobin Cut-off Value)]])
 - With colonoscopy as reference standard only: sensitivity 77%, specificity 94%
 - OC FIT-CHEK (large US study, n=9,989 undergoing colonoscopy): sensitivity 74%, specificity 96%
 
@@ -100,16 +101,18 @@ Meta-analysis data, µg hemoglobin per g feces [[usmstf-2016-fit-screening]]:
 ## Follow-up of a Positive FIT
 
 - **Colonoscopy is the recommended test after a positive FIT** in screen-eligible individuals — **not a repeat FIT** — **Strong recommendation; moderate-quality evidence** [[usmstf-2016-fit-screening]]
-  - Positive predictive value (PPV) of FIT across populations (Table 3): cancer 2.9–7.8%, advanced neoplasia 33.9–54% — vs cancer 0.5–1% and advanced neoplasia 5–10% detected at screening colonoscopy
-- Computed tomographic colonography (CTC) (sensitivity for ≥6 mm 89%, specificity 75.4%) and colon [[capsule-endoscopy|capsule endoscopy]] (sensitivity 95%, specificity 65%; complete in 73%) have been studied after a positive stool test; specificity is the weakness
-- **Positive FIT + negative colonoscopy → no upper gastrointestinal (GI) evaluation** in the absence of [[iron-deficiency-anemia|iron-deficiency anemia]] or signs/symptoms of upper GI pathology — **Weak recommendation; very low quality evidence**
-- **Positive FIT after a recent colonoscopy** (before repeat endoscopy is due): generally offer repeat colonoscopy, weighing clinical context (other worrisome signs, symptoms, labs), patient factors (advanced-neoplasia risk, preference) and prior exam quality ([[bowel-preparation|poor bowel preparation]], endoscopist adenoma detection rate (ADR)) — **Weak recommendation; low-quality evidence**
+  - Positive predictive value (PPV) of 1-time FIT across populations (Table 3): cancer 2.9–7.8%, advanced neoplasia 33.9–54% — vs cancer 0.5–1% and advanced neoplasia 5–10% detected at screening colonoscopy
+- Computed tomographic colonography (CTC) (sensitivity for adenomas ≥6 mm 89%, specificity 75.4%) and colon [[capsule-endoscopy|capsule endoscopy]] (sensitivity 95%, specificity 65%; complete in 73%) have been studied after a positive stool test; specificity is the weakness
+- **Positive FIT + negative colonoscopy → no upper gastrointestinal (GI) evaluation** in the absence of [[iron-deficiency-anemia|iron-deficiency anemia]] or signs/symptoms of upper GI pathology — **Weak recommendation; very low quality evidence** [[usmstf-2016-fit-screening]]
+- **Positive FIT after a recent colonoscopy** (before repeat endoscopy is due): generally offer repeat colonoscopy, weighing clinical context (other worrisome signs, symptoms, labs), patient factors (advanced-neoplasia risk, preference) and prior exam quality ([[bowel-preparation|poor bowel preparation]], endoscopist adenoma detection rate (ADR)) — **Weak recommendation; low-quality evidence** [[usmstf-2016-fit-screening]]
 - **ACG 2021 Rec 21:** to improve follow-up of a positive screening test, suggest mail and phone reminders, patient navigation and provider interventions — Conditional; very low-quality evidence [[acg-2021-crc-screening]]
 
 > [!pearl] FIT is a lower-tract test
 > Hemoglobin is degraded as it moves through the GI tract, so FIT is viewed as specific for lower-tract bleeding and less likely to be falsely positive with upper-tract disease such as severe esophagitis or gastritis ([[usmstf-2016-fit-screening]]).
 
 ## Practical Considerations
+
+All four are USMSTF 2016 recommendations [[usmstf-2016-fit-screening]].
 
 | Issue | Recommendation | Strength | Evidence |
 |---|---|---|---|
