@@ -6,6 +6,32 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-27] lint | Lint pass ($10 cap)
+
+**Ingest:** nothing qualified.
+- `git status` was clean after `git pull --rebase`: no untracked `raw/` files from the inbox sync, and no `raw/` commits since 2026-12-25.
+- No source page carries `ingest: partial`.
+- The remaining unreferenced files are the known set (USMSTF/ASGE twins, NCCN ×3 EULA skip, IANS 2024 no text layer, gated lectures). Backlog mode stays off.
+
+**Quality review** (`review-queue.py`): NCCN-cited never-reviewed and verify-only rows skipped again pending Nick's EULA decision; work started at the first `re-review` rows.
+
+- [[heller-myotomy]]: re-reviewed (sonnet) against ACG 2020, ASGE 2020, SAGES 2021/2024 and AGA 2024 POEM. No wrong numbers or grades. `quality_reviewed:` and `verified:` set to 2026-12-27.
+  - **Force fixes (minor):** ACG p14 post-failure pathway restored to "could be referred for esophagectomy" / "may be offered Heller myotomy" (the page had imperatives).
+  - **Contradictions section:** post-LHM GERD now framed as pH 16.8% (ACG-cited) vs 11.1% (ASGE-cited); "more reflux after POEM" credited to ACG Rec 10 and ASGE Rec 5, with SAGES 2024 not treating PPI use as a GERD measure; two maintainer notes removed.
+  - **Gaps filled:** ASGE Rec 5 counselling about higher post-POEM reflux; ACG Table 2's ungraded "POEM the better option" for type III. The reviewer's >8 cm esophagectomy line duplicated [[achalasia#Esophagectomy]] and was dropped (the page already links there).
+  - **Verification:** a fresh sonnet verifier checked every changed line and found 0 errors. **Gate:** 0 ABSENT/OTHER; NOMATCH ×1 on an unchanged, previously verified line (AGA BPA 12).
+  - **Fix every copy:** card `heller-myotomy` [c8a005] clozes softened to "consider referral for esophagectomy" / "consider a Heller myotomy"; `page_updated:` left unbumped.
+- [[celiac-disease]] (triage item from 2026-12-26): the RCD steroid pitfall said AGA 2022 gives "no taper schedule" and that doses "come from case series". AGA 2022 p5 says initial doses and taper recommendations "have not been examined rigorously", and Table 1 does give "slow taper over several months". The pitfall now says that (minor). A fresh verifier confirmed it against p5–6; `verified:` re-stamped 2026-12-27.
+  - **Fix every copy:** card `celiac-disease` [ce1014] Back Extra carried the same wording and was fixed; `page_updated:` left unbumped.
+- [[ibd-preventive-care]]: re-reviewed (sonnet) against ACG 2025 (pp1–22), AGA 2025 CPU (all), ACG 2017 (pp1–3) and Global Consensus 2025 (pp44–49). Recommendation numbers, grades, doses and the pneumococcal grid all matched. `quality_reviewed:` and `verified:` set to 2026-12-27.
+  - **Fidelity fixes (minor):** "uncorrected visual impairment" → "visual impairment despite correction" (meaning had reversed; ACG p18); "30–50% of long-term users fracture" → "of patients on corticosteroids" (p18); quitting smoking >1 year → flare risk similar to "nonsmokers", not "never-smokers" (p20).
+  - **Gaps filled:** vaccines during pregnancy (inactivated per prenatal care, Global Consensus; Tdap 27–36 weeks of each pregnancy and RSV 32–36 weeks September–January, ACG 2025; AGA Table 1 Abrysvo only); preconception live-vaccine avoidance also on small molecules (consensus text); extra low-bone-mass conditions (ACG p18); AGA depression/anxiety instruments (GAD-7, Beck, PHQ-9 vs PHQ-8) and crisis referral.
+  - **Verification:** a fresh sonnet verifier checked every changed line and found 0 page errors. **Gate:** 0 ABSENT/OTHER; NOMATCH ×1 on an unchanged, previously verified line.
+  - **Fix every copy:** [[acg-2025-ibd-preventive-care]] carried "never-smokers", which was fixed. The verifier also found that line unscoped (the data are a CD cohort), so it now reads "(CD cohort)"; `verified:` re-stamped 2026-12-27. No card copies.
+  - **For the card pass:** new pregnancy-vaccine timing facts are on a verified page; the card file's `page_updated:` is now stale.
+
+---
+
 ## [2026-12-26] lint | Quality review sweep ($10 cap)
 
 **Quality review** (`review-queue.py`). The NCCN-cited never-reviewed rows at the top of the queue were skipped again: gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, hereditary-diffuse-gastric-cancer, li-rads and the rest of the NCCN-cited rows. They wait on Nick's EULA decision. Work started at the first `re-review` rows.

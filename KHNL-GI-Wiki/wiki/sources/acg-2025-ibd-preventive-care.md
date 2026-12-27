@@ -3,9 +3,9 @@ title: "ACG Clinical Guideline Update: Preventive Care in Inflammatory Bowel Dis
 category: source
 tags: [ibd, crohns-disease, ulcerative-colitis, preventive-care, vaccinations, cancer-screening, osteoporosis, depression, anxiety, smoking-cessation]
 created: 2026-05-15
-updated: 2026-11-21
+updated: 2026-12-27
 sources: []
-verified: 2026-11-21
+verified: 2026-12-27
 raw: "GI Guidelines/ACG/ACG 2025 Preventive Care in IBD.pdf"
 ---
 
@@ -212,7 +212,7 @@ Wording kept near-verbatim, including the guideline's own "suggest"/"should" phr
 - CD development: smokers have ~2- to >3-fold higher CD risk; meta-analysis odds ratio 1.76.
 - CD course: more stricturing (hazard ratio 1.5) and perianal complications (1.50), more thiopurine need, 56% higher flare risk, twofold flare risk after surgery, and more need for first surgery (odds ratio 1.68) and second surgery (2.17); more endoscopic recurrence after ileocolonic resection.
 - Anti-TNF response: in studies with a clear smoking definition, smokers were less likely to respond (RR 0.63).
-- Quitting: quitters >1 year had flare risk similar to never-smokers and lower than continuing smokers.
+- Quitting (CD cohort): quitters >1 year had flare risk similar to nonsmokers and lower than continuing smokers.
 - Colorectal neoplasia in IBD: former smoking raised risk in UC (hazard ratio 1.73); active (2.20) and passive smoking (1.87) raised risk in CD.
 
 ## Relevance to Wiki

@@ -3,9 +3,9 @@ title: "IBD Preventive Care"
 category: concept
 tags: [ibd, crohns-disease, ulcerative-colitis, preventive-care, vaccinations, cancer-screening, osteoporosis, depression, anxiety, immune-modifying-therapy]
 created: 2026-05-15
-updated: 2026-11-21
-quality_reviewed: 2026-11-21
-verified: 2026-11-21
+updated: 2026-12-27
+quality_reviewed: 2026-12-27
+verified: 2026-12-27
 sources: [acg-2025-ibd-preventive-care, acg-2017-ibd-preventive-care, aga-2025-noncolorectal-cancer-ibd, global-consensus-2025-pregnancy-ibd]
 ---
 
@@ -47,7 +47,7 @@ Health maintenance for adults with [[inflammatory-bowel-disease|inflammatory bow
   - Aminosalicylate or [[thiopurines|thiopurine]] monotherapy → normal responses.
   - [[anti-tnf-agents|Anti–tumor necrosis factor (TNF) therapy]] → blunted responses to inactivated vaccines; lowest with anti-TNF **plus** a thiopurine or [[methotrexate]].
   - [[vedolizumab|Vedolizumab]] and [[il-23-and-il-12-23-inhibitors|ustekinumab]] → normal influenza responses in **small** studies; no lower messenger RNA (mRNA) COVID-19 antibody responses in **larger** studies. Whether this extends to other inactivated vaccines is unknown.
-  - Tofacitinib → lower pneumococcal (not influenza) response in rheumatoid arthritis. No data for upadacitinib, sphingosine-1-phosphate (S1P) receptor modulators, or selective interleukin-23 (IL-23) inhibitors ([[jak-inhibitors|Janus kinase (JAK) inhibitors]]).
+  - Tofacitinib (a [[jak-inhibitors|Janus kinase (JAK) inhibitor]]) → lower pneumococcal (not influenza) response in rheumatoid arthritis. No data for upadacitinib, sphingosine-1-phosphate (S1P) receptor modulators, or selective interleukin-23 (IL-23) inhibitors.
 
 ### Vaccine Checklist by Agent/Age
 
@@ -140,7 +140,11 @@ flowchart TD
 
 ### Before Pregnancy
 
-- Preconception ([[global-consensus-2025-pregnancy-ibd]] Table 5): vaccines up to date — annual influenza, hepatitis B, MMR, varicella. MMR and varicella are live → avoided on high-dose steroid, thiopurine and/or biologic therapy; **live vaccines should be given 28 days before pregnancy**. Rest of reproductive care, incl. infant live vaccines (bacille Calmette-Guérin [BCG]) after in utero exposure: [[ibd-in-pregnancy]].
+- Preconception ([[global-consensus-2025-pregnancy-ibd]] Table 5): vaccines up to date — annual influenza, hepatitis B, MMR, varicella. MMR and varicella are live → avoided on high-dose steroid, thiopurine and/or biologic therapy (the consensus text also names small molecules); **live vaccines should be given 28 days before pregnancy**. Rest of reproductive care, incl. infant live vaccines (bacille Calmette-Guérin [BCG]) after in utero exposure: [[ibd-in-pregnancy]].
+- During pregnancy:
+  - Inactivated vaccines (e.g., influenza, pertussis) per standard prenatal care ([[global-consensus-2025-pregnancy-ibd]]).
+  - Tdap at **27–36 weeks of each pregnancy** ([[acg-2025-ibd-preventive-care]]).
+  - RSV vaccine at **32–36 weeks**, seasonal (September–January) ([[acg-2025-ibd-preventive-care]]); AGA 2025 Table 1: Abrysvo only.
 
 ---
 
@@ -180,6 +184,7 @@ flowchart TD
 - **AGA 2025 BPA 4:** at **every [[colonoscopy]]**, a thorough perianal and anal exam — special attention to the anal canal in perianal CD, anal stricture, HPV, HIV, and anoreceptive intercourse.
 - Mostly squamous cell carcinoma. Incidence per 100,000 person-years: UC 10.2, CD 7.7, **anal/perianal CD 19.6**.
 - Other risk factors: smoking, persistent HPV (as on chronic immunosuppression), HIV, men who have sex with men, women with HPV-associated genital cancers, solid organ recipients.
+
 ### Colorectal Dysplasia
 
 - Outside the scope of both preventive-care guidelines. IBD [[colorectal-cancer|colorectal cancer (CRC)]] surveillance: [[ulcerative-colitis]], [[crohns-disease]], [[colonoscopy]]. The average-risk grid on [[colonoscopy-surveillance]] excludes IBD.
@@ -196,12 +201,12 @@ flowchart TD
 
 | Type | Factors |
 |---|---|
-| Modifiable | Current smoking; low body weight (<129 lb); estrogen deficiency; menopause <45; bilateral ovariectomy; premenopausal amenorrhea >1 year; low lifelong calcium intake; excess alcohol; uncorrected visual impairment; repeated falls; inactivity; frailty or poor health |
+| Modifiable | Current smoking; low body weight (<129 lb); estrogen deficiency; menopause <45; bilateral ovariectomy; premenopausal amenorrhea >1 year; low lifelong calcium intake; excess alcohol; visual impairment despite correction; repeated falls; inactivity; frailty or poor health |
 | Nonmodifiable | Adult fracture history; family history of fracture (especially first-degree relatives); White race; female sex; dementia; older age |
-| Secondary causes | Parathyroid, thyroxine or cortisol excess; estrogen, testosterone or vitamin D deficiency; heparin, warfarin, cyclosporine A, methotrexate, tacrolimus |
+| Secondary causes | Parathyroid, thyroxine or cortisol excess; estrogen, testosterone or vitamin D deficiency; heparin, warfarin, cyclosporine A, methotrexate, tacrolimus; postgastrectomy state, idiopathic hypercalciuria, systemic mastocytosis, prolonged immobilization; excess caffeine or sodium |
 
 **[[corticosteroids-ibd|Corticosteroids]] (ACG 2025):**
-- 30–50% of long-term users fracture; risk tracks **daily** dose, not cumulative.
+- 30–50% of patients on corticosteroids develop fractures; risk tracks **daily** dose, not cumulative.
 - Prednisone 3–10 mg/day already raises risk; **2.5 mg/day → 1.55-fold** spinal fracture risk; **>7.5 mg/day → 5-fold** spine and hip fracture risk.
 - Fractures appear **3–6 months after starting**; risk falls as early as **3 months after stopping**, back to baseline in **1–2 years**.
 - Overall IBD fracture risk RR 1.38 (vertebral 2.26).
@@ -216,6 +221,9 @@ flowchart TD
 ## Mental Health Screening
 
 - Screen all patients with CD and UC for **depression and anxiety at baseline and annually**; refer positive screens for counseling/therapy (ACG 2025 key concept 11, ungraded). AGA 2025 BPA 13: annually; refer to primary care or a mental health specialist.
+- Instruments (AGA 2025): 7-item Generalized Anxiety Disorder scale (GAD-7), Beck Depression Inventory, Patient Health Questionnaire (PHQ).
+  - PHQ-9 also screens for suicide; centers without crisis mental health resources use PHQ-8 instead.
+  - Concern for suicidality → crisis mental health referral.
 - Prevalence (ACG 2025 meta-analysis): anxiety 32.1% vs 10.4%; depression 25.2% vs 17.9%. Active vs quiescent IBD: anxiety odds ratio 2.5, depression 3.1.
 - Treatment ([[acg-2025-ibd-preventive-care]]): psychological therapies lowered depression and anxiety scores (meta-analysis); antidepressants helped psychological and somatic symptoms, serotonin-noradrenaline reuptake inhibitors both depression and anxiety. Neuromodulator doses: [[ibd-pain-management]].
 
@@ -224,7 +232,7 @@ flowchart TD
 ## Smoking
 
 - **ACG 2025 Rec 12 (strong, low):** counsel all adults with IBD who smoke to quit (2017 limited this to CD).
-- CD: smoking raises risk of CD (odds ratio 1.76), stricturing and perianal disease, flares, surgery and postoperative endoscopic recurrence. Anti-TNF response (CD or UC): similar overall in smokers, but lower when restricted to studies clearly defining smoking (≥5 cigarettes/day for ≥6 months; RR 0.63). Quitting >1 year → flare risk similar to never-smokers.
+- CD: smoking raises risk of CD (odds ratio 1.76), stricturing and perianal disease, flares, surgery and postoperative endoscopic recurrence. Anti-TNF response (CD or UC): similar overall in smokers, but lower when restricted to studies clearly defining smoking (≥5 cigarettes/day for ≥6 months; RR 0.63). Quitting >1 year → flare risk similar to nonsmokers.
 - Colorectal neoplasia: former smoking raised risk in UC (HR 1.73); active and passive smoking raised it in CD.
 
 ## See Also

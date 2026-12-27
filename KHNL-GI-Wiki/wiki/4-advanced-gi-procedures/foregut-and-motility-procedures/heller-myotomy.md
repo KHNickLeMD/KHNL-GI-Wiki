@@ -3,9 +3,9 @@ title: "Laparoscopic Heller Myotomy (LHM)"
 category: advanced-procedure
 tags: [heller-myotomy, lhm, achalasia, myotomy, fundoplication, motility, foregut]
 created: 2026-06-10
-updated: 2026-11-21
-quality_reviewed: 2026-11-21
-verified: 2026-11-21
+updated: 2026-12-27
+quality_reviewed: 2026-12-27
+verified: 2026-12-27
 sources: [sages-2024-poem, sages-2021-poem, acg-2020-achalasia, asge-2020-achalasia, aga-2024-poem-advances]
 ---
 
@@ -141,7 +141,7 @@ Laparoscopic Heller myotomy (LHM) is the surgical myotomy of the lower esophagea
 | [[sages-2024-poem\|SAGES 2024]] (key question [KQ] 1) | **POEM with appropriate [[proton-pump-inhibitors\|proton pump inhibitor (PPI)]] use or LHM with fundoplication**, by surgeon–patient shared decision-making (Conditional; low certainty) | **POEM over LHM** (expert opinion) |
 | [[sages-2021-poem\|SAGES 2021]] (Recs 1–2) | POEM or LHM, shared decision-making (Conditional; very low certainty) | POEM over LHM (expert opinion) |
 | [[aga-2024-poem-advances\|AGA 2024]] (Best Practice Advice [BPA] 2) | POEM, LHM and PD all effective; shared decision-making | **POEM preferred** |
-| [[acg-2020-achalasia\|ACG 2020]] | PD or LHM effective and equivalent short- and long-term (Rec 14, Strong; High); POEM and LHM comparable symptomatic improvement (Rec 16, Strong; Moderate) — both stated for achalasia without subtype restriction | **Tailored POEM or LHM** over PD (Rec 9, Strong; Moderate) |
+| [[acg-2020-achalasia\|ACG 2020]] | PD or LHM effective and equivalent short- and long-term (Rec 14, Strong; High); POEM and LHM comparable symptomatic improvement (Rec 16, Strong; Moderate) — both stated for achalasia without subtype restriction | **Tailored POEM or LHM** over PD (Rec 9, Strong; Moderate); ACG's summary table also lists, ungraded, POEM as the better option |
 | [[asge-2020-achalasia\|ASGE 2020]] | LHM and PD comparable (Rec 7, recommend; Moderate); POEM and LHM comparable (Rec 8, suggest; Low) — both by shared decision-making | **POEM preferred** (Rec 3, suggest; Very low) |
 
 *Guideline positions on LHM vs POEM vs PD by achalasia subtype*
@@ -178,6 +178,7 @@ Laparoscopic Heller myotomy (LHM) is the surgical myotomy of the lower esophagea
 - **SAGES 2024 pooled comparison** (3 RCTs + 23 observational studies): similar quality of life, dysphagia, ES, regurgitation and reintervention (OR 1.65, CI 0.38–7.08); POEM had more **PPI use >12 months (OR 2.62, 1.40–4.89; high certainty)** and more grade C/D esophagitis >12 months (OR 2.18, 0.17–27.50; very low). Late post-fundoplication side effects (gas-bloat, diarrhea) are not clearly reported in comparative studies, which prevents a fair comparison ([[sages-2024-poem]]).
 - **Reflux is the main trade-off** (2018 meta-analysis, POEM 1,542 vs LHM with fundoplication 2,581): abnormal acid exposure **39.0% (95% CI 24.5–55.8%) vs 16.8% (10.2–26.4%)**; esophagitis **29.4% (18.5–43.3%) vs 7.6% (4.1–13.7%)**. Second 2018 meta-analysis (POEM 1,958 vs surgical myotomy 5,834): dysphagia improvement **93.5% vs 91.0%** at 12 months, **92.7% vs 90.0%** at 24 months (both P=0.01); POEM reflux OR **9.31** erosive esophagitis, **1.69** symptomatic GERD, **4.30** on pH monitoring ([[acg-2020-achalasia]]).
   - ACG: POEM vs LHM with fundoplication or PD is associated with more GERD (Rec 10, Strong; Moderate).
+  - **Counsel before POEM** about the higher post-procedure reflux risk vs PD and LHM (ASGE Rec 5, suggest; Low; [[asge-2020-achalasia]]).
 - **Awaiz meta-analysis** (7 trials, 483 patients; [[asge-2020-achalasia]]): no difference in adverse events (OR 1.25), GERD (OR 1.27), length of stay, pain or long-term reflux; LHM procedure time longer (not significant). **Short-term clinical failure higher with LHM — 13% vs 0.85% (OR 9.82, 95% CI 2.06–46.80; P<.01)**, from 3 studies.
 
 ## Adverse Events
@@ -223,15 +224,15 @@ Laparoscopic Heller myotomy (LHM) is the surgical myotomy of the lower esophagea
 
 - **End-stage achalasia:** barium esophagram with **severe dilation (width >6 cm)** and complicated anatomic distortion (**sink-trap**), with severe symptoms and life-threatening complications (aspiration, malnutrition) ([[acg-2020-achalasia]]).
 - **Workup:** barium esophagram (anatomy), upper endoscopy (esophagitis, stricture), manometry or [[flip-panometry|functional lumen imaging probe (FLIP)]] (LES function).
-  - Severe anatomy + significant bolus retention + **complete** myotomy → refer for esophagectomy.
-  - Evidence of **incomplete** myotomy → offer Heller myotomy.
+  - Severe anatomy + significant bolus retention + **complete** myotomy → could be referred for esophagectomy.
+  - Evidence of **incomplete** myotomy → may be offered Heller myotomy.
 - **Esophagectomy** (ACG Rec 11, Strong; Low) is a last resort, at high-volume referral centers ([[acg-2020-achalasia]]) — [[achalasia#Esophagectomy]].
 
 ## Contradictions
 
-- **Post-LHM GERD rate** differs between ACG 2020 and ASGE 2020 by definition (symptoms vs endoscopy vs pH) — [[#Post-LHM Reflux]].
-- **More reflux after POEM than LHM?** Yes per ACG 2020 (Rec 10) and SAGES 2024 (more long-term PPI use); no significant difference in the Awaiz meta-analysis cited by ASGE 2020 (OR 1.27). The newer, larger analyses carry the page.
-- **Post-POEM abnormal acid exposure:** ACG 39.0% (95% CI 24.5–55.8%) vs newer AGA 2024 41–56%; [[poem]] uses the AGA range, and 39.0% appears here only beside its paired 16.8% post-LHM rate.
+- **Post-LHM GERD rate** varies with definition and analysis; on pH monitoring 16.8% (cited by ACG 2020) vs 11.1% (cited by ASGE 2020) — [[#Post-LHM Reflux]].
+- **More reflux after POEM than LHM?** Yes per ACG 2020 (Rec 10) and ASGE 2020 (Rec 5); SAGES 2024 found more long-term PPI use but did not consider PPI use an accurate measure of GERD. The Awaiz meta-analysis cited by ASGE 2020 found no significant difference (OR 1.27).
+- **Post-POEM abnormal acid exposure:** 39.0% (95% CI 24.5–55.8%) in ACG 2020 vs 41–56% in AGA 2024.
 - **Prior PD:** ACG — may raise intraoperative perforation; SAGES 2024 panel experience — did not make POEM or LHM harder. Different endpoints, neither graded ([[acg-2020-achalasia]], [[sages-2024-poem]]).
 
 ---

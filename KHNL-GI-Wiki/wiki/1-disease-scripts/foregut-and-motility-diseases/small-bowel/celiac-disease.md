@@ -3,10 +3,10 @@ title: "Celiac Disease"
 category: disease-script
 tags: [celiac-disease, gluten, malabsorption, small-bowel, ttg, marsh, foregut]
 created: 2026-05-15
-updated: 2026-12-21
+updated: 2026-12-27
 sources: [acg-2022-celiac, aga-2019-celiac-monitoring, aga-2022-refractory-celiac, lenti-2025-ueg-malabsorption-part-1, bsg-2026-adult-coeliac-disease]
 quality_reviewed: 2026-12-21
-verified: 2026-12-21
+verified: 2026-12-27
 ---
 
 A permanent immune-mediated enteropathy triggered by gluten (wheat, barley, rye) in genetically susceptible individuals (HLA-DQ2/DQ8). Small bowel villous injury, crypt hyperplasia, and intraepithelial lymphocytosis; wide spectrum of gastrointestinal (GI) and extra-intestinal manifestations.
@@ -452,7 +452,7 @@ IHC cannot distinguish sCD3 from cytCD3 — **flow cytometry is required** ([[bs
 - **Surgery rarely needed** — acute abdomen from perforation, or RCD2 with localised ulcerative jejunitis causing obstruction or recurrent GI bleeding.
 
 > [!pitfall] Steroid dose and taper for RCD are not established
-> [[aga-2022-refractory-celiac|AGA 2022]]: steroid doses come from case series (Table 1) and no taper schedule is given. Whether steroids reduce lymphoma risk in RCD2 **remains uncertain**; **no FDA-approved therapies** for RCD.
+> [[aga-2022-refractory-celiac|AGA 2022]]: initial steroid doses and taper recommendations have not been examined rigorously; Table 1 gives only "slow taper over several months" for prednisone. Whether steroids reduce lymphoma risk in RCD2 **remains uncertain**; **no FDA-approved therapies** for RCD.
 
 #### Follow-up (BPA 9–10)
 
