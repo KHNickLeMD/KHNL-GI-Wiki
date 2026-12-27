@@ -3,9 +3,9 @@ title: "Colonic Stricture"
 category: diagnostic-schema
 tags: [colonic-stricture, colonic-obstruction, balloon-dilation, stricturotomy, lams, colonic-stent, crohns, anastomotic-stricture, diverticulitis, colorectal-cancer]
 created: 2026-11-08
-updated: 2026-11-22
-quality_reviewed: 2026-11-22
-verified: 2026-11-22
+updated: 2026-12-27
+quality_reviewed: 2026-12-27
+verified: 2026-12-27
 sources: [asge-2026-colonic-strictures]
 ---
 
@@ -112,7 +112,7 @@ Consider for suspected or confirmed malignancy **if a colonic stent is not place
 > 6. Inject **0.75 to 1 mL of carbon black** per area; repeat for every area tattooed.
 
 - **Traversable long stricture:** consider a **proximal tattoo** at a similar distance and quadrant number where feasible.
-- **The common error is placing the needle too deep** and injecting into the peritoneal cavity or extracolonic tissue — this can cause adverse events or prevent accurate localization during surgery.
+- **A common error is placing the needle too deep** and injecting into the peritoneal cavity or extracolonic tissue — this can cause adverse events or prevent accurate localization during surgery.
 - Document the tattoo location in the endoscopy report **and support it with an endoscopic photograph**.
 
 ## Key Tests
@@ -132,16 +132,20 @@ Consider for suspected or confirmed malignancy **if a colonic stent is not place
 
 ## Management of Benign Colonic Stricture
 
-**Both ASGE 2026 recommendations on benign stricture are conditional, very low quality of evidence**; the technique advice below is ungraded best practice advice ([[asge-2026-colonic-strictures]]).
+**ASGE 2026's two benign-stricture recommendation sets (stents vs balloon dilation; stricturotomy vs balloon dilation) are conditional, very low quality of evidence**; the technique advice below is ungraded best practice advice ([[asge-2026-colonic-strictures]]).
 
 > In symptomatic benign **noninflammatory** colonic stricture, the ASGE **suggests endoscopic balloon dilation (EBD) as first-line therapy** — over endoscopic stent placement, and over endoscopic stricturotomy (ES).
+>
+> In **anastomotic** colonic strictures of **<15-mm length** refractory to EBD, the ASGE **suggests [[lumen-apposing-metal-stents|lumen-apposing metal stents (LAMSs)]]**.
+>
+> Fully covered metal stents **may be considered** for benign colonic strictures that failed EBD, after multidisciplinary evaluation.
 
 | Option | Where it sits | Evidence (all very low certainty) |
 |---|---|---|
-| **EBD** | **First-line** | Pooled single-arm studies (Table 5): clinical success **88%** vs 56% for stents; adverse events **4%** vs 39% |
+| **EBD** | **First-line** | Pooled single-arm studies (Table 5): clinical success **88%** vs 56% for stents; adverse events **4%** vs 39%; perforation with EBD 1% (95% confidence interval 0–2) |
 | **ES** | May be considered for short (**<3 cm**) strictures **refractory to EBD** when technical expertise is available | Adverse events risk ratio 3.95, bleeding risk ratio 14.08 vs EBD; recurrence benefit not robust (below) |
-| **Fully covered SEMS** | May be considered for strictures that **failed EBD**, after multidisciplinary evaluation | Stent migration 28% (Table 5) — the main problem |
-| **[[lumen-apposing-metal-stents\|Lumen-apposing metal stent (LAMS)]]** | **Anastomotic** strictures of **<15-mm length**, refractory to EBD | **46% migration**; one comparative study vs EBD ([[#Etiology-Specific Caveats]]) |
+| **Fully covered SEMS** | May be considered for strictures that **failed EBD** (including Crohn's disease or long anastomotic strictures), after multidisciplinary evaluation | Stent migration 28% (Table 5; pooled across mixed stent types) — the main problem |
+| **LAMS** | **Suggested** for **anastomotic** strictures of **<15-mm length** refractory to EBD; potentially other benign colonic strictures when EBD has failed; **not first-line** | **46% migration**; one comparative study vs EBD ([[#Etiology-Specific Caveats]]) |
 
 - **With active IBD and a colorectal stricture, medical therapy is mandatory.**
 - Evidence comparing EBD and SEMSs for **inflammatory** colorectal stricture is **absent**.
@@ -184,6 +188,7 @@ Opening or removing strictured tissue by **electroincision** — radial, horizon
 - **Uncovered metal stents should generally be avoided in benign colonic strictures** (and in malignancy potentially curable with chemotherapy or radiation, e.g. lymphoma) — tissue ingrowth can embed them permanently.
 - **Fully covered colonic SEMSs are not commercially available in the United States**; off-label fully covered esophageal SEMSs are an alternative when a covered stent is selected.
 - **Migration is the main problem** and decreases efficacy despite tissue-anchoring methods (clips, suturing). Stent choice is individualized by etiology, stricture characteristics, prior EBD attempts and multidisciplinary discussion.
+- **SEMS contraindications:** see [[colonic-stenting#Contraindications and Cautions]].
 - **Placement technique (SEMS and LAMS sizing and deployment; LAMS removal or exchange at 2 to 3 months):** see [[colonic-stenting#Technique]].
 
 ### Etiology-Specific Caveats

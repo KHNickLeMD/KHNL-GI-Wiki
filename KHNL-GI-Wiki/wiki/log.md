@@ -6,6 +6,27 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-27] lint | 06:00 lint pass ($10 cap)
+
+**Daily source fetch:** nothing qualified. All score/guideline rows in `needed-sources.md` are 🔒 or 🌐; the two "in `raw/`" rows are NCCN (EULA skip); no label rows. Downloaded nothing.
+
+**Ingest:** nothing qualified. `git status` clean after `git pull --rebase`; no untracked `raw/` files and no `raw/` commits since 2026-12-25; no source page carries `ingest: partial`. Backlog mode stays off.
+
+**Quality review** (`review-queue.py`): NCCN-cited `review+verify` / `verify-only` rows skipped again (EULA decision pending); worked single-source `re-review` rows first.
+
+- [[colonic-stricture]]: re-reviewed (sonnet) against ASGE 2026 colonic strictures. `quality_reviewed:` + `verified:` 2026-12-27.
+  - **Fixes:** LAMS for anastomotic strictures <15 mm refractory to endoscopic balloon dilation now carries its force, "ASGE suggests" (management, p172); fully covered metal stents "may be considered" after failed dilation + multidisciplinary evaluation added to the recommendation block; LAMS "not first-line"; EBD perforation 1% (95% CI 0–2) added; link-only pointer to [[colonic-stenting]] contraindications.
+  - **Verification:** ~75 claims, 1 minor finding — 28% migration is pooled across mixed stent types, not fully covered SEMS alone → scoped. Gate: 0 ABSENT/OTHER/NOMATCH. No card copies.
+- [[brain-gut-behavioral-therapy]]: re-reviewed (sonnet) against AGA 2018 psychogastroenterology CPU. `quality_reviewed:` + `verified:` 2026-12-27.
+  - **Fixes (minor):** "informal and brief" scoped to quality-of-life assessment; ACE screening "could identify"; candidacy pitfall retitled "Distress does not signal suitability"; cost comparison sentence repaired; IBD evidence line "only a few studies support an impact". **Gaps:** the "What worries or concerns do you have…" question; refer to behavioral health when anxiety, catastrophizing or depressive symptoms weigh heavily.
+  - **Verification:** 25 changed-line claims, 0 findings. Gate clean.
+  - **Fix every copy:** card [b91007] Back Extra "names no agent" → "names no specific agent" (page wording); `page_updated:` left unbumped.
+- [[hypermobile-ehlers-danlos-syndrome]]: re-reviewed (sonnet) against AGA 2025 hEDS CPU. `quality_reviewed:` + `verified:` 2026-12-27.
+  - **Fixes:** BPA 4 heart-rate rise ≥30 beats/min scoped to adults, ≥40 in adolescents 12–19 (management, p5); BPA 13 "only if they fail" → "consider pharmacologic treatment … if no response"; BPA 14 qualifiers. **Gaps:** symptom-guided motility testing; diet/lifestyle/distress/opioid contributors; brain-gut behavioral therapy for distress.
+  - **Verification:** ~30 claims, 0 findings; Beighton rows read off rendered Figure 1 (gate NOMATCH ×3 = raster figure, confirmed). Source inconsistency noted (BPA 3 box "may consider" vs body "should consider"; page follows box). No card copies.
+
+---
+
 ## [2026-12-27] update | Anki card pass — dedup, re-card stale verified pages, card quality review ($6 cap)
 
 **Dedup:** `anki-dupes.mjs` → 0 unjudged pairs; nothing to merge.

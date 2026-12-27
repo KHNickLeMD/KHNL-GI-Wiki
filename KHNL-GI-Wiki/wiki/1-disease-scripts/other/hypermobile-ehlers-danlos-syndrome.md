@@ -3,9 +3,9 @@ title: "Hypermobile Ehlers-Danlos Syndrome (GI Manifestations)"
 category: disease-script
 tags: [hypermobile-ehlers-danlos, heds, hsd, dgbi, pots, mcas, dysautonomia, motility, gastroparesis, pelvic-floor, celiac-disease]
 created: 2026-06-27
-updated: 2026-11-22
-quality_reviewed: 2026-11-22
-verified: 2026-11-22
+updated: 2026-12-27
+quality_reviewed: 2026-12-27
+verified: 2026-12-27
 sources: [aga-2025-heds-gi]
 ---
 
@@ -48,8 +48,8 @@ flowchart TD
     A(["Patient with DGBI"]) -- "BPA 3" --> B["Ask about joint hypermobility<br/>Beighton score as screen"]
     B -- "At or above age-adjusted cutoff (BPA 3)" --> C["Apply 2017 hEDS criteria"]
     B -- "At or above age-adjusted cutoff, specialist available (BPA 3)" --> D(["Refer to specialist"])
-    C -- "All 3 major criteria met" --> E(["hEDS"])
-    C -- "Hypermobility + pain, criteria not met" --> F(["HSD"])
+    C -- "All 3 major criteria met (2017 criteria)" --> E(["hEDS"])
+    C -- "Hypermobility + pain, criteria not met (2017 criteria)" --> F(["HSD"])
     class A start
     class B,C test
     class D,E,F act
@@ -99,13 +99,14 @@ Nine points; **test both sides** for A–D (1 point per side), spine scores 1. [
 
 ## Differential Diagnosis
 
-*Workup follows the general [[disorders-of-gut-brain-interaction|DGBI]] approach (positive symptom-based diagnosis, limited noninvasive testing), with the hEDS-specific additions below.*
+*Workup: see [[disorders-of-gut-brain-interaction|DGBI]] — positive symptom-based diagnosis, limited noninvasive testing — with the hEDS-specific additions below.*
 
 - Other EDS forms (esp. **vascular EDS** — see endoscopy safety under [[#Diagnostics]]) and the other disorders that unusual skin fragility should prompt you to exclude (criterion 3 above).
 - IBS and [[dyspepsia|functional dyspepsia]] — DGBI overlap.
 - [[gastroparesis]] / GI dysmotility — EDS gene variants enriched in idiopathic gastroparesis; reports of increased dysmotility in hEDS/HSD are inconsistent.
 - [[celiac-disease]] — risk elevated in hEDS/HSD and/or POTS.
 - [[defecation-disorders|Functional defecation disorders]] / pelvic floor dysfunction.
+- Contributors to chronic GI symptoms: diet, lifestyle, psychological distress, drugs (e.g., opioids).
 
 ---
 
@@ -119,8 +120,10 @@ Nine points; **test both sides** for A–D (1 point per side), spine scores 1. [
 | **Celiac disease (BPA 9)** | hEDS/HSD with a variety of GI symptoms — **not only diarrhea** | Consider [[celiac-disease\|celiac]] testing **earlier** (serology, then endoscopic biopsies). Insufficient research to support routine testing for disaccharidase deficiencies or other diet-mediated mechanisms |
 | **Functional defecation disorders (BPA 10)** | hEDS/HSD with lower-GI symptoms such as **incomplete evacuation** | Consider [[anorectal-manometry]], balloon expulsion test, or defecography — pelvic floor dysfunction is common, **especially rectal hyposensitivity** |
 | **Gastric motor testing (BPA 11)** | hEDS/HSD with comorbid POTS and **chronic upper-GI symptoms** | Consider **timely** gastric emptying and/or accommodation testing **after excluding anatomical and structural disease** — abnormal gastric emptying may be more common than in the general population |
-| **POTS (BPA 4)** | hEDS/HSD with **refractory GI symptoms who also report orthostatic intolerance**, after excluding medication side effects and trying lifestyle/behavioral changes (e.g., adequate hydration, physical exercise) | Consider postural vital signs (e.g., symptomatic heart rate rise ≥30 beats/min within 10 minutes of standing — active stand or head-up tilt table test — without orthostasis) and referral to cardiology or neurology for autonomic testing. **Not required** for all hEDS/HSD patients with GI symptoms alone |
+| **POTS (BPA 4)** | hEDS/HSD with **refractory GI symptoms who also report orthostatic intolerance**, after excluding medication side effects and trying lifestyle/behavioral changes (e.g., adequate hydration, physical exercise) | Consider postural vital signs (e.g., symptomatic heart rate rise ≥30 beats/min within 10 minutes of standing — active stand or head-up tilt table test — without orthostasis; adult cutoff, ≥40 beats/min in adolescents 12–19 years) and referral to cardiology or neurology for autonomic testing. **Not required** for all hEDS/HSD patients with GI symptoms alone |
 | **MCAS (BPA 5–7)** | hEDS/HSD and DGBI with **episodic** symptoms suggesting a generalized mast cell disorder, involving **≥2 physiological systems** (cutaneous, GI, cardiac, respiratory, neuropsychiatric) | Consider testing for mast cell disorders (serum tryptase protocol on [[mast-cell-activation-syndrome]]); if MCAS is supported → refer to an allergy specialist or mast cell disease research center. **Not** for routine evaluation of GI symptoms without clinical or laboratory evidence of a primary or secondary mast cell disorder |
+
+- Other GI motility testing: guided by symptoms and response to first-line treatment — no clear evidence for a different approach in hEDS/HSD.
 
 > [!pearl] Endoscopy is not riskier — except vascular EDS
 > Endoscopy-related complications such as perforation do not appear increased in adults with hEDS/HSD, except in vascular EDS; perform age- and indication-appropriate endoscopy ([[aga-2025-heds-gi]]).
@@ -132,6 +135,7 @@ Nine points; **test both sides** for A–D (1 point per side), spine scores 1. [
 - **BPA 12 (with POTS/MCAS):** treat the **most prominent GI symptoms and abnormal GI function test results** with general DGBI/GI motility treatment, **plus** treatment of any symptoms attributable to POTS and/or MCAS.
 - **BPA 16 (without POTS/MCAS symptoms):** manage chronic GI symptoms as for DGBI and GI motility disorders in the general population, with integrated multidisciplinary care where appropriate (e.g., cardiology, rheumatology, dietitian, psychology).
 - Management is largely supportive and symptom-focused; few clinical trials guide it.
+- Include psychological support with brain-gut behavioral therapies — some studies show more anxiety and vulnerability to psychological distress with hypermobility.
 
 ### GI Symptom Management
 
@@ -154,8 +158,8 @@ Nine points; **test both sides** for A–D (1 point per side), spine scores 1. [
 
 ### POTS and MCAS Treatment
 
-- **POTS (BPA 13):** conservative measures first, pharmacologic treatment with integrated cardiology–neurology care only if they fail — targets and agents on [[postural-orthostatic-tachycardia-syndrome]].
-- **MCAS (BPA 14):** trigger avoidance plus histamine receptor antagonists and/or mast cell stabilizers — the line-by-line ladder and the trigger list are on [[mast-cell-activation-syndrome]].
+- **POTS (BPA 13):** conservative measures first; consider pharmacologic treatment with integrated multispecialty (e.g., cardiology, neurology) care if no response — targets and agents on [[postural-orthostatic-tachycardia-syndrome]].
+- **MCAS suspected (BPA 14):** patients can benefit from histamine receptor antagonists and/or mast cell stabilizers, plus trigger avoidance — the line-by-line ladder and the trigger list are on [[mast-cell-activation-syndrome]].
 
 ### Nutrition and Diet
 
