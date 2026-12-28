@@ -30,6 +30,15 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
   - **Fixes (minor):** IBS-C phase 3 baseline was ambiguous ("no more than 3 CSBMs or more than 6 SBMs") → ≤3 CSBMs and ≤6 SBMs per week (label §14.2 excludes >3 CSBMs or >6 SBMs). Food-effect pitfall title implied food does not loosen stools at 3 mg → "Food effect was measured only at 9 mg" (label §12.2).
   - **Verification:** ~120 claims, 0 findings. Gate: 0 ABSENT/OTHER/NOMATCH; all SIGN lines rest on the label or rendered ACG pages.
   - **Fix every copy:** no copies in `wiki/` or card files.
+- [[pouchitis]]: re-reviewed (sonnet) against AGA 2024 pouchitis (PDF pp1–24), AGA 2026 C. diff in IBD and therapeutic endoscopy CPUs. `quality_reviewed:` + `verified:` 2026-12-28.
+  - **Gap fills (minor):** high-risk patients (e.g. PSC) may consider probiotics for primary prevention, unstudied in them (AGA 2024 Rec 1 rationale, p9); C. diff retest at least 72 h after stopping vancomycin (AGA 2026 CDI CPU). **Fix (minor):** chronic-leak clipping no longer called an unreconciled contradiction — Table 1 allows clipping at the internal opening of a chronic-leak fistula and avoids it in a chronic leak sinus or disease-associated fistula. ASGE, FMT, RCT expanded at first use.
+  - **Verification:** ~150 claims, 2 minor findings confirmed and fixed — FMT guideline defers recurrent, **severe**, or fulminant CDI in pouchitis to Recs 1–3 (word dropped); AGA 2021 BPA 12 pouch surveillance is **at least** annually. Gate: 0 ABSENT/OTHER/NOMATCH.
+  - **Fix every copy:** [[aga-2026-therapeutic-endoscopy-ibd]] L259 "does not reconcile" → Table 1 limit stated. Card files edited in place (`page_updated:` not bumped): pouchitis [ba1013] Back Extra (clipping); "severe" added to fmt [fa2010], ulcerative-colitis (Back Extra L156) and pouchitis (Back Extra L81). No wiki copies of the CDI wording.
+  - **Triage:** check [[clostridioides-difficile]] carries the 72-h-after-vancomycin retest qualifier.
+
+**Stopped:** budget (~$2 left). Next `re-review` rows after these: [[glp-1-receptor-agonists]], [[sacral-nerve-stimulation]], [[nutrition-in-hospitalized-patients]]. The 13 never-reviewed rows stay blocked on the NCCN decision.
+
+**Hygiene:** no `index.md` change (no page added, renamed or re-sourced).
 
 ---
 

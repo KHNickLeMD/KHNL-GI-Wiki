@@ -3,10 +3,10 @@ title: "Pouchitis"
 category: disease-script
 tags: [pouchitis, ipaa, j-pouch, ulcerative-colitis, ibd, cuffitis, crohns-like-disease-of-the-pouch, antibiotics, probiotics, biologics]
 created: 2026-06-04
-updated: 2026-11-30
+updated: 2026-12-28
 sources: [asge-2025-ibd-endoscopy-consensus, aga-2024-pouchitis, aga-2020-probiotics, aga-2020-probiotics-technical-review, asge-2015-ibd, aga-2024-fmt, aga-2026-cdiff-ibd, aga-2026-therapeutic-endoscopy-ibd, aga-2021-ibd-colorectal-dysplasia, ecco-esgar-2025-ibd-diagnostics-monitoring-part-2]
-quality_reviewed: 2026-11-23
-verified: 2026-11-23
+quality_reviewed: 2026-12-28
+verified: 2026-12-28
 ---
 
 Pouchitis is inflammation of the ileal pouch — the most common complication after restorative proctocolectomy with **ileal pouch–anal anastomosis (IPAA, "J-pouch")** for [[ulcerative-colitis|ulcerative colitis (UC)]]. The [[aga-2024-pouchitis|American Gastroenterological Association (AGA) 2024 guideline]] frames management by clinical pattern (intermittent → chronic antibiotic-dependent → chronic antibiotic-refractory) plus two related inflammatory pouch disorders: Crohn's-like disease of the pouch and cuffitis.
@@ -116,7 +116,7 @@ Pragmatic, treatment-anchored definitions (AGA 2024 Table 5; cuffitis is not def
 
 - **Biopsy the cuff and anal transition zone** — IPAA-associated neoplasia mostly arises there.
 - None of the moderate-risk factors is statistically confirmed (sample-size limits).
-- ⚠ **Change from older US documents:** [[aga-2021-ibd-colorectal-dysplasia|AGA 2021]] puts **PSC beside prior colorectal dysplasia/cancer at annual** pouchoscopy ([[asge-2015-ibd|ASGE 2015]]: prior dysplasia/cancer "should be considered" for annual surveillance; PSC, refractory pouchitis and type C mucosa "may be considered"); AGA 2021 also surveys persistent moderate-to-severe pouchitis and/or prepouch ileitis at least annually. ASGE 2025 is newest and **governs the interval here**. Colon surveillance in PSC-IBD stays annual ([[primary-sclerosing-cholangitis]]).
+- ⚠ **Change from older US documents:** [[aga-2021-ibd-colorectal-dysplasia|AGA 2021]] puts **PSC beside prior colorectal dysplasia/cancer at at-least-annual** pouchoscopy ([[asge-2015-ibd|ASGE 2015]]: prior dysplasia/cancer "should be considered" for annual surveillance; PSC, refractory pouchitis and type C mucosa "may be considered"); AGA 2021 also surveys persistent moderate-to-severe pouchitis and/or prepouch ileitis at least annually. ASGE 2025 is newest and **governs the interval here**. Colon surveillance in PSC-IBD stays annual ([[primary-sclerosing-cholangitis]]).
 - Risk data ([[aga-2021-ibd-colorectal-dysplasia]]): prior colorectal **dysplasia → 4.4×** and prior **CRC → 15.0×** pouch-cancer risk; **without risk factors, cumulative pouch and cuff cancer incidence is 3.4% at 25 years**.
 - IBD dysplasia surveillance of the colon: [[ulcerative-colitis]], [[colonoscopy]].
 
@@ -126,14 +126,15 @@ Pragmatic, treatment-anchored definitions (AGA 2024 Table 5; cuffitis is not def
 
 Recommendation numbers and certainty for every AGA 2024 statement: [[#Recommendation Summary]].
 
-- **[[fmt|Fecal microbiota transplantation (FMT)]] is *not* a pouchitis therapy** — [[aga-2024-fmt|AGA 2024 FMT guideline]] suggests **against conventional FMT for pouchitis except within a clinical trial** *(Rec 6, conditional / very low)*. Separate from recurrent or fulminant *C. difficile* infection **in** a pouch patient, where that guideline's Recs 1–3 still apply.
+- **[[fmt|Fecal microbiota transplantation (FMT)]] is *not* a pouchitis therapy** — [[aga-2024-fmt|AGA 2024 FMT guideline]] suggests **against conventional FMT for pouchitis except within a clinical trial** *(Rec 6, conditional / very low)*. Separate from recurrent, severe, or fulminant *C. difficile* infection **in** a pouch patient, where that guideline's Recs 1–3 still apply.
 
 ### Prevention
 - **Primary prevention:** [[probiotics]] — no recommendation (Rec 1); antibiotics — suggested against (Rec 2; in the one tinidazole trial, some patients developed pouchitis 4–10 months after stopping) ([[aga-2024-pouchitis]]).
+  - Rec 1 rationale: patients at high risk of pouchitis and/or chronic pouchitis (eg, PSC) **may consider probiotics** for primary prevention, though this has not been studied specifically in them ([[aga-2024-pouchitis]]).
   - Contrast: [[aga-2020-probiotics|AGA 2020]] suggests the 8-strain combination "in adults and children with pouchitis" (conditional, very low); its evidence included 2 trials preventing an initial episode, rated Very Low certainty ([[aga-2020-probiotics-technical-review]]). AGA 2024 is newer and governs.
 - **Secondary prevention (recurrent, antibiotic-responsive) — probiotics (Rec 5):** the **De Simone multistrain formulation** is the one used in the trials ([[aga-2024-pouchitis]]).
-  - Two of the three RCTs gave it at **6 g/day after antibiotics had induced remission** (ciprofloxacin + rifaximin for 1 month, or metronidazole + ciprofloxacin for 4 weeks); the third (open-label) enrolled patients taking no medications.
-  - 3 randomized controlled trials (RCTs): **87% lower relapse risk over 12 months** (relapse 6/45 on probiotic vs 36/41 on control).
+  - Two of the three randomized controlled trials (RCTs) gave it at **6 g/day after antibiotics had induced remission** (ciprofloxacin + rifaximin for 1 month, or metronidazole + ciprofloxacin for 4 weeks); the third (open-label) enrolled patients taking no medications.
+  - 3 RCTs: **87% lower relapse risk over 12 months** (relapse 6/45 on probiotic vs 36/41 on control).
   - Patients with infrequent recurrences, or for whom long-term probiotics are a burden, may reasonably choose no preventive treatment.
   - AGA 2020 suggests the 8-strain combination **over no or other probiotics**: no other formulation has been tested as rigorously, commercial availability has been in question (manufacturer–patent holder litigation), and benefit in [[familial-adenomatous-polyposis|FAP]] pouches or children is unknown ([[aga-2020-probiotics]], [[aga-2020-probiotics-technical-review]]).
 
@@ -195,7 +196,7 @@ Recommendation numbers and certainty for every AGA 2024 statement: [[#Recommenda
 - **Anastomotic leaks (ALs)** — classified **acute (within 30 days)** vs **chronic**.
   - Small ALs: conservative therapy or diverting ileostomy.
   - **Large (>3 cm) acute AL-associated abscess:** drain — externally by interventional radiology, or **internally** by endoscopic drainage endosponge or drainage stent; attempt closure with through-the-scope or over-the-scope clips **after** drainage.
-  - **Chronic AL sinuses/fistulas:** endoscopic sinusotomy or fistulotomy; the text says over-the-scope clip closure at the tip of the J may be attempted, but the CPU's own Table 1 says to **avoid clipping** in a disease-associated fistula or chronic leak-associated sinus — the document does not reconcile the two.
+  - **Chronic AL sinuses/fistulas:** endoscopic sinusotomy or fistulotomy; over-the-scope clip closure of a chronic leak at the tip of the J may be attempted. Per the CPU's Table 1, clipping can be attempted at the internal opening of a fistula from a chronic leak, but **avoid clipping** a chronic leak-associated sinus or a disease-associated fistula.
 
 ### Recommendation Summary
 All 13 AGA 2024 recommendations (10 conditional + 3 "no recommendation" knowledge gaps; the abstract says 9 conditional); evidence is mostly retrospective/observational. [[aga-2024-pouchitis]]
