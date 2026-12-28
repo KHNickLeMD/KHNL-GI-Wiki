@@ -3,9 +3,9 @@ title: "Cyclic Vomiting Syndrome (CVS)"
 category: disease-script
 tags: [cyclic-vomiting-syndrome, cvs, dgbi, vomiting, migraine, foregut, motility]
 created: 2026-07-18
-updated: 2026-11-22
-quality_reviewed: 2026-11-22
-verified: 2026-11-22
+updated: 2026-12-28
+quality_reviewed: 2026-12-28
+verified: 2026-12-28
 sources: [aga-2024-cvs, aga-2024-chs, rome-v-2026-gastroduodenal-disorders, rome-v-2026-centrally-mediated-gi-pain, rome-v-2026-dgbi]
 ---
 
@@ -98,7 +98,9 @@ Four phases, each with its own treatment goal ([[aga-2024-cvs]]):
 
 *Workup: see [[nausea-and-vomiting]].*
 
-- [[cannabinoid-hyperemesis-syndrome]] — a **separate adult entity in Rome V (B2c)** ([[rome-v-2026-dgbi]]), framed by the 2024 CPUs as a CVS subtype (see that page for how the sources differ). Proposed when **prolonged (>1 yr) and heavy (>4×/wk, often daily)** cannabis use **precedes** symptom onset; in CVS, cannabis use is more occasional and often **postdates** the onset of episodic vomiting. Retrospective CHS diagnosis requires cannabis cessation for **6 months or ≥3 typical cycle lengths**; vomiting that continues after this cessation period rules CHS out ([[aga-2024-cvs]]).
+- [[cannabinoid-hyperemesis-syndrome]] — separate adult entity in Rome V (B2c) ([[rome-v-2026-dgbi]]), a CVS subtype in the 2024 CPUs; full criteria on that page
+  - **Discriminator:** prolonged (>1 yr), heavy (>4×/wk, often daily) cannabis use **precedes** onset; in CVS, use is more occasional and often **postdates** the onset of episodic vomiting ([[aga-2024-cvs]])
+  - Vomiting that continues after cessation for **6 months or ≥3 typical cycle lengths** rules CHS out ([[aga-2024-cvs]])
 - **Outpatient, once structural disease is excluded** ([[aga-2024-chs]]): chronic nausea vomiting syndrome · [[gastroparesis]] · [[rumination-syndrome]] · [[nausea-and-vomiting-of-pregnancy|pregnancy]] · migraine
 - [[abdominal-migraine]] — the Rome V D2 entity the two overlap with. **The discriminator: in abdominal migraine the pain, not the vomiting, is dominant, and the vomiting is not repetitive.** Pain is not a CVS criterion, but severe abdominal pain is common during vomiting episodes; where episodic pain and severe vomiting coexist the two overlap, and **the predominant symptom directs the primary diagnosis and the treatment approach** ([[rome-v-2026-centrally-mediated-gi-pain]]).
 - **Metabolic/endocrine mimics:** [[acute-hepatic-porphyria]], Addison's disease, hypothyroidism ([[aga-2024-cvs]])
@@ -127,20 +129,20 @@ Four phases, each with its own treatment goal ([[aga-2024-cvs]]):
 
 - Regular sleep, avoid prolonged fasting, stress management; identify and mitigate triggers during the inter-episodic phase ([[aga-2024-cvs]]).
 - Involve referral specialists (neurology, psychiatry, sleep) and allied services (psychology/counseling, substance use) for comorbid anxiety, depression, migraine, sleep and substance-use disorders ([[aga-2024-cvs]]).
-- [[brain-gut-behavioral-therapy|Cognitive behavioral therapy (CBT)]] or mindfulness meditation can substantially improve CVS symptoms and quality of life ([[aga-2024-cvs]]).
+- Treating these comorbidities — drugs and/or nonpharmacologic therapy such as [[brain-gut-behavioral-therapy|cognitive behavioral therapy (CBT)]] or mindfulness meditation — can substantially improve CVS symptoms and quality of life ([[aga-2024-cvs]]).
 
 ### Prophylactic Therapy (moderate–severe)
 
 Goal: lengthen the inter-episodic phase and/or reduce the length and severity of the emetic phase. Choice is individualized ([[aga-2024-cvs]], Table 1).
 
-| Line | Agent | Dosing | Key considerations |
+| Line | Agent | Dosing | Adverse effects and considerations |
 |---|---|---|---|
-| **First-line** (strongly recommended) | **Tricyclic antidepressant (TCA)** — amitriptyline, nortriptyline, doxepin | Start **25 mg at bedtime** → goal **75–150 mg or 1–1.5 mg/kg at bedtime**; titrate by 10–25 mg every 2 wk | Amitriptyline more anticholinergic/antihistaminergic than nortriptyline; adverse effects include prolonged corrected QT interval (QTc) on electrocardiogram (ECG) |
-| Second-line | Topiramate | Start 25 mg daily → 100–150 mg daily in divided doses; titrate by 25 mg weekly | Kidney stones — do not use with a stone history; **must not be used during pregnancy**; monitor electrolytes and renal function twice annually; some weight loss |
-| Second-line | Zonisamide | Start 100 mg daily → 200–400 mg daily; titrate by 100 mg every 2 wk | Kidney stones; monitor electrolytes and renal function twice annually; weight loss |
-| Second-line | Levetiracetam | Start 500 mg twice daily → 1000–2000 mg daily in divided doses; titrate by 500 mg every 2 wk | No therapeutic drug monitoring needed; monitor CBC |
-| Second-line | Aprepitant (neurokinin-1 [NK-1] receptor antagonist) | 125 mg 2–3×/wk (adults >60 kg); 80 mg 2–3×/wk (40–60 kg) | **Safer in pregnancy**; may interfere with oral contraceptive pills; neutropenia; off-label in CVS — expensive, insurance coverage hard to obtain |
-| Nutritional supplements (no line assigned) | Coenzyme Q10 · riboflavin | 300–400 mg daily · 200 mg twice daily | Monitor liver enzymes |
+| **First-line** (strongly recommended) | **Tricyclic antidepressant (TCA)** — amitriptyline, nortriptyline, doxepin | Start **25 mg at bedtime** → goal **75–150 mg or 1–1.5 mg/kg at bedtime**; titrate by 10–25 mg every 2 wk | Somnolence, dry mouth, blurred vision, constipation, weight gain, prolonged corrected QT interval (QTc) on electrocardiogram (ECG); amitriptyline may be more anticholinergic/antihistaminergic than nortriptyline |
+| Second-line | Topiramate | Start 25 mg daily → 100–150 mg daily in divided doses; titrate by 25 mg weekly | Cognitive dysfunction, paresthesia, headache, fatigue, nausea, dizziness, mood problems; kidney stones — do not use with a stone history; **must not be used during pregnancy**; monitor electrolytes and renal function twice annually; some weight loss |
+| Second-line | Zonisamide | Start 100 mg daily → 200–400 mg daily; titrate by 100 mg every 2 wk | Irritability, confusion, depression; kidney stones; monitor electrolytes and renal function twice annually; weight loss |
+| Second-line | Levetiracetam | Start 500 mg twice daily → 1000–2000 mg daily in divided doses; titrate by 500 mg every 2 wk | Central nervous system (CNS) depression, hypertension, anemia; no therapeutic drug monitoring needed; monitor CBC |
+| Second-line | Aprepitant (neurokinin-1 [NK-1] receptor antagonist) | 125 mg 2–3×/wk (adults >60 kg); 80 mg 2–3×/wk (40–60 kg) | **Safer in pregnancy**; may interfere with oral contraceptive pills; neutropenia, fatigue; off-label in CVS — expensive, insurance coverage hard to obtain |
+| Nutritional supplements (no line assigned) | Coenzyme Q10 · riboflavin | 300–400 mg daily · 200 mg twice daily | Elevated liver enzymes (monitor), diarrhea |
 
 - **Response rates reported by Rome V** ([[rome-v-2026-gastroduodenal-disorders]]): TCA improvement in **69%** — poorer with migraine, psychological illness, or cannabis or opioid use; topiramate reduced attacks and health care use in **65%**; TCA-refractory patients had **50% fewer attacks** on zonisamide or levetiracetam; mitochondrial supplements (coenzyme Q10, L-carnitine, riboflavin) show some prophylactic efficacy.
 
@@ -153,10 +155,10 @@ Goal: lengthen the inter-episodic phase and/or reduce the length and severity of
 |---|---|---|---|
 | Triptan | Sumatriptan | **20 mg intranasal** (head-forward position — usable even while retching) or **6 mg subcutaneous**; repeat once after 2 h if needed; **max 2 doses/24 h** | Contraindicated in ischemic heart disease, stroke, peripheral vascular disease, uncontrolled hypertension; not in pregnancy |
 | Antiemetic | Ondansetron | **8 mg sublingual (SL) every 4–6 h** during episode | Baseline ECG advised — prolonged QTc; constipation with frequent doses |
-| Antiemetic | Promethazine | **12.5–25 mg by mouth or per rectum (PR) every 4–6 h** during episode | Peripheral IV administration can cause tissue injury (gangrene, thrombophlebitis); its sedation can help abort |
-| Antiemetic | Prochlorperazine | **5–10 mg every 6–8 h**, or **25 mg suppository every 12 h** | Caution with leukopenia/neutropenia, dementia, glaucoma, seizure disorder; can cause leukopenia/neutropenia; rare neuroleptic malignant syndrome |
-| Sedative | Alprazolam or lorazepam | **0.5–2 mg every 4–6 h** (alprazolam also SL or PR) | Caution in pregnancy and with a history of substance abuse |
-| Sedative | Diphenhydramine | **12.5–25 mg every 4–6 h** during episode | Caution in older adults, glaucoma, benign prostatic hypertrophy, ischemic heart disease, hypertension |
+| Antiemetic | Promethazine | **12.5–25 mg by mouth or per rectum (PR) every 4–6 h** during episode | Peripheral IV administration can cause tissue injury (gangrene, thrombophlebitis); its sedation can help abort; CNS depression, anticholinergic and extrapyramidal effects |
+| Antiemetic | Prochlorperazine | **5–10 mg every 6–8 h**, or **25 mg suppository every 12 h** | Caution with leukopenia/neutropenia, dementia, glaucoma, seizure disorder; CNS depression, anticholinergic and extrapyramidal effects; can cause leukopenia/neutropenia; rare neuroleptic malignant syndrome |
+| Sedative | Alprazolam or lorazepam | **0.5–2 mg every 4–6 h** (alprazolam also SL or PR) | Caution in pregnancy and with a history of substance abuse; CNS depression, anterograde amnesia, paradoxical aggression in older adults |
+| Sedative | Diphenhydramine | **12.5–25 mg every 4–6 h** during episode | Caution in older adults, glaucoma, benign prostatic hypertrophy, ischemic heart disease, hypertension; anticholinergic effects, oversedation, confusion |
 
 - Inducing sedation is often an effective abortive strategy — the "abortive cocktail" ([[aga-2024-cvs]]).
 - Rome V: NK-1 antagonists (aprepitant, fosaprepitant) reduce emesis frequency and hospitalizations in refractory patients; intranasal or injectable triptans may reduce vomiting and abdominal pain, especially with a family history of migraine; ondansetron is widely used without CVS-specific trials ([[rome-v-2026-gastroduodenal-disorders]]).
@@ -166,6 +168,7 @@ Goal: lengthen the inter-episodic phase and/or reduce the length and severity of
 - Episode not aborted at home → ED for IV fluids and IV abortive therapy is reasonable; patients with shorter attacks (<24 h) tend to stay home ([[aga-2024-cvs]]).
 - Treat every patient with uncontrolled retching and vomiting **regardless of suspicion for CHS** ([[aga-2024-cvs]]).
 - **All** patients: **IV dextrose-containing fluids**; most also benefit from **IV antiemetics** ([[aga-2024-cvs]]).
+- Emetic-phase patients often find it hard to communicate and may seem agitated — especially in the ED, may need to rely on caregivers or an individualized treatment plan from a CVS expert ([[aga-2024-cvs]]).
 - **IV ketorolac = first-line non-narcotic analgesic**; narcotics only in the most severe refractory episodes ([[aga-2024-cvs]]).
 - Sedation is a treatment goal in itself — quiet, darker room + IV benzodiazepines. Sedating antipsychotics (droperidol, haloperidol) also work, typically reserved for the ED ([[aga-2024-cvs]]).
 - **Recovery phase:** electrolyte-rich fluids (sports drinks) or nutrient drinks; patients may still feel nauseated or dyspeptic but generally tolerate moderate volumes of liquid ([[aga-2024-cvs]]).

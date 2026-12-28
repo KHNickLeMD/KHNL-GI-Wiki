@@ -6,6 +6,27 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-28] lint | 06:00 lint pass ($10 cap)
+
+**Daily source fetch:** nothing qualified. Every remaining `needed-sources.md` row is 🔒, 🌐, an NCCN file already in `raw/` (EULA skip), or a figure/image request, not a downloadable paper. Downloaded nothing.
+
+**Ingest:** nothing qualified. `git pull --rebase` up to date; `git status` shows no untracked `raw/` files; no `raw/` commits since 2026-12-26; no source page carries `ingest: partial`. Backlog mode stays off.
+
+**Quality review** (`review-queue.py`): NCCN-cited `review+verify` / `verify-only` rows skipped (EULA decision pending); worked the next `re-review` rows.
+
+- [[endoscopic-mucosal-resection]]: re-reviewed (sonnet) against USMSTF 2020 removal + follow-up, AGA 2025 lifting agents, AGA 2026 electrosurgery. `quality_reviewed:` + `verified:` 2026-12-28.
+  - **Gap fills (management):** cold-EMR epinephrine 1:200,000–1:500,000 now printed (was "on its page"); CO2 insufflation (*Strong; moderate*) and soft cap 3–4 mm in a new Technique setup line; non-lifting sign ~80% PPV for invasive cancer in treatment-naive lesions (pitfall); STSC on mucosa only, no MP contact (AGA 2026 BPA 9). **Minor:** saline "remains available"; ASGE 2020 described as the joint publication; lifting-agent table slimmed (composition column dropped, four limited-use agents listed below it).
+  - Reviewer replaced the verified surveillance flowchart with bullets → restored in the main thread (visual-first); only the bullets the flowchart can't show kept.
+  - **Verification:** ~170 claims, 1 minor finding confirmed (AGA 2025 p6) and fixed — ERBEJET 2 "may be" most useful in third-space endoscopy. Gate: 0 ABSENT/OTHER/NOMATCH.
+  - **Source inconsistency (not on the page):** USMSTF 2020 follow-up prints the piecemeal 6-mo rule as ">20 mm" in its recommendation text and "≥20 mm" in its table; the reviewer's ">20 mm" bullet was dropped in favour of the original "6-mo exam likewise" credit. [[colonoscopy-surveillance]] follows the table — left.
+  - **Fix every copy:** no copies of the ERBEJET wording elsewhere. Triage false alarm: [[polypectomy]] "PPV ~80% for deep SMI" is credited to USMSTF 2020 malignant polyps, which says exactly that — no change.
+- [[cyclic-vomiting-syndrome]]: re-reviewed (sonnet) against AGA 2024 CVS and CHS CPUs and Rome V 2026 (gastroduodenal, centrally mediated pain, overview). `quality_reviewed:` + `verified:` 2026-12-28.
+  - **Fixes (minor):** CBT/mindfulness scoped to treating the comorbid anxiety/depression (AGA p6); Table 1 adverse effects added to the prophylaxis and abortive tables; amitriptyline "may be" more anticholinergic; ED: emetic-phase patients may not communicate well, so rely on caregivers or an expert's plan; cannabinoid hyperemesis condensed to link + two discriminators.
+  - **Verification:** ~150 claims, 0 findings (Table 1 cells and signs read off rendered pages). Gate: NOMATCH ×2 (L64 >4 vs ≥4 wording note; L72 CHS discriminators) both confirmed by the verifier.
+  - **Fix every copy:** no copies in `wiki/` or card files. Triage: AGA CHS Figure 1 gives a prodrome median of 30–90 min vs the CVS CPU's 1 h; page shows 1 h only.
+
+---
+
 ## [2026-12-28] lint | Quality review only — release sweep ($10 cap)
 
 **Scope:** *Quality review* step only. `git pull --rebase` up to date.

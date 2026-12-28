@@ -3,9 +3,9 @@ title: "Endoscopic Mucosal Resection (Colorectal)"
 category: advanced-procedure
 tags: [emr, endoscopic-resection, polypectomy, cold-snare, underwater-emr, hot-avulsion, lifting-agents, colorectal, post-emr-surveillance]
 created: 2026-08-11
-updated: 2026-11-22
-quality_reviewed: 2026-11-22
-verified: 2026-11-22
+updated: 2026-12-28
+quality_reviewed: 2026-12-28
+verified: 2026-12-28
 sources: [usmstf-2020-endoscopic-removal, asge-2020-endoscopic-removal, aga-2025-lifting-agents, usmstf-2020-followup-colonoscopy, aga-2026-electrosurgery]
 ---
 
@@ -36,6 +36,9 @@ Lesion assessment, size-based technique selection and the full USMSTF algorithm 
 
 ## Technique
 
+- **Setup:** carbon dioxide (CO2) insufflation, not air (*Strong; moderate*); microprocessor-controlled electrosurgical unit (*Conditional; very low-quality*) ([[usmstf-2020-endoscopic-removal]]).
+- **Soft transparent cap** (3–4 mm exposed): stabilizes the view; helps with flat lesions and lesions behind a fold or flexure ([[usmstf-2020-endoscopic-removal]]).
+
 ### Inject-and-Cut (Standard)
 
 - Lesions **<20 mm** can typically be removed en bloc with electrocautery; **≥20 mm** more typically need piecemeal resection ([[usmstf-2020-endoscopic-removal]]).
@@ -63,16 +66,16 @@ Lesion assessment, size-based technique selection and the full USMSTF algorithm 
 *Source: [[aga-2025-lifting-agents|American Gastroenterological Association (AGA) 2025 clinical practice update (CPU) on endoscopic lifting agents]].*
 
 - The cushion separates lesion from MP; **blue contrast** (indigo carmine or methylene blue) demarcates margins and reveals MP injury.
-- **Saline ± contrast ("homemade") remains acceptable** but dissipates fast. Consider **saline + contrast** for 10–19 mm non-pedunculated lesions or gastric polyps, and for [[poem|peroral endoscopic myotomy (POEM)]].
+- **Saline ± contrast ("homemade") remains available** but dissipates fast. Consider **saline + contrast** for 10–19 mm non-pedunculated lesions or gastric polyps, and for [[poem|peroral endoscopic myotomy (POEM)]].
 - **Sessile serrated lesions** lift with **any** agent (minimal fibrosis) — ideal for cold EMR.
-- **[[endoscopic-submucosal-dissection|ESD]] always needs injection:** foregut lesions — thermal markings 2–5 mm around the lesion, inject **outside** them; never into the lesion (bleeding obscures the plane; seeding if cancer); a viscous agent, not saline + contrast alone.
-- **Dilute [[epinephrine]]** for cold EMR (often also with electrocautery) — cleaner field, less oozing; dilutions on its page. ⚠ Serial injections may cause **post-procedure abdominal pain**, confusable with perforation or post-polypectomy syndrome in the first hour.
+- **[[endoscopic-submucosal-dissection|ESD]] always needs injection:** foregut lesions — thermal markings 2–5 mm around the lesion, inject **outside** them; never into the lesion (bleeding obscures the plane; seeding if cancer); use a viscous agent, not saline + contrast alone.
+- **Dilute [[epinephrine]]** for cold EMR, usually **1:200,000–1:500,000** (also often with electrocautery) — cleaner field, less oozing. ⚠ Serial injections may cause **post-procedure abdominal pain**, confusable with perforation or post-polypectomy syndrome in the first hour.
 - Prime the needle (avoid air injection); dynamic injection (above) shapes the mound and directs fluid into the upper submucosa to maximize MP separation. Papillectomy generally needs no injection.
 
 > [!pearl] Thick parallel white bands = type 3 MP injury
 > Contrast stains the submucosa blue; the MP stays white. Thick parallel white bands mark type 3 MP injury — **reinforce with clips** to prevent delayed perforation ([[aga-2025-lifting-agents]]).
 
-- **Lift duration:** shortest with saline + epinephrine (**<3 min**), longest with hyaluronic acid (**22 min**) in colonic EMR. Saline gives fewer en bloc resections and more residual lesion than viscous agents, with **no difference in adverse events**.
+- **Lift duration** (colonic EMR): shortest with saline + epinephrine (**<3 min**), longest with hyaluronic acid (**22 min**). Saline gives fewer en bloc resections and more residual lesion than viscous agents, with **no difference in adverse events**.
 - Submucosal fibrosis (prior partial resection, biopsy, tattoo) creates an **iatrogenic non-lifting sign**; a **25-gauge rather than 23-gauge** needle may help. Approach **tangentially, not en face**.
 - **No ideal solution exists** — choose by planned resection method, predicted histology, local expertise, and cost.
 
@@ -85,35 +88,36 @@ Lesion assessment, size-based technique selection and the full USMSTF algorithm 
 | Lesion **>30–40 mm** | Raise a portion → snare-resect → repeat systematically side to side, usually **rectal side → cecal side** to keep the field clear |
 | Significant portion hidden (e.g. behind a haustral fold on the cecal side) | **Proximal (cecal) edge injection** first, aided by retroflexion |
 
-- Retroflexion is generally safe with a colonoscope in **cecum, ascending, transverse, rectum**; in **sigmoid and descending colon use an upper endoscope** instead.
+- Retroflexion is generally safe with a colonoscope in **cecum, ascending, transverse, rectum**; in **sigmoid and descending colon an upper endoscope** is safer.
 - **Whether to inject:** optional at **10–19 mm** (USMSTF); **cold snare without injection** non-inferior to injection-based methods **≤15 mm**; viscous agents preferred **≥20 mm**; pedunculated polyps at the endoscopist's discretion; sessile serrated lesions do not always require injection, especially **<20 mm** or with margins clearly visible without it ([[aga-2025-lifting-agents]]).
 
 #### Lifting agents — properties and trade-offs
 
-*Table — the 14 agents and adjuvants, after Table 1 of [[aga-2025-lifting-agents]]. "Longer"/"shorter" are the document's own cushion-duration terms, not measured intervals.*
+*Table — after Table 1 of [[aga-2025-lifting-agents]]. "Longer"/"shorter" are the document's own cushion-duration terms, not measured intervals.*
 
-| Agent / adjuvant | Components | Cushion duration | Used for | Benefits | Disadvantages |
-|---|---|---|---|---|---|
-| Normal saline | 0.9% saline in water | Shorter | EMR, POEM, ESD dissection | Lower price; widely available | Quick dissipation of the lift |
-| Contrast agent | Methylene blue or indigo carmine | — (adjuvant) | EMR, ESD, POEM | Shows lesion border; identifies muscular injury | — |
-| Epinephrine | Diluted **1:50,000–1:500,000** | — (adjuvant) | EMR (cold and hot) | Limits immediate/acute bleeding; clear resection field | Post-procedure pain, depending on concentration, site and quantity |
-| Eleview (SIC-8000) | Water, sodium chloride, poloxamer 188, polyoxyl-15-hydroxystearate, medium-chain triglycerides, methylene blue | Longer | EMR, ESD | Sustained lift; non-toxic; pre-packaged 5- and 10-mL vials | Expensive; bubble formation may obscure ESD visibility |
-| EndoClot SIS | Absorbable modified polymers from plant starch particles | Longer | EMR, ESD | Potential hemostatic effect; sustained lift | Expensive; needs contrast added and in-room compounding |
-| EverLift | Water, glycerin, hydroxyethyl cellulose, benzyl alcohol, sodium and potassium phosphate, methylene blue | Longer | EMR, ESD | Pre-packaged vials; sustained lift | Expensive |
-| Blue Boost | Premixed sodium hyaluronate with methylene blue | Longer | EMR, ESD | Pre-packaged 10-mL vials; sustained lift | Expensive; **50 mL maximum per patient** |
-| LiftUp | Water, poloxamers, sodium chloride, methylene blue | Longer | EMR, ESD | Pre-packaged 20-mL vials; usable with an inflation device; sustained lift | Expensive; easier injection if refrigerated — **turns to gel at warm temperatures** |
-| Succinylated gelatin | Colloidal solution, oncotic pressure similar to albumin | Longer than saline | EMR | Widely available; non-toxic; inexpensive | Contraindicated in gelatin hypersensitivity. **Not available in the United States** |
-| Hydroxyethyl starch | Colloidal volume expander, 6% solution | Longer than saline | EMR | Inexpensive; longer lift with less volume than saline for polyps **≥30 mm**; non-toxic | Needs contrast added and in-room compounding |
-| Hyaluronic acid | High-viscosity glycosaminoglycan | — | — | — | Limited by risk of **residual tumor-cell growth** |
-| Hydroxypropyl methylcellulose | Cellulose derivative, viscoelastic | — | — | — | Limited by risk of **antigen–antibody reactions** |
-| Fibrinogen mixture | — | — | — | — | Limited by risk of **viral contamination and transmission** |
-| 50% dextrose | Hypertonic solution | — | — | — | Painful inflammatory response resembling post-coagulation syndrome if injected into the pericolonic mesentery |
+| Agent / adjuvant | Cushion duration | Used for | Benefits | Disadvantages |
+|---|---|---|---|---|
+| Normal saline (0.9%) | Shorter | EMR, POEM, ESD dissection | Cheap; widely available | Lift dissipates quickly |
+| Contrast (methylene blue or indigo carmine) | — (adjuvant) | EMR, ESD, POEM | Shows lesion border and muscle injury | — |
+| Epinephrine **1:50,000–1:500,000** | — (adjuvant) | EMR (cold and hot) | Limits immediate/acute bleeding; clear field | Post-procedure pain, depending on concentration, site and quantity |
+| Eleview (SIC-8000) | Longer | EMR, ESD | Sustained lift; non-toxic; pre-packaged | Expensive; bubbles may obscure ESD view |
+| EndoClot SIS (plant-starch polymers) | Longer | EMR, ESD | Potential hemostatic effect; sustained lift | Expensive; needs contrast added and in-room compounding |
+| EverLift | Longer | EMR, ESD | Pre-packaged; sustained lift | Expensive |
+| Blue Boost (sodium hyaluronate) | Longer | EMR, ESD | Pre-packaged; sustained lift | Expensive; **50 mL maximum per patient** |
+| LiftUp (poloxamers) | Longer | EMR, ESD | Pre-packaged; usable with inflation device; sustained lift | Expensive; easier injection if refrigerated — **can gel when warm** |
+| Succinylated gelatin | Longer than saline | EMR | Widely available; non-toxic; inexpensive | Contraindicated in gelatin hypersensitivity. **Not available in the United States** |
+| Hydroxyethyl starch | Longer than saline | EMR | Inexpensive; non-toxic; longer lift with less volume than saline for polyps **≥30 mm** | Needs contrast added and in-room compounding |
 
-**Device-assisted lifting:** ERBEJET 2 high-pressure water jet (with a HybridKnife: lift + hydrosurgical separation) — most useful in third-space endoscopy, especially with submucosal fibrosis.
+- **Limited use** (Table 1):
+  - Hyaluronic acid: residual tumor-cell growth.
+  - Hydroxypropyl methylcellulose: antigen–antibody reactions.
+  - Fibrinogen mixture: viral transmission.
+  - 50% dextrose: painful inflammation resembling post-coagulation syndrome if injected into pericolonic mesentery.
+- **Device-assisted lifting:** ERBEJET 2 high-pressure water jet (with a HybridKnife: lift + hydrosurgical separation) — may be most useful in third-space endoscopy, especially with submucosal fibrosis.
 
 ### Electrosurgical Settings
 
-Either a cut- or a coagulation-predominant current can be used for colorectal polyp resection — no clear difference in serious adverse events, complete resection or recurrence ([[aga-2026-electrosurgery]] best practice advice [BPA] 5; trial data on [[electrosurgery#Polypectomy]]). Use a **microprocessor-controlled** electrosurgical unit (*Conditional; very low-quality*, [[usmstf-2020-endoscopic-removal]]).
+Either a cut- or a coagulation-predominant current can be used for colorectal polyp resection — no clear difference in serious adverse events, complete resection or recurrence ([[aga-2026-electrosurgery]] best practice advice [BPA] 5; trial data on [[electrosurgery#Polypectomy]]).
 
 | Step | AGA 2026 (ERBE) | USMSTF 2020 Table 5 (ERBE) |
 |---|---|---|
@@ -141,6 +145,9 @@ Either a cut- or a coagulation-predominant current can be used for colorectal po
 
 ### Hot Avulsion Technique
 
+> [!pitfall] Non-lifting may mean invasive cancer
+> In treatment-naive lesions the non-lifting sign has ~80% positive predictive value for invasive cancer. Difficulty injecting or snaring → suspect deep submucosal invasion; treat non-lifting fibrotic areas only **absent invasive pathology** ([[usmstf-2020-endoscopic-removal]]).
+
 - **For:** focal areas of visible neoplasia that will not lift because of **fibrosis** (prior biopsy, incomplete resection, or tattoo) and resist snare resection — residual or recurrent tissue ([[aga-2026-electrosurgery]] BPA 10; [[usmstf-2020-endoscopic-removal]]).
 - **How:** grasp a **small surface area** with hot forceps and pull it away from the wall with **short bursts of cutting current (tap the pedal)**; never prolonged continuous activation — deep injury → bleeding, post-coagulation syndrome, delayed perforation ([[aga-2026-electrosurgery]]).
 - **Cutting (Endocut) current, not coagulation**, in both USMSTF 2020 and AGA 2026 (settings above; why: [[electrosurgery#Hot Forceps Avulsion for Non-Lifting Fibrosis]]) — unlike hot biopsy polypectomy, which tents the tissue under coagulation current.
@@ -161,7 +168,10 @@ Either a cut- or a coagulation-predominant current can be used for colorectal po
 | Intraprocedural bleeding: coagulation (coagulation forceps or STSC) or clips, ± dilute epinephrine injection | Conditional; low |
 | Patients on antithrombotics who are candidates for removal of a lesion **≥20 mm**: individualized assessment — risk of interrupting anticoagulation vs risk of significant bleeding during and after the procedure | Conditional; low |
 
-*USMSTF grades are **Strong** or **Conditional**, quality very low/low/moderate/high; the document numbers no recommendations ([[asge-2020-endoscopic-removal]] lists them verbatim).*
+*USMSTF grades are **Strong** or **Conditional**, quality very low/low/moderate/high; the document numbers no recommendations ([[asge-2020-endoscopic-removal]] is the joint publication).*
+
+- **STSC safety:** snare tip on the mucosal surface only, no contact with MP — soft coagulation can injure deeply and cause delayed perforation ([[aga-2026-electrosurgery]] BPA 9).
+- **Marking** a site for later localization: [[polypectomy#Lesion Marking / Tattoo]].
 
 **Delayed bleeding after resection of lesions ≥20 mm** — a risk prediction score USMSTF cites as a possible guide to prophylactic treatment ([[usmstf-2020-endoscopic-removal]]):
 
