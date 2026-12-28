@@ -6,6 +6,37 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-28] update | Card pass — dedup, re-carding of re-verified pages, card quality review
+
+**Dedup:** `anki-dupes.mjs` listed 3 pairs, all judged distinct and marked (functional-dyspepsia fd2008/fd200d and fd200b/fd200d — subtype-vs-drug and frequency-vs-assignment are separate facts; nafld-masld 7a0be9/e15c34 — candidacy band vs cirrhosis exclusion cut-offs). Rebuild clean apart from the known stale backlog.
+
+**Re-carded (all 8 eligible verified pages; each card file was stale against today's re-verification — diffed page vs card, no new notes needed, page owners checked for the rest):**
+
+- [[plecanatide]]: 2 notes still match; remaining guideline facts owned by disease pages, rest is label-sourced.
+- [[cyclic-vomiting-syndrome]]: c0a004 Back Extra "monitor the QTc" → TCAs "can prolong the QTc" (page states an adverse effect, not a monitoring rule). Red-flag imaging and hot-water bathing already carded on nausea-and-vomiting / CHS.
+- [[hepatic-hydrothorax]]: da000b Back Extra overreach ("smaller effusions still warrant drainage") → "dyspnea rather than distention".
+- [[bile-duct-injury]]: no change; stent rules owned by biliary-stricture.
+- [[nonampullary-duodenal-adenoma]]: da3012 Back Extra gains AGA 2025 (newer) no-circumference-limit note; da300e gains large benign lesions that prolapse/ulcerate/bleed → resect.
+- [[esophageal-stricture]]: e5a001 Back Extra hedged — EndoFLIP "seems to" detect fibrosis more sensitively (matches the 12-28 verification fix).
+- [[endoscopic-mucosal-resection]]: c07a52 saline "acceptable" → "remains available". CO2, non-lifting sign and STSC safety already carded on polypectomy / electrosurgery.
+- [[pouchitis]]: ba1010 AGA 2021 "annual" → "at-least-annual"; ba1008 gains the Rec 1 rationale (high-risk patients, e.g. PSC, may consider probiotics).
+
+**Card quality review (one line per file; notes before → after):**
+
+- plecanatide 2 → 2, no change.
+- hepatic-hydrothorax 18 → 17: da000e (thoracentesis frequency) merged into da000d; AGA 2025 category table added to da000d Back Extra.
+- nonampullary-duodenal-adenoma, esophageal-stricture, cyclic-vomiting-syndrome, endoscopic-mucosal-resection, pouchitis: RE-CHECK corrections above; no further change.
+- bile-acid-synthesis-defects 2 → 2, no change.
+- flip-panometry 22 → 22: fe110b reworked to cover both REO outcomes (absent/diminished → nonspastic achalasia; spastic/disordered → spastic achalasia, HRM for segment length — AGA 2025 Table 1, previously uncarded); CARS table cell restored "or Candida esophagitis"; fe1116 "Do FLIP before any dilation" → "typically done before".
+- bariatric-surgery 19 → 19: ba2102 Back Extra — small CSPH series are a reason to *restrict* surgery to experienced centres (page wording); Baveno VI named.
+- disorders-of-gut-brain-interaction 19 → 19: visceral vs centrally mediated pain table added to b10026.
+- aki-in-cirrhosis 18 → 18, no change.
+- infections-in-ibd 18 → 18: 91ec0d "resume" → "may resume" (severe zoster); 91ec05 notes ECCO text calls the triple-immunosuppression PJP stance only "may also be reasonable".
+
+**Skipped:** gastroenteropancreatic-neuroendocrine-tumors (unverified, NCCN-sourced — standing skip).
+
+---
+
 ## [2026-12-28] lint | Quality review — release sweep ($10 cap)
 
 **Queue:** all 13 never-reviewed rows (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, gastric-adenocarcinoma, cholangiocarcinoma, esophageal-cancer, …) cite an unverified NCCN source page → skipped (NCCN EULA bars LLM use; Nick's decision pending). Worked the next `re-review` rows.
