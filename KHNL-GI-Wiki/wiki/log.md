@@ -29,6 +29,8 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
   - **Fix every copy:** no copies in `wiki/` or card files.
   - **Left for triage:** body still ~3,000 words (slim candidate); [[aasld-idsa-2011-hcv-genotype1]] is listed in Sources but no body line cites it.
 
+**Stopped:** budget (~$3 left, under one review+verify cycle). Next `re-review` rows: [[endoscopic-mucosal-resection]], [[cyclic-vomiting-syndrome]], [[nonampullary-duodenal-adenoma]].
+
 ---
 
 ## [2026-12-28] lint | Manual lint pass ($10 cap)
