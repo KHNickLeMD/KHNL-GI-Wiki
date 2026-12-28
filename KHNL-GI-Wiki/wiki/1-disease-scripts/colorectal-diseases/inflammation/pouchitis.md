@@ -101,12 +101,12 @@ Pragmatic, treatment-anchored definitions (AGA 2024 Table 5; cuffitis is not def
 - ***C. difficile* — consider and treat it in any IPAA or [[ostomy-management|end ileostomy]] patient with worsening diarrhea**; Clostridioides difficile infection (CDI) is found in **10%–18%** of IPAA patients ([[aga-2026-cdiff-ibd]]).
   - **Multistep toxin-based assay**: nucleic acid amplification test (NAAT) alone may reflect carriage, since colonization is more common in inflammatory bowel disease (IBD).
   - Initial episode: **[[cdiff-antibiotics|fidaxomicin]]** preferred, vancomycin if unavailable or cost-prohibitive; no metronidazole.
-  - **Retest if diarrhea recurs** after successful treatment.
+  - **Retest if diarrhea recurs** after successful treatment — at least 72 hours after stopping vancomycin, to avoid false negatives.
   - Refractory pouchitis: evaluating for *C. difficile* and other secondary causes may be particularly beneficial ([[aga-2024-pouchitis]]).
 - **Fecal calprotectin / lactoferrin** correlate with endoscopic and histologic inflammation of the pouch, but **cannot tell apart** acute vs chronic pouchitis, CD of the pouch or cuffitis ([[asge-2025-ibd-endoscopy-consensus]]); calprotectin also correlates with the PDAI ([[aga-2024-pouchitis]]); AGA 2024 did not systematically examine them and notes they are not routinely used.
 
 ### Pouch Neoplasia Surveillance
-*Outside AGA 2024 scope.* [[asge-2025-ibd-endoscopy-consensus|ASGE 2025]] (newest; modified-Delphi consensus, no evidence grades), Statements 25–27:
+*Outside AGA 2024 scope.* [[asge-2025-ibd-endoscopy-consensus|American Society for Gastrointestinal Endoscopy (ASGE) 2025]] (newest; modified-Delphi consensus, no evidence grades), Statements 25–27:
 
 | Risk | Who | Pouchoscopy interval |
 |---|---|---|
@@ -126,7 +126,7 @@ Pragmatic, treatment-anchored definitions (AGA 2024 Table 5; cuffitis is not def
 
 Recommendation numbers and certainty for every AGA 2024 statement: [[#Recommendation Summary]].
 
-- **[[fmt|Fecal microbiota transplantation]] is *not* a pouchitis therapy** — [[aga-2024-fmt|AGA 2024 FMT guideline]] suggests **against conventional fecal microbiota transplantation (FMT) for pouchitis except within a clinical trial** *(Rec 6, conditional / very low)*. Separate from recurrent or fulminant *C. difficile* infection **in** a pouch patient, where that guideline's Recs 1–3 still apply.
+- **[[fmt|Fecal microbiota transplantation (FMT)]] is *not* a pouchitis therapy** — [[aga-2024-fmt|AGA 2024 FMT guideline]] suggests **against conventional FMT for pouchitis except within a clinical trial** *(Rec 6, conditional / very low)*. Separate from recurrent or fulminant *C. difficile* infection **in** a pouch patient, where that guideline's Recs 1–3 still apply.
 
 ### Prevention
 - **Primary prevention:** [[probiotics]] — no recommendation (Rec 1); antibiotics — suggested against (Rec 2; in the one tinidazole trial, some patients developed pouchitis 4–10 months after stopping) ([[aga-2024-pouchitis]]).

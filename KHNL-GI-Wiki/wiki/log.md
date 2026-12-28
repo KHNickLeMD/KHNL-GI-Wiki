@@ -26,6 +26,10 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
   - **Verification:** ~90 claims, 0 findings. Gate: 0 ABSENT/OTHER/NOMATCH.
   - **Fix every copy:** [[biliary-stricture]] L178 had the same "fcSEMS only if … cannot return for repeat ERCPs" → "can be considered … noncompliant with repeated ERCPs" (checked against ESGE p8 with the passage open; `verified:` kept). No card copies.
   - **Triage:** SAGES abstract says "low" certainty for KQ 1, recommendation boxes say "very low" (page follows the boxes). ESGE Table 1 Roux-en-Y hepaticojejunostomy drainage recommendations not checked against [[biliary-stricture]] / [[ercp]].
+- [[plecanatide]]: re-reviewed (sonnet) against the Trulance label, AGA 2022 IBS-C, AGA-ACG 2023 CIC, AGA 2026 refractory constipation, ACG IBS. `quality_reviewed:` + `verified:` 2026-12-28.
+  - **Fixes (minor):** IBS-C phase 3 baseline was ambiguous ("no more than 3 CSBMs or more than 6 SBMs") → ≤3 CSBMs and ≤6 SBMs per week (label §14.2 excludes >3 CSBMs or >6 SBMs). Food-effect pitfall title implied food does not loosen stools at 3 mg → "Food effect was measured only at 9 mg" (label §12.2).
+  - **Verification:** ~120 claims, 0 findings. Gate: 0 ABSENT/OTHER/NOMATCH; all SIGN lines rest on the label or rendered ACG pages.
+  - **Fix every copy:** no copies in `wiki/` or card files.
 
 ---
 

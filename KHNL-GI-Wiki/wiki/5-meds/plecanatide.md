@@ -3,10 +3,10 @@ title: "Plecanatide"
 category: med
 tags: [plecanatide, gc-c-agonist, secretagogue, ibs-c, cic, constipation]
 created: 2026-05-19
-updated: 2026-11-22
+updated: 2026-12-28
 sources: [acg-2020-ibs, aga-acg-2023-constipation, aga-2022-ibs-c, aga-2026-refractory-constipation, trulance-2024-plecanatide-label]
-quality_reviewed: 2026-11-22
-verified: 2026-11-22
+quality_reviewed: 2026-12-28
+verified: 2026-12-28
 ---
 
 ## Contents
@@ -63,7 +63,7 @@ All from [[trulance-2024-plecanatide-label]] §2.2:
 
 - Never store a prepared mixture for later use.
 
-> [!pitfall] Food loosened stools only at 9 mg
+> [!pitfall] Food effect was measured only at 9 mg
 > The food effect (looser stools for up to 24 h after a meal vs fasting) was measured with a single **9 mg dose, 3 times the recommended dose**. In clinical studies, 3 mg was given with or without food ([[trulance-2024-plecanatide-label]] §12.2).
 
 ## Efficacy
@@ -77,7 +77,7 @@ All from [[trulance-2024-plecanatide-label]] §2.2:
 - **ACG pooled data** ([[acg-2020-ibs]]): RR of symptom persistence **0.88** (0.82–0.94), number needed to treat (NNT) **10**; odds ratio (OR) of FDA-responder response **1.87** (1.47–2.38), NNT **9**. Separation from placebo by the end of week 1, maintained through 12 weeks.
 - **Phase 3 entry criteria** — the population the AGA recommendation rests on ([[aga-2022-ibs-c]]):
   - Rome III IBS-C.
-  - 2-week baseline: no more than 3 CSBMs or more than 6 spontaneous bowel movements (SBMs) per week, and average worst abdominal pain **≥3 on a 0–10 scale**.
+  - 2-week baseline: **≤3 CSBMs and ≤6 spontaneous bowel movements (SBMs) per week**, and average worst abdominal pain **≥3 on a 0–10 scale**.
   - Excluded: worst pain 0 on more than 2 days, [[bristol-stool-form-scale|Bristol]] 7 on 1 or more days, or Bristol 6 on more than 1 day.
 
 ### CIC
