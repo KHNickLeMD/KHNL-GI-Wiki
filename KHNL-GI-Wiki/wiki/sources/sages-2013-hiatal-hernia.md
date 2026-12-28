@@ -3,8 +3,8 @@ title: "SAGES 2013 Guidelines for the Management of Hiatal Hernia"
 category: source
 tags: [hiatal-hernia, paraesophageal-hernia, gastric-volvulus, antireflux-surgery, fundoplication, mesh, collis-gastroplasty, gastropexy, sages, guideline]
 created: 2026-10-25
-updated: 2026-11-21
-verified: 2026-11-21
+updated: 2026-12-28
+verified: 2026-12-28
 sources: []
 raw: "GI Guidelines/SAGES/SAGES 2013 Management of Hiatal Hernia (Kohn).pdf"
 ---
@@ -24,7 +24,7 @@ The **broad SAGES hiatal hernia document** — 28 statements (27 graded) coverin
 
 Its central decisions are the two that separate a sliding hernia from a paraesophageal one. **A type I hernia is not itself an indication for repair** — [[gerd|gastroesophageal reflux disease (GERD)]] is, and the hernia is simply repaired as part of that operation. **A symptomatic paraesophageal hernia (PEH) is repaired**, with the strongest evidence rating in the document when obstructive symptoms or volvulus are present. Between those sits the asymptomatic PEH, where this guideline had already stepped away from the old "repair all PEH electively" dictum: the progression rate from asymptomatic to symptomatic is about **14% per year**, the annual risk of needing emergency surgery is probably **under 2%**, and decision modelling suggests elective repair in a completely asymptomatic patient **aged 65 or older may actually reduce quality-adjusted life expectancy**.
 
-On mesh the document is openly split between two of its own statements, and the split is the point. **Guideline 11 says mesh reduces *short-term* recurrence (moderate quality, strong).** **Guideline 12 says the long-term data are inadequate to recommend either for or against mesh at the hiatus — and carries no grade at all.** The three randomized trials in its Table 1 are the reason: two showed large early reductions in radiographic recurrence (22% → 0%, 26% → 8%), and the third showed **59% vs 54% at a mean of 4.8 years (p=0.7)**, with both arms exceeding 50% recurrence at 4-year follow-up. The 2024 guideline later declined to make any mesh recommendation at all.
+On mesh the document is openly split between two of its own statements, and the split is the point. **Guideline 11 says mesh reinforcement of large hernia repairs reduces *short-term* recurrence (moderate quality, strong).** **Guideline 12 says the long-term data are inadequate to recommend either for or against mesh at the hiatus — and carries no grade at all.** The three randomized trials in its Table 1 are the reason: two showed large early reductions in radiographic recurrence (22% → 0%, 26% → 8%), and the third showed **59% vs 54% at a mean of 4.8 years (p=0.7)**, with both arms exceeding 50% recurrence at 4-year follow-up. The 2024 guideline later declined to make any mesh recommendation at all.
 
 The operative content a non-surgeon still needs is the set of steps that define an adequate repair: **laparoscopy is preferred for most hiatal hernias**, the **sac is dissected off mediastinal structures and preferably excised**, the **gastroesophageal junction (GEJ) must end up below the diaphragm** with **at least 2–3 cm of intra-abdominal esophagus**, achieved by mediastinal dissection and/or gastroplasty, and a **fundoplication is mandatory in a type I repair** (and important in PEH repair). Gastropexy is safe as an addition; **gastropexy *alone* without hiatal repair is a fallback for the high-risk patient only** — one series reported **22% radiologic recurrence at 3 months**.
 
@@ -226,7 +226,7 @@ Numbered **by the document itself** (Summary, pp. 4421–2). Quality of evidence
 
 ## Contradictions / Open Questions
 
-- ⚠ **Internal tension on mesh, carried as published.** Guideline 11 recommends mesh for reduced **short-term** recurrence (⊕⊕⊕, strong); Guideline 12 states the long-term data cannot support a recommendation **either way** and is the **only statement in the document with no grade at all**. Both are reproduced; neither is reconciled.
+- ⚠ **Internal tension on mesh, carried as published.** Guideline 11 recommends mesh reinforcement of **large** hiatal hernia repairs for reduced **short-term** recurrence (⊕⊕⊕, strong); Guideline 12 states the long-term data cannot support a recommendation **either way** and is the **only statement in the document with no grade at all**. Both are reproduced; neither is reconciled.
 - ⚠ **Superseded on the four questions [[sages-2024-hiatal-hernia-surgery|SAGES 2024]] re-asked.** Within the same society and tier, the newer document governs where they overlap: fundoplication during type II–IV repair, mesh, repair of the asymptomatic hernia, and conversion to Roux-en-Y gastric bypass for recurrence. 2024 is a formal GRADE guideline with evidence profiles; this one is a narrative review with graded statements. **2013 remains the only source for everything 2024 does not ask**, which is most of this document.
 - ⚠ **The 2024 guideline makes no mesh recommendation at all**, having considered and rejected a conditional recommendation against routine mesh. The 2013 statement 11 (*in favour*, short-term) therefore does **not** stand as current society guidance and should not be read as one.
 - **Guideline 8 and Guideline 9 together are a preference, not a prohibition** — transthoracic repair remains "effective" at the document's highest evidence rating while laparoscopy is preferred for the majority. The document calls the transthoracic approach obsolete except in rare circumstances, in expert opinion, not in a graded statement.

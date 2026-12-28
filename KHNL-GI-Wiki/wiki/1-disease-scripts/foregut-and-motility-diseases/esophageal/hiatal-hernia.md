@@ -3,9 +3,9 @@ title: "Hiatal Hernia"
 category: disease-script
 tags: [hiatal-hernia, paraesophageal-hernia, gerd, foregut, ge-junction, hill-grade, antireflux-surgery, tif, ctif, gastric-volvulus]
 created: 2026-08-29
-updated: 2026-11-21
-quality_reviewed: 2026-11-21
-verified: 2026-11-21
+updated: 2026-12-28
+quality_reviewed: 2026-12-28
+verified: 2026-12-28
 sources: [sages-2024-hiatal-hernia-surgery, sages-2013-hiatal-hernia, asge-2024-gerd, acg-2021-gerd, afs-2023-transoral-incisionless-fundoplication, acg-2020-esophageal-physiologic-testing, sages-2021-gerd-surgery, afs-2022-egj-integrity-classification, bredenoord-2021-egjoo-technical-review]
 ---
 
@@ -55,7 +55,7 @@ An anatomic diagnosis, made at endoscopy or imaging. **The four types are define
 **[[upper-endoscopy|Upper endoscopy]] — what to document at every GERD endoscopy** ([[asge-2024-gerd]], Strong / Very Low):
 - **Hiatal hernia size**, against the GEJ landmarks: top of gastric folds, Z-line, diaphragmatic impression
 - **Hill grade or American Foregut Society (AFS) grade**, in **forward view and retroflexion** — criteria for both scales live on [[reflux-testing]]
-- Often skipped: hernia measured in only **51%** of reports, esophagitis graded in only 42% ([[asge-2024-gerd]])
+- Often skipped: of reports noting a hiatal hernia, only **51%** measured it; of those noting esophagitis, only 42% graded it ([[asge-2024-gerd]])
 
 > [!howto] Provoke the hernia before you measure it
 > 1. **Insufflate ~30–45 s**, until the fundic rugal folds flatten.
@@ -131,7 +131,7 @@ An anatomic diagnosis, made at endoscopy or imaging. **The four types are define
 A sliding hernia is repaired for its reflux: **when a type I hernia is repaired, a fundoplication must be performed** (Guideline 13, ⊕⊕, weak, [[sages-2013-hiatal-hernia]]). Full selection table on **[[antireflux-surgery]]**; TIF criteria and technique on **[[transoral-incisionless-fundoplication]]**.
 
 - **A large hiatal hernia supports [[antireflux-surgery|antireflux surgery]]** by an experienced surgeon in patients with objective GERD — alongside LA grade C/D esophagitis and persistent troublesome symptoms (Strong / Moderate, [[acg-2021-gerd]]).
-- **Confirmed GERD + hernia ≤2 cm + Hill I or II**, meeting TIF criteria (chronic GERD or PPI use ≥6 mo, refractory or regurgitation-predominant GERD, or wish to avoid long-term PPI) → TIF 2.0 evaluation (Conditional / Low, [[asge-2024-gerd]]).
+- **Confirmed GERD + hernia ≤2 cm + Hill I or II**, meeting any one TIF criterion (chronic GERD or PPI use ≥6 mo, refractory or regurgitation-predominant GERD, or wish to avoid long-term PPI) → TIF 2.0 evaluation (Conditional / Low, [[asge-2024-gerd]]).
 - **Hernia >2 cm + Hill III or IV** → cTIF — laparoscopic hernia repair, then TIF in the same anesthetic — evaluated in multidisciplinary review (Conditional / Very Low, [[asge-2024-gerd]]); or LARS ([[afs-2023-transoral-incisionless-fundoplication]]).
 - **cTIF target = 2–3 cm of intra-abdominal esophagus**, not a hernia-size cutoff; not obtainable → **do not perform the TIF** ([[afs-2023-transoral-incisionless-fundoplication]]).
 - **PEH** → relative contraindication to TIF with the EsophyX device ([[afs-2023-transoral-incisionless-fundoplication]]).
@@ -167,7 +167,7 @@ flowchart TD
 *PEH = paraesophageal hernia*
 
 **The numbers behind watchful waiting** ([[sages-2013-hiatal-hernia]]):
-- Asymptomatic → symptomatic PEH **≈ 14% per year**; acute symptoms **requiring emergency surgery <2% per year**.
+- Asymptomatic → symptomatic PEH **≈ 14% per year**; acute symptoms **requiring emergency surgery probably <2% per year**.
 - **Emergency repair mortality 0–5.4%** in recent reports; average for emergency hiatal hernia surgery **~17%**.
 - **Completely asymptomatic PEH:** decision modelling suggests repair be reserved for **gastric outlet obstruction symptoms, severe reflux or anemia, or possible strangulation**; at **age ≥65**, elective repair may **decrease** quality-adjusted life expectancy.
 - **Only hernias with the fundus above the diaphragm (PEH) are at risk of obstruction.**
@@ -181,7 +181,7 @@ SAGES 2024 asked four key questions (KQ); certainty was low for all, and only on
 ```mermaid
 flowchart TD
     A(["PEH referred as asymptomatic"]) --> B["Non-gastrointestinal symptoms<br/>from the hernia? Dyspnea, exercise<br/>intolerance, abnormal echocardiogram"]
-    B -- "Yes, not explained by a comorbidity (KQ2)" --> R(["Symptomatic: offer repair if medically fit"])
+    B -- "Yes, not explained by a comorbidity (KQ2)" --> R(["Offer repair if medically fit"])
     B -- "No: truly asymptomatic (KQ2)" --> C["Objective reflux or micro-aspiration?<br/>Endoscopy tests both"]
     C -- "Yes (KQ2)" --> R
     C -- "No, but very high micro-aspiration risk,<br/>e.g. lung transplant (KQ2)" --> R
@@ -200,10 +200,11 @@ flowchart TD
 - **Age alone must not disqualify** a patient from operation — decide on operative risk and the patient's values.
 
 **Fundoplication with the repair (KQ3)** — patients **may benefit** from fundoplication vs none (**conditional, low certainty**):
-- Favoring fundoplication: objective reflux relative risk (RR) **0.31** (**321 fewer per 1000**); recurrence RR 0.55; leak RR 0.33. Harm: late total dysphagia RR **2.94** (25 more per 1000). Benefit judged large, harm small.
+- Favoring fundoplication: objective reflux relative risk (RR) **0.31** (**321 fewer per 1000**); recurrence RR 0.55; leak RR 0.33. Harm: late total dysphagia RR **2.94** (25 more per 1000). Benefit judged large, harm small; only the reflux reduction has a confidence interval excluding no difference.
+- SAGES 2013 also calls fundoplication **important during PEH repair** (Guideline 13, ⊕⊕, weak — [[sages-2013-hiatal-hernia]]).
 - All comparative data used a **complete** wrap; **partial may be better for postoperative dysphagia** — indirect evidence from GERD patients without hiatal hernia.
 
-**Mesh (KQ1) — no recommendation for or against**; a joint surgeon–patient decision. The panel considered recommending against routine mesh and declined (confidence intervals too wide). Only **late total dysphagia** reached significance (RR **0.49**, favoring mesh); **no mesh erosion** in 3 randomized controlled trials (RCTs), 270 patients. Supersedes SAGES 2013 Guideline 11 (mesh for **short-term** recurrence, ⊕⊕⊕, strong); 2013 Guideline 12 (ungraded) already found long-term data inadequate either way.
+**Mesh (KQ1) — no recommendation for or against**; a joint surgeon–patient decision. The panel considered recommending against routine mesh and declined (confidence intervals too wide). Only **late total dysphagia** reached significance (RR **0.49**, favoring mesh); **no mesh erosion** in 3 randomized controlled trials (RCTs), 270 patients. Older stance: SAGES 2013 Guideline 11 — mesh reinforcement of **large** hiatal hernia repairs lowers **short-term** recurrence (⊕⊕⊕, strong); SAGES 2024 calls itself a complement to the 2013 guideline; 2013 Guideline 12 (ungraded) already found long-term data inadequate either way.
 
 **Recurrence** in these data = **>2 cm in any direction, or symptomatic** ([[sages-2024-hiatal-hernia-surgery]]).
 
@@ -225,11 +226,12 @@ All from [[sages-2013-hiatal-hernia]]:
 - **Borchardt triad = severe epigastric pain + unproductive retching + inability to pass a nasogastric tube** → total gastric obstruction. Acute intrathoracic volvulus: progressive chest pain, severe vomiting, epigastric distention.
 - **EGD:** inability or difficulty reaching the duodenum with a large hiatal hernia is diagnostic of a volvulized PEH.
 - **Decompress first** with a nasogastric tube, then chest radiograph and endoscopy; **excessive investigation delays treatment**. Gastric viability matters most at emergency surgery for incarceration. Treatment: [[#When repair is indicated|Guideline 5]].
+- **High-risk patient:** hernia reduction + gastropexy alone, without hiatal repair, may be a safe alternative but may carry high recurrence rates (Guideline 19, ⊕⊕, weak); **formal repair is preferred** (⊕⊕⊕⊕, strong).
 
 ### What the guidelines deliberately do not say
 
-- **No hernia size at which repair becomes indicated.** SAGES 2024 offers repair after a patient–surgeon discussion of future complication and symptom risk that **weighs hernia size and the patient's condition** ([[sages-2024-hiatal-hernia-surgery]]). The only size figure in SAGES 2013 predicts **recurrence**, not indication: **hiatal surface area >5.6 cm²**, independent of height, weight and body mass index ([[sages-2013-hiatal-hernia]]).
-- **No wrap-type rule for hernia repair.** SAGES 2024 says *that* a fundoplication helps, not *which* one. In adults SAGES 2021 leaves partial vs complete to patient values; its exclusion of large hiatal hernia applies to **children** ([[sages-2021-gerd-surgery]]; detail on [[antireflux-surgery]]).
+- **No hernia size at which repair becomes indicated.** SAGES 2024 offers repair after a patient–surgeon discussion of future complication and symptom risk that **weighs hernia size and the patient's condition** ([[sages-2024-hiatal-hernia-surgery]]). SAGES 2013's size figure for repair outcome predicts **recurrence**, not indication: **hiatal surface area >5.6 cm²**, independent of height, weight and body mass index ([[sages-2013-hiatal-hernia]]).
+- **No wrap-type rule for hernia repair.** SAGES 2024 says *that* a fundoplication helps, not *which* one. In adults SAGES 2021 leaves partial vs complete to patient values (dysphagia vs reflux control). Its exclusion of large hiatal hernia applies to **children** ([[sages-2021-gerd-surgery]]; detail on [[antireflux-surgery]]). SAGES 2013: without [[achalasia]], tailoring the wrap to preoperative manometry may not be necessary (Guideline 14, ⊕⊕, weak — [[sages-2013-hiatal-hernia]]).
 - **No body mass index threshold for weight loss before repair.** Obesity raises both hernia development and recurrence ([[sages-2013-hiatal-hernia]]); SAGES 2024 calls the threshold a research question.
 - **No way to predict who will develop gastric volvulus** — organo-axial rotation is the only feature named as concerning ([[sages-2024-hiatal-hernia-surgery]]).
 

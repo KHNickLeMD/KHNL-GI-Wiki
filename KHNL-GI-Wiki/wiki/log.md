@@ -6,6 +6,22 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-28] lint | Quality review only — release sweep ($10 cap)
+
+**Scope:** *Quality review* step only. `git pull --rebase` up to date.
+
+**Skipped:** all 16 `review+verify` / `verify-only` rows (gallbladder-cancer … gastrointestinal-stromal-tumor) cite an NCCN source page — EULA bars LLM use, Nick's decision pending; worked the first `re-review` rows.
+
+**Pages:**
+
+- [[hiatal-hernia]]: re-reviewed (sonnet) against SAGES 2024/2013, ASGE 2024 GERD, ACG 2021, AFS 2023/2022, SAGES 2021, ACG 2020 physiologic testing, Bredenoord 2021. `quality_reviewed:` + `verified:` 2026-12-28. No visuals added (existing tables + role-class flowcharts adequate).
+  - **Gap fills (management):** fundoplication important during PEH repair (SAGES 2013 Guideline 13, ⊕⊕ weak); gastropexy alone as a high-risk alternative, formal repair preferred (Guideline 19). **Minor:** tailoring wrap to manometry may be unnecessary (Guideline 14); TIF needs any one criterion (ASGE Table 1); emergency-surgery risk "probably" <2%/y; only the reflux RR's CI excludes no difference. Reviewer's partial-vs-complete detail trimmed in main thread (owned by [[antireflux-surgery]]).
+  - **Fidelity (minor):** 51%/42% reporting figures re-denominated (of reports noting a hernia / esophagitis; ASGE p. text "noted in 61 … measured in only 31 (51%)").
+  - **Verification:** ~120 claims, 0 management findings; 2 minor confirmed and fixed — Mermaid node "Symptomatic: offer repair" relabelled (asymptomatic objective-reflux/lung-transplant arrows end there); SAGES 2013 Guideline 11 scoped to **large** hernias and "supersedes" replaced by "older stance" (SAGES 2024 calls itself a complement, p2). All SAGES 2013 ⊕ grades and signs read off rendered pages. Gate: 0 ABSENT/OTHER; NOMATCH ×2 (L207 mesh, L234 Guideline 14) confirmed against SAGES 2024 p4 / SAGES 2013 p9.
+  - **Fix every copy:** [[asge-2024-gerd]] L55 (51%/42% denominators) and [[sages-2013-hiatal-hernia]] L27, L229 (Guideline 11 "large") → both source pages `verified:` 2026-12-28; card file `hiatal-hernia` Back Extra "probably under 2% per year" (`page_updated:` left unbumped).
+
+---
+
 ## [2026-12-28] lint | Manual lint pass ($10 cap)
 
 **Ingest:** nothing qualified. `git pull --rebase` up to date; `git status` clean (no untracked `raw/` files); no source page carries `ingest: partial`. Every tier-1/2 `raw/` file maps to a source page except NCCN ×3 (EULA skip), IANS 2024 (no text layer) and the USMSTF twin copies; the rest are gated lectures (not auto-ingested). Backlog mode stays off.

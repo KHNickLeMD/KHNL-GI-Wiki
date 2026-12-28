@@ -3,8 +3,8 @@ title: "ASGE 2024: Diagnosis and Management of GERD"
 category: source
 tags: [gerd, reflux, esophageal, asge]
 created: 2026-05-15
-updated: 2026-11-21
-verified: 2026-11-21
+updated: 2026-12-28
+verified: 2026-12-28
 sources: []
 raw: "GI Guidelines/ASGE/ASGE 2025 Diagnosis and Management of GERD.pdf"
 ---
@@ -52,7 +52,7 @@ raw: "GI Guidelines/ASGE/ASGE 2025 Diagnosis and Management of GERD.pdf"
   - Gastroesophageal junction (GEJ) landmarks: top of gastric folds, Z-line, diaphragmatic impression
   - Hiatal hernia size; Hill grade or American Foregut Society (AFS) grade in forward view and retroflexion
   - Existing fundoplication (if present)
-- Observational data showed esophagitis graded in only 42% of reports and hiatal hernia measured in only 51%
+- Observational data: of reports noting esophagitis, only 42% graded it; of reports noting a hiatal hernia, only 51% measured it
 
 ### Lifestyle Modifications (Q3)
 
