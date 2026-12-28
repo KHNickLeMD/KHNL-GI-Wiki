@@ -3,10 +3,10 @@ title: "Nonampullary Duodenal Adenoma"
 category: disease-script
 tags: [duodenal-adenoma, nonampullary-adenoma, endoscopic-mucosal-resection, cold-snare, familial-adenomatous-polyposis, spiegelman, surveillance, gi-bleeding, perforation]
 created: 2026-07-21
-updated: 2026-11-22
-quality_reviewed: 2026-11-22
-verified: 2026-11-22
-sources: [aga-2025-nonampullary-duodenal, asge-2015-ampullary-duodenal-adenomas, acg-2015-hereditary-gi-cancer]
+updated: 2026-12-28
+quality_reviewed: 2026-12-28
+verified: 2026-12-28
+sources: [aga-2025-nonampullary-duodenal, asge-2015-ampullary-duodenal-adenomas, acg-2015-hereditary-gi-cancer, acg-2026-adenomatous-polyposis]
 ---
 
 # Nonampullary Duodenal Adenoma
@@ -55,6 +55,7 @@ Describe every duodenal polyp by the following, to plan therapy and surveillance
 | Papilla relationship | proximity/relationship to the **major papilla** (rule out ampullary involvement) |
 
 - **Ideal inspection (BPA 2):** identify the **major and minor papilla** with **photodocumentation** to ensure no involvement by the lesion; scope choice → *Diagnostics* table.
+- **Optical characterization:** virtual chromoendoscopy (e.g. narrow band imaging) and Kudo pit pattern apply to duodenal lesions too, though the data are stronger in the colorectum ([[aga-2025-nonampullary-duodenal]]).
 - **Malignant transformation risk (BPA 7):** all sporadic DAs should be **considered for resection**, but vs colonic adenomas the time course to malignancy **may be more prolonged** and resection morbidity **much greater** → carefully factor in **comorbidities and anticipated longevity**.
   - Several studies: lesions initially **≥20 mm**, and those **proximal to the ampulla**, were associated with histologic progression.
   - One study of incidental adenomas (initially mostly low-grade): **20.9%** (9 of 43) progressed to HGD at 6 mo, including **4.7%** (n = 2) to carcinoma in situ.
@@ -68,6 +69,7 @@ Describe every duodenal polyp by the following, to plan therapy and surveillance
 - **Non-neoplastic epithelial lesions:** metaplastic foveolar epithelium, gastric heterotopia, inflammatory/pseudopolyps (bulb-predominant; handling under *Establishing the Diagnosis*).
 - **Brunner gland hamartoma:** uncommon, benign, often solitary pedunculated, up to 2–5 cm, from lobular proliferation of Brunner glands. Resection generally unnecessary unless symptomatic or large (>2 cm → obstruction, pain, bleeding); large lesions may cause gastrointestinal (GI) hemorrhage with [[iron-deficiency-anemia|iron deficiency]]; rare dysplasia.
 - **Duodenal hamartoma:** associated with [[peutz-jeghers-syndrome|Peutz-Jeghers]], [[cowden-syndrome|Cowden]], [[juvenile-polyposis-syndrome|juvenile polyposis]]; solitary Peutz-Jeghers (PJ)-type polyps can occur **without** PJ syndrome — endoscopic resection generally recommended.
+- **Large non-neoplastic/benign lesions** (e.g. Brunner gland hamartoma, lipoma) that prolapse, ulcerate or bleed → endoscopic resection necessary ([[aga-2025-nonampullary-duodenal]]).
 - **Subepithelial lesions:** [[gastroenteropancreatic-neuroendocrine-tumors|neuroendocrine tumor]], [[gastrointestinal-stromal-tumor|gastrointestinal stromal tumor (GIST)]], lipoma, leiomyoma.
 - **Ampullary adenoma** — exclude papillary involvement.
 
@@ -101,6 +103,8 @@ Describe every duodenal polyp by the following, to plan therapy and surveillance
 | **>20 mm, or large Paris subtype Is components** | **Conventional hot-snare [[endoscopic-mucosal-resection\|endoscopic mucosal resection (EMR)]]** (BPA 9); **thermal ablation of the post-EMR margin** to bring recurrence to **<2%–5%** is safe and effective and **should be considered** |
 | **≤20 mm** | **Underwater EMR** (water immersion, no submucosal injection) — efficacy shown in two multicenter studies |
 
+*See Figures 2 and 3 in [[aga-2025-nonampullary-duodenal]] for images of piecemeal hot-snare and cold-snare EMR.*
+
 **Outcome data behind the choice** ([[aga-2025-nonampullary-duodenal]]):
 
 | Technique | Population | Recurrence | Bleeding | Perforation |
@@ -114,7 +118,7 @@ Describe every duodenal polyp by the following, to plan therapy and surveillance
 - **Clip closure** of the post-EMR defect is generally only effective in **defects ≤15 mm** (where bleeding risk is minimal). The thin, fixed retroperitoneal duodenal wall tears easily when the muscular layer is clipped → close **mucosa to mucosa**, avoid clip injury to the deep muscle.
 - **General approach** (ASGE 2015): like colon polyps, particularly the right colon, because the duodenal wall is thin; a submucosal injection cushion may help remove flat polyps; EMR techniques have been described.
 - **Giant (>3 cm) hemicircumferential laterally spreading tumors:** significantly higher adverse event rate — primarily bleeding — than lesions <3 cm (**26.3% vs 3.2%**) ([[asge-2015-ampullary-duodenal-adenomas]]).
-- **Surgery** (ASGE 2015): larger lesions are harder to remove; lesions with **>33% circumferential involvement of the lumen should be considered for surgical resection**.
+- **Surgery** (ASGE 2015): larger lesions are harder to remove; lesions with **>33% circumferential involvement of the lumen should be considered for surgical resection**. AGA 2025 (newer) prefers endoscopic resection (BPA 6) and gives no circumference limit.
 - **Minor papilla adenomas and [[pancreas-divisum|pancreas divisum]]:** dorsal pancreatic duct stenting during resection has been reported ([[asge-2015-ampullary-duodenal-adenomas]]).
 - **Residual or recurrent superficial tissue:** adjuvant [[argon-plasma-coagulation|argon plasma coagulation (APC)]] or electrocoagulation ([[asge-2015-ampullary-duodenal-adenomas]]).
 
@@ -152,7 +156,7 @@ Describe every duodenal polyp by the following, to plan therapy and surveillance
 - **Duodenal cancer** develops in ~4% of FAP patients overall. **Risk factors: Spiegelman stage IV, HGD, or lesion size ≥10 mm.** Too many lesions, significant dysplasia or a large lesion should raise attention and may warrant surveillance **every 6–12 months plus surgical referral** for definitive management.
 - **Surveillance** may begin at **age 25**, interval by polyp characteristics (Spiegelman stage). [[device-assisted-enteroscopy|Deep enteroscopy]] or capsule endoscopy is usually reserved for **advanced duodenal polyposis** or polyps obviously extending to the **ligament of Treitz**. **Chromoendoscopy** increases detection and upstages severity, but its clinical value is not established.
 
-**Spiegelman scoring** — number, size, histology and dysplasia, each scored 1–3 points, summed to stage **0 = 0 · I = 1–4 · II = 5–6 · III = 7–8 · IV = 9–12**. The points table lives on [[familial-adenomatous-polyposis#Duodenal Surveillance and Spigelman Staging|familial adenomatous polyposis]]. AGA 2025 Table 1 scores dysplasia mild / moderate / severe = 1 / 2 / 3.
+**Spiegelman scoring** — number, size, histology and dysplasia, each scored 1–3 points, summed to stage **0 = 0 · I = 1–4 · II = 5–6 · III = 7–8 · IV = 9–12**. The points table lives on [[familial-adenomatous-polyposis#Duodenal Surveillance and Spigelman Staging|familial adenomatous polyposis]]. AGA 2025 Table 1 scores dysplasia mild / moderate / severe = 1 / 2 / 3; the familial adenomatous polyposis page table scores low-grade vs high-grade dysplasia instead.
 
 **Adenocarcinoma risk and surveillance by stage — AGA 2025 Table 1:**
 
@@ -164,8 +168,8 @@ Describe every duodenal polyp by the following, to plan therapy and surveillance
 | III | 7–8 | 6–12 mo | 2.4 |
 | IV | 9–12 | Surgical consult, 6–12 mo | 36 |
 
-> [!pitfall] Stage intervals differ between guidelines — check the FAP page
-> The newer stage-by-stage intervals on [[familial-adenomatous-polyposis#Duodenal Surveillance and Spigelman Staging|familial adenomatous polyposis]] differ from AGA 2025 Table 1 and govern. The older [[acg-2015-hereditary-gi-cancer|American College of Gastroenterology (ACG) 2015]] Rec 10 set stage II at every 1–3 y and stage IV at surgical evaluation, starting upper endoscopy at age 25–30.
+> [!pitfall] Newer ACG 2026 intervals govern in FAP
+> [[acg-2026-adenomatous-polyposis|American College of Gastroenterology (ACG) 2026]] starts upper endoscopic surveillance at **20–25 y** (earlier if the family's upper gastrointestinal phenotype warrants) in FAP and attenuated FAP (KC 19) and sets its own stage intervals (Table 7) — e.g. stage IV every **3–6 mo** and consider referral to a multidisciplinary center with polyposis expertise; full table on [[familial-adenomatous-polyposis#Duodenal Surveillance and Spigelman Staging|familial adenomatous polyposis]]. The older [[acg-2015-hereditary-gi-cancer|ACG 2015]] Rec 10 set stage II at every 1–3 y and stage IV at surgical evaluation, starting upper endoscopy at age 25–30.
 
 ---
 
@@ -180,3 +184,4 @@ Describe every duodenal polyp by the following, to plan therapy and surveillance
 1. [[aga-2025-nonampullary-duodenal|AGA 2025 Clinical Practice Update on Nonampullary Duodenal Lesions]]
 2. [[asge-2015-ampullary-duodenal-adenomas|ASGE 2015: The Role of Endoscopy in Ampullary and Duodenal Adenomas]]
 3. [[acg-2015-hereditary-gi-cancer|ACG 2015: Genetic Testing and Management of Hereditary Gastrointestinal Cancer Syndromes]]
+4. [[acg-2026-adenomatous-polyposis|ACG Clinical Guideline: Diagnosis and Management of Adenomatous Colorectal Polyposis Syndromes (2026)]]

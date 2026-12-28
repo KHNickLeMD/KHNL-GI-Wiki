@@ -24,6 +24,17 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
   - **Fixes (minor):** CBT/mindfulness scoped to treating the comorbid anxiety/depression (AGA p6); Table 1 adverse effects added to the prophylaxis and abortive tables; amitriptyline "may be" more anticholinergic; ED: emetic-phase patients may not communicate well, so rely on caregivers or an expert's plan; cannabinoid hyperemesis condensed to link + two discriminators.
   - **Verification:** ~150 claims, 0 findings (Table 1 cells and signs read off rendered pages). Gate: NOMATCH ×2 (L64 >4 vs ≥4 wording note; L72 CHS discriminators) both confirmed by the verifier.
   - **Fix every copy:** no copies in `wiki/` or card files. Triage: AGA CHS Figure 1 gives a prodrome median of 30–90 min vs the CVS CPU's 1 h; page shows 1 h only.
+- [[nonampullary-duodenal-adenoma]]: re-reviewed (sonnet) against AGA 2025 nonampullary duodenal CPU, ASGE 2015 and ACG 2015. `quality_reviewed:` + `verified:` 2026-12-28.
+  - **Gap fills (minor):** virtual chromoendoscopy / Kudo pit pattern apply to duodenal lesions (data stronger in colon); large Brunner gland hamartoma or lipoma that prolapses, ulcerates or bleeds → endoscopic resection; pointer to AGA Figures 2–3 (© AGA, not CC → not embedded); ASGE >33% circumference surgery rule now shown against AGA 2025 BPA 6 (endoscopic resection preferred, no circumference limit); Spigelman dysplasia scoring difference noted.
+  - **Verification:** ~110 claims, 1 management finding confirmed — the FAP pitfall said newer start age/intervals "govern" with no cited source (also true of the 2026-11-22 wording). Fixed by citing [[acg-2026-adenomatous-polyposis]] directly: KC 19 start at 20–25 y (earlier per family upper GI phenotype) in FAP/AFAP; Table 7 stage IV every 3–6 mo + consider multidisciplinary-center referral (checked against raw text by the main thread, then by a second fresh verifier on rendered PDF p5/p17; 1 minor qualifier added). Source added to frontmatter, `## Sources` and the index count (3 → 4). Gate: 0 ABSENT/OTHER/NOMATCH.
+  - **Fix every copy:** card file already retires its FAP-interval note into `familial-adenomatous-polyposis` [fa9009]; no other copies.
+  - **Triage:** the AGA 2025 Table 1 interval table stays on the page beside the ACG 2026 pitfall — consider whether it should give way to a link to the FAP page (one home per table).
+
+**Stopped:** budget (~$3.5 left, under one review+verify cycle). Next `re-review` rows: [[esophageal-stricture]], [[hepatic-hydrothorax]], [[bile-duct-injury]].
+
+**Not run this pass (budget):** stalest-page validation (stalest pages cite NCCN, skipped), slim long pages, stub expansion, coverage-gap fill, card pass — nothing done for these steps.
+
+**Hygiene:** 0 unescaped alias pipes in tables; no `.DS_Store`.
 
 ---
 
