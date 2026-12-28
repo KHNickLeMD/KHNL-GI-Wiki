@@ -3,9 +3,9 @@ title: "Functional Dyspepsia"
 category: disease-script
 tags: [functional-dyspepsia, dyspepsia, dgbi, stomach, foregut, rome-v, neuromodulators]
 created: 2026-10-18
-updated: 2026-11-21
-quality_reviewed: 2026-11-21
-verified: 2026-11-21
+updated: 2026-12-28
+quality_reviewed: 2026-12-28
+verified: 2026-12-28
 sources: [acg-cag-2017-dyspepsia, rome-v-2026-gastroduodenal-disorders, rome-v-2026-dgbi, aga-2021-chronic-gi-pain-dgbi, acg-2022-gastroparesis, acg-2024-hp-treatment]
 ---
 
@@ -38,7 +38,9 @@ Functional dyspepsia (FD) = dyspeptic symptoms (postprandial fullness, early sat
 
 - **Post-endoscopy definition:** dyspepsia with no pathology on [[upper-endoscopy|esophagogastroduodenoscopy (EGD)]] = FD ([[acg-cag-2017-dyspepsia]]).
 - **EGD is not required for the label:** FD can also be diagnosed from clinical symptoms and history ([[acg-cag-2017-dyspepsia]]). Rome V: research diagnosis strictly requires a normal EGD; in practice it is not compulsory without risk or alarm features ([[rome-v-2026-gastroduodenal-disorders]]). Who needs EGD first (age, alarm features) → the dyspepsia workup (see [[#Differential Diagnosis]]).
+- **American College of Gastroenterology/Canadian Association of Gastroenterology (ACG/CAG) dyspepsia definition:** predominant epigastric pain for **≥1 month**; other upper gastrointestinal (GI) symptoms may accompany it ([[acg-cag-2017-dyspepsia]]).
 - ***Helicobacter pylori* status should be determined in every patient with dyspeptic symptoms** ([[rome-v-2026-gastroduodenal-disorders]]). FD is an indication to test and treat [[helicobacter-pylori-infection|*H. pylori*]] (tests and regimens on that page); discuss the benefits and risks of antibiotics with the patient **before** testing ([[acg-2024-hp-treatment]]).
+- **After eradication, test of cure in everyone**, whatever the symptoms (≥4 weeks after therapy) — symptom response correlates poorly with treatment success ([[acg-2024-hp-treatment]]).
 - ***H. pylori*-associated dyspepsia:** symptom remission lasting **≥6 months** after eradication → dyspepsia attributed to the infection, not FD ([[rome-v-2026-gastroduodenal-disorders]]).
 - **No alarm features → stop unnecessary drugs and supplements** that could cause dyspepsia **before** further testing ([[rome-v-2026-gastroduodenal-disorders]]).
 - **Not routine** ([[rome-v-2026-gastroduodenal-disorders]]): laboratory tests incl. [[celiac-disease|celiac]] serology (low yield) · imaging (consider case by case for abnormal examination findings or treatment failure) · duodenal biopsy (no international consensus recommends it). Motility testing → [[#Motility and Accommodation Testing]].
@@ -50,13 +52,13 @@ Functional dyspepsia (FD) = dyspeptic symptoms (postprandial fullness, early sat
 >
 > **Must also fulfill criteria for postprandial distress syndrome (PDS) or epigastric pain syndrome (EPS), or both** — see Classification / Typing below.
 
-**Clinic vs research threshold.** Rome V's **Rome Clinical Criteria** keep the qualitative features and require symptoms **bothersome** enough to seek care or interfere with daily activity and quality of life, but permit a **lower frequency** than the research criteria and replace the 6-month duration with a suggested **8 weeks** — aimed at the subdiagnostic group — about one-fourth of the worldwide population, with gastrointestinal (GI) symptoms that do not meet Rome criteria — who still have poorer quality of life ([[rome-v-2026-dgbi]]).
+**Clinic vs research threshold.** Rome V's **Rome Clinical Criteria** keep the qualitative features and require symptoms **bothersome** enough to seek care or interfere with daily activity and quality of life, but permit a **lower frequency** than the research criteria and replace the 6-month duration with a suggested **8 weeks** (to exclude other diagnoses; may be waived once medical evaluation has excluded them) — aimed at the subdiagnostic group — about one-fourth of the worldwide population, with GI symptoms that do not meet Rome criteria — who still have poorer quality of life ([[rome-v-2026-dgbi]]).
 
 ### Severity Assessment
 
 - No FD-specific severity score or stage. Operative qualifier = symptoms **bothersome** (Rome V).
-- American College of Gastroenterology/Canadian Association of Gastroenterology (ACG/CAG) 2017 escalates on **failure of the previous step**, not on severity ([[#The Sequential Ladder]]).
-- Rome V's mild / moderate / severe treatment-intensity profile is written for [[irritable-bowel-syndrome|irritable bowel syndrome (IBS)]] and "may apply to other DGBI" ([[rome-v-2026-dgbi]]).
+- ACG/CAG 2017 escalates on **failure of the previous step**, not on severity ([[#The Sequential Ladder]]).
+- Rome V's mild / moderate / severe treatment-intensity profile is written for [[irritable-bowel-syndrome|irritable bowel syndrome (IBS)]] and "may also be applied for other DGBI" ([[rome-v-2026-dgbi]]).
 
 ### Classification / Typing
 
@@ -72,7 +74,7 @@ Functional dyspepsia (FD) = dyspeptic symptoms (postprandial fullness, early sat
 - **Provisional EPS split** (research-grade, only without PDS): **postprandial EPS** = pain/burning starts or worsens after meals **≥50%** of the time; **meal-unrelated EPS** = **<50%**.
 
 > [!pitfall] Don't pick the drug off the subtype
-> ACG/CAG 2017 advises against using FD symptom type to choose treatment: no evidence EPS responds better than PDS to a [[proton-pump-inhibitors|proton pump inhibitor (PPI)]]; only heartburn-predominant patients respond better ([[acg-cag-2017-dyspepsia]]). Rome V's subtype-specific suggestions → [[#Where Rome V Differs]].
+> ACG/CAG 2017 advises against using FD symptom type to choose treatment: no evidence EPS responds better than PDS to a [[proton-pump-inhibitors|proton pump inhibitor (PPI)]]; patients with more prominent heartburn-related symptoms do respond better ([[acg-cag-2017-dyspepsia]]). Rome V's subtype-specific suggestions → [[#Where Rome V Differs]].
 
 ---
 
@@ -98,7 +100,7 @@ Functional dyspepsia (FD) = dyspeptic symptoms (postprandial fullness, early sat
 ### Motility and Accommodation Testing
 
 - **Statement 13 — against routine motility studies in FD** (conditional, very low quality): gastric-emptying delay is **not accurately related to symptoms**, and accommodation tests are unavailable or invasive ([[acg-cag-2017-dyspepsia]]).
-- **Statement 14 — test selectively** (conditional, very low quality): **4-hour solid-phase gastric-emptying scan** in FD with **predominant severe nausea and vomiting that fails empiric therapy**. **Daily or intractable vomiting → investigate for gastroparesis, not FD.**
+- **Statement 14 — test selectively** (conditional, very low quality): **4-hour solid-phase gastric-emptying scan** in FD with **predominant severe nausea and vomiting that fails empiric therapy**. **Daily or intractable vomiting may be gastroparesis rather than FD** — investigate.
 - What emptying studies show in FD ([[acg-cag-2017-dyspepsia]]):
   - **70%–80% have normal gastric emptying.**
   - Delay in up to **30%**, usually **mild — 10%–20% retained at 4 hours**; **21%** of Rome II FD patients in a large multicenter 4-hour solid-phase study read at one center.
@@ -164,7 +166,7 @@ flowchart TD
 
 - **Head-to-head:** PPI vs histamine-2 receptor antagonist (H2RA) (2 RCTs, 740 patients) — no significant difference (RR 1.27, 0.83–1.94), too few data to call H2RA non-inferior. **PPI beats prokinetic** (4 RCTs, 892 patients; RR 0.90, 0.81–1.00, *P* = 0.04).
 - **Prokinetic availability:** none of the eligible prokinetics is available in the US, Canada or Europe; **no trials of metoclopramide in FD**. Domperidone (7 trials, 263 patients, synthesized although excluded a priori; available in Canada, not the US): RR **0.71 (0.53–0.97)**, **NNT 3 (2–8)**, very low quality.
-- **Prokinetic harms:** metoclopramide — dystonia, parkinsonism-type movements, tardive dyskinesia; domperidone — QT prolongation, possible serious arrhythmia in pre-existing cardiac disease. Lowest effective dose — **metoclopramide <12 weeks**, **domperidone ≤30 mg daily** (stated under uninvestigated dyspepsia, Statements 5–6).
+- **Prokinetic harms:** metoclopramide — dystonia, parkinsonism-type movements, tardive dyskinesia; domperidone — QT prolongation, possible serious arrhythmia in pre-existing cardiac disease. Lowest effective dose — **metoclopramide <12 weeks**, **domperidone ≤30 mg daily** (stated under uninvestigated dyspepsia, Statement 5).
 - **Long-term PPI:** stop if no longer helping; attempt withdrawal **every 6–12 months**.
 
 ### Gut-Brain Neuromodulators
@@ -172,7 +174,7 @@ flowchart TD
 The [[aga-2021-chronic-gi-pain-dgbi|American Gastroenterological Association (AGA) 2021]] update covers FD pain that **persists after therapy directed at visceral stimuli has failed**. Starting doses and titration for the class → [[disorders-of-gut-brain-interaction]].
 
 - **TCAs ranked second for FD** in a network meta-analysis of RCTs — **ahead of PPIs** — although all 3 TCA trials recruited patients **already refractory to PPIs** ([[aga-2021-chronic-gi-pain-dgbi]]).
-- **Selective serotonin reuptake inhibitors (SSRIs) do not work in FD:** 2 trials, 388 patients, RR **1.01 (0.89–1.15)** ([[acg-cag-2017-dyspepsia]]); no better than placebo in the AGA network meta-analysis. They act solely on 5-hydroxytryptamine (5-HT) receptors and have the least analgesic effect; TCAs, serotonin-norepinephrine reuptake inhibitors (SNRIs) and mirtazapine have norepinephric effects and greater effects on pain.
+- **Selective serotonin reuptake inhibitors (SSRIs) do not work in FD:** 2 trials, 388 patients, RR **1.01 (0.89–1.15)** ([[acg-cag-2017-dyspepsia]]); no better than placebo in the AGA network meta-analysis. They act solely on 5-hydroxytryptamine (5-HT) receptors and have the least analgesic effect; TCAs, serotonin-norepinephrine reuptake inhibitors (SNRIs) and mirtazapine have norepinephric effects and greater effects on pain ([[aga-2021-chronic-gi-pain-dgbi]]).
 - **SNRIs not established in FD** — 1 venlafaxine trial, no benefit.
 - **Mirtazapine** — 1 small FD trial; greater effect on **early satiety than on epigastric pain**.
 - **Peripherally acting drugs:** mostly studied in IBS, but **tegaserod and [[rifaximin]] efficacious in RCTs in FD**.
@@ -198,7 +200,7 @@ Rome V (international consensus) proposes separate PDS and EPS treatment algorit
 | Decision | ACG/CAG 2017 (governs) | Rome V 2026 |
 |---|---|---|
 | First drug | PPI (Statement 8) | After dietary and lifestyle advice: **PDS** — short-term standard-dose PPI, a first-line prokinetic (itopride, cinitapride, acotiamide, by availability) or herbal medicine; **EPS** — PPI or herbal medicine |
-| Neuromodulator | TCA, before prokinetic (Statement 9) | Second line, with or without brain–gut behavior therapy. **PDS:** early satiety → 5-HT₁A agonist (tandospirone, buspirone); weight loss → mirtazapine; pain or postprandial fullness → TCA. **EPS:** TCA |
+| Neuromodulator | TCA, before prokinetic (Statement 9) | Second line (after EGD and other tests, if not yet done), with or without brain–gut behavior therapy. **PDS:** early satiety → 5-HT₁A agonist (tandospirone, buspirone); weight loss → mirtazapine; pain or postprandial fullness → TCA. **EPS:** TCA |
 | Herbal medicine | Not routinely (Statement 12) | First-line option if established safety and efficacy (STW 5, STW 5-II, rikkunshito, peppermint oil/caraway oil) |
 | Gastric-emptying test | Not routine (Statement 13); only for predominant severe nausea and vomiting failing empiric therapy (Statement 14) | Consider in PDS not responding to the above (stop drugs affecting emptying first). Delayed → "PDS with delayed gastric emptying" → second-line prokinetic (e.g., prucalopride); "gastroparesis" reserved for predominant nausea or recurrent vomiting |
 

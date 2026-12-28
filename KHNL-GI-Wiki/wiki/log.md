@@ -6,6 +6,30 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-28] lint | Manual lint pass ($10 cap)
+
+**Ingest:** nothing qualified. `git pull --rebase` up to date; `git status` clean (no untracked `raw/` files); no source page carries `ingest: partial`. Every tier-1/2 `raw/` file maps to a source page except NCCN ×3 (EULA skip), IANS 2024 (no text layer) and the USMSTF twin copies; the rest are gated lectures (not auto-ingested). Backlog mode stays off.
+
+**Daily source fetch:** not run (manual pass, not the 06:00 cron).
+
+**Hygiene:** 0 unescaped alias pipes in tables; no `.DS_Store`.
+
+**Quality review** (`review-queue.py`): all `review+verify` and `verify-only` rows still cite an NCCN source page (EULA decision pending) → skipped; worked the oldest `re-review` rows.
+
+- [[centrally-mediated-abdominal-pain-syndrome]]: re-reviewed (sonnet) against Rome V 2026 centrally mediated GI pain (Fukudo), AGA 2021 chronic GI pain CPU and Rome V 2026 overview. `quality_reviewed:` + `verified:` 2026-12-28.
+  - **Gaps filled (minor):** low-dose naltrexone as a possible analgesic in painful DGBI (no dose given, AGA p5); hypnotherapy trial evidence; cognitive behavioral therapy 4–12 sessions, therapy choice left to the mental health provider; AGA patient-communication messages. **Fidelity (minor):** BPA 4 scope = nonpharmacologic therapies; centrally targeted treatment includes other brain–gut therapies; long-term opioids often don't improve pain/function; "half failed Rome IV" scoped to the 103-patient clinic cohort; 0.02%/0.11% labelled internet-survey prevalence; Rome Clinical Criteria allow lower frequency.
+  - **Verification:** ~130 claims, 0 page findings (venlafaxine >150 mg/d read off rendered Fukudo p7). Gate: NOMATCH ×1 (CBT 4–12 sessions) confirmed by verifier, AGA p4.
+  - **Fix every copy:** [[rome-v-2026-centrally-mediated-gi-pain]] L75 psychodynamic therapy "appears" particularly helpful after sexual abuse (hedge restored, Fukudo p8; flagged and quoted by the verifier) → source `verified:` 2026-12-28. No card copies.
+- [[functional-dyspepsia]]: re-reviewed (sonnet) against ACG/CAG 2017, Rome V 2026 gastroduodenal + overview, AGA 2021, ACG 2022 gastroparesis, ACG 2024 *H. pylori*. `quality_reviewed:` + `verified:` 2026-12-28.
+  - **Gaps filled:** test of cure in everyone ≥4 weeks after eradication (management, ACG 2024 key concept 4); ACG/CAG dyspepsia definition (epigastric pain ≥1 month); Rome clinical criteria's 8 weeks waivable once other disorders are excluded. Reviewer's added EGD-age bullet removed again in the main thread — the age-60 rule lives on [[dyspepsia]] (one home per fact); the pointer stays.
+  - **Fidelity (minor):** heartburn subgroup wording ("more prominent heartburn-related symptoms"); daily/intractable vomiting "may be gastroparesis"; prokinetic dose limits credited to Statement 5 only; Rome V neuromodulators after EGD/other tests if not yet done; Rome V severity profile "may also be applied" to other DGBI.
+  - **Verification:** ~130 claims, 0 findings (Figure 2 flowchart, ≥/</≤ lines 40–43, 47, 73, 168 read off rendered pages). Gate: 0 ABSENT/OTHER/NOMATCH. Source-internal inconsistency noted by the verifier: ACG/CAG Statement 8 text RR 0.87 (0.82–0.94) vs Table 5 0.83 (0.77–0.89); page follows the text.
+  - **Fix every copy:** card file `functional-dyspepsia` Back Extra heartburn and vomiting lines aligned to the page; `page_updated:` left unbumped.
+
+**Triage carried from 2026-12-27:** [[extraesophageal-reflux]] L193 "anti-reflux surgery only with clear, objectively defined GERD" — ACG 2021 extraesophageal Rec 6 (Conditional, Low) reads "only recommended in patients with objective evidence of reflux" → supported; no change.
+
+---
+
 ## [2026-12-27] update | Card pass — dedup, re-carding of re-verified pages, card quality review
 
 **Dedup:** 5 candidate pairs, all marked distinct (different disease or different fact): functional dysphagia vs globus (IEM), hepatic hydrothorax vs PSC (transplant MELD), IBD pregnancy vs IBD skin-cancer screening, PSC biopsy vs ABCB4, PBC vs PSC (transplant MELD). 0 candidates left.

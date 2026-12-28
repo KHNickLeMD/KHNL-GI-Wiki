@@ -3,9 +3,9 @@ title: "Centrally Mediated Abdominal Pain Syndrome"
 category: disease-script
 tags: [caps, abdominal-pain, dgbi, central-sensitization, neuromodulators, chronic-pain, rome-v]
 created: 2026-11-14
-updated: 2026-11-21
-quality_reviewed: 2026-11-21
-verified: 2026-11-21
+updated: 2026-12-28
+quality_reviewed: 2026-12-28
+verified: 2026-12-28
 sources: [rome-v-2026-centrally-mediated-gi-pain, rome-v-2026-dgbi, aga-2021-chronic-gi-pain-dgbi]
 ---
 
@@ -41,7 +41,7 @@ sources: [rome-v-2026-centrally-mediated-gi-pain, rome-v-2026-dgbi, aga-2021-chr
 
 **Timing:** criteria fulfilled for the **last 3 months**, with symptom onset **at least 6 months** before diagnosis.
 
-**In clinical practice — Rome Clinical Criteria** ([[rome-v-2026-dgbi]], Table 3): Rome V recommends these over the research criteria above. The qualitative features must be met and symptoms must be bothersome enough to seek care or interfere with daily activity and quality of life; the **6-month duration is not required — 8 weeks is suggested** to exclude other diagnoses (shorter when the clinician is satisfied that evaluation excludes other disorders). Full framework: [[disorders-of-gut-brain-interaction#Rome Clinical Criteria (New in Rome V)]].
+**In clinical practice — Rome Clinical Criteria** ([[rome-v-2026-dgbi]], Table 3): Rome V recommends these over the research criteria above. The qualitative features must be met and symptoms must be bothersome enough to seek care or interfere with daily activity and quality of life; a frequency below the research threshold is permitted; the **6-month duration is not required — 8 weeks is suggested** to exclude other diagnoses (shorter when the clinician is satisfied that evaluation excludes other disorders). Full framework: [[disorders-of-gut-brain-interaction#Rome Clinical Criteria (New in Rome V)]].
 
 **Operative definitions printed with the criteria:**
 
@@ -57,14 +57,14 @@ sources: [rome-v-2026-centrally-mediated-gi-pain, rome-v-2026-dgbi, aga-2021-chr
 - Chronic abdominal pain affects up to approximately **20%** of DGBI patients in some series referred to specialty practices and emergency facilities. Most have severe, nearly constant pain linked to eating or defecation, so the constancy excludes IBS and dyspepsia — the group Rome V widened the definition to capture.
 
 > [!pearl] Category B is the group that used to fall through the cracks
-> Half of patients referred for chronic continuous abdominal pain failed Rome IV CAPS criteria only because eating, defecation or menses modified the pain — yet they were otherwise indistinguishable from strict CAPS. Rome V admits them as **category B**, which is five times as common as the traditional diagnosis ([[rome-v-2026-centrally-mediated-gi-pain]]).
+> In a 103-patient neurogastroenterology clinic cohort, half of those with chronic continuous abdominal pain failed Rome IV CAPS criteria only because eating, defecation or menses modified the pain — yet they were otherwise indistinguishable from strict CAPS. Rome V admits them as **category B**, which is five times as common as the traditional diagnosis ([[rome-v-2026-centrally-mediated-gi-pain]]).
 
 ### Severity Assessment
 
 - Rome V gives **no severity score or staging** for CAPS; the criteria themselves require that pain limit daily functioning. Treatment and referral are matched to severity and disability ([[#The Consultation Itself]]).
 - Markers of burden to probe:
   - **Suicidal ideation** — chronic abdominal pain may be an independent risk factor, particularly in women; risk rises with **unemployment, poor sleep, a feeling of helplessness, and use of illicit drugs for pain control**.
-  - **Opioid exposure** — up to **two-thirds** of patients with CAPS have been or are being treated with opioids.
+  - **Opioid exposure** — up to **two-thirds** of patients with CAPS have been or are being treated with opioids, although long-term opioid use in chronic visceral pain often does not improve pain, function or quality of life.
   - Anxiety is present in up to **40%** of patients with a DGBI; depression and anxiety independently predict pain reporting, especially in women.
   - **Post-traumatic stress disorder** is critical to probe during the interview — a history of abuse predicts poorer health status, greater health care use, greater disability and lower quality of life.
 
@@ -74,7 +74,7 @@ sources: [rome-v-2026-centrally-mediated-gi-pain, rome-v-2026-dgbi, aga-2021-chr
 |---|---|---|
 | Relationship to physiological events | **No association** | **Variable association** — pain intensity is modified by eating, defecation, menses |
 | Pain | Continuous | Continuous (**unlike IBS**) |
-| Prevalence | 0.02% | 0.11% |
+| Population prevalence (26-country internet survey) | 0.02% | 0.11% |
 | Presumed drug response | **Centrally acting neuromodulators** | Central **and** peripheral neuromodulators (antispasmodics, laxatives) |
 | Gut-directed drugs (probiotics, antibiotics, secretagogues, bile acid sequestrants, serotonin antagonists) | **Likely ineffective** | **Possible partial effect** |
 
@@ -142,7 +142,7 @@ sources: [rome-v-2026-centrally-mediated-gi-pain, rome-v-2026-dgbi, aga-2021-chr
 
 ### Pharmacotherapy
 
-- **Central neuromodulators are the primary pharmacologic agents** for chronic moderate-to-severe pain, and CAPS in general requires centrally targeted medication — including in category B.
+- **Central neuromodulators are the primary pharmacologic agents** for chronic moderate-to-severe pain, and CAPS in general requires centrally targeted treatment (central neuromodulators or other brain–gut axis therapies) — including in category B.
 - **Counsel on the time course up front:** adverse effects are usually immediate over the first several days and diminish over a week or so, while **the pain benefit may take several weeks**.
 
 | Line | Agent | Rome V 2026 dose (CAPS) | AGA 2021 dose (painful DGBI) | Notes |
@@ -159,21 +159,22 @@ sources: [rome-v-2026-centrally-mediated-gi-pain, rome-v-2026-dgbi, aga-2021-chr
 | Ancillary | Selective serotonin reuptake inhibitors (SSRIs) | — | — | **Typically not helpful for CAPS pain**, but can improve anxiety-related symptoms to augment a low-dose TCA or SNRI, and can help constipation |
 
 - **Two dose sources disagree.** AGA 2021 sets lower TCA and duloxetine ceilings and a higher mirtazapine range for painful DGBI in general ([[aga-2021-chronic-gi-pain-dgbi]], Table 2); Rome V 2026 gives the CAPS-specific doses ([[rome-v-2026-centrally-mediated-gi-pain]]). AGA's start-low titration table and side-effect profiles: [[disorders-of-gut-brain-interaction#Gut–Brain Neuromodulators]].
+- **Low-dose naltrexone** may have analgesic effects in painful DGBI without GI side effects (no dose given; [[aga-2021-chronic-gi-pain-dgbi]]).
 - **Augmentation** = add a second centrally acting agent, a peripherally acting agent, or a brain–gut behavioural treatment, then the antidepressant dose may be lowered. Know each agent's adverse-effect profile and watch for **serotonin syndrome**.
 - **Relapse prevention:** continuing a neuromodulator **beyond achieving clinical benefit** reduces relapse or recurrence, as does continuing or starting a brain–gut therapy.
 
 > [!pitfall] Do not reach for analgesics or opioids
-> Acetaminophen, aspirin and non-steroidal anti-inflammatory drugs **offer little benefit** in chronic pain conditions. **Narcotic analgesics must be avoided in CAPS** — the risks are addiction and the development of [[narcotic-bowel-syndrome]] ([[rome-v-2026-centrally-mediated-gi-pain]]).
+> Acetaminophen, aspirin and non-steroidal anti-inflammatory drugs **offer little benefit** in chronic pain conditions. **Narcotic analgesics must be avoided in CAPS** — the risks are addiction and the development of narcotic bowel syndrome ([[rome-v-2026-centrally-mediated-gi-pain]]).
 
 - **Already on opioids at referral:** prescribe responsibly via multidisciplinary collaboration — monitoring efficacy, side effects and abuse potential — until other pain management is in place and they can be discontinued; tramadol counts as an opioid ([[aga-2021-chronic-gi-pain-dgbi]], Best Practice Advice 3).
 
 ### Brain–Gut Behavioral Therapies
 
-Candidacy rules, referral pathway and modality detail live on [[brain-gut-behavioral-therapy]]. AGA 2021 (Best Practice Advice 4) says to consider them routinely and raise them early in care, across painful DGBI including CAPS. What Rome V adds for CAPS:
+Candidacy rules, referral pathway and modality detail live on [[brain-gut-behavioral-therapy]]. AGA 2021 (Best Practice Advice 4) says to consider nonpharmacologic therapies routinely and ideally raise them early in care; brain–gut therapies can be used across painful DGBI including CAPS, with the choice of modality deferred to the mental health provider ([[aga-2021-chronic-gi-pain-dgbi]]). Modality detail for CAPS:
 
-- **Cognitive behavioral therapy (CBT)** — well supported in refractory DGBI (most robust data in IBS and several chronic pain conditions); two components: **psychoeducation** (how cognitive-affective processes and behaviors amplify pain) then **skills training** (relaxation to modify arousal and muscle tension, attentional shifting, distraction). Targets pain catastrophizing and unhelpful worry. **Digital delivery is showing promise** for access.
-- **Psychodynamic interpersonal therapy** — focuses on emotional state rather than thought process, and on how prior experience shapes coping; **particularly helpful in patients reporting a history of sexual abuse**.
-- **Gut-focused hypnotherapy** — accumulating evidence of effect in functional abdominal pain or IBS; postulated mechanisms: relaxation, induced somatosensory experiences, a sense of control over the gut, and altered perceptual experience of symptoms via guided imagery and post-hypnotic suggestion.
+- **Cognitive behavioral therapy (CBT)** — well supported in refractory DGBI (most robust data in IBS and several chronic pain conditions); two components: **psychoeducation** (how cognitive-affective processes and behaviors amplify pain) then **skills training** (relaxation to modify arousal and muscle tension, attentional shifting, distraction). Targets pain catastrophizing and unhelpful worry. **Digital delivery is showing promise** for access. A brief course: 4–12 sessions ([[aga-2021-chronic-gi-pain-dgbi]]).
+- **Psychodynamic interpersonal therapy** — focuses on emotional state rather than thought process, and on how prior experience shapes coping; **appears particularly helpful in patients reporting a history of sexual abuse**.
+- **Gut-focused hypnotherapy** — accumulating evidence of effect in functional abdominal pain or IBS; postulated mechanisms: relaxation, induced somatosensory experiences, a sense of control over the gut, and altered perceptual experience of symptoms via guided imagery and post-hypnotic suggestion. AGA 2021 cites randomized trial evidence in CAPS ([[aga-2021-chronic-gi-pain-dgbi]]).
 - **Mindfulness-based stress reduction** and acceptance-based approaches — greater acceptance of pain is associated with lower pain intensity, less pain-related anxiety and avoidance, less disability and better work status.
 
 ### Neuromodulation and Procedures
@@ -188,6 +189,8 @@ Candidacy rules, referral pathway and modality detail live on [[brain-gut-behavi
 ### The Consultation Itself
 
 - Treatment principles: base treatment on **symptom severity and degree of disability**; know when to refer to a **mental health professional**; know when to refer to a **multidisciplinary DGBI or pain treatment centre**; be aware of sociocultural bias; **recommend face-to-face rather than virtual appointments**.
+- **Tell the patient** ([[aga-2021-chronic-gi-pain-dgbi]]): the pain is real · sensory signals are processed and modulated in the brain · peripheral factors can increase it · it is modifiable.
+- **Avoid** saying the patient "shouldn't be in so much pain", or continuing to order tests to find the "cause" ([[aga-2021-chronic-gi-pain-dgbi]]).
 - Eleven physician behaviours are named: listen actively · accept CAPS as a true disorder · offer empathy · use a questioning style and non-verbal messages · validate · set realistic treatment goals · educate · reassure · negotiate · maintain boundaries · be aware of time constraints.
 - Patient-side requirements: **realistic expectations** about managing a chronic disorder, readiness to enter a therapeutic relationship, and **readiness to share responsibility for care** — shared responsibility improves clinical outcomes.
 - **Close follow-up is central to reducing unnecessary health care utilization.**

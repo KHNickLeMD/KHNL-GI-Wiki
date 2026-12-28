@@ -3,9 +3,9 @@ title: "Centrally Mediated Disorders of Gastrointestinal Pain (Rome V, 2026)"
 category: source
 tags: [rome-v, dgbi, abdominal-pain, caps, abdominal-migraine, narcotic-bowel-syndrome, neuromodulators, central-sensitization]
 created: 2026-11-14
-updated: 2026-11-20
+updated: 2026-12-28
 sources: []
-verified: 2026-11-20
+verified: 2026-12-28
 raw: "GI Guidelines/Other/Rome V 2026 Centrally Mediated Disorders of GI Pain (Fukudo).pdf"
 ---
 
@@ -72,7 +72,7 @@ Footnotes as printed: physiological events may include **eating, defecation, men
 
 ### D1 — non-pharmacologic treatment
 
-- Brain–gut behavioural therapies: **cognitive behavioral therapy (CBT)**, **psychodynamic interpersonal therapy** (particularly helpful where there is a history of sexual abuse), **gut-focused hypnotherapy**, **mindfulness-based stress reduction** and acceptance-based approaches.
+- Brain–gut behavioural therapies: **cognitive behavioral therapy (CBT)**, **psychodynamic interpersonal therapy** (appears particularly helpful where there is a history of sexual abuse), **gut-focused hypnotherapy**, **mindfulness-based stress reduction** and acceptance-based approaches.
 - **Neurolytic celiac plexus blockade should be abandoned in benign diseases.**
 - **Spinal cord stimulation** may have a role after failed medical therapy, but **a specific clinical recommendation cannot be made**.
 - Transcranial direct current stimulation (1–2 mA) can be tried — inexpensive, no major adverse effects. Transcutaneous electrical nerve stimulation results are indeterminate.
