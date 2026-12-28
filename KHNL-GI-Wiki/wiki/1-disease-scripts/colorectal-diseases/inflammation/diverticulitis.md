@@ -4,7 +4,8 @@ category: disease-script
 tags: [diverticulitis, diverticular-disease, colorectal, antibiotics, hinchey, scad, sudd]
 created: 2026-07-23
 updated: 2026-12-28
-quality_reviewed: 2026-11-21
+quality_reviewed: 2026-12-28
+verified: 2026-12-28
 sources: [acg-2026-diverticulitis, aga-2021-colonic-diverticulitis, aga-2015-acute-diverticulitis, sis-2024-intra-abdominal-infection, idsa-2024-ciai-risk-imaging-microbiology, fiesole-2026-diverticular-disease]
 ---
 
@@ -123,7 +124,7 @@ Inflammation in and around a colonic diverticulum. Lifetime risk ~3% (men) / 5% 
   - Immunocompetent · outpatient · no evidence of complicated disease · hemodynamically stable · no systemic inflammatory response (fever, tachycardia, leukocytosis) · not medically frail · tolerating oral intake · no recent antibiotic use · reliable follow-up + adequate social support.
 - **Antibiotics reasonable with** (ACG Table 6): immunocompromise · frailty · significant comorbidities · clinical deterioration or persistent/worsening symptoms · inability to tolerate oral intake · vomiting · markedly elevated CRP · higher-risk imaging (fluid collection, longer inflamed segment) · inadequate outpatient support/follow-up. Cut-points: [[#Severity Assessment]].
 - **Complicated diverticulitis → antibiotics** (AGA 2021 BPA 7; also mandatory with systemic inflammation, abscess, perforation, or obstruction).
-- **Outpatient regimens** (usual duration 4–7 days; AGA 2021: can be longer):
+- **Outpatient regimens — acute uncomplicated diverticulitis, when antibiotics are used** (ACG Table 6; AGA 2021) (usual duration 4–7 days; AGA 2021: can be longer):
 
 | | Regimen |
 |---|---|
@@ -137,13 +138,13 @@ Inflammation in and around a colonic diverticulum. Lifetime risk ~3% (men) / 5% 
   - Abscess: antibiotics first-line; **consider radiology-guided percutaneous drainage if >3–4 cm**. Surgery for persistent or recurring abscess, abscess not drainable percutaneously, or ongoing communication with the bowel (Statement 6.3.1; moderate, strong).
   - Initial treatment conservative **except free perforation or symptomatic stricture**. Operate if hemodynamically unstable/septic, diffuse peritonitis, or conservative treatment fails (Statement 6.2.1; low, strong).
 - **Complicated disease needing drainage or surgery** — [[sis-2024-intra-abdominal-infection|Surgical Infection Society (SIS) 2024]] intra-abdominal infection guideline (includes acute diverticulitis):
-  - **Higher risk** = sepsis or septic shock by Surviving Sepsis Campaign criteria, or Acute Physiology and Chronic Health Evaluation (APACHE)-II ≥10 *(1-B)*.
+  - **Higher risk** = sepsis or septic shock by Surviving Sepsis Campaign criteria, or Acute Physiology and Chronic Health Evaluation (APACHE)-II ≥10 *(1-B)*; SIS also classes as higher risk: delayed or inadequate initial source control, postoperative infection, diffuse peritonitis, or multiple medical comorbidities (e.g., advanced age; malignancy; cardiovascular, hepatic or renal dysfunction; hypoalbuminemia).
   - **Source control within 12 hours** if lower risk; **within 6 hours** if higher risk with septic shock *(both 1-B)* — in septic shock from gastrointestinal perforation, survival was zero with operative delays >6 hours.
   - Higher risk with sepsis → start antimicrobials **within an hour** *(1-B)*.
   - **Duration after source control** (four days, incl. after percutaneous drainage): [[intra-abdominal-abscess#Antimicrobial therapy]].
-  - Empiric: cefepime + metronidazole, imipenem-cilastatin or meropenem, or piperacillin-tazobactam *(each 1-A)*. Lower-risk community-acquired → cefotaxime or ceftriaxone + metronidazole, or ertapenem *(1-A)*; serious β-lactam allergy (lower risk) → ciprofloxacin + metronidazole or moxifloxacin *(1-A)*.
-  - **Not empirically:** vancomycin or tigecycline *(each 1-B)*; anti-enterococcal cover in lower-risk community-acquired infection *(1-B)*, but suggested in higher-risk patients *(2-B)*; antifungals *(against: lower risk 2-B, higher-risk community-acquired 1-B)*.
-- **Diet:** clear liquids for the first few days may ease discomfort (AGA 2021 BPA 5; ACG 2026: no proof it speeds healing); advance as symptoms improve. **Unable to advance after 3–5 days → follow up immediately** (AGA 2021).
+  - Empiric, **higher risk**: cefepime + metronidazole, imipenem-cilastatin or meropenem, or piperacillin-tazobactam *(each 1-A)*. Lower-risk community-acquired → cefotaxime or ceftriaxone + metronidazole, or ertapenem *(1-A)*; serious β-lactam allergy (lower risk) → ciprofloxacin + metronidazole or moxifloxacin *(1-A)*.
+  - **Not empirically:** broader-spectrum or added anti-pseudomonal/anti-enterococcal agents in lower-risk community-acquired infection *(against, 1-A)*; vancomycin or tigecycline *(each 1-B)*; anti-enterococcal cover in lower-risk community-acquired infection *(1-B)*, but suggested in higher-risk patients *(2-B)*; antifungals *(against: lower risk 2-B, higher-risk community-acquired 1-B)*.
+- **Diet (uncomplicated):** clear liquids for the first few days may ease discomfort (AGA 2021 BPA 5; ACG 2026: no proof it speeds healing); advance as symptoms improve. **Unable to advance after 3–5 days → follow up immediately** (AGA 2021).
 
 ### Post-recovery colonoscopy
 
