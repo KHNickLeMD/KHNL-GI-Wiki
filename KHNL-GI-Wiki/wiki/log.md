@@ -23,6 +23,11 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
   - **Fidelity (minor):** ASGE 2026 gastric-variceal preferences scoped to cirrhosis; noncirrhotic portal hypertension / MASH reworded from "not indications" to open research questions (Delphi S47, S50); AGA expanded at first use.
   - **Verification:** ~140 claims, 1 minor finding confirmed (ASGE p12) and fixed — primary-prophylaxis evidence for unbled >10 mm varices is one 43-patient single-center RCT, not the whole meta-analysis + two RCTs. Signs/tables read off rendered pages (HVPG, APRI/FIB-4, Delphi platelet/INR and plateau criteria, coil sizing). Gate: 0 ABSENT/OTHER/NOMATCH.
   - **Fix every copy:** none found in `wiki/`.
+- [[hepatitis-c]]: re-reviewed (sonnet) against AASLD-IDSA 2023 (all tables/figures read rendered), AGA 2017 elastography, AGA 2019 DAA/HCC, AGA 2025 HBV reactivation, EASL 2024, ACLF 2026 consensus. `quality_reviewed:` + `verified:` 2026-12-28. No visuals added (Figure 2 flowchart already role-class + captioned).
+  - **Fixes (management):** removed the "one abnormal CTP variable does not make a patient decompensated" pitfall (a single moderate variable already scores class B) — replaced by a plain "score the full table" pointer to [[cirrhosis]]; post-SVR follow-up table now surfaces the AGA 2019 BPA 3 F3 → HCC surveillance exception to AASLD-IDSA "no follow-up"; DAAs in pregnancy may be considered case by case (AASLD-IDSA p9); AGA 2017 post-SVR high-risk group includes suspected advanced fibrosis before therapy. **Minor:** CDC <0.1% prevalence exception on the pregnancy row; EASL R21 wording; MINMON / EASL / HCC-rate text condensed (EASL R4 dropped — non-US, no decision here); MASLD, EASL expanded.
+  - **Verification:** ~180 claims, 0 findings. Gate: 0 ABSENT/OTHER; NOMATCH L160 (AGA 2019 BPA 10–11) and L237 (cyclosporine, AASLD-IDSA p11) confirmed by the verifier.
+  - **Fix every copy:** no copies in `wiki/` or card files.
+  - **Left for triage:** body still ~3,000 words (slim candidate); [[aasld-idsa-2011-hcv-genotype1]] is listed in Sources but no body line cites it.
 
 ---
 
