@@ -3,9 +3,9 @@ title: "Bile Duct Injury After Cholecystectomy"
 category: disease-script
 tags: [bile-duct-injury, cholecystectomy, biliary, strasberg, hepaticojejunostomy, bile-leak, ercp]
 created: 2026-11-11
-updated: 2026-11-22
-quality_reviewed: 2026-11-22
-verified: 2026-11-22
+updated: 2026-12-28
+quality_reviewed: 2026-12-28
+verified: 2026-12-28
 sources: [sages-ahpba-2025-bile-duct-injury, acg-2023-biliary-strictures, esge-2026-biliary-strictures]
 ---
 
@@ -137,7 +137,8 @@ Postcholecystectomy benign biliary stricture — the US and European guidelines 
 - **American College of Gastroenterology (ACG) 2023, Rec 4 (governs):** benign extrahepatic stricture → **fully covered self-expanding metal stent (fcSEMS) over multiple plastic stents (MPS)** in parallel, to reduce the number of procedures (conditional, low-quality evidence) ([[acg-2023-biliary-strictures|ACG 2023]]).
   - No randomized trials specifically in postcholecystectomy strictures; plastic stents may be preferable given **proximity to the hepatic hilum** and the potential for an fcSEMS to occlude an intrahepatic ductal system; observational data show comparable outcomes with fcSEMS and MPS.
   - **MPS still preferred** when the stricture is **within 1–1.5 cm of the hilum**, or an fcSEMS previously migrated or was not tolerated.
-- **European Society of Gastrointestinal Endoscopy (ESGE) 2026 differs:** **temporary MPS** first-line; fcSEMS only if the stricture is **>2 cm distally from the main hepatic confluence** or the patient is **noncompliant with repeated [[ercp|endoscopic retrograde cholangiopancreatography (ERCP)]]s** (conditional, very low quality of evidence) ([[esge-2026-biliary-strictures|ESGE 2026]]). Rationale: these strictures sit close to the main hepatic confluence in almost half of cases, and MPS adapt to a confluence stricture.
+  - **Recurrence after fcSEMS removal:** MPS, vs repeat fcSEMS with longer dwell or surgical referral.
+- **European Society of Gastrointestinal Endoscopy (ESGE) 2026 differs:** **temporary MPS** first-line; fcSEMS can be considered if the stricture is **>2 cm distally from the main hepatic confluence** or the patient is **noncompliant with repeated [[ercp|endoscopic retrograde cholangiopancreatography (ERCP)]]s** (conditional, very low quality of evidence) ([[esge-2026-biliary-strictures|ESGE 2026]]). Rationale: these strictures sit close to the main hepatic confluence in almost half of cases, and MPS adapt to a confluence stricture.
 - **When to start endotherapy (benign biliary stricture):** liver tests persistently elevated for **more than a month** and/or **cholangitis** ([[esge-2026-biliary-strictures|ESGE 2026]]).
 
 | Postcholecystectomy series (cited by ESGE 2026) | Durability | Adverse events |
@@ -153,7 +154,7 @@ Postcholecystectomy benign biliary stricture — the US and European guidelines 
 > [!pearl] Neither stent strategy burns a bridge
 > Endoscopic retreatment was always possible after either strategy failed, and **neither precluded later surgery** ([[esge-2026-biliary-strictures|ESGE 2026]]).
 
-*Stent diameters, exchange intervals and dwell times: biliary stricture page, Benign Extrahepatic Stricture section.*
+*Stent diameters, exchange intervals and dwell times: [[biliary-stricture#Benign Extrahepatic Stricture|Benign Extrahepatic Stricture]].*
 
 ### Operative Approach
 

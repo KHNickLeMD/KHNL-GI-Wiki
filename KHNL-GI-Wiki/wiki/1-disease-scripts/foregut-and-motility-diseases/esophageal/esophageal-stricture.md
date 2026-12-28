@@ -3,10 +3,10 @@ title: "Esophageal Stricture"
 category: disease-script
 tags: [esophagus, stricture, dysphagia, peptic-stricture, eoe, fibrostenotic, dilation, narrow-caliber-esophagus]
 created: 2026-10-15
-updated: 2026-11-22
+updated: 2026-12-28
 sources: [acg-2025-eoe, asge-2014-dysphagia, acg-2025-egd-quality, aga-2024-esophageal-immunity-infection, aga-2022-personalized-gerd, aga-2021-malignant-alimentary-tract-obstruction, aga-2021-gi-perforations-endoscopic-management]
-quality_reviewed: 2026-11-22
-verified: 2026-11-22
+quality_reviewed: 2026-12-28
+verified: 2026-12-28
 ---
 
 A fixed structural narrowing of the esophageal lumen causing dysphagia. Benign inflammatory strictures come from collagen and fibrous tissue deposition after severe or chronic esophageal inflammation; malignant strictures from intrinsic luminal tumor growth or extrinsic compression ([[asge-2014-dysphagia]]).
@@ -51,7 +51,7 @@ A fixed structural narrowing of the esophageal lumen causing dysphagia. Benign i
   - **Severe** — may not be traversable
 - ⚠ Subjective. Objective diameter: **barium radiography**, or the **largest barium tablet** that passes ([[asge-2014-dysphagia]]). Diameter-to-diet thresholds (≤13 mm → dysphagia): [[esophageal-dilation#Before Dilating]].
 - **Retroflexion at the gastroesophageal junction** helps estimate stricture diameter there ([[acg-2025-eoe]]).
-- EoE: stricture is the **S** of the EoE Endoscopic Reference Score (EREFS), graded **0 or 1** ([[acg-2025-egd-quality]]); full score on [[eosinophilic-esophagitis]].
+- EoE: stricture is the **S** of the EoE Endoscopic Reference Score (EREFS), graded **0 or 1** ([[acg-2025-egd-quality]]); if present, **also estimate the diameter in mm** ([[acg-2025-eoe]], Figure 2). Full score on [[eosinophilic-esophagitis]].
 
 ### Classification / Typing
 
@@ -89,7 +89,7 @@ A fixed structural narrowing of the esophageal lumen causing dysphagia. Benign i
 
 | Cause | Pointers |
 |---|---|
-| **Peptic stricture** | Reported as **up to 80% of benign esophageal strictures**; incidence falling with widespread proton pump inhibitor use. **Smooth, concentric, fixed narrowing**, usually lower esophagus, with or without esophagitis ([[asge-2014-dysphagia]], [[acg-2025-egd-quality]]) |
+| **Peptic stricture** | Reported as **up to 80% of benign esophageal strictures**; incidence falling with widespread [[proton-pump-inhibitors\|proton pump inhibitor (PPI)]] use. **Smooth, concentric, fixed narrowing**, usually lower esophagus, with or without esophagitis ([[asge-2014-dysphagia]], [[acg-2025-egd-quality]]) |
 | **Schatzki ring** | **Diaphragm-like web at the squamocolumnar junction**, usually marking the proximal margin of a hiatal hernia. ⚠ **Best detected on barium swallow** — may disappear with air insufflation at endoscopy. Associated with EoE in several studies → **esophageal biopsies should be considered if EoE is clinically suspected** ([[asge-2014-dysphagia]]) |
 | **[[eosinophilic-esophagitis\|EoE]]** | Focal stricture and/or narrow-caliber esophagus; rings, furrows, exudates ([[acg-2025-eoe]]) |
 | **Post-esophagectomy anastomotic stricture** | **9%–48%** after esophagectomy for esophageal cancer; diagnosed when a **standard flexible esophagoscope cannot pass the anastomosis**. Risk factors: anastomotic leak · ischemia · **stapled** (vs hand-sewn) anastomosis · **gastric pull-up** (vs colonic interposition) · cardiovascular disease · diabetes mellitus. Endoscopy also checks for **local cancer recurrence** ([[asge-2014-dysphagia]]) |
@@ -128,7 +128,7 @@ A fixed structural narrowing of the esophageal lumen causing dysphagia. Benign i
 
 ### Impedance Planimetry
 
-- [[flip-panometry|Endolumenal functional lumen imaging probe (EndoFLIP)]] measures wall compliance; **more sensitive than endoscopy** for fibrotic change in EoE ([[acg-2025-eoe]]).
+- [[flip-panometry|Endolumenal functional lumen imaging probe (EndoFLIP)]] measures wall compliance; **seems to be more sensitive than endoscopy** for fibrotic change in EoE ([[acg-2025-eoe]]).
 - Children: may help when the family is concerned about radiation — weigh sedation and endoscopy risks.
 - So far used mainly at specialty centers and in research.
 
@@ -188,7 +188,7 @@ A fixed structural narrowing of the esophageal lumen causing dysphagia. Benign i
 ### Peptic Stricture — Acid Suppression
 
 - **EGD quality indicator 23:** acid suppression recommended after dilation of a peptic stricture (no allergy or contraindication) — **performance target >98%**, process measure, grade **2B** ([[acg-2025-egd-quality]]).
-- Preferred: a [[proton-pump-inhibitors|proton pump inhibitor (PPI)]] or another potent acid suppressant. In a randomized double-blind trial, histamine-2 receptor antagonist therapy (ranitidine 150 mg twice daily) had a higher risk of persistent stricture and redilation than a PPI (omeprazole 20 mg daily) ([[acg-2025-egd-quality]]).
+- Preferred: a PPI or another potent acid suppressant. In a randomized double-blind trial, histamine-2 receptor antagonist therapy (ranitidine 150 mg twice daily) had a higher risk of persistent stricture and redilation than a PPI (omeprazole 20 mg daily) ([[acg-2025-egd-quality]]).
 - **Peptic stricture is an exception to weaning acid suppression** in [[gerd|gastroesophageal reflux disease (GERD)]] — these patients *"will require at least single-dose, long-term PPI therapy"* ([[aga-2022-personalized-gerd]]).
 
 ### Malignant Stricture

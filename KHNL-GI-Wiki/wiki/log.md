@@ -6,6 +6,29 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-28] lint | Quality review — release sweep ($10 cap)
+
+**Queue:** all 13 never-reviewed rows (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, colorectal-cancer, HDGC, li-rads, gastric-adenocarcinoma, cholangiocarcinoma, esophageal-cancer, …) cite an unverified NCCN source page → skipped (NCCN EULA bars LLM use; Nick's decision pending). Worked the next `re-review` rows.
+
+**Pages:**
+
+- [[hepatic-hydrothorax]]: re-reviewed (sonnet) against AASLD 2021, AGA 2025 ascites CPU, AGA 2021 gastric varices. `quality_reviewed:` + `verified:` 2026-12-28.
+  - **Fix (minor):** AASLD fluid-restriction line was incomplete — now ≤125 mmol/L **or rapid onset** (AASLD p8 text) plus the guidance statement that asymptomatic mild hyponatremia (126–135 mEq/L) needs only monitoring and water restriction (p13). Abbreviations SBE, MDRO expanded at first use; flowchart caption line 4 gained AGA.
+  - **Verification:** ~95 claims, 0 findings. Gate: 0 ABSENT/OTHER/NOMATCH (15 SIGN lines read off rendered pages by the verifier).
+  - **Fix every copy:** [[ascites]] L223 and [[aasld-2021-ascites-sbp-hrs]] L48 quote AASLD guidance statement 5 verbatim (≤125 mmol/L, moderate or severe) — correct, no change.
+  - **Triage:** AGA 2025 BPA 4 reads "refractory ascites and/or HH" in the abstract but "ascites and/or HH" in the body; page follows the body.
+- [[esophageal-stricture]]: re-reviewed (sonnet) against ASGE 2014 dysphagia, ACG 2025 EoE, AGA 2024 immunity/infection, AGA 2021 malignant obstruction. `quality_reviewed:` + `verified:` 2026-12-28.
+  - **Gap fill (minor):** EoE endoscopic stricture grading — if present, also estimate diameter in mm (ACG 2025 Figure 2). PPI expanded at first use, re-expansion removed.
+  - **Verification:** ~90 claims, 1 minor finding confirmed (ACG 2025 p17) and fixed — EndoFLIP only "seems to be" more sensitive than endoscopy for fibrotic change in EoE. Gate: 0 ABSENT/OTHER/NOMATCH.
+  - **Fix every copy:** same unhedged claim credited to ACG 2025 on [[esophageal-dilation]] L72 → hedged. [[flip-panometry]] L259 credits ASGE 2026 Part 2 (different source, its own wording) — left. No card copies.
+- [[bile-duct-injury]]: re-reviewed (sonnet) against SAGES-AHPBA 2025, ACG 2023 biliary strictures, ESGE 2026. `quality_reviewed:` + `verified:` 2026-12-28.
+  - **Gap fill (management):** ACG 2023 scenario (iv) — recurrence after fcSEMS removal → MPS (vs repeat fcSEMS with longer dwell or surgical referral) (PDF p8). **Fix (minor):** ESGE fcSEMS line overstated as "only if" → "can be considered" (ESGE p8). Plain-text pointer to the biliary-stricture stent section made a link.
+  - **Verification:** ~90 claims, 0 findings. Gate: 0 ABSENT/OTHER/NOMATCH.
+  - **Fix every copy:** [[biliary-stricture]] L178 had the same "fcSEMS only if … cannot return for repeat ERCPs" → "can be considered … noncompliant with repeated ERCPs" (checked against ESGE p8 with the passage open; `verified:` kept). No card copies.
+  - **Triage:** SAGES abstract says "low" certainty for KQ 1, recommendation boxes say "very low" (page follows the boxes). ESGE Table 1 Roux-en-Y hepaticojejunostomy drainage recommendations not checked against [[biliary-stricture]] / [[ercp]].
+
+---
+
 ## [2026-12-28] lint | 06:00 lint pass ($10 cap)
 
 **Daily source fetch:** nothing qualified. Every remaining `needed-sources.md` row is 🔒, 🌐, an NCCN file already in `raw/` (EULA skip), or a figure/image request, not a downloadable paper. Downloaded nothing.

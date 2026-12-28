@@ -175,7 +175,7 @@ Sensitivity for malignancy unless stated. ASGE figures are pooled within each of
 
 | Etiology | US guideline (governs) | ESGE 2026 |
 |---|---|---|
-| Postcholecystectomy | ACG Rec 4 (fcSEMS); ACG notes no randomized trials here and that PS may be preferable given proximity to the hilum | **Differs:** MPS first; fcSEMS only if >2 cm distal to the main hepatic confluence or the patient cannot return for repeat ERCPs (conditional, very low) |
+| Postcholecystectomy | ACG Rec 4 (fcSEMS); ACG notes no randomized trials here and that PS may be preferable given proximity to the hilum | **Differs:** MPS first; fcSEMS can be considered if >2 cm distal to the main hepatic confluence or the patient is noncompliant with repeated ERCPs (conditional, very low) |
 | Chronic pancreatitis | ACG Rec 4 (fcSEMS) | Concordant: fcSEMS 6–12 months |
 | Post–liver transplant, anastomotic | ASGE 2023 Rec 2 (cSEMS) — see [[#Post–Liver Transplant Biliary Stricture]] | Differs: MPS or fcSEMS |
 | Post–liver transplant, nonanastomotic | AASLD/AST 2025 Rec 22: initial management by endoscopic retrograde cholangiography and stenting if the locations are amenable (Strong, Level 4) ([[aasld-ast-2025-liver-transplant-graft-complications]]) | MPS with balloon dilation if needed, when endoscopically amenable (conditional, very low) |

@@ -3,10 +3,10 @@ title: "Hepatic Hydrothorax"
 category: disease-script
 tags: [hepatology, cirrhosis, portal-hypertension, ascites, pleural-effusion, thoracentesis, tips, liver-transplantation, spontaneous-bacterial-empyema]
 created: 2026-10-08
-updated: 2026-11-22
+updated: 2026-12-28
 sources: [aasld-2021-ascites-sbp-hrs, aga-2025-ascites-cirrhosis, baveno-viii-2026-portal-hypertension, aasld-2024-aclf, aga-2021-bleeding-gastric-varices]
-quality_reviewed: 2026-11-22
-verified: 2026-11-22
+quality_reviewed: 2026-12-28
+verified: 2026-12-28
 ---
 
 *Hepatic hydrothorax (HH): a pleural effusion occurring in [[portal-hypertension|portal hypertension]] without another cause (heart failure, lung disease, malignancy) ([[aga-2025-ascites-cirrhosis]]); transudative ([[aasld-2021-ascites-sbp-hrs]]). Ascitic fluid is drawn from the peritoneal cavity through diaphragmatic defects by negative intrathoracic pressure at inspiration; prevalence in [[cirrhosis|cirrhosis]] 4%–12% ([[aasld-2021-ascites-sbp-hrs]]).*
@@ -45,7 +45,7 @@ verified: 2026-11-22
   - 90-day mortality after hospitalization with HH **74%**, despite mean MELD 14 (which predicts 6%–8%) ([[aasld-2021-ascites-sbp-hrs]]).
   - 1-year mortality **20%–50%**; HH is independently associated with significantly higher mortality than ascites regardless of MELD, and with a **>4-fold increase in mortality vs refractory ascites** ([[aga-2025-ascites-cirrhosis]]).
 - **HH causes symptoms at much lower fluid volumes than ascites** — dyspnea rather than distention ([[aga-2025-ascites-cirrhosis]]).
-- Complications: spontaneous bacterial empyema, progressive respiratory failure, trapped lung, and thoracentesis complications (pneumothorax, bleeding) ([[aasld-2021-ascites-sbp-hrs]]).
+- Complications: spontaneous bacterial empyema (SBE), progressive respiratory failure, trapped lung, and thoracentesis complications (pneumothorax, bleeding) ([[aasld-2021-ascites-sbp-hrs]]).
 
 ### Classification / Typing
 
@@ -53,7 +53,7 @@ verified: 2026-11-22
 |---|---|---|
 | Hepatic hydrothorax | Transudative pleural effusion in portal hypertension, other causes excluded | Sodium restriction + diuretics; therapeutic thoracentesis if symptomatic |
 | **Refractory HH** | HH **unresponsive to salt restriction and diuretic therapy** that requires therapeutic thoracentesis ([[aga-2025-ascites-cirrhosis]] Table 1) | Serial thoracentesis, [[tips\|transjugular intrahepatic portosystemic shunt (TIPS)]] referral, [[liver-transplantation\|liver transplantation (LT)]] evaluation |
-| Spontaneous bacterial empyema (SBE) | Pleural fluid neutrophils **>250/mm³**, with or without culture positivity, without an alternative infectious source ([[aga-2025-ascites-cirrhosis]]) | Empirical intravenous (IV) antibiotics; no chest tube |
+| SBE | Pleural fluid neutrophils **>250/mm³**, with or without culture positivity, without an alternative infectious source ([[aga-2025-ascites-cirrhosis]]) | Empirical intravenous (IV) antibiotics; no chest tube |
 
 - **First decompensating event.** Clinically evident ascites **or hepatic hydrothorax** caused by portal hypertension defines first decompensation, alongside variceal bleeding and overt [[hepatic-encephalopathy|hepatic encephalopathy]] (West Haven grade ≥II) — [[baveno-viii-2026-portal-hypertension|Baveno VIII]] 3.3 (level of evidence [LoE] 2).
 
@@ -68,7 +68,7 @@ Consider another cause — particularly when the serum-to-pleural-fluid albumin 
 - Malignancy
 - Cardiopulmonary causes — heart failure, lung disease ([[aga-2025-ascites-cirrhosis]])
 - Coexisting cirrhosis-related pulmonary disease — [[hepatopulmonary-syndrome-portopulmonary-hypertension|hepatopulmonary syndrome and portopulmonary hypertension]] are evaluated alongside HH in respiratory failure ([[aasld-2024-aclf]])
-- Spontaneous bacterial empyema — infection of the HH, not an alternative to it
+- SBE — infection of the HH, not an alternative to it
 
 ## Diagnostics
 
@@ -84,10 +84,10 @@ Consider another cause — particularly when the serum-to-pleural-fluid albumin 
 
 ### Spontaneous Bacterial Empyema (SBE)
 
-AASLD 2021 manages SBE within its SBP section; MDRO regimens and culture technique: [[spontaneous-bacterial-peritonitis]] ([[aasld-2021-ascites-sbp-hrs]]).
+AASLD 2021 manages SBE within its SBP section; multidrug-resistant organism (MDRO) regimens and culture technique: [[spontaneous-bacterial-peritonitis]] ([[aasld-2021-ascites-sbp-hrs]]).
 
 - **Pleural fluid PMN >250/mm³ → start IV antibiotics empirically**, before culture results.
-- **Community-acquired → IV third-generation cephalosporin**; example IV cefotaxime 2 g every 12 hours where multidrug-resistant organisms (MDRO) are not prevalent.
+- **Community-acquired → IV third-generation cephalosporin**; example IV cefotaxime 2 g every 12 hours where MDROs are not prevalent.
 - **Health care–associated or nosocomial infection, recent broad-spectrum antibiotic exposure, or sepsis/septic shock on admission → broad-spectrum antibiotics first line.**
 - **Duration 5–7 days** (stated in the SBP section).
 - **Repeat thoracentesis 2 days after starting antibiotics.** PMN decrease **<25% from baseline = lack of response** → broaden coverage and evaluate for secondary bacterial peritonitis. Repeat tap may be unnecessary if an organism is isolated, it is susceptible to the antibiotic used, and the patient is improving.
@@ -114,14 +114,14 @@ flowchart TD
 *Hepatic hydrothorax management*
 *Source: built from the AASLD 2021 hepatic hydrothorax section (text and guidance statements) and AGA 2025 BPA 1, 4, 5, 7 and Table 1 (neither has an HH flowchart)*
 *[[aasld-2021-ascites-sbp-hrs|AASLD 2021 Ascites, SBP and HRS Guidance]] · [[aga-2025-ascites-cirrhosis|AGA 2025 CPU Ascites in Cirrhosis]]*
-*HH = hepatic hydrothorax · AASLD = American Association for the Study of Liver Diseases · BPA = Best Practice Advice · MELD = Model for End-Stage Liver Disease · LT = liver transplantation · TIPS = transjugular intrahepatic portosystemic shunt*
+*HH = hepatic hydrothorax · AASLD = American Association for the Study of Liver Diseases · AGA = American Gastroenterological Association · BPA = Best Practice Advice · MELD = Model for End-Stage Liver Disease · LT = liver transplantation · TIPS = transjugular intrahepatic portosystemic shunt*
 
 ### First-Line Medical Therapy
 
 - **Sodium restriction + diuretics at the lowest effective dose**, escalated by symptoms, weight, urine output and electrolyte/renal monitoring; dietitian referral; identify and address triggers of decompensation ([[aga-2025-ascites-cirrhosis]] BPA 1). AASLD: initial management similar to that of ascites; first-line = sodium restriction + diuretics plus thoracentesis as required ([[aasld-2021-ascites-sbp-hrs]]).
 - **Sodium ideally <2,000 mg/day** ([[aga-2025-ascites-cirrhosis]]); AASLD: 2 g or 90 mmol/day ([[aasld-2021-ascites-sbp-hrs]]).
 - Diuretics as for ascites — combined furosemide + spironolactone (**40:100 ratio**), spironolactone 100 mg + furosemide 40 mg daily to start ([[aga-2025-ascites-cirrhosis]]); AASLD: spironolactone with or without furosemide, same starting doses ([[aasld-2021-ascites-sbp-hrs]]); titration, ranges and weight-loss targets: [[ascites]].
-- **Fluid restriction not needed** absent significant hyponatremia ([[aga-2025-ascites-cirrhosis]]); AASLD (for ascites) sets it at moderate or severe hyponatremia, **serum sodium ≤125 mmol/L**.
+- **Fluid restriction not needed** absent significant hyponatremia ([[aga-2025-ascites-cirrhosis]]); AASLD (for ascites) recommends it at **serum sodium ≤125 mmol/L or with rapid onset** of hyponatremia; its guidance statements also name water restriction for asymptomatic mild hyponatremia (126–135 mEq/L) ([[aasld-2021-ascites-sbp-hrs]]).
 - **Do not over-restrict the diet** — often malnourished: **≥35 kcal/kg/day** (nonobese), protein **1.2–1.5 g/kg**, micronutrient repletion ([[aga-2025-ascites-cirrhosis]]).
 - Concurrent ascites: large-volume paracentesis (LVP) with IV [[albumin|albumin]] may improve ventilatory function, **but thoracentesis is generally also required** ([[aasld-2021-ascites-sbp-hrs]]).
 - **No data on intermittent albumin infusions in HH**; AASLD calls benefit plausible only if albumin improves ascites control.
