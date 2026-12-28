@@ -19,6 +19,10 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
   - **Fidelity (minor):** 51%/42% reporting figures re-denominated (of reports noting a hernia / esophagitis; ASGE p. text "noted in 61 … measured in only 31 (51%)").
   - **Verification:** ~120 claims, 0 management findings; 2 minor confirmed and fixed — Mermaid node "Symptomatic: offer repair" relabelled (asymptomatic objective-reflux/lung-transplant arrows end there); SAGES 2013 Guideline 11 scoped to **large** hernias and "supersedes" replaced by "older stance" (SAGES 2024 calls itself a complement, p2). All SAGES 2013 ⊕ grades and signs read off rendered pages. Gate: 0 ABSENT/OTHER; NOMATCH ×2 (L207 mesh, L234 Guideline 14) confirmed against SAGES 2024 p4 / SAGES 2013 p9.
   - **Fix every copy:** [[asge-2024-gerd]] L55 (51%/42% denominators) and [[sages-2013-hiatal-hernia]] L27, L229 (Guideline 11 "large") → both source pages `verified:` 2026-12-28; card file `hiatal-hernia` Back Extra "probably under 2% per year" (`page_updated:` left unbumped).
+- [[interventional-eus-vascular]]: re-reviewed (sonnet) against AGA 2023 CPU, Delphi 2026 EUS-PPG consensus and ASGE 2026 varices. `quality_reviewed:` + `verified:` 2026-12-28. No visuals added; both embedded AGA figures confirmed CC BY-NC-ND 4.0 (PDF p1), whole figures.
+  - **Fidelity (minor):** ASGE 2026 gastric-variceal preferences scoped to cirrhosis; noncirrhotic portal hypertension / MASH reworded from "not indications" to open research questions (Delphi S47, S50); AGA expanded at first use.
+  - **Verification:** ~140 claims, 1 minor finding confirmed (ASGE p12) and fixed — primary-prophylaxis evidence for unbled >10 mm varices is one 43-patient single-center RCT, not the whole meta-analysis + two RCTs. Signs/tables read off rendered pages (HVPG, APRI/FIB-4, Delphi platelet/INR and plateau criteria, coil sizing). Gate: 0 ABSENT/OTHER/NOMATCH.
+  - **Fix every copy:** none found in `wiki/`.
 
 ---
 

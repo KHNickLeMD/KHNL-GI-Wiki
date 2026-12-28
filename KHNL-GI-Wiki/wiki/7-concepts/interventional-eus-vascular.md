@@ -3,10 +3,10 @@ title: "Interventional EUS for Vascular Investigation and Therapy"
 category: concept
 tags: [eus, gastric-varices, coil-embolization, cyanoacrylate, eus-ppg, portal-pressure-gradient, portal-vein-sampling, pseudoaneurysm, splenic-artery-embolization, rectal-varices, portal-hypertension]
 created: 2026-07-23
-updated: 2026-11-22
+updated: 2026-12-28
 sources: [aga-2023-interventional-eus-vascular, wang-2026-eus-ppg-delphi-consensus, asge-2026-esophageal-gastric-varices]
-quality_reviewed: 2026-11-22
-verified: 2026-11-22
+quality_reviewed: 2026-12-28
+verified: 2026-12-28
 ---
 
 # Interventional EUS for Vascular Investigation and Therapy
@@ -43,7 +43,7 @@ verified: 2026-11-22
 
 - Gastric variceal hemorrhage is less prevalent than esophageal but often more severe and higher-mortality. **Cardiofundal varices (isolated gastric varices type 1 [IGV1], gastroesophageal varices type 2 [GOV2] — [[portal-hypertension|Sarin classification criteria]])** are the hardest endoscopic targets — large, awkwardly located, requiring a clear retroflexed field of view; intravascular needle placement during direct endoscopic injection (DEI) may be inaccurate.
 - **Why EUS guidance:** better injection precision (including during active bleeding when direct visualization fails), expands options to **hemostatic coils**, and gives **real-time Doppler feedback of hemostasis**.
-- **When to choose it** — for high-risk gastric varices (**>10 mm or previously bled**), American Society for Gastrointestinal Endoscopy (ASGE) 2026 suggests EUS-guided injection over DEI, cyanoacrylate **plus coils** over cyanoacrylate alone when feasible, and that EUS-guided injection be considered over retrograde transvenous obliteration (RTO) for initial management (all conditional, very low certainty); DEI if EUS is unavailable ([[asge-2026-esophageal-gastric-varices]]). Full pathway and workup: [[variceal-upper-gi-bleeding#Cardiofundal Varices (GOV2/IGV1)|cardiofundal varices on the variceal bleeding page]].
+- **When to choose it** — in cirrhosis with high-risk gastric varices (**>10 mm or previously bled**), American Society for Gastrointestinal Endoscopy (ASGE) 2026 suggests EUS-guided injection over DEI, cyanoacrylate **plus coils** over cyanoacrylate alone when feasible, and that EUS-guided injection be considered over retrograde transvenous obliteration (RTO) for initial management (all conditional, very low certainty); DEI if EUS is unavailable ([[asge-2026-esophageal-gastric-varices]]). Full pathway and workup: [[variceal-upper-gi-bleeding#Cardiofundal Varices (GOV2/IGV1)|cardiofundal varices on the variceal bleeding page]].
 - Coils: soft platinum wire with spaced synthetic fibers (interventional radiology [IR] embolization coils — Nester or MReye, Cook); intravascular placement is postulated to initiate thrombus and act as a scaffold for subsequently injected cyanoacrylate, potentially minimizing postprocedure embolic events ([[aga-2023-interventional-eus-vascular]]).
 
 > [!pitfall] Not FDA approved — decide as a team
@@ -51,7 +51,7 @@ verified: 2026-11-22
 
 ![[interventional-eus-2023-gastric-variceal-coiling-02.png|500x711]]
 *EUS-guided coil injection of gastric varices*
-*Source: figure 1 of the AGA 2023 Clinical Practice Update, open access (CC BY-NC-ND 4.0)*
+*Source: figure 1 of the American Gastroenterological Association (AGA) 2023 Clinical Practice Update, open access (CC BY-NC-ND 4.0)*
 *[[aga-2023-interventional-eus-vascular|AGA 2023 Clinical Practice Update on Interventional EUS for Vascular Investigation and Therapy]]*
 *A = cartoon of EUS-guided injection · B = endoscopic view of a large cardiofundal varix with stigmata (arrow) · C = EUS view with baseline Doppler flow · D = intravariceal needle delivery of a coil with diminished Doppler flow (arrow) · E = final intravariceal coil (arrow) · EUS = endoscopic ultrasound · GRS = gastro-renal shunt · IVC = inferior vena cava · LGV = left gastric vein · LRV = left renal vein · PV = portal vein · SV = splenic vein*
 
@@ -134,7 +134,7 @@ International expert modified-Delphi consensus on how to perform EUS-PPG accurat
 > [!pearl] Suspected presinusoidal portal hypertension → think EUS-PPG
 > EUS-PPG should be considered over HVPG when a presinusoidal cause is suspected (S3, 95% agreement): HVPG uses wedged hepatic vein pressure as a proxy and may underestimate portal pressure there; EUS-PPG measures the portal vein directly ([[wang-2026-eus-ppg-delphi-consensus]]).
 
-- Noncirrhotic portal hypertension and metabolic dysfunction-associated steatohepatitis (MASH; HVPG may underestimate portal pressure) are listed only as **future-research areas**, not indications (S47, S50).
+- **Future research, not settled:** EUS-PPG's role in diagnosing and managing noncirrhotic portal hypertension (S50); direct correlation with HVPG, e.g. in metabolic dysfunction-associated steatohepatitis (MASH), where HVPG may underestimate portal pressure (S47).
 
 **Pre-procedure:**
 - **Anesthesia:** should be **monitored anesthesia care or general anesthesia** to minimize discomfort and movement (S13). The authors note some centers routinely use moderate sedation, and no evidence yet favors anesthesia over conscious sedation.
@@ -186,7 +186,7 @@ International expert modified-Delphi consensus on how to perform EUS-PPG accurat
 ([[aga-2023-interventional-eus-vascular]] unless marked)
 
 - **Gastric variceal therapy:** technique is heterogeneous (varix vs perforator target, coil size/number, injectate) — consensus technique needed; larger multicenter data for technical success, safety, durability, generalizability; RCTs vs IR endovascular therapies (BRTO, TIPS); role in **primary prophylaxis** vs acute bleeding/secondary prophylaxis only; training pathways given how rare bleeding gastric varices are outside referral centers.
-  - Since AGA 2023, ASGE 2026 has applied its EUS-guided-injection preference to high-risk gastric varices that have not bled (>10 mm) (meta-analysis plus two RCTs) and suggested it be considered over RTO for initial management (one multicenter propensity-matched analysis); both very low certainty ([[asge-2026-esophageal-gastric-varices]]).
+  - Since AGA 2023, ASGE 2026 has applied its EUS-guided-injection preference to high-risk gastric varices that have not bled (>10 mm) (the primary-prophylaxis evidence is one small single-center RCT; the meta-analysis and second RCT addressed high-risk varices more broadly) and suggested it be considered over RTO for initial management (one multicenter propensity-matched analysis); both very low certainty ([[asge-2026-esophageal-gastric-varices]]).
 - **EUS-PPG:** whether the thresholds for portal hypertension (HVPG >5 mm Hg) and clinically significant portal hypertension (HVPG ≥10 mm Hg) hold when acquired by EUS rather than the standard percutaneous endovascular approach; whether general anesthesia (vs conscious sedation used for transjugular HVPG) shifts absolute hepatic and portal vein pressures; head-to-head EUS-PPG vs HVPG trials warranted.
 - Endosonographers should be trained in interventional EUS and operate as part of a **multidisciplinary team**.
 
