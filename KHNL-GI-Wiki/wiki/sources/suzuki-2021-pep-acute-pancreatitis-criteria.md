@@ -3,7 +3,8 @@ title: "Post-endoscopic Retrograde Cholangiopancreatography Pancreatitis Assesse
 category: source
 tags: [ercp, post-ercp-pancreatitis, pep, cotton-criteria, diagnostic-criteria, severity, cohort, pancreas]
 created: 2026-09-18
-updated: 2026-09-23
+updated: 2026-12-29
+verified: 2026-12-29
 sources: [asge-2023-post-ercp-pancreatitis, azuma-2026-cryoprevention-pep]
 raw: "GI Guidelines/Other/Cotton Consensus.pdf"
 ---
@@ -27,9 +28,9 @@ raw: "GI Guidelines/Other/Cotton Consensus.pdf"
 
 A prospective observational cohort at **five high-volume centers in Kyoto and Shiga prefectures, western Japan (February 2015 – May 2016)** that asked a definitional question: **how much post–endoscopic retrograde cholangiopancreatography (ERCP) pancreatitis (PEP) does the standard Cotton consensus definition miss?** Every patient undergoing an ERCP-related procedure had serum enzymes drawn at a fixed 2 h and 18 h (the following morning) post-procedure, and the same events were then classified twice — once by the **diagnostic criteria for acute pancreatitis (AP)** (the same 2-of-3 construct used for [[acute-pancreatitis|AP]] generally) and once by the **Cotton consensus criteria for PEP**.
 
-Of 2078 registered patients, 1932 were analyzed after excluding those who already had AP at the time of ERCP (74), those with prior biliary reconstruction (63), and those in whom the endoscope could not reach the papilla (9). **PEP occurred in 142 patients (7.3%) by AP criteria but only 87 (4.5%) by Cotton criteria** — a **38.7% shortfall**: more than a third of the patients who met the general definition of acute pancreatitis after ERCP were not counted as having PEP at all. Of the 55 missed, **45 failed the Cotton requirement for abdominal pain persisting beyond 24 h** and **10 failed the enzyme threshold** — they were captured by computed tomography (CT) findings instead.
+Of 2078 registered patients, 1932 were analyzed after excluding those who already had AP at the time of ERCP (74), those with prior biliary reconstruction (63), and those in whom the endoscope could not reach the papilla (9). **PEP occurred in 142 patients (7.3%) by AP criteria but only 87 (4.5%) by Cotton criteria** — a **38.7% shortfall**: more than a third of the patients who met the general definition of acute pancreatitis after ERCP were not counted as having PEP at all. Of the 55 missed, **45 did not have persistent abdominal pain** and **10 did not have significantly elevated serum amylase** (identified by computed tomography (CT) findings instead).
 
-Severity moved in the opposite direction from what the incidence gap would suggest. Graded by the **Japanese Ministry of Health, Labour and Welfare (MHLW) severity scoring system for AP**, severe PEP was **1.3% (25 patients)**, against **0.7% (13 patients)** by Cotton — because the MHLW system evaluates prognostic factors and CT grade **in the early phase and on repeated assessment**, whereas the Cotton severity bands are anchored to length of stay and therefore cannot grade a patient early. The two systems disagreed in both directions at the patient level: of the 117 rated **mild** by MHLW criteria, 50 were **not pancreatitis at all** by Cotton and 2 were **severe**; of the 25 rated **severe** by MHLW criteria, 5 were **not pancreatitis** by Cotton.
+Severe PEP was also more frequent by AP criteria. Graded by the **Japanese Ministry of Health, Labour and Welfare (MHLW) severity scoring system for AP**, severe PEP was **1.3% (25 patients)**, against **0.7% (13 patients)** by Cotton. The authors suggest the MHLW system, which evaluates prognostic factors and CT grade, **potentially** deemed more cases severe (or that early diagnosis and treatment helped); they note the Cotton criteria do not accurately evaluate severity in the early phase or allow repeated assessment. The two systems disagreed in both directions at the patient level: of the 117 rated **mild** by MHLW criteria, 50 were **not pancreatitis at all** by Cotton and 2 were **severe**; of the 25 rated **severe** by MHLW criteria, 5 were **not pancreatitis** by Cotton.
 
 Multivariable analysis identified six independent risk factors, several of which are not on the conventional list: **female sex, naïve papilla, surgically altered gastrointestinal (GI) anatomy, procedure time after reaching the papilla, pancreatic duct injection, and intraductal ultrasonography (IDUS)**. Notably, younger age, previous AP, normal serum bilirubin, and pancreatic guidewire passage — all conventional risk factors — were **not** independently significant in this cohort.
 
@@ -51,11 +52,11 @@ Multivariable analysis identified six independent risk factors, several of which
 2. **Abdominal pain lasting more than 24 h**
 3. **Characteristic findings of AP on CT** — focal or diffuse enlargement of the pancreas, heterogeneity of pancreatic parenchyma, peripancreatic stranding, pancreatic or peripancreatic fluid collections, pancreatic necrosis, peripancreatic fat necrosis. **Two expert radiological diagnosticians, blinded to clinical information, independently assessed the CT images.**
 
-**Where they diverge in practice:** the Cotton definition is an **AND** of pain, enzymes, and length of stay; the AP definition is a **2-of-3 OR** that admits CT. A patient with a painless enzyme rise and a positive CT is PEP by AP criteria and not PEP by Cotton; a patient whose pain settles inside 24 h is likewise not PEP by Cotton.
+**Where they diverge in practice:** the Cotton definition is an **AND** of pain, enzymes, and length of stay; the AP definition is a **2-of-3 OR** that admits CT. A patient with a painless enzyme rise and a positive CT is PEP by AP criteria and not PEP by Cotton.
 
 ### Severity — the MHLW (Japanese) scoring system used in this cohort
 
-Severity was graded by the **Japanese MHLW severity scoring system for AP (2008 revision)**, not by Cotton's fasting/length-of-stay bands and not by the Revised Atlanta Classification.
+Severity was graded by the **Japanese MHLW severity scoring system for AP (2008 revision)**, not by the Cotton severity grading and not by the Revised Atlanta Classification.
 
 **Prognostic factors — 1 point each:**
 
@@ -112,7 +113,7 @@ Severity was graded by the **Japanese MHLW severity scoring system for AP (2008 
 | **Female sex** | **2.239** | 1.546–3.243 | <0.001 |
 | **Surgically altered GI anatomy** | **2.538** | 1.342–4.802 | 0.004 |
 | **IDUS** | **1.641** | 1.024–2.629 | 0.040 |
-| **Procedure time after reaching the papilla** (per minute) | **1.009** | 1.001–1.017 | 0.035 |
+| **Procedure time after reaching the papilla** (unit not stated) | **1.009** | 1.001–1.017 | 0.035 |
 
 - **"Naïve papilla" was defined as a major papilla that has not undergone a prior endoscopic procedure** such as endoscopic sphincterotomy or endoscopic papillary balloon dilation at the time of ERCP. 54.6% of the cohort. The mechanism the authors propose: deep cannulation is harder, the biliary and pancreatic orifices are not separated as they are post-sphincterotomy, so physical stimulation of the pancreatic orifice is stronger.
 - **Conventional risk factors that were *not* independently significant here:** younger age <50 (OR 0.703, P = 0.468), previous acute pancreatitis (0.881, P = 0.702), normal serum bilirubin (1.032, P = 0.878), cannulation attempts ≥10 (1.118, P = 0.641), precut sphincterotomy (1.028, P = 0.956), pancreatic guidewire passage (1.340, P = 0.202), elective ERCP (1.364, P = 0.254).
@@ -145,8 +146,8 @@ Severity was graded by the **Japanese MHLW severity scoring system for AP (2008 
 
 ## Contradictions / Open Questions
 
-- **Prophylactic pancreatic stenting looked harmful on univariate analysis** (OR 2.399) — directly opposite to the strong recommendation in [[asge-2023-post-ercp-pancreatitis|ASGE 2023]]. It is **confounding by indication**, and the association vanished on multivariable adjustment (OR 0.935). **ASGE 2023 governs the wiki's recommendation**; this cohort does not overturn it and its authors do not claim it does.
-- **Conventional risk factors not reproduced.** Younger age, prior pancreatitis, normal bilirubin and pancreatic guidewire passage — all named as risk factors by ASGE and the European Society of Gastrointestinal Endoscopy (ESGE) — were not independently significant here. The authors explicitly note this discrepancy without resolving it.
+- **Prophylactic pancreatic stenting looked harmful on univariate analysis** (OR 2.399) — opposite to [[asge-2023-post-ercp-pancreatitis|ASGE 2023]], which recommends PD stents (strong for repeated/deep PD access or ampullectomy, Rec 4a; conditional for other high-risk groups when PD access is easy, Rec 4b). It is **confounding by indication**, and the association vanished on multivariable adjustment (OR 0.935). **ASGE 2023 governs the wiki's recommendation**; this cohort does not overturn it and its authors do not claim it does.
+- **Conventional risk factors not reproduced.** Younger age, prior pancreatitis, normal bilirubin and pancreatic guidewire passage — all reported as independent risk factors in the prior literature the authors cite (their refs 16–17) — were not independently significant here. The authors explicitly note this discrepancy without resolving it.
 - **No single agreed PEP definition exists**, and the choice materially changes measured incidence and severity. Comparisons of PEP rates across trials that use different definitions (Cotton vs AP criteria vs modified Cotton) are not like-for-like.
 - **The Revised Atlanta Classification is discussed but not used.** The authors note that Atlanta makes **persistent organ failure the key determinant of severity**, which "poses difficulties for evaluating the severity in the early phase and repeated assessment as with the Cotton criteria," and conclude that **unique severity criteria need to be established for the pathophysiology of PEP.**
 - **Single-country, five-center cohort**, high proportion of trainee-performed procedures (60.4%) and malignant indications (36.5%); rectal NSAID use was too infrequent to analyze.

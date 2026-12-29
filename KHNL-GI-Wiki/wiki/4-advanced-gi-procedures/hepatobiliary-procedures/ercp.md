@@ -3,10 +3,10 @@ title: "ERCP (Endoscopic Retrograde Cholangiopancreatography)"
 category: advanced-procedure
 tags: [ercp, biliary, pancreatic, hepatobiliary, sphincterotomy, stent, stone-extraction]
 created: 2026-05-16
-updated: 2026-11-30
+updated: 2026-12-29
 quality_reviewed: 2026-11-30
-verified: 2026-11-30
-sources: [acg-asge-2026-ercp-quality-indicators, asge-2026-ercp-adverse-events, asge-2024-therapeutic-eus-biliary, asge-2024-chronic-pancreatitis-endoscopy, asge-2023-post-ercp-pancreatitis, asge-2023-post-transplant-biliary-strictures, asge-2021-cholangitis, asge-2019-choledocholithiasis, asge-2015-ercp-benign-biliary, aga-2024-pregnancy-gi-liver, aga-2022-recurrent-pancreatitis-endoscopy, aga-2021-gi-perforations-endoscopic-management, rome-v-2026-gallbladder-sphincter-of-oddi, jagtap-2026-urgent-vs-early-ercp-cholangitis, stapfer-2000-duodenal-perforation-ercp, weo-2025-ercp-cannulation-sphincterotomy, esge-2026-biliary-strictures]
+verified: 2026-12-29
+sources: [acg-asge-2026-ercp-quality-indicators, asge-2026-ercp-adverse-events, asge-2024-therapeutic-eus-biliary, asge-2024-chronic-pancreatitis-endoscopy, asge-2023-post-ercp-pancreatitis, asge-2023-post-transplant-biliary-strictures, asge-2021-cholangitis, asge-2019-choledocholithiasis, asge-2015-ercp-benign-biliary, aga-2024-pregnancy-gi-liver, aga-2022-recurrent-pancreatitis-endoscopy, aga-2021-gi-perforations-endoscopic-management, rome-v-2026-gallbladder-sphincter-of-oddi, jagtap-2026-urgent-vs-early-ercp-cholangitis, stapfer-2000-duodenal-perforation-ercp, weo-2025-ercp-cannulation-sphincterotomy, esge-2026-biliary-strictures, azuma-2026-cryoprevention-pep, suzuki-2021-pep-acute-pancreatitis-criteria]
 ---
 
 *Endoscopic retrograde cholangiopancreatography (ERCP) is now almost exclusively therapeutic; imaging selects who needs it. Cholangiography with relief of obstruction should succeed in >90% ([[asge-2015-ercp-benign-biliary]]). Combined approach with endoscopic ultrasound (EUS): [[endoscopic-ultrasound]].*
@@ -199,6 +199,7 @@ flowchart TD
 - **Risk factors** (ASGE 2026 Table 2 and text):
   - *Patient:* female sex · younger age · prior pancreatitis (higher with prior PEP) · suspected or confirmed SO dysfunction · nondilated CBD · normal bilirubin · **absence** of CP.
   - *Procedure:* difficult cannulation · pancreatic guidewire cannulation (even once) · precut · pancreatic contrast injection · pancreatic sphincterotomy · sphincteroplasty of an intact papilla · SEMS vs multiple plastic stents.
+  - *Prospective Japanese cohort, independent on multivariable analysis:* naïve papilla · pancreatic duct injection · female sex · surgically altered anatomy · intraductal ultrasonography · procedure time after reaching the papilla ([[suzuki-2021-pep-acute-pancreatitis-criteria|Suzuki 2021]]).
   - ASGE 2023 sets no standardized high-risk definition; its Rec 4b names difficult cannulation, prior PEP, and precut without fistulotomy.
 
 | Intervention (ASGE 2023) | Regimen | Strength |
@@ -210,6 +211,8 @@ flowchart TD
 | **Wire-guided cannulation** — unselected (Rec 3) | Cannulate, then advance the wire; an experienced operator handles the wire; no forceful or repeated wire passage into the PD | Conditional; moderate |
 
 - **NSAID + PD stent beats NSAID alone in high-risk patients** — ASGE 2023 left this open; the later 20-centre US/Canada trial cut PEP by **>30%**, most in the highest-risk patients (ACG/ASGE 2026). PD-stent benefit is present regardless of NSAID use (ASGE 2026).
+- **Ice-water papillary irrigation (cryoprevention)** — one 8-centre Japanese randomized trial (n = 877, native papilla): at the end of ERCP, **250 mL ice water by syringe toward the papilla in five 50 mL boluses, aspirating duodenal fluid between boluses (final bolus left)** (~2 min) → PEP **3.2% vs 6.8%** with no irrigation (relative risk 0.48, 95% confidence interval 0.26–0.89; number needed to treat 28); no adverse event attributed to it ([[azuma-2026-cryoprevention-pep|Azuma 2026]]).
+  - Not a substitute for the ASGE 2023 measures: no patient in either arm received NSAIDs; the control arm had no irrigation, so cooling vs washing is unseparated; by severity, only the mild-PEP reduction was significant.
 
 > [!pitfall] A failed PD stent attempt can raise PEP risk
 > An unsuccessful attempt may push PEP risk above baseline; stenting is clearly advisable once PD access is already achieved. Untrained endoscopists should refer anticipated high-risk cases ([[acg-asge-2026-ercp-quality-indicators|ACG/ASGE 2026]]).
@@ -303,3 +306,5 @@ The full indicator set — 13 indicators with grades, targets and denominators �
 15. [[stapfer-2000-duodenal-perforation-ercp|Management of Duodenal Perforation After Endoscopic Retrograde Cholangiopancreatography and Sphincterotomy]]
 16. [[weo-2025-ercp-cannulation-sphincterotomy|WEO 2025: Guidelines on ERCP Biliary Cannulation and Sphincterotomy Techniques]]
 17. [[esge-2026-biliary-strictures|Biliary Stricture Management: European Society of Gastrointestinal Endoscopy (ESGE) Guideline (2026)]]
+18. [[azuma-2026-cryoprevention-pep|Local Postprocedural Cryoprevention Significantly Reduces the Incidence of Post-ERCP Pancreatitis: A Multicenter Randomized Controlled Trial (EUTOPIA, 2026)]]
+19. [[suzuki-2021-pep-acute-pancreatitis-criteria|Post-endoscopic Retrograde Cholangiopancreatography Pancreatitis Assessed Using Criteria for Acute Pancreatitis (Suzuki 2021)]]

@@ -3,7 +3,7 @@ title: "Cholangiocarcinoma"
 category: disease-script
 tags: [cholangiocarcinoma, biliary-stricture, hepatobiliary, ercp, eus, cholangioscopy, liver-transplantation]
 created: 2026-06-01
-updated: 2026-11-30
+updated: 2026-12-29
 sources: [nccn-2026-biliary-tract-cancers, asge-2023-indeterminate-biliary-strictures, asge-2021-malignant-hilar-obstruction, esge-2026-biliary-strictures, acg-2023-biliary-strictures, easl-2025-extrahepatic-cholangiocarcinoma]
 ---
 
@@ -229,15 +229,24 @@ First-line is a **gemcitabine + cisplatin backbone plus a checkpoint inhibitor**
 
 Drainage decisions (self-expanding metal stents [SEMS] vs plastic stents, sectorial perihilar drainage, endobiliary photodynamic therapy [PDT]/[[radiofrequency-ablation|radiofrequency ablation (RFA)]]) live on [[biliary-stricture]] and [[asge-2021-malignant-hilar-obstruction]]. Consider biliary drainage for jaundice **before** starting systemic therapy.
 
-**Hilar drainage — the governing rules** ([[esge-2026-biliary-strictures]]):
+**Hilar drainage — US guidance** ([[asge-2021-malignant-hilar-obstruction|ASGE 2021]]; all conditional, low quality of evidence):
+
+- **Preoperative** (before potential resection or transplant): **suggest against routine first-line percutaneous transhepatic biliary drainage (PTBD)** vs endoscopic biliary drainage (Rec 3a).
+- **Unresectable, palliative:** endoscopic **or** percutaneous drainage — decided by patient preference, disease characteristics and local expertise (Rec 3b).
+- **Bilateral over a single unilateral stent** for palliative endoscopic stenting (Rec 2; the abstract adds "in the absence of liver atrophy").
+- **Stent type** (Rec 1): **SEMS** if life expectancy is short (<3 months) or avoiding repeat interventions is valued; **plastic** if the optimal drainage strategy is not yet established; otherwise either, by local expertise.
+- Aim to drain **>50% of viable (nonatrophic) liver**, including the future liver remnant in resectable patients; avoid injecting atrophic segments (ungraded, Table 2).
+- **Liver transplant candidates:** avoid EUS-FNA of the lesion, uncovered SEMS and PTBD (ungraded).
+
+**ESGE 2026 detail** ([[esge-2026-biliary-strictures]]; non-US — US guidance above governs where they overlap):
 
 - **Drain in a high-volume center with a hepatobiliary multidisciplinary team (MDT)** (Strong, moderate).
-- **Volume target: drain >50%, and ideally ≥70%, of the viable nonatrophic liver volume** in proven malignant **Bismuth II–IV** strictures, using a multimodal approach — [[eus-guided-biliary-drainage|EUS-guided biliary drainage (EUS-BD)]] and/or percutaneous transhepatic biliary drainage (PTBD) as complements to ERCP (conditional, low). *How the fraction is computed, and the sector anatomy behind it: [[biliary-stricture]].*
+- **Volume target: drain >50%, and ideally ≥70%, of the viable nonatrophic liver volume** for **palliative** drainage of proven malignant **Bismuth II–IV** strictures, using a multimodal approach — [[eus-guided-biliary-drainage|EUS-guided biliary drainage (EUS-BD)]] and/or PTBD as complements to ERCP (conditional, low). *How the fraction is computed, and the sector anatomy behind it: [[biliary-stricture]].*
 - **Preoperative: ERCP over PTBD** (Strong, moderate) — the randomized trial in potentially resectable perihilar CCA was **stopped early for higher mortality with PTBD (41% vs 11%)**, which also carries more implantation metastases.
 - **Palliative: ERCP for Bismuth I–II.** For **Bismuth III–IV**, ERCP or ERCP combined with EUS-BD is preferable to **primary** PTBD; complementary PTBD may still be required (conditional, very low).
 - **Stent choice: either a plastic stent or an uncovered SEMS** for proven malignant hilar obstruction (conditional, moderate) — **plastic while the optimal drainage strategy has not been defined**, **uncovered SEMS in expert centers** to reduce revisional procedures, judged on expected survival and the likelihood of achieving complete drainage. An uncovered SEMS is a **definitive** intervention: suboptimal initial drainage cannot easily be optimized afterwards.
 - ⚠ **Do not place an uncovered SEMS for extrahepatic obstruction of unconfirmed etiology** (conditional, low) — *rationale and the benign-resection rate: [[biliary-stricture]].*
-- ⚠ **Where this changed:** [[acg-2023-biliary-strictures|ACG 2023]] found insufficient evidence to prefer ERCP or PTBD for hilar drainage and set the target at >50% of nonatrophic volume. [[asge-2021-malignant-hilar-obstruction|ASGE 2021]] framed the same decision as **bilateral over unilateral stents when there is no lobar atrophy**, also at ≥50% of viable liver. ESGE 2026 (non-US; US guidance governs) adds that the target is **volumetric and sectorial** — >50%, ideally ≥70% — **not simply unilateral vs bilateral**.
+- ⚠ **Where guidance differs:** [[acg-2023-biliary-strictures|ACG 2023]] found insufficient evidence to prefer ERCP or PTBD for hilar drainage and set the target at >50% of nonatrophic volume, pursued **volumetrically by sector, not as unilateral vs bilateral** (Key Concept 11). ESGE 2026 (non-US) raises the palliative target to ideally ≥70%.
 
 ### Surveillance After Resection
 

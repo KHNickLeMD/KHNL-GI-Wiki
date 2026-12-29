@@ -3,10 +3,10 @@ title: "ERCP Quality Indicators"
 category: concept
 tags: [ercp, quality, quality-indicators, cannulation, post-ercp-pancreatitis, rectal-nsaid, pancreatic-stent, radiation, adverse-events, pancreaticobiliary]
 created: 2026-10-25
-updated: 2026-12-15
-sources: [acg-asge-2026-ercp-quality-indicators, asge-2015-ercp-benign-biliary, asge-2023-post-ercp-pancreatitis]
+updated: 2026-12-29
+sources: [acg-asge-2026-ercp-quality-indicators, asge-2015-ercp-benign-biliary, asge-2023-post-ercp-pancreatitis, suzuki-2021-pep-acute-pancreatitis-criteria]
 quality_reviewed: 2026-11-16
-verified: 2026-12-15
+verified: 2026-12-29
 ---
 
 *The measured-performance layer for [[ercp|endoscopic retrograde cholangiopancreatography (ERCP)]]. The procedure itself — indications, technique, complications — is on [[ercp]]; this page owns the numbers you are audited against.*
@@ -179,6 +179,8 @@ Procedural-success benchmarks from the older biliary guideline, still current fo
 2. Amylase or lipase **>3× the upper limit of normal, drawn more than 24 h after** ERCP;
 3. **Either** admission **or** prolongation of an admission by **at least 2 days**.
 
+- **The definition changes the count.** Prospective 5-centre Japanese cohort (n = 1932): acute pancreatitis diagnostic criteria (**≥2 of 3**: amylase >3× upper limit of normal · abdominal pain >24 h · characteristic computed tomography findings) diagnosed PEP in **7.3%** vs **4.5%** by Cotton criteria — **38.7%** of these patients were missed by Cotton; severe PEP 1.3% (Japanese severity criteria) vs 0.7% (Cotton grading) ([[suzuki-2021-pep-acute-pancreatitis-criteria|Suzuki 2021]]).
+
 > [!pitfall] PEP rates are not comparable between endoscopists
 > The definition turns on two subjective judgments — whether the pain is pancreatic and whether to admit. A low admission threshold produces a higher measured PEP rate for identical care, and patients with pre-existing chronic pain can partly satisfy the criteria for unrelated reasons. Add case-mix (a referral centre taking previously unsuccessful ERCPs and recurrent acute pancreatitis will exceed a centre treating mainly [[choledocholithiasis|choledocholithiasis]] and pancreatic cancer) and **between-provider comparison breaks down**. Compare against **your own prior performance**.
 
@@ -219,3 +221,4 @@ Principle: **as low as reasonably achievable (ALARA)**.
 1. [[acg-asge-2026-ercp-quality-indicators|ACG/ASGE 2026: Quality Indicators for ERCP]]
 2. [[asge-2015-ercp-benign-biliary|ASGE Guideline: The Role of ERCP in Benign Diseases of the Biliary Tract (2015)]]
 3. [[asge-2023-post-ercp-pancreatitis|ASGE Guideline: Post-ERCP Pancreatitis Prevention (2023)]]
+4. [[suzuki-2021-pep-acute-pancreatitis-criteria|Post-endoscopic Retrograde Cholangiopancreatography Pancreatitis Assessed Using Criteria for Acute Pancreatitis (Suzuki 2021)]]

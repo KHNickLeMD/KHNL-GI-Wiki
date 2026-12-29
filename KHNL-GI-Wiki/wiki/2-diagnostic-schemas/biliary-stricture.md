@@ -3,7 +3,7 @@ title: "Biliary Stricture"
 category: diagnostic-schema
 tags: [biliary-stricture, ercp, eus, cholangioscopy, obstructive-jaundice, cholangiocarcinoma, hepatobiliary]
 created: 2026-05-15
-updated: 2026-11-30
+updated: 2026-12-29
 quality_reviewed: 2026-11-21
 verified: 2026-11-30
 sources: [acg-2023-biliary-strictures, asge-2023-indeterminate-biliary-strictures, asge-2023-post-transplant-biliary-strictures, esge-2026-biliary-strictures, aasld-ast-2025-liver-transplant-graft-complications]
@@ -224,7 +224,7 @@ Sensitivity for malignancy unless stated. ASGE figures are pooled within each of
 **How much: volumetric sectorial drainage** ([[acg-2023-biliary-strictures]] Key Concept 11)
 - Goal: drain **>50% of the nonatrophic liver** — think in sectors, not unilateral vs bilateral
 - >50% needs **at least 2 nonatrophic sectors** (one stent across both right sectors, 2 stents in one lobe, or bilateral stents)
-- ESGE 2026 sets a higher bar: >50%, **ideally ≥70%**, of viable nonatrophic volume for proven malignant Bismuth II–IV strictures (conditional, low)
+- ESGE 2026 sets a higher bar: >50%, **ideally ≥70%**, of viable nonatrophic volume for **palliative** drainage of proven malignant Bismuth II–IV strictures (conditional, low)
 
 | Sector | Segments | Share of liver volume |
 |---|---|---|

@@ -6,6 +6,38 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-29] lint | Lint pass ($10 cap) — finishing two never-verified PEP source pages
+
+**Ingest:** nothing new to ingest. `git pull --rebase` up to date; `git status` shows no untracked `raw/` files; no `raw/` commits since 2026-12-26; no source page carries `ingest: partial`. Backlog mode stays off.
+
+**Unverified source pages finished (`review-queue.py --sources`: 19 unverified, 7 of them NCCN — EULA skip).** Four non-NCCN pages taken through *Verified ingest* (gate → fresh verifier → fixes → `verified:` → propagate → gate + verifier on changed lines):
+
+- [[azuma-2026-cryoprevention-pep]] (EUTOPIA RCT) — orphan since 2026-09-18. Gate: 8 ABSENT / 5 NOMATCH, all text-layer false alarms (confirmed by verifier on rendered pages). Verifier: 3 minor fixed — precut also showed no benefit (EPS now "the subgroup the authors single out"); "extended **study** period", not cooling period; unsupported "Western trials" definition claim removed; enzymes "strictly at 24 h". Main-thread change-check caught one more the first verifier missed: "through the working channel" is not in the paper (syringe only; final bolus not aspirated) — fixed on the source page (2 places). `verified:` 2026-12-29.
+- [[suzuki-2021-pep-acute-pancreatitis-criteria]] — orphan since 2026-09-18. Verifier: 2 management + 5 minor, all confirmed in the PDF and fixed — the page invented a ">24 h pain" Cotton requirement (45 patients simply lacked persistent pain); severity "opposite direction" and "length-of-stay bands" claims removed (authors say MHLW "potentially" deemed more severe); procedure-time OR unit not stated; ASGE 2023 stent strength scoped to Rec 4a/4b; conventional risk factors credited to the paper's refs 16–17, not ASGE/ESGE. `verified:` 2026-12-29.
+  - **Fix every copy:** `index.md` row (">24 h pain requirement", "length-of-stay bands") and [[asge-2026-ercp-adverse-events]] L193 ("Cotton vs Revised Atlanta" → AP diagnostic criteria; Suzuki used no Atlanta) fixed.
+- [[asge-2021-malignant-hilar-obstruction]] — was a 3-bullet skeleton with no grades or locators; **re-extracted** (sonnet) with `ingest: partial`: Recs 1, 2, 3a, 3b (all conditional, low), Table 1 and Table 2 (9 ungraded concepts), evidence tables, transplant-candidate cautions. Gate 0 ABSENT/OTHER. Verifier ~100 claims, 0 errors; added the abstract's "and" vs the box's "or" on the SEMS rule. The **old skeleton had stent choice backwards** (SEMS for *longer* life expectancy; PDF: SEMS for <3 months or to avoid reinterventions, plastic if drainage strategy unsettled), drainage route for palliation wrong, and "≥50%" for ">50%". `verified:` 2026-12-29, marker removed.
+- [[aga-2022-hcc-systemic]] — also a skeleton; **re-extracted** (sonnet): all 11 conditional recs (numbering the wiki's) + Table 3 and Table 4 (doses). Old skeleton wrongly listed nivolumab second line, omitted pembrolizumab, gave AFP "≥400" (PDF >400; against if <400), and omitted the poor-liver-function and four adjuvant recs. Verifier ~120 claims, 3 minor fixed (TACE-sorafenib trials "less optimistic", NCCN nivolumab "preferred", hepatitis B "and"/"or" internal inconsistency added). `verified:` 2026-12-29, marker removed.
+
+**Propagated (from verified source pages only; gate + fresh verifier on changed lines):**
+
+- [[ercp]] PEP section: ice-water papillary irrigation bullet (Azuma 2026, with the no-NSAID / no-irrigation-control / mild-only caveats) and Suzuki 2021 independent risk factors. Verifier: 3 minor fixed (working channel, final bolus, "by severity"). `verified:` re-stamped 2026-12-29.
+- [[ercp-quality-indicators]] *Defining Post-ERCP Pancreatitis*: AP-criteria vs Cotton count (7.3% vs 4.5%, 38.7% missed; severity scales differ). Verified; re-stamped 2026-12-29.
+- [[cholangiocarcinoma]] *Drainage and Palliation*: new **US-guidance block** (ASGE 2021 Recs 1–3b, >50% viable liver, transplant-candidate cautions) placed above the ESGE 2026 block, which was headed "the governing rules" — relabelled as non-US detail (US beats non-US). The "Where this changed" line misdescribed ASGE 2021 (≥50%, atrophy as a rec qualifier) — rewritten. Verifier: 2 minor fixed — "volumetric sectorial, not unilateral vs bilateral" is ACG 2023 Key Concept 11, not an ESGE addition; ESGE ≥70% is for **palliative** drainage. Page stays unverified (NCCN-cited).
+- [[hepatocellular-carcinoma]] systemic therapy: one AGA 2022 line (post-sorafenib options in preserved liver function, AFP >400, against sorafenib in poor liver function, against adjuvant sorafenib/bevacizumab). Verifier: 1 minor fixed (preserved-liver-function and "curative" qualifiers). Page stays unverified (NCCN-cited).
+- **Fix every copy:** ESGE ≥70% "palliative" qualifier also missing on [[biliary-stricture]] L227 (fixed with the ESGE passage open; `verified:` kept) and in card `biliary-stricture` Back Extra (edited in place, `page_updated:` not bumped).
+
+**Index:** rows for the four source pages updated; [[ercp]] 17 → 19 sources, [[ercp-quality-indicators]] 3 → 4.
+
+**Cards:** none written — Azuma/Suzuki are not guidelines; the guideline content landed on unverified (NCCN-cited) pages.
+
+**Not run (budget):** quality review (next `re-review` rows still [[glp-1-receptor-agonists]], [[sacral-nerve-stimulation]], [[nutrition-in-hospitalized-patients]]), stalest-page validation, slim long pages, stub expansion, coverage-gap fill — nothing done for these steps. Daily fetch not in scope (not the 06:00 pass).
+
+**Triage:** remaining unverified non-NCCN source pages — [[usmstf-2014-lynch-syndrome]], [[aga-2015-lynch-syndrome]], [[aasld-2025-hcc-critical-update]], [[acr-li-rads-lexicon]], [[aga-2022-ppi-deprescribing]], [[asge-2013-crc-staging-management]], [[igclc-2020-hdgc]], [[mehta-2017-retreat-hcc-recurrence-post-transplant]]. [[ercp]] body is ~3,550 words (over the 2,500 ceiling) — slim candidate. [[cholangiocarcinoma]] still restates several ESGE 2026 recs that ASGE 2021 already makes (preoperative ERCP over PTBD) — trim to gap-filling ESGE content at its quality review.
+
+**Hygiene:** 0 unescaped alias pipes in tables; no `.DS_Store`.
+
+---
+
 ## [2026-12-28] update | Card pass — dedup, re-carding of re-verified pages, card quality review
 
 **Dedup:** `anki-dupes.mjs` listed 3 pairs, all judged distinct and marked (functional-dyspepsia fd2008/fd200d and fd200b/fd200d — subtype-vs-drug and frequency-vs-assignment are separate facts; nafld-masld 7a0be9/e15c34 — candidacy band vs cirrhosis exclusion cut-offs). Rebuild clean apart from the known stale backlog.

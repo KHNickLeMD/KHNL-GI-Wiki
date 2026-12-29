@@ -3,7 +3,7 @@ title: "Hepatocellular Carcinoma"
 category: disease-script
 tags: [hcc, hepatocellular, liver, cancer, hpb, surveillance, cirrhosis, hbv, adjuvant, immunotherapy, liver-transplant, milan-criteria, afp, downstaging, mtor-inhibitor, sirolimus, everolimus, bclc, sorafenib, lenvatinib, atezolizumab, bevacizumab, tace, tare, ablation, resection, li-rads, locoregional]
 created: 2026-05-16
-updated: 2026-11-23
+updated: 2026-12-29
 sources: [aasld-2023-hcc, aasld-2025-hcc-critical-update, aasld-ast-2025-liver-transplant-candidate-evaluation, aasld-ast-2025-liver-transplant-graft-complications, aga-2022-hcc-systemic, nccn-2026-hcc, aga-2026-hcc-surveillance, aasld-idsa-2025-chb-treatment, mehta-2017-retreat-hcc-recurrence-post-transplant, acr-2024-li-rads-us-surveillance-core]
 ---
 
@@ -261,6 +261,7 @@ flowchart TD
 | Neither | Atezolizumab + bevacizumab (after EGD) | Sorafenib or lenvatinib preferred; or regorafenib, cabozantinib, ramucirumab (AFP ≥400), nivolumab + ipilimumab |
 
 - After sorafenib: regorafenib, cabozantinib, ramucirumab (AFP ≥400 ng/mL), pembrolizumab, or nivolumab + ipilimumab; **third line: cabozantinib**. Clinical trial at any line. [[aasld-2023-hcc]]
+- **AGA 2022** (older; AASLD 2023 governs; all conditional): preserved liver function, progression on sorafenib — cabozantinib, pembrolizumab, regorafenib, or ramucirumab if **AFP >400 ng/mL** (suggests against if <400); **against routine sorafenib with poor liver function** (very low certainty); **against adjuvant sorafenib** after curative resection or ablation, or with TACE, and **against adjuvant bevacizumab** with TACE ([[aga-2022-hcc-systemic|AGA 2022]]).
 
 > [!pearl] NCCN 2026 made ipilimumab + nivolumab first line
 > NCCN 1.2026 lists **three preferred category 1 first-line regimens** — atezolizumab + bevacizumab, durvalumab + tremelimumab, and now **ipilimumab + nivolumab** (CheckMate-9DW, OS benefit vs lenvatinib/sorafenib); durvalumab alone, lenvatinib, sorafenib are other recommended. Counsel on early toxicity: more deaths in the first ~6 months and ~29% needed high-dose steroids ([[nccn-2026-hcc]]; [[immune-checkpoint-inhibitor-hepatitis]]).

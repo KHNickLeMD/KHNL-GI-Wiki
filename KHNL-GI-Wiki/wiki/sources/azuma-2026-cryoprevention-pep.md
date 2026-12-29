@@ -3,7 +3,8 @@ title: "Local Postprocedural Cryoprevention Significantly Reduces the Incidence 
 category: source
 tags: [ercp, post-ercp-pancreatitis, pep, cryoprevention, ice-water, rct, prophylaxis, pancreas]
 created: 2026-09-18
-updated: 2026-09-23
+updated: 2026-12-29
+verified: 2026-12-29
 sources: [asge-2023-post-ercp-pancreatitis, suzuki-2021-pep-acute-pancreatitis-criteria]
 raw: "GI RCTs/cryoprevention for postERCP pancreatitis.pdf"
 ---
@@ -24,7 +25,7 @@ raw: "GI RCTs/cryoprevention for postERCP pancreatitis.pdf"
 
 ## Summary
 
-Multicenter Japanese randomized controlled trial (RCT) testing whether **irrigating the duodenal papilla with ice water at the end of [[ercp|endoscopic retrograde cholangiopancreatography (ERCP)]]** ("cryoprevention") reduces [[ercp#Complications|post-ERCP pancreatitis (PEP)]]. The rationale is mechanical: PEP is thought to begin with papillary oedema obstructing pancreatic outflow, and local cooling — the standard of care for acute soft-tissue injury in sports medicine — constricts local vessels, reduces vascular permeability, and blunts oedema formation. The technique requires no drug and no specialized device: 250 mL of ice water, a syringe, and the working channel of the duodenoscope, adding ~2 minutes to the procedure.
+Multicenter Japanese randomized controlled trial (RCT) testing whether **irrigating the duodenal papilla with ice water at the end of [[ercp|endoscopic retrograde cholangiopancreatography (ERCP)]]** ("cryoprevention") reduces [[ercp#Complications|post-ERCP pancreatitis (PEP)]]. The rationale is mechanical: PEP is thought to begin with papillary oedema obstructing pancreatic outflow, and local cooling — the standard of care for acute soft-tissue injury in sports medicine — constricts local vessels, reduces vascular permeability, and blunts oedema formation. The technique requires no drug and no specialized device: 250 mL of ice water and a syringe, adding ~2 minutes to the procedure.
 
 Conducted at **8 hospitals in Japan, March 2022–February 2024**, in adults ≥20 years with a **native papilla**. 880 randomized 1:1; 3 ice-water patients withdrew consent after randomization, leaving **877 analyzed (cryoprevention 434, control 443)**. The control arm received **no irrigation of any kind** — not room-temperature water — and **no patient in either arm received nonsteroidal anti-inflammatory drugs (NSAIDs)**, because rectal NSAIDs are not approved for PEP prophylaxis under Japanese national health insurance and the available indomethacin formulation there is 50 mg rather than the internationally recommended 100 mg.
 
@@ -46,14 +47,14 @@ The two limitations that govern how far this transfers: **no arm received rectal
 **Intervention — the actual technique**
 
 - Performed **after the ERCP is complete**, with the patient under conscious sedation, side-viewing duodenoscope (Olympus TJF-260V or TJF-Q290V).
-- **250 mL of ice water** — water chilled in a refrigerator with **10 small ice cubes** — irrigated toward the papilla **through the working channel with a syringe, in five 50 mL increments**.
-- **Aspirate the duodenal fluid after each 50 mL**, then repeat; five irrigate–aspirate cycles in total. The scope is withdrawn **without aspirating the final bolus**.
+- **250 mL of ice water** — water chilled in a refrigerator with **10 small ice cubes** — irrigated toward the papilla **with a syringe, in five 50 mL increments**.
+- **Aspirate the duodenal fluid after each 50 mL** (to prevent aspiration of the irrigated water), then repeat; the scope is withdrawn **without aspirating the final bolus**.
 - Takes **approximately 2 minutes**. **No NSAIDs were administered** in either arm.
 - Control arm: **no irrigation** (not a sham/room-temperature irrigation).
 
 **Primary endpoint definition (modified Cotton criteria)**
 
-- **PEP = new abdominal pain within the first 24 h after ERCP *plus* serum amylase or lipase ≥3× the upper limit of normal.** Two deliberate modifications to the original **Cotton consensus criteria** (PEP as the wiki defines it: [[ercp#Complications|ERCP complications]]): enzymes were sampled **within** 24 h (routine Japanese practice is the next morning) rather than strictly *after* 24 h, and the Cotton requirement for **≥2 nights of hospitalization was omitted**, since a 2-night stay is not unusual in Japanese practice regardless of PEP.
+- **PEP = new abdominal pain within the first 24 h after ERCP *plus* serum amylase or lipase ≥3× the upper limit of normal.** Two deliberate modifications to the original **Cotton consensus criteria** (PEP as the wiki defines it: [[ercp#Complications|ERCP complications]]): enzymes were sampled **within** 24 h (routine Japanese practice is the next morning) rather than strictly at 24 h, and the Cotton requirement for **≥2 nights of hospitalization was omitted**, since a 2-night stay is not unusual in Japanese practice regardless of PEP.
 - **Severity, by modified Cotton criteria:** **mild** = fasting required 2–3 days; **moderate** = fasting 4–10 days; **severe** = fasting ≥11 days. In addition, necrosis or pseudocyst formation, or percutaneous drainage or surgery, defined **severe**. The authors chose modified Cotton over the Marshall score because the latter "may not be adequately capturing certain clinical features specific to post-ERCP pancreatitis."
 
 **Trial's own high-risk definition (≥1 factor = high risk)**
@@ -86,7 +87,7 @@ The two limitations that govern how far this transfers: **no arm received rectal
 **Subgroups (Figure 2 — exploratory, no interaction test was significant)**
 
 - Benefit was directionally consistent across most subgroups, and reached significance in: **high-risk patients RR 0.49 (0.26–0.92)**; **patients who underwent endoscopic sphincterotomy RR 0.36 (0.15–0.83)**; **age ≥60 RR 0.41 (0.19–0.88)**; **difficult cannulation RR 0.44 (0.22–0.90)**; **men RR 0.38 (0.15–0.97)**; **wire-guided cannulation RR 0.27 (0.08–0.93)**; **CBD as target duct RR 0.48 (0.25–0.95)**.
-- **The one subgroup with no signal of benefit: patients who received a prophylactic pancreatic stent (EPS).** With EPS, PEP occurred in **5 of 34** ice-water vs **3 of 29** control (**RR 1.42, 95% CI 0.37–5.45**); without EPS, **9 of 400** vs **27 of 414** (**RR 0.35, 0.16–0.72**). **P for interaction = 0.075.** The authors read this as mechanistically coherent — a pancreatic stent already mitigates papillary oedema, so cooling adds nothing on top of it — and as further support for oedema being central to PEP. It is exploratory and hypothesis-generating.
+- **The subgroup the authors single out for no signal of benefit: patients who received a prophylactic pancreatic stent (EPS).** With EPS, PEP occurred in **5 of 34** ice-water vs **3 of 29** control (**RR 1.42, 95% CI 0.37–5.45**); without EPS, **9 of 400** vs **27 of 414** (**RR 0.35, 0.16–0.72**). **P for interaction = 0.075.** The authors read this as mechanistically coherent — a pancreatic stent already mitigates papillary oedema, so cooling adds nothing on top of it — and as further support for oedema being central to PEP. It is exploratory and hypothesis-generating.
 - Among patients with **intended** biliary cannulation who received a prophylactic pancreatic stent, PEP occurred in 4 of 31 (ice water) vs 3 of 28 (control).
 
 **Power and statistics**
@@ -97,7 +98,7 @@ The two limitations that govern how far this transfers: **no arm received rectal
 **Stated limitations**
 
 1. **No NSAIDs were used in either arm**, which limits generalizability to settings where rectal NSAIDs are standard. The authors defend this as ethically appropriate *in Japan*, where the indication is not covered by national health insurance and rectal NSAIDs are not routinely implemented — but state plainly that the **additive or synergistic effect of ice water plus rectal NSAIDs is the necessary next trial.**
-2. **The control arm received no irrigation at all.** Because there was no room-temperature-water arm, **the possibility that irrigation itself — regardless of temperature — produced the benefit cannot be excluded.** The ideal design would have had three arms (ice water / room-temperature water / no irrigation); it was not used because of the extended cooling period, limited resources, and staff burden.
+2. **The control arm received no irrigation at all.** Because there was no room-temperature-water arm, **the possibility that irrigation itself — regardless of temperature — produced the benefit cannot be excluded.** The ideal design would have had three arms (ice water / room-temperature water / no irrigation); it was not used because of the extended study period, limited resources, and staff burden.
 3. **The 250 mL volume has no scientific basis** — it was carried over from the authors' earlier single-center prospective study. A longer cooling duration or a different volume might perform better.
 4. **No double blinding** — the physician assessing whether PEP occurred knew the allocation.
 5. **The observed control-arm PEP incidence (6.8%) was lower than the assumed 10%**, which may have reduced statistical power; the lower-than-expected baseline is a limitation when interpreting the result.
@@ -120,7 +121,7 @@ The two limitations that govern how far this transfers: **no arm received rectal
 - **Unknown on top of standard prophylaxis.** Every patient in this trial went without rectal NSAIDs. Whether ice water adds anything to a patient who has received 100 mg rectal indomethacin is untested.
 - **Possible loss of effect when a prophylactic pancreatic stent is placed** (RR 1.42 with EPS vs 0.35 without; interaction P = 0.075) — exploratory, small numbers (8 PEP events across 63 stented patients), and not a basis for withholding either intervention.
 - **Underpowered for the outcome that matters most.** Moderate-to-severe PEP fell by roughly half in relative terms (0.7% vs 1.4%) but with 9 events in total; whether cryoprevention prevents *severe* PEP is unanswered.
-- **Generalizability of the definition.** PEP incidence here was measured by a *modified* Cotton definition (enzymes within 24 h, hospitalization criterion dropped), which is not the definition used in the Western trials underlying [[asge-2023-post-ercp-pancreatitis|ASGE 2023]] — event rates are not directly comparable across those studies.
+- **Generalizability of the definition.** PEP incidence here was measured by a *modified* Cotton definition (enzymes within 24 h, hospitalization criterion dropped), so event rates are not directly comparable with studies using the original Cotton definition.
 - **Single-country, elderly cohort** (median age ~74) with 84% classified high-risk; all 8 sites Japanese general hospitals.
 
 ---
