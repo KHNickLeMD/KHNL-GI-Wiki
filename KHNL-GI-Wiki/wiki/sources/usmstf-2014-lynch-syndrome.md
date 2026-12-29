@@ -3,7 +3,8 @@ title: "Guidelines on Genetic Evaluation and Management of Lynch Syndrome: A Con
 category: source
 tags: [lynch-syndrome, mmr, msi, hnpcc, hereditary-crc, endometrial-cancer, colorectal-cancer, genetic-testing, acg, usmstf]
 created: 2026-05-21
-updated: 2026-09-26
+verified: 2026-12-29
+updated: 2026-12-29
 sources: []
 raw: "GI Guidelines/ACG/ACG 2014 Genetic Evaluation & Management of Lynch Syndrome.pdf"
 ---
@@ -106,10 +107,10 @@ Testing of newly diagnosed CRC for MMR deficiency is recommended, by IHC and/or 
 
 ### Surgery and chemoprevention
 
-- Metachronous CRC after **partial colectomy**: 10-y cumulative risk **16–19%**; Parry — 16%, 41%, 62% at 10, 20, 30 y; Win — 19%, 47%, 69% at 10, 20, 30 y
+- Metachronous CRC after **partial colectomy**: 10-y cumulative risk **16–19%**; Parry — 16%, 41%, 62% at 10, 20, 30 y; Win — 19%, 47%, 69% at 10, 20, 30 y (Table 14 describes Win's cohort as carriers after **proctectomy for rectal cancer**, outcome metachronous colon cancer — the source's prose and table disagree)
 - Risk substantially reduced by subtotal (small bowel to sigmoid) or total colectomy with ileorectal anastomosis: **0–3.4%**
 - Life expectancy gained with total colectomy vs hemicolectomy by Markov modeling: **2.3, 1, and 0.3 years** at ages 27, 47, and 67
-- Up to **20%** of LS CRCs occur in the rectum; after proctectomy for rectal cancer, risk of metachronous colon neoplasia was 51% (Kalady) and cumulative risk of cancer to 30 years 69% (Win)
+- Up to **20%** of LS CRCs occur in the rectum; after proctectomy for rectal cancer, risk of metachronous **advanced** neoplasia (cancer and severe dysplasia) was 51% (Kalady; Table 14 gives 55%) and cumulative risk of cancer to 30 years 69% (Win)
 - Prophylactic gynecologic surgery (Schmeler, 315 women): **no uterine or ovarian cancer** in the surgical group vs **33%** uterine and **5.5%** ovarian cancer in the nonsurgical group
 - **CAPP2** (Burn 2008): 1,071 LS patients from 43 centers, 2 × 2 design — **727 randomized to resistant starch 30 g/d or placebo; 693 randomized to aspirin 600 mg/d or no aspirin**. No effect of starch or aspirin on colorectal adenoma/cancer at mean follow-up 29 months
 - **CAPP2 long-term follow-up** (Burn 2011): 861 LS patients (427 aspirin 600 mg/d, 434 placebo); at mean follow-up 55.7 months, intention-to-treat analysis of **all LS cancers hazard ratio (HR) 0.65 (95% CI 0.42–1.00; *P*=0.05)**; time to first CRC HR 0.63 (95% CI 0.35–1.13; *P*=0.12), and per-protocol analysis in those completing 2 years of intervention (258 aspirin, 250 placebo) HR 0.41 (95% CI 0.19–0.86; *P*=0.02). Adverse events did not differ between groups
@@ -124,15 +125,15 @@ The document presents unnumbered shaded **"Guideline"** boxes in the order below
 | Guideline statement | Strength / evidence |
 |---|---|
 | **Tumor testing.** Testing for MMR deficiency of newly diagnosed CRC should be performed. This can be done for all CRCs, or CRC diagnosed at age 70 years or younger, and in individuals older than 70 years who have a family history concerning for LS. Analysis can be done by IHC testing for the MLH1/MSH2/MSH6/PMS2 proteins and/or testing for MSI. Tumors that demonstrate loss of MLH1 should undergo *BRAF* testing or analysis of *MLH1* promoter hypermethylation (Figure 2). To facilitate surgical planning, tumor testing on suspected CRC should be performed on preoperative biopsy specimens, if possible. | Strong recommendation · evidence level III · GRADE moderate-quality |
-| **Genetic evaluation.** Individuals who have a personal history of a tumor showing evidence of MMR deficiency (without evidence of *MLH1* promoter methylation); uterine cancer diagnosed at younger than age 50 years; a known family MMR gene mutation; fulfill Amsterdam criteria or revised Bethesda guidelines; and/or have a personal history of ≥5% chance of LS based on prediction models should undergo genetic evaluation for LS (Figures 3–6). | Strong recommendation · evidence level III · GRADE moderate-quality |
-| **CRC screening.** Screening for CRC by [[colonoscopy]] is recommended in persons at risk (first-degree relatives of those affected) or affected with LS every 1 to 2 years, beginning between ages 20–25 years or 2–5 years before the youngest age of diagnosis of CRC in the family if diagnosed before age 25 years. In surveillance of MMR gene mutation-positive patients, consideration should be given to annual colonoscopy. | Strong recommendation · evidence level III · GRADE moderate-quality |
+| **Genetic evaluation.** Individuals who have a personal history of a tumor showing evidence of MMR deficiency (without evidence of *MLH1* promoter methylation); uterine cancer diagnosed at younger than age 50 years; a known family MMR gene mutation; fulfill Amsterdam criteria or revised Bethesda guidelines; and/or have a personal risk of ≥5% chance of LS based on prediction models should undergo genetic evaluation for LS (Figures 3–6). | Strong recommendation · evidence level III · GRADE moderate-quality |
+| **CRC screening.** Screening for CRC by [[colonoscopy]] is recommended in persons at risk (first-degree relatives of those affected) or affected with LS every 1 to 2 years, beginning between ages 20–25 years or 2–5 years before the youngest age of diagnosis of CRC in the family if diagnosed before age 25 years. In surveillance of MMR gene mutation-positive patients, consideration should be given to annual colonoscopy. Consideration could be given to starting screening at age 30 years in *MSH6* and 35 years in *PMS2* carriers, unless an early-onset cancer exists in a given family. | Strong recommendation · evidence level III · GRADE moderate-quality |
 | **Endometrial cancer screening.** Screening for EC should be offered to women at risk for or affected with LS by pelvic examination and endometrial sampling annually starting at age 30–35 years (Table 10). | Expert consensus · level V · GRADE low-quality |
 | **Ovarian cancer screening.** Screening for ovarian cancer should be offered to women at risk for or affected with LS by transvaginal ultrasound annually starting at age 30–35 years (Table 10). | Expert consensus · level V · GRADE low-quality |
-| **Risk-reducing gynecologic surgery.** Hysterectomy and bilateral salpingo-oophorectomy should be recommended to women with LS who have finished childbearing or at age 40 years (Table 12). Patient considerations in this decision should include differences in uterine cancer risk depending on MMR gene mutation; morbidity of surgery; and the risk of menopausal symptoms, osteoporosis, and cardiac disease if hormone replacement therapy is not given. | Observational study · level IV · GRADE moderate-quality |
+| **Risk-reducing gynecologic surgery.** Hysterectomy and bilateral salpingo-oophorectomy should be recommended to women with LS who have finished childbearing or at age 40 years (Table 12). Patient considerations in this decision could include differences in uterine cancer risk depending on MMR gene mutation; morbidity of surgery; and the risk of menopausal symptoms, osteoporosis, and cardiac disease if hormone replacement therapy is not given. | Observational study · level IV · GRADE moderate-quality |
 | **Gastric cancer screening.** Screening for gastric cancer should be considered in persons at risk for or affected with LS by [[upper-endoscopy\|esophagogastroduodenoscopy (EGD)]] with gastric biopsy of the antrum at age 30–35 years with treatment of *H. pylori* infection when found. Subsequent surveillance every 2–3 years can be considered based on individual patient risk factors (Table 10). | Expert consensus · level V · GRADE low-quality |
 | **Small bowel.** Routine screening of the small intestine is not recommended. | No evidence level or GRADE rating given |
 | **Urinary tract screening.** Screening for cancer of the urinary tract should be considered for persons at risk for or affected with LS, with urinalysis annually starting at age 30–35 years (Table 10). | Expert consensus · level V · GRADE low-quality |
-| **Pancreas.** Routine screening of the pancreas is not recommended. The benefit of screening for pancreatic cancer with this magnitude of risk is not established. | No evidence level or GRADE rating given |
+| **Pancreas.** Routine screening of the pancreas is not recommended. The benefit of screening for pancreatic cancer with this magnitude of risk is not established. *(The document adds that an international pancreas consensus panel recommends that MMR gene mutation carriers with 1 affected first-degree relative with pancreatic cancer should be considered for screening.)* | No evidence level or GRADE rating given |
 | **Prostate and breast.** Routine screening of the prostate and breast cancer is not recommended beyond what is advised for the general population. | No evidence level or GRADE rating given |
 | **Colectomy.** Colectomy with ileorectal anastomosis is the primary treatment of patients affected with LS with colon cancer or colon neoplasia not removable by endoscopy (Table 12). Consideration for less extensive surgery should be given in patients older than 60–65 years of age and those with underlying sphincter dysfunction. | Strong recommendation · level III evidence · GRADE moderate-quality |
 | **Aspirin.** Growing but not conclusive evidence exists that use of aspirin is beneficial in preventing cancer in LS patients. Treatment of an individual patient with aspirin is a consideration after discussion of patient-specific risks, benefits, and uncertainties of treatment is conducted (Table 12). | Evidence from at least 1 randomized controlled trial · level I · GRADE moderate-quality |
@@ -141,7 +142,7 @@ The document presents unnumbered shaded **"Guideline"** boxes in the order below
 
 | Intervention | Recommendation | Strength |
 |---|---|---|
-| Colonoscopy | Every 1–2 y beginning at age 20–25 y or 2–5 y younger than youngest age at diagnosis of CRC in family if diagnosis before age 25 y. Considerations: start at age 30 y in *MSH6* and 35 y in *PMS2* families; annual colonoscopy in MMR mutation carriers | Strong recommendation · level III (well-designed and conducted cohort or case-controlled studies from more than 1 group with cancer) · GRADE moderate |
+| Colonoscopy | Every 1–2 y beginning at age 20–25 y or 2–5 y younger than youngest age at diagnosis of CRC in family if diagnosis before age 25 y. Considerations: start at age 30 y in *MSH6* and 35 y in *PMS2* families (unless an early-onset cancer exists in the family — text); annual colonoscopy in MMR mutation carriers | Strong recommendation · level III (well-designed and conducted cohort or case-controlled studies from more than 1 group with cancer) · GRADE moderate |
 | Pelvic examination with endometrial sampling | Annually beginning at age 30–35 y | Offer to patient · level V (expert consensus) · GRADE low |
 | Transvaginal ultrasound | Annually beginning at age 30–35 y | Offer to patient · level V (expert consensus) · GRADE low |
 | EGD with biopsy of the gastric antrum | Beginning at age 30–35 y and subsequent surveillance every 2–3 y can be considered based on patient risk factors | Offer to patient · level V (expert consensus) · GRADE low |
@@ -165,18 +166,18 @@ Genetic counseling is covered in narrative text, not in a graded Guideline box. 
 
 - Primary 2014 USMSTF source for [[lynch-syndrome]]: gene-specific risk tables (Tables 3–4), Amsterdam II / revised Bethesda criteria, test performance (Table 7), tumor-testing algorithm (Figure 2), screening (Table 10) and management (Table 12) tables, aspirin data
 - Cross-references [[colorectal-cancer]], [[colorectal-cancer-screening]], [[colonoscopy]], [[familial-adenomatous-polyposis]]
-- Superseded in part by the later ACG hereditary gastrointestinal cancer guideline for LS-specific content
+- Newer US LS guidance on the wiki: [[acg-2015-hereditary-gi-cancer]] and [[aga-2015-lynch-syndrome]]
 
 ---
 
 ## Contradictions / Open Questions
 
 - Aspirin evidence rests on CAPP2 at 600 mg/day — a dose significantly higher than the 75 mg/d shown effective in sporadic CRC; optimum dose and duration unknown, with CAPP3 underway at the time of publication
-- Urinary tract surveillance efficacy is uncertain — urine cytology sensitivity 29%, with 10-fold more false-positive than true-positive diagnoses; urinalysis is recommended on expert consensus alone
-- Transvaginal ultrasound has poor sensitivity and specificity for endometrial cancer and adds limited yield over endometrial sampling
+- Urinary tract surveillance efficacy is uncertain — urine cytology sensitivity 29%, with 10-fold more false-positive than true-positive diagnoses; annual urinalysis "should be considered" (expert consensus)
+- Transvaginal ultrasound has poor sensitivity and specificity for endometrial cancer; endometrial sampling appears useful
 - Two large studies of extracolonic cancer in MMR mutation carriers came to opposite conclusions on small bowel cancer (lifetime risks 0.6% vs 12%)
 - The relationship between LS and breast cancer is unclear — data are inconsistent across registry, British, German/Dutch, and prospective cohorts
-- Sarcoma and laryngeal/hematologic malignancy associations with LS are described but not established
+- An association between sarcoma and LS probably exists, but the magnitude of risk is unclear; laryngeal and hematologic malignancy associations are not established
 
 ---
 

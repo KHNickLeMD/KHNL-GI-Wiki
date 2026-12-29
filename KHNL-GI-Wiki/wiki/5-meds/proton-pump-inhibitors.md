@@ -3,7 +3,7 @@ title: "Proton Pump Inhibitors (PPIs)"
 category: med
 tags: [ppi, acid-suppression, gerd, erosive-esophagitis, peptic-ulcer-disease, h-pylori, eoe, omeprazole, esomeprazole]
 created: 2026-07-21
-updated: 2026-11-15
+updated: 2026-12-29
 sources: [acg-2021-gerd, acg-2024-hp-treatment, acg-2025-eoe, acg-2022-barretts, aga-2026-cdiff-adults, aga-2022-ppi-deprescribing, nccn-2026-net]
 quality_reviewed: 2026-11-15
 ---
@@ -148,7 +148,7 @@ flowchart TD
 - **High upper gastrointestinal bleeding (UGIB) risk (BPA 6, 7)** — assess **before** de-prescribing, using an evidence-based strategy. Risk factors such as over-the-counter (OTC) aspirin use are often **"hidden."** **Any** of:
   - **History of upper GI bleeding**
   - **Multiple antithrombotics** — the term covers both anticoagulants and antiplatelet agents
-  - **Aspirin or an NSAID plus ≥1 additional risk factor:** age **>60 years**, severe medical comorbidity, a second NSAID or aspirin, an antithrombotic, or an oral corticosteroid
+  - **Aspirin or an NSAID plus an additional risk factor** — e.g. age **>60 years**, severe medical comorbidity, a second NSAID or aspirin, an antithrombotic, or an oral corticosteroid
 
 > [!pitfall] The bleeding-risk threshold is not settled
 > The criteria above are the update's own synthesis of guidance statements that differ (ACG 2009 through American College of Cardiology 2020); it states plainly that precisely which patients are at sufficiently increased risk remains uncertain. Its ACG 2009 row uses age **>65 years** rather than >60 ([[aga-2022-ppi-deprescribing]]).

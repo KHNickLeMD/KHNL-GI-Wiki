@@ -3,7 +3,7 @@ title: "Colorectal Cancer"
 category: disease-script
 tags: [crc, colorectal-cancer, adenocarcinoma, oncology, screening, surveillance, post-resection, metachronous, rectal-cancer]
 created: 2026-05-19
-updated: 2026-11-08
+updated: 2026-12-29
 sources: [asge-2026-colonic-strictures, acg-2015-hereditary-gi-cancer, usmstf-2014-lynch-syndrome, usmstf-2015-crc-surveillance, nccn-2026-colon-cancer, asge-2013-crc-staging-management, aga-2025-endoscopic-resection-crc, kanaka-2022-colonic-stent-bts-right-sided, aga-2020-young-adult-onset-crc, aga-2021-crc-chemoprevention]
 ---
 
@@ -147,7 +147,7 @@ Per [[nccn-2026-colon-cancer]]. **Universal mismatch repair (MMR)/microsatellite
 
 [[asge-2013-crc-staging-management]] — endoscopic-specific guidance, complementary to NCCN.
 
-- **EUS for rectal staging:** preoperative locoregional [[endoscopic-ultrasound|EUS]] guides therapy. T-staging sensitivity 80–96%, specificity 75–98% (T0–T3); T-accuracy generally higher than other cross-sectional imaging. Nodal staging modest (67% sens, 78% spec) — not significantly better than CT/MRI. EUS-guided fine-needle aspiration (EUS-FNA) samples suspicious perirectal nodes. Goal: separate T1–2N0 from T3/N1–2 (latter gets chemoradiation).
+- **EUS for rectal staging:** preoperative locoregional [[endoscopic-ultrasound|EUS]] guides therapy. T-staging sensitivity 80–96%, specificity 75–98% (T0–T3); T-accuracy may be higher than other cross-sectional imaging (others may be comparable in practice). Nodal staging modest (67% sens, 78% spec) — not significantly better than CT/MRI. EUS-guided fine-needle aspiration (EUS-FNA) samples suspicious perirectal nodes. Goal: separate T1–2N0 from T3/N1–2 (latter gets chemoradiation).
 - **Malignant polyp — endoscopic vs surgical:**
   - **Endoscopic** management for pedunculated polyps with cancer confined to submucosa of polyp/stalk **and favorable histology** (the favorable-vs-unfavorable criteria — depth of submucosal invasion, margin, grade, budding, lymphovascular invasion — live on [[polypectomy]]).
   - **Surgery** for any malignant polyp with **unfavorable histology**, for sessile/flat neoplasia with submucosal invasion, or for sessile/flat lesions found malignant after **piecemeal** resection (if surgical candidate).
@@ -164,7 +164,7 @@ Per [[nccn-2026-colon-cancer]]. **Universal mismatch repair (MMR)/microsatellite
 - **The outcome data for both sides, the GRADE caveats and the technical-difficulty figures live on [[colonic-stenting]]** — including the right-sided bridge-to-surgery vs emergency-resection meta-analysis in full.
 
 > [!pitfall] Peritoneal signs end the endoscopy
-> Do not scope a malignant obstruction when there are **peritoneal signs or suspected perforation** ([[asge-2013-crc-staging-management]]). Stenting a perforated colon converts a surgical problem into a catastrophe.
+> Do not scope a malignant obstruction when there are **peritoneal signs or suspected perforation** ([[asge-2013-crc-staging-management]]).
 
 ### Chemoprevention After CRC
 

@@ -3,7 +3,7 @@ title: "AGA Clinical Practice Update on Management of Clostridioides difficile I
 category: source
 tags: [cdiff, clostridioides-difficile, colitis, vancomycin, fidaxomicin, metronidazole, fmt, microbiome, probiotics, ppi, recurrence, fulminant]
 created: 2026-09-03
-updated: 2026-11-29
+updated: 2026-12-29
 sources: []
 raw: "GI Guidelines/AGA/AGA 2026 CPU C diff in Adults.pdf"
 verified: 2026-11-29
@@ -81,7 +81,7 @@ Microbiota restoration is the backbone of recurrence prevention: fecal microbiot
 - [[fmt]] — earlier-use high-risk criteria (age >65, immunocompromised, skilled nursing facility (SNF) resident), 1–4 day antibiotic washout, suppressive-vancomycin bridge, multi-dose (2–3) lower-endoscopy delivery in fulminant disease, mortality RR/NNT, high-grade colonic stricture added to contraindications.
 - [[probiotics]] — direct reversal of the CDI-prevention indication (see Contradictions).
 - [[loperamide]] — general-CDI antimotility guidance (contraindicated in untreated/fulminant CDI; only after anti-CDI therapy started).
-- [[proton-pump-inhibitors]] — CDI-specific risk data and the "legitimate indication → do not stop, do not dose-reduce" rule.
+- [[proton-pump-inhibitors]] — CDI-specific risk data and the "legitimate indication → discontinuation not necessary" rule (no evidence supports a dose reduction).
 
 ## Contradictions / Open Questions
 

@@ -3,7 +3,8 @@ title: "Validation of a Risk Estimation of Tumor Recurrence After Transplant (RE
 category: source
 tags: [hcc, hepatocellular-carcinoma, liver-transplantation, retreat, recurrence, surveillance, afp, microvascular-invasion, milan-criteria, prognostic-score, score-derivation]
 created: 2026-10-21
-updated: 2026-10-21
+updated: 2026-12-29
+verified: 2026-12-29
 sources: []
 raw: "GI Other Studies/Mehta 2017 RETREAT Score HCC Recurrence After Liver Transplant.pdf"
 ---
@@ -21,9 +22,9 @@ raw: "GI Other Studies/Mehta 2017 RETREAT Score HCC Recurrence After Liver Trans
 
 The derivation and validation paper for the **RETREAT score** (**R**isk **E**stimation of **T**umor **RE**currence **A**fter **T**ransplant), which [[aasld-2023-hcc|AASLD 2023]] names as a tool that "may guide" post-transplant surveillance intervals but reproduces only at its two extremes. This paper supplies the **point values**, so intermediate scores can actually be computed.
 
-The clinical problem it addresses: the **Milan criteria are binary and crude**. Even patients whose explant tumour burden falls within Milan still carry an estimated **10%–15%** five-year recurrence risk, and the usual high-risk markers — beyond-Milan explant stage, vascular invasion, poor differentiation — are each yes/no flags rather than a quantified individual risk. Every patient in this study was **within Milan criteria by pre-transplant imaging**, and the score is built to discriminate *within* that supposedly homogeneous group.
+The clinical problem it addresses: the **Milan criteria are binary and crude**. Even patients whose explant tumour burden falls within Milan still carry an estimated **10%–15%** five-year recurrence risk, and the usual high-risk markers — beyond-Milan explant stage, vascular invasion, poor differentiation — are each yes/no flags rather than a quantified individual risk. Every patient in this study was **always within Milan criteria by pre-transplant imaging** (downstaged patients excluded), and the score is built to discriminate *within* that supposedly homogeneous group.
 
-**Development cohort: 721 patients** transplanted 2002–2012 at three academic centres (University of California–San Francisco; Mayo Clinic Rochester; Mayo Clinic Jacksonville). **Validation cohort: 341 patients** at the University of Toronto — a genuinely **external** validation, and a harder one, with significantly more microvascular invasion (23.8% vs 9.4%), more beyond-Milan explants (37.3% vs 22.1%) and higher recurrence (17.9% vs 12.8% at 5 years). Three variables survived multivariable Cox regression: **α-fetoprotein (AFP) at transplant**, **microvascular invasion on explant**, and **the sum of the largest viable tumour diameter in cm plus the number of viable tumours on explant**. C statistic **0.77** in development and **0.82** in validation, beating explant Milan criteria (0.70) with a net reclassification index of **0.40** (*p* = .001) at 1 year.
+**Development cohort: 721 patients** transplanted 2002–2012 at three academic centres (University of California–San Francisco; Mayo Clinic Rochester; Mayo Clinic Jacksonville). **Validation cohort: 340 patients** at the University of Toronto (the abstract's design paragraph says 341; results, methods and Table 1 say 340) — a genuinely **external** validation, and a harder one, with significantly more microvascular invasion (23.8% vs 9.4%), more beyond-Milan explants (37.3% vs 22.1%) and higher recurrence (17.9% vs 12.8% at 5 years). Three variables survived multivariable Cox regression: **α-fetoprotein (AFP) at transplant**, **microvascular invasion on explant**, and **the sum of the largest viable tumour diameter in cm plus the number of viable tumours on explant**. C statistic **0.77** in development and **0.82** in validation, vs explant Milan criteria 0.70 in development; in validation, net reclassification index vs Milan **0.40** (*p* = .001) at 1 year.
 
 The practical payoff is a **surveillance schedule stratified by score** — including the finding that roughly a fifth of recipients (**RETREAT 0**) have a 5-year recurrence risk under 3% and, in the authors' proposal, need **no surveillance at all**.
 
@@ -45,8 +46,8 @@ Add the points from all three variables; **range 0–8**.
 | | 5.0–9.9 | 2.69 (1.24–5.83), *p* = .01 | 0.99 | **2** |
 | | ≥10 | 6.75 (2.55–17.88), *p* <.001 | 1.91 | **3** |
 
-- **Only *viable* tumour counts — this is the point of the variable.** The paper's own worked example: an explant with 3 lesions — two viable at **4 cm** and **3 cm**, plus one completely necrotic 5 cm lesion — scores **6** (4 = diameter of the largest *viable* lesion, + 2 = number of *viable* lesions). **The necrotic lesion is not counted.**
-- **No viable tumour identified → this variable = 0.** A complete pathologic response to pre-transplant locoregional therapy (LRT) therefore scores zero here, which is why RETREAT credits LRT response where Milan-by-explant does not.
+- **Only *viable* tumour counts — this is the point of the variable.** The paper's own worked example: an explant with 3 lesions — two viable at **4 cm** and **3 cm**, plus one completely necrotic 5 cm lesion — has a tumour sum of **6** (4 = diameter of the largest *viable* lesion, + 2 = number of *viable* lesions) — the 5.0–9.9 band, **2 points** for this variable. **The necrotic lesion is not counted.**
+- **No viable tumour identified → this variable = 0.** A complete pathologic response to pre-transplant locoregional therapy (LRT) therefore scores zero here. (In this study explant Milan staging also counted only viable tumours.)
 - **RETREAT 0** requires all three: AFP 0–20 ng/mL at transplant, **no** microvascular invasion, **no** viable tumour on explant.
 - Tumour sum had the **lowest AIC** of all tumour-burden formulations tested — better model fit than beyond-vs-within Milan or total tumour diameter.
 
@@ -59,7 +60,7 @@ Add the points from all three variables; **range 0–8**.
 
 - Risk **rose with every point scored** (Figure 2); the most common scores were **1** (31.9%) and **2** (22.5%). *The per-point 1- and 5-year risks between these two anchors are given only in Figure 2, which is not reproduced here.*
 - **C statistic 0.77** (95% CI 0.71–0.82) in development vs **0.70** (0.63–0.76) for explant Milan criteria. Components alone: tumour sum **0.74**, microvascular invasion **0.68**, AFP **0.65** — the combination beats each part.
-- **External validation (Toronto, n = 341): C statistic 0.82** (95% CI 0.77–0.86); net reclassification index vs Milan **0.40** (*p* = .001) at 1 year and **0.31** (*p* <.001) at 5 years.
+- **External validation (Toronto, n = 340): C statistic 0.82** (95% CI 0.77–0.86); net reclassification index vs Milan **0.40** (*p* = .001) at 1 year and **0.31** (*p* <.001) at 5 years.
 
 ### The authors' proposed surveillance schedule
 
@@ -99,6 +100,6 @@ Add the points from all three variables; **range 0–8**.
 - **No contradiction with [[aasld-2023-hcc]].** AASLD names RETREAT and both anchor bands; this paper supplies the intermediate weights AASLD omits. The guideline governs; this source fills in beneath it.
 - **The surveillance schedule is not guideline-endorsed.** AASLD GS 37 says the optimal timing of post-transplant surveillance is **uncertain** and that risk scores *may* guide intervals. The table above is the authors' institutional protocol and should be read as such.
 - **"No surveillance" for RETREAT 0 is the most consequential and least tested claim** in the paper — it rests on a predicted 5-year risk of 2.9% with a confidence interval reaching 5.6%, and the authors themselves call for a prospective multicentre study to evaluate RETREAT in post-transplant surveillance.
-- **Applies only to patients within Milan criteria by pre-transplant imaging** — the score was neither derived nor validated outside that population.
+- **Applies only to patients always within Milan criteria by pre-transplant imaging** — patients **downstaged into Milan**, incidental HCC, and intrahepatic cholangiocarcinoma or mixed HCC–cholangiocarcinoma on explant were excluded; the score was neither derived nor validated outside that population.
 - **Retrospective**, with AFP missing at transplant in 4% of the development cohort and explant tumour grade missing in 2% overall. Response to LRT and progression despite LRT were **not** assessed as risk factors.
 - **Lower-tier source.** Primary research (tier 2); it does not override guideline recommendations.

@@ -345,7 +345,7 @@ flowchart TD
 | | 5.0–9.9 | **2** |
 | | ≥10 | **3** |
 
-- Predicted recurrence: **0 → 1.0% at 1 y, 2.9% at 5 y**; **≥5 → 39.3% at 1 y, 75.2% at 5 y**. Validated only in patients within Milan on pretransplant imaging (imaging understaged 22%). [[mehta-2017-retreat-hcc-recurrence-post-transplant]]
+- Predicted recurrence: **0 → 1.0% at 1 y, 2.9% at 5 y**; **≥5 → 39.3% at 1 y, 75.2% at 5 y**. Derived and validated only in patients **always** within Milan on pretransplant imaging — patients downstaged into Milan were excluded (imaging understaged 22%). [[mehta-2017-retreat-hcc-recurrence-post-transplant]]
 
 > [!pitfall] RETREAT counts only viable tumor
 > Two viable lesions (4 and 3 cm) plus a fully necrotic 5 cm lesion → tumor sum = largest viable 4 + 2 viable lesions = **6**; the necrotic lesion doesn't count, so a complete pathologic response to locoregional therapy scores 0 on this variable ([[mehta-2017-retreat-hcc-recurrence-post-transplant]]).
@@ -362,7 +362,7 @@ flowchart TD
 ### (Neo)Adjuvant Therapy After Resection or Local Ablation
 
 - **Active surveillance is the standard of care** after curative resection/ablation, even when high-risk — **no FDA-approved adjuvant or neoadjuvant therapy**. AASLD advises **against** adjuvant and neoadjuvant systemic therapy outside trials (**GS 32 revised, Level 1, Strong**). [[aasld-2025-hcc-critical-update]]
-- **What changed:** IMbrave050 (adjuvant atezolizumab + bevacizumab; high-risk = >5 cm, >3 tumors, micro/macrovascular invasion, poor differentiation) had a positive first interim recurrence-free survival (RFS) result (hazard ratio 0.72) that was **not sustained** at 35 months (0.90); OS not improved. [[aasld-2025-hcc-critical-update]]
+- **What changed:** IMbrave050 (adjuvant atezolizumab + bevacizumab in patients at high risk of recurrence) had a positive first interim recurrence-free survival (RFS) result (hazard ratio 0.72) that was **not sustained** at 35 months (0.90); OS still immature (>80% alive in both arms at 2 y). [[aasld-2025-hcc-critical-update]]
 - Also no benefit: adjuvant sorafenib (STORM); **preoperative TACE** for large resectable HCC (no RFS gain, risk of interval progression). [[aasld-2023-hcc]]
 - **Treat HCV** with [[direct-acting-antivirals]] — does not raise recurrence and improves survival (co-management, not adjuvant therapy). [[aasld-2023-hcc]]
 
@@ -371,7 +371,7 @@ flowchart TD
 | Recurrence pattern ([[aasld-2025-hcc-critical-update\|AASLD 2025]] Figure 11) | Approach |
 |---|---|
 | Within Milan | Salvage LT (if eligible) |
-| Liver-only, beyond Milan, within downstaging criteria | TACE/TARE/ablation; LT if downstaged |
+| Liver-only, beyond Milan, within downstaging criteria | Liver-directed therapy; LT if downstaged |
 | Vascular invasion, extrahepatic spread, or TACE-unsuitable | First-line systemic therapy |
 
 ### Post-Transplant Immunosuppression for HCC Recipients

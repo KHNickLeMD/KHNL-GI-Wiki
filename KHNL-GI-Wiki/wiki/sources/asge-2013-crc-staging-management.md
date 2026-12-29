@@ -3,7 +3,8 @@ title: "ASGE 2013: Role of Endoscopy in the Staging and Management of Colorectal
 category: source
 tags: [crc, colorectal-cancer, eus, staging, sems, malignant-polyp, asge]
 created: 2026-06-22
-updated: 2026-10-13
+updated: 2026-12-29
+verified: 2026-12-29
 sources: []
 raw: "GI Guidelines/ASGE/ASGE 2013 Endoscopy in CRC Staging & Management.pdf"
 ---
@@ -19,7 +20,7 @@ raw: "GI Guidelines/ASGE/ASGE 2013 Endoscopy in CRC Staging & Management.pdf"
 ## Summary
 American Society for Gastrointestinal Endoscopy (ASGE) Standards of Practice statement on the endoscopic role in staging and managing [[colorectal-cancer|colorectal cancer (CRC)]]. Covers presurgical localization, endoscopic ultrasound (EUS) for locoregional rectal staging, endoscopic vs surgical management of malignant polyps, and endoscopic palliation / bridge-to-surgery for malignant colonic obstruction. CRC screening and surveillance are explicitly out of scope.
 
-**EUS rectal staging:** high sensitivity (80%–96%) and specificity (75%–98%) for T0–T3 disease, with T-staging accuracy generally higher than other cross-sectional imaging; nodal staging modest (67% sensitivity, 78% specificity) and not statistically different from computed tomography (CT) or magnetic resonance imaging (MRI). The primary clinical impact of rectal staging is to separate T1N0/T2N0 from T3 or TxN1–2 disease, for which chemoradiation is added to surgical resection.
+**EUS rectal staging:** high sensitivity (80%–96%) and specificity (75%–98%) for T0–T3 disease, with T-staging accuracy that may be higher than other cross-sectional imaging (other modalities may be comparable in practice); nodal staging modest (67% sensitivity, 78% specificity) and not statistically different from computed tomography (CT) or magnetic resonance imaging (MRI). The primary clinical impact of rectal staging is to separate T1N0/T2N0 from T3 or TxN1–2 disease, for which chemoradiation is added to surgical resection.
 
 **Malignant obstruction:** endoscopic alternatives to surgical decompression are self-expandable metal stent (SEMS), tumor debulking, and decompression tube. [[colonic-stenting|Colonic SEMS]] can serve as bridge to surgery; single-stage elective surgery succeeds in 60%–85% after SEMS decompression.
 
@@ -84,9 +85,9 @@ Surgery is also recommended when the cancer invades the **submucosa of the bowel
 
 ### Surveillance after piecemeal resection
 - Follow-up colonoscopy at **2–6 months** after piecemeal EMR of large sessile lesions, with **both endoscopic and pathological** assessment of the scar.
-- Residual/recurrence after piecemeal EMR: short-term (**2–6 months**) **0%–55%**; late (**>12 months**) **<5%**.
+- Residual/recurrence after piecemeal EMR: short-term (**2–6 months**) **0%–55%**; late (**>12 months**) **<5%** in 1 study.
 - Normal endoscopic appearance of the site **plus** negative scar biopsies at first surveillance predicted long-term eradication in **97.9%**.
-- Close surveillance after piecemeal [[polypectomy]] is mandatory; tattoo polyps that cannot be identified by anatomic landmarks.
+- Close surveillance after piecemeal [[polypectomy]] is mandatory; tattooing should be considered for polyps that cannot readily be identified by anatomic landmarks.
 
 ## Key Findings / Claims
 - **Presurgical localization:** endoscopic tattooing and metallic clip placement help localize flat, small, or subtle lesions. India ink tattoos remain visible at surgery for up to **5 months**. No guidelines exist on optimal tattoo or clip placement — communicate with the surgeon. Some experts suggest standardizing injection **3 cm downstream** of the lesion, distinct from the polypectomy site to avoid fibrotic reaction.

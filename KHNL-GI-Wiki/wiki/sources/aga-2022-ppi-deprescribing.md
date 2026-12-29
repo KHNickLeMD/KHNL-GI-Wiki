@@ -3,7 +3,8 @@ title: "AGA Clinical Practice Update on De-Prescribing of Proton Pump Inhibitors
 category: source
 tags: [ppi, deprescribing, gerd, gastroprotection, rebound-acid-hypersecretion, polypharmacy, barretts-esophagus, eosinophilic-esophagitis, upper-gi-bleeding]
 created: 2026-09-04
-updated: 2026-09-04
+updated: 2026-12-29
+verified: 2026-12-29
 sources: []
 raw: "GI Guidelines/AGA/AGA 2022 CPU De-Prescribing PPIs.pdf"
 ---
@@ -26,9 +27,9 @@ Proton pump inhibitors (PPIs) are among the most-used medications in the world: 
 
 The update's guiding principle is deliberately symmetric, and it cuts against the prevailing direction of travel. Patients should not take a medication without a reasonable expectation of benefit — **but the trigger for stopping is the absence of an indication, not fear of harm.** The authors are emphatic that PPI-associated adverse events (PAAEs), from chronic kidney disease to fracture to dementia, come entirely from observational data, that randomized trials comparing PPIs with placebo have shown **no higher rate of any adverse event**, and that many proposed associations lack a plausible mechanism. **BPA 10 therefore states that neither a PAAE, nor a history of one, nor the presence of risk factors for one, is an independent indication to withdraw a PPI.**
 
-The counterweight is bleeding risk. Because risk factors for upper gastrointestinal (GI) bleeding — concomitant over-the-counter aspirin, for instance — are often "hidden," patients must be formally assessed for upper GI bleeding (UGIB) risk *before* de-prescribing (BPA 6), and those at high risk must not be de-prescribed at all (BPA 7). The update also carves out specific populations who should generally not be trialed off: complicated gastroesophageal reflux disease (GERD: severe erosive esophagitis, esophageal ulcer, peptic stricture — BPA 4) and Barrett's esophagus, eosinophilic esophagitis, or idiopathic pulmonary fibrosis (BPA 5).
+The counterweight is bleeding risk. Because risk factors for upper gastrointestinal (GI) bleeding — concomitant over-the-counter aspirin, for instance — are often "hidden," patients must be formally assessed for upper GI bleeding (UGIB) risk *before* de-prescribing (BPA 6), and those at high risk should not be considered for de-prescribing (BPA 7). The update also carves out specific populations who should generally not be trialed off: complicated gastroesophageal reflux disease (GERD: severe erosive esophagitis, esophageal ulcer, peptic stricture — BPA 4) and Barrett's esophagus, eosinophilic esophagitis, or idiopathic pulmonary fibrosis (BPA 5).
 
-Where de-prescribing *is* appropriate, two practical points: most patients on twice-daily dosing should be stepped down to once daily (BPA 3) — double-dose PPI has never been studied in any randomized controlled trial (RCT) and is not FDA-approved, yet up to 15% of users are on it — and either tapering or abrupt discontinuation is acceptable (BPA 9), since the one trial comparing them found no significant difference. Patients should be warned about **rebound acid hypersecretion** (BPA 8), a real physiologic phenomenon that produces transient upper GI symptoms and can be managed with as-needed histamine-2 receptor antagonists (H2RAs) or antacids rather than immediate PPI resumption.
+Where de-prescribing *is* appropriate, two practical points: most patients with an indication for chronic PPI use who take twice-daily dosing should be considered for step-down to once daily (BPA 3) — double-dose PPI has never been studied in any randomized controlled trial (RCT) and is not FDA-approved, yet up to 15% of users are on a higher-than-standard dose — and either tapering or abrupt discontinuation is acceptable (BPA 9), since the one trial comparing them found no significant difference. Patients should be warned about **rebound acid hypersecretion** (BPA 8), a real physiologic phenomenon that produces transient upper GI symptoms and can be managed with as-needed histamine-2 receptor antagonists (H2RAs) or antacids rather than immediate PPI resumption.
 
 ---
 
@@ -92,7 +93,7 @@ The update states plainly that **"precisely which patients are at sufficiently i
 
 - **A history of upper GI bleeding**
 - **Multiple antithrombotics** (including both anticoagulants and antiplatelet agents)
-- **Aspirin or an NSAID plus an additional risk factor for upper GI bleeding** — namely: older than 60 years, severe medical comorbidity, use of a second NSAID or aspirin, taking an antithrombotic, or taking an oral corticosteroid
+- **Aspirin or an NSAID plus an additional risk factor for upper GI bleeding** — for example: older than 60 years, severe medical comorbidity, use of a second NSAID or aspirin, taking an antithrombotic, or taking an oral corticosteroid
 
 In such patients the PPI **should not** be de-prescribed. Separately, patients with **hypersecretory states such as Zollinger-Ellison syndrome** should clearly not be de-prescribed.
 
@@ -102,10 +103,10 @@ In such patients the PPI **should not** be de-prescribed. Separately, patients w
 |---|---|---|---|
 | American College of Gastroenterology (ACG) | 2009 | NSAIDs | Patients using NSAIDs at moderate or high risk of upper GI bleeding (≥1 risk factor, including prior ulcer, older than 65 years, high-dose NSAID therapy, concurrent use of aspirin [including low-dose], corticosteroids, or anticoagulants) |
 | American College of Physicians (ACP) | 2010, updated 2019 | Prior upper GI bleeding | Patients with prior ulcer bleeding who require an NSAID (the NSAID should preferably be a cyclooxygenase-2 (COX-2) inhibitor) |
-|| American College of Cardiology Foundation (ACCF)/ACG/American Heart Association (AHA) || 2010 | Antiplatelet therapy | Patients with a history of upper GI bleeding, or with multiple risk factors for GI bleeding, who require antiplatelet therapy. Risk factors include advanced age; concurrent use of anticoagulants, steroids, or NSAIDs including aspirin; and *H. pylori* infection |
-|| European Society of Cardiology (ESC)/European Association for Cardio-Thoracic Surgery (EACTS) || 2017 | Dual antiplatelet therapy | Patients using dual antiplatelet therapy |
-|| American College of Chest Physicians (ACCP) || 2018 | Atrial fibrillation | Patients using aspirin and an oral anticoagulant |
-|| American College of Cardiology (ACC) || 2020 | Antithrombotics | Patients on ≥2 antithrombotic agents |
+| American College of Cardiology Foundation (ACCF)/ACG/American Heart Association (AHA) | 2010 | Antiplatelet therapy | Patients with a history of upper GI bleeding, or with multiple risk factors for GI bleeding, who require antiplatelet therapy. Risk factors include advanced age; concurrent use of anticoagulants, steroids, or NSAIDs including aspirin; and *H. pylori* infection |
+| European Society of Cardiology (ESC)/European Association for Cardio-Thoracic Surgery (EACTS) | 2017 | Dual antiplatelet therapy | Patients using dual antiplatelet therapy |
+| American College of Chest Physicians (ACCP) | 2018 | Atrial fibrillation | Patients using aspirin and an oral anticoagulant |
+| American College of Cardiology (ACC) | 2020 | Antithrombotics | Patients on ≥2 antithrombotic agents |
 
 ⚠ **Note the discordance the table exists to display:** the ACG 2009 NSAID statement uses **older than 65 years** as a risk factor, while the update's own synthesized high-risk criteria (above) use **older than 60 years**. Both appear in the source.
 
@@ -154,13 +155,13 @@ In such patients the PPI **should not** be de-prescribed. Separately, patients w
 
 ## Relevance to Wiki
 
-- **[[proton-pump-inhibitors]]** — the primary target. Adds the full indications table (definite/conditional/not indicated × long-term/short-term), the de-prescribing algorithm, the UGIB high-risk criteria that gate it, dose step-down, rebound acid hypersecretion, and BPA 10's explicit instruction not to stop a PPI over PAAE fear.
+- **[[proton-pump-inhibitors]]** — the primary target. Adds the full indications table (definite/conditional/not indicated × long-term/short-term), the UGIB high-risk criteria that gate it, dose step-down, rebound acid hypersecretion, and BPA 10's explicit instruction not to stop a PPI over PAAE fear.
 - **[[gerd]]** — complicated GERD (LA grade C/D, esophageal ulcer, peptic stricture) as a do-not-discontinue population; ~20% of untreated GERD has erosive esophagitis; on-demand PPI as a partial de-prescribing strategy.
 - **[[barretts-esophagus]]** — do not trial off PPI; no evidence double-dose beats standard-dose for preventing progression.
-- **[[eosinophilic-esophagitis]]** — 61% clinical / 51% histologic response rates; do not de-prescribe in a previous responder.
+- **[[eosinophilic-esophagitis]]** — 61% clinical / 51% histologic response rates; previous responders should generally not be considered for de-prescribing (BPA 5).
 - **[[peptic-ulcer-disease]]** — gastroprotection indications and the acute high-dose exception for rebleeding prevention.
 - **[[upper-gi-bleeding]]** — the high-risk criteria that make a patient ineligible for de-prescribing.
-- **[[laryngopharyngeal-symptoms]]** — peptic stricture as a definite long-term indication; laryngopharyngeal reflux (LPR) symptoms as an explicit non-indication at any dose.
+- **[[laryngopharyngeal-symptoms]]** — peptic stricture as a definite long-term indication; *empiric* treatment of laryngopharyngeal symptoms is not indicated (Table 1; text: PPIs at any dose are ineffective for laryngopharyngeal symptoms), but PPI-responsive upper airway symptoms ascribed to laryngopharyngeal reflux (LPR) with recurrence on cessation are a *conditional* long-term indication.
 - **[[helicobacter-pylori-infection]]** — eradication as a definite short-term (≤8 wk) indication.
 - **[[exocrine-pancreatic-insufficiency]]** — refractory steatorrhea with enzyme replacement as a conditional long-term indication.
 
@@ -168,10 +169,11 @@ In such patients the PPI **should not** be de-prescribed. Separately, patients w
 
 ## Contradictions / Open Questions
 
+- **Laryngopharyngeal reflux, within the same document.** The text says PPIs at any dose are ineffective for laryngopharyngeal symptoms; Table 1 still lists PPI-responsive upper airway symptoms ascribed to LPR, with recurrence on cessation, as a conditional long-term indication. Only *empiric* treatment is listed as not indicated.
 - **Age threshold, within the same document.** The synthesized high-risk criteria use **>60 years**; the ACG 2009 row of Table 2 uses **>65 years**. The source prints both without reconciling them. Both are given here; the discordance is the source's own.
 - **The high-risk definition is explicitly unsettled.** The source states that which patients warrant PPI co-therapy "remains uncertain" and that guidance statements "offer varying recommendations." Table 2 is a display of disagreement (ACG, ACP, ACCF/ACG/AHA, ESC/EACTS, ACCP, ACC), not a consensus.
-- **De-prescribing pushes against PAAE literature.** BPA 10 directly opposes the common practice of stopping PPIs because of observational adverse-event signals. PPI-associated adverse-event data (e.g. the *C. difficile* risk data on [[proton-pump-inhibitors]] from [[aga-2026-cdiff-adults]]) should be read alongside BPA 10 — note that the 2026 C. diff Clinical Practice Update (CPU) independently reaches the same conclusion (continue if indicated, never dose-reduce), so these are **concordant, not conflicting**.
-- **Taper vs abrupt is underpowered, not settled.** The single trial showed 31% vs 22% — the source explicitly raises the possibility that the 3-week taper was too rapid given a 2–6 month regression timeline.
+- **De-prescribing pushes against PAAE literature.** BPA 10 directly opposes the common practice of stopping PPIs because of observational adverse-event signals. PPI-associated adverse-event data (e.g. the *C. difficile* risk data on [[proton-pump-inhibitors]] from [[aga-2026-cdiff-adults]]) should be read alongside BPA 10 — note that the 2026 C. diff Clinical Practice Update (CPU) independently reaches the same conclusion (legitimate indication → discontinuation not necessary; no evidence supports a dose reduction), so these are **concordant, not conflicting**.
+- **Taper vs abrupt is not settled.** The single trial showed 31% vs 22% (no significant difference) — the source explicitly raises the possibility that the 3-week taper was too rapid given a 2–6 month regression timeline.
 - **Ambulatory pH testing to predict success** (acid exposure time >4.0% in the first 7 days post-withdrawal) is described as promising but of unclear feasibility.
 - **Duration of rebound acid hypersecretion is not well characterized.**
 

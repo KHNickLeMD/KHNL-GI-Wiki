@@ -3,7 +3,8 @@ title: "ACR LI-RADS Lexicon Table (2021 definitions)"
 category: source
 tags: [li-rads, hcc, imaging, terminology, lexicon, mri, ct, ceus]
 created: 2026-10-28
-updated: 2026-10-28
+updated: 2026-12-29
+verified: 2026-12-29
 sources: []
 raw: "GI Guidelines/Other/ACR LI-RADS Lexicon.pdf"
 ---
@@ -21,7 +22,7 @@ raw: "GI Guidelines/Other/ACR LI-RADS Lexicon.pdf"
 
 The LI-RADS Lexicon is a **25-page, single-table terminology standard** — not a guideline and not an algorithm. Each row is one term, with columns for the **2021 definition**, **context of use** (Broad = general liver imaging vocabulary; LI-RADS = term defined for use inside LI-RADS), **applicable modalities** (CT, MRI, CEUS, US), general comments, LI-RADS-specific comments, deprecated synonyms, **type of term** (imaging phase · imaging feature, general · major feature · ancillary feature favouring malignancy/HCC · LR-M feature · LR-TIV feature · technical term · type of contrast agent), and date approved.
 
-It carries **no recommendations, no GRADE ratings and no numbered statements** — its purpose is that one word means one thing across the CT/MRI Core, the CEUS Core and the US Surveillance Core.
+It carries **no graded or numbered recommendations** (its one recommendation-style entry, under *Multiphase imaging*, lists which phases LI-RADS recommends acquiring by modality and contrast agent) — its purpose is that one word means one thing across the CT/MRI Core, the CEUS Core and the US Surveillance Core.
 
 Its practical value over the Cores is threefold: it collects the **definitions in one place** rather than scattered through three algorithm documents; it names the **synonyms the committee considers deprecated** (e.g. "arterial hypervascularity", "wash in", "fibrous capsule", "intralesional fat", "tumor capsule"), which is what makes legacy reports ambiguous; and it classifies **which kind of term each is**, so a reader can tell a major feature from an ancillary one without consulting the algorithm.
 
@@ -65,9 +66,9 @@ Its practical value over the Cores is threefold: it collects the **definitions i
 | **Nonperipheral washout** | Subtype of washout **NOT** mainly in observation periphery |
 | **Peripheral washout** | Subtype mainly in observation periphery |
 | **Early washout** | CEUS subtype with onset **<60 s** after injection |
-| **Late washout** | CEUS subtype with onset **>60 s** after injection |
+| **Late washout** | CEUS subtype with onset **≥60 s** after injection (the definition column prints >60 s; the LI-RADS comment and the Washout general comments say ≥60 s) |
 | **Mild washout** | CEUS subtype — observation becomes less enhanced than liver but **not devoid** of enhancement |
-| **Marked washout** | CEUS subtype — observation becomes **black or "punched out"** while background liver is still enhancing |
+| **Marked washout** | CEUS subtype — observation becomes **black or "punched out"** while background liver is still enhancing — **within 2 minutes**; mild washout that becomes marked >2 min after injection is still mild |
 | **Fade** | Reduction in enhancement relative to liver **from hyperenhancement to isoenhancement or minimal hyperenhancement** in all later phases — *not* washout |
 | **Corona enhancement** | Periobservational enhancement in late arterial or early portal venous phase, **contiguous with and surrounding** all or part of the observation |
 | **Delayed central enhancement** | Postarterial pattern where the **inner** part of the observation is more enhanced than the periphery |
@@ -130,7 +131,7 @@ Its practical value over the Cores is threefold: it collects the **definitions i
 
 ### Term-type classification
 
-The lexicon labels every term, which is how a reader tells what a feature does: **imaging phase · imaging feature, general · imaging feature, major · ancillary feature favouring HCC in particular · ancillary feature favouring malignancy in general, not HCC in particular · LR-M feature · LR-TIV feature · technical term · type of contrast agent**. It also defines the feature classes themselves — **major feature** (used to assign LR-3/4/5, reflecting relative probability of HCC), **ancillary feature** (adjusts category, increases diagnostic confidence, or detects observations difficult to visualise on other sequences), **LR-M features**, and **LR-TIV features**.
+The lexicon labels most terms, which is how a reader tells what a feature does: **imaging phase · imaging feature, general · imaging feature, major · ancillary feature favouring HCC in particular · ancillary feature favouring malignancy in general, not HCC in particular · ancillary feature favouring benignity · general term · group of terms · LR-M feature · LR-TIV feature · technical term · type of contrast agent**. It also defines the feature classes themselves — **major feature** (used to assign LR-3/4/5, reflecting relative probability of HCC), **ancillary feature** (adjusts category, increases diagnostic confidence, or detects observations difficult to visualise on other sequences), **LR-M features**, and **LR-TIV features**.
 
 ## Relevance to Wiki
 

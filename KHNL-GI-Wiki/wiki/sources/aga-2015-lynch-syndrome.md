@@ -3,7 +3,8 @@ title: "American Gastroenterological Association Institute Guideline on the Diag
 category: source
 tags: [lynch-syndrome, hnpcc, mmr, msi, ihc, braf, mlh1, hereditary-crc, colorectal-cancer, genetic-testing, aspirin, chemoprevention, aga, grade]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-12-29
+verified: 2026-12-29
 sources: []
 raw: "GI Guidelines/AGA/AGA 2015 Lynch Syndrome Diagnosis & Management.pdf"
 ---
@@ -84,7 +85,7 @@ Most recommendations are conditional. The one statement the authors single out a
 - Evidence for the models in this population was graded **very low**: observational, strong risk of bias, downgraded further for indirectness/poor applicability because the models were primarily tested in patients with a personal history of cancer. The AGA recommends them anyway because sensitivity/specificity are expected to be reasonably similar and because most LS kindreds likely remain undiagnosed.
 
 **Tumor testing**
-- Test **all** colorectal cancers by IHC or MSI (strong, moderate). Evidence was upgraded from observational data by the strength of association and cost data.
+- Test **all** colorectal cancers by IHC or MSI (strong, moderate). Evidence was upgraded from observational data for the strength of the association; some cost data further strengthen the recommendation.
 - **Older patients with colorectal cancer should also be tested** — traditionally excluded for lower yield, but LS can present in elderly patients and the finding may significantly affect younger family members; supported by cost-effectiveness analyses.
 - Of patients with **absence of MLH1 on IHC, approximately 75% will have sporadic cancers** rather than LS. Sporadic MSI-high colorectal cancers usually show epigenetic loss of MLH1 via promoter hypermethylation; the *BRAF* V600E mutation is associated with this somatic, acquired loss.
 - If **either** second-stage test (hypermethylation or *BRAF*) is positive → LS is extremely unlikely. If *MLH1* is absent on IHC **without** hypermethylation or a *BRAF* mutation → germline testing for LS is recommended.
@@ -128,9 +129,9 @@ Most recommendations are conditional. The one statement the authors single out a
 - **Aspirin — recommended or not.** This guideline **suggests aspirin be offered** for cancer prevention (conditional, low). ACG 2015 concluded the evidence "is not sufficiently robust to recommend standard use." **The page carries the AGA position as the recommendation** and retains the ACG framing alongside it, since both are 2015 and clinicians will have seen either.
 - **Aspirin — which CAPP2 effect estimate.** This guideline cites an **incidence rate ratio of 0.56 (95% CI 0.32–0.99)** for colorectal cancer, an estimate whose confidence interval excludes 1. ACG 2015 cites, from the same trial, an intention-to-treat **hazard ratio (HR) 0.63 (95% CI 0.35–1.13, P = 0.12)** for time to first colorectal cancer — not significant — and HR 0.65 (95% CI 0.42–1.00, P = 0.05) for all LS cancers. USMSTF 2017 describes a >60% reduction among those taking aspirin ≥2 years. These are different analyses of one trial; the page reports them side by side rather than choosing one number.
 - **Prevalence and share of colorectal cancer.** AGA 2015: **2%–3%** of colorectal cancers, prevalence **1 in 440**. USMSTF 2014: 2%–4% of colorectal cancers, ~1 in 279. ACG 2015: 1%–3%. Page states the AGA figures with the range across guidelines noted.
-- **Gene-specific start age.** ACG 2015 and USMSTF 2014 suggest considering colonoscopy from **age 25–30 in MSH6/PMS2** carriers given later onset. AGA 2015 states **no data exist to directly guide interval or start age by mutation.** Both stay on the page: the gene-specific option is a "may consider," and the AGA sentence is what explains why it is not a requirement.
-- **Risk prediction models before germline testing.** USMSTF 2014 gives PREMM₁,₂,₆ ≥5% as a testing threshold; AGA 2015 recommends models be used *preferentially over proceeding straight to germline testing* in people without a personal history of cancer — but adds that the >5% threshold was derived for universal application to **25-year-olds** and could be lower in middle-aged adults. The threshold is not a fixed number across ages.
-- **Unresolved by this guideline:** which of IHC or MSI (or both) to use; the optimal aspirin dose, frequency, and duration; the threshold probability that should trigger germline testing; the optimal colonoscopy start age; and whether any germline testing strategy reaches 100% sensitivity.
+- **Gene-specific start age.** ACG 2015 suggests considering surveillance from **age 25–30 in MSH6 and PMS2** carriers; USMSTF 2014 from **age 30 in MSH6 and 35 in PMS2** carriers (both: unless an early-onset cancer exists in the family). AGA 2015 states **no data exist to directly guide interval or start age by mutation.** Both stay on the page: the gene-specific option is a "may consider," and the AGA sentence is what explains why it is not a requirement.
+- **Risk prediction models before germline testing.** USMSTF 2014 gives PREMM₁,₂,₆ ≥5% as a testing threshold; AGA 2015 *suggests* (conditional) that models be offered *rather than proceeding directly to germline testing* in people without a personal history of cancer — but adds that the >5% threshold was derived for universal application to **25-year-olds** and could be lower in middle-aged adults. The threshold is not a fixed number across ages.
+- **Unresolved by this guideline:** which of IHC or MSI (or both) to use; the optimal aspirin dose and frequency; the threshold probability that should trigger germline testing; the optimal colonoscopy start age; and whether any germline testing strategy reaches 100% sensitivity.
 
 ---
 

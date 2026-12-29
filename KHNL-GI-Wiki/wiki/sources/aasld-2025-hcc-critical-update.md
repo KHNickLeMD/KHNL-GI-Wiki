@@ -3,7 +3,8 @@ title: "AASLD 2025 Critical Update: Practice Guidance on Prevention, Diagnosis, 
 category: source
 tags: [hcc, hepatocellular-carcinoma, adjuvant, neoadjuvant, immunotherapy, atezolizumab, bevacizumab, imbrave050, resection, ablation, aasld]
 created: 2026-05-25
-updated: 2026-09-17
+updated: 2026-12-29
+verified: 2026-12-29
 sources: []
 raw: "GI Guidelines/AASLD/AASLD 2025 HCC Critical Update.pdf"
 ---
@@ -25,7 +26,7 @@ At the first interim analysis of IMbrave050 (median follow-up 17.4 months), atez
 
 Based on the final IMbrave050 results, AASLD now advises **against** the use of adjuvant and neoadjuvant systemic therapies in patients undergoing liver resection or local ablation for HCC. Active surveillance for recurrence is reaffirmed as the current standard of care after resection or local ablation with the intention of cure. Multiple ongoing phase III adjuvant trials are continuing (pembrolizumab/KEYNOTE-937, nivolumab/CheckMate-9DX, durvalumab+bevacizumab/EMERALD-2, camrelizumab+apatinib), and neoadjuvant strategies remain investigational.
 
-The update also provides methodological context: the reversal from positive to negative RFS results likely reflects nonproportional hazards — a phenomenon particularly relevant to immunotherapy trials where early and late treatment effects may differ. AASLD calls for robust interim analysis design in future HCC adjuvant studies and recommends overall survival and patient-reported outcomes as secondary endpoints.
+The update also provides methodological context: the change from positive to negative RFS results may be related to a lack of proportional hazards, which needs thorough analysis when trials are halted at an early interim analysis. AASLD calls for robust interim analysis design in future HCC adjuvant studies and recommends overall survival and patient-reported outcomes as secondary endpoints.
 
 ## Key Findings / Claims
 
@@ -35,14 +36,14 @@ The update also provides methodological context: the reversal from positive to n
 - Median duration of atezolizumab+bevacizumab treatment 11 months; 34.9% of patients had grade 3–4 treatment-related adverse events.
 - Adjuvant sorafenib (STORM trial) also failed to improve RFS vs placebo (HR=0.94, 95% CI: 0.78–1.13).
 - Preoperative transarterial chemoembolization (TACE) in patients with large resectable HCC does not improve RFS and may increase risk of interval tumor progression, precluding surgical resectability.
-- Recurrence is a major complication in 40% of patients at 3 years — the reason RFS has been the accepted adjuvant-trial primary endpoint.
+- RFS — the accepted composite endpoint — combines recurrence (a major complication in 40% of patients at 3 years) or death.
 - [[hepatitis-c|hepatitis C virus (HCV)]] eradication with [[direct-acting-antivirals|direct-acting antivirals]] does not increase risk of HCC recurrence and improves survival (confirmed by two large multicenter studies).
 - Current data do **not** support neoadjuvant systemic therapy before surgical resection.
-- Proof-of-principle neoadjuvant data exist (cabozantinib+nivolumab: 80% margin-negative resection, 42% major pathologic response in 15 patients; nivolumab±ipilimumab: 30% major pathologic response in 20 patients), but these are early-phase, single-arm/single-center studies.
+- Proof-of-principle neoadjuvant data exist (cabozantinib+nivolumab: 80% margin-negative resection, 42% major pathologic response in 15 patients with borderline resectable HCC — single-arm; nivolumab±ipilimumab: 30% major pathologic response in the 20 patients who underwent resection), early-phase studies.
 - There are currently **no FDA-approved (neo)adjuvant therapies** for HCC.
 - Surveillance remains standard of care after resection/local ablation even in high-risk patients.
 - (Neo)adjuvant therapies should only be used in the context of a clinical trial.
-- Recurrence management post-resection/ablation follows Barcelona Clinic Liver Cancer (BCLC)-stage-guided approach: within-Milan recurrence → salvage [[liver-transplantation|liver transplantation]]; liver-localized recurrence beyond Milan within downstaging criteria → liver-directed therapy ± consideration of transplant; vascular invasion/extrahepatic spread/TACE-unsuitable → first-line systemic therapy.
+- Recurrence management post-resection/ablation follows the stages described in the guidance (Figure 11): eligible patients with postsurgical recurrence within Milan → salvage [[liver-transplantation|liver transplantation]]; liver-localized recurrence beyond Milan within downstaging criteria → liver-directed therapy, with transplant considered if successfully downstaged; vascular invasion/extrahepatic spread/TACE-unsuitable → first-line systemic therapy.
 
 ## Recommendations
 
@@ -80,10 +81,10 @@ flowchart LR
 
 ## Contradictions / Open Questions
 
-- **Conflict with prior IMbrave050 data**: The original 2023 AASLD HCC Practice Guidance (Singal et al.) had included language reflecting the positive first-interim analysis of IMbrave050 (RFS HR=0.72). This critical update reverses that recommendation entirely. Any wiki content referencing adjuvant atezolizumab+bevacizumab as a practice standard must be updated accordingly.
-- **Nonproportional hazards question**: The methodological reason for the initial positive/later negative result may relate to nonproportional hazards — a well-recognized issue in immunotherapy RCTs. The field has not yet established a consensus on optimal statistical methods for adjuvant HCC trials.
-- **Ongoing adjuvant trials**: Results from KEYNOTE-937, CheckMate-9DX, EMERALD-2, and camrelizumab+apatinib trials are pending. Future guidance updates are anticipated.
-- **Neoadjuvant space**: Proof-of-principle data for neoadjuvant cabozantinib+nivolumab and nivolumab±ipilimumab are encouraging but limited by very small, non-randomized samples; large RCTs are ongoing.
+- **Conflict with prior IMbrave050 data**: The original 2023 AASLD HCC Practice Guidance (Singal et al.) had included language reflecting the positive first-interim analysis of IMbrave050 (RFS HR=0.72). This critical update reverses that recommendation entirely.
+- **Nonproportional hazards question**: The methodological reason for the initial positive/later negative result may be related to a lack of proportional hazards; the update says this will require thorough analysis and calls for robust interim-analysis design.
+- **Ongoing adjuvant trials**: Results from KEYNOTE-937, CheckMate-9DX, EMERALD-2, and camrelizumab+apatinib trials are pending.
+- **Neoadjuvant space**: Proof-of-principle data for neoadjuvant cabozantinib+nivolumab and nivolumab±ipilimumab come from very small early-phase studies (the cabozantinib study single-arm); phase II neoadjuvant studies are ongoing.
 - **OS immaturity**: The question of whether adjuvant immunotherapy ultimately affects overall survival in HCC remains unanswered.
 
 ---
