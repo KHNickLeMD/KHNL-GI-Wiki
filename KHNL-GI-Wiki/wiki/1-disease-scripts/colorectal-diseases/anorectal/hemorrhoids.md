@@ -3,9 +3,9 @@ title: "Hemorrhoids"
 category: disease-script
 tags: [hemorrhoids, anorectal, rectal-bleeding, rubber-band-ligation, hemorrhoidectomy, colorectal]
 created: 2026-05-16
-updated: 2026-11-25
-quality_reviewed: 2026-11-25
-verified: 2026-11-25
+updated: 2026-12-29
+quality_reviewed: 2026-12-29
+verified: 2026-12-29
 sources: [acg-2021-anorectal-disorders, asge-2010-anorectal-disorders, aga-2026-hemorrhoids]
 ---
 
@@ -79,7 +79,7 @@ sources: [acg-2021-anorectal-disorders, asge-2010-anorectal-disorders, aga-2026-
   - Left lateral decubitus, after the DRE; easy to learn; usually in the office, but can also follow a [[colonoscopy]] for better assessment of the anal canal
   - **Best scopes: disposable, slotted or beveled, with a built-in light.** A **beveled** scope can be rotated without trauma to the hemorrhoid column; a **slotted** scope cannot be rotated inside the anal canal without damaging the column
   - Tense or nervous patient → ask the patient to bear down during insertion (relaxes the pelvic floor)
-  - Not **high-resolution anoscopy**, which uses a colposcope to detect anal intraepithelial neoplasia or early anal cancer
+  - Not **high-resolution anoscopy** (colposcope-based, for anal intraepithelial neoplasia or early cancer)
 - **Flexible endoscopy:** if being performed, view internal hemorrhoids on **retroflexion** *(ASGE 2010)*
 - **Colonoscopy:** consider full colonoscopy in patients with rectal bleeding to rule out concomitant or more serious disease *(AGA 2026)*; endoscopic evaluation for colorectal cancer depends on the clinical situation — age, symptoms, previous evaluation, family history *(ASGE 2010)*
 
@@ -91,11 +91,11 @@ sources: [acg-2021-anorectal-disorders, asge-2010-anorectal-disorders, aga-2026-
 
 ```mermaid
 flowchart TD
-    A(["Suspected symptomatic hemorrhoids"]) --> B["History, DRE, anoscopy<br/>Goligher grade (BPA 1, 4)"]
-    B --> C(["Fiber, avoid straining and prolonged toilet time<br/>± topical agents (BPA 2, 3)"])
+    A(["Suspected symptomatic hemorrhoids"]) -- "BPA 1, 4" --> B["History, DRE, anoscopy<br/>Goligher grade"]
+    B -- "BPA 2, 3" --> C(["Fiber, avoid straining and prolonged toilet time<br/>± topical agents"])
     C -- "Grade 1–3 (BPA 5)" --> D(["Banding or infrared coagulation (IRC)"])
     C -- "Grade 4 (BPA 10)" --> E(["Surgical hemorrhoidectomy"])
-    D -- "Cannot tolerate or fails (BPA 10)" --> F(["Surgical referral"])
+    D -- "Cannot tolerate or fails (BPA 10 text)" --> F(["Surgical referral"])
     class A start
     class B test
     class C,D,E,F act
@@ -105,7 +105,7 @@ flowchart TD
 *[[aga-2026-hemorrhoids|AGA 2026 Hemorrhoids Clinical Practice Update]]*
 *DRE = digital rectal exam · BPA = Best Practice Advice · IRC = infrared coagulation*
 
-> **Guidelines differ on grade 3.** AGA 2026 BPA 5: banding or IRC **should be employed prior to** hemorrhoidectomy for **grades 1–3** — yet its Conclusion limits banding/IRC to **grade 1 and 2**, with surgical referral individualized. ACG 2021 Rec 3 (Strong; moderate quality on the basis of grade 2, none for grade 1): office procedures for **grade 1–2** failing medical therapy; grade 3 → Doppler-guided ligation (Rec 4). ASGE 2010 Rec 7 (recommend; moderate quality): rubber band ligation (RBL) is the initial treatment of choice for chronic bleeding and/or prolapsing **grade 2–3** after failed conservative care. The page follows the newer, ungraded AGA 2026.
+> **Guidelines differ on grade 3.** AGA 2026 BPA 5: banding or IRC **should be employed prior to** hemorrhoidectomy for **grades 1–3** — yet its Conclusion names only **grade 1 and 2** for banding/IRC, with surgical referral individualized. ACG 2021 Rec 3 (Strong; moderate quality on the basis of grade 2, none for grade 1): office procedures for **grade 1–2** failing medical therapy; for grade 3, Rec 4 addresses Doppler-guided ligation. ASGE 2010 Rec 7 (recommend; moderate quality): rubber band ligation (RBL) is the initial treatment of choice for chronic bleeding and/or prolapsing **grade 2–3** after failed conservative care. AGA 2026 (newer, ungraded) takes precedence.
 
 ### Conservative (All Grades — First Line)
 
@@ -115,7 +115,7 @@ flowchart TD
 - Discourage prolonged sitting on the toilet, including reading and cell phone use *(ACG 2021)*; a study cited by AGA 2026 advised limiting toilet time to **3 minutes** and defecating **once daily**
 - Unable to increase dietary fiber → **polyethylene glycol 3350 or docusate** *(ACG 2021)*
 - **Sitz baths:** often advised, but scientific data are limited *(BPA 2)*
-- Bidets may limit pruritus — better hygiene, less friction from toilet paper *(AGA 2026)*
+- Patients may feel bidets limit pruritus (better hygiene, less toilet-paper friction) *(AGA 2026)*
 - **Topical agents (BPA 3)** — can be considered; little data support efficacy. Pick by symptom:
   - Burning / soreness → lidocaine, pramoxine, or benzocaine ointment
   - Inflammation + swelling with intense itching → **brief** course of hydrocortisone cream or suppository
@@ -130,8 +130,8 @@ flowchart TD
 
 | Procedure | Grades | Efficacy | Notes |
 |-----------|--------|----------|-------|
-| **[[endoscopic-band-ligation\|RBL]]** | 1–3 *(AGA 2026)*; ACG Rec 3: 1–2; ASGE Rec 7: chronic bleeding/prolapsing 2–3; ASGE Rec 6 (suggest; low quality): RBL **or** sclerotherapy for grade 1 that bleeds without prolapse after failed conservative care | **Most effective office procedure — success 66%–94%** (symptom resolution + treated prolapse) *(AGA 2026)*. Less need for repeat treatment than sclerotherapy or IRC in grade 1–3 (meta-analysis, ACG 2021). Cochrane: **as effective as excision for grade 2, less effective than excision for grade 3** *(AGA 2026)* | Complications **2%** — urinary retention, bleeding, secondary fissure *(AGA 2026)*; ACG 2021: pain, bleeding, external thrombosis, vasovagal symptoms in **1%–3%**; life-threatening sepsis vanishingly rare |
-| **IRC** | Particularly 1–2, also **many grade 3**; **not for large, prolapsing hemorrhoids** *(AGA 2026)* | See BPA 5 above | Less post-procedure discomfort than RBL *(AGA 2026)* |
+| **[[endoscopic-band-ligation\|RBL]]** | 1–3 *(AGA 2026)*. ASGE Rec 6 (suggest; low quality): RBL **or** sclerotherapy for grade 1 that bleeds without prolapse after failed conservative care | **Most effective office procedure — success 66%–94%** (symptom resolution + treated prolapse) *(AGA 2026)*. Less need for repeat treatment than sclerotherapy or IRC in grade 1–3 (meta-analysis, ACG 2021). Cochrane: **as effective as excision for grade 2, less effective than excision for grade 3** *(AGA 2026)* | Complications **2%** — urinary retention, bleeding, secondary fissure *(AGA 2026)*; ACG 2021: pain, bleeding, external thrombosis, vasovagal symptoms in **1%–3%**; life-threatening sepsis vanishingly rare |
+| **IRC** | Particularly 1–2, also **many grade 3**; **not for large, prolapsing hemorrhoids** *(AGA 2026)* | See BPA 5 above | RBL may cause more post-procedure discomfort *(AGA 2026)* |
 | **Sclerotherapy** | **Largely abandoned** — misplaced sclerosing injection, reduced efficacy vs safer modalities *(AGA 2026)*. Still an ACG 2021 Rec 3 alternative; ASGE 2010: effective for grade 1–2 | 75%–90% success in grade 1–3; recurrence frequent *(ACG 2021)* | Rare complications: mucosal necrosis, abscess, prostatitis, erectile dysfunction, portal pyemia *(ASGE 2010)* |
 | **Bipolar coagulation** | ACG 2021 Rec 3 alternative | Chronic bleeding grade 2–3 (45-patient trial): success **92% RBL vs 62% bipolar**, similar safety; recurrence similar at 1 year *(ASGE 2010)* | — |
 
@@ -147,10 +147,10 @@ flowchart TD
 **IRC technique *(AGA 2026)*:** under direct vision through an anoscope; **1–1.5-second bursts just proximal to the visible internal hemorrhoid column, 5 or 6 spots**, repeated for each column (white spot); may need repeating in a few weeks. **Pain or burning = possible transmural burn → reduce the energy.**
 
 **Choosing RBL vs IRC *(AGA 2026)*:**
-- Default **RBL** — most effective, longest-lasting
 - **IRC favored** on [[anticoagulation-gi-bleeding|anticoagulants or antiplatelet agents]] — bleeding when the band falls off. ACG 2021 instead names sclerotherapy (effective in acute bleeding on anticoagulants or when immunocompromised) and RBL with caution; follow AGA 2026
 - **IRC may also be preferred** in pregnancy (see below) and in young patients with significant [[irritable-bowel-syndrome|irritable bowel syndrome]] symptoms (more sensitive to banding; very little evidence)
-- Post-procedure discomfort after either: over-the-counter acetaminophen or nonsteroidal anti-inflammatory drugs
+- Bleeding hemorrhoids too small to ligate: IRC or sclerotherapy *(ACG 2021)*
+- Post-procedure discomfort: over-the-counter acetaminophen or nonsteroidal anti-inflammatory drugs
 
 **Pelvic sepsis — consent and counseling (BPA 6):**
 - Informed consent for any hemorrhoid therapy covers the **small possibility of pelvic sepsis**; can follow surgery or office procedures such as RBL
@@ -159,7 +159,7 @@ flowchart TD
 - Other infectious complications of RBL: liver abscess, Fournier's gangrene, tetanus, bacterial endocarditis. Aggressive IRC energy → transmural burn → abscess
 
 > [!pitfall] Pelvic sepsis appears days later
-> It can develop any time **3–10 days after banding** — give every banded patient the warning signs in writing ([[aga-2026-hemorrhoids]]).
+> It can develop any time **3–10 days after banding** ([[aga-2026-hemorrhoids]]).
 
 ### Thrombosed External Hemorrhoids
 
@@ -170,21 +170,20 @@ flowchart TD
 - I&D can be done by a **gastroenterologist in the office or in the ED**; **antibiotics not required** afterward
 - **Thrombectomy** (vs I&D): removes the entire thrombosed part, closed with sutures, usually by surgeons; immediate pain relief very similar
 - **Most resolve without surgery**; excision offers early relief. **If excision is done: complete excision and evacuation of the clot** *(AGA 2026)*
-- Conservative care: docusate stool softening, sitz baths, pain control — effective, but slower relief and higher recurrence *(ACG 2021)*
+- Conservative care: docusate stool softening, sitz baths, pain control — effective, but may mean slower relief and higher recurrence *(ACG 2021)*
 
 | | [[aga-2026-hemorrhoids\|AGA 2026]] (BPA 9) | [[acg-2021-anorectal-disorders\|ACG 2021]] (Rec 2, Strong / low quality) |
 |---|---|---|
 | **Procedure** | **I&D**, with de-roofing | **Either** surgical excision **or** incision and evacuation of the thrombus; text: excision of the clot **with removal of overlying skin** to prevent recurrence |
 | **Timing** | No window stated for I&D; **72 hours** is cited only as the historical window for offering excision | **Within the first 4 days** |
 
-*Follow AGA 2026 (newer); both favor early operative treatment over conservative care, and differ on excising the overlying skin.*
+*Follow AGA 2026 (newer).*
 
 ### Surgery (Grade 3–4, Office Procedure Failures)
 
 **Refer to surgery *(AGA 2026 BPA 10 and its text)*:**
-- Grades 1–3 that **cannot tolerate or fail** office procedures
+- Grades 1–3 that **cannot tolerate or fail** office procedures (grade 3 failing banding: offer surgical consultation)
 - Concomitant **external** hemorrhoids
-- Grade 3 **not responding to banding**
 - **All grade 4** — grade 4 internal hemorrhoids **require surgical hemorrhoidectomy** (ACG 2021 also names traditional hemorrhoidectomy for grade 4)
 - ASGE 2010: surgery is the treatment of choice for all grade 4, **strangulated** hemorrhoids, and failure of other therapy
 

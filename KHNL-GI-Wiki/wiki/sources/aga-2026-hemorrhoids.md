@@ -50,7 +50,7 @@ American Gastroenterological Association (AGA) Expert Review framing hemorrhoid 
 - Redundant perianal skin tags = vestiges of prior thrombosed hemorrhoids; harmless, best left alone.
 - Distinguish prolapsing hemorrhoids (**radial** folds, engorged vessels) from [[rectal-prolapse|rectal prolapse]] (intussusception through the anal canal, **circular** folds of pink rectal mucosa).
 
-**Diet and lifestyle (BPA 2).** Targets from the cited advanced-hemorrhoid study: limit time on the toilet to **3 minutes**, defecate **once daily**, avoid straining, consume **at least 20–30 g fiber/day**. Fiber evidence = 2 systematic reviews of 7 trials, moderate evidence for improved overall symptoms and bleeding. Sitz baths are not addressed in several major colorectal surgery society guidelines; a review of 36 articles found little evidence for symptom improvement. Bidets may limit pruritus by improving hygiene and avoiding repeated friction from toilet paper.
+**Diet and lifestyle (BPA 2).** Targets from the cited advanced-hemorrhoid study: limit time on the toilet to **3 minutes**, defecate **once daily**, avoid straining, consume **at least 20–30 g fiber/day**. Fiber evidence = 2 systematic reviews of 7 trials, moderate evidence for improved overall symptoms and bleeding. Sitz baths are not addressed in several major colorectal surgery society guidelines; a review of 36 articles found little evidence for symptom improvement. Patients may feel that bidets limit pruritus by improving hygiene and avoiding repeated friction from toilet paper.
 
 **Topicals (BPA 3).** Over-the-counter agents fall into anesthetics, astringents/protectants, corticosteroids, vasoactive agents; efficacy not well studied.
 - Burning and soreness → lidocaine, pramoxine, or benzocaine ointment.
@@ -125,7 +125,7 @@ American Gastroenterological Association (AGA) Expert Review framing hemorrhoid 
 ## Relevance to Wiki
 - Primary update to [[hemorrhoids]] — Goligher grading criteria (Table 1, which lives on that page), modality selection by grade and by bleeding risk, IRC technique and limits, pelvic-sepsis counseling window, and special-population guidance (pregnancy, active IBD, cirrhosis with the rectal-varices distinction).
 - Corroborates American College of Gastroenterology (ACG) 2021 / American Society for Gastrointestinal Endoscopy (ASGE) 2010 on conservative first-line therapy, RBL as the office treatment of choice, early drainage of thrombosed hemorrhoids, and grade 4 → hemorrhoidectomy.
-- Supersedes older same-tier guidance on two points: office procedures now extend to **grade 3** (BPA 5 — though the Conclusion limits banding/IRC to grades 1–2, with referral to a surgeon individualized), and **sclerotherapy is no longer an endorsed alternative**.
+- Supersedes older same-tier guidance on two points: office procedures now extend to **grade 3** (BPA 5 — though the Conclusion calls banding/IRC safe and effective for grades 1–2, with referral to a surgeon individualized), and **sclerotherapy is no longer an endorsed alternative**.
 - Cross-links: [[crohns-disease]], [[ulcerative-colitis]], [[portal-hypertension]], [[anal-fissure]], [[rectal-prolapse]], [[colonoscopy]], [[anticoagulation-gi-bleeding]].
 
 ## Contradictions / Open Questions

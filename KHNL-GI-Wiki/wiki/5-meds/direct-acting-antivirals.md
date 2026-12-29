@@ -3,9 +3,9 @@ title: "Direct-Acting Antivirals (DAAs)"
 category: med
 tags: [HCV, hepatitis-c, direct-acting-antivirals, DAA, sofosbuvir, velpatasvir, glecaprevir, pibrentasvir, ledipasvir, NS5A, NS5B, NS3-4A, pangenotypic]
 created: 2026-05-28
-updated: 2026-11-25
-quality_reviewed: 2026-11-25
-verified: 2026-11-25
+updated: 2026-12-29
+quality_reviewed: 2026-12-29
+verified: 2026-12-29
 sources: [aasld-idsa-2023-hcv, aga-2025-hbv-reactivation, aga-2019-daa-hcc]
 ---
 
@@ -31,6 +31,7 @@ From [[aasld-idsa-2023-hcv]] (simplified-treatment figures and Table 1).
 | **Sofosbuvir/velpatasvir** (SOF/VEL; Epclusa) | 1–6 | 400/100 mg | 12 wk; with compensated cirrhosis only genotypes 1, 2, 4, 5, 6 |
 
 - Both are given **once daily** in the trials the guidance cites (MINMON for SOF/VEL; EXPEDITION-8 for 8-week G/P in compensated cirrhosis).
+- SOF/VEL in genotype 3 with compensated cirrhosis is still recommended (Table 1), but needs baseline nonstructural protein 5A (NS5A) resistance testing first; Y93H → add weight-based ribavirin or choose another recommended regimen.
 - Genotype-specific options (ledipasvir/sofosbuvir, elbasvir/grazoprevir) and all retreatment regimens: [[hepatitis-c]].
 
 ## Drug Classes and Targets
@@ -67,7 +68,7 @@ DAA-treated HCV is one of the exposures the American Gastroenterological Associa
 | **HBsAg-negative / anti-HBc-positive** | **2 per 1000** | **Low** | **Monitoring alone over prophylaxis** — Rec 3, *conditional*, moderate certainty |
 
 - **Prophylaxis:** antiviral with a **high barrier to resistance**, started **before** the DAA (Rec 1). For DAAs it is reasonable to continue it **6–12 months after DAA cessation**, tailored by clinician judgment and patient preference.
-- **Monitoring:** every **1–3 months**, and it must include **HBV viral load** in addition to alanine aminotransferase (ALT).
+- **Monitoring (low risk, Rec 3):** assumes regular and sufficient follow-up; Rec 3 gives no interval. The **1–3-month** interval, with **HBV viral load** in addition to alanine aminotransferase (ALT), is AGA's rule for moderate-risk patients who choose monitoring over prophylaxis (Rec 2).
 
 > [!pearl] Prophylaxis must outlast the DAA course
 > In the one randomized controlled trial in this setting, no HBVr occurred on [[hbv-nucleoside-analogs|entecavir]], but cumulative HBVr exceeded 90% 12 weeks after it was stopped ([[aga-2025-hbv-reactivation]]).
@@ -97,14 +98,14 @@ All from [[aga-2019-daa-hcc]]. DAA timing rules when [[hepatocellular-carcinoma|
 **Recurrence after treated HCC — not proven either way:**
 
 - No conclusive data that DAAs raise or lower recurrence risk, change time to recurrence, or make recurrence more aggressive (Best Practice Advice 10).
-- Pooled recurrence 25.1% (meta-analysis of 24 studies), against a 25–35% first-year background after resection or ablation; in comparator-arm studies DAA-treated patients did similar or better. Multicenter cohort (304 DAA-treated vs 489 not): HR 0.90, 95% CI 0.70–1.16.
+- Pooled recurrence 25.1% (meta-analysis of 24 studies), against a background after resection or ablation of 25–35% within the first year and 50–60% within 2 years; in comparator-arm studies DAA-treated patients did similar or better. Multicenter cohort (304 DAA-treated vs 489 not): HR 0.90, 95% CI 0.70–1.16.
 - Limits: mostly single-arm studies, possible misclassification of complete response, ascertainment bias.
 
 **Timing data behind the rules:**
 
 - **Active HCC lowers SVR** — small but significant (adjusted odds ratio 0.38, 95% CI 0.29–0.48, in a 482-HCC / 16,863-non-HCC Veterans Affairs cohort) → treating HCV **before** HCC develops is optimal.
 - Shorter complete-response-to-DAA intervals → more early recurrence (41% vs 23% when DAAs started within 4 months).
-- One computed tomography (CT) or magnetic resonance imaging (MRI) scan misses small HCC: sensitivity **40–50%** for subcentimeter and **60–70%** for 1–2 cm lesions → waiting **4–6 months** after complete response allows 2–3 interim multiphase CT/MRI scans to confirm durable response.
+- One computed tomography (CT) or magnetic resonance imaging (MRI) scan misses small HCC: sensitivity **40–50%** for subcentimeter and **60–70%** for 1–2 cm lesions → waiting **at least 4–6 months** after complete response allows 2–3 interim multiphase CT/MRI scans to confirm durable response.
 
 ## See Also
 

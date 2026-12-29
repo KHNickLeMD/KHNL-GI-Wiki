@@ -3,13 +3,13 @@ title: "Sacral Nerve Stimulation"
 category: advanced-procedure
 tags: [sacral-nerve-stimulation, sns, neuromodulation, fecal-incontinence, constipation, pelvic-floor, anorectal, implantable-device]
 created: 2026-06-01
-updated: 2026-11-23
+updated: 2026-12-29
 sources: [acg-2021-anorectal-disorders, aga-2026-refractory-constipation, aga-2017-surgical-device-fecal-incontinence, rome-v-2026-anorectal-disorders]
-quality_reviewed: 2026-11-23
-verified: 2026-11-23
+quality_reviewed: 2026-12-29
+verified: 2026-12-29
 ---
 
-*Implanted device for peripheral nerve stimulation of the **S3 or S4 nerve roots** in the sacral foramina ([[acg-2021-anorectal-disorders]]). **Sacral nerve stimulation (SNS) is recommended for moderate–severe [[fecal-incontinence|fecal incontinence (FI)]] that has failed conservative measures; it is not recommended for constipation.** A temporary test stimulation precedes permanent implantation.*
+*Implanted device for peripheral nerve stimulation of the **S3 or S4 nerve roots** in the sacral foramina ([[acg-2021-anorectal-disorders]]). **Sacral nerve stimulation (SNS) is recommended for moderate–severe [[fecal-incontinence|fecal incontinence (FI)]] that has failed conservative measures and biofeedback; it is not recommended for constipation.** A temporary test stimulation precedes permanent implantation.*
 
 ## Contents
 - [[#Indications]]
@@ -32,9 +32,9 @@ verified: 2026-11-23
 | **Moderate–severe FI** that has **failed conservative measures, biofeedback, and other low-cost, low-risk techniques** | **Recommended** — Rec 5, strong recommendation, low quality of evidence | American College of Gastroenterology (ACG) 2021 ([[acg-2021-anorectal-disorders]]) |
 | **Moderate or severe FI** not responding after a **≥3-month trial of conservative measures and biofeedback**, without contraindications | **Should be considered** — Best Practice Advice (BPA) 4 | American Gastroenterological Association (AGA) 2017 ([[aga-2017-surgical-device-fecal-incontinence]]) |
 | **Constipation of any type** | **Cannot be recommended** — 3 randomized controlled trials (RCTs) show no benefit regardless of type; long-term complication rate considerable ([[#Adverse Events]]) | ACG 2021 ([[acg-2021-anorectal-disorders]]) |
-| [[defecation-disorders\|Defecatory disorders]] | **Should not be used** (based on limited evidence) — BPA 13; no evidence it improves bowel symptoms or rectal evacuation; in a sham-controlled crossover trial (n = 55, refractory slow-transit constipation) it did not increase complete bowel movements | AGA 2017 ([[aga-2017-surgical-device-fecal-incontinence]]) |
-| Chronic constipation (CC) | Did not improve symptoms | AGA 2026 ([[aga-2026-refractory-constipation]]); see [[chronic-idiopathic-constipation]] |
-| **Levator ani syndrome** ([[proctalgia-syndromes]]) | Listed among the **ineffective** therapies | Rome V 2026 ([[rome-v-2026-anorectal-disorders]]) |
+| [[defecation-disorders\|Defecatory disorders]] | **Should not be used** (based on limited evidence) — BPA 13; no evidence it improves bowel symptoms or rectal evacuation | AGA 2017 ([[aga-2017-surgical-device-fecal-incontinence]]) |
+| Chronic constipation (CC) | Did not improve symptoms (AGA 2026); sham-controlled crossover trial (n = 55, refractory slow-transit constipation, normal anorectal function): no increase in complete bowel movements (AGA 2017) | [[aga-2026-refractory-constipation]], [[aga-2017-surgical-device-fecal-incontinence]]; see [[chronic-idiopathic-constipation]] |
+| **Levator ani syndrome / unexplained anorectal pain** ([[proctalgia-syndromes]]) | Listed among the **ineffective** therapies | Rome V 2026 ([[rome-v-2026-anorectal-disorders]]) |
 
 ### What has to fail first
 
@@ -53,8 +53,7 @@ ACG gives **no validated score or cutoff**; severity is judged clinically ([[acg
 - Ask the **type, frequency, amount** (small / medium / large) of leakage and whether there is **urgency** — together an index of severity that correlates strongly with quality-of-life impact and medical consultation.
 - **Urge** FI = aware of the desire but cannot reach the toilet in time; **passive** FI = unaware before the episode. Urge FI predicts SNS success ([[#Outcomes]]).
 - **Mild end:** most people with FI have it **less than once a month** or only staining of underclothes — they "might benefit from less costly interventions."
-- Comorbidity (e.g. dementia) moderates other treatments such as biofeedback.
-- Workup before advanced therapy ([[anorectal-manometry|anorectal manometry (ARM)]], balloon expulsion, rectal sensation; endoanal ultrasound or magnetic resonance imaging if surgery is considered): [[fecal-incontinence]].
+- Workup before advanced therapy ([[anorectal-manometry|anorectal manometry (ARM)]], balloon expulsion, rectal sensation; endoanal ultrasound or magnetic resonance imaging — ACG 2021: with weak pressures, especially if surgery is considered; AGA 2017: in particular before surgery or devices): [[fecal-incontinence]].
 
 ### Who the evidence excludes
 
@@ -65,7 +64,7 @@ The pivotal North American multicenter study (2002–2008, **n = 133**) enrolled
 - Chronic [[inflammatory-bowel-disease|inflammatory bowel disease]]
 - Visible sequelae of pelvic radiation
 - Active anal inflammation
-- Neurologic disease — clinically significant peripheral neuropathy or complete spinal cord injury
+- Neurologic disease, e.g. clinically significant peripheral neuropathy or complete spinal cord injury
 
 **Sphincter defect size:** ACG 2021 does not quantify "large." AGA 2017: most trials were limited to a **structurally intact anal sphincter or a defect smaller than 120°**; efficacy with **larger external sphincter defects is unknown** (a few studies suggest benefit irrespective of sphincter injury; larger prospective trials needed) ([[aga-2017-surgical-device-fecal-incontinence]]).
 
@@ -77,26 +76,26 @@ Continuous pulsed electrical stimulation of the sacral nerves with a battery-ope
 
 ```mermaid
 flowchart TD
-    A(["Moderate–severe FI, failed ≥3 months of<br/>conservative measures + biofeedback"]) --> B["Temporary stimulation with an<br/>external stimulator, 2–3 weeks"]
-    B -- "FI frequency decreases by ≥50%" --> C(["Stimulator implanted permanently<br/>beneath the skin"])
-    B -- "No response" --> D(["No permanent implant"])
-    C --> E(["Replace battery after ~7 years"])
+    A(["Moderate or severe FI, failed ≥3 months of<br/>conservative measures + biofeedback,<br/>no contraindications"]) -- "AGA BPA 4: consider SNS" --> B["Temporary stimulation with an<br/>external stimulator, 2–3 weeks"]
+    B -- "AGA SNS section: FI frequency<br/>decreases by ≥50%" --> C(["Stimulator implanted permanently<br/>beneath the skin"])
+    B -- "Rome V: no response" --> D(["No permanent implant"])
     class A start
     class B test
-    class C,E act
+    class C act
     class D stop
 ```
 *Two-stage SNS for FI*
-*Source: built from AGA 2017 BPA 4 and its SNS section text, and the Rome V 2026 statement that implantation is contingent on the test response (neither source has an SNS flowchart)*
+*Source: built from AGA 2017 BPA 4 and its SNS section, and the Rome V 2026 SNS section (no source flowchart of the two stages)*
 *[[aga-2017-surgical-device-fecal-incontinence|AGA 2017 Surgical and Device-Aided Therapy for FI]] · [[rome-v-2026-anorectal-disorders|Rome V 2026 Anorectal Disorders]]*
-*SNS = sacral nerve stimulation · FI = fecal incontinence*
+*SNS = sacral nerve stimulation · FI = fecal incontinence · AGA = American Gastroenterological Association · BPA = Best Practice Advice*
 
 - **Test period length:** 2–3 weeks per ACG 2021 and AGA 2017; Rome V 2026 gives 2–4 weeks.
-- **Implant site:** ACG 2021 describes implantation in the abdomen; AGA 2017 "beneath the skin" ([[acg-2021-anorectal-disorders]]).
-- ACG 2021 gives no numeric response threshold for the test; the ≥50% gate is AGA 2017's.
+- **Implant site:** abdomen (ACG 2021) ([[acg-2021-anorectal-disorders]]).
+- ACG 2021 gives no numeric test threshold; ≥50% is AGA 2017's.
+- Battery replacement after ~7 years (AGA 2017).
 
-> [!pitfall] Don't read a normal manometry as treatment failure
-> SNS has no significant effect on measured anorectal function despite marked symptom improvement — judge response on symptoms, not on repeat ARM ([[acg-2021-anorectal-disorders]]).
+> [!pearl] Symptoms improve without manometry change
+> In an uncontrolled study, SNS had no significant effect on measured anorectal function despite marked symptom improvement ([[acg-2021-anorectal-disorders]]).
 
 ---
 
@@ -116,8 +115,8 @@ flowchart TD
 - **Separate 5-year follow-up** (n = 101, intention-to-treat): favorable outcome in **42.6%**; **younger age, urge FI and response at 6 months predicted success** ([[rome-v-2026-anorectal-disorders]]).
 - **Controlled data are few:** in 2 parallel-group RCTs SNS was significantly better than medical treatment but **not significantly better than percutaneous tibial nerve stimulation (PTNS)**; in 6 crossover studies patients had **equal symptoms with the stimulator on or off** ([[aga-2017-surgical-device-fecal-incontinence]]).
 
-> [!pitfall] The efficacy evidence is thinner than the strong recommendation implies
-> The pivotal study was **uncontrolled** ([[aga-2017-surgical-device-fecal-incontinence]]); **no high-quality, multicenter, sham-controlled RCT has confirmed efficacy**, mechanisms remain uncertain, and **sham-controlled trials showed clinically meaningful improvement with sham stimulation** ([[rome-v-2026-anorectal-disorders]]). AGA 2017 still calls SNS an effective surgical option for selected FI patients.
+> [!pitfall] Sham-controlled proof of efficacy is lacking
+> The pivotal study was **uncontrolled** ([[aga-2017-surgical-device-fecal-incontinence]]); **no high-quality, multicenter, sham-controlled RCT has confirmed efficacy**, mechanisms remain uncertain, and **sham-controlled trials showed clinically meaningful improvement with sham stimulation** ([[rome-v-2026-anorectal-disorders]]).
 
 ---
 
@@ -144,11 +143,11 @@ Most common device-related adverse events in the pivotal FI study ([[acg-2021-an
 | Option | Position relative to SNS |
 |---|---|
 | [[biofeedback-therapy\|Biofeedback]] | **Before** — a gate for SNS (ACG Rec 5; AGA BPA 4) |
-| Anal plugs, vaginal balloons; injectable bulking agents | ACG Recs 3–4: after conservative measures and biofeedback (devices) or conservative therapy or biofeedback (bulking) fail; order vs SNS not stated. AGA 2017: SNS **or** perianal bulking at the same step |
+| Anal plugs, vaginal balloons; injectable bulking agents | ACG Recs 3–4: after conservative measures and biofeedback (devices) or conservative therapy or biofeedback (bulking) fail; order vs SNS not stated. AGA 2017 (Figure 1 algorithm): outlet barrier device first, then SNS **or** perianal bulking |
 | PTNS | **Not an alternative** — should not be used for FI until further evidence (AGA BPA 5); no significant benefit over sham in multiple RCTs ([[rome-v-2026-anorectal-disorders]]); ACG: efficacy unresolved |
-| Translumbosacral neuromodulation therapy | Rome V 2026 only — magnetic lumbosacral stimulation; 1-Hz arm had 91% responders in a dose-ranging RCT, confirmed in a sham-controlled study |
-| Anal sphincteroplasty | **First** for postpartum women with FI and recent sphincter injuries (AGA BPA 7); acute anal sphincter injuries (ACG Rec 6, conditional, low). Late presenters with sphincter damage: **after** SNS and bulking are unavailable or unsuccessful (AGA BPA 7; ACG similar). One retrospective comparison with SNS showed no clear superiority of either |
-| Artificial anal sphincter / dynamic graciloplasty, magnetic anal sphincter | Medically refractory **severe** FI after failure of, or unsuitability for, barrier devices, SNS, bulking, sphincteroplasty and colostomy (AGA BPAs 8, 11). ACG: graciloplasty not currently recommended |
+| Translumbosacral neuromodulation therapy | Magnetic lumbosacral stimulation (Rome V 2026); position vs SNS not stated. Data: [[fecal-incontinence]] |
+| Anal sphincteroplasty | **First** for postpartum women with FI, and for recent sphincter injuries (AGA BPA 7); acute anal sphincter injuries (ACG Rec 6, conditional, low). Late presenters with sphincter damage: **after** SNS and bulking are unavailable or unsuccessful (AGA BPA 7; ACG similar). One retrospective comparison with SNS showed no clear superiority of either |
+| Artificial anal sphincter / dynamic graciloplasty, magnetic anal sphincter | May be considered for medically refractory **severe** FI after failure of, or unsuitability for, barrier devices, SNS, bulking, sphincteroplasty and colostomy (AGA BPAs 8, 11). ACG: graciloplasty not currently recommended |
 | [[ostomy-management\|End stoma]] | Last resort for severe FI not responding to other treatments (ACG Rec 7, conditional, low) |
 
 ---
