@@ -3,7 +3,8 @@ title: "Hereditary Diffuse Gastric Cancer: Updated Clinical Practice Guidelines 
 category: source
 tags: [hdgc, cdh1, ctnna1, diffuse-gastric-cancer, lobular-breast-cancer, prophylactic-gastrectomy, genetic-testing, endoscopic-surveillance, hereditary-cancer]
 created: 2026-11-06
-updated: 2026-11-06
+updated: 2026-12-29
+verified: 2026-12-29
 sources: []
 raw: "GI Guidelines/Other/IGCLC 2020 Hereditary Diffuse Gastric Cancer (Blair).pdf"
 ---
@@ -74,10 +75,11 @@ In this document, **"pathogenic variant" covers both likely pathogenic and patho
 
 ### Genetic counselling and laboratory standards
 
+- Counselling should include a **three-generation family history**, any history of **cleft lip or cleft palate**, and **histopathological confirmation** of cancer diagnoses or precursor lesions; attend to **psychosocial needs**; help patients disclose to at-risk relatives (communication plan); **comprehensive multidisciplinary discussion** of surveillance vs risk-reducing surgery, including long-term sequelae of prophylactic total gastrectomy, is required.
 - Testing should be offered from the **legal age of consent (generally 16–18 years)**; testing of younger family members can be considered based on family history.
 - Testing must be performed in **certified molecular diagnostic laboratories** — CLIA-approved, ISO 15189 accredited, or equivalent.
 - Analysis should include **sequencing of the entire open reading frame and intron–exon boundaries, plus copy number analysis of individual exons** to detect deletions or duplications. **Large *CDH1* deletions (including whole exons) are rare — fewer than 5% of pathogenic variants.**
-- **Direct-to-consumer results must be validated in a certified laboratory.**
+- **Positive direct-to-consumer results must be validated in a certified laboratory.**
 - Variant interpretation should use the **ACMG/AMP** guidelines. A **"likely pathogenic" variant has a 90% likelihood of pathogenicity**, so a 10% chance remains that the variant will later be reclassified as benign.
 - **No indication for presymptomatic testing** in families carrying a variant of unknown significance, or a benign or likely benign variant.
 - **In-vitro and in-silico functional assays must not be used for *CDH1* variant classification** until clinically validated — the currently published assays cannot be used to predict pathogenicity of *CDH1* missense variants.
@@ -104,7 +106,7 @@ Penetrance estimates are **strongly influenced by the clinical criteria used to 
 
 ### Clinical practice recommendations, by genetic result (Figure 1)
 
-The document's management algorithm splits on the test result. *(The four groups below are the document's own; the wiki has not renumbered anything — Figure 1 and the prose are unnumbered.)*
+The document's management algorithm splits on the test result. *(Groups follow Figure 1's arms plus the prose; the numbering is the wiki's — Figure 1 and the prose are unnumbered.)* A negative test in a family that does **not** meet family criteria 1 or 2 → likely sporadic DGC or LBC (Figure 1).
 
 **1. Pathogenic *CDH1* variant carrier, with DGC in the family → HDGC**
 
@@ -115,23 +117,29 @@ The document's management algorithm splits on the test result. *(The four groups
 - ***H. pylori* should be eradicated if present.**
 - Breast: **annual breast surveillance**; consider bilateral risk-reducing mastectomy with or without reconstruction.
 - **Total gastrectomy if a biopsy is positive.**
+- **Reduced emphasis on prophylactic total gastrectomy if the family history is weak** (Figure 1).
 
 **2. Pathogenic *CDH1* variant carrier, no family history of DGC → HLBC**
 
 - Management is **not straightforward**; DGC penetrance is probably significantly lower, though more data are needed. Signet ring cell carcinomas have nonetheless been reported in prophylactic total gastrectomy specimens from carriers with no family history of DGC.
 - **Yearly endoscopic surveillance should be offered**, and **prophylactic total gastrectomy should also be considered**, with careful attention to the uncertain gastric cancer risk.
+- **Total gastrectomy if a biopsy is positive** (Figure 1).
 - LBC risk managed with **either yearly surveillance or bilateral risk-reducing mastectomy**.
-- **Yearly breast cancer surveillance is recommended in pathogenic *CDH1* variant carriers without a family history of DGC or breast cancer.**
+
+**2b. Pathogenic *CDH1* variant carrier, no DGC and no breast cancer in the family** (separate Figure 1 arm)
+
+- Gastric: **annual gastric surveillance**; **total gastrectomy if a biopsy is positive**; **consider prophylactic total gastrectomy**.
+- Breast: **yearly breast cancer surveillance is recommended**; if a biopsy is positive, consider bilateral risk-reducing mastectomy with or without reconstruction.
 
 **3. *CDH1* variant of unknown significance**
 
-- Annual endoscopic surveillance **for at least 2 years** may be considered for those families that are **HDGC-like**; a paucity of data means there is a lack of consensus on the clinical utility of surveillance in these groups, and surveillance endoscopy should **ideally be done as part of a research study**.
+- Carriers of a *CDH1* variant of unknown significance **with a family or personal history of DGC** may be considered for annual endoscopic surveillance **for at least 2 years**, as for HDGC-like families; a paucity of data means there is a lack of consensus on the clinical utility of surveillance in these groups, and surveillance endoscopy should **ideally be done as part of a research study**.
 - **Prophylactic total gastrectomy is not advised** for variant-of-unknown-significance carriers **when endoscopies are negative**.
 - Individualised breast cancer risk assessment and surveillance are recommended.
 
-**4. HDGC-like (criteria met, no pathogenic variant)**
+**4. HDGC-like (family criteria 1 or 2 met, no pathogenic *CDH1* or *CTNNA1* variant)**
 
-- **Consider yearly endoscopic surveillance for at least 2 years**; after 2 years the interval **may be increased**, at the discretion of the endoscopist, based on individual findings in earlier endoscopies and on the family history. A positive biopsy is most likely during the first endoscopy.
+- **Affected individuals and their first-degree relatives** may be considered for **yearly endoscopic surveillance for at least 2 years**; after 2 years the interval **may be increased**, at the discretion of the endoscopist, based on individual findings in earlier endoscopies and on the family history. A positive biopsy is most likely during the first endoscopy.
 - **Start at age 40 years, or 10 years before the earliest case of gastric cancer within the family, with a minimum age of 18 years.**
 - **Prophylactic total gastrectomy is not advised** when endoscopies are negative, because of the uncertainty surrounding the level of individual risk.
 - **Breast management based on individualised assessment.**
@@ -150,9 +158,10 @@ The document's management algorithm splits on the test result. *(The four groups
 
 - Surveillance should be **conducted in expert centres familiar with HDGC**.
 - **Surveillance instead of prophylactic total gastrectomy can be considered** depending on the individual circumstances and wishes of pathogenic variant carriers.
-- **Surveillance instead of prophylactic total gastrectomy should be considered in pathogenic variant carriers with an unclear risk for DGC** — those who have not met HDGC genetic testing criteria, or who carry pathogenic *CTNNA1* variants.
+- **Surveillance instead of prophylactic total gastrectomy should be considered in pathogenic variant carriers with an unclear risk for DGC** — such as those who have not met HDGC genetic testing criteria, or who carry pathogenic *CTNNA1* variants.
 - **Surveillance may be considered** for individuals with a family or personal history of DGC and a *CDH1* variant of unknown significance, and for affected individuals from HDGC-like families and their first-degree relatives; **after two negative endoscopies, intervals can be prolonged** at the discretion of the endoscopist, based on individual findings in earlier endoscopies and on the family history.
 - **Surveillance endoscopies should include both targeted and random biopsies.**
+- Those who choose surveillance **must be informed that it could delay identification and treatment** of gastric cancer.
 - **The number of recommended random biopsies is 28–30** — **three to five cardia, five fundus, ten body, five transition zone, five antrum**.
 - **Gastric inlet patches in the oesophagus are registered, inspected and biopsied.**
 - **All patients undergoing surveillance should be fully informed about the limitations of endoscopy.**
@@ -175,7 +184,7 @@ The document's management algorithm splits on the test result. *(The four groups
 - The decision should be **careful and deliberate**; patient, family and care coordinators involved early.
 - Patients should be offered **preoperative psychological counselling**.
 - **Untreated addictions** (food, drug, alcohol, tobacco) complicate recovery and should be addressed preoperatively.
-- **Avoid surgery in patients with eating disorders** (anorexia, bulimia) or other psychiatric diagnoses refractory to treatment that impair daily life (e.g. bipolar disorder, severe depression) and could interfere with the decision and recovery.
+- **If possible, avoid gastrectomy in patients with serious eating disorders** (anorexia, bulimia) or other psychiatric diagnoses refractory to treatment that impair daily life (e.g. bipolar disorder, severe depression) and could interfere with the decision and recovery.
 - A **baseline endoscopy before surgery** should be performed, to ensure there is no endoscopically evident cancer (which would require staging investigations) and to identify coincidental pathology such as [[barretts-esophagus|Barrett's oesophagus]] that might alter the proximal extent of the resection.
 
 **Surgery**
@@ -189,6 +198,8 @@ The document's management algorithm splits on the test result. *(The four groups
 
 *Recommendations are more specifically tailored to LBC than general breast guidelines and are consistent with eviQ, NICE, ESMO and NCCN.*
 
+- **Shared decision-making, surveillance vs bilateral risk-reducing mastectomy** — discussion needs to cover: scant knowledge of breast cancer in HDGC/HLBC; paucity of prospective imaging data for LBC screening; the individual's breast density and MRI background enhancement and their effect on detection; experience/tolerance of MRI; what to expect if LBC is found on surveillance; the option of chemoprevention; gadolinium information; harms of surveillance (e.g. MRI recall rate).
+
 **Surveillance**
 
 - **Begin at age 30 years**, and include **yearly clinical breast examination**.
@@ -199,7 +210,7 @@ The document's management algorithm splits on the test result. *(The four groups
   - **No evidence to support use of abbreviated MRI.**
 - **Yearly mammography from age 40 years is recommended**, but can be considered from **35–40 years on a case-by-case basis**.
   - **Mammography alone is inadequate for screening in HDGC.**
-  - **Not recommended in those younger than 35 years** unless there are clinically suspicious findings.
+  - **Generally not recommended in those younger than 35 years** unless there are clinically suspicious findings.
   - The extra benefit of mammography at the time of MRI is likely to be low, and the option to omit it can be considered case by case.
 - **Ultrasound** has a role in women unable to have MRI or with no access to MRI; should be **combined with yearly mammography**, and has a role in investigating symptoms between screening intervals.
 
@@ -217,6 +228,7 @@ The document's management algorithm splits on the test result. *(The four groups
 - In women at elevated breast cancer risk, chemoprevention with **selective oestrogen receptor modulators (pre-menopausal) or aromatase inhibitors (post-menopausal)** shows about a **50% risk reduction**; benefit is higher in some lobular carcinoma in situ studies, though **no chemoprevention studies are specific to LBC**.
 - **Therapeutic levels of chemopreventive agents could be compromised after total gastrectomy.**
 - Side-effects of endocrine therapy on quality of life affect uptake and compliance; discussion with a breast specialist is necessary.
+- **LBC can be misclassified — review the original breast histology:** β-catenin and p120-catenin confirm lobular phenotype (p120 cytoplasmic in lobular vs membranous in no-special-type carcinoma and ductal carcinoma in situ; β-catenin negative in lobular neoplasia).
 
 ### Histopathology
 
@@ -242,7 +254,7 @@ Patients should receive **lifelong follow-up with an experienced multidisciplina
 | **Fat malabsorption** | Low-fat diet; consider pancreatic enzymes; monitor blood levels of fat-soluble vitamins (A, D, E, K); start vitamin D supplementation |
 | **Small bowel bacterial overgrowth or blind loop syndrome** | Antibiotics, with or without surgery |
 | **Dysphagia and anastomotic strictures** | Smaller bites with deliberate mastication; upper endoscopy with balloon dilatation |
-| **Altered response to solid oral medication** | Use alternate dosage forms; see Panel 4 |
+| **Increased or decreased response to solid oral medication** | Alternate dosage forms (liquids, injections, chewable/sublingual/dispersible tablets); open capsules and crush tablets if safe; immediate-release over controlled-release; avoid the oral contraceptive pill (implant or intrauterine device); avoid GI-irritant drugs (e.g. aspirin, NSAIDs, oral bisphosphonates) and drugs needing an acidic environment; lifelong monitoring of drug levels, markers and metabolites if possible |
 | **Increased effects of alcohol** | Caution; avoid CNS depressants; do not drive or operate heavy machinery; regular assessment of drinking patterns; screening for alcohol use disorders |
 | **Nutritional deficiencies** | High-potency multivitamin with additional **vitamin B12, iron and calcium citrate** (iron and calcium separated by 4–5 h); correct dosing of vitamin B12 essential; for iron-deficiency anaemia, **iron infusions** (cf. oral supplements) |
 | **Osteopenia or osteoporosis** | Regular bone density scans (**baseline then every 2–5 years**); adequate calcium citrate (divided doses) and tailored vitamin D; weight-bearing exercise; if osteoporosis present, **intravenous bisphosphonate therapy** |
@@ -267,6 +279,7 @@ Patients should receive **lifelong follow-up with an experienced multidisciplina
 
 ### Sexuality, fertility and pregnancy
 
+- It is helpful to include an **obstetrician or gynaecologist and a maternal medicine specialist** in the care of women with HDGC.
 - Both total gastrectomy and bilateral mastectomy can substantially affect sexuality — postprandial fullness, bloating, diarrhoea, dumping syndrome and altered alcohol tolerance all interfere with intimate relationships and self-confidence.
 - Women not wishing to conceive can be offered an **intrauterine device or another form of contraception that does not require gastrointestinal absorption**.
 - Those wishing to conceive should be counselled about **preimplantation genetic diagnosis** and provided with nutritional counselling before and during pregnancy.
@@ -282,9 +295,9 @@ Patients should receive **lifelong follow-up with an experienced multidisciplina
 ## Contradictions / Open Questions
 
 - **Supersedes [[acg-2015-hereditary-gi-cancer]] on the testing criteria.** ACG 2015 required DGC <40 years for an isolated case; IGCLC 2020 raises this to **<50 years**. ACG 2015 required "≥2 cases of DGC in the family with at least one <50 years"; IGCLC 2020 family criterion 1 requires only **≥2 gastric cancers regardless of age, at least one of them diffuse**. Both newer and from a dedicated consortium, so IGCLC 2020 governs the page; the ACG 2015 criteria are retained and marked superseded, because readers will have met them.
-- **Supersedes ACG 2015 on breast surveillance.** ACG 2015 extrapolated from [[brca-pathogenic-variants|BRCA]] protocols — mammography and MRI from age 35, clinical breast exam every 6 months. IGCLC 2020 gives LBC-specific ages: **MRI and clinical examination from 30, mammography from 40** (35–40 case by case), and states that **mammography alone is inadequate**.
-- **Supersedes ACG 2015 on colorectal screening.** ACG 2015 advised colonoscopy from age 40 in families that include colon cancer. IGCLC 2020 states there is **insufficient evidence to recommend colorectal cancer screening beyond national population guidelines** for *CDH1* carriers, and finds no strong evidence of increased risk of other cancer types.
-- **Penetrance figures conflict with ACG 2015's**, which reported 67–80% gastric cancer risk. IGCLC 2020 gives **70% male / 56% female** from families ascertained on the 2010 criteria and **42% / 33%** from a cohort where only 37% met the 2015 criteria, and explicitly attributes the spread to ascertainment. The page now carries the range with its ascertainment attached rather than a single number.
+- **Differs from ACG 2015 on breast surveillance** (ACG 2015 is the US guideline). ACG 2015 extrapolated from [[brca-pathogenic-variants|BRCA]] protocols — mammography and MRI from age 35, clinical breast exam every 6 months. IGCLC 2020 gives LBC-specific ages: **MRI and clinical examination from 30, mammography from 40** (35–40 case by case), and states that **mammography alone is inadequate**.
+- **Differs from ACG 2015 on colorectal screening.** ACG 2015 (US — governs the wiki) advised colonoscopy from age 40 in families that include colon cancer. IGCLC 2020 states there is **insufficient evidence to recommend colorectal cancer screening beyond national population guidelines** for *CDH1* carriers, and finds no strong evidence of increased risk of other cancer types.
+- **Penetrance figures conflict with ACG 2015's**, which reported 67–80% gastric cancer risk. IGCLC 2020 gives **70% male / 56% female** from families ascertained on the 2010 criteria and **42% / 33%** from a cohort where only 37% met the 2015 criteria, and explicitly attributes the spread to ascertainment.
 - **Unresolved in the document itself:** whether missense-variant penetrance is lower than truncating-variant penetrance; whether surveillance affects life expectancy; *CTNNA1* penetrance; the age at which breast MRI should stop.
-- **Appendix not in `raw/`.** The online appendix (pp. 1–12) holds the detailed surgical description (p. 5), the prophylactic gastrectomy macroscopic protocol (p. 7), the histological checklist (p. 8), the three-level histopathology protocol (p. 9), the breast pathology data (p. 10) and the future-research list (pp. 11–12). The main text's clinical decisions are complete without it.
+- **Online appendix.** The appendix (pp. 1–12) holds surveillance-endoscopy detail (p. 2), the detailed surgical description (p. 5), the prophylactic gastrectomy macroscopic protocol (p. 7), the histological checklist (p. 8), the three-level histopathology protocol (p. 9), the breast pathology data (p. 10) and the future-research list (pp. 11–12).
 

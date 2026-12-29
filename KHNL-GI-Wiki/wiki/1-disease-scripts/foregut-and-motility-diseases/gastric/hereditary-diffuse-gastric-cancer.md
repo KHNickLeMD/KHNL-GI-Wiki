@@ -3,7 +3,7 @@ title: "Hereditary Diffuse Gastric Cancer"
 category: disease-script
 tags: [hdgc, cdh1, ctnna1, e-cadherin, diffuse-gastric-cancer, signet-ring-cell, lobular-breast-cancer, hereditary-cancer, prophylactic-gastrectomy, genetic-testing]
 created: 2026-05-19
-updated: 2026-11-21
+updated: 2026-12-29
 sources: [igclc-2020-hdgc, acg-2015-hereditary-gi-cancer, nccn-2026-gastric-cancer, aga-2025-gastric-cancer-screening]
 ---
 
@@ -78,7 +78,7 @@ Penetrance is **strongly influenced by how the families were ascertained**, so I
 - **Female breast cancer risk 39–55%** across studies, and converging.
 - **Do not assume the historical risk equals the risk faced by younger generations** — genetic background and lifestyle drive much of the variation.
 - Whether **missense** variants carry lower penetrance than truncating variants is **unknown**.
-- **No strong evidence of increased risk of other cancer types.** Specifically, **insufficient evidence to screen for [[colorectal-cancer|colorectal cancer]] beyond national population guidelines** — this reverses the ACG 2015 advice to start [[colonoscopy]] at 40 in families that include colon cancer.
+- **No strong evidence of increased risk of other cancer types.** Specifically, **insufficient evidence to screen for [[colorectal-cancer|colorectal cancer]] beyond national population guidelines** ([[igclc-2020-hdgc]], international). The US guideline differs and governs: [[acg-2015-hereditary-gi-cancer|ACG 2015]] Rec 25 advises [[colonoscopy]] from age 40 in families that include colon cancer (conditional, low).
 
 ### Classification / Typing
 
@@ -166,13 +166,14 @@ flowchart TD
     D -->|Yes| E["HDGC"]
     D -->|No| F{"Breast cancer<br/>in family?"}
     F -->|Yes| G["HLBC"]
-    F -->|No| G
+    F -->|No| N["CDH1 carrier,<br/>no DGC or breast<br/>cancer in family"]
+    N --> G1
     C -->|"Variant of unknown significance"| H["VUS"]
     C -->|"Negative, criteria 1 or 2 met"| I["HDGC-like"]
     C -->|"Negative, criteria not met"| J["Likely sporadic DGC or LBC"]
     E --> E1["Recommend prophylactic total gastrectomy<br/>Annual surveillance if declined or delayed<br/>Total gastrectomy if biopsy positive"]
     G --> G1["Annual gastric surveillance<br/>Consider prophylactic total gastrectomy<br/>Total gastrectomy if biopsy positive"]
-    H --> H1["Annual gastric surveillance<br/>Consider prophylactic total gastrectomy<br/>Total gastrectomy if biopsy positive"]
+    H --> I1
     I --> I1["Consider annual surveillance ≥2 y,<br/>then interval may lengthen<br/>Prophylactic gastrectomy NOT advised"]
 ```
 
@@ -180,10 +181,11 @@ flowchart TD
 
 | Group | Gastric management | Breast management |
 |---|---|---|
-| **HDGC** (pathogenic *CDH1*, DGC in family) | **Prophylactic total gastrectomy recommended, irrespective of endoscopic findings.** Annual endoscopy if declined/delayed; total gastrectomy if a biopsy turns positive | Annual surveillance; consider bilateral risk-reducing mastectomy ± reconstruction |
-| **HLBC** (pathogenic *CDH1*, no DGC in family) | **Annual endoscopic surveillance offered; prophylactic total gastrectomy also considered**, with attention to the uncertain gastric risk. Total gastrectomy if biopsy positive | **Annual surveillance recommended** even with no family history of DGC or breast cancer; or bilateral risk-reducing mastectomy |
-| ***CDH1* variant of unknown significance** | Annual surveillance **≥2 y** may be considered **where the family is HDGC-like**, ideally within a research study; consider prophylactic total gastrectomy. **Not advised on a negative-endoscopy VUS alone** | Individualised risk assessment and surveillance |
-| **HDGC-like** (no variant) | **Consider annual surveillance ≥2 y**, starting **age 40, or 10 y before the earliest family gastric cancer, minimum age 18**; interval may lengthen after 2 y at the endoscopist's discretion. **Prophylactic total gastrectomy NOT advised** when endoscopies are negative | Individualised assessment |
+| **HDGC** (pathogenic *CDH1*, DGC in family) | **Prophylactic total gastrectomy recommended, irrespective of endoscopic findings.** Annual endoscopy if declined/delayed; total gastrectomy if a biopsy turns positive; reduced emphasis on prophylactic gastrectomy if family history is weak | Annual surveillance; consider bilateral risk-reducing mastectomy ± reconstruction |
+| **HLBC** (pathogenic *CDH1*, no DGC in family) | **Annual endoscopic surveillance offered; prophylactic total gastrectomy also considered**, with attention to the uncertain gastric risk. Total gastrectomy if biopsy positive | Annual surveillance or bilateral risk-reducing mastectomy |
+| **Pathogenic *CDH1*, no DGC and no breast cancer in family** | Annual surveillance; total gastrectomy if biopsy positive; consider prophylactic total gastrectomy | **Annual surveillance recommended**; if biopsy positive, consider bilateral risk-reducing mastectomy ± reconstruction |
+| ***CDH1* variant of unknown significance** | With a **family or personal history of DGC**: annual surveillance **≥2 y** may be considered (as for HDGC-like), ideally within a research study. **Prophylactic total gastrectomy not advised when endoscopies are negative** | Individualised risk assessment and surveillance |
+| **HDGC-like** (no variant) | **Affected individuals and their first-degree relatives:** consider annual surveillance ≥2 y, starting **age 40, or 10 y before the earliest family gastric cancer, minimum age 18**; interval may lengthen after 2 y at the endoscopist's discretion. **Prophylactic total gastrectomy NOT advised** when endoscopies are negative | Individualised assessment |
 | **Pathogenic *CTNNA1*** | Asymptomatic carriers: **yearly endoscopic surveillance in an expert centre**; prophylactic total gastrectomy considered depending on biopsies **and DGC penetrance in the family** | Case-by-case — *CTNNA1* penetrance largely unknown |
 
 - A **positive biopsy is most likely at the first endoscopy**, which is why the HDGC-like and VUS pathways allow the interval to lengthen only **after** two negative studies.
@@ -203,7 +205,7 @@ flowchart TD
 - **Address untreated addictions** (food, drug, alcohol, tobacco) preoperatively.
 
 > [!pitfall] Some patients should not have this operation
-> **Avoid gastrectomy in eating disorders** (anorexia, bulimia) and in other psychiatric diagnoses refractory to treatment that impair daily life — e.g. bipolar disorder or severe depression — because they interfere with both the decision and the recovery ([[igclc-2020-hdgc]]).
+> **If possible, avoid gastrectomy in serious eating disorders** (anorexia, bulimia) and in other psychiatric diagnoses refractory to treatment that impair daily life — e.g. bipolar disorder or severe depression — because they could interfere with both the decision and the recovery ([[igclc-2020-hdgc]]).
 
 **Operation:**
 
