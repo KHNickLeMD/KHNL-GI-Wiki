@@ -3,10 +3,10 @@ title: "Variceal Upper GI Bleeding"
 category: diagnostic-schema
 tags: [cirrhosis, portal-hypertension, variceal-bleeding, upper-gi-bleeding, hemostasis, antibiotic-prophylaxis, TIPS, EVL, carvedilol, NSBB, gastric-varices, preemptive-TIPS]
 created: 2026-05-15
-updated: 2026-11-25
-quality_reviewed: 2026-11-25
-verified: 2026-11-25
-sources: [asge-2026-esophageal-gastric-varices, baveno-viii-2026-portal-hypertension, albhaisi-2025-prophylactic-antibiotics-cirrhosis, aasld-2023-portal-hypertension, baveno-vii-2022-portal-hypertension, aga-2024-vasoactive-albumin-cirrhosis, aasld-2024-tips, aga-2021-bleeding-gastric-varices]
+updated: 2026-12-29
+quality_reviewed: 2026-12-29
+verified: 2026-12-29
+sources: [asge-2026-esophageal-gastric-varices, baveno-viii-2026-portal-hypertension, albhaisi-2025-prophylactic-antibiotics-cirrhosis, aasld-2023-portal-hypertension, aga-2024-vasoactive-albumin-cirrhosis, aasld-2024-tips, aga-2021-bleeding-gastric-varices]
 ---
 
 > Recommendations follow US guidance — [[aasld-2023-portal-hypertension|American Association for the Study of Liver Diseases (AASLD)]], [[asge-2026-esophageal-gastric-varices|American Society for Gastrointestinal Endoscopy (ASGE) 2026]], American Gastroenterological Association (AGA). Where ASGE 2026 and AASLD differ (**endoscopy timing**, **vasoactive duration**), newer ASGE leads. [[baveno-viii-2026-portal-hypertension|Baveno VIII (2026)]] fills gaps; its differences are noted inline.
@@ -45,7 +45,7 @@ Upper gastrointestinal bleeding (UGIB) in cirrhosis — non-variceal workup: [[u
 - **Esophageal varices** — bleed far more often than gastric varices [[aasld-2023-portal-hypertension]]
 - **Gastric varices** (Sarin) — gastroesophageal varices type 1 (GOV1, lesser curve) behave like esophageal varices; cardiofundal gastroesophageal varices type 2 (GOV2) and isolated gastric varices type 1 (IGV1) carry more treatment failure, rebleeding and mortality → glue, [[variceal-obliteration|retrograde transvenous obliteration (RTO)]] or TIPS, not bands
 - **Ectopic varices** (duodenal, jejunal, rectal, stomal) — managed on gastric-varix principles
-- **[[portal-hypertensive-gastropathy|Portal hypertensive gastropathy (PHG)]]** — acute bleeding uncommon (2.5%–5%); chronic blood loss commoner (4%–12%) (AASLD)
+- **[[portal-hypertensive-gastropathy|Portal hypertensive gastropathy (PHG)]]** — acute bleeding uncommon; chronic blood loss commoner (AASLD)
 - **[[gastric-antral-vascular-ectasia|Gastric antral vascular ectasia (GAVE)]]**
 - **Non-portal-hypertensive sources** — e.g., [[peptic-ulcer-disease|peptic ulcer disease]] → stop the vasoactive drug [[aga-2024-vasoactive-albumin-cirrhosis]]
 
@@ -58,7 +58,7 @@ Upper gastrointestinal bleeding (UGIB) in cirrhosis — non-variceal workup: [[u
 - **Setting:** intensive care or other closely monitored unit [[aasld-2023-portal-hypertension]].
 - **Access + transfusion:** ≥2 large-bore intravenous (IV) lines. **Restrictive transfusion — target hemoglobin 7–8 g/dL** absent ischemic comorbidity, ongoing bleeding or hemodynamic instability; overtransfusion may worsen PH bleeding (ASGE). AASLD guidance statement (GS) 28: ~7 g/dL unless comorbidity needs higher.
 - **Don't chase the coagulopathy:** no fresh frozen plasma or platelets to international normalized ratio (INR)/platelet targets (GS 29); platelet >50 × 10⁹/L and fibrinogen >120 mg/dL targets are no longer routine — platelets or cryoprecipitate case by case (ASGE). No recombinant factor VIIa or tranexamic acid (Baveno VIII 5.25). See [[cirrhosis-hemostasis]].
-- **Airway:** intubate for acute respiratory failure, inability to protect the airway, significantly impaired mental status or massive ongoing hematemesis; **otherwise ASGE suggests against prophylactic intubation** (conditional, very low; reverses ASGE 2014) — associated with higher mortality (odds ratio [OR] 3.47, varices) and aspiration (OR 3.85, all UGIB). Decide with anesthesia/critical care; adult data only. **Extubate as soon as safely possible** (AASLD).
+- **Airway:** intubate for acute respiratory failure, inability to protect the airway, significantly impaired mental status or massive ongoing hematemesis; **otherwise ASGE suggests against prophylactic intubation** (conditional, very low; reverses ASGE 2014) — in variceal bleeding associated with higher mortality (aspiration similar); in all upper GI bleeding, more aspiration. Decide with anesthesia/critical care; adult data only. **Extubate as soon as safely possible** (AASLD).
 - **Vasoactive drug at suspicion**, before endoscopy (GS 25; AGA 2024 best practice advice [BPA] 1) — **[[somatostatin-analogs|octreotide]] is the agent of choice** (BPA 3): 50 mcg IV bolus → 25–50 mcg/h (AASLD Table 5; AGA gives 50 mcg/h) [[aga-2024-vasoactive-albumin-cirrhosis]]. Somatostatin and [[terlipressin]] doses on their pages; terlipressin is not approved for this indication in North America — if used, **monitor sodium** (Baveno VIII 5.9). **Stop if the source is non-variceal.**
 
 | Vasoactive duration | Rule |
@@ -68,8 +68,7 @@ Upper gastrointestinal bleeding (UGIB) in cirrhosis — non-variceal workup: [[u
 | AGA 2024 | **2 d** reasonable only in selected CTP A/B without active bleeding at endoscopy |
 | After **sclerotherapy** | **5 d** — shorter courses → more rebleeding and death (ASGE 2026) |
 
-- Baveno VIII 5.8 alone allows as little as 24 h after endoscopic hemostasis if an NSBB is then started.
-- **Antibiotics at presentation** (GS 25): **ceftriaxone 1 g IV q24h up to 5 d**, tailored to local resistance and allergies; stop once bleeding is controlled and no infection is present (GS 27). ASGE 2026 still suggests prophylaxis (conditional, very low) — fewer infections, not lower mortality — and flags *[[clostridioides-difficile|Clostridioides difficile]]* risk with third-generation cephalosporins. A 2025 meta-analysis ([[albhaisi-2025-prophylactic-antibiotics-cirrhosis|Prosty et al.]]): shorter or no prophylaxis noninferior for mortality, more infections (driven by prophylaxis-vs-none trials); authors' hypothesis-generating view — routine prophylaxis may be unnecessary. Detail: [[antibiotic-prophylaxis-cirrhosis]].
+- **Antibiotics at presentation** (GS 25): **ceftriaxone 1 g IV q24h up to 5 d**, tailored to local resistance and allergies; stop once bleeding is controlled and no infection is present (GS 27). ASGE 2026 still suggests prophylaxis (conditional, very low) — fewer infections, not lower mortality — and flags *[[clostridioides-difficile|Clostridioides difficile]]* risk with third-generation cephalosporins. 2025 meta-analysis: shorter or no prophylaxis noninferior for mortality but more infections ([[albhaisi-2025-prophylactic-antibiotics-cirrhosis|Prosty et al.]]). Detail: [[antibiotic-prophylaxis-cirrhosis]].
 - **Also:** [[lactulose]] (oral/enema) to prevent or treat hepatic encephalopathy (HE) (Baveno VIII 5.22); hold [[anticoagulation-gi-bleeding|anticoagulants]] until controlled, restart individualized (5.26); no routine pre-endoscopic nasogastric tube (aspiration risk; AASLD); stage with CTP and Model for End-Stage Liver Disease (MELD) ([[cirrhosis]]) to find pre-emptive TIPS candidates.
 
 ### 2. Endoscopy
@@ -83,7 +82,7 @@ Upper gastrointestinal bleeding (UGIB) in cirrhosis — non-variceal workup: [[u
 - **Esophageal varices → [[endoscopic-band-ligation|endoscopic variceal ligation (EVL)]]** (GS 31); **GOV1** → banding effective (ASGE).
 - **GOV2/IGV1 → do not band** → [[#Cardiofundal Varices (GOV2/IGV1)]].
 - **Not first-line:** clips, over-the-scope clips, topical hemostatic agents, fibrin (Baveno VIII 5.28).
-- **Abdominal imaging once stable** — contrast computed tomography (CT) or magnetic resonance imaging (MRI), or Doppler ultrasound — for portal vein thrombosis, liver cancer and endovascular planning (AASLD; GS 44 for gastric/ectopic varices). Baveno VIII 5.30 prefers CT/MRI in every AVB.
+- **Abdominal imaging once stable** — contrast computed tomography (CT) or magnetic resonance imaging (MRI), or Doppler ultrasound — for portal vein thrombosis, liver cancer and endovascular planning (AASLD; GS 44 for gastric/ectopic varices).
 - **Uncontrolled bleeding →** [[#Refractory Esophageal Variceal Bleeding]].
 
 ### 3. Pre-emptive TIPS
@@ -94,8 +93,8 @@ Upper gastrointestinal bleeding (UGIB) in cirrhosis — non-variceal workup: [[u
 - **CTP B >7 (8–9 points) with active bleeding** at initial endoscopy despite vasoactive therapy
 
 - Not locally available → consider transfer (GS 32).
-- **HVPG:** Baveno VIII 5.31 adds **HVPG ≥20 mm Hg** at the time of bleeding as a third criterion; AASLD notes similar data for HVPG >20 mm Hg but does not recommend measuring it in this setting.
-- Early-TIPS trials excluded older and pregnant patients, non-early-stage [[hepatocellular-carcinoma|hepatocellular carcinoma (HCC)]], severe acute or chronic kidney disease, patients already on secondary prophylaxis, nonesophageal bleeding, complete portal vein thrombosis and heart failure (AASLD).
+- **HVPG:** AASLD does not recommend measuring it here (Baveno VIII 5.31 adds **≥20 mm Hg** as a third criterion).
+- **Not studied in early-TIPS trials** (AASLD): older or pregnant patients, non-early-stage [[hepatocellular-carcinoma|hepatocellular carcinoma (HCC)]], severe acute or chronic kidney disease, prior secondary prophylaxis, nonesophageal bleeding, complete portal vein thrombosis, heart failure.
 - Missed 72-h window, non-contraindications, post-TIPS gradient target: [[tips]].
 
 ### 4. After Hemostasis and Secondary Prophylaxis
@@ -105,11 +104,11 @@ Upper gastrointestinal bleeding (UGIB) in cirrhosis — non-variceal workup: [[u
 - Start an NSBB when vasoactive therapy stops (GS 33).
 - **Stop [[proton-pump-inhibitors|proton pump inhibitor (PPI)]]** once AVH is the confirmed source, absent another indication (GS 37).
 - **Enteral feeding** once AVH is controlled; bands don't contraindicate a feeding tube (GS 36) → [[nutrition-in-liver-disease]].
-- **Iron** for blood-loss anemia (Baveno VIII 5.27; its Figure 3: hemoglobin <10 g/dL, before discharge).
+- **Consider iron** for blood-loss anemia (Baveno VIII 5.27; its Figure 3: hemoglobin <10 g/dL, before discharge).
 
 **Secondary prophylaxis** — start within 7 days of admission; rebleeding up to 60% at 1 y without it, highest in the first 6 weeks [[aasld-2023-portal-hypertension]]:
 
-- **NSBB + EVL** (GS 38), EVL q2–4 weeks to obliteration. Propranolol, nadolol or carvedilol (AASLD; GS 1 makes carvedilol its preferred NSBB in PH); Baveno VIII 4.8 prefers carvedilol regardless of prior prophylaxis. Only one tolerated → that one alone (4.9).
+- **NSBB + EVL** (GS 38), EVL q2–4 weeks to obliteration. Propranolol, nadolol or carvedilol (AASLD; GS 1 makes carvedilol its preferred NSBB in PH). Only one of NSBB or EVL tolerated → that one alone (Baveno VIII 4.9).
 - **TIPS** for rebleeding despite adequate NSBB + EVL (AASLD 2024 GS 24); as secondary prophylaxis otherwise only with another TIPS indication, e.g. refractory [[ascites]] (GS 39) — it lowers rebleeding but not mortality, with more HE. Bled **plus** a non-bleeding decompensating event, not a pre-emptive/rescue candidate → consider TIPS and [[liver-transplantation|liver transplantation]] (Baveno VIII 4.10).
 - Post-EVL ulcer bleeding (higher risk with MELD >18 or emergency EVL; no routine PPI): [[endoscopic-band-ligation]].
 
@@ -119,12 +118,12 @@ Upper gastrointestinal bleeding (UGIB) in cirrhosis — non-variceal workup: [[u
 
 **~20% of bleeding esophageal varices fail initial hemostasis** [[asge-2026-esophageal-gastric-varices]].
 
-- **Bridge — fully covered esophageal stent *or* balloon tamponade, by local expertise** (ASGE 2026, conditional, very low; AASLD GS 34). Stents can stay up to 1 week; tamponade is limited to 24 h (AASLD). Baveno VIII 5.35 prefers a covered self-expanding metal stent (SEMS) over tamponade.
-- Single randomized controlled trial (RCT), n=28, stent vs tamponade: hemostasis **66% vs 20%**, 15-day rebleeding **15% vs 53%**, device serious adverse events **8% vs 40%**, 6-week mortality not different; trial stent (SX-ELLA) not available in the US.
+- **Bridge — fully covered esophageal stent *or* balloon tamponade, by local expertise** (ASGE 2026, conditional, very low; AASLD GS 34). Stents can stay up to 1 week; tamponade is limited to 24 h (AASLD).
+- One small randomized controlled trial (RCT) favored the stent (hemostasis, rebleeding, device adverse events; not 6-week mortality); its stent is not available in the US (ASGE).
 - **Salvage TIPS** when drug + endoscopic therapy fails (GS 35; AASLD 2024 GS 21); **rescue TIPS** for early rebleeding (GS 22). **Not** with MELD >30, lactate >12 mmol/L or CTP >13, unless TIPS bridges to transplant in the short term (AASLD 2024 GS 23). Baveno VIII 5.37 drops these cut-offs: discuss salvage TIPS for any refractory bleed regardless of age, CTP or MELD, case by case. → [[tips]].
 
 > [!howto] Esophageal stent as a bridge
-> 1. Fully covered SEMS only, **largest available diameter**.
+> 1. Fully covered self-expanding metal stent (SEMS) only, **largest available diameter**.
 > 2. Position with **≥2/3 of the stent in the esophagus**; fluoroscopy availability may dictate the stent.
 > 3. **Never for suspected gastric variceal bleeding** — it cannot compress them.
 > 4. Still bleeding → balloon tamponade and/or emergent TIPS.
@@ -144,16 +143,16 @@ Upper gastrointestinal bleeding (UGIB) in cirrhosis — non-variceal workup: [[u
 | Poor liver function (GS 28): MELD-sodium (MELDNa) >20 or Freiburg Index of Post-TIPS Survival (FIPS) >0.92 (AASLD 2023) | Portal vein thrombosis (GS 28); preserved liver function, MELDNa <20 (AASLD 2023) |
 
 - TIPS for GV → add embolization or endovascular sclerosis when feasible (AGA 2021 BPA 9; AASLD 2024 GS 29, case by case). After TIPS, NSBB not required if the portosystemic gradient is <12 mm Hg (AASLD 2023).
-- Baveno VIII (5.39–5.41) frames GOV2/IGV1 care as an acute hemostasis phase plus a definitive phase and prefers TIPS ± embolization as definitive therapy; US guidance leaves TIPS vs RTO to anatomy and patient factors.
+- Baveno VIII 5.41 prefers TIPS ± embolization as definitive therapy; US guidance chooses by anatomy and patient factors.
 - Ectopic varices: multidisciplinary team; TIPS first-line for most, usually with antegrade or retrograde obliteration (AASLD 2024 GS 30, 33).
 
 **ASGE 2026 ranking** (all conditional, very low certainty) [[asge-2026-esophageal-gastric-varices]]:
 
-1. **[[endoscopic-ultrasound|Endoscopic ultrasound (EUS)]]-guided injection (EUS-I) over direct endoscopic injection (DEI)** — obliteration 0.84 vs 0.63 (23 studies); rebleeding no different.
+1. **[[endoscopic-ultrasound|Endoscopic ultrasound (EUS)]]-guided injection (EUS-I) over direct endoscopic injection (DEI)** — more obliteration, rebleeding no different.
 2. **EUS-CYA + coils over EUS-CYA alone** when feasible — RCT reintervention **20.8% vs 53.8%**, less glue (1.5 vs 3.5 cm³).
 3. **No EUS → DEI.** Lack of expertise **must not delay** care — unstable patients may need radiology or balloon tamponade.
-4. **EUS-I over RTO for initial management** — fewer adverse events (5.1% vs 22%), less worsening ascites (0 vs 15.3%) and unplanned intervention for worsening esophageal varices (1.7% vs 16.9%), but more GV reintervention (28.8% vs 5.1%); RTO may be more available locally.
-5. **After endoscopic hemostasis → multidisciplinary discussion of pre-emptive TIPS or other radiologic intervention** — pre-emptive TIPS RCT: free of death/rebleeding at 1 y **77% vs 37%**. Radiologic therapy (BRTO with an amenable shunt, otherwise TIPS) vs glue alone: rebleeding **2.2% vs 24.4%**, variceal-bleeding mortality 2.2% vs 17.8%; costs: HE 30% after TIPS, ascites 36% after BRTO (both manageable).
+4. **EUS-I over RTO for initial management** — fewer adverse events, less worsening of ascites and esophageal varices, but more GV reintervention; RTO may be more available locally.
+5. **After endoscopic hemostasis → multidisciplinary discussion of pre-emptive TIPS or other radiologic intervention** (BRTO with an amenable shunt, otherwise TIPS) — RCTs: less rebleeding than glue alone; more HE after TIPS in one trial (similar in the pre-emptive TIPS trial), more ascites after BRTO.
 
 ```mermaid
 flowchart TD
@@ -170,7 +169,7 @@ flowchart TD
     class B,E,D,G act
 ```
 *Management of high-risk gastric varices in cirrhosis*
-*Source: redrawn from ASGE 2026 Figure 2*
+*Source: redrawn from ASGE 2026 Figure 2 (its footnote: without EUS-guided expertise, direct endoscopic injection is an option)*
 *[[asge-2026-esophageal-gastric-varices|ASGE 2026 Esophageal and Gastric Varices Guideline]]*
 *EUS = endoscopic ultrasound · CYA = cyanoacrylate · TIPS = transjugular intrahepatic portosystemic shunt · RTO = retrograde transvenous obliteration*
 
@@ -188,7 +187,7 @@ flowchart TD
 > [!howto] Cyanoacrylate ± coils
 > 1. Use **butyl (n-butyl-2-CYA)** — polymerizes fast → inject **rapidly**; slow **2-octyl** CYA → inject slowly, consider placing after coils.
 > 2. **No lipiodol/ethiodized oil** — raises embolization risk.
-> 3. Coils **~20%–30% wider than the varix**; **22-gauge needle → 0.018-inch coils only; 19-gauge → 0.018- or 0.035-inch**.
+> 3. Coil sizing and EUS steps: [[interventional-eus-vascular#Technique — gastric variceal coiling|EUS coiling technique]].
 > 4. **Flush the needle immediately** with sterile water or 5% dextrose after glue.
 > 5. Experienced endoscopist only, interventional radiology available ([[aga-2021-bleeding-gastric-varices]]; [[asge-2026-esophageal-gastric-varices]]).
 
@@ -207,8 +206,7 @@ flowchart TD
 
 *Grading and treatment: [[portal-hypertensive-gastropathy]], [[gastric-antral-vascular-ectasia]].* Neither is variceal.
 
-- **PHG:** acute bleeding from **severe** PHG → vasoactive drug 2–5 d at variceal doses (GS 49); NSBB to prevent rebleeding (GS 50); transfusion-dependent despite NSBB → TIPS (GS 51).
-- **GAVE** needing serial transfusion → endoscopic band ligation over argon plasma coagulation (Baveno VIII 5.43).
+- **PHG:** acute bleeding from **severe** PHG → consider vasoactive drug 2–5 d at variceal doses (GS 49); NSBB to prevent rebleeding (GS 50); transfusion-dependent despite NSBB → consider TIPS (GS 51).
 
 ## Key Tests
 
@@ -241,7 +239,6 @@ flowchart TD
 2. [[baveno-viii-2026-portal-hypertension|Baveno VIII — Advancing Consensus in Portal Hypertension (2026)]]
 3. [[albhaisi-2025-prophylactic-antibiotics-cirrhosis|Prosty et al. — Prophylactic Antibiotics for Upper Gastrointestinal Bleeding in Patients With Cirrhosis: A Systematic Review and Bayesian Meta-Analysis (JAMA Intern Med 2025)]]
 4. [[aasld-2023-portal-hypertension|AASLD 2023 Practice Guidance on Portal Hypertension and Varices in Cirrhosis]]
-5. [[baveno-vii-2022-portal-hypertension|Baveno VII — Renewing Consensus in Portal Hypertension (2022)]]
-6. [[aga-2024-vasoactive-albumin-cirrhosis|AGA Clinical Practice Update on the Use of Vasoactive Drugs and Intravenous Albumin in Cirrhosis: Expert Review (2024)]]
-7. [[aasld-2024-tips|AASLD Practice Guidance: TIPS, Variceal Embolization, and Retrograde Transvenous Obliteration (2024)]]
-8. [[aga-2021-bleeding-gastric-varices|AGA Clinical Practice Update on Management of Bleeding Gastric Varices: Expert Review (2021)]]
+5. [[aga-2024-vasoactive-albumin-cirrhosis|AGA Clinical Practice Update on the Use of Vasoactive Drugs and Intravenous Albumin in Cirrhosis: Expert Review (2024)]]
+6. [[aasld-2024-tips|AASLD Practice Guidance: TIPS, Variceal Embolization, and Retrograde Transvenous Obliteration (2024)]]
+7. [[aga-2021-bleeding-gastric-varices|AGA Clinical Practice Update on Management of Bleeding Gastric Varices: Expert Review (2021)]]
