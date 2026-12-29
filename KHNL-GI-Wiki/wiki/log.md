@@ -6,6 +6,37 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-29] update | Card pass ($6 cap) — dedup, re-carded 3 re-verified pages, card quality review
+
+**Dedup:** 1 candidate pair — alcohol-associated-hepatitis [cd400c] vs alcohol-associated-liver-disease [a1d013]: distinct (early LT in severe AH vs any ALD transplant candidate); marked.
+
+**Stale verified pages re-carded (diff since card date = removals/softenings only; no new cardable facts):**
+
+- `variceal-upper-gi-bleeding` — Back Extras rewritten where the page dropped numbers or Baveno statements (CT/MRI preference, OR 3.47/3.85, stent-trial figures, EUS-I/RTO and pre-emptive TIPS percentages); iron note now "considered" per page. page_updated → 2026-12-29.
+- `nutrition-in-hospitalized-patients` — Back Extras: removed VO2/VCO2, 132-patient and day-3-vs-day-8 detail; added SCCM/ASPEN C3 faster advance to [ab5006]; pre-op arginine row added to [ab500d] table; [ab5015] 14-word bullet fixed. page_updated → 2026-12-29.
+- `achalasia` — Back Extras: removed kappa/3.4-fold, botox 30% retreatment, PD-vs-botox counts and risk ratios (table trimmed to page values); per-item anchors now ACG-only; surveillance wording matched. page_updated → 2026-12-29.
+
+**Card quality review (cards_reviewed → 2026-12-29):**
+
+- achalasia: 14 → 14 notes (correlation above; caption line split).
+- variceal-upper-gi-bleeding: 39 → 37 notes — [8c4a23] merged into [a5e301] (vasoactive duration by EVL vs sclerotherapy), [b1f6a8] merged into [7a3d59] (AGA 2021 not-recommended measures).
+- nutrition-in-hospitalized-patients: 20 → 20; thiamine front scoped to obese ICU patient per page.
+- esophageal-dysfunction-systemic-disease: 14 → 14; repeated Back Extra line trimmed.
+- rectal-prolapse: 13 → 13; cloze hint added (rule 5).
+- dysphagia: 6 → 6; localizing table added to Back Extra [d7f114].
+- porto-sinusoidal-vascular-disorder: 18 → 18; no change needed.
+- chronic-constipation: 16 → 16; [cc0044] hints + length cap, [cc0025] off-topic Back Extra removed, [cc0024] "consider" per page.
+- choledocholithiasis: 15 → 15; [c5d006] cloze trimmed to EUS (availability caveat to Back Extra); EUS-vs-MRCP table added to [c5d010].
+- small-intestinal-bacterial-overgrowth: 14 → 14; no change needed.
+- spontaneous-bacterial-peritonitis: 14 → 14; [a50008] MRSA/VRE triggers and meropenem rule matched to page table; AGA 2025 12–24 h tap added to [a50004].
+- terlipressin: 14 → 14; no change needed.
+- chicago-classification-v4: 14 → 14; no change needed.
+- Skipped: gastroenteropancreatic-neuroendocrine-tumors (page unverified; NCCN-sourced standing skip).
+
+**Build:** clean for every touched file; remaining problems are the known cards-stale backlog only. Not committed (per run instructions).
+
+---
+
 ## [2026-12-29] lint | Quality review ($10 cap) — re-review of oldest-verified pages
 
 **Queue:** `review-queue.py --pages 40` — all 16 review+verify / verify-only rows (gallbladder-cancer … gastrointestinal-stromal-tumor) cite an unverified NCCN source page → skipped (NCCN EULA bars LLM use; awaiting Nick). Worked the first `re-review` rows (oldest `verified:`).
