@@ -3,10 +3,10 @@ title: "Achalasia"
 category: disease-script
 tags: [achalasia, esophageal-motility, dysphagia, hrm, poem, heller-myotomy, pneumatic-dilation, foregut]
 created: 2026-05-15
-updated: 2026-11-25
-quality_reviewed: 2026-11-25
-verified: 2026-11-25
-sources: [acg-2020-achalasia, asge-2020-achalasia, sages-2021-poem, sages-2024-poem, aga-2024-poem-advances, aga-2024-esophageal-immunity-infection, chicago-v4-2021-esophageal-dysmotility]
+updated: 2026-12-29
+quality_reviewed: 2026-12-29
+verified: 2026-12-29
+sources: [acg-2020-achalasia, asge-2020-achalasia, sages-2024-poem, aga-2024-poem-advances, aga-2024-esophageal-immunity-infection, chicago-v4-2021-esophageal-dysmotility]
 ---
 
 ## Contents
@@ -56,12 +56,10 @@ sources: [acg-2020-achalasia, asge-2020-achalasia, sages-2021-poem, sages-2024-p
 2. **Confirmatory** — [[high-resolution-manometry|high-resolution manometry (HRM)]], the gold standard: impaired esophagogastric junction (EGJ) relaxation (elevated integrated relaxation pressure [IRP]) + absent peristalsis. Criteria under [[#HRM (High-Resolution Manometry)]]. Esophagram is complementary when manometry is equivocal or not classic.
 
 > **Recommendation (ACG Rec 2):** Use esophageal pressure topography (HRM) over conventional line tracing for the diagnosis of achalasia. (Strong; High)
->
-> - Inter-rater agreement κ 0.57 vs 0.32; odds of an incorrect diagnosis 3.4 times higher with conventional manometry
 
 ### Severity Assessment
 
-**Eckardt score (ES)** — the standard severity/response metric: the 3 main symptoms (dysphagia, regurgitation, chest pain) plus weight loss as a marker of the ability to maintain nutrition.
+**Eckardt score (ES)** — the standard severity and response metric ([[acg-2020-achalasia]]):
 
 | Property | Value |
 |---|---|
@@ -70,10 +68,8 @@ sources: [acg-2020-achalasia, asge-2020-achalasia, sages-2021-poem, sages-2024-p
 | Cumulative range | **0–12** |
 | **Treatment success** | **ES ≤3** (ES >3 = suboptimal outcome) |
 
-- Standard metric in almost all treatment trials; widespread use was based on expert opinion; preferred over the Vantrappen classification and the Modified Achalasia Dysphagia Score.
-- Limitations: only marginal reliability and validity; most of the score is explained by the dysphagia component; post-treatment bolus retention is somewhat discordant with the ES ([[acg-2020-achalasia]], [[asge-2020-achalasia]]).
-- ACG 2020 and the American Society for Gastrointestinal Endoscopy (ASGE) 2020 give the score's structure, not the per-item anchors (what earns 0, 1, 2 or 3 on each item).
-- Not to be used alone to define failure — see [[#Post-Therapy Monitoring and Retreatment]].
+- Only marginally reliable and valid; dysphagia explains most of the score; post-treatment bolus retention can be discordant → not used alone to define failure ([[#Post-Therapy Monitoring and Retreatment]]).
+- ACG 2020 does not give the per-item anchors (what earns 0, 1, 2 or 3).
 
 ### Classification / Typing (Chicago Classification — clinically essential)
 
@@ -83,13 +79,11 @@ All subtypes share **impaired EGJ relaxation**; the esophageal body pattern sepa
 
 | Subtype | Prevalence | Pattern | Outcomes | Treatment implication |
 |---------|-----------|---------|----------|----------------------|
-| **Type I** | 20–40% (2nd most common) | 100% failed peristalsis, **no** panesophageal pressurization >30 mmHg | [[heller-myotomy\|Laparoscopic Heller myotomy (LHM)]] 81% | Pneumatic dilation (PD), LHM or [[poem\|per-oral endoscopic myotomy (POEM)]] |
-| **Type II** | 50–70% (most common) | 100% failed peristalsis + **panesophageal pressurization >30 mmHg** (Chicago Classification v4.0 [CCv4.0]: in **≥20% of swallows**) | LHM 92%; very good outcomes regardless of therapy | PD, LHM or POEM |
-| **Type III** | 5% (least common) | **Premature/spastic contractions** (CCv4.0: **≥20% of swallows**, **no evidence of peristalsis**) ± panesophageal pressurization | LHM **71%** vs POEM **93%** (odds ratio [OR] 3.50, 1.39–8.77; P=0.007) | Needs a more extensive myotomy — tailored POEM or LHM; POEM preferred |
+| **Type I** | 20–40% (2nd most common) | 100% failed peristalsis, **no** panesophageal pressurization >30 mmHg | [[heller-myotomy\|Laparoscopic Heller myotomy (LHM)]] success 81% | Pneumatic dilation (PD), LHM or [[poem\|per-oral endoscopic myotomy (POEM)]] |
+| **Type II** | 50–70% (most common) | 100% failed peristalsis + **panesophageal pressurization >30 mmHg** (Chicago Classification v4.0 [CCv4.0]: in **≥20% of swallows**) | LHM success 92%; very good outcomes regardless of therapy | PD, LHM or POEM |
+| **Type III** | 5% (least common) | **Premature/spastic contractions** (CCv4.0: **≥20% of swallows**, **no evidence of peristalsis**) ± panesophageal pressurization | LHM **71%** vs POEM **93%** (odds ratio [OR] 3.50, 1.39–8.77) | Needs a more extensive myotomy — tailored POEM or LHM; POEM preferred |
 
-- The 81% / 92% / 71% are **LHM** success rates from one meta-analysis of 1,575 patients treated with various therapies — not head-to-head vs PD.
-- The only PD-specific type III figure is an 18-patient subgroup of the European trial: LHM 86% vs PD 40%, P=0.12 — not significant. Different study from the 71%.
-- Observational evidence of progression across subtypes, typically type III → type II; type I patients are typically more dilated than type II.
+- LHM 81% / 92% / 71% come from meta-analysis data on patients given various therapies — not head-to-head vs PD.
 
 *See Figure 2 in [[acg-2020-achalasia|ACG 2020 Achalasia Guideline]] for example HRM tracings of type I (absent pressurization), type II (panesophageal pressurization) and type III (spastic contractions).*
 
@@ -103,7 +97,7 @@ All subtypes share **impaired EGJ relaxation**; the esophageal body pattern sepa
 - **Reflux-related stricture** — early achalasia with barium retained above the GEJ can be misread as one
 - [[distal-esophageal-spasm|Distal esophageal spasm (DES)]] — ≥20% premature contractions but **normal** median IRP (type III has abnormal IRP)
 - [[hypercontractile-esophagus|Hypercontractile esophagus]] (incl. jackhammer) — normal median IRP, ≥20% hypercontractile swallows
-- [[esophagogastric-junction-outflow-obstruction|Esophagogastric junction outflow obstruction (EGJOO)]] — abnormal median IRP supine **and** upright, ≥20% elevated intrabolus pressure, peristalsis present; a manometric finding with many mimics, not a diagnosis in itself
+- [[esophagogastric-junction-outflow-obstruction|Esophagogastric junction outflow obstruction (EGJOO)]] — abnormal median IRP supine **and** upright, ≥20% supine swallows with elevated intrabolus pressure, peristalsis present; a manometric finding with many mimics, not a diagnosis in itself
 - [[eosinophilic-esophagitis|Eosinophilic esophagitis]] — edema, rings, exudates, furrows; carries an increased risk of achalasia ([[aga-2024-esophageal-immunity-infection]])
 - [[esophageal-dysfunction-systemic-disease|Systemic sclerosis]] — absent contractility with a low-amplitude lower esophageal sphincter (LES) on HRM
 - **Secondary achalasia** — at initial evaluation ask about recent coronavirus disease (COVID) infection, Chagas risk (travel/exposure in Central/South America) and eosinophilic disease (American Gastroenterological Association [AGA] 2024 Best Practice Advice [BPA] 10). Framework and tests: [[esophageal-dysfunction-systemic-disease]].
@@ -131,22 +125,20 @@ All subtypes share **impaired EGJ relaxation**; the esophageal body pattern sepa
 
 ### Timed Barium Esophagram (TBE)
 
-- Barium column height at 1, 2 and 5 min after a large barium bolus; a barium tablet can show whether retention is from EGJ obstruction.
+- Barium column height at 1, 2 and 5 min after a large bolus; a barium tablet can show whether retention is from EGJ obstruction.
 - Before therapy: retained barium. After successful therapy: complete emptying at 1 min.
-- Post-intervention predictive value is conflicting — some studies find it useful for outcome and need for further therapy, others argue against it ([[acg-2020-achalasia]]).
 - First-line test for recurrent symptoms after therapy — see [[#Post-Therapy Monitoring and Retreatment]].
 
 ### Upper Endoscopy
 
-- Excludes pseudoachalasia and mechanical obstruction — **always**
-- Findings: retained saliva/food, dilated esophagus, puckered tight GEJ
-- After therapy with recurrent symptoms: reflux and reflux-related stricture vs recurrent achalasia
+- Before therapy: excludes pseudoachalasia and mechanical obstruction (findings under [[#Establishing the Diagnosis]]).
+- After therapy with recurrent symptoms: reflux and reflux-related stricture vs recurrent achalasia.
 
 ### FLIP (Functional Lumen Imaging Probe)
 
 - Simultaneous cross-sectional area + pressure → EGJ distensibility; done during endoscopy under [[endoscopy-sedation|sedation]].
-- In 145 patients, all 70 with manometric achalasia had reduced EGJ distensibility on FLIP.
-- Useful when manometry is equivocal despite high suspicion, when manometry cannot be tolerated, and before/after treatment (ACG text and Table 3). Role still evolving.
+- All 70 patients with manometric achalasia in a 145-patient blinded study had reduced distensibility.
+- Use when manometry is equivocal despite high suspicion or cannot be tolerated, and before/after treatment. Role still evolving.
 
 ---
 
@@ -194,50 +186,46 @@ Choose by achalasia type, local expertise and patient preference (ASGE Rec 1; Hi
 
 ### Pneumatic Dilation (PD)
 
-- Graded Rigiflex balloons **3.0 → 3.5 → 4.0 cm**: start at 3.0 cm in most; reassess at 4–6 weeks; next size if still symptomatic (ACG Figure 8: repeat in 2–4 weeks if no response).
-- **Men <45 y:** start at 3.5 cm, or LHM/POEM (thicker LES musculature). Favorable predictors: age >45 y, female sex, narrow (nondilated) esophagus, post-PD LES pressure <10 mmHg.
+- Graded balloons **3.0 → 3.5 → 4.0 cm**: start at 3.0 cm in most; reassess at 4–6 weeks; next size if still symptomatic (ACG Figure 8: repeat in 2–4 weeks if no response).
+- **Men <45 y:** start at 3.5 cm, or LHM/POEM (thicker LES musculature).
 - No routine gastrografin esophagram after dilation; reserve it for suspected perforation (ACG Rec 6; Strong, Low).
-- Efficacy: good–excellent relief 74% / 86% / 90% cumulatively with 3.0- / 3.5- / 4.0-cm balloons, mean follow-up 1.6 y (ACG); pooled clinical success (ES ≤3) **83%** (95% confidence interval [CI] 79–85%), 52 uncontrolled studies, 4,166 patients, 3–6 months ([[asge-2020-achalasia]]).
-- PD vs LHM, European randomized controlled trial (RCT; 201 patients): 86% vs 90% at 2 y (P=0.3); 84% vs 82% at 5 y (P=0.9).
+- Pooled clinical success (ES ≤3) **83%** (95% confidence interval [CI] 79–85%) at 3–6 months ([[asge-2020-achalasia]]).
+- PD vs LHM, European randomized controlled trial (RCT; 201 patients): 86% vs 90% at 2 y; 84% vs 82% at 5 y.
+- PD vs botulinum toxin (pooled RCTs): no difference within 4 weeks; success 80.7% vs 51.8% at 6 months, 73.3% vs 37.5% at 12 months ([[asge-2020-achalasia]]).
 - **GERD after PD 15–35%** → [[proton-pump-inhibitors|PPI]]; recurrent dysphagia may be a GERD-related distal stricture.
-- Technique, inflation parameters and perforation management: [[pneumatic-dilation]].
+- Response predictors, technique and perforation management: [[pneumatic-dilation]].
 
 > [!pitfall] Every PD candidate must be a surgical candidate
 > Perforation: median 1.9% (range 0–16%) in experienced hands (ACG); 2.8% (95% CI 2.3–3.5%) pooled (ASGE). It may need operative repair.
-
-**PD vs botulinum toxin** — pooled RCTs; no difference within 4 weeks, PD more durable ([[asge-2020-achalasia]]):
-
-| Follow-up | PD | Botulinum toxin | Risk ratio |
-|---|---|---|---|
-| 6 months | **80.7%** (46/57) | **51.8%** (29/56) | 1.57 (95% CI 1.19–2.08; P=.0015) |
-| 12 months | **73.3%** (55/75) | **37.5%** (27/72) | 1.88 (95% CI 1.35–2.61; P=.0002) |
 
 ### Laparoscopic Heller Myotomy (LHM)
 
 - Divides the LES muscle fibers; laparoscopic approach preferred (less morbidity, faster recovery).
 - **Add [[antireflux-surgery|fundoplication]]** — ACG Rec 7: myotomy with fundoplication is superior to myotomy without for controlling distal esophageal acid exposure (Strong; Moderate).
-  - GERD without fundoplication: thoracotomy 29%, laparotomy 28%, thoracoscopy 28%, laparoscopy 31%; with fundoplication 14%, 8%, 9% (thoracotomy, laparotomy, laparoscopy)
+  - GERD after myotomy by surgical approach: 28–31% without fundoplication vs 8–14% with
   - Double-blind RCT: abnormal acid exposure 47% without vs 9% with Dor fundoplication (relative risk 0.11; 95% CI 0.02–0.59)
-- **Dor or Toupet** — either (ACG Rec 8; Conditional, Moderate); a meta-analysis update favored Toupet for hospital stay and quality of life, other outcomes equivalent.
-- Efficacy: mean 89% symptom improvement (range 77–100%; 39 studies, 3,086 patients); declines with time — 89% at 6 months vs 57% at 6 years in a 73-patient series.
+- **Dor or Toupet** — either (ACG Rec 8; Conditional, Moderate).
+- Efficacy: mean 89% symptom improvement (range 77–100%); declines with time (89% at 6 months vs 57% at 6 years in a 73-patient series).
+- Approach comparisons and technique: [[heller-myotomy]].
 
 ### Per-Oral Endoscopic Myotomy (POEM)
 
-- Myotomy ≥6 cm into the esophagus and 2 cm below the squamocolumnar junction onto the cardia; length can be tailored to the spastic segment (HRM, EUS wall thickening or FLIP) — the advantage in type III. Technique and peri-procedure care: [[poem]].
-- Success >90% in prospective cohorts. RCTs at 2 y: vs PD **92% vs 54%** (ES ≤3 without serious adverse event; 133 treatment-naïve adults); vs LHM + Dor **83% vs 82%** (noninferior).
+- Tailored myotomy length, extending over the spastic segment, is the advantage in type III. Technique, peri-procedure care and reflux protocol: [[poem]].
+- Success >90% in prospective cohorts. RCTs at 2 y: vs PD **92% vs 54%** (ES ≤3 without serious adverse event); vs LHM + Dor **83% vs 82%** (noninferior).
 - **More GERD** — ACG Rec 10: POEM is associated with a higher incidence of GERD than LHM with fundoplication or PD (Strong; Moderate).
-  - 2018 meta-analysis (1,542 POEM vs 2,581 LHM with fundoplication): abnormal acid exposure **39.0%** (95% CI 24.5–55.8%) vs **16.8%** (10.2–26.4%); esophagitis **29.4%** (18.5–43.3%) vs **7.6%** (4.1–13.7%)
+  - 2018 meta-analysis, POEM vs LHM with fundoplication: abnormal acid exposure **39.0%** vs **16.8%**; esophagitis **29.4%** vs **7.6%**
   - AGA 2024: after POEM, abnormal acid exposure **41–56%**, esophagitis **41–65%** ([[aga-2024-poem-advances]])
-- After POEM: counsel on the higher reflux risk (ASGE Rec 5; suggest, Low); screen for erosive esophagitis and [[barretts-esophagus|Barrett's esophagus]] and advise that lifelong PPI may be needed (ACG, ungraded); empiric acid suppression ≥3–6 months, then [[ambulatory-reflux-monitoring|objective reflux testing]] at 6–12 months — off PPI if GERD is in question, on PPI if GERD is established or esophagitis is [[reflux-testing|Los Angeles (LA) grade]] B or higher (AGA 2024).
+- Before POEM: counsel on the higher reflux risk (ASGE Rec 5; suggest, Low) and possible lifelong PPI; after: screen for erosive esophagitis and [[barretts-esophagus|Barrett's esophagus]] (ACG, ungraded).
+- After POEM (AGA 2024): strongly consider acid suppression (expert centers continue ≥3–6 months); [[ambulatory-reflux-monitoring|objective reflux testing]] generally at 6–12 months — off PPI if GERD is in question, on PPI if GERD is established or esophagitis is [[reflux-testing|Los Angeles (LA) grade]] B or higher.
 
 > [!pearl] Symptoms alone miss post-POEM reflux
-> About one-quarter of patients with abnormal acid exposure or esophagitis after POEM are asymptomatic — monitor every patient for GERD with endoscopy and/or pH testing ([[aga-2024-poem-advances|AGA 2024]] BPA 10). SAGES 2024 puts the asymptomatic share near 60%.
+> About one-quarter of patients with abnormal acid exposure or esophagitis after POEM are asymptomatic — monitor every patient for GERD ([[aga-2024-poem-advances|AGA 2024]] BPA 10). SAGES 2024 puts the asymptomatic share near 60%.
 
 ### Botulinum Toxin Injection
 
 - First line only for patients **unfit for definitive therapy** (ACG Rec 4; ASGE Rec 2 — see [[#Treatment Choice by Subtype]]).
-- Short-lived: relief 78.7% at ≤30 days → 70% at 3 months, 53.3% at 6 months, **40.6% at 12 months**; 30% needed additional treatment (repeat injection, dilation or surgery) (9 studies, 315 patients).
-- ACG Rec 5: prior botulinum toxin does not significantly affect performance and outcomes of myotomy (Conditional; Low). Data are small, observational and conflicting — one series found a fibrotic LES and less robust relief after surgery in prior responders; it did not seem to increase POEM complications.
+- Short-lived: symptom relief 78.7% within 30 days → 70% at 3 months, 53.3% at 6 months, **40.6% at 12 months**.
+- ACG Rec 5: prior botulinum toxin does not significantly affect performance and outcomes of myotomy (Conditional; Low); data are observational and conflicting.
 - Dose and technique: [[botulinum-toxin]].
 
 ### Pharmacotherapy
@@ -266,10 +254,10 @@ Choose by achalasia type, local expertise and patient preference (ASGE Rec 1; Hi
 
 | Failed | Next option | Source and grade |
 |---|---|---|
-| LHM or POEM | PD — appropriate and safe; 89% success after failed LHM (systematic review, 87 patients); data after POEM scarce | ACG Rec 18 (Strong; Moderate) |
+| LHM or POEM | PD — appropriate and safe; 89% success after failed LHM; data after POEM scarce | ACG Rec 18 (Strong; Moderate) |
 | LHM or POEM | PD or redo myotomy, same or alternative technique | ASGE Rec 4 (suggest; Very low) |
 | LHM or POEM | POEM may be superior to PD; shared decision — only RCT (after failed LHM): **POEM 62% vs PD 27%**, no difference in esophagitis, reflux symptoms, PPI use or serious adverse events | AGA 2024 BPA 12 |
-| PD or LHM | POEM is a safe option — 94% (51-patient registry) and 95.7% (46 patients), uncontrolled | ACG Rec 20 (Strong; Low) |
+| PD or LHM | POEM is a safe option (success data uncontrolled) | ACG Rec 20 (Strong; Low) |
 | PD **and** POEM | Heller myotomy before esophagectomy, **if** anatomy is conducive **and** there is evidence of incomplete myotomy | ACG Rec 19 (Strong; Very low) |
 
 - Failed-myotomy workup and POEM detail: [[poem]].
@@ -279,7 +267,9 @@ Choose by achalasia type, local expertise and patient preference (ASGE Rec 1; Hi
 - [[esophageal-cancer|Esophageal squamous cell carcinoma]]: ~1 cancer per 300 patient-years (hazard ratio [HR] 28); [[esophageal-adenocarcinoma|adenocarcinoma]] risk increased but substantially lower (ACG). AGA 2024: 9,314-patient cohort, 5-fold esophageal cancer risk (HR 4.6; 95% CI 2.3–9.2).
 - >400 endoscopies to detect one cancer; survival poor once diagnosed.
 - **ACG Rec 21:** against routine endoscopic surveillance for esophageal carcinoma (Strong; Low). Many experts favor endoscopic or radiographic surveillance every 3 years once disease has been present >10–15 years (ungraded).
-- After myotomy (not cancer screening): AGA 2024 BPA 11 encourages long-term surveillance after POEM for disease progression and GERD complications; SAGES 2024 suggests considering routine endoscopy after POEM and after LHM with fundoplication to detect silent significant reflux (expert opinion). AGA: specific endoscopy intervals not established; SAGES: exact timing undetermined, though its visual abstract lists upper endoscopy at 1 year post-treatment.
+- After myotomy (not cancer screening):
+  - AGA 2024 BPA 11: long-term surveillance encouraged after POEM for disease progression and GERD complications; endoscopy intervals not established.
+  - SAGES 2024 (expert opinion): consider routine endoscopy after POEM and after LHM with fundoplication to detect silent significant reflux; timing undetermined, though its visual abstract lists upper endoscopy at 1 year.
 
 ---
 
@@ -293,8 +283,7 @@ Choose by achalasia type, local expertise and patient preference (ASGE Rec 1; Hi
 
 1. [[acg-2020-achalasia|ACG 2020: Diagnosis and Management of Achalasia]]
 2. [[asge-2020-achalasia|ASGE Guideline: Management of Achalasia (2020)]]
-3. [[sages-2021-poem|SAGES Guidelines for the Use of Peroral Endoscopic Myotomy (POEM) for the Treatment of Achalasia (2021)]]
-4. [[sages-2024-poem|SAGES Guideline Update: Peroral Endoscopic Myotomy (POEM) for Achalasia (2024)]]
-5. [[aga-2024-poem-advances|AGA Clinical Practice Update on Advances in Per-Oral Endoscopic Myotomy (POEM) and Remaining Questions—What We Have Learned in the Past Decade: Expert Review (2024)]]
-6. [[aga-2024-esophageal-immunity-infection|AGA Clinical Practice Update on Esophageal Dysfunction Due to Disordered Immunity and Infection: Expert Review (2024)]]
-7. [[chicago-v4-2021-esophageal-dysmotility|Esophageal Motility Disorders on High-Resolution Manometry: Chicago Classification Version 4.0]]
+3. [[sages-2024-poem|SAGES Guideline Update: Peroral Endoscopic Myotomy (POEM) for Achalasia (2024)]]
+4. [[aga-2024-poem-advances|AGA Clinical Practice Update on Advances in Per-Oral Endoscopic Myotomy (POEM) and Remaining Questions—What We Have Learned in the Past Decade: Expert Review (2024)]]
+5. [[aga-2024-esophageal-immunity-infection|AGA Clinical Practice Update on Esophageal Dysfunction Due to Disordered Immunity and Infection: Expert Review (2024)]]
+6. [[chicago-v4-2021-esophageal-dysmotility|Esophageal Motility Disorders on High-Resolution Manometry: Chicago Classification Version 4.0]]

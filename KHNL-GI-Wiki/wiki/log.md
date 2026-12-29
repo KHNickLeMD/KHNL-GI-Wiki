@@ -6,6 +6,19 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-29] lint | Quality review ($10 cap) — re-review of oldest-verified pages
+
+**Queue:** `review-queue.py --pages 40` — all 16 review+verify / verify-only rows (gallbladder-cancer … gastrointestinal-stromal-tumor) cite an unverified NCCN source page → skipped (NCCN EULA bars LLM use; awaiting Nick). Worked the first `re-review` rows (oldest `verified:`).
+
+**Pages:**
+
+- [[nutrition-in-hospitalized-patients]] — re-reviewed (sonnet reviewer) + re-verified (fresh sonnet verifier, ~200 claims, rendered pages). Slimmed ~3,700 → ~3,000 words (study narrative, trial detail, PEG detail → one line to [[enteral-access]], which holds PEG vs IR-G and Rec 3). Added SCCM/ASPEN C3 high-risk ICU advancement (>80% of goal within 48–72 h, vs ACG Rec 16a), F1 fermentable fiber, ACG ungraded arginine immunonutrition before major elective surgery, reassess unfed low-risk patients. ASGE 2011 dropped from `sources:` (no claim rested on it). Gate: 0 ABSENT/OTHER, 1 NOMATCH (Rec-number list line). Verifier: 0 management, 4 minor scope fixes confirmed in the PDFs — obesity hypocaloric regimen = *critically ill* obese (ACG p.11); thiamine Q8 = obese ICU patient with prior bariatric surgery; first-week hypocaloric PN full protein = ICU patients (ACG p.12); J2 no-protein-restriction applies to renal insufficiency, not only patients already on dialysis. No visual added (existing flowchart already role-class + caption). `quality_reviewed:` + `verified:` 2026-12-29.
+  - **Fix every copy:** card `nutrition-in-hospitalized-patients` [ab5015] carried the same J2 scope error → rewritten in place (`page_updated:` not bumped). Source pages already correct.
+  - **Triage:** [[enteral-access]] lacks ACG 2016 Recs 25–29 (tube site care, flushing, declogging, dislodged tube, leaking stoma) — rows are on the verified [[acg-2016-nutrition-hospitalized]] page; and its dislodged-gastrostomy 4-week cutoff vs ACG Rec 27's 7–10 days needs a source-priority check.
+- [[achalasia]] — re-reviewed + re-verified (~150 claims, rendered pages incl. ACG Figure 8). Slimmed ~3,300 → ~2,700 words: Rec 2 agreement stats, Eckardt history, subtype progression, barium-prediction data cut; PD predictors/per-balloon data, myotomy length, botulinum toxin fibrosis detail → links to [[pneumatic-dilation]], [[poem]], [[botulinum-toxin]] (each confirmed to hold it); PD vs botulinum toxin table → one bullet. Wording tightened: post-POEM acid suppression "strongly consider; experts continue ≥3–6 months" (AGA 2024); BPA 10 = monitor all patients (endoscopy/pH wording not in the BPA); reflux counselling before POEM (ASGE Rec 5). Gate: 0 ABSENT/NOMATCH; 1 OTHER (SAGES 2024 "nearly 60%" asymptomatic — verifier confirmed SAGES 2024 p.11). Verifier: 0 management, 1 minor fixed — EGJOO ≥20% elevated intrabolus pressure is on *supine* swallows (Chicago v4.0). SAGES 2021 dropped from `sources:` (no body claim cites it). `quality_reviewed:` + `verified:` 2026-12-29. No card copies of the EGJOO wording.
+
+---
+
 ## [2026-12-29] lint | 06:00 lint pass ($10 cap) — verifying unverified source pages
 
 **Ingest:** nothing new to ingest. `git pull --rebase` up to date; `git status` clean (no untracked `raw/` files); no `raw/` commits since 2026-12-28; no source page carries `ingest: partial`. Backlog mode stays off.

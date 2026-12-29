@@ -3,10 +3,10 @@ title: "Nutrition Therapy in the Hospitalized Patient"
 category: concept
 tags: [nutrition, enteral-nutrition, parenteral-nutrition, malnutrition, icu, critical-care, hospitalized-patient]
 created: 2026-05-21
-updated: 2026-11-25
-quality_reviewed: 2026-11-22
-verified: 2026-11-25
-sources: [acg-2016-nutrition-hospitalized, aspen-sccm-2016-critical-care-nutrition, asge-2025-gastrostomy-tubes, asge-2011-enteral-feeding]
+updated: 2026-12-29
+quality_reviewed: 2026-12-29
+verified: 2026-12-29
+sources: [acg-2016-nutrition-hospitalized, aspen-sccm-2016-critical-care-nutrition, asge-2025-gastrostomy-tubes]
 ---
 
 ## Contents
@@ -34,10 +34,9 @@ sources: [acg-2016-nutrition-hospitalized, aspen-sccm-2016-critical-care-nutriti
 
 ## Overview
 
-- Scope: adult hospitalized patient unable to sustain volitional intake, expected to stay >3 days — ward or intensive care unit (ICU); most evidence comes from the ICU ([[acg-2016-nutrition-hospitalized]]).
+- Scope: adult hospitalized patient unable to sustain volitional intake, expected to stay >3 days — ward or intensive care unit (ICU); most evidence is from the ICU (American College of Gastroenterology [ACG], [[acg-2016-nutrition-hospitalized]]).
 - **Nutritional risk** (nutritional status + disease severity), not malnutrition alone, sets how hard to feed: high-risk patients benefit most from early enteral nutrition (EN); in low-risk patients, EN or parenteral nutrition (PN) is unlikely to change outcome.
-- Early EN also has non-nutritional benefits — maintains gut integrity and gut-associated lymphoid tissue (GALT), modulates immune and metabolic responses (ACG 2016 Table 4).
-- Critically ill adults expected to stay >2 or 3 days in the ICU: also the Society of Critical Care Medicine/American Society for Parenteral and Enteral Nutrition (SCCM/ASPEN) 2016 guideline adds ICU-specific rules below; population targets in [[#Critically Ill Subgroups]] [[aspen-sccm-2016-critical-care-nutrition]].
+- Critically ill adults expected to stay >2 or 3 days in the ICU: the Society of Critical Care Medicine/American Society for Parenteral and Enteral Nutrition (SCCM/ASPEN) 2016 guideline adds ICU-specific rules below; population targets in [[#Critically Ill Subgroups]] [[aspen-sccm-2016-critical-care-nutrition]].
 - Disease-specific nutrition: [[acute-pancreatitis]], [[nutrition-in-liver-disease|liver disease]], [[nutrition-in-ibd|inflammatory bowel disease (IBD)]].
 
 ---
@@ -60,11 +59,11 @@ ACG 2016 Table 5 [[acg-2016-nutrition-hospitalized]]:
 
 - **Total = nutritional-status points + disease-severity points + 1 point if age ≥70 y.**
 
-| Total | What ACG 2016 cites | Risk |
+| Total | Risk | What ACG 2016 cites |
 |---|---|---|
-| **≤3** | >1,000 patients awaiting major elective surgery: no change in outcome whether or not sufficient nutrition therapy was received | Low |
-| **>3** | Randomized controlled trial (RCT), 132 patients: more aggressive therapy → 30% greater receipt of calories and protein, fewer total complications and re-hospitalizations | Higher (RCT population; ACG defines "high" as ≥5) |
-| **≥5** | Same elective-surgery cohort: sufficient therapy (>10 kcal/kg/day for 7 days before surgery) → 50% reduction in nosocomial infection and total complications | High |
+| **≤3** | Low | Before major elective surgery: outcome unchanged whether or not therapy was sufficient |
+| **>3** | Higher | Randomized controlled trial (RCT): more aggressive therapy → fewer complications and re-hospitalizations |
+| **≥5** | High | Sufficient therapy (>10 kcal/kg/day for 7 days before surgery) → 50% fewer nosocomial infections and complications |
 
 ### NUTRIC Score
 
@@ -79,8 +78,8 @@ ACG 2016 Table 5 — total from six separate factors [[acg-2016-nutrition-hospit
 | **Days in hospital to ICU admit** | 0 | ≥1 | — | — |
 | **Interleukin-6 (μ/ml)** | 0–399 | ≥400 | — | — |
 
-- **6–10 = high risk** — in a large international ICU observational study, mortality fell the closer delivery came to goal feeding.
-- **0–5 = low risk** — no association between amount of nutrition received and mortality.
+- **6–10 = high risk** — mortality fell the closer delivery came to goal (observational).
+- **0–5 = low risk** — amount of nutrition not associated with mortality.
 
 > [!pitfall] NUTRIC cut-off depends on interleukin-6
 > With interleukin-6: high risk starts at 6 ([[acg-2016-nutrition-hospitalized]]; SCCM/ASPEN says >6). Without interleukin-6: high risk = **≥5** (SCCM/ASPEN A1, C3, G2 — [[aspen-sccm-2016-critical-care-nutrition]]). The NRS-2002 ≥5 cut-point is a separate score.
@@ -89,7 +88,7 @@ ACG 2016 Table 5 — total from six separate factors [[acg-2016-nutrition-hospit
 
 - **Rec 6b** — avoid "traditional" indicators: [[albumin]], pre-albumin, transferrin, anthropometry (Conditional, Very low).
 - **Rec 6c** — surrogate markers of infection or inflammation not used for nutritional assessment (Conditional, Very low).
-- Why: albumin, pre-albumin and transferrin are negative acute-phase proteins — fall with acute inflammation, rise only as it abates; markers of risk and inflammation, not of nutrition adequacy.
+- Why: albumin, pre-albumin and transferrin are negative acute-phase proteins — markers of risk and inflammation, not of nutrition adequacy.
 - Procalcitonin, interleukin-1, tumor necrosis factor, interleukin-6, citrulline: investigational, not for routine use.
 
 ---
@@ -102,8 +101,7 @@ ACG 2016 Table 5 — total from six separate factors [[acg-2016-nutrition-hospit
   - **Weight-based equation** — 25–30 kcal/kg/day
   - **Published predictive equation** — matches IC in only 40–70%; use with caution (e.g., extreme obesity)
 - **Rec 8** — set protein requirements independently of calories; reassess provision on an ongoing basis (Conditional, Very low).
-  - 1.2–1.5 g/kg/day was thought sufficient; recent studies suggest **1.5–2.0 g/kg/day** to optimize therapy.
-  - Trauma or large wounds: needs "may be even higher" — ACG 2016 gives no number; SCCM/ASPEN population targets in [[#Critically Ill Subgroups]].
+  - ACG 2016 text: **1.5–2.0 g/kg/day** may be needed (1.2–1.5 was formerly thought sufficient); trauma or large wounds "may be even higher" (no number).
   - SCCM/ASPEN C4 (Very Low): **1.2–2.0 g/kg actual body weight/day**, likely higher in burns or multitrauma [[aspen-sccm-2016-critical-care-nutrition]].
   - Nitrogen balance alternative: protein g/day = (24-h urine urea nitrogen [UUN] + 4) × 6.25.
 
@@ -131,9 +129,9 @@ flowchart TD
 *NRS-2002 = Nutritional Risk Score 2002 · EN = enteral nutrition · PN = parenteral nutrition*
 
 - Grades: Recs 1, 15 Conditional, Low · Rec 3 Conditional, Very low · Rec 30a Conditional, Very low · **Rec 30b Strong, Moderate** · **Rec 31 Strong, Moderate** · Rec 34b Conditional, Very low [[acg-2016-nutrition-hospitalized]].
-- Rec 31: supplemental PN started before 7–10 days in patients already on EN does not improve outcomes and may be detrimental — added on day 3 (vs day 8) it worsened infection, organ failure, hospital and ICU length of stay and cost.
+- Rec 31: supplemental PN before 7–10 days in patients already on EN does not improve outcomes and may be detrimental.
+- Low risk and not fed → reassess frequently for deteriorating nutritional status or rising disease severity.
 - **Rec 2** — EN preferred over PN when non-volitional nutrition therapy is needed and there is no contraindication to luminal nutrients (Conditional, Low). **Rec 4** — reserve PN for when EN is not feasible or not sufficient for energy and protein goals (Conditional, Very low).
-- EN's advantage over PN may be narrowing (a 2,400-patient multi-ICU RCT in England: no outcome difference), but PN's risk/benefit ratio is narrower.
 - **PN-dependent** patients ([[short-bowel-syndrome|short bowel syndrome]], chronic intestinal pseudo-obstruction): start PN immediately after admission unless there is ongoing bacteremia.
 
 ### Contraindications to EN
@@ -165,10 +163,9 @@ ACG 2016 Recs 9–14 [[acg-2016-nutrition-hospitalized]]:
 | 13 | Percutaneous gastrostomy | Site in the gastric antrum — eases conversion to a GJ tube if gastric feeding fails | Conditional, Very low |
 | 14 | High risk of tube displacement | Secure the device at placement (e.g., nasal bridle; T-fasteners for a gastrostomy) | Conditional, Very low |
 
-- Small-bowel feeding helps only sicker patients: in an RCT, APACHE II >20 → shorter length of stay, fewer total complications, more EN delivered; no difference at APACHE II <20. Start gastric feeds while awaiting small-bowel expertise.
-- The 4-week cutoff is arbitrary — based on nasoenteric morbidity (nares erosion, aspiration pneumonia, sinusitis, esophageal ulceration/stricture).
+- Small-bowel feeding benefit is in sicker patients (RCT: APACHE II >20 → shorter stay, fewer complications, more EN delivered; no difference <20). Start gastric feeds while awaiting small-bowel expertise.
 - Amyotrophic lateral sclerosis: time gastrostomy before forced vital capacity drops below 50%.
-- **Percutaneous endoscopic gastrostomy (PEG) placement** — PEG over interventional radiology–guided gastrostomy (IR-G) in normal foregut anatomy ([[asge-2025-gastrostomy-tubes]] Rec 1, Conditional, Low), intravenous (IV) [[antibiotic-prophylaxis-endoscopy|antibiotic prophylaxis]] ([[asge-2011-enteral-feeding]] Rec 5), antithrombotics, contraindications, technique, tube care and complications: see [[enteral-access]]; agent-by-agent hold intervals: [[anticoagulation-gi-bleeding]].
+- Percutaneous endoscopic gastrostomy (PEG) vs radiologic placement, [[antibiotic-prophylaxis-endoscopy|antibiotic prophylaxis]], contraindications, technique, tube care, complications: [[enteral-access]]; antithrombotic holds: [[anticoagulation-gi-bleeding]].
 
 ---
 
@@ -176,8 +173,9 @@ ACG 2016 Recs 9–14 [[acg-2016-nutrition-hospitalized]]:
 
 - **Start:** high nutritional risk + unable to maintain volitional intake → EN within **24–48 h** of admission (Rec 15; Rec 1 "promptly"; both Conditional, Low) [[acg-2016-nutrition-hospitalized]].
 - **Advance:** tolerated → goal within **48–72 h** (Rec 16a); reduced tolerance → cautiously to goal by **5–7 days** (Rec 16b) (both Conditional, Very low).
-- High-risk patients: delivery of ≥80% of goal calories had the lowest mortality in a large mixed-ICU observational study.
-- After PEG, feeding may start early — within 4 h — rather than being routinely delayed ([[asge-2025-gastrostomy-tubes]] Rec 3, Strong; Moderate for RCTs, Low for all studies); details on [[enteral-access]].
+  - ICU, high risk (NRS-2002 ≥5, or NUTRIC ≥5 without interleukin-6) or severely malnourished — SCCM/ASPEN C3 (expert consensus) is faster: toward goal over **24–48 h** as tolerated, monitoring for refeeding syndrome; aim **>80%** of goal energy and protein within 48–72 h [[aspen-sccm-2016-critical-care-nutrition]].
+- High-risk patients: delivery of ≥80% of goal calories had the lowest mortality (observational).
+- After PEG, feeds may start within 4 h ([[asge-2025-gastrostomy-tubes|American Society for Gastrointestinal Endoscopy (ASGE) 2025]] Rec 3, Strong; Moderate for RCTs, Low for all studies).
 
 ### Permissive Underfeeding
 
@@ -186,18 +184,17 @@ ACG 2016 Recs 9–14 [[acg-2016-nutrition-hospitalized]]:
 | Scenario | Strength, evidence | Regimen and basis |
 |---|---|---|
 | Acute lung injury / acute respiratory distress syndrome (ARDS) | **Strong, High** | Large multicentre RCT: **trophic feeding at 20 mL/h (25% of requirements) for the first 6 days**, then to goal, equivalent to full feeds from admission (80% of caloric requirements at end of study). Moderately ill population — may not suit extremes of age, BMI or disease severity |
-| [[obesity\|Obesity]], BMI >30 | Conditional, Very low | High-protein hypocaloric regimen: **2.0–2.5 g protein/kg ideal body weight/day** + **60–65%** of estimated or measured energy expenditure; keeps lean mass, depletes fat, no increase in adverse outcomes |
+| [[obesity\|Obesity]], BMI >30 | Conditional, Very low | Critically ill obese patients: high-protein hypocaloric regimen **2.0–2.5 g protein/kg ideal body weight/day** + **60–65%** of estimated or measured energy expenditure; keeps lean mass, depletes fat, no increase in adverse outcomes |
 | PN over the first week | Conditional, Low | 80% of caloric requirements with full protein — see [[#Parenteral Nutrition]] |
 
 - **Obese ICU patients — SCCM/ASPEN Q4–Q5** (expert consensus) [[aspen-sccm-2016-critical-care-nutrition]]: high-protein hypocaloric EN, all obesity classes. Energy ceiling **65%–70%** of IC-measured target (ACG 2016: 60–65%).
 
 | BMI (kg/m²) | Energy without IC | Protein |
 |---|---|---|
-| 30–40 | 11–14 kcal/kg actual body weight/day | 2.0 g/kg ideal body weight/day |
-| 40–50 | 11–14 kcal/kg actual body weight/day | up to 2.5 g/kg ideal body weight/day (BMI ≥40) |
+| 30–50 | 11–14 kcal/kg actual body weight/day | 2.0 g/kg ideal body weight/day (BMI 30–40), up to 2.5 (BMI ≥40) |
 | >50 | 22–25 kcal/kg ideal body weight/day | up to 2.5 g/kg ideal body weight/day |
 
-- Prior [[bariatric-surgery|bariatric surgery]] → **thiamine before** dextrose-containing IV fluids or nutrition therapy (SCCM/ASPEN Q8, expert consensus).
+- Obese ICU patient with prior [[bariatric-surgery|bariatric surgery]] → **thiamine before** dextrose-containing intravenous (IV) fluids or nutrition therapy (SCCM/ASPEN Q8, expert consensus).
 
 ### Refeeding Syndrome
 
@@ -215,6 +212,7 @@ ACG 2016 Recs 9–14 [[acg-2016-nutrition-hospitalized]]:
 |---|---|---|
 | Most hospitalized patients on EN | Standard polymeric or high-protein standard formula | 18a — Conditional, Very low |
 | After major surgery, in a surgical ICU | Immune-modulating formula with arginine + omega-3 fish oil **should be used** (less infection and shorter length of stay; no mortality effect) | 18b — Conditional, Very low |
+| Awaiting major elective surgery (pre-operative) | May benefit from an arginine-containing immune-modulating formula | Text, ungraded |
 | Medical ICU | Arginine + fish-oil immune-modulating formula **not** routinely | 18c — Conditional, Very low |
 | ARDS / acute lung injury | No recommendation on non-arginine anti-inflammatory lipid formulas — seven RCTs conflict | — |
 | Medical ICU: routine use of immune-modulatory, elemental/semi-elemental, disease-specific (diabetes) or organ-specific (hepatic, renal, pulmonary) formulas | Discouraged (standard polymeric formula generally tolerated) | Text, ungraded |
@@ -267,7 +265,9 @@ Source: [[acg-2016-nutrition-hospitalized]]. Formula changes for diarrhea: [[#Di
 | Small peptide / medium-chain triglyceride (MCT) oil formula | Conditional, Very low |
 
 - Soluble fiber reduces diarrhea more consistently than mixed-fiber formula; small peptide/MCT formulas have not shown outcome benefit in RCTs.
-- SCCM/ASPEN (expert consensus): fermentable soluble fiber **10–20 g** in divided doses over 24 h for diarrhea (F1); avoid soluble and insoluble fiber with high risk of bowel ischemia or severe dysmotility (E4b) [[aspen-sccm-2016-critical-care-nutrition]].
+- SCCM/ASPEN (expert consensus) [[aspen-sccm-2016-critical-care-nutrition]]:
+  - F1: fermentable soluble fiber **10–20 g** in divided doses over 24 h for diarrhea; also consider routinely in hemodynamically stable medical/surgical ICU patients on a standard formula.
+  - E4b: avoid soluble and insoluble fiber with high risk of bowel ischemia or severe dysmotility.
 
 ---
 
@@ -281,7 +281,7 @@ When to start, supplement and stop PN (Recs 30a, 30b, 31, 34b): flowchart in [[#
 | 33 | No peripheral PN — inappropriate use, high phlebitis risk, loss of venous access sites, inadequate nutrition | Conditional, Very low |
 | 34a | EN starting in a patient on PN: careful transition feeding — taper PN as EN tolerance and volume improve, to avoid overfeeding | Conditional, Very low |
 
-- First-week hypocaloric PN: 80% of caloric requirements with full protein at **1.5–2.0 g/kg/day**; meta-analysis of 5 RCTs (trauma, pancreatitis, major abdominal surgery) — less infection and shorter length of stay than PN at goal (20 vs 25 kcal/kg/day). Second week: raise to 100% of goal calories and protein.
+- ICU patients on PN in the first week: "full protein" with hypocaloric PN = **1.5–2.0 g/kg/day** (less infection, shorter stay than PN at goal). Second week: raise to 100% of goal calories and protein.
 
 ICU additions — SCCM/ASPEN 2016 [[aspen-sccm-2016-critical-care-nutrition]]:
 
@@ -289,7 +289,7 @@ ICU additions — SCCM/ASPEN 2016 [[aspen-sccm-2016-critical-care-nutrition]]:
 |---|---|---|
 | H5 | **Recommend** blood glucose target **140 or 150–180 mg/dL**, general ICU population | Moderate |
 | H6 | **Recommend** against routine parenteral glutamine | Moderate |
-| H3a | First week of PN: withhold or limit soybean oil–based IV fat emulsion to max **100 g/week** (often 2 doses/week) if essential fatty acid deficiency is a concern | Very Low (64% panel agreement) |
+| H3a | First week of PN: withhold or limit soybean oil–based IV fat emulsion to max **100 g/week** (often 2 doses/week) if essential fatty acid deficiency is a concern | Very Low |
 
 ---
 
@@ -306,7 +306,7 @@ SCCM/ASPEN 2016 [[aspen-sccm-2016-critical-care-nutrition]]:
 | Open abdomen | Early EN (**24–48 h**) if no bowel injury; extra **15–30 g protein per liter of exudate** lost | M3a, M3b — expert consensus |
 | Burns | Very early EN (if possible within **4–6 h** of injury); protein **1.5–2 g/kg/day** | M4d, M4c — expert consensus |
 | Acute kidney injury | Standard formula; protein **1.2–2 g/kg actual body weight/day**; energy **25–30 kcal/kg/day** | J1 — expert consensus |
-| Frequent hemodialysis or continuous renal replacement therapy | **Recommend** protein up to max **2.5 g/kg/day**; never restrict protein to avoid or delay dialysis | J2 — Very Low |
+| Frequent hemodialysis or continuous renal replacement therapy | **Recommend** protein up to max **2.5 g/kg/day**. Renal insufficiency: do not restrict protein to avoid or delay dialysis | J2 — Very Low |
 
 ---
 
@@ -339,4 +339,3 @@ All Conditional, Very low [[acg-2016-nutrition-hospitalized]]:
 1. [[acg-2016-nutrition-hospitalized|ACG Clinical Guideline: Nutrition Therapy in the Adult Hospitalized Patient]]
 2. [[aspen-sccm-2016-critical-care-nutrition|Guidelines for the Provision and Assessment of Nutrition Support Therapy in the Adult Critically Ill Patient: SCCM and ASPEN (2016)]]
 3. [[asge-2025-gastrostomy-tubes|ASGE Guideline: Gastrostomy Feeding Tubes (2025)]]
-4. [[asge-2011-enteral-feeding|ASGE 2011: The Role of Endoscopy in Enteral Feeding]]
