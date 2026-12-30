@@ -3,7 +3,7 @@ title: "LI-RADS"
 category: concept
 tags: [li-rads, hcc, liver, imaging, mri, ct, ceus, surveillance, cirrhosis, hpb]
 created: 2026-06-01
-updated: 2026-11-23
+updated: 2026-12-30
 sources: [aasld-2023-hcc, acg-2024-focal-liver-lesions, nccn-2026-hcc, acr-2018-li-rads-ct-mri-core, acr-2024-li-rads-us-surveillance-core, acr-li-rads-lexicon]
 ---
 
@@ -36,9 +36,11 @@ LI-RADS is valid **only** in the at-risk population (Figure 7, [[aasld-2023-hcc]
 | [[chronic-hepatitis-b\|Chronic HBV]] at intermediate/high HCC risk (**PAGE-B ≥10**) | Cirrhosis from **congenital hepatic fibrosis** or **vascular/cardiogenic** causes; age **<18 y** ([[nccn-2026-hcc]]) |
 | Current or prior history of HCC | Non-cirrhotic HBV with PAGE-B ≤9 (not validated) |
 
+- **US guideline difference:** the American College of Radiology (ACR) LI-RADS v2018 core applies the system to **any** chronic HBV infection (including adult liver transplant candidates and recipients), with no PAGE-B cut-point ([[acr-2018-li-rads-ct-mri-core]]); the American Association for the Study of Liver Diseases (AASLD) 2023 restricts non-cirrhotic HBV to PAGE-B ≥10.
+
 - Evidence for the HBV cut-point: in 280 patients with non-cirrhotic HBV, an LR-5 observation was HCC with **>90%** probability when **PAGE-B ≥10** (intermediate–high risk).
 - **GS 17 (Level 1, Strong):** absent cirrhosis or at-risk chronic HBV, HCC diagnosis **must be confirmed by pathology** — noninvasive imaging criteria have insufficient accuracy.
-- **GS 16c (Level 3, Weak):** the American Association for the Study of Liver Diseases (AASLD) advises **against** biomarkers — alpha-fetoprotein (AFP) alone or liquid biopsy — to make the diagnosis of HCC.
+- **GS 16c (Level 3, Weak):** AASLD advises **against** biomarkers — alpha-fetoprotein (AFP) alone or liquid biopsy — to make the diagnosis of HCC.
 
 ---
 
@@ -75,7 +77,7 @@ Read down the two APHE columns, across to the observation size, then down to the
 
 - **APHE must be *nonrim*** to enter the right-hand columns; rim APHE points to LR-M, not to this grid.
 - An observation with **no APHE** can never be LR-5 by this table, whatever its size or feature count — the ceiling is LR-4.
-- **LR-1, LR-2, LR-M and LR-TIV are not assigned from this table** — see the gap note below.
+- **LR-1, LR-2, LR-M and LR-TIV are not assigned from this table** — see [[#Categories Assigned Before the Table]].
 
 ### LR-5 Criteria by Size
 
@@ -89,8 +91,8 @@ Read down the two APHE columns, across to the observation size, then down to the
 
 ### What the Criteria Can and Cannot Do
 
-- Built for **specificity**: in the at-risk population, an observation meeting the criteria has close to a **100%** probability of being HCC and may be treated as HCC without confirmatory [[liver-biopsy|biopsy]].
-- Sensitivity is only **modest** — **failing** to meet criteria does **not** exclude HCC; those lesions get individualized workup (further imaging or biopsy) via multidisciplinary discussion ([[nccn-2026-hcc]]).
+- Built for **specificity**: in the at-risk population, an observation meeting the criteria may be treated as HCC without confirmatory [[liver-biopsy|biopsy]] (LR-5 probability in [[#Categories and Management]]).
+- Sensitivity is only **modest** — **failing** to meet criteria does **not** exclude HCC; those lesions get individualized workup (further imaging or biopsy) via multidisciplinary discussion ([[nccn-2026-hcc]]). AASLD 2023, the higher-priority source, instead calls the criteria **highly sensitive and specific** for HCC in cirrhosis, with apparently acceptable accuracy in non-cirrhotic HBV ([[aasld-2023-hcc]]).
 - Before **systemic therapy**, consider biopsy even with a radiographic diagnosis: the criteria were validated mostly in early-stage disease, and in a 418-patient United Kingdom (UK) audit **~7%** of radiographically diagnosed HCC proved to be [[cholangiocarcinoma|cholangiocarcinoma (CCA)]] or mixed HCC-CCA ([[nccn-2026-hcc]]).
 
 ---
@@ -99,15 +101,16 @@ Read down the two APHE columns, across to the observation size, then down to the
 
 | Category | HCC probability | Management |
 |---|---|---|
-| **LR-1** — Definitely benign | — | Continue routine semiannual [[hcc-surveillance\|surveillance]] |
-| **LR-2** — Probably benign | — | Continue routine semiannual surveillance |
+| **LR-NC** — Not categorizable | — | Repeat or alternative diagnostic imaging in **≤3 months** ([[acr-2018-li-rads-ct-mri-core]]) |
+| **LR-1** — Definitely benign | — | Return to semiannual [[hcc-surveillance\|surveillance]] |
+| **LR-2** — Probably benign | — | Return to semiannual surveillance; consider repeat diagnostic imaging in **≤6 months** ([[acr-2018-li-rads-ct-mri-core]]) |
 | **LR-3** — Intermediate | **~30%** | Repeat cross-sectional imaging (CT or MRI) in **3–6 months** (GS 19, Level 2, Weak); return to surveillance if stable over serial exams |
 | **LR-4** — Probably HCC | **~75%** | Multidisciplinary discussion; repeat contrast-enhanced MRI (CE-MRI)/multiphasic CT **within 3 months** *or* immediate biopsy (GS 20, Level 2, Strong). **Biopsy preferred when an immediate diagnosis would change management** (GS 20a) |
 | **LR-5** — Definitely HCC | **95–99%** | **HCC confirmed — no biopsy required.** Multidisciplinary discussion for tailored workup; biopsy optional for confirmation or molecular analysis (GS 21, Level 3, Weak) |
-| **LR-M** — Probably/possibly malignant, **not HCC-specific** | **93–100% malignant** on tissue sampling but only **29–44% HCC** | **Biopsy** — risk of mixed tumors and non-HCC malignancy (GS 22, **Level 1, Strong**). Rim APHE suggests non-HCC malignancy, e.g. [[cholangiocarcinoma]] |
+| **LR-M** — Probably or definitely malignant, **not HCC-specific** | **93–100% malignant** on tissue sampling but only **29–44% HCC** | **Biopsy** — risk of mixed tumors and non-HCC malignancy (GS 22, **Level 1, Strong**). Rim APHE suggests non-HCC malignancy, e.g. [[cholangiocarcinoma]] |
 | **LR-TIV** — Tumor in vein | PPV for HCC lower than LR-5 | Multidisciplinary discussion; **biopsy recommended** |
 
-*Per [[aasld-2023-hcc]] (Figures 6/8; GS 19–22). LR-5 is the point at which HCC is treated as diagnosed — stage-directed therapy lives on [[hepatocellular-carcinoma]].*
+*Per [[aasld-2023-hcc]] (HCC probabilities from the guidance text; GS 19–22), LR-NC and LR-2 rows per [[acr-2018-li-rads-ct-mri-core]]. LR-5 is the point at which HCC is treated as diagnosed — stage-directed therapy lives on [[hepatocellular-carcinoma]].*
 
 *The diagnostic table above (AASLD 2023 Figure 6) assigns only LR-3, LR-4 and LR-5. **LR-1, LR-2, LR-M, LR-TIV and LR-NC are assigned before that table**, from the criteria below ([[acr-2018-li-rads-ct-mri-core]]).*
 
@@ -118,7 +121,7 @@ Read down the two APHE columns, across to the observation size, then down to the
 | If… | Category |
 |---|---|
 | Cannot be categorized because of **image degradation or omission** | **LR-NC** |
-| **Definite tumor in vein (TIV)** | **LR-TIV** |
+| **Definite tumor in vein (TIV)** — unequivocal enhancing soft tissue in vein, whether or not a parenchymal mass is seen | **LR-TIV** |
 | **Definitely benign** | **LR-1** |
 | **Probably benign** | **LR-2** |
 | **Probably or definitely malignant but not HCC-specific** (e.g. targetoid) | **LR-M** |
@@ -126,10 +129,10 @@ Read down the two APHE columns, across to the observation size, then down to the
 
 **LR-M criteria** — a **targetoid mass**, OR a **nontargetoid mass** with ≥1 of: **infiltrative appearance** · **marked diffusion restriction** · **necrosis or severe ischemia** · another feature the radiologist judges to suggest non-HCC malignancy (**specify in the report**) — with **no tumor in vein** and **not meeting LR-5 criteria**. A targetoid appearance **suggests non-HCC malignancy but does not exclude HCC**.
 
-**LR-1 / LR-2 entities** — cyst · hemangioma · perfusion alteration (e.g. arterioportal shunt) · hepatic fat deposition or sparing · hypertrophic pseudomass · confluent fibrosis or focal scar: **LR-1 when definite, LR-2 when probable**. **Spontaneous disappearance** is LR-1. LR-2 also covers a **distinctive nodule**: a **solid nodule <20 mm**, distinctive against the background nodules, with **no major HCC feature, no LR-M feature and no ancillary feature of malignancy** (commonly T1 hyperintense, T2 hypointense, siderotic, or hepatobiliary-phase hyperintense). **At ≥20 mm it becomes LR-3 or higher.** Neither list is exhaustive.
+**LR-1 / LR-2 entities** — cyst · [[hepatic-hemangioma|hemangioma]] · perfusion alteration (e.g. arterioportal shunt) · hepatic fat deposition or sparing · hypertrophic pseudomass · confluent fibrosis or focal scar: **LR-1 when definite, LR-2 when probable**. **Spontaneous disappearance** is LR-1. LR-2 also covers a **distinctive nodule**: a **solid nodule <20 mm**, distinctive against the background nodules, with **no major HCC feature, no LR-M feature and no ancillary feature of malignancy** (commonly T1 hyperintense, T2 hypointense, siderotic, or hepatobiliary-phase hyperintense). **At ≥20 mm it becomes LR-3 or higher.** Neither list is exhaustive.
 
 > [!pitfall] Adenoma and FNH are not LR-1
-> Nodules with features suggestive of **focal nodular hyperplasia or hepatocellular adenoma usually should be LR-3**; with caution they may be LR-2; **they should never be LR-1** ([[acr-2018-li-rads-ct-mri-core]]).
+> Nodules with features suggestive of **[[focal-nodular-hyperplasia|focal nodular hyperplasia]] or [[hepatocellular-adenoma|hepatocellular adenoma]] usually should be LR-3**; with caution they may be LR-2; **they should never be LR-1** ([[acr-2018-li-rads-ct-mri-core]]).
 
 ### Ancillary Features and Tiebreaks
 
@@ -148,7 +151,7 @@ Optional, at the radiologist's discretion, for detection, confidence or **catego
 | Term | Definition (2021 lexicon) |
 |---|---|
 | **Size** | **Largest outer-edge-to-outer-edge** dimension — not an inner-edge or mean diameter |
-| **Growth** | Definite size increase **not explicable by technique, artifact, measurement error, or interval hemorrhage** |
+| **Growth** | Definite size increase **of a mass** that cannot be explained **only** by technique differences, artifact, measurement error, or interval hemorrhage |
 | **Threshold growth** | **≥50% in ≤6 months** |
 | **Subthreshold growth** | **Any of** — increase **<50% over any time period** · **any** increase over **>6 months** · **a new mass of any size** |
 | **Size stability ≥2 years** | **No** change on serial exams **≥2 years apart** |
@@ -181,8 +184,7 @@ Optional, at the radiologist's discretion, for detection, confidence or **catego
 
 - An incidental lesion in a patient **without known liver disease** is worked up as a [[focal-liver-lesions|focal liver lesion]]; a lesion in a cirrhotic liver is referred to AASLD HCC guidance ([[acg-2024-focal-liver-lesions]]).
 - **LR-M ≠ benign** — it means "malignant but not HCC-specific," and it mandates biopsy.
-- **Dysplastic nodules** typically land at LR-3/LR-4 — the indeterminate zone is where most diagnostic error lives.
-- [[hepatic-hemangioma|Hemangioma]], [[focal-nodular-hyperplasia|focal nodular hyperplasia (FNH)]], [[hepatocellular-adenoma|hepatocellular adenoma]], and metastases are characterized **outside** LI-RADS.
+- **LR-3 is a mixed bag** — it ranges from benign lesions to dysplastic nodules to HCC; most but not all LR-4s are HCC ([[acr-2018-li-rads-ct-mri-core]]).
 - **AFP does not categorize an observation** — >40% of HCC have a normal AFP, and AFP rises in intrahepatic [[cholangiocarcinoma|CCA]], [[gastric-adenocarcinoma|gastric cancer]], and germ cell tumors. Non-characteristic imaging → biopsy, **independent of AFP** ([[aasld-2023-hcc]]).
 
 ## See Also
