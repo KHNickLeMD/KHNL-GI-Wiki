@@ -3,7 +3,7 @@ title: "AGA Clinical Practice Guideline: Endoscopic Eradication Therapy of Barre
 category: source
 tags: [barretts-esophagus, eet, dysplasia, rfa, emr, esophageal-adenocarcinoma, guideline, aga]
 created: 2026-06-04
-updated: 2026-12-20
+updated: 2026-12-30
 verified: 2026-12-20
 sources: []
 raw: "GI Guidelines/AGA/AGA 2024 Barrett's EET.pdf"
@@ -187,7 +187,7 @@ Table proportions in Tables 5, 6 and 9 are crude (not weighted, per their footno
 
 ### EMR vs ESD — Rec 5 (Table 9, pp. 1033–1034; pp. 1043–1044)
 - EAC at 1–2 y: 24/391 vs 17/164; RR 0.93 (0.50–1.72); very low certainty.
-- R0 resection (no HGD/EAC at lateral and deep margins): EMR 221/746 (29.6%) vs ESD 478/601 (79.5%); RR 0.43 (0.29–0.64).
+- R0 resection (no HGD/EAC at lateral and deep margins): EMR 221/746 (29.6%) vs ESD 478/601 (79.5%); RR 0.43 (0.29–0.64) per Table 9; the narrative text prints 95% CI 0.29–0.78.
 - CEN RR 0.93 (0.87–1.00); CEIM RR 1.06 (0.95–1.19) (Table 9).
 - Stricture: ESD pooled 12.4% (9.6%–15.2%) vs EMR 9.1% (6.4%–11.7%); indirect RR 0.83 (0.72–0.95); direct comparison RR 0.66 (0.42–1.05).
 - Major bleeding: ESD 1.8% (1.3%–2.3%) vs EMR 1.5% (0.8%–2.1%); RR 0.77 (0.52–1.14).
