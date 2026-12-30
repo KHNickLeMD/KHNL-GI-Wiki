@@ -3,9 +3,9 @@ title: "Subepithelial Lesion (SEL)"
 category: diagnostic-schema
 tags: [subepithelial-lesion, gist, leiomyoma, carcinoid, net, lipoma, eus, endoscopy]
 created: 2026-05-15
-updated: 2026-12-12
+updated: 2026-12-30
 quality_reviewed: 2026-12-12
-verified: 2026-12-12
+verified: 2026-12-30
 sources: [acg-2023-subepithelial-lesions, asge-2017-subepithelial-lesions, aga-2022-subepithelial-lesions]
 ---
 
@@ -143,7 +143,7 @@ Assess:
 
 EUS imaging alone has only 43–50% diagnostic accuracy for solid nonlipomatous SEL ([[acg-2023-subepithelial-lesions]]). For **predicting malignant potential** specifically, EUS is **64% sensitive / 80% specific**, and interpretation is operator-dependent ([[aga-2022-subepithelial-lesions]]). **Tissue acquisition is required for a definitive diagnosis** of most solid SEL.
 
-**Separating GIST from leiomyoma without tissue:** the two are indistinguishable on standard EUS. **Contrast-enhanced EUS and EUS elastography** discriminate them with **accuracy >95%** — **GIST hyperenhances**, **leiomyoma hypoenhances**.
+**Separating GIST from leiomyoma without tissue:** the two are indistinguishable on standard EUS. **Contrast-enhanced EUS and EUS elastography** may help distinguish benign GIST from leiomyoma — **GIST hyperenhancement** vs **leiomyoma hypoenhancement** discriminates with **accuracy >95%** ([[aga-2022-subepithelial-lesions]]).
 
 **Right colon SEL:** EUS is technically challenging; performed with curvilinear echoendoscopes or high-frequency catheter probes.
 

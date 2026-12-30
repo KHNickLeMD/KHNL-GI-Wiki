@@ -3,7 +3,7 @@ title: "Gallbladder Cancer"
 category: disease-script
 tags: [gallbladder-cancer, biliary-tract-cancer, hpb, cholecystectomy, incidental-gallbladder-cancer, gallbladder-polyp, adenocarcinoma, nccn, oncology]
 created: 2026-06-18
-updated: 2026-11-18
+updated: 2026-12-30
 sources: [nccn-2026-biliary-tract-cancers, asge-2013-biliary-neoplasia]
 ---
 
@@ -34,7 +34,7 @@ Most common biliary tract malignancy; typically adenocarcinoma of the gallbladde
 - Imaging: multiphasic abdomen/pelvis computed tomography (CT) **or** magnetic resonance imaging (MRI) with intravenous (IV) contrast, plus chest CT ± contrast, to define local extent, nodal status, and metastases ([[nccn-2026-biliary-tract-cancers]]).
 - Biopsy **not necessary in most cases** when disease is clearly resectable; diagnostic laparoscopy is recommended before definitive resection. When tissue is needed for nonoperative management, **core biopsy is preferred over fine-needle aspiration (FNA)** (more material for molecular profiling).
 - CA 19-9 and carcinoembryonic antigen (CEA): baseline assessment only — **not diagnostic** (elevated in other cancers and in jaundice from any cause).
-- Risk factors: gallstones/chronic cholecystitis, porcelain gallbladder, [[gallbladder-polyps|gallbladder polyps]], chronic biliary inflammation, [[primary-sclerosing-cholangitis|primary sclerosing cholangitis (PSC)]].
+- Precursor risk: [[gallbladder-polyps|gallbladder polyp]] size is an important predictor of carcinoma; polyps are frequently malignant in [[primary-sclerosing-cholangitis|primary sclerosing cholangitis (PSC)]] ([[asge-2013-biliary-neoplasia]]).
 - Jaundice is a **relative contraindication to surgery** — outcomes are poor; operate only if complete resection is feasible. Consider preoperative biliary drainage, decided by an experienced multidisciplinary team.
 
 ### Severity Assessment
@@ -77,15 +77,16 @@ Histologic grade G1 (well) / G2 (moderately) / G3 (poorly differentiated).
 
 *Workup: see [[biliary-stricture]].*
 
-[[cholangiocarcinoma|Cholangiocarcinoma]] (especially perihilar), benign [[gallbladder-polyps|gallbladder polyps]] and adenomyomatosis, xanthogranulomatous cholecystitis, [[hepatocellular-carcinoma|hepatocellular carcinoma]] invading the gallbladder fossa, and metastatic disease or lymphoma involving the gallbladder.
+- Benign gallbladder conditions — the ultrasound findings under [[#Diagnostics]] are more likely with adenocarcinoma ([[asge-2013-biliary-neoplasia]]).
+- Benign [[gallbladder-polyps|gallbladder polyps]] (cholesterol polyps, adenomyomatosis) — EUS appearance and size thresholds on that page.
+- [[cholangiocarcinoma|Cholangiocarcinoma]] — the other biliary tract cancer staged and treated alongside it ([[nccn-2026-biliary-tract-cancers]]).
 
 ## Diagnostics
 
-- **Transabdominal ultrasound (TUS)** — first imaging test. Findings favoring adenocarcinoma over benign gallbladder disease: solitary or displaced gallstone, gallbladder (GB)-replacing or invasive mass, discontinuity of the mucosal echo, mural thickening or calcification, a mass/polyp ≥10 mm, a fixed mass, loss of the GB–liver interface, porcelain GB, or direct liver invasion ([[asge-2013-biliary-neoplasia]]).
+- **Transabdominal ultrasound (TUS)** — findings favoring adenocarcinoma over benign gallbladder disease: solitary or displaced gallstone, gallbladder (GB)-replacing or invasive mass, discontinuity of the mucosal echo, mural thickening or calcification, a mass/polyp ≥10 mm, a fixed mass, loss of the GB–liver interface, porcelain GB, or direct liver invasion ([[asge-2013-biliary-neoplasia]]).
 - **CT** — typically an infiltrating or polypoid mass, or GB wall thickening. T-staging accuracy 71%–86%; **poor** for nodal involvement.
 - **[[mri-mrcp|MRI]]** — sensitivity 56%–92% for nodal invasion, 67%–100% for local involvement.
 - **[[endoscopic-ultrasound|Endoscopic ultrasound (EUS)]]** — close visualization of the wall layers; EUS-FNA of the GB wall reported sensitivity 80%, specificity 100%. Ability to predict nodal status is not well studied.
-- **Staging laparoscopy** — considered before definitive resection; yield is higher in locally advanced than early-stage tumors (25.2% vs 10.7%, P = .02).
 - **Comprehensive molecular biomarker testing** for unresectable/metastatic disease considered for systemic therapy (see Therapeutics).
 
 ### Gallbladder Polyps (precursor risk stratification)

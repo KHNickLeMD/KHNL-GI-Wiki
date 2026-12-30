@@ -6,6 +6,26 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-30] lint | 06:00 lint pass ($10 cap) — daily fetch, stalest-page validation
+
+**Daily fetch:** nothing qualified, nothing downloaded. Every score/guideline/label row in `needed-sources.md` is 🔒 or 🌐; the remaining rows are figure captures from PDFs already in `raw/`, or topics with no named article.
+
+**Ingest:** nothing to ingest. `git status` shows no untracked `raw/` files; no source page carries `ingest: partial`. Backlog mode stays off.
+
+**Stalest-page validation** (non-NCCN claims only; NCCN PDFs not opened — EULA; pages stay unverified while NCCN-cited):
+
+- [[gastroenteropancreatic-neuroendocrine-tumors]] — skipped again: its only source is NCCN.
+- [[gastrointestinal-stromal-tumor]] — fresh sonnet check of ~45 ACG 2023 / ASGE 2017 / AGA 2022 claims; confirmed against the PDFs and fixed. **Management:** AGA 2022 EUS surveillance for gastric muscularis propria SEL <2 cm is "should be considered" (Best Practice Advice 8), not advised "tissue diagnosis or not"; asymptomatic leiomyomas generally need none; annual interval scoped to small GIST without high-risk features. Minor: contrast-enhanced EUS/elastography "may help distinguish benign GIST from leiomyoma" (>95% accuracy tied to the enhancement pattern); ACG Key concept 5 endoscopic resection "may be considered"; ACG Key concept 1 large-GIST tissue "may be needed" (unsourced "biopsy before any preoperative therapy" clause cut); small-bowel GIST "may be" more aggressive; ASGE Tables 3–4 not "AFIP" (metastasis rate or tumor-related mortality, citing an earlier NCCN sarcoma guideline); "ulcerated" re-credited to AGA; differential list now ASGE Table 2 (lymphoma as an SEL; unsourced "gastric adenocarcinoma when not clearly subepithelial" cut). Gate: 0 ABSENT; 2 OTHER (deliberate NCCN comparison value; worked example in the pearl), 1 NOMATCH (NCCN line). Changed-lines check: 1 management (symptomatic/bleeding bullet now keeps ACG's large-GIST exception) + 1 minor ("benign" GIST), both fixed.
+- [[gallbladder-cancer]] — fresh sonnet check of ~33 ASGE 2013 claims. Cut: staging-laparoscopy yield (25.2% vs 10.7%, P = .02) — in no source page or ASGE (laparoscopy before resection already stated once from NCCN); "first imaging test" for ultrasound; unsourced risk-factor list → ASGE polyp-size and PSC statement; unsourced differentials (xanthogranulomatous cholecystitis, HCC invading the fossa, lymphoma/metastases) → benign GB conditions, polyps, cholangiocarcinoma. Gate 0 flags. Changed-lines check: 1 minor (ultrasound findings "more likely" with cancer, not "separate") fixed.
+
+**Fix every copy:**
+
+- [[subepithelial-lesion]] L146 (verified) — same contrast-enhanced EUS overstatement → "may help distinguish benign GIST from leiomyoma", citation added; changed line checked by the fresh verifier → `verified:` re-stamped 2026-12-30.
+- Card `gastrointestinal-stromal-tumor` (in place, `page_updated:` not bumped): [d10017] Back Extra contrast-EUS wording; [d10020] Back Extra "handled the same way" → AGA "should be considered", leiomyomas generally need none.
+- `index.md` rows for both pages: nothing removed was in them.
+
+---
+
 ## [2026-12-30] lint | Quality review ($10 cap) — re-review rows
 
 **Skipped:** queue top 10 (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, HDGC, colorectal-cancer, li-rads, gastric-adenocarcinoma, cholangiocarcinoma, esophageal-cancer) all cite an NCCN source page that cannot be verified (EULA bars LLM use; awaiting Nick's decision). Worked the first non-NCCN `re-review` rows instead.

@@ -3,7 +3,7 @@ title: "Gastrointestinal Stromal Tumor (GIST)"
 category: disease-script
 tags: [gist, gastrointestinal-stromal-tumor, subepithelial-lesion, kit, cd117, dog1, pdgfra, sdh-deficient, imatinib, sunitinib, regorafenib, ripretinib, avapritinib, mesenchymal-tumor, nccn, oncology]
 created: 2026-06-18
-updated: 2026-11-16
+updated: 2026-12-30
 sources: [nccn-2026-gist, acg-2023-subepithelial-lesions, asge-2017-subepithelial-lesions, aga-2022-subepithelial-lesions]
 quality_reviewed: 2026-11-16
 ---
@@ -32,13 +32,13 @@ quality_reviewed: 2026-11-16
 - Presents as a subepithelial mass (most often gastric), sometimes with gastrointestinal (GI) bleeding, early satiety, or as an incidental finding.
 - Diagnosis is **morphologic on histologic sections**, supported by immunohistochemistry (IHC) for **KIT (CD117), DOG1 and SDHB**, plus molecular testing for KIT and PDGFRA and other drivers (BRAF, NF1, NTRK and FGFR fusions) ([[nccn-2026-gist]]).
 - **Biopsy route:** endoscopic transmural biopsy over percutaneous transperitoneal biopsy — lower peritoneal seeding risk; percutaneous image-guided biopsy may be appropriate to confirm locally advanced or metastatic disease. **Incisional biopsy before or during the operation should be strictly avoided** ([[nccn-2026-gist]]).
-- **Tissue before drugs:** biopsy confirms primary GIST before any preoperative therapy. A symptomatic or bleeding subepithelial lesion may be resected without a preresection diagnosis — except a large GIST, where tissue is needed to permit neoadjuvant imatinib ([[acg-2023-subepithelial-lesions]]).
+- **Tissue before drugs:** a symptomatic or bleeding subepithelial lesion may be resected without a preresection diagnosis — except a large GIST, where tissue confirmation may be needed to permit neoadjuvant imatinib ([[acg-2023-subepithelial-lesions]] Key concept 1).
 - **Mutational testing whenever tyrosine kinase inhibitor (TKI) therapy is part of the plan** — it selects the drug, not the prognosis ([[#Classification / Typing]]).
 - Refer complex or unusual histopathology to a center with GIST/sarcoma expertise; manage with a multidisciplinary team.
 
 ### Severity Assessment
 
-Malignant potential is estimated from **tumor size, mitotic rate, and primary site**. Small-intestinal lesions are more aggressive than gastric ones — **40%–50% of small-intestine GISTs are malignant vs 20%–25% of gastric lesions**; less is known about other sites, which are treated like small-intestine lesions ([[asge-2017-subepithelial-lesions]]).
+Malignant potential is estimated from **tumor size, mitotic rate, and primary site**. Small-intestinal lesions may be more aggressive than gastric ones — **40%–50% of small-intestine GISTs are malignant vs 20%–25% of gastric lesions**; less is known about other sites, which are treated like small-intestine lesions ([[asge-2017-subepithelial-lesions]]).
 
 **[[endoscopic-ultrasound|Endoscopic ultrasound (EUS)]] features associated with malignancy** ([[acg-2023-subepithelial-lesions]]): heterogeneous echotexture, large size (variably defined as >3 cm or >5 cm depending on the study), increasing size, irregular margins. Findings specifically associated with malignant GIST: anechoic or cystic-appearing spaces, echogenic foci, irregular borders, malignant-appearing lymph nodes.
 
@@ -75,7 +75,7 @@ Malignant potential is estimated from **tumor size, mitotic rate, and primary si
 | >10 cm | >5/50 HPFs | 71%–90% | **High** |
 
 - NCCN's footnote records that in the original series these percentages counted the **proportion of patients with progressive disease** — read a cell as a band assignment, not as a transferable metastasis probability.
-- **Older figures on the record:** [[asge-2017-subepithelial-lesions]] Tables 3–4 print the same AFIP dataset in coarser bands (gastric ≤2 cm with >5 mitoses **<4%** vs the NCCN 0%; gastric >2–≤10 cm with ≤5 mitoses pooled as **<4%**). Same guideline tier; **NCCN 2026 is newer and governs**, and only NCCN carries the CAP risk category.
+- **Older figures on the record:** [[asge-2017-subepithelial-lesions]] Tables 3–4 (metastasis rate or tumor-related mortality, referenced to an earlier NCCN sarcoma guideline) print coarser bands (gastric ≤2 cm with >5 mitoses **<4%** vs the NCCN 0%; gastric >2–≤10 cm with ≤5 mitoses pooled as **<4%**). Same guideline tier; **NCCN 2026 is newer and governs**, and only NCCN carries the CAP risk category.
 - **Tumor rupture** — spontaneous or at surgery — carries a much higher recurrence risk, and **preoperative or intraoperative rupture, and gross residual disease (R2), are managed as metastatic disease** ([[nccn-2026-gist]]). Neither NCCN nor the subepithelial-lesion guidelines assign a ruptured tumor to a named risk stratum.
 
 > [!pearl] Site moves the stratum at identical size and mitotic rate
@@ -100,11 +100,11 @@ Germline KIT/PDGFRA testing is considered for a family history of GIST and/or me
 
 *Workup: see [[subepithelial-lesion]].*
 
-Other subepithelial lesions: leiomyoma, schwannoma, [[gastroenteropancreatic-neuroendocrine-tumors|neuroendocrine tumor]], lipoma, glomus tumor, ectopic pancreas, and metastasis; gastric [[gastric-adenocarcinoma|adenocarcinoma]] or lymphoma when the lesion is not clearly subepithelial.
+Other subepithelial lesions: leiomyoma, schwannoma, [[gastroenteropancreatic-neuroendocrine-tumors|neuroendocrine tumor]], lipoma, glomus tumor, ectopic pancreas, lymphoma, and metastasis ([[asge-2017-subepithelial-lesions]] Table 2).
 
 ## Diagnostics
 
-- **EUS** — layer of origin is the **4th (muscularis propria), rarely the 2nd or 3rd**; GIST is **hypoechoic and indistinguishable from leiomyoma on standard EUS**. **Contrast-enhanced EUS and EUS elastography separate them with accuracy >95%** — GIST **hyperenhances**, leiomyoma **hypoenhances** ([[aga-2022-subepithelial-lesions]]).
+- **EUS** — layer of origin is the **4th (muscularis propria), rarely the 2nd or 3rd**; GIST is **hypoechoic and indistinguishable from leiomyoma on standard EUS**. **Contrast-enhanced EUS and EUS elastography may help distinguish benign GIST from leiomyoma** — GIST **hyperenhancement** vs leiomyoma **hypoenhancement** discriminates with accuracy >95% ([[aga-2022-subepithelial-lesions]]).
 - **Sample the muscularis propria lesion** — preferably **fine-needle biopsy (FNB)**, or fine-needle aspiration (FNA) — to separate GIST from leiomyoma; EUS imaging alone is operator-dependent and does not settle malignant potential. Sampling accuracy by target size: [[subepithelial-lesion]].
 - **EUS-FNA often cannot provide the mitotic index** ([[aga-2022-subepithelial-lesions]]).
 - **Computed tomography (CT)/magnetic resonance imaging (MRI)** define extent and metastatic disease.
@@ -119,11 +119,11 @@ Other subepithelial lesions: leiomyoma, schwannoma, [[gastroenteropancreatic-neu
 
 - **Gastric <2 cm** — [[acg-2023-subepithelial-lesions|American College of Gastroenterology (ACG) 2023]] found **insufficient evidence to recommend surveillance vs resection** (conditional recommendation, very low quality of evidence). NCCN: **no high-risk EUS or biopsy feature → periodic endoscopic or radiographic surveillance**, EUS surveillance only after a thorough risk/benefit discussion; **any high-risk feature → complete surgical resection**.
   - **High-risk EUS features:** irregular border, cystic spaces, ulceration, echogenic foci, heterogeneity. **High-risk pathologic biopsy features:** presence of mitoses and/or tumor necrosis.
-  - If the decision is to resect a GIST <2 cm, **endoscopic methods are an acceptable alternative to surgery**; no single endoscopic method is established as superior (ACG).
-  - **Surveillance test and interval:** EUS — [[aga-2022-subepithelial-lesions|American Gastroenterological Association (AGA) 2022]] advises EUS surveillance for any gastric muscularis propria lesion <2 cm, tissue diagnosis or not. The optimal interval **has not been established** and practice varies by region; **annual surveillance is what is commonly done**, while [[asge-2017-subepithelial-lesions|American Society for Gastrointestinal Endoscopy (ASGE) 2017]] describes **6–12-month** intervals.
+  - If the decision is to resect a GIST <2 cm, **endoscopic methods may be considered as acceptable alternatives to surgery**; insufficient data to call any one endoscopic method superior (ACG Key concept 5).
+  - **Surveillance test and interval:** EUS — [[aga-2022-subepithelial-lesions|American Gastroenterological Association (AGA) 2022]]: for a gastric muscularis propria lesion <2 cm, **EUS surveillance should be considered** (Best Practice Advice 8); asymptomatic leiomyomas generally need no surveillance. For small (<2 cm) GIST without high-risk features the optimal interval **has not been established** and practice varies by region; **annual surveillance is commonly practiced**, while [[asge-2017-subepithelial-lesions|American Society for Gastrointestinal Endoscopy (ASGE) 2017]] describes **6–12-month** intervals.
 - **Gastric >2 cm** — resect (ACG: conditional, very low quality of evidence), **if resection can be achieved with minimal morbidity**; if not, neoadjuvant therapy may be indicated.
 - **All nongastric GIST** (esophageal, small-bowel, colorectal) — **resect regardless of size** (ACG).
-- **Symptomatic, ulcerated or bleeding lesions** — resection may be justified regardless of size and without a preresection diagnosis (ACG); should be considered for resection (AGA).
+- **Symptomatic or bleeding lesions** — resection may be justified regardless of size and without a preresection diagnosis — except a large GIST, where tissue may be needed for neoadjuvant imatinib (ACG); symptomatic or ulcerated bleeding lesions will likely need surgical resection (AGA).
 - **Mandatory surgical evaluation** ([[aga-2022-subepithelial-lesions]]): any **small-intestinal** GIST; a **symptomatic** gastric GIST; a gastric GIST with **high-risk EUS features**.
 - **Gastric 2–4 cm without high-risk features** may go to advanced endoscopic resection — [[endoscopic-submucosal-dissection|endoscopic submucosal dissection (ESD)]] and related techniques — rather than surgery, but only as a **multidisciplinary decision**, with a confirmed **low mitotic index (or Ki-67)** and **no metastatic disease on cross-sectional imaging**. Unfavorable location, or expertise unavailable → **surgery is the modality of choice** ([[aga-2022-subepithelial-lesions]]).
 - **Surgical principles** ([[nccn-2026-gist]]): segmental or wedge resection to **histologically negative margins** — extended anatomic resection (e.g., total gastrectomy) is rarely indicated. **Do not violate the pseudocapsule** — no spillage, fracture or piecemeal resection; a laparoscopic specimen comes out in a plastic bag. **Lymphadenectomy is usually not required** (resect enlarged nodes in SDH-deficient GIST). **Re-resection is generally not indicated for microscopically positive (R1) margins.** Rectal GIST: sphincter-sparing, with preoperative imatinib considered if abdominoperineal resection would otherwise be needed.
