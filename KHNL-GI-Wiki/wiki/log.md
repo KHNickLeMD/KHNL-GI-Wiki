@@ -6,6 +6,37 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-30] update | Card pass ($6 cap) — dedup, re-card 5 verified pages, card quality review
+
+**Dedup:** 1 candidate pair — hepatitis-d [da100e] vs liver-transplantation [1a3013] judged distinct (HBV–HDV coinfection needs HBIG + analogue vs all HBV recipients get an analogue indefinitely); marked in the ledger.
+
+**Re-carded (stale card files on verified pages; diffed each page since the cards were last written):**
+- `lumen-apposing-metal-stents` — [1a5005] reframed as the AGA 2023 authors' institutional practice (≥10 PFC deployments before EUS-GBD), matching the page.
+- `high-resolution-manometry` — new [ac200f]: Leuven 2026 pharyngeal manometry contraindications (Table 1).
+- `colorectal-esd` — new [ce2012]: AGA 2025, two reasonable approaches for suspected deep SMI; [ce2007] widened to colon and rectum; [ce2002] Back Extra no longer puts residual adenoma on Table 2.
+- `intragastric-balloon` — [19b00b] Back Extra: slower emptying is a fluid-filled balloon effect.
+- `subepithelial-lesion` — page change touched no note; page_updated bumped.
+- No other verified page eligible (peginterferon, Bristol, LI-RADS treatment response, telemedicine: standing deliberate skips).
+
+**Card quality review (cards_reviewed → 2026-12-30), notes before → after:**
+- The 5 files above (RE-CHECK rows): LAMS 11 → 11, HRM 14 → 15, colorectal ESD 18 → 19, balloon 11 → 11, subepithelial lesion 16 → 16.
+- `radiation-proctopathy` 4 → 4, no change needed (formalin already owned by the APC card file).
+- `i-see-eoe-severity-index` 4 → 4; I-SEE scoring table added to [15ee01] Back Extra.
+- `intraductal-ultrasound` 3 → 3; [1d5002] 92% accuracy re-attributed to ACG 2023 for biliary strictures.
+- `biliary-stricture` 18 → 18, no change needed.
+- `esophageal-dilation` 31 → 30; [ed5016] (balloon force physics = mechanism) merged into [ed5004] Back Extra.
+- `ingested-foreign-body` 21 → 21, no change needed.
+- `acute-cholangitis` 20 → 19; Tokyo domain A and B threshold notes merged ([9d0008] → [9d0002]).
+- `liver-biopsy` 20 → 20, `nutrition-in-liver-disease` 19 → 19, `anti-tnf-agents` 19 → 19, no change needed.
+- `pancreatic-cysts` 17 → 17; [0c100b] ablation scope fixed (refusing or unfit for surgery, ideally in a trial, not trial *or* unfit).
+
+**Left for triage:**
+- `hereditary-diffuse-gastric-cancer` — card file left unstamped. The page says IGCLC 2020 (international) testing criteria **supersede** ACG 2015 (US); under US-beats-non-US the ACG 2015 criteria should govern, with IGCLC surfaced as a contradiction. Cards [cd1001]/[cd1002] test the IGCLC criteria. Needs a page fix + verification first; only [cd100c] front corrected this pass.
+- `gastroenteropancreatic-neuroendocrine-tumors` — standing skip (NCCN-sourced).
+- `git pull --rebase` could not run this session (permission); no wiki pages edited apart from this entry.
+
+---
+
 ## [2026-12-30] lint | Quality review ($10 cap) — re-review rows (second run)
 
 **Skipped:** queue top 10 (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, HDGC, colorectal-cancer, li-rads, gastric-adenocarcinoma, cholangiocarcinoma, esophageal-cancer) all cite an NCCN source page that cannot be verified (EULA bars LLM use; awaiting Nick's decision). Worked the first non-NCCN `re-review` rows instead.
