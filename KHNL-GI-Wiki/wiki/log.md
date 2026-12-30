@@ -6,6 +6,24 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-30] lint | Quality review ($10 cap) — re-review rows (second run)
+
+**Skipped:** queue top 10 (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, HDGC, colorectal-cancer, li-rads, gastric-adenocarcinoma, cholangiocarcinoma, esophageal-cancer) all cite an NCCN source page that cannot be verified (EULA bars LLM use; awaiting Nick's decision). Worked the first non-NCCN `re-review` rows instead.
+
+**Pages reviewed + verified:**
+
+- [[colorectal-esd]] — ~2,700 w file. Added the US (AGA 2025, ungraded) answer for suspected deep SMI (NICE 3 / excavated: biopsy + consider surgery, or endoscopic local excision with curative intent) ahead of the WEO deeper-plane line, now limited to what US sources don't cover; "residual or recurrent adenoma" removed from the AGA 2018 Table 2 at-risk-for-SMI list (separate indication); SEL expanded, EFTR → eFTR. Check: ~150 claims, 3 minor fixed (eFTR cap-margin explanation hedged "may partly"; >50 mm lower-risk footnote applies to rectum too; AGA 2025 rectal 3–6 mo caveat added to the AGA 2021 comparison line). Card copy: [ce2002] Back Extra no longer lists residual/recurrent adenoma as an at-risk feature.
+- [[intragastric-balloon]] — ~2,420 w file. BIBC adjustable-balloon-with-ulcer 53.9% now framed as below the ≥70% consensus threshold (also on [[bibc-2018-intragastric-balloon-consensus]]); Spatz 14%/20% marked early-generation; AGA 2021 scope = could not assess non-endoscopic balloons (no device named); ASGE–ESGE survey nausea/ED figures moved to the pre-placement regimen; liraglutide given with the balloon; added AGA 2017 BPA 4, Orbera death 0.08%, ASGE–ESGE SAE 58/1028 vs 0/798, adults-only scope. Cut BIBC BMI >25 floor and adaptation-drug percentages (restated US guidance). Reviewer's sibutramine "no significant difference" reverted to AGA's own "fared slightly better" wording. Check: ~170 claims, 1 minor (PPI row: ASGE–ESGE does give a duration) fixed; BIBC hiatal hernia >5 cm confirmed on rendered p4.
+- [[high-resolution-manometry]] — ~2,400 w file. AFS FLIP-as-alternative moved to the TIF no-dysphagia row (alternative to *routine* HRM); EGJOO "clinically relevant symptoms" defined (dysphagia and/or noncardiac chest pain); hiatal-hernia IRP artifact "does not need invasive treatment" (was "never treat"); Leuven Table 1 strong indications/contraindications added; Padova "HRM essential before ARS" cut (restates ACG). Check: ~110 claims, 2 minor fixed (contraction reserve = vigor exceeding single swallows; novice-reader accuracy limited to obstructive disorders). Card copies: HRM hiatal-hernia artifact Back Extra and contraction-reserve definition (2 places) corrected.
+- [[peginterferon-alfa-2a]] — ~2,000→2,120 w. Added label Pregnancy and Lactation section (assume abortifacient; 2 forms of contraception with ribavirin, ≥6 mo after; nursing vs drug; HIV-coinfected mothers should not breastfeed) and suspend-for-pulmonary-infiltrates action; marrow caution thresholds scoped to ribavirin combination, baseline Hb ≥12/≥13 marked as CHC entry criteria, monthly pregnancy tests include female partners, zidovudine wording, pediatric growth figures. Check: ~150 claims, 1 minor (pre-treatment ECG tied to peg-IFN/ribavirin) fixed. No card file (label-sourced, by design).
+- [[lumen-apposing-metal-stents]] — ~1,700 w. Misdeployment table column = share of misdeployments (not incidence); "≥10 independent successful deployments before EUS-GBD" attributed to the AGA 2023 authors' institutional practice; misdeployment pitfall retitled (removal is for pure type I, often type II); 20-mm recall pitfall title shortened. Check: ~65 claims, 0 findings. Card copy: [1a5003] Back Extra table header/caption "Frequency" → share of misdeployments.
+
+**Index:** [[intragastric-balloon]] row — "not swallowable Elipse" → "non-endoscopic balloons not assessed" (AGA 2021 names no device).
+
+**Cost/notes:** 5 sonnet reviews (3 then 2 in parallel) + 5 sonnet checks ≈ $8.5 incl. main-thread confirms and card copies. Card files edited in place (`page_updated:` left unbumped so they requeue). Next non-NCCN `re-review` rows: wilson-disease (4,180 w), primary-biliary-cholangitis (11 raw), anticoagulation-gi-bleeding, short-bowel-syndrome.
+
+---
+
 ## [2026-12-30] lint | 06:00 lint pass ($10 cap) — daily fetch, stalest-page validation
 
 **Daily fetch:** nothing qualified, nothing downloaded. Every score/guideline/label row in `needed-sources.md` is 🔒 or 🌐; the remaining rows are figure captures from PDFs already in `raw/`, or topics with no named article.

@@ -3,9 +3,9 @@ title: "Peginterferon Alfa-2a"
 category: med
 tags: [interferon, hepatitis-b, hepatitis-d, hepatitis-c, antiviral]
 created: 2026-10-31
-updated: 2026-11-25
-quality_reviewed: 2026-11-25
-verified: 2026-11-25
+updated: 2026-12-30
+quality_reviewed: 2026-12-30
+verified: 2026-12-30
 sources: [pegasys-2023-peginterferon-alfa-2a-label, aasld-idsa-2025-chb-treatment, aga-2025-hepatitis-delta]
 ---
 
@@ -14,6 +14,7 @@ sources: [pegasys-2023-peginterferon-alfa-2a-label, aasld-idsa-2025-chb-treatmen
 - [[#Dosing]]
   - [[#Dose Modification]]
 - [[#Contraindications]]
+- [[#Pregnancy and Lactation]]
 - [[#Monitoring]]
 - [[#Adverse Effects]]
 - [[#Drug Interactions]]
@@ -119,12 +120,18 @@ Pegylated interferon alfa-2a (peg-IFN-α-2a): once-weekly subcutaneous (SC) inje
 - Pediatric CHB with cirrhosis; children below 3 y (CHB) / 5 y (CHC).
 - **Significant or unstable cardiac disease** — should not receive peg-IFN/ribavirin; caution with any pre-existing cardiac disease.
 
+## Pregnancy and Lactation
+
+- **May cause fetal harm; assume abortifacient** (animal data; no adequate human studies) → females of reproductive potential use effective contraception during therapy, **including monotherapy** ([[pegasys-2023-peginterferon-alfa-2a-label]]).
+- **With ribavirin:** women and men use **2 forms of effective contraception** during treatment and **for at least 6 months after**.
+- **Lactation:** no human data — stop either nursing or the drug. Mothers with HIV coinfection should not breastfeed.
+
 ## Monitoring
 
-- **Before starting:** hematology and chemistry for all · **pregnancy test** in females of reproductive potential · **electrocardiogram** if pre-existing cardiac abnormality · **baseline eye examination for every patient**.
-- **After starting:** hematology at **2 and 4 weeks**, chemistry at **4 weeks**, then periodically (adult trials: 1, 2, 4, 6, 8 weeks, then every 4–6 weeks). **Thyroid-stimulating hormone (TSH) every 12 weeks** in trials. **Monthly pregnancy tests** during combination therapy with ribavirin and **for at least 6 months after**.
+- **Before starting:** hematology and chemistry for all · **pregnancy test** in females of reproductive potential · **electrocardiogram** if pre-existing cardiac abnormality (before peg-IFN/ribavirin) · **baseline eye examination for every patient**.
+- **After starting:** hematology at **2 and 4 weeks**, chemistry at **4 weeks**, then periodically (adult trials: 1, 2, 4, 6, 8 weeks, then every 4–6 weeks). **Thyroid-stimulating hormone (TSH) every 12 weeks** in trials. **Monthly pregnancy tests** (patients and female partners of male patients) during combination therapy with ribavirin and **for at least 6 months after**.
 - **Eyes:** **periodic eye exams** for pre-existing ophthalmologic disorders (e.g., diabetic or hypertensive retinopathy); **prompt complete exam** for any new ocular symptoms.
-- **Acceptable baseline values** (the trials' entry criteria): platelets **≥90,000/mm³** (≥75,000 in HCV cirrhosis, ≥70,000 in CHC/HIV) · ANC **≥1,500/mm³** · creatinine **<1.5 × ULN** · normal or controlled thyroid function · hemoglobin **≥12 g/dL women, ≥13 g/dL men** (≥11 / ≥12 with HIV coinfection) · CD4 **≥200/mm³**, or ≥100 but <200 with HIV-1 RNA <5,000 copies/mL.
+- **Acceptable baseline values** (the trials' entry criteria): platelets **≥90,000/mm³** (≥75,000 in HCV cirrhosis, ≥70,000 in CHC/HIV) · ANC **≥1,500/mm³** · creatinine **<1.5 × ULN** · normal or controlled thyroid function · hemoglobin in CHC **≥12 g/dL women, ≥13 g/dL men** (≥11 / ≥12 with HIV coinfection) · CD4 **≥200/mm³**, or ≥100 but <200 with HIV-1 RNA <5,000 copies/mL.
 
 ## Adverse Effects
 
@@ -132,12 +139,12 @@ Pegylated interferon alfa-2a (peg-IFN-α-2a): once-weekly subcutaneous (SC) inje
 
 - **Most common (>40%): fatigue/asthenia, pyrexia, myalgia, headache.** Pediatric profile is similar.
 - **Neuropsychiatric** — suicide, suicidal and homicidal ideation, relapse of addiction, overdose, in patients **with and without** prior psychiatric illness. Extreme caution with any depression history.
-- **Bone marrow suppression** — severe cytopenias, rarely aplastic anemia. Caution if baseline neutrophils <1,500/mm³, platelets <90,000/mm³ or hemoglobin <10 g/dL. Severe lymphopenia (<500/mm³) in ~5% on monotherapy and 14% on combination therapy; severe anemia (<10 g/dL) in 13% on combination therapy.
+- **Bone marrow suppression** — severe cytopenias, rarely aplastic anemia. With ribavirin, caution if baseline neutrophils <1,500/mm³, platelets <90,000/mm³ or hemoglobin <10 g/dL. Severe lymphopenia (<500/mm³) in ~5% on monotherapy and 14% on combination therapy; severe anemia (<10 g/dL) in 13% on combination therapy.
 - **Endocrine** — causes or aggravates hypo- and hyperthyroidism, hyperglycemia, hypoglycemia, diabetes. **Do not start** if not controllable with medication at baseline; uncontrollable on treatment → may need discontinuation. Hypo-/hyperthyroidism needing treatment, dose change or discontinuation (hepatitis C studies): **4% / 1% on monotherapy, 4% / 2% with ribavirin**; about **half still abnormal** in follow-up.
 - **Ophthalmologic** — decreased or lost vision, retinopathy including macular edema, retinal artery or vein thrombosis, retinal hemorrhages, cotton wool spots, optic neuritis, papilledema, serous retinal detachment. **Discontinue** for new or worsening disease.
 - **Autoimmune** — myositis, hepatitis, thrombotic and idiopathic thrombocytopenic purpura, psoriasis, rheumatoid arthritis, interstitial nephritis, thyroiditis, systemic lupus erythematosus. Use with caution in autoimmune disorders.
-- Also cardiovascular, cerebrovascular, pulmonary (including bronchiolitis obliterans and interstitial pneumonitis), serious infections, severe skin reactions, and **peripheral neuropathy with telbivudine**.
-- **Pediatric growth inhibition** — in CHB patients 3–17 y, **13% were >15 percentiles below their baseline weight curve and 6% below their height curve at week 48**; at 5 years post-treatment, **29% and 18%**.
+- Also cardiovascular, cerebrovascular, pulmonary (including bronchiolitis obliterans and interstitial pneumonitis; **suspend** combination therapy for infiltrates or impaired lung function), serious infections, severe skin reactions, and **peripheral neuropathy with telbivudine**.
+- **Pediatric growth inhibition** — in CHB patients 3–17 y, **13% were >15 percentiles below their baseline weight curve and 6% below their height curve at week 48**; at 5 years post-treatment, **29% and 18%**. CHC with ribavirin: 43% and 25% at end of treatment.
 - **Postmarketing:** pure red cell aplasia, hearing impairment and loss, tongue pigmentation, liver and renal graft rejection, seizures.
 
 > [!pitfall] Two gastrointestinal toxicities that stop the drug outright
@@ -147,7 +154,7 @@ Pegylated interferon alfa-2a (peg-IFN-α-2a): once-weekly subcutaneous (SC) inje
 
 - **Inhibits cytochrome P450 1A2** → **theophylline** exposure (area under the curve) rises 25%; monitor levels and adjust. No effect on CYP2C9, 2C19, 2D6 or 3A4 substrates.
 - **Methadone** levels 10–15% above baseline; monitor for toxicity.
-- **HIV nucleoside analogues** — hepatic decompensation (some fatal) in cirrhotic CHC/HIV patients; monitor closely and consider reducing or stopping peg-IFN, ribavirin or both if toxicity worsens. **Zidovudine:** more severe neutropenia and anemia — consider stopping zidovudine.
+- **HIV nucleoside analogues** — hepatic decompensation (some fatal) in cirrhotic CHC/HIV patients; monitor closely and consider reducing or stopping peg-IFN, ribavirin or both if toxicity worsens. **Zidovudine** (with ribavirin): severe neutropenia and anemia more frequent — consider stopping zidovudine.
 - **[[thiopurines|Azathioprine]]** — pancytopenia and marrow suppression **3–7 weeks** into concomitant pegylated interferon/ribavirin plus azathioprine. For pancytopenia stop all three; **do not reintroduce peg-IFN/ribavirin with concomitant azathioprine**.
 
 ## See Also

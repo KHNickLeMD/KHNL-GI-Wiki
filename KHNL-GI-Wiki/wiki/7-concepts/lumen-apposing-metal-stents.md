@@ -3,9 +3,9 @@ title: "Lumen-Apposing Metal Stents (LAMS)"
 category: concept
 tags: [lams, therapeutic-eus, transmural-drainage, stents, eus-gbd, pancreatic-fluid-collection, eus-ge, edge, device]
 created: 2026-11-04
-updated: 2026-11-25
-quality_reviewed: 2026-11-25
-verified: 2026-11-25
+updated: 2026-12-30
+quality_reviewed: 2026-12-30
+verified: 2026-12-30
 sources: [i-eus-2026-eus-gastroenterostomy, asge-2026-colonic-strictures, asge-2021-gastroduodenal-obstruction, aga-2023-eus-gallbladder-drainage, asge-2016-pancreatic-fluid-collections, acg-2025-eus-quality, aga-2021-malignant-alimentary-tract-obstruction, aga-2020-cpu-pancreatic-necrosis]
 ---
 
@@ -68,7 +68,7 @@ Sources: [[aga-2023-eus-gallbladder-drainage]] (both techniques), [[aga-2020-cpu
 | Site | Regulatory status | Device point | Indications and route |
 |---|---|---|---|
 | **Pancreatic fluid collection** | **US Food and Drug Administration (FDA)-approved indication** ([[aga-2023-eus-gallbladder-drainage]]) | — | [[pancreatic-fluid-collection-drainage]] |
-| **Gallbladder** | **Electrocautery-enhanced LAMS FDA-approved** for EUS-GBD ([[acg-2025-eus-quality]]); the older AGA 2023 called it off-label and required disclosure at consent — the newer document governs | Puncture site **<10 mm** from the gallbladder lumen (below) | [[eus-guided-gallbladder-drainage]] |
+| **Gallbladder** | **Electrocautery-enhanced LAMS FDA-approved** for EUS-GBD ([[acg-2025-eus-quality]]); the older AGA 2023 called it off-label and required disclosure at consent — the newer document governs | Distance limit: [[#Puncture-to-Lumen Distance]] | [[eus-guided-gallbladder-drainage]] |
 | **Bile duct (EUS-guided choledochoduodenostomy)** | — | Tubular metal stent or LAMS both appropriate; needs enough working space in the bile duct for complete deployment of the intraductal flange — requisite distance varies with prosthesis size ([[acg-2025-eus-quality]]) | [[eus-guided-biliary-drainage]] |
 | **EUS-GE** | **No dedicated FDA-approved device** (Best Practice Advice 10, [[aga-2021-malignant-alimentary-tract-obstruction]]); LAMS for gastroenterostomy **off-label** when ASGE 2021 was drafted ([[asge-2021-gastroduodenal-obstruction]]) | 20-mm diameter — see pitfall below | [[eus-gastroenterostomy]] |
 | **Benign gastroduodenal stricture** | **Off-label.** Every dedicated US enteral stent is uncovered and not removable → not for benign disease | Covered LAMS described in case series for **short, benign peptic strictures** ([[asge-2021-gastroduodenal-obstruction]]) | [[gastric-outlet-obstruction]] |
@@ -76,7 +76,7 @@ Sources: [[aga-2023-eus-gallbladder-drainage]] (both techniques), [[aga-2020-cpu
 
 - **Colon evidence:** in the one study comparing LAMS with EBD (left-sided anastomotic strictures) there was **no significant difference** in technical success, clinical success, recurrence or adverse events; **LAMS migration 46%** despite the bilateral flanges; **rarely possible in the right colon** (catheter too short for adult colonoscopes) ([[asge-2026-colonic-strictures]]).
 
-> [!pitfall] A 20-mm LAMS was suggested for EUS-GE — then selected 20 × 10-mm devices were recalled
+> [!pitfall] Check recalls before a 20-mm LAMS
 > [[i-eus-2026-eus-gastroenterostomy|i-EUS 2026]] Statement 2.3 suggests a **20-mm diameter LAMS** for EUS-GE (may improve dietary tolerance and reduce reintervention; conditional, very low quality). **Recall/removal notices issued after the vote** cover selected **AXIOS / Hot AXIOS configurations and batches, including the 20 × 10-mm system**, for deployment and expansion problems at delivery. The notices show **no class-wide disadvantage of the 20-mm diameter**, but **affected devices must not be used** and the statement **does not make the 20-mm LAMS a preferred standard**. Select by current regulatory notices, availability, anatomy, indication and operator experience.
 
 ## Technique
@@ -117,14 +117,14 @@ Sources: [[aga-2023-eus-gallbladder-drainage]] (both techniques), [[aga-2020-cpu
 
 Misdeployment types described for EUS-GE, with observed frequencies ([[acg-2025-eus-quality]]):
 
-| Type | Where the stent ends up | Frequency |
+| Type | Where the stent ends up | Share of misdeployments |
 |---|---|---|
 | **I** | Distal flange in the peritoneum, **no enterotomy** | **63%** |
 | **II** | Distal flange in the peritoneum **with an enterotomy** | **30.4%** |
 | **III** | In the small bowel with the **proximal flange in the peritoneum** | **2.2%** |
 | **IV** | Distal flange in the **colon** (gastrocolic anastomosis) | **4.4%** |
 
-> [!pitfall] A misdeployed LAMS comes out, and the patient stays fasted
+> [!pitfall] Act on misdeployment at once
 > Recognize early, manage endoscopically at once: pure type I → **stent removal and closure**; often also works for type II (small enterotomies may close on their own if the patient stays stable). Unstable and complete closure impossible → **surgical consult**. Keep the patient **fasted ≥24 hours** after the adverse event ([[acg-2025-eus-quality]]). Closure techniques: [[endoscopic-management-of-perforation]].
 
 ### Bleeding
@@ -144,7 +144,7 @@ Misdeployment types described for EUS-GE, with observed frequencies ([[acg-2025-
 
 ## Competency and Training
 
-- **Learn LAMS in pancreatic fluid collections first (the FDA-approved indication): ≥10 independent successful deployments before progressing to EUS-GBD**, then start with markedly distended gallbladders with no intervening tissue ([[aga-2023-eus-gallbladder-drainage]]).
+- **AGA 2023 authors' institutional practice:** learn LAMS in pancreatic fluid collections first (the FDA-approved indication), **≥10 independent successful deployments before EUS-GBD**, then start with markedly distended gallbladders with no intervening tissue ([[aga-2023-eus-gallbladder-drainage]]).
 - EUS-GBD belongs to endoscopists expert in advanced therapeutic EUS; learning-curve numbers are on [[eus-guided-gallbladder-drainage]] ([[aga-2023-eus-gallbladder-drainage]]).
 
 ---

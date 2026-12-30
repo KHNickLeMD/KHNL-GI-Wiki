@@ -145,7 +145,7 @@ Its clinical value to a gastroenterology wiki is the part no society guideline p
 - **Hypovitaminosis or mild nutritional disorder** — balloon can stay (76.9%).
 - **Asymptomatic spontaneous hyperinflation without gastric lesions** — 64.5% manage conservatively (19.4% remove with simultaneous substitution).
 - **Antral impaction** can first be managed by **repositioning**; removal is the answer only if it recurs (86.7%).
-- **Adjustable balloon with an ulcer:** 53.9% remove even if the patient disagrees; where removal is declined, **reposition the filling catheter and treat** — **except for deep ulcers with high perforation risk, which must come out**.
+- **Adjustable balloon with an ulcer:** 53.9% remove even if the patient disagrees (below the ≥70% consensus threshold); where removal is declined, **reposition the filling catheter and treat** — **except for deep ulcers with high perforation risk, which must come out**.
 - **Fungal colonization of the balloon:** no consensus and, notably, **0% recommended removal for it** (36.4% do nothing; 27.3% stop the PPI; 18.2% stop the PPI and add an antifungal; 18.2% antifungal alone).
 - **Thromboembolic event:** removal recommended by only 43.8% — no consensus.
 - **Sequential balloons:** no limit on the number of sequential implants while the patient still has an indication (100%).

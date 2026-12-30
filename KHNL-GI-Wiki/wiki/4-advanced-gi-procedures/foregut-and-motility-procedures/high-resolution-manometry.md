@@ -3,10 +3,10 @@ title: "High-Resolution Manometry (HRM)"
 category: advanced-procedure
 tags: [hrm, manometry, esophageal, motility, foregut, chicago-classification, hrem]
 created: 2026-05-16
-updated: 2026-11-25
+updated: 2026-12-30
 sources: [acg-2020-esophageal-physiologic-testing, acg-2021-gerd, afs-2023-transoral-incisionless-fundoplication, padova-2025-hrm-antireflux, bredenoord-2021-egjoo-technical-review, omari-2026-leuven-consensus-pharyngeal-ues-hrm]
-quality_reviewed: 2026-11-22
-verified: 2026-11-25
+quality_reviewed: 2026-12-30
+verified: 2026-12-30
 ---
 
 *Also called esophageal manometry or high-resolution esophageal manometry (HREM).*
@@ -65,13 +65,11 @@ Detailed pre- and postoperative interpretation, including the Padova classificat
 
 | Statement | Source · grade |
 |---|---|
-| **Recommend HRM before [[antireflux-surgery\|ARS]] or endoscopic therapy** to rule out achalasia and absent contractility | [[acg-2021-gerd\|ACG 2021]] · key concept |
+| **Recommend HRM before [[antireflux-surgery\|ARS]] or endoscopic therapy** to rule out achalasia and absent contractility | [[acg-2021-gerd\|ACG 2021]] · key concept; [[acg-2020-esophageal-physiologic-testing\|ACG 2020]] · key concept 9 |
 | [[ineffective-esophageal-motility\|Ineffective esophageal motility (IEM)]] → HRM should include provocative testing for contractile reserve (e.g., multiple rapid swallows) | ACG 2021 · key concept |
-| HRM should be performed before ARS or invasive GERD management | [[acg-2020-esophageal-physiologic-testing\|ACG 2020]] · key concept 9 |
-| HRM is **essential** to exclude motor disorders not amenable to ARS | [[padova-2025-hrm-antireflux\|Padova 2025]] · median 9, 89% agreement |
-| LES obstruction meeting CC v4.0 [[esophagogastric-junction-outflow-obstruction\|esophagogastric junction (EGJ) outflow obstruction (EGJOO)]] criteria **must be addressed** before ARS | Padova 2025 · median 8, 86% agreement |
-| [[transoral-incisionless-fundoplication\|Transoral incisionless fundoplication (TIF)]], **no dysphagia**: manometry not routinely required | [[afs-2023-transoral-incisionless-fundoplication\|American Foregut Society (AFS) 2023]] white paper · ungraded |
-| TIF **with dysphagia**: HRM ± timed barium esophagram (TBE) strongly advised to rule out a major motility disorder such as achalasia; FLIP is an alternative screening tool for achalasia and EGJ outflow obstruction | AFS 2023 · ungraded |
+| LES obstruction meeting CC v4.0 [[esophagogastric-junction-outflow-obstruction\|esophagogastric junction (EGJ) outflow obstruction (EGJOO)]] criteria **must be addressed** before ARS | [[padova-2025-hrm-antireflux\|Padova 2025]] · median 8, 86% agreement |
+| [[transoral-incisionless-fundoplication\|Transoral incisionless fundoplication (TIF)]], **no dysphagia**: manometry not routinely required; FLIP is an alternative to routine HRM, as a screen for achalasia and EGJ outflow obstruction | [[afs-2023-transoral-incisionless-fundoplication\|American Foregut Society (AFS) 2023]] white paper · ungraded |
+| TIF **with dysphagia**: HRM ± timed barium esophagram (TBE) strongly advised to rule out a major motility disorder such as achalasia | AFS 2023 · ungraded |
 
 - **Absent contractility** is for most a contraindication to fundoplication ([[acg-2021-gerd]]).
 - **Tailoring the wrap to motility** (Nissen for normal peristalsis, partial for IEM): ACG 2021 says studies have not supported it. AFS 2023 states that IEM on manometry may alter the fundoplication type before Nissen, and that TIF (partial wrap over a 60 Fr device) may carry less dysphagia risk in IEM.
@@ -102,7 +100,7 @@ ACG 2020 Rec 3 (conditional, low quality): add supplementary/provocative maneuve
 
 | Maneuver | Technique | What it adds |
 |---|---|---|
-| **Multiple rapid swallows (MRS)** | 5 × 2 mL water swallows, **<3 s apart** | Body contraction ceases and LES relaxes during the sequence; robust contraction afterwards = **contraction reserve**. Absent reserve → possible higher risk of post-fundoplication dysphagia and of developing or worsening IEM |
+| **Multiple rapid swallows (MRS)** | 5 × 2 mL water swallows, **<3 s apart** | Body contraction ceases and LES relaxes during the sequence; contraction afterwards more vigorous than on standard single swallows = **contraction reserve**. Absent reserve → possible higher risk of post-fundoplication dysphagia and of developing or worsening IEM |
 | **Rapid drink challenge (RDC)** | Free drinking of **100–200 mL** water through a straw, as fast as possible, upright | Aids identification of EGJ outflow obstruction (elevated LES postswallow residual pressure or panesophageal pressurization) |
 | **Standardized test meal (STM)** | Typically cooked rice and gravy, or a cheese and onion pasty | Higher yield for obstructive disorders (EGJ outflow obstruction, spasm); reproduces symptoms |
 | **Amyl nitrite (AN)** | Inhaled nitric oxide donor | Relaxes LES in health, EGJOO and achalasia; in achalasia and EGJOO (not healthy controls) relaxation is followed by a robust LES **rebound contraction**. In one retrospective series of 258 patients, an IRP drop **>10 mmHg** below deglutitive IRP defined AN-responsive patients ([[bredenoord-2021-egjoo-technical-review]]) |
@@ -113,9 +111,9 @@ ACG 2020 Rec 3 (conditional, low quality): add supplementary/provocative maneuve
 
 | Artifact | Mechanism | What to do |
 |---|---|---|
-| **Pressure drift** | Solid-state systems drift; manufacturer post-procedural "thermal compensation" does not always correct it and can itself produce an erroneously elevated IRP | Be aware compensation may not fix it (Figure 2 shows drift on the end-of-study trace after catheter removal) |
+| **Pressure drift** | Solid-state systems drift; manufacturer post-procedural "thermal compensation" does not always correct it and can itself produce an erroneously elevated IRP | Do not assume compensation has fixed it |
 | **Catheter impingement / sensor angulation** | An EGJ-segment sensor is angulated, classically in a hiatal hernia sac, and records falsely high pressure; inspiratory crural pull moves the artifact aborally | **Reposition the catheter during live acquisition** to resolve it |
-| **Hiatal hernia** | The EGJ is more typically a *weakened barrier* than an obstruction | Elevated IRP is often artifact here — ignore it; never treat it with invasive procedures |
+| **Hiatal hernia** | The EGJ is more typically a *weakened barrier* than an obstruction | Elevated IRP is often artifact here — ignore it; it does not need invasive treatment |
 | **Cardiac / vascular compression** | Compression pressure artifact | Reduced upright — posture change helps exclude clinically irrelevant elevated supine IRP |
 | **Hysteresis / hydrostatic artifact** | Perfused HRM systems | Recognize as system artifact |
 | **Psychological stress, breath interruption** | Stress and mid-expiratory breath interruption raise residual deglutitive EGJ pressure and are associated with incomplete liquid bolus clearance | — |
@@ -124,14 +122,16 @@ ACG 2020 Rec 3 (conditional, low quality): add supplementary/provocative maneuve
 
 - Metrics (IRP, contractile vigor, peristaltic integrity), cutoffs and the diagnostic hierarchy: [[chicago-classification-v4]].
 - Diagnoses: [[achalasia]] types I–III, [[esophagogastric-junction-outflow-obstruction|EGJOO]], absent contractility, [[distal-esophageal-spasm|distal esophageal spasm (DES)]], [[hypercontractile-esophagus|hypercontractile esophagus]], IEM.
-- **A manometric diagnosis of EGJOO is always clinically inconclusive** (strong); a conclusive diagnosis needs clinically relevant symptoms plus TBE (preferably with tablet) and/or FLIP (conditional, moderate quality) ([[bredenoord-2021-egjoo-technical-review]]).
+- **A manometric diagnosis of EGJOO is always clinically inconclusive** (strong); a conclusive diagnosis needs clinically relevant symptoms (dysphagia and/or noncardiac chest pain) plus TBE (preferably with tablet) and/or FLIP (conditional, moderate quality) ([[bredenoord-2021-egjoo-technical-review]]).
 
 ### Pharyngeal and Upper Esophageal Sphincter Studies
 
 Leuven Consensus 2026 (international expert Delphi; statement numbers L1–L31 are the wiki's) [[omari-2026-leuven-consensus-pharyngeal-ues-hrm]]:
 - **Test:** pharyngeal HRM with impedance, usually after a videofluoroscopic swallow study (VFSS) or flexible endoscopic evaluation of swallowing (FEES); if neither has been done, simultaneous VFSS is strongly recommended (L6, L8).
+- **Strong indications** (Table 1): suspected upper esophageal sphincter (UES) dysfunction; quantifying swallow forces to guide treatment or set a baseline; measuring change after intervention (e.g., myotomy, botulinum toxin, dilation).
+- **Do not perform** (strongly recommended, Table 1): significant nasal obstruction; nasal trauma, sinonasal surgery, recent significant epistaxis, skull base or mid-facial fracture; high bleeding risk.
 - **Protocol:** always 5 mL thin liquid first; aim for 10 mL thin, 5 and/or 10 mL thickened, and 20 mL thin when tolerated; each challenge ideally ≥3 times (L9, L13), though Figure 4 gives 20 mL thin and 10 mL viscous as 1–3 swallows.
-- **Upper esophageal sphincter (UES) dysfunction:** majority (2 of 3) of **≥10 mL** swallows, excluding piecemeal/partial swallows, with **≥2 abnormal metrics** — high intrabolus pressure, high UES integrated relaxation pressure, low UES maximum admittance, short UES relaxation time (L18).
+- **UES dysfunction:** majority (2 of 3) of **≥10 mL** swallows, excluding piecemeal/partial swallows, with **≥2 abnormal metrics** — high intrabolus pressure, high UES integrated relaxation pressure, low UES maximum admittance, short UES relaxation time (L18).
   - Unconfirmed if UES integrated relaxation pressure and intrabolus pressure are both normal (L19); abnormality must grow with bolus volume and/or viscosity (L20); unconfirmed if seen only with dry or 5 mL swallows or incomplete single-swallow transfer (L21).
   - Without ≥10 mL swallows, many patients potentially amenable to cricopharyngeal disruption are missed (L17).
 - **Pharyngeal contractile dysfunction:** majority (2 of 3) of bolus swallows ABSENT or LOW in ≥1 pharyngeal segment; majority HIGH is usually compensatory, though it may represent dysfunction (L26).
@@ -143,7 +143,7 @@ Leuven Consensus 2026 (international expert Delphi; statement numbers L1–L31 a
 
 From [[acg-2020-esophageal-physiologic-testing]]:
 - Multicenter randomized trial, 247 patients: higher diagnostic yield for achalasia with HRM than CM.
-- HRM: better inter-rater agreement and diagnostic accuracy for motility disorders; novice and intermediate readers more accurate.
+- HRM: better inter-rater agreement and diagnostic accuracy for motility disorders; novice and intermediate readers more accurate at identifying obstructive motor disorders.
 - HRM-based achalasia subtyping predicted treatment outcome; no CM-based subtyping paradigm exists.
 - Barium esophagram as a screen for dysmotility (281 patients, esophagram within 90 days of HRM): sensitivity 0.69, specificity 0.50, positive predictive value (PPV) 0.61, negative predictive value 0.58 — a suboptimal screening test.
 

@@ -3,9 +3,9 @@ title: "Endoscopic Submucosal Dissection (Colorectal)"
 category: advanced-procedure
 tags: [esd, hybrid-esd, endoscopic-resection, en-bloc, colorectal, t1-crc, malignant-polyp, submucosal-invasion, eftr]
 created: 2026-08-11
-updated: 2026-11-25
-quality_reviewed: 2026-11-25
-verified: 2026-11-25
+updated: 2026-12-30
+quality_reviewed: 2026-12-30
+verified: 2026-12-30
 sources: [weo-2024-large-colorectal-lst-consensus, usmstf-2020-endoscopic-removal, aga-2025-endoscopic-resection-crc, asge-2020-endoscopic-removal, aga-2024-full-thickness-resection, aga-2018-esd-united-states, aga-2021-post-esd-surveillance]
 ---
 
@@ -53,7 +53,6 @@ sources: [weo-2024-large-colorectal-lst-consensus, usmstf-2020-endoscopic-remova
 | Location | **Rectosigmoid** |
 | Non-granular LST (adenoma) | **≥20 mm** |
 | Granular LST (adenoma) | **≥30 mm** |
-| Prior resection | **Residual or recurrent** colorectal adenoma |
 
 *Australian Colonic Endoscopic Resection data (lesions ≥20 mm) also associate increasing size with SMI.*
 
@@ -70,7 +69,11 @@ sources: [weo-2024-large-colorectal-lst-consensus, usmstf-2020-endoscopic-remova
 - Large complex colorectal polyps → **high-volume, specialized center** for EMR or ESD ([[aga-2018-esd-united-states]] BPA 9).
 - **Difficult locations are not a contraindication:** lesions near the **dentate line** or at a **flexure behind a fold** have been removed by EMR, ESD or hybrid methods → refer to an endoscopist proficient in these techniques **before** surgical referral ([[usmstf-2020-endoscopic-removal]]).
 
-**Lower rectum, suspected deep SMI — no US guidance** ([[weo-2024-large-colorectal-lst-consensus|World Endoscopy Organization (WEO) 2024]] statement 1.10, Conditional/Low): with staging negative for nodal and distant metastasis, an en-bloc method taking deeper planes — **endoscopic intermuscular dissection (EID)** or **peranal endoscopic myectomy (PAEM)** — can be considered in patients **declining surgery**, after multidisciplinary review.
+**Suspected deep SMI** (eg, Narrow-Band Imaging International Colorectal Endoscopic [NICE] type 3, or excavated) ([[aga-2025-endoscopic-resection-crc]], ungraded):
+- Biopsy and consideration for surgery is reasonable, but biopsy can underdiagnose cancer.
+- Endoscopic local excision, when technically feasible, is also viable — histologic diagnosis with curative intent.
+
+**Lower rectum, suspected deep SMI, deeper-plane resection — not covered by the US sources** ([[weo-2024-large-colorectal-lst-consensus|World Endoscopy Organization (WEO) 2024]] statement 1.10, Conditional/Low): with staging negative for nodal and distant metastasis, an en-bloc method taking deeper planes — **endoscopic intermuscular dissection (EID)** or **peranal endoscopic myectomy (PAEM)** — can be considered in patients **declining surgery**, after multidisciplinary review.
 
 ## Technique
 
@@ -100,15 +103,15 @@ sources: [weo-2024-large-colorectal-lst-consensus, usmstf-2020-endoscopic-remova
 
 - Endoscopic full-thickness resection (eFTR) removes all layers of the colon wall → better histologic evaluation. **Full-thickness resection device (FTRD):** cap with mounted over-the-scope clip and fitted snare. Cap **outer diameter 21 mm** limits the tissue that can be grasped ([[usmstf-2020-endoscopic-removal]]).
 - USMSTF narrative (ungraded): suggested indications — lesions **<30 mm**, particularly **non-lifting** or **involving a diverticulum**.
-- **Size drives R0:** prospective 181-patient, 9-center German study — **58.1%** for lesions >20 mm vs **81.2%** for ≤20 mm (P = .0038); most effective for difficult lesions (non-lifting, challenging locations) **≤20 mm** ([[usmstf-2020-endoscopic-removal]]). Likely reason: hard to judge whether the margin is fully inside the cap.
+- **Size drives R0:** prospective 181-patient, 9-center German study — **58.1%** for lesions >20 mm vs **81.2%** for ≤20 mm (P = .0038); most effective for difficult lesions (non-lifting, challenging locations) **≤20 mm** ([[usmstf-2020-endoscopic-removal]]). May partly reflect difficulty judging whether the margin is fully inside the cap.
 
 | Lesion | Ceiling | Source |
 |---|---|---|
 | Colorectal **mucosal** lesion — suggested indication | **<30 mm** | [[usmstf-2020-endoscopic-removal\|USMSTF 2020]] |
-| Mucosal lesion — FTRD generally accepted (SELs ≥15 mm: higher incomplete-resection risk) | **≤20 mm** | [[aga-2024-full-thickness-resection\|AGA 2024]] |
+| Mucosal lesion — FTRD generally accepted (subepithelial lesions [SELs] ≥15 mm: higher incomplete-resection risk) | **≤20 mm** | [[aga-2024-full-thickness-resection\|AGA 2024]] |
 | **T1 colorectal cancer (CRC)** with suspected deep SMI — eFTR "particularly" reasonable | **<2 cm** (not a stated limit) | [[aga-2025-endoscopic-resection-crc\|AGA 2025]] |
 
-- Subepithelial lesions, device mechanics and adverse events: [[endoscopic-full-thickness-resection]].
+- SELs, device mechanics and adverse events: [[endoscopic-full-thickness-resection]].
 
 ---
 
@@ -154,7 +157,7 @@ flowchart TD
     F2 -- "Yes" --> SG
     F1 -- "No: poor candidate or unwilling" --> SV(["Surveillance"])
     F2 -- "No: poor candidate or unwilling" --> SV
-    F2 -- "No: poor candidate or unwilling" --> X(["Consider adjunctive local endoscopic or<br/>surgical excision (ESD, EFTR, TAMIS, TEM),<br/>particularly for positive lateral margins"])
+    F2 -- "No: poor candidate or unwilling" --> X(["Consider adjunctive local endoscopic or<br/>surgical excision (ESD, eFTR, TAMIS, TEM),<br/>particularly for positive lateral margins"])
     H -- "No" --> X
     X --> R["Residual cancer at close<br/>surveillance endoscopy?"]
     R -- "No" --> SV
@@ -166,14 +169,14 @@ flowchart TD
 *Management after endoscopic resection of T1 colorectal cancer — not for hereditary cancer syndromes or IBD*
 *Source: redrawn from AGA 2025 Figure 2*
 *[[aga-2025-endoscopic-resection-crc|AGA 2025 Endoscopic Resection for Early CRC]]*
-*T1 = submucosally invasive · CRC = colorectal cancer · ESD = endoscopic submucosal dissection · R0 = margins free of tumor · R1/Rx = incomplete/indeterminate margins · EFTR = endoscopic full-thickness resection · TAMIS = transanal minimally invasive surgery · TEM = transanal endoscopic microsurgery*
+*T1 = submucosally invasive · CRC = colorectal cancer · ESD = endoscopic submucosal dissection · R0 = margins free of tumor · R1/Rx = incomplete/indeterminate margins · eFTR = endoscopic full-thickness resection · TAMIS = transanal minimally invasive surgery · TEM = transanal endoscopic microsurgery*
 
 - **Recurrence:** **0.7%** after curative (low-risk) vs **7.0%** after noncurative (high-risk) resection; 60% within 36 mo, 96% within 72 mo. Low-risk → surveillance colonoscopy alone, without nodal or distant-metastasis imaging. Interval: JSCCR/ESGE within 1 y; NCCN at 1 y for colon, more frequent for rectal.
 - **High-risk:** surgery is standard, but **>80%** of "high-risk" cases have no LNM at surgery → individualize. **High-risk rectal T1 CRC treated endoscopically** has significantly higher local recurrence and LNM than colonic, yet rectal surgery is more morbid → favor less invasive options.
 - **R1/Rx without other risk factors:** intramural residual cancer **5%–11%**, LNM **8%–9%**.
   - ESGE/JSCCR: endoscopic surveillance at **3–6 mo** when only the **lateral** margin is positive.
   - ⚠ NCCN: adjuvant surgery for **any** positive margin (lateral, vertical or both).
-  - Full-thickness scar resection (EFTR; TAMIS for rectal; combined endoscopic-laparoscopic for colonic) is an emerging alternative: retrospective, median 64 mo — recurrence **2.2%** after adjuvant surgery vs **9.0%** after EFTR, disease-free survival lower after EFTR (**96.8% vs 89.9%**, P = .019), but similar 5-year metastasis-free and overall survival (5 of 8 recurrences managed by adjuvant surgery).
+  - Full-thickness scar resection (eFTR; TAMIS for rectal; combined endoscopic-laparoscopic for colonic) is an emerging alternative: retrospective, median 64 mo — recurrence **2.2%** after adjuvant surgery vs **9.0%** after eFTR, disease-free survival lower after eFTR (**96.8% vs 89.9%**, P = .019), but similar 5-year metastasis-free and overall survival (5 of 8 recurrences managed by adjuvant surgery).
 
 ---
 
@@ -192,7 +195,7 @@ flowchart TD
 | Traditional serrated adenoma (TSA); SSL with dysplasia; high-grade dysplasia (HGD); carcinoma in situ; intramucosal carcinoma; dysplasia in IBD | 6–12 mo | 1 y after the first | 3 y after the second, then USMSTF (curative resection of IBD-associated dysplasia may require annual colonoscopy) | No or NA | No | 0% |
 | T1, Sm1 colonic adenocarcinoma (<1000 µm SMI) | 3–6 mo | 6 mo after the first | 1 y after the second, then USMSTF | No or NA | No | <1% |
 
-- **Lower-risk lesions >50 mm** (adenoma with LGD, SSL without dysplasia): consider closer follow-up, akin to the HGD row — a small invasive focus can be missed in a very large specimen.
+- **Lower-risk lesions >50 mm** (adenoma with LGD, SSL without dysplasia), colon **and rectum**: consider closer follow-up, akin to the HGD row — a small invasive focus can be missed in a very large specimen.
 - Recurrence/metastasis after endoscopic resection of T1 colonic carcinoma: mainly within **3–5 y**.
 - **Carcinoembryonic antigen (CEA) and cross-sectional imaging: no supporting data** after curative ESD of T1 colonic adenocarcinoma → discretionary.
 - IBD: dysplastic borders harder to define and field effect raises metachronous risk, but visible, clearly delineated dysplasia without signs of invasive cancer remains acceptable for endoscopic resection.
@@ -213,7 +216,7 @@ Surveilled harder: T1 rectal adenocarcinoma LNM risk **10%–16%** overall (lowe
 > [!pitfall] Rectal recurrence can be late and distant
 > After en-bloc R0 ESD of rectal neoplasia recurrence is rare (**≤2.5%**), but rectal cancer can recur **distantly after 3–5 years** ([[aga-2021-post-esd-surveillance]]).
 
-- AGA 2025 sets surveillance after curative resection of low-risk T1 CRC **within 1 y** ([[#Surveillance After Endoscopic Resection of T1 CRC]]); the AGA 2021 post-ESD schedule starts at **3–6 mo** for T1 Sm1 disease.
+- AGA 2025 sets surveillance after curative resection of low-risk T1 CRC **within 1 y**, sooner (3–6 mo) considered for rectal cancer ([[#Surveillance After Endoscopic Resection of T1 CRC]]); the AGA 2021 post-ESD schedule starts at **3–6 mo** for T1 Sm1 disease.
 
 ### Surveillance Technique
 
