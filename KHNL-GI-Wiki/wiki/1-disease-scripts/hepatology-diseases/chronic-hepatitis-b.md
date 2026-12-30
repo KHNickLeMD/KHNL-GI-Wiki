@@ -3,10 +3,10 @@ title: "Chronic Hepatitis B"
 category: disease-script
 tags: [hepatitis-b, HBV, antiviral, nucleoside-analogues, HCC-surveillance, immune-tolerant, indeterminate, functional-cure, pregnancy, co-infection, hbv-reactivation, antiviral-prophylaxis]
 created: 2026-05-15
-updated: 2026-11-25
-quality_reviewed: 2026-11-25
-verified: 2026-11-25
-sources: [aasld-idsa-2025-chb-treatment, acg-2016-liver-disease-pregnancy, aga-2025-hbv-reactivation, aga-2024-pregnancy-gi-liver, aga-2025-hepatitis-delta, aasld-ast-2025-liver-transplant-graft-complications, aasld-2012-liver-transplant-long-term, aasld-easl-2026-aclf-global-consensus, easl-2025-autoimmune-hepatitis]
+updated: 2026-12-30
+quality_reviewed: 2026-12-30
+verified: 2026-12-30
+sources: [aasld-idsa-2025-chb-treatment, acg-2016-liver-disease-pregnancy, aga-2025-hbv-reactivation, aga-2024-pregnancy-gi-liver, aga-2025-hepatitis-delta, aasld-ast-2025-liver-transplant-graft-complications, aasld-2012-liver-transplant-long-term, aasld-easl-2026-aclf-global-consensus]
 ---
 
 ## Contents
@@ -36,7 +36,7 @@ sources: [aasld-idsa-2025-chb-treatment, acg-2016-liver-disease-pregnancy, aga-2
 - **HBsAg-positive (chronic hepatitis B [CHB]) → next:** quantitative hepatitis B virus (HBV) DNA (polymerase chain reaction [PCR]-based), hepatitis B e antigen (HBeAg), alanine aminotransferase (ALT) (AASLD/IDSA 2025 states this sequence in pregnancy); fibrosis staging for all HBsAg-positive persons (Figure 5; below).
 - **ALT upper limit of normal (ULN): 35 U/L men, 25 U/L women** — recommended to guide management (AASLD/IDSA 2025 Figures 2–3).
 - [[liver-biopsy|Liver biopsy]]: infrequently used; most accurate measure of inflammation severity.
-- **Hepatitis D virus (HDV):** the American Gastroenterological Association (AGA) 2025 clinical practice update suggests **universal anti-HDV screening of all HBV patients**; anti-HDV-positive → HDV RNA to confirm viremia; automated (double) reflex testing where feasible ([[aga-2025-hepatitis-delta]]). Management: [[hepatitis-d]].
+- **Hepatitis D virus (HDV):** American Gastroenterological Association (AGA) 2025 suggests **anti-HDV testing in everyone with CHB**; positive → HDV RNA (reflex testing where feasible) ([[aga-2025-hepatitis-delta]]). Management: [[hepatitis-d]].
 
 ### Severity Assessment
 
@@ -48,7 +48,7 @@ sources: [aasld-idsa-2025-chb-treatment, acg-2016-liver-disease-pregnancy, aga-2
 
 ### Classification / Typing
 
-- **Phases** (AASLD/IDSA 2025 Table 1): immune-tolerant, immune active (HBeAg-positive or -negative), inactive, indeterminate ("grey zone"), and HBsAg-negative immune clearance (HBV DNA undetectable, ± anti-HBs). HBV DNA and ALT criteria for each, with management: [[#Treatment Decisions by Phase]].
+- **Phases** (AASLD/IDSA 2025 Table 1): immune-tolerant, immune active, inactive, indeterminate ("grey zone"), HBsAg-negative immune clearance (HBV DNA undetectable, ± anti-HBs). Criteria and management: [[#Treatment Decisions by Phase]].
 - Assign from ALT and HBV DNA on **≥2 occasions over 6–12 months** — both fluctuate.
 - Indeterminate phases: up to 40% of adults with CHB; more common when HBeAg-negative.
 - **Functional cure:** HBsAg-negative + HBV DNA undetectable ≥6 months off treatment (± anti-HBs) — the desired endpoint, infrequent with current drugs.
@@ -74,8 +74,7 @@ sources: [aasld-idsa-2025-chb-treatment, acg-2016-liver-disease-pregnancy, aga-2
 ## Diagnostics
 
 - **Treatment endpoints:** virologic (HBV DNA undetectable by PCR; HBeAg loss and seroconversion to antibody to HBeAg [anti-HBe]; HBsAg loss), biochemical (normal ALT), occasionally histologic (necroinflammation down ≥2 points, no fibrosis worsening).
-- **Quantitative HBsAg (qHBsAg):** best end-of-treatment predictor of outcome after stopping nucleos(t)ide analogue (NA) therapy; **<100 IU/mL** = conservative stopping cutoff, no guarantee ([[#NA Discontinuation]]).
-- Hepatocellular carcinoma (HCC) surveillance: [[#HCC Surveillance]].
+- **Quantitative HBsAg (qHBsAg):** best end-of-treatment predictor of outcome after stopping nucleos(t)ide analogue (NA) therapy ([[#NA Discontinuation]]).
 
 ---
 
@@ -83,7 +82,7 @@ sources: [aasld-idsa-2025-chb-treatment, acg-2016-liver-disease-pregnancy, aga-2
 
 ### Approved Drug Classes
 
-- **[[hbv-nucleoside-analogs|NAs]] — preferred: entecavir (ETV), tenofovir disoproxil fumarate (TDF), tenofovir alafenamide (TAF).** High efficacy, low resistance, well tolerated; usable in decompensated cirrhosis and immunocompromise. Choosing among them (pregnancy, prior lamivudine, renal/bone disease, human immunodeficiency virus [HIV]), renal dosing and adverse effects: [[hbv-nucleoside-analogs]].
+- **[[hbv-nucleoside-analogs|NAs]] — preferred: entecavir (ETV), tenofovir disoproxil fumarate (TDF), tenofovir alafenamide (TAF).** Low resistance; usable in decompensated cirrhosis and immunocompromise. Agent choice (pregnancy, prior lamivudine, renal/bone disease, human immunodeficiency virus [HIV]), dosing and adverse effects: [[hbv-nucleoside-analogs]].
 - **[[peginterferon-alfa-2a|Peginterferon]]:** rarely used (applicability, safety, tolerability); functional-cure rate higher than NAs.
 
 ### Treatment Decisions by Phase
@@ -102,8 +101,8 @@ sources: [aasld-idsa-2025-chb-treatment, acg-2016-liver-disease-pregnancy, aga-2
 *[[aasld-idsa-2025-chb-treatment|AASLD/IDSA 2025 CHB Treatment Guideline]]*
 *HBV = hepatitis B virus · ALT = alanine aminotransferase · ULN = upper limit of normal · NIT = noninvasive test*
 
-- Every untreated stratum: assess for fibrosis and reassess the need for treatment at each visit. HBeAg-positive with HBV DNA <20,000 IU/mL is extremely rare — same approach as ≥20,000. (Table 1 words the cutoffs as immune-tolerant >10,000,000, immune active >20,000 and >2× ULN.)
-- **Immune-tolerant — Rec 3 (Conditional, Very low):** age **over 40 y**, inflammation **grade ≥2**, or fibrosis **≥F2** → suggest therapy. Under 40 y → shared decision-making: child/adolescent vs adult, family history of HCC, likely long-term adherence, transmission. Rec 3 text: untreated monitoring **at least every 6 mo**.
+- Untreated: assess fibrosis and reassess need for treatment at each visit. HBV DNA <20,000 IU/mL is extremely rare here — manage as ≥20,000.
+- **Immune-tolerant — Rec 3 (Conditional, Very low):** age **over 40 y**, inflammation **grade ≥2**, or fibrosis **≥F2** (biopsy or NIT) → suggest therapy. Under 40 y → shared decision-making: child/adolescent vs adult, family history of hepatocellular carcinoma (HCC), likely long-term adherence, transmission. Rec 3 text: untreated monitoring **at least every 6 mo**; "normal ALT" = persistently normal (≥2 measurements ≥6 mo apart).
 
 **HBeAg-negative, no cirrhosis**
 
@@ -119,7 +118,7 @@ sources: [aasld-idsa-2025-chb-treatment, acg-2016-liver-disease-pregnancy, aga-2
 *[[aasld-idsa-2025-chb-treatment|AASLD/IDSA 2025 CHB Treatment Guideline]]*
 *HBV = hepatitis B virus · ALT = alanine aminotransferase · ULN = upper limit of normal · HCC = hepatocellular carcinoma*
 
-- **Indeterminate — Rec 4 (Conditional, Very low):** adults, HBeAg-negative, no cirrhosis → suggest antiviral therapy by shared decision-making; revisit at every visit if untreated (2018 advised monitoring only).
+- **Indeterminate — Rec 4 (Conditional, Very low):** adults, HBeAg-negative, no cirrhosis → suggest antiviral therapy by shared decision-making; revisit at every visit if untreated. Changed from 2018, which monitored this phase and treated only for ≥F2 fibrosis, ≥A3 inflammation, or persistently raised ALT with HBV DNA ≥2,000 IU/mL, or on becoming immune active.
   - **Advanced fibrosis (F3/F4) → treat** (high-sensitivity cutoffs under [[#Severity Assessment]]); progression to advanced fibrosis/cirrhosis or immune active → start.
   - Rec 4 text gives untreated monitoring every 3–6 mo in year 1 (figure: every 3 mo), then every 6 mo.
 
@@ -138,17 +137,14 @@ sources: [aasld-idsa-2025-chb-treatment, acg-2016-liver-disease-pregnancy, aga-2
 ### NA Discontinuation
 
 - **Rec 5 (Conditional, Very low):** adults, HBeAg-negative, no cirrhosis, sustained undetectable HBV DNA on NA → suggest **not** stopping until HBsAg loss ([[aasld-idsa-2025-chb-treatment]]).
-- Why: after stopping, HBsAg loss ~11% at 2 y vs ALT flares 27% at 2 y and retreatment 42% at 5 y; cohorts report decompensation and death. (European Association for the Study of the Liver [EASL] and Asian Pacific guidance consider stopping after 2–4 y of suppression.)
-
-> [!pitfall] Never stop with cirrhosis, decompensation or HCC
-> History or evidence of cirrhosis, prior decompensation or HCC → keep the NA; relapse risks flare and decompensation ([[aasld-idsa-2025-chb-treatment]]).
+- Why: after stopping, HBsAg loss ~11% at 2 y vs ALT flares 27% at 2 y and retreatment 42% at 5 y; cohorts report decompensation and death.
 
 **Strong wish to stop (Table 3) — ALL required:**
 
-- No history of cirrhosis/advanced fibrosis, hepatic decompensation (variceal bleed, ascites, hepatic encephalopathy, hepatorenal syndrome), HCC, or extrahepatic HBV complications
+- No history of cirrhosis/advanced fibrosis, hepatic decompensation (variceal bleed, ascites, hepatic encephalopathy, hepatorenal syndrome), HCC, or extrahepatic HBV complications (cirrhosis, decompensation or HCC: consensus is **never stop**)
 - HBV DNA undetectable ≥2 years
 - HBeAg-positive at start → HBeAg-negative/anti-HBe-positive ≥1 year
-- qHBsAg <100 IU/mL
+- qHBsAg <100 IU/mL (conservative cutoff, no guarantee)
 - No HIV or HDV co-infection
 - Agrees to frequent monitoring
 
@@ -184,15 +180,13 @@ flowchart TD
 *[[aasld-idsa-2025-chb-treatment|AASLD/IDSA 2025 CHB Treatment Guideline]]*
 *NA = nucleos(t)ide analogue · HBV = hepatitis B virus*
 
-- Correct intake: tenofovir with food, entecavir on an empty stomach. Resistance testing may not be possible at HBV DNA <1,000 IU/mL; none exists for tenofovir.
-- Switch and add-on options by drug: [[hbv-nucleoside-analogs#Suboptimal Virologic Response — Switch and Add-On]].
+- Resistance testing may not be possible at HBV DNA <1,000 IU/mL; none available for tenofovir.
+- Correct intake and switch/add-on options by drug: [[hbv-nucleoside-analogs#Suboptimal Virologic Response — Switch and Add-On]].
 
 ### HBV Reactivation on Immunosuppression
 
-*Prophylaxis-vs-monitoring per [[aga-2025-hbv-reactivation]] (supersedes AGA 2014).*
-
 - **At risk of HBV reactivation (HBVr):** HBsAg-positive *or* anti-HBc-positive — including "resolved" infection (HBsAg-negative, HBV DNA-negative, anti-HBc-positive).
-- **Rec 4 (Strong, moderate certainty) — test before immunosuppression:** HBsAg + total anti-HBc (± anti-HBs); HBV DNA if either is positive. Universal CDC screening → **no risk-stratified screening** (change from 2014).
+- **Test before immunosuppression** ([[aga-2025-hbv-reactivation]] Rec 4 — Strong, moderate certainty): HBsAg + total anti-HBc (± anti-HBs); HBV DNA if either is positive. Universal CDC screening → **no risk-stratified screening** (change from 2014).
 
 | Baseline HBVr risk off prophylaxis | Strategy | Recommendation |
 |---|---|---|
@@ -226,17 +220,15 @@ flowchart TD
 | Methotrexate, [[thiopurines\|6-mercaptopurine, azathioprine]] | Low | Low |
 | Corticosteroid **≥4 wk**, moderate (10–20 mg) or high (>20 mg) dose | High | Moderate |
 | Corticosteroid **≥4 wk**, low dose (<10 mg) | Moderate | Low |
-| Corticosteroid **<1 wk**, any dose | Low | Low |
+| Corticosteroid **≤1 wk**, any dose | Low | Low |
 | Corticosteroid, intra-articular | Low | Low |
 
-*Prednisone-equivalent daily doses; corticosteroid categories unchanged from AGA 2014.*
-
-- **[[autoimmune-hepatitis|Autoimmune hepatitis]] — EASL 2025 differs** ([[easl-2025-autoimmune-hepatitis]]): counts **infliximab** as high risk in anti-HBc-positive/HBsAg-negative patients, keeps prophylaxis **≥18 months** after immunosuppression, monitors every 3 months. AGA 2025 (US; infliximab low risk in this serology, ≥6 or ≥12 months) applies.
+*Prednisone-equivalent daily doses.*
 
 ### HBV-Triggered Acute-on-Chronic Liver Failure
 
 - HBV primary infection or reactivation can precipitate acute-on-chronic liver failure (ACLF): **HBV DNA immediately**; **potent NA (ETV, TDF or TAF) preferably within 24 h** of aetiological confirmation, continued long term; don't change therapy on early kinetics alone ([[aasld-easl-2026-aclf-global-consensus]], Statements 31, 33, 35). Grading, critical care and the per-virus list: [[acute-on-chronic-liver-failure]].
-- Pre-transplant HBV DNA guides prophylaxis ([[#Post–Liver Transplant Prophylaxis]]); **transplant is not delayed to reach suppression** (Statement 38, B1). Chinese Group on the Study of Severe Hepatitis B (COSSH) score: HBV-related ACLF.
+- Pre-transplant HBV DNA guides prophylaxis ([[#Post–Liver Transplant Prophylaxis]]); **transplant is not delayed solely to reach suppression** (Statement 38, B1).
 
 ### Prevention of Mother-to-Child Transmission (MTCT)
 
@@ -258,12 +250,12 @@ flowchart TD
 *[[aasld-idsa-2025-chb-treatment|AASLD/IDSA 2025 CHB Treatment Guideline]]*
 *HBsAg = hepatitis B surface antigen · TDF = tenofovir disoproxil fumarate · TAF = tenofovir alafenamide · ETV = entecavir · HBV = hepatitis B virus · ALT = alanine aminotransferase · ULN = upper limit of normal*
 
-- **Rec 1 (Strong, Moderate):** HBV DNA **>200,000 IU/mL at any point in pregnancy, regardless of HBeAg** → TDF or TAF from gestational **week 28**; TDF has the longer pregnancy safety record ([[aasld-idsa-2025-chb-treatment]]).
+- **Rec 1 (Strong, Moderate):** the >200,000 IU/mL threshold applies at **any point in pregnancy, regardless of HBeAg**; TDF has the longer pregnancy safety record ([[aasld-idsa-2025-chb-treatment]]).
 - Infant hepatitis B immune globulin (HBIG) unavailable → start TDF or TAF at **week 16**, plus infant vaccination.
 - Invasive procedure such as amniocentesis anticipated (raises transmission at HBV DNA **>2,000,000 IU/mL**), or high preterm-labor risk → consider starting earlier.
 - Breastfeeding safe on TDF or TAF. Infant: HBIG + first vaccine dose within 12 h of birth; test HBsAg + anti-HBs at 9–12 months.
-- **American College of Gastroenterology (ACG) 2016** ([[acg-2016-liver-disease-pregnancy]]): **no elective cesarean** to prevent transmission (Rec 24 — strong, very low); breastfeeding allowed (Rec 25 — strong, very low) unless nipples cracked or bleeding; Rec 23 also allowed telbivudine — AASLD/IDSA 2025 prefers TDF/TAF.
-- **AGA 2024** commentary to Best Practice Advice (BPA) 12 ([[aga-2024-pregnancy-gi-liver]]) allows continuing to 12 weeks postpartum; AASLD/IDSA 2025 (newer) stops at delivery when prevention is the only indication. Monitor for postpartum flare.
+- **American College of Gastroenterology (ACG) 2016** ([[acg-2016-liver-disease-pregnancy]]): **no elective cesarean** to prevent transmission (Rec 24 — strong, very low); breastfeeding allowed (Rec 25 — strong, very low); its text advises against it with cracked or bleeding nipples.
+- **AGA 2024** commentary to Best Practice Advice (BPA) 12 ([[aga-2024-pregnancy-gi-liver]]) allows continuing up to 12 weeks postpartum; AASLD/IDSA 2025 (newer) says it can stop at delivery when prevention is the only indication.
 - Obstetric context: [[liver-disease-in-pregnancy]].
 
 ### Post–Liver Transplant Prophylaxis
@@ -280,13 +272,16 @@ AASLD/American Society of Transplantation (AST) 2025 ([[aasld-ast-2025-liver-tra
 
 ### HCC Surveillance
 
-Ultrasound + alpha-fetoprotein (AFP) about every 6 months: cirrhosis, higher-risk non-cirrhotic CHB, after HBsAg loss (Rec 6), HDV (Rec 7), HIV (Rec 8) or HCV (Rec 9) co-infection ([[aasld-idsa-2025-chb-treatment]] Table 4) — criteria on [[hcc-surveillance]]. HBV/HCV → treat HCV, then survey per HBV criteria.
+- Ultrasound + alpha-fetoprotein (AFP) about every 6 months for: cirrhosis (Child-Pugh C only if transplant-eligible); higher-risk non-cirrhotic CHB; HDV co-infection (all adults); HIV co-infection (age/sex cutoffs); **selected** persons after HBsAg loss ([[aasld-idsa-2025-chb-treatment]] Table 4).
+- HCV co-infection → treat HCV; survey by HBV mono-infection criteria.
+- Target-group criteria: [[hcc-surveillance]].
 
 ### Horizontal Transmission Prevention
 
 - **Rec 2 (Conditional, Very low):** HBsAg-positive with viremia, not meeting disease-specific treatment criteria, in a high-risk scenario for transmission → shared decision-making on antivirals ([[aasld-idsa-2025-chb-treatment]]).
 - High-risk: unprotected sex or multiple partners; injecting drugs without consistent harm reduction; susceptible household members; health care workers doing Society for Healthcare Epidemiology of America (SHEA) category III procedures (SHEA: HBV DNA <1,000 IU/mL).
-- Favors treatment: exposed person unvaccinated, poor vaccine responder, immunocompromised, or vaccine status unknown. Goal: HBV DNA below lower limit of quantification, while risk stays high.
+- Favors treatment: exposed person unvaccinated, poor vaccine responder, immunocompromised, or vaccine status unknown. Goal: HBV DNA below lower limit of quantification.
+- Continue until the high transmission risk is gone; counsel first on flares after stopping.
 - Not spread by routine contact, shared meals or hugging; avoid stigmatizing restrictions.
 
 ---
@@ -307,4 +302,3 @@ Ultrasound + alpha-fetoprotein (AFP) about every 6 months: cirrhosis, higher-ris
 6. [[aasld-ast-2025-liver-transplant-graft-complications|AASLD/AST 2025: Practice Guideline on Adult Liver Transplantation — Diagnosis and Management of Graft-Related Complications]]
 7. [[aasld-2012-liver-transplant-long-term|AASLD/AST 2012: Long-Term Management of the Successful Adult Liver Transplant]]
 8. [[aasld-easl-2026-aclf-global-consensus|AASLD/EASL/APASL/ALEH/SOLDA 2026 Global Multisociety Consensus on ACLF Definitions]]
-9. [[easl-2025-autoimmune-hepatitis|EASL Clinical Practice Guidelines on the management of autoimmune hepatitis (2025)]]

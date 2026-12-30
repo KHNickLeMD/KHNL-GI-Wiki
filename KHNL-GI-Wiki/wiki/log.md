@@ -6,6 +6,20 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-30] lint | Quality review ($10 cap) — re-review rows
+
+**Skipped:** queue top 10 (gallbladder-cancer, somatostatin-analogs, igg4-related-cholangitis, GEP-NETs, HDGC, colorectal-cancer, li-rads, gastric-adenocarcinoma, cholangiocarcinoma, esophageal-cancer) all cite an NCCN source page that cannot be verified (EULA bars LLM use; awaiting Nick's decision). Worked the first non-NCCN `re-review` rows instead.
+
+**Pages reviewed + verified:**
+
+- [[hepatitis-d]] — 2,660→~2,540 w. Post-transplant prophylaxis now led by AASLD/AST 2025 Rec 60 (HBIG + first-line NA; source added), EASL only fills HBIG schedule/target; added EASL untreated-CHD monitoring (every 6–12 mo); HCC-first line, bulevirtide relapse (after 24 wk, phase 2), peg-IFN relapse "up to 9 y" (AGA, was 9–10), lonafarnib status fixed; stale ECLIPSE / discontinued lambda row cut. Check: ~120 claims, 3 minor (responder-survival hedge, week-24 non-response definition, EASL "HBIG cessation → trials") fixed. Copies: `index.md` row stated EASL "no threshold" as the rule → US indication first; maintainer phrase removed from the easl-2023 index row; card 9–10 y → 9 y.
+- [[chronic-hepatitis-b]] — 3,020→2,890 w (file). Fixed: AASLD 2018 "monitoring only" history claim (2018 also treated ≥F2/≥A3/persistent ALT + DNA ≥2,000); HCC surveillance after HBsAg loss = selected persons only; steroid duration "<1 wk" → "≤1 wk" (AGA 2025 Table 6); nipple caveat re-credited to ACG text; added immune-tolerant ≥2 normal ALTs ≥6 mo apart, fibrosis by biopsy or NIT, horizontal-transmission stop rule, ACLF "not delayed solely". Cut non-US EASL AIH bullet + source and EASL/APASL stop sentence (AGA/AASLD cover both), duplicate callout. Check: ~135 claims, 0 findings. Card copies: Rec 4 Back Extra "2018 advised monitoring only" corrected; non-US EASL/APASL stop sentence removed.
+- [[chronic-idiopathic-constipation]] — ~2,900 w file (body ~2,600). Fixed: defecatory-disorder symptoms do not discriminate (ACG 2021); stimulant callout "safe" → "reasonable, data limited" (AGA–ACG Table 1); PEG fiber trial "in mild constipation"; psyllium 7–20 g/d = mean effective doses (Rome V); endometriosis "may coexist", not a cause (AGA 2026); defecography conditions (BPA 6) and missing BPA 7–8 added; tenapanor off-label for CIC; ASGE "Rec 3" → "Recs 2–3". Rome III vs V table → one "what changed" line (criteria owned by [[chronic-constipation]]); defecatory conservative measures → link to [[defecation-disorders]]; wiki-made R16–R20 cecostomy labels cut. Check: ~110 claims, 1 minor (BPA 2 applies to "most" patients) fixed. Card: [9d7fcb] fiber-by-stool-form orphaned here → moved to defecation-disorders [dd0020] (Draft), retired here.
+
+**Cost/notes:** 3 sonnet reviews in parallel + 3 sonnet checks ≈ $7.3 incl. main-thread copy fixes. Next non-NCCN `re-review` rows: colorectal-esd, intragastric-balloon, high-resolution-manometry.
+
+---
+
 ## [2026-12-30] lint | Lint pass ($10 cap) — stalest-page validation
 
 **Ingest:** nothing new to ingest. `git pull --rebase` up to date; `git status` shows no untracked `raw/` files; no `raw/` commits since 2026-12-28; no source page carries `ingest: partial`. Raw audit (every `raw/` file vs source-page `raw:` lines): unreferenced files are only the known set — 3 NCCN (EULA), IANS 2024 (no text layer), 7 USMSTF twins, 2 Aloysius PNGs (already ingested as [[aloysius-2026-ercp-timing-septic-shock-cholangitis]]). Backlog mode stays off.
