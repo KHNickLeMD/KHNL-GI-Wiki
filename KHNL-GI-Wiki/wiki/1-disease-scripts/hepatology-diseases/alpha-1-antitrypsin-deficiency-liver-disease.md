@@ -3,9 +3,9 @@ title: "Alpha-1 Antitrypsin Deficiency–Associated Liver Disease"
 category: disease-script
 tags: [alpha-1-antitrypsin, aatd, aatd-ld, serpina1, pizz, liver-fibrosis, noninvasive-testing, vcte, cirrhosis, genetic-liver-disease]
 created: 2026-11-09
-updated: 2026-11-28
-quality_reviewed: 2026-11-26
-verified: 2026-11-26
+updated: 2026-12-31
+quality_reviewed: 2026-12-31
+verified: 2026-12-31
 sources: [aga-aasld-easl-2026-aatd-liver-disease, easl-2024-genetic-cholestatic-liver-diseases]
 ---
 
@@ -35,7 +35,7 @@ sources: [aga-aasld-easl-2026-aatd-liver-disease, easl-2024-genetic-cholestatic-
 
 > **AATD-LD = adults with the PiZZ genotype who exhibit recurrently elevated liver enzymes (aspartate aminotransferase [AST], alanine aminotransferase [ALT], or γ-glutamyl transferase [GGT]) and/or evidence of significant liver fibrosis (stage ≥2 on a 0–4 scale).**
 
-- Fibrosis limb: proposed **liver stiffness measurement (LSM) cutoff 8 kPa by vibration-controlled transient elastography (VCTE)**
+- Fibrosis limb: proposed **liver stiffness measurement (LSM) cutoff ≥8 kPa by vibration-controlled transient elastography (VCTE)**
 - Alpha-1 antitrypsin deficiency (AATD) itself is a rare inherited disorder of the **SERPINA1** gene — **autosomal codominant**, producing reduced serum levels and dysfunctional forms of the alpha-1 antitrypsin (AAT) protein
 - The **Z allele** (**Glu342Lys** substitution) is the most common pathogenic variant
 - **Pathogenesis is a toxic gain-of-function**: misfolded AAT accumulates in the hepatocyte endoplasmic reticulum → cellular stress, inflammation, fibrosis — a **different mechanism from the lung disease** (protease–antiprotease imbalance)
@@ -71,7 +71,7 @@ sources: [aga-aasld-easl-2026-aatd-liver-disease, easl-2024-genetic-cholestatic-
 
 - **PiMZ and PiSZ patients often have additional comorbid conditions** — diabetes, obesity, or excessive alcohol use — noted at the time clinical liver disease is diagnosed
 - **Some variants, such as null variants, may produce no protein and have no liver risk.** About **5% of those with AAT <57 mg/dL and severe AATD-LD have non-Z alleles** and may not produce misfolded AAT in the liver
-- Whether PiMZ and PiSZ belong inside the AATD-LD definition is **deliberately left open** — future trials modifying the Z protein will show how often these genotypes improve ([[aga-aasld-easl-2026-aatd-liver-disease]])
+- Whether PiMZ and PiSZ belong within AATD-LD is **unresolved** — needs trials of Z-protein modification ([[aga-aasld-easl-2026-aatd-liver-disease]])
 
 ---
 
@@ -87,7 +87,7 @@ sources: [aga-aasld-easl-2026-aatd-liver-disease, easl-2024-genetic-cholestatic-
 
 ## Diagnostics
 
-Four steps: identify the at-risk patient, screen the **serum AAT level**, confirm by **genotype**, then stage fibrosis **non-invasively**. Liver specialists should detect and manage AATD-LD early; pulmonologists should evaluate AATD patients for liver disease ([[aga-aasld-easl-2026-aatd-liver-disease]]).
+Liver specialists should detect and manage AATD-LD early; pulmonologists should evaluate AATD patients for liver disease ([[aga-aasld-easl-2026-aatd-liver-disease]]).
 
 ```mermaid
 flowchart TD
@@ -114,17 +114,17 @@ flowchart TD
 
 - **The diagnostic evaluation of chronic liver disease should include a serum AAT level** — inexpensive, and typically abnormal in severe deficiency genotypes (e.g., ZZ). Interpretation bands: Step 2 above
 - **Severe AATD-LD (PiZZ) is almost certain to be below 11 μM (57 mg/dL)**
-- [[easl-2024-genetic-cholestatic-liver-diseases|EASL 2024]] (older, European) uses **50 mg/dL (9.2 µmol/L)** as the cut-off that raises suspicion of severe AATD (weak); the 2026 bands above govern
+- [[easl-2024-genetic-cholestatic-liver-diseases|EASL 2024]] (older, European) uses a different triage cut-off, **50 mg/dL (9.2 µmol/L)**, to raise suspicion of severe AATD (weak); the 2026 bands govern
 
-> [!pitfall] AAT is an acute-phase reactant — check it when CRP is normal
-> Serum levels can read normal under physiologic stress, and some patients with chronic liver disease carry a persistent slight C-reactive protein (CRP) elevation. **Measure the level in the absence of systemic inflammation**, and remember a **PiMZ patient may have a normal AAT level** — that one needs a genotype ([[aga-aasld-easl-2026-aatd-liver-disease]]).
+> [!pitfall] A normal AAT level can mislead
+> AAT is an acute-phase reactant; ideally measure it without systemic inflammation (normal C-reactive protein [CRP]; some chronic liver disease patients have persistent slight elevation). A **PiMZ patient may have a normal level** — genotype to diagnose ([[aga-aasld-easl-2026-aatd-liver-disease]]).
 
 ### Genotyping
 
 - **Recommended for all adults with liver disease and a low AAT level**; **genotyping is necessary** to comprehensively determine carrier genotypes (MZ), and is the **preferred** confirmatory test
 - **Phenotyping by isoelectric focusing** is the alternative, depending on local availability
 - Z heterozygosity (most commonly PiMZ) may contribute to progression, particularly with cofactors → genotype also matters for **family testing and risk stratification in mild AAT deficiency**
-- More expensive than the level, but embraced by many liver centers. An **experienced AATD center** should be involved for genotyping, family counseling, and management
+- Involve an **experienced AATD center** for genotyping, family counseling, and management
 
 ### Fibrosis Staging
 
@@ -142,7 +142,7 @@ Stage every PiZZ patient non-invasively — **blood-based and imaging-based**, w
 | VCTE LSM | Risk stratum | Next step (Figure 2) | Repeat LSM |
 |---|---|---|---|
 | **<8 kPa** | **Low** — significant fibrosis unlikely | — | **Every 2–3 y** |
-| **8–15 kPa** | **Intermediate** — likely significant to advanced fibrosis | *Consider liver biopsy for definitive diagnosis*; consider clinical trials | **Every 1–2 y** |
+| **8–15 kPa** | **Intermediate** — likely significant to advanced fibrosis | Consider liver biopsy for definitive diagnosis; consider clinical trials | **Every 1–2 y** |
 | **≥15 kPa**, compensated | **High** risk of MALOs — likely cirrhosis | Consider clinical trials | **Annually** |
 | **≥15 kPa**, decompensated cirrhosis | High | Monitor for portal hypertension and HCC; **evaluate early for liver transplantation** | — |
 
@@ -166,20 +166,20 @@ Stage every PiZZ patient non-invasively — **blood-based and imaging-based**, w
 
 - **Repeat LSM by stratum** (table above); current evidence does not allow firm recommendations on repeat intervals
 - **Individualize** the interval for fibrosis cofactors — in particular **obesity**, and potentially diabetes; alcohol use may also be considered
-- **Longitudinal NIT reassessment during routine pulmonary follow-up** may offer a practical way to keep the liver monitored
-- **LSM >15 kPa (advanced chronic liver disease)** → yearly VCTE **plus** HCC surveillance and portal hypertension management
+- **LSM >15 kPa** (advanced chronic liver disease) → yearly VCTE **plus** HCC surveillance and [[portal-hypertension|portal hypertension]] management, per recommendations for [[cirrhosis]] of any etiology (see also [[hepatocellular-carcinoma]])
 - **[[obesity|Obesity]]** is an important lifestyle-intervention target in AATD-LD (evidence limited to its link with NIT-assessed fibrosis in observational studies)
 - **Alcohol:** caution all patients about the risks; **anyone who is a candidate for treatment should completely and permanently stop drinking**
+- **Smoking:** include in lifestyle counseling with obesity and alcohol ([[easl-2024-genetic-cholestatic-liver-diseases|EASL 2024]], strong)
+- **Children** (limited 2026 comment): regular or annual lifelong follow-up of liver abnormalities, including NITs, is reasonable; refer those with ZZ for a baseline adult pulmonary evaluation at age 18
 
 ### Cirrhosis Care and Transplantation
 
-- **HCC surveillance and [[portal-hypertension|portal hypertension]] management follow published recommendations for cirrhosis of any etiology** — see [[cirrhosis]] and [[hepatocellular-carcinoma]]
 - **Early consideration for [[liver-transplantation|liver transplantation]] is warranted in decompensated AATD-LD**; transplantation is the **only curative option**
 - **Any patient with decompensation** — ascites, variceal bleeding, or hepatic encephalopathy — **should be evaluated promptly** to allow timely listing and optimize pretransplant care
 - **Early referral to a center with expertise in both transplant hepatology and AATD-LD is strongly recommended**; post-transplant complication risk may be higher than in other etiologies, and transplantation is challenging with concurrent pulmonary disease
 - **Donor livers** ([[easl-2024-genetic-cholestatic-liver-diseases|EASL 2024]]; the 2026 guidance does not address donors):
   - **PiZZ livers should not be used as donor organs** (strong)
-  - **Living donation from PiMZ donors** only when other suitable organs are lacking **and** the donor has no signs of liver injury (weak); outcome data are mixed — use restrictively in **obese** and **paediatric** recipients
+  - **Living donation:** PiMZ organs only when other suitable organs are lacking **and** the donor has no signs of liver injury (weak); outcome data are mixed — use restrictively in **obese** and **paediatric** recipients
 
 ### Drug Therapy
 
@@ -192,11 +192,11 @@ Stage every PiZZ patient non-invasively — **blood-based and imaging-based**, w
 | Liver and lung | WVE-006 | RNA editing | Phase 1/2b |
 | Liver and lung | KRRO-110 | RNA editing | Phase 1/2a |
 | **Liver** | **Fazirsiran** | Small interfering RNA (silencing) | **Phase 3** |
-| Liver | BMN-349 | Chaperone — stabilizes monomeric Z-AAT to prevent polymerization | Phase 1 |
+| Liver | BMN-349 | Chaperone — stabilizes monomeric misfolded Z-protein (Z-AAT) to prevent polymerization | Phase 1 |
 | Lung | Kamada-AAT | AAT protein replacement | Phase 3 |
 | Lung | INBRX-101 | AAT protein replacement (bivalent Fc fusion) | Phase 2/3 |
 | Lung | Alvelestat | Neutrophil elastase inhibitor | Phase 2 |
-| Lung | KB-408 | Gene therapy (SERPINA1 via HSV-1 vector) | Phase 1 |
+| Lung | KB-408 | Gene therapy (SERPINA1 via herpes simplex virus 1 [HSV-1] vector) | Phase 1 |
 
 - Phase 2 studies of **fazirsiran** showed promise
 - Trial focus: PiZZ with **F2–F4** fibrosis for phase 3; patients with cirrhosis may be excluded depending on therapeutic class

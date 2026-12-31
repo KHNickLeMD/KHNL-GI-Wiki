@@ -3,13 +3,13 @@ title: "T-Cell–Mediated Rejection — Liver Transplant"
 category: disease-script
 tags: [t-cell-mediated-rejection, tcmr, acute-cellular-rejection, late-rejection, chronic-ductopenic-rejection, vanishing-bile-duct-syndrome, liver-transplant, rejection, banff, immunosuppression]
 created: 2026-11-18
-updated: 2026-11-26
+updated: 2026-12-31
 sources: [aasld-ast-2025-liver-transplant-graft-complications, aasld-2012-liver-transplant-long-term]
-verified: 2026-11-26
-quality_reviewed: 2026-11-26
+verified: 2026-12-31
+quality_reviewed: 2026-12-31
 ---
 
-Cellular rejection of a [[liver-transplantation|liver allograft]]. **Acute T-cell–mediated rejection (TCMR)**, also called acute cellular rejection, occurs in **10%–30%** of liver transplant (LT) recipients, usually within the **first 3 months**. For comparison, acute [[antibody-mediated-rejection-liver-transplant|antibody-mediated rejection (AMR)]] is rare in ABO-compatible recipients, chronic AMR occurs in <10%, and plasma cell-rich rejection (PCR) is reported in 3%–5% of recipients transplanted for indications other than autoimmune hepatitis (AIH) ([[aasld-ast-2025-liver-transplant-graft-complications]]). This page also covers **chronic ductopenic rejection (CDR)**, which can follow severe or recurrent acute rejection.
+Cellular rejection of a [[liver-transplantation|liver allograft]]. **Acute T-cell–mediated rejection (TCMR)**, also called acute cellular rejection, occurs in **10%–30%** of liver transplant (LT) recipients ([[aasld-ast-2025-liver-transplant-graft-complications]]). This page also covers **chronic ductopenic rejection (CDR)**.
 
 ## Contents
 - [[#Assessment]]
@@ -42,7 +42,7 @@ Cellular rejection of a [[liver-transplantation|liver allograft]]. **Acute T-cel
 
 ### Severity Assessment
 
-- Graded by the Banff **rejection activity index (RAI)** on the biopsy ([[aasld-ast-2025-liver-transplant-graft-complications]], Table 6 and Figure 3):
+- Graded by the Banff **rejection activity index (RAI)** on the biopsy (American Association for the Study of Liver Diseases (AASLD)/American Society of Transplantation (AST) 2025, Table 6 and Figure 3; [[aasld-ast-2025-liver-transplant-graft-complications]]):
 
 | Grade | RAI |
 |---|---|
@@ -57,7 +57,7 @@ Cellular rejection of a [[liver-transplantation|liver allograft]]. **Acute T-cel
 **By timing**
 
 - **Acute (early) TCMR** — usually within the first 3 months of LT.
-- **Late TCMR** — defined as occurring 6 months after LT (others define it as 3–12 months after LT) ([[aasld-ast-2025-liver-transplant-graft-complications]]). The 2012 guideline defined late rejection as onset more than 90 days after transplantation ([[aasld-2012-liver-transplant-long-term]]).
+- **Late TCMR** — defined as occurring 6 months after LT (others define it as 3–12 months after LT) ([[aasld-ast-2025-liver-transplant-graft-complications]]). The 2012 guideline used onset more than 90 days after transplantation ([[aasld-2012-liver-transplant-long-term]]); the 2025 definition governs.
 - **CDR** — also called vanishing bile duct syndrome; seen most commonly in the first year but may occur at any time ([[aasld-2012-liver-transplant-long-term]]).
 
 **By histology** — Banff criteria ([[aasld-ast-2025-liver-transplant-graft-complications]], Table 6):
@@ -78,10 +78,10 @@ Cellular rejection of a [[liver-transplantation|liver allograft]]. **Acute T-cel
 | | Risk factors |
 |---|---|
 | Late-onset cellular rejection ([[aasld-2012-liver-transplant-long-term]]) | Reduction of immunosuppression (iatrogenic or from noncompliance); pre-LT autoimmune liver disease; concurrent interferon |
-| CDR ([[aasld-ast-2025-liver-transplant-graft-complications]]) | Severe or recurrent episodes of acute rejection; young recipient age; male-to-female sex mismatch; history of AIH or biliary disease; non-Caucasian race; donor age older than 40 years; presence of donor-specific antibodies (DSA) |
-| Ductopenic rejection ([[aasld-2012-liver-transplant-long-term]]) | Recurrent and unresponsive cellular rejection; transplantation for autoimmune disease; exposure to interferon; loss of a previous graft to ductopenic rejection |
+| CDR, 2025 ([[aasld-ast-2025-liver-transplant-graft-complications]]) | Severe or recurrent episodes of acute rejection; young recipient age; male-to-female sex mismatch; history of autoimmune hepatitis (AIH) or biliary disease; non-Caucasian race; donor age older than 40 years; presence of donor-specific antibodies (DSA) |
+| CDR, 2012 ([[aasld-2012-liver-transplant-long-term]]) | Recurrent and unresponsive cellular rejection; transplantation for autoimmune disease; exposure to interferon; loss of a previous graft to ductopenic rejection |
 
-- TCMR and CDR occur more commonly in recipients transplanted for [[autoimmune-hepatitis|AIH]] than for other liver diseases.
+- TCMR and CDR occur more commonly in recipients transplanted for [[autoimmune-hepatitis|AIH]] than for other liver diseases ([[aasld-ast-2025-liver-transplant-graft-complications]]).
 - Recipients transplanted for [[primary-biliary-cholangitis|primary biliary cholangitis (PBC)]] are at higher risk of rejection, including late TCMR, which may complicate the diagnosis of recurrent PBC.
 - Recipients transplanted for [[primary-sclerosing-cholangitis|primary sclerosing cholangitis (PSC)]]: TCMR risk is higher, up to 70%, than with other LT indications; TCMR and multiple TCMR episodes are associated with recurrent PSC ([[aasld-ast-2025-liver-transplant-graft-complications]]).
 
@@ -89,9 +89,9 @@ Cellular rejection of a [[liver-transplantation|liver allograft]]. **Acute T-cel
 
 *Workup: see [[abnormal-liver-tests-after-liver-transplant]].*
 
-- **AMR** — acute and chronic criteria on its own page. Assess DSA in severe or steroid-resistant rejection (Rec 54, Strong, Level 3; [[aasld-ast-2025-liver-transplant-graft-complications]]).
-- **[[plasma-cell-rich-rejection|PCR]]** (formerly de novo AIH) — compared with acute TCMR: significantly greater plasma cell infiltrate, more common enrichment by immunoglobulin G4 (IgG4)-positive plasma cells, more prevalent central perivenulitis, increased incidence of DSA, and higher incidence of portal microvascular endothelial complement 4d deposition ([[aasld-ast-2025-liver-transplant-graft-complications]]). Criteria and treatment: [[liver-transplantation#Graft Rejection]].
-- **Late cellular rejection** — infection, recurrent and de novo autoimmune disease, and drug toxicity. It can be hard to tell from [[hepatitis-c|hepatitis C virus]] infection, and the two often coexist ([[aasld-2012-liver-transplant-long-term]]).
+- **[[antibody-mediated-rejection-liver-transplant|Antibody-mediated rejection (AMR)]]** — acute and chronic criteria on its own page. Assess DSA in severe or steroid-resistant rejection (Rec 54, Strong, Level 3; [[aasld-ast-2025-liver-transplant-graft-complications]]).
+- **[[plasma-cell-rich-rejection|Plasma cell-rich rejection (PCR)]]** (formerly de novo AIH) — compared with acute TCMR: significantly greater plasma cell infiltrate, more common enrichment by immunoglobulin G4 (IgG4)-positive plasma cells, more prevalent central perivenulitis, increased incidence of DSA, and higher incidence of portal microvascular endothelial complement 4d deposition ([[aasld-ast-2025-liver-transplant-graft-complications]]).
+- **Late cellular rejection** — infection, recurrent and de novo autoimmune disease, and drug toxicity. It can be hard to tell from [[hepatitis-c|hepatitis C virus (HCV)]] infection, and the two often coexist ([[aasld-2012-liver-transplant-long-term]]).
 - **Ductopenic rejection** — recurrent PBC or PSC, and drug toxicity ([[aasld-2012-liver-transplant-long-term]]).
 
 ## Diagnostics
@@ -104,7 +104,7 @@ Cellular rejection of a [[liver-transplantation|liver allograft]]. **Acute T-cel
 
 ### Peripheral Blood Biomarkers
 
-- Not a substitute for biopsy (Rec 41, above). Most are not approved for LT recipients and have not been validated.
+- Most are not approved for LT recipients and have not been validated.
 - **Intracellular ATP after CD4 cell activation** may be considered to determine the recipient's immunological status, risk of infection, and need for adjustment of immunosuppression (Rec 42, Weak, Level 3). For detecting acute rejection against liver biopsy, a meta-analysis reported sensitivity 65.6%, specificity 80.4%, and summary receiver operator curve 0.835, with significant heterogeneity among studies ([[aasld-ast-2025-liver-transplant-graft-complications]]).
 
 ## Therapeutics
@@ -114,7 +114,7 @@ Cellular rejection of a [[liver-transplantation|liver allograft]]. **Acute T-cel
 ```mermaid
 flowchart TD
     A(["TCMR"]) -- "Mild: RAI <4" --> B(["Augment existing immunosuppression"])
-    A -- "Moderate or severe: RAI 4–6 or RAI 7–9" --> C(["High-dose IV corticosteroids +<br/>augment existing immunosuppression"])
+    A -- "Moderate or severe: RAI 4–6 or RAI 7–9" --> C(["High-dose intravenous (IV)<br/>corticosteroids +<br/>augment existing immunosuppression"])
     C -- "No improvement; consider repeat biopsy" --> D(["High-dose IV corticosteroids<br/>or anti-thymocyte globulin"])
     D -- "No improvement and with graft failure" --> E(["Consider retransplantation"])
     class A start
@@ -127,24 +127,25 @@ flowchart TD
 *[[aasld-ast-2025-liver-transplant-graft-complications|AASLD/AST 2025 Liver Transplant Graft Complications]]*
 *TCMR = T-cell–mediated rejection · RAI = rejection activity index · IV = intravenous*
 
-- **Augmenting existing immunosuppression** on every rung includes switching cyclosporine → [[tacrolimus]], with or without adding another class of immunosuppressant (antimetabolite or mammalian target of rapamycin [mTOR] inhibitor). Late TCMR is treated the same as acute TCMR.
+- **Augmenting existing immunosuppression** on every rung includes switching cyclosporine → [[tacrolimus]], with or without adding another class of immunosuppressant (antimetabolite or mammalian target of rapamycin [mTOR] inhibitor).
 - **Mild, early or late — Rec 37 (Strong, Level 3):** augment existing immunosuppression. Mild acute TCMR may resolve without additional immunosuppression.
 - **Moderate or severe, early or late — Rec 38 (Strong, Level 3):** high-dose IV corticosteroids on top of augmentation, and consider adding another class if applicable.
   - Dose: eg, methylprednisolone **500–1000 mg IV daily for 1–3 days**, then a taper that varies among centers (eg, prednisone 40–80 mg daily, decreased by 10–20 mg decrements until tapered off).
   - Give infection prophylaxis concurrently with high-dose corticosteroids ([[liver-transplantation#Infection Prophylaxis and Treatment]]).
-  - Response: approximately **60%–90%** of acute TCMR responds to high-dose corticosteroids; rates may be lower for late TCMR.
+  - Response: approximately **60%–90%** of acute TCMR responds to high-dose corticosteroids.
 - **Refractory — Rec 39 (Strong, Level 4):** consider a second course of corticosteroids or lymphocyte-depleting therapy when there is no response to the initial course.
+- **HCV exception in 2012 (Rec 80, grade 1, level B):** moderate acute rejection → more maintenance immunosuppression + corticosteroid boluses; avoid lymphocyte-depleting drugs ([[aasld-2012-liver-transplant-long-term]]). 2025 Rec 39 states no HCV exception.
 - Reinforce adherence to immunosuppression ([[aasld-ast-2025-liver-transplant-graft-complications]]).
-- **2012 figures for late-onset cellular rejection:** in mild cases an increase in maintenance immunosuppression may be sufficient; in histologically moderate or severe cases the short course was methylprednisolone 500 mg/day or prednisolone 200 mg/day for 3 days, followed by an increase in baseline immunosuppression. A full response (return to normal liver tests) was seen in only about half; about 25% had a further episode of cellular rejection and about 25% developed ductopenic rejection ([[aasld-2012-liver-transplant-long-term]]).
+- **2012, late-onset cellular rejection (2025 dosing above governs):** moderate or severe → short course (eg, methylprednisolone 500 mg/day or prednisolone 200 mg/day for 3 days), then higher baseline immunosuppression. Full response (normal liver tests) in only about half; about 25% had further cellular rejection and about 25% developed ductopenic rejection ([[aasld-2012-liver-transplant-long-term]]).
 
 ### Chronic Ductopenic Rejection
 
 ```mermaid
 flowchart TD
-    A(["CDR"]) -- "On CSA" --> B(["Change to TAC"])
+    A(["CDR"]) -- "On cyclosporine (CSA)" --> B(["Change to tacrolimus (TAC)"])
     A -- "On TAC" --> C(["Optimize TAC levels"])
     B --> C
-    C --> D(["Consider MMF or mTOR inhibitor"])
+    C --> D(["Consider mycophenolate mofetil (MMF)<br/>or mTOR inhibitor"])
     D -- "No improvement and with graft failure" --> E(["Consider retransplantation"])
     class A start
     class B,C,D act
@@ -158,13 +159,13 @@ flowchart TD
 
 - **Treat early — Rec 43 (Strong, Level 4):** augment existing immunosuppression while there is **<50% bile duct loss or ductopenia** on biopsy, to maximize response and reversibility.
 - **On cyclosporine — Rec 44 (Strong, Level 3):** switch to tacrolimus if there are no contraindications. In a multicenter cohort, 70% of patients with CDR responded to the conversion.
-- **On tacrolimus monotherapy — Rec 45 (Weak, Level 4):** [[mycophenolate-mofetil|mycophenolate mofetil]] or an mTOR inhibitor may be added.
+- **On tacrolimus monotherapy — Rec 45 (Weak, Level 4):** [[mycophenolate-mofetil|MMF]] or an mTOR inhibitor may be added.
 - **Progressive despite adjustment — Rec 46 (Strong, Level 3):** consider retransplantation.
 - **Steroids and anti-thymocyte globulin have not been shown to be effective.**
 - **Prevention:** prevention and effective treatment of acute TCMR may reduce the risk of CDR. Reinforce adherence ([[aasld-ast-2025-liver-transplant-graft-complications]]).
 
 > [!pearl] Reversibility is decided on the biopsy
-> Response is more likely with bile duct loss in <50% of portal tracts, mild perivenular fibrosis, and portal tract hepatic arteriole loss in <25% of portal tracts ([[aasld-ast-2025-liver-transplant-graft-complications]]).
+> Early CDR may be reversible; response is more likely with bile duct loss in <50% of portal tracts, mild perivenular fibrosis, and portal tract hepatic arteriole loss in <25% of portal tracts ([[aasld-ast-2025-liver-transplant-graft-complications]]).
 
 ---
 

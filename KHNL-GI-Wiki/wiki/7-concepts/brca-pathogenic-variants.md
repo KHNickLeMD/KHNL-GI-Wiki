@@ -3,13 +3,13 @@ title: "BRCA1 / BRCA2 Pathogenic Variants"
 category: concept
 tags: [genetics, brca, hereditary-cancer, pancreatic-cancer]
 created: 2026-06-04
-updated: 2026-11-26
+updated: 2026-12-31
 sources: [asge-2022-pancreatic-cancer-screening, acg-2015-hereditary-gi-cancer, aga-2020-brca-crc-pancreatic-screening]
-verified: 2026-11-26
-quality_reviewed: 2026-11-26
+verified: 2026-12-31
+quality_reviewed: 2026-12-31
 ---
 
-BRCA1 and BRCA2 encode proteins of homologous-recombination DNA repair. Germline pathogenic variants cause **hereditary breast–ovarian cancer syndrome**, which [[acg-2015-hereditary-gi-cancer|American College of Gastroenterology (ACG) 2015]] lists among the syndromes conferring [[pancreatic-cancer|pancreatic ductal adenocarcinoma]] risk. In gastroenterology (GI), the decision they drive is whether to enter [[pancreatic-cancer-screening|pancreatic surveillance]] — and, per [[asge-2022-pancreatic-cancer-screening|American Society for Gastrointestinal Endoscopy (ASGE) 2022]], **family history is no longer required**.
+BRCA1 and BRCA2 encode proteins of homologous-recombination repair. Germline pathogenic variants cause **hereditary breast–ovarian cancer syndrome**, which [[acg-2015-hereditary-gi-cancer|American College of Gastroenterology (ACG) 2015]] lists among the syndromes conferring [[pancreatic-cancer|pancreatic ductal adenocarcinoma]] risk. In gastroenterology (GI), the decision they drive is whether to enter [[pancreatic-cancer-screening|pancreatic surveillance]] — and, per [[asge-2022-pancreatic-cancer-screening|American Society for Gastrointestinal Endoscopy (ASGE) 2022]], **family history is no longer required**.
 
 **Scope:** pancreatic and colorectal risk only. Breast/ovarian (and other non-GI) surveillance is not addressed by the GI guidelines and is not covered here.
 
@@ -47,14 +47,12 @@ Every parameter needed to start a carrier on surveillance ([[asge-2022-pancreati
 
 | | ASGE 2022 |
 |---|---|
-| **Rec 3a — BRCA2** | Screen vs no screening (**conditional, very low quality**) |
-| **Rec 3b — BRCA1** | Screen vs no screening (**conditional, very low quality**) |
+| **Rec 3a — BRCA2** | **Suggests** screening over no screening (**conditional, very low quality**) |
+| **Rec 3b — BRCA1** | **Suggests** screening over no screening (**conditional, very low quality**) |
 | **Family history required?** | **No** — for either gene |
 | **Start age (Rec 6a/6b)** | **Age 50** or **10 years earlier than the youngest relative with pancreatic cancer** (both genes) |
 | **Interval (Rec 4)** | **Annual** (conditional, very low quality) — models show localized → advanced progression can occur within 1 year |
 | **Modality (Rec 2)** | **[[endoscopic-ultrasound\|endoscopic ultrasound (EUS)]]**, **[[mri-mrcp\|magnetic resonance imaging (MRI)]]**, *or* EUS **alternating** with MRI — by patient preference and available expertise (conditional, very low quality). Choosing between them, and the lesion-based ladder that shortens the annual interval, are on [[pancreatic-cancer-screening]] |
-
-*Rec 5 is the general statement that start age varies by genetic condition; Rec 6 lists the ages themselves.*
 
 - Yield of screening in BRCA1/2 (8 studies, n=375, not reported separately by gene): **8.6%** (95% CI 4.5%–16.0%) for high-risk lesions. No BRCA1/2-specific harms data.
 
@@ -66,10 +64,10 @@ Every parameter needed to start a carrier on surveillance ([[asge-2022-pancreati
 | Source | Position |
 |---|---|
 | **[[asge-2022-pancreatic-cancer-screening\|ASGE 2022]]** (newer — **the position this page follows**) | Screen **all** BRCA1/2 carriers **regardless of family history**. Explicitly listed under "What Is New," noting previous guidelines limited screening to those with a family history |
-| [[aga-2020-brca-crc-pancreatic-screening\|AGA 2020]] (older; a commentary — no numbered advice or grades of its own; the GRADE labels here are CAPS's) | Expert opinion: consider screening carriers **with a family history** of pancreatic cancer — but the criteria differ between the bodies it cites. Cancer of the Pancreas Screening (CAPS) Consortium: **93% consensus** to screen BRCA2 carriers with **≥1 affected first-degree relative, or ≥2 affected relatives of any degree** (Grading of Recommendations Assessment, Development and Evaluation [GRADE] 2); **no consensus** for BRCA1 carriers with ≥1 affected first-degree relative (GRADE 3). National Comprehensive Cancer Network (NCCN): an affected **first- *or* second-degree** relative, either gene. A carrier can be eligible under one and not the other |
+| [[aga-2020-brca-crc-pancreatic-screening\|AGA 2020]] (older; a commentary — no numbered advice or grades of its own; its consensus and grade labels are quoted from another body) | Expert opinion: consider screening carriers **with a family history** of pancreatic cancer — but the criteria differ between the bodies it cites. Cancer of the Pancreas Screening (CAPS) Consortium: **93% consensus** to screen BRCA2 carriers with **≥1 affected first-degree relative, or ≥2 affected relatives of any degree** (Grading of Recommendations Assessment, Development and Evaluation [GRADE] 2, as assigned by CAPS); **no consensus** for BRCA1 carriers with ≥1 affected first-degree relative (GRADE 3). National Comprehensive Cancer Network (NCCN): an affected **first- *or* second-degree** relative, either gene. A carrier can be eligible under one and not the other |
 | [[acg-2015-hereditary-gi-cancer\|ACG 2015]] (older) | Rec 22: "Because of a lower relative risk … surveillance should be **limited to mutation carriers with a first- or second-degree relative affected with pancreatic cancer**" (conditional, very low quality) |
 
-ASGE's rationale for dropping the requirement: family-history data in the risk studies were limited; several studies found **no association** between family history and pancreatic cancer risk in BRCA1/2; and in 71 BRCA-associated pancreatic cancers, a first- or second-degree family history was present in only **33%** — **almost 2 in 3 cancers would have been missed** by a family-history-gated strategy. Family history records are also incomplete, inaccurate, or uninformative in small families.
+ASGE's rationale for dropping the requirement: family-history data in the risk studies were limited; several studies found **no association** between family history of cancer and increased pancreatic cancer risk in BRCA1/2; and in 71 BRCA-associated pancreatic cancers, a first- or second-degree family history was present in only **33%** — **almost 2 in 3 cancers would have been missed** by a family-history-gated strategy. Family history records are also incomplete, inaccurate, or uninformative in small families.
 
 - **Where the guidelines agree:** start age **50, or 10 years before the youngest affected relative**, and **annual** imaging — ACG 2015 Rec 23: EUS **and/or** MRI of the pancreas annually from age 50 years, or 10 years younger than the earliest pancreatic cancer in the family ([[peutz-jeghers-syndrome|Peutz-Jeghers syndrome]] from 35).
 - **Setting:** ACG 2015 (Rec 22) places surveillance ideally in experienced centers, multidisciplinary and under research conditions; AGA 2020 in a high-volume center, preferably in a research setting. ASGE 2022 states no such requirement.
@@ -87,7 +85,7 @@ ASGE's rationale for dropping the requirement: family-history data in the risk s
 - **Case-control studies** (5 large, Ashkenazi Jewish or Polish founder variants): no increased CRC risk overall; the largest found BRCA1 carriers' CRC at a younger mean age (**57.0 vs 64.0 years**, *P* = .05).
 - **Cohort studies mixed:** one cohort of 7015 female carriers found no increase overall but an SIR of **4.76** (95% CI 2.21–9.0) in BRCA1 carriers **aged 30–49**; another found colon cancer risk raised (RR 2.03) but rectal cancer risk reduced (RR 0.23).
 - **BRCA1/2 variants among CRC patients:** early-onset **1.3%**, high-risk **0.2%**, unselected **1.0%** — above chance, but **not proof of a causative role**.
-- **Limits:** no study had data on CRC screening exposure; wide CIs; the young-onset signal rests on a subgroup analysis of a single study.
+- **Limits:** cohort studies lacked data on CRC screening exposure; wide CIs; in the cohort studies, the young-onset signal rests on a subgroup analysis of a single study.
 
 ## Colorectal Screening Decision
 

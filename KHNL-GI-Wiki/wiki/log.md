@@ -6,6 +6,20 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-31] lint | Quality review ($10 cap) — release sweep
+
+**Queue:** top 16 rows cite NCCN (EULA — skipped). Took the cheapest `re-review` rows (1–3 sources) so each page could finish its Verification check on this budget.
+
+**Pages:**
+
+- [[ibd-in-older-adults]] — sonnet re-review against AGA 2021 CPU (all 8 pp; Figures 1–2 rendered). Force restored to the CPU's hedged wording (10 lines): lower-risk agents "may be preferred"; combination therapy "may be appropriate" in severe disease; anti-TNF monotherapy preferred "in others, particularly" frail; stool testing "may be appropriate"; thiopurine hepatotoxicity "may be" more frequent; pouch outcomes "may" be worse; nutrition optimization "may be important"; combination-stop HR comparator added. Added: anti-TNF infection risk vs older non-biologic controls (OR 3.60), tofacitinib serious infections vs placebo. Gate: 0 ABSENT/OTHER, 3 NOMATCH = multi-claim table rows (numbers in source). Fresh sonnet check (~95 claims): 2 minor fixed — "when possible" restored on BPA Treatment 3 induction steroid preference; "may be more prudent" on disease characteristics vs chronologic age. Stamped.
+- [[t-cell-mediated-rejection-liver-transplant]] — sonnet re-review against AASLD/AST 2025 (Table 6, Figure 3 rendered) + AASLD 2012. No fidelity errors. Surfaced conflict: 2012 Rec 80 avoids lymphocyte-depleting agents for moderate acute rejection in HCV recipients; 2025 Rec 39 offers them for refractory rejection with no HCV exception. 2012 late-rejection definition/dosing marked superseded by 2025. Cut duplicates (AMR/plasma-cell-rich frequencies owned by their pages, repeated timing/late-treatment lines). Gate 0 flags. Fresh sonnet check (~100 claims): no findings. Stamped.
+- [[alpha-1-antitrypsin-deficiency-liver-disease]] — sonnet re-review against AGA/AASLD/EASL 2026 (Figure 2 rendered) + EASL 2024. Fixed: fibrosis-limb cutoff "≥8 kPa" (was "8 kPa"); AAT-level callout softened to "ideally" measure without systemic inflammation (source "Optimally"). Added: smoking counselling (EASL 2024 strong, gap-fill); pediatric lifelong liver follow-up and baseline adult lung evaluation at 18 in ZZ (2026 p11). Condensed duplicates. Gate 0 flags. Fresh sonnet check (~100 claims): no findings (source itself uses >15 kPa in text vs ≥15 in Figure 2/Table 4 — page follows each). Stamped. **Card copy:** AATD card Back Extra "8 kPa" → "≥8 kPa".
+- [[brca-pathogenic-variants]] — sonnet re-review against AGA 2020, ASGE 2022 (rec table rendered p3–4), ACG 2015. Fixed: ASGE rationale "no association between family history *of cancer* and *increased* risk"; AGA limits — *cohort* studies lacked screening-exposure data; ASGE Rec 3a/3b cells now say "Suggests screening". Abbreviation order fixed in contradiction table. Gate: 1 NOMATCH (multi-claim table cell). Fresh sonnet check (~70 claims): 1 minor fixed — young-onset single-study limit scoped to the cohort studies. Stamped.
+- Copy greps (wiki + /cards) for every fixed wording: source pages already correct; only the AATD card copy needed a fix.
+
+---
+
 ## [2026-12-31] lint | Lint pass ($10 cap) — stalest-page validation
 
 **Ingest:** nothing to ingest. `git pull --rebase` up to date; `git status` clean (no untracked `raw/` files); no source page carries `ingest: partial`. Raw audit (every `raw/` file vs source-page `raw:` lines): unreferenced files are only the known set — 3 NCCN (EULA), IANS 2024 (no text layer), 7 USMSTF twins (incl. `ASGE 2025 Bowel Preparation Quality.pdf` = twin of [[usmstf-2025-bowel-prep]]), gated lectures. Backlog mode stays off.
