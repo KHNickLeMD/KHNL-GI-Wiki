@@ -3,9 +3,9 @@ title: "AKI in Cirrhosis (including HRS-AKI)"
 category: disease-script
 tags: [aki, cirrhosis, hrs, hepatorenal-syndrome, albumin, terlipressin, liver]
 created: 2026-05-15
-updated: 2026-11-26
+updated: 2026-12-31
 quality_reviewed: 2026-11-25
-verified: 2026-11-26
+verified: 2026-12-31
 sources: [aga-2022-aki-cirrhosis, aga-2024-vasoactive-albumin-cirrhosis, aasld-2024-aclf, aasld-easl-2026-aclf-global-consensus, adqi-ica-2024-aki-cirrhosis]
 ---
 
@@ -71,25 +71,13 @@ ICA staging, [[aga-2022-aki-cirrhosis]] Figure 1. Stage 1 is bounded by a **mult
 
 ### Classification / Typing
 
-**Common pathophysiology:** splanchnic vasodilatation → low effective arterial blood volume → renin-angiotensin-aldosterone system, sympathetic nervous system and arginine vasopressin activated → renal sodium retention, impaired solute-free water excretion, renal vasoconstriction.
-
 #### Updated ICA Nomenclature (replaces HRS Type 1 / Type 2)
 
 | Old term | Current term | Definition ([[aga-2022-aki-cirrhosis]] Table 1) |
 |---|---|---|
 | Hepatorenal syndrome (HRS) type 1 (SCr doubling within 2 wk to >2.5 mg/dL) | **HRS–acute kidney injury (HRS-AKI)** | Criteria below |
-| HRS type 2 (gradual SCr rise to >1.5 mg/dL) | **HRS–nonacute kidney injury (HRS-NAKI): HRS–acute kidney disease (HRS-AKD)** | eGFR **<60 mL/min/1.73 m² for <3 mo**, or SCr rise **≥1.5× baseline within 3 mo**, no other cause of kidney disease |
+| HRS type 2 (gradual SCr rise to >1.5 mg/dL) | **HRS–nonacute kidney injury (HRS-NAKI): HRS–acute kidney disease (HRS-AKD)** | Two listed criteria (the table does not say whether both are needed): eGFR **<60 mL/min/1.73 m² for <3 mo** with no other cause of kidney disease; SCr rise **≥1.5× baseline within 3 mo** |
 | | **HRS-NAKI: HRS–chronic kidney disease (HRS-CKD)** | eGFR **<60 mL/min/1.73 m² for ≥3 mo**, no other cause of kidney disease |
-
-#### Types of AKI in Cirrhosis
-
-| Type | Key feature ([[aga-2022-aki-cirrhosis]] BPA 3) | Distinguishing findings |
-|---|---|---|
-| **Hypovolemic** | Most common cause; volume responsive | SCr falls to **≤0.3 mg/dL of baseline** with volume replacement |
-| **Acute tubular necrosis (ATN)** | Structural | Fractional excretion of sodium (FENa) >1%; tubular-injury biomarkers raised ([[#Urine Studies]]) |
-| **HRS-AKI** | Functional — intense renal arteriolar vasoconstriction; persists despite volume repletion | No response; bland urine microscopy |
-| **HRS-AKD** | Functional, <3 months, HRS-AKI criteria not met | — |
-| **Postrenal** | Rare | — |
 
 #### HRS-AKI Diagnostic Criteria (Current ICA/AGA 2022)
 
@@ -103,6 +91,7 @@ All required ([[aga-2022-aki-cirrhosis]] Table 1):
 6. No structural kidney injury: no proteinuria **>500 mg/d**, no hematuria **>50 red blood cells per high-power field**, normal renal ultrasound
 
 - ⚠ [[aasld-2024-aclf|AASLD 2024]] Table 3 also requires **Stage 2 AKI or higher** as an HRS-AKI criterion; AGA 2022 does not.
+- ⚠ ADQI-ICA 2024 (international; does not override the above): no improvement within **24 h** of adequate volume resuscitation (when clinically indicated), **no mandatory 48-h albumin** challenge, and HRS-AKI may coexist with tubular injury, proteinuria or pre-existing chronic kidney disease (CKD).
 
 ---
 
@@ -110,12 +99,15 @@ All required ([[aga-2022-aki-cirrhosis]] Table 1):
 
 *Workup: see [[ascites]].*
 
-- **Hypovolemic AKI** — diarrhea (adjust [[lactulose]]), gastrointestinal (GI) bleeding, excessive diuretics, large-volume paracentesis without albumin
-- **HRS-AKI** — commonest trigger [[spontaneous-bacterial-peritonitis|spontaneous bacterial peritonitis (SBP)]]
-- **ATN** — structural; nephrotoxins (NSAIDs, radiographic contrast)
-- **HRS-AKD** — functional, <3 months, HRS-AKI criteria not met
-- **Postrenal obstruction** — rare in cirrhosis
-- **AKI within ACLF** — kidney failure as one organ failure ([[acute-on-chronic-liver-failure]])
+| Type ([[aga-2022-aki-cirrhosis]] BPA 3 and text) | Causes / features | Distinguishing findings |
+|---|---|---|
+| **Hypovolemic** (most common) | Fluid losses (replace them — BPA 5) | Volume responsive: SCr returns to within **0.3 mg/dL of baseline** |
+| **Acute tubular necrosis (ATN)** | Structural kidney injury | Urine indices and biomarkers ([[#Urine Studies]]) |
+| **HRS-AKI** | Functional renal vasoconstriction; commonest cause [[spontaneous-bacterial-peritonitis\|spontaneous bacterial peritonitis (SBP)]] | Persists despite volume repletion; bland urine |
+| **HRS-AKD** | Functional, <3 months, HRS-AKI criteria not met | — |
+| **Postrenal** | Rare | — |
+
+- AKI may also be one organ failure within [[acute-on-chronic-liver-failure|ACLF]]
 
 ---
 
@@ -123,9 +115,9 @@ All required ([[aga-2022-aki-cirrhosis]] Table 1):
 
 ### Initial Workup
 
-- **History (mandatory):** nephrotoxic drugs, [[nonselective-beta-blockers|nonselective beta-blocker]], radiographic contrast, diuretics, lactulose, excess alcohol, infection, vomiting, diarrhea, hematemesis, melena
+- **History:** nephrotoxins, contrast, [[nonselective-beta-blockers|nonselective beta-blocker]], diuretics, [[lactulose]], alcohol, infection, vomiting, diarrhea, hematemesis, melena
 - **Exam:** infection (cellulitis, pneumonia), volume status, hepatic and extrahepatic organ failure
-- **Urinalysis** for hematuria, proteinuria, abnormal sediment (excludes structural disease)
+- **Urinalysis:** hematuria, proteinuria, abnormal sediment (structural disease)
 - **Daily SCr** to stage AKI
 
 ### Infection Workup (Mandatory — BPA 4)
@@ -142,14 +134,14 @@ All required ([[aga-2022-aki-cirrhosis]] Table 1):
 | FENa | **<1%** (prerenal, incl. HRS) | **>1%** (structural, e.g. ATN) |
 | Fractional excretion of urea (FEUrea) | **<28.16%** separates HRS from non-HRS (sensitivity 75%, specificity 83%; small retrospective study) | — |
 
-- **FENa is unreliable in cirrhosis:** FENa <1% had sensitivity 100% but specificity **14%** for prerenal AKI; no correlation with biopsy etiology in transplant-list patients.
-- **FEUrea** is not modified by diuretics → may discriminate HRS from prerenal azotemia or ATN better; may be used in the HRS-AKI differential ([[aga-2022-aki-cirrhosis]]).
+- **FENa is unreliable in cirrhosis:** <1% had sensitivity 100% but specificity **14%** for prerenal AKI
+- **FEUrea** is not modified by diuretics → may discriminate better; may be used in the HRS-AKI differential ([[aga-2022-aki-cirrhosis]])
 
 ### Renal Biomarkers
 
-- **Neutrophil gelatinase–associated lipocalin (NGAL):** most studied; urinary beats serum when measured 2 days after a fluid challenge. Always much lower in HRS-AKI than ATN (even unresponsive HRS-AKI). Cutoff **220–244 µg/g creatinine** best separates ATN from prerenal/HRS; not widely available in the US.
-- **Cystatin C:** more accurate GFR estimate, less influenced by age and diabetes than SCr; cystatin C + creatinine has the least bias in cirrhosis (few patients with ascites or on the transplant list studied).
-- **Tubular injury markers** — kidney injury molecule 1 (KIM-1), N-acetyl-β-D-glucosaminidase, α-glutathione S-transferase, interleukin-18, α1- and β2-microglobulin, retinol binding protein: the **more that are elevated, the likelier ATN**.
+- **Neutrophil gelatinase–associated lipocalin (NGAL):** urinary better than serum, measured 2 days after fluid challenge; **220–244 µg/g creatinine** best separates ATN from prerenal/HRS; not widely available in the US
+- **Cystatin C:** more accurate GFR estimate than SCr; cystatin C + creatinine has the least bias (few patients with ascites or on the transplant list studied)
+- **Tubular injury markers** (e.g., kidney injury molecule 1 [KIM-1], interleukin-18): the **more that are elevated, the likelier ATN**
 
 ### Imaging
 
@@ -157,7 +149,8 @@ All required ([[aga-2022-aki-cirrhosis]] Table 1):
 
 ### Volume Challenge (Diagnostic and Therapeutic)
 
-- **20%–25% albumin 1 g/kg/day, max 100 g/day, for 2 consecutive days**, after diuretic withdrawal ([[aga-2022-aki-cirrhosis]] Table 1 and text; [[aga-2024-vasoactive-albumin-cirrhosis|AGA 2024]] BPA 8 — albumin is the volume expander of choice; [[aasld-2024-aclf|AASLD 2024]] Guidance Statement [GS] 23 gives the same dose for 48 h; its text specifies 25% albumin)
+- **20%–25% albumin 1 g/kg/day, max 100 g/day, for 2 consecutive days**, after diuretic withdrawal ([[aga-2022-aki-cirrhosis]]; [[aasld-2024-aclf|AASLD 2024]] Guidance Statement [GS] 23, 48 h)
+- Albumin is the volume expander of choice with ascites and AKI ([[aga-2024-vasoactive-albumin-cirrhosis|AGA 2024]] BPA 8)
 - SCr falls to **≤0.3 mg/dL of baseline** → hypovolemic AKI
 - No response → HRS-AKI if the other criteria are met
 - Significant blood loss → red cell transfusion to hemoglobin **≥8 g/dL**; avoid overtransfusion
@@ -192,7 +185,7 @@ flowchart TD
 *[[aga-2022-aki-cirrhosis|AGA 2022: Diagnosis and Management of AKI in Cirrhosis]]*
 *SCr = serum creatinine · AKI = acute kidney injury · ATN = acute tubular necrosis · HRS = hepatorenal syndrome · RRT = renal replacement therapy*
 
-- **Risk-factor management** (Figure 1 footnote) = hold diuretics, β-blockers and nephrotoxic drugs; stop NSAIDs; treat infection and other precipitants; expand plasma volume as required. Monitor fluid status closely whenever albumin is given (pulmonary edema).
+- **Risk-factor management** (Figure 1 footnote) = hold diuretics, β-blockers and nephrotoxic drugs; stop NSAIDs; treat infection and other precipitants; expand plasma volume as required
 
 ### Prevention
 
@@ -201,7 +194,8 @@ flowchart TD
 - Avoid nephrotoxic drugs — NSAIDs, angiotensin-converting enzyme inhibitors, angiotensin II receptor blockers
 - Avoid excessive or unmonitored diuretics or nonselective beta-blockade; check SCr and electrolytes on diuretics
 - No large-volume paracentesis without albumin — dose per litre on [[paracentesis]]
-- Antibiotics with GI bleeding; SBP prophylaxis ([[antibiotic-prophylaxis-cirrhosis]])
+- Antibiotics with gastrointestinal (GI) bleeding; SBP prophylaxis ([[antibiotic-prophylaxis-cirrhosis]])
+- SBP: intravenous (IV) albumin may be considered ([[aga-2024-vasoactive-albumin-cirrhosis|AGA 2024]] BPA 5) — dosing on [[spontaneous-bacterial-peritonitis]]
 - Counsel against alcohol ([[alcohol-associated-liver-disease]])
 - [[adqi-ica-2024-aki-cirrhosis|ADQI-ICA 2024]] Q6.3 (strong recommendation, grade A): **no systematic albumin** in decompensated cirrhosis to prevent AKI in **non-SBP infections**, or solely to keep serum albumin **>3.0 g/dL**
 
@@ -220,37 +214,49 @@ flowchart TD
 - [[aga-2022-aki-cirrhosis|AGA 2022]] (older): SCr still **>1.5 mg/dL (Stage 1b)** or **≥2× baseline (Stage 2–3)** (Figure 1 legend; BPA 6 words it as SCr "higher than twice the baseline value").
 
 > [!pitfall] Stage 1b is where the guidelines split
-> AGA 2022 calls vasoconstrictors "not currently indicated" in stage 1, then lists Stage 1b as an indication — i.e. it excludes **Stage 1a only**. AASLD 2024 starts at **Stage 2**. Know the fold-rise **and** the absolute SCr.
+> AGA 2022 says "not currently indicated" in stage 1 yet includes Stage 1b (excluding **1a only**); AASLD 2024 starts at **Stage 2**.
 
-**Albumin** (intravenous [IV]):
+**Albumin** (IV):
 
-- Day 1 **1 g/kg**, then **20–40 g/day** with the vasoconstrictor (AGA 2022 BPA 6; AASLD 2024 GS 24 — optimal duration unclear)
-- [[aga-2024-vasoactive-albumin-cirrhosis|AGA 2024]] BPA 10: concurrent albumin *can be considered*, accounting for volume status — full schedule on [[albumin]]
+- Day 1 **1 g/kg**, then **20–40 g/day** with the vasoconstrictor (AGA 2022 BPA 6)
+- AASLD 2024 GS 24: **20–40 g/day**; optimal duration unclear
+- [[aga-2024-vasoactive-albumin-cirrhosis|AGA 2024]] BPA 10: concurrent albumin *can be considered*, accounting for volume status
+- AGA 2024 BPA 9: vasoactive drugs are for HRS-AKI only, **not other forms of AKI**
 
-**Duration and response** (AGA 2022):
+**Duration, stop rules, response** (AGA 2022):
 
 - Continue albumin + vasoconstrictor until **24 h after SCr is within ≤0.3 mg/dL of baseline for 2 consecutive days**, or for a total of **14 days**
+- Terlipressin bolus is usually **discontinued if no response on day 3 or 4**
 - **Complete response:** SCr back to **<0.3 mg/dL above baseline**; **partial:** SCr falls but stays **>0.3 mg/dL above baseline** (Figure 1 legend)
 - **Start early** — higher pretreatment SCr predicts failure; each **1 mg/dL** fall in SCr on treatment ≈ **27% relative reduction in mortality**
+
+**Terlipressin dosing:**
+
+| Schedule | Start | Escalation | Maximum |
+|---|---|---|---|
+| Bolus (AGA 2022 BPA 7) | **1 mg IV every 4–6 h** (4–6 mg/day) | **2 mg every 4–6 h** if SCr not down **≥25%** from baseline at day 3 | 8–12 mg/day |
+| Continuous infusion (AGA 2022 BPA 7; may cause less ischemia) | **2 mg/day** | Gradually every 24–48 h | 12 mg/day, or until HRS reversal |
+| US Food and Drug Administration (FDA)-approved bolus (AGA 2024 text) | **1 mg IV every 6 h** | **2 mg every 6 h** on day 4 if creatinine fall **<30%** | Up to 14 days; can stop 24 h after SCr **<1.5 mg/dL** |
 
 **Vasoconstrictor choice** (one agent, always with albumin):
 
 | Agent | When | Dose | Practicalities |
 |---|---|---|---|
-| [[terlipressin\|Terlipressin]] | **Drug of choice** (AGA 2024 BPA 10; AGA 2022 BPA 6) | Bolus or continuous infusion, max 12 mg/day (AGA 2022 BPA 7) — starting doses, escalation and the US Food and Drug Administration (FDA) schedule on [[terlipressin]] | No intensive care unit (ICU) needed; peripheral IV line (AGA 2024 BPA 11). **Not if SCr ≥5 mg/dL or oxygen saturation <90%** (FDA restriction, AGA 2022 BPA 7) |
+| [[terlipressin\|Terlipressin]] | **Drug of choice** (AGA 2024 BPA 10; AGA 2022 BPA 6) | Schedules above | No intensive care unit (ICU) needed; peripheral IV line (AGA 2024 BPA 11). **Not if SCr ≥5 mg/dL or oxygen saturation <90%** (FDA restriction, AGA 2022 BPA 7) |
 | Midodrine + octreotide ([[somatostatin-analogs\|somatostatin analog]]) | Terlipressin unavailable (BPA 6) | Midodrine **7.5 mg** by mouth, titrated to **12.5 mg 3 times daily**; octreotide **100 µg** titrated to **200 µg subcutaneously 3 times daily** (BPA 8) | No ICU. Works very slowly; inferior to terlipressin. **Octreotide alone is ineffective** |
 | Norepinephrine | Terlipressin unavailable (BPA 6); **may be preferred in shock** (AASLD 2024 GS 26) | **0.5 mg/h IV**, increase **0.5 mg/h every 4 h**, max **3 mg/h**; goal mean arterial pressure (MAP) **↑ ≥10 mmHg** and/or urine output **>50 mL/h for ≥4 h** (BPA 9) | ICU-monitored setting. Renal improvement 39%–70% in small trials, similar to terlipressin |
 
 - **Terlipressin over norepinephrine in ACLF** (bilirubin >5 mg/dL and international normalized ratio >1.5 with onset of [[hepatic-encephalopathy|hepatic encephalopathy]] or ascites within 4 weeks) — terlipressin superior ([[aga-2022-aki-cirrhosis]]).
-- **ACLF grade 3:** AASLD 2024 GS 25 limits terlipressin to patients **without ACLF-3** (European Association for the Study of the Liver–Chronic Liver Failure [EASL-CLIF]) or major cardiopulmonary or vascular disease; the earlier AGA 2024 BPA 12 says "use with caution" — the newer AASLD statement governs here. Grades on [[acute-on-chronic-liver-failure]].
-- **Benefit may not outweigh risk** with SCr **>5 mg/dL**, or listed for transplant with Model for End-Stage Liver Disease (MELD) **≥35** (AGA 2024 BPA 12; MELD variant not specified — formulas on [[cirrhosis]]). Full contraindication list on [[terlipressin]].
+- **Contraindicated:** hypoxemia; ongoing coronary, peripheral or mesenteric ischemia (AGA 2024 BPA 12)
+- **ACLF grade 3:** AASLD 2024 GS 25 indicates terlipressin for Stage 2+ HRS-AKI **without ACLF-3** (European Association for the Study of the Liver–Chronic Liver Failure [EASL-CLIF]) or major cardiopulmonary or vascular disease; the earlier AGA 2024 BPA 12 says "use with caution" — the newer AASLD statement governs
+- **Benefit may not outweigh risk:** SCr **>5 mg/dL**, or listed for transplant with Model for End-Stage Liver Disease (MELD) **≥35** (AGA 2024 BPA 12; MELD variant not specified)
 
 ### Monitoring During Vasoconstrictor Therapy (BPA 10–11)
 
 - **Daily SCr**
 - **Ischemia** (terlipressin, norepinephrine): angina; ischemia of fingers, skin, intestine — start at the lowest dose and titrate up (BPA 10). Terlipressin: **never resume** after cardiac or ischemic symptoms, even if resolved.
-- **Fluid status** — pulmonary edema with excessive albumin (BPA 11). Respiratory failure on terlipressin tracked with more pre-treatment albumin → judicious albumin before and during ([[aga-2024-vasoactive-albumin-cirrhosis|AGA 2024]]). Oximetry rules on [[terlipressin]].
-- Norepinephrine: ischemic complications, arrhythmias, respiratory side effects. Midodrine: headache, blurred vision, palpitations, rash. Octreotide: fatigue, nausea, emesis, abdominal or back pain.
+- **Fluid status** — pulmonary edema with excessive albumin (BPA 11); a trend toward more pre-treatment albumin in those who developed respiratory failure on terlipressin ([[aga-2024-vasoactive-albumin-cirrhosis|AGA 2024]]). Oximetry rules on [[terlipressin]]
+- Norepinephrine: also arrhythmias, respiratory side effects
 
 ### Renal Replacement Therapy (BPA 12)
 
@@ -259,13 +265,14 @@ flowchart TD
 | Any AKI etiology, current or potential [[liver-transplantation\|liver transplantation (LT)]] candidate | Indicated |
 | ATN | May be used (BPA 12A); **indicated even in non-LT candidates** |
 | HRS-AKI unresponsive to drugs, LT candidate | **Bridge to LT** — for volume overload, electrolyte derangements, or uremia |
-| HRS-AKI, **not** an LT candidate | **Not used** (BPA 12B). ⚠ The 2026 global ACLF consensus also reserves it for **potentially reversible** liver or extrahepatic organ dysfunction |
+| HRS-AKI, **not** an LT candidate | **Not used** (BPA 12B). ⚠ The 2026 global ACLF consensus text also allows it when liver or extrahepatic organ dysfunction is **potentially reversible** |
 | Uncertain etiology | Individual basis (BPA 12C); in non-LT candidates, at least for a limited period |
 
 - **Continuous RRT preferred** — lower fluid shifts, less hemodynamic instability.
 - Prognosis guarded: mortality **59%** with **>7 days** of RRT.
-- Two-thirds on pretransplant RRT recover renal function with LT; **~14 days** of RRT is the cutoff predicting recovery; each extra pretransplant dialysis day → **3.6%–6%** higher risk of renal nonrecovery.
-- [[aasld-easl-2026-aclf-global-consensus|2026 global ACLF consensus]]: **consider RRT for HRS-AKI that failed pharmacotherapy** if listed for or being considered for LT (Statement 49, B1; AASLD 2024 GS 27 states it more strongly — RRT "is recommended" for this group, use individualised). HRS-AKI and ATN often coexist in ACLF — a spectrum. Timing individualised; **no routine pre-emptive RRT**, no routine intraoperative RRT during LT, no RRT for hyperammonemia alone without AKI (selected cases: right-sided volume overload, metabolic derangements).
+- Two-thirds on pretransplant RRT recover renal function with LT; recovery-prediction cutoff **~14 days** of RRT; each extra day → **3.6%–6%** higher risk of nonrecovery
+- HRS-AKI failing pharmacotherapy, listed or considered for LT: AASLD 2024 GS 27 — RRT "is recommended" (use individualized); [[aasld-easl-2026-aclf-global-consensus|2026 global ACLF consensus]] Statement 49 (B1) — "should be considered"
+- Consensus text: timing individualized, **no routine pre-emptive RRT**; in ACLF, no routine intraoperative RRT during LT or RRT for hyperammonemia alone without AKI (selected cases, e.g., right-sided volume overload, metabolic derangements)
 
 ### TIPS
 
@@ -292,10 +299,10 @@ flowchart TD
 [[adqi-ica-2024-aki-cirrhosis|ADQI-ICA 2024]] (Q10, Figure 6):
 
 - Check kidney function **within 1 month of discharge** at minimum ("we suggest"); sooner as AKI severity rises — the Figure 6 timeline runs from within 30 days (short stage 1 AKI, SCr back to baseline) to **within 7 days** (stage 3 or dialysis-requiring AKI)
-- **Persistent kidney dysfunction at 90 days → formal assessment for chronic kidney disease (CKD)**
+- **Persistent kidney dysfunction at 90 days → formal assessment for CKD**
 - Routine **albuminuria** screening after AKI; SCr may overestimate kidney function → consider serum cystatin C
 - Tailor follow-up to kidney and liver severity with hepatology–nephrology collaboration (Q10.1, best practice statement); nephrology, transplant and palliative evaluation at the severe end
-- Personalised **palliative care evaluation** — symptom burden, patient/caregiver wellbeing, goals of care (Q10.2, best practice statement)
+- Personalized **palliative care evaluation** — symptom burden, patient/caregiver wellbeing, goals of care (Q10.2, best practice statement)
 
 ---
 

@@ -3,9 +3,9 @@ title: "Terlipressin"
 category: med
 tags: [terlipressin, vasoconstrictor, hepatorenal-syndrome, hrs-aki, aki, cirrhosis, albumin, variceal-bleeding, portal-hypertension, aclf]
 created: 2026-09-22
-updated: 2026-11-29
+updated: 2026-12-31
 quality_reviewed: 2026-11-29
-verified: 2026-11-29
+verified: 2026-12-31
 sources: [aasld-2021-ascites-sbp-hrs, aasld-2024-aclf, aga-2022-aki-cirrhosis, aga-2024-vasoactive-albumin-cirrhosis, aasld-2023-portal-hypertension, baveno-vii-2022-portal-hypertension, baveno-viii-2026-portal-hypertension, aasld-2011-alf]
 ---
 
@@ -193,7 +193,7 @@ In [[acute-liver-failure]], vasopressin or terlipressin **can be added to norepi
 | Item | Position this page follows | Differing source |
 |---|---|---|
 | Availability | FDA-labeled for HRS-AKI, with a US dosing schedule ([[aga-2024-vasoactive-albumin-cirrhosis\|AGA 2024]]) | [[aasld-2021-ascites-sbp-hrs\|AASLD 2021]]: not available or approved in the US/Canada; CONFIRM cited only as an abstract |
-| Albumin dose alongside terlipressin | **20–40 g/day** after 1 g/kg on day 1 ([[aga-2022-aki-cirrhosis\|AGA 2022]] BPA 6; [[aasld-2024-aclf\|AASLD 2024]] GS 24), titrated to volume status | AASLD 2021: 1 g/kg day 1, then **40–50 g/day** |
+| Albumin dose alongside terlipressin | **20–40 g/day** after 1 g/kg on day 1 ([[aga-2022-aki-cirrhosis\|AGA 2022]] BPA 6; 20–40 g/day also [[aasld-2024-aclf\|AASLD 2024]] GS 24), accounting for volume status ([[aga-2024-vasoactive-albumin-cirrhosis\|AGA 2024]] BPA 10) | AASLD 2021: 1 g/kg day 1, then **40–50 g/day** |
 | AKI stage | **Stage 2 or greater**; no recommendation for Stage 1 (AASLD 2024 GS 24–25) | AGA 2022 Figure 1: vasoconstrictors indicated for stage 1b (SCr **>1.5 mg/dL**, <2× baseline), 2 or 3 persisting despite 2 days of risk-factor management, if HRS criteria are met |
 | ACLF-3 | Outside the indication (AASLD 2024 GS 25) | AGA 2024 BPA 12: use with caution |
 | Route | Bolus or continuous infusion; infusion = fewer side effects (AASLD 2021, AASLD 2024, AGA 2024) | [[baveno-viii-2026-portal-hypertension\|Baveno VIII]] 6.19 (non-US): infusion is the preferred route |
