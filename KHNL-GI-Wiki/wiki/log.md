@@ -6,6 +6,32 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-31] update | Card pass ($6 cap) — dedup, re-card 10 verified pages, card quality review
+
+**Dedup:** `anki-dupes.mjs` listed 0 unjudged candidate pairs.
+
+**Re-carded (stale card files on pages re-verified 2026-12-31; diffed each page against its cards, `page_updated:` → 2026-12-31):**
+- `terlipressin` — 7a4003 Back Extra re-attributed (volume status = AGA 2024 BPA 10)
+- `alpha-1-antitrypsin-deficiency-liver-disease` — a10004 Back Extra matched to the rewritten pitfall (acute-phase reactant, normal CRP)
+- `aki-in-cirrhosis` — all 18 notes still match; no change
+- `t-cell-mediated-rejection-liver-transplant` — 7c3007: dropped "late TCMR is treated the same" (removed from page)
+- `sclerosing-mesenteritis`, `brca-pathogenic-variants` — no change
+- `ibd-pain-management` — 0b4007: removed the tier-4 ↔ opioid-overuse alignment (Figure 1B misread removed from page); 0b4008 SNRI expansion matched to page
+- `short-bowel-syndrome` — b4e708: removed "plain water misconception" Back Extra sentence (cut from slimmed page)
+- `ibd-in-older-adults` — e1d006, e1d008, e1d00a: force softened to match page ("may be appropriate", "may be preferred", "may give worse"); e1d006 recut to fit length caps
+- `immune-checkpoint-inhibitor-colitis` — ac1001, ac1006, ac1019, ac101a: force/wording matched to page ("consider", "can be considered")
+- Not cardable, skipped as standing: peginterferon, Bristol, telemedicine, LI-RADS treatment response
+
+**Card quality review (`cards_reviewed:` → 2026-12-31):**
+- 10 RE-CHECK files above: 154 → 151 notes. Retired 7a4002 (merged into aki-in-cirrhosis [3c21a3], verdict marked), a10002 (tested prevalence figures), ac1016 (tested a recurrence rate; the ~30% figure moved to ac101b Back Extra)
+- `colonoscopy-quality-indicators` 16 → 16, `intestinal-ultrasound` 11 → 11, `gerd` 10 → 10, `gastric-premalignant-conditions` 9 → 9 — no change needed
+- `functional-heartburn` 13 → 13 — f4e001 and f4e002 Back Extra matched to page (AGA 2020 frequency ≥2×/week; LES localization wording)
+- Skipped `gastroenteropancreatic-neuroendocrine-tumors` (NCCN, standing skip) and `hereditary-diffuse-gastric-cancer` (page not verified)
+
+**Build:** 5,260 notes; 15 problems remaining, all "cards stale" on unverified pages (backlog).
+
+---
+
 ## [2026-12-31] lint | Quality review ($10 cap) — release sweep
 
 **Queue:** top 16 rows cite NCCN (EULA — skipped). Took the cheapest `re-review` rows (1–3 sources) so each page could finish its Verification check on this budget.
