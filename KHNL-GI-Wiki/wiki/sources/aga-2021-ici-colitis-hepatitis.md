@@ -3,8 +3,8 @@ title: "AGA Clinical Practice Update on Diagnosis and Management of Immune Check
 category: source
 tags: [immune-checkpoint-inhibitor, irae, ici-colitis, ici-hepatitis, enterocolitis, immunotherapy, ctcae, infliximab, vedolizumab, budesonide, microscopic-colitis, oncology]
 created: 2026-09-04
-updated: 2026-11-27
-verified: 2026-11-27
+updated: 2026-12-31
+verified: 2026-12-31
 sources: []
 raw: "GI Guidelines/AGA/AGA 2021 CPU Immune Checkpoint Inhibitor Colitis and Hepatitis.pdf"
 ---
@@ -95,7 +95,7 @@ ICI hepatitis is less common (<5% with monotherapy, rising to ~25% with ipilimum
 - **Esophagogastroduodenoscopy (EGD) is reasonable** in patients with a negative flexible sigmoidoscopy, and **may be higher yield than proceeding to full colonoscopy**.
 - Computed tomography (CT) sensitivity **53%–85%**, specificity **75%–78%** → relatively low negative predictive value; the CT pattern is indistinguishable from infectious and ischemic colitis. **Diarrhea alone should not warrant abdominal imaging.**
 - Other diagnoses to consider: immune-mediated **pancreatic insufficiency** (fecal elastase + spot/qualitative fecal fat if steatorrhea or non-response); **new-onset celiac disease** (tissue transglutaminase immunoglobulin A [IgA] + total IgA); thyroid dysfunction.
-- Before biologic immunosuppression: test **hepatitis B** (hepatitis B surface antigen [HBsAg], hepatitis B surface antibody [anti-HBs], hepatitis B core antibody [anti-HBc]) and **latent tuberculosis** if not done pre-ICI; human immunodeficiency virus (HIV) and hepatitis C virus (HCV) testing also suggested.
+- Because biologics (eg, infliximab) treat many cases, consider in any suspected ICI enterocolitis: test **hepatitis B** (hepatitis B surface antigen [HBsAg], hepatitis B surface antibody [anti-HBs], hepatitis B core antibody [anti-HBc]) and **latent tuberculosis** if not done pre-ICI; human immunodeficiency virus (HIV) and hepatitis C virus (HCV) testing also suggested.
 - Blood tests are rarely informative — white blood cell count (WBC), C-reactive protein (CRP), erythrocyte sedimentation rate (ESR) may be elevated but specificity is low given concurrent extraintestinal irAEs and ongoing antitumor responses.
 
 ### Endoscopic severity tools

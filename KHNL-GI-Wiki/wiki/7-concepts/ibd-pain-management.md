@@ -3,10 +3,10 @@ title: "Pain Management in IBD"
 category: concept
 tags: [ibd, crohns, ulcerative-colitis, pain, chronic-pain, neuromodulators, opioids, narcotic-bowel-syndrome, brain-gut-behavior-therapy]
 created: 2026-07-23
-updated: 2026-11-27
+updated: 2026-12-31
 sources: [aga-2024-ibd-pain]
-quality_reviewed: 2026-11-27
-verified: 2026-11-27
+quality_reviewed: 2026-12-31
+verified: 2026-12-31
 ---
 
 ## Contents
@@ -31,14 +31,13 @@ verified: 2026-11-27
 
 ## Overview
 
-- Pain (mostly abdominal) reported by **60–75%** of [[inflammatory-bowel-disease|inflammatory bowel disease (IBD)]] patients.
-- Expected during active inflammation; the clinical problem is **persistent pain when inflammation is quiescent**.
-- Persistent abdominal pain despite endoscopic remission: **30% of [[ulcerative-colitis|ulcerative colitis]]**, **60% of [[crohns-disease|Crohn's disease]]** — i.e. not automatically a flare.
-- **Organic causes:** pain during uncontrolled disease activity generally correlates with mucosal and/or serologic inflammation markers; complications also cause pain — **mechanical obstruction from stricture**, **abscess**, **fistula**. Rule these out (e.g. a flare) before treating pain as chronic.
-- Acute (sudden, sharp, transient) pain is informative — attending to it can prevent further bowel-wall damage by driving treatment-seeking.
-- Reframe chronic pain in IBD as a **distinct, waxing-and-waning disease state** — managed like IBD itself: multidisciplinary, integrated, proactive.
-- Drives unplanned health care use, disability, mental-health decline; some central mechanisms shared with [[irritable-bowel-syndrome|irritable bowel syndrome (IBS)]] and other chronic pain disorders.
-- Expert commentary — no systematic reviews, so **no statement here carries an evidence or strength rating**.
+- Pain (mostly abdominal): **60–75%** of [[inflammatory-bowel-disease|inflammatory bowel disease (IBD)]] patients.
+- Clinical problem = **persistent abdominal pain despite endoscopic remission**: **30% of [[ulcerative-colitis|ulcerative colitis]]**, **60% of [[crohns-disease|Crohn's disease]]** — not automatically a flare.
+- **Rule out organic causes before treating pain as chronic:** active disease (pain generally correlates with mucosal and/or serologic inflammation markers), **mechanical obstruction from stricture**, **abscess**, **fistula**.
+- Acute (sudden, sharp, transient) pain is informative — attending to it can prevent subsequent bowel-wall damage by driving treatment-seeking.
+- Chronic pain in IBD is a **distinct, waxing-and-waning disease state** — managed like IBD itself: multidisciplinary, integrated, proactive.
+- Associated with more unplanned health care use, disability, mental-health decline; some central mechanisms shared with [[irritable-bowel-syndrome|irritable bowel syndrome (IBS)]] and other chronic pain disorders.
+- Expert commentary without systematic reviews — **no statement here carries an evidence or strength rating**.
 
 ### Definitions
 
@@ -63,14 +62,12 @@ verified: 2026-11-27
 *[[aga-2024-ibd-pain|AGA 2024 CPU: Pain Management in IBD]]*
 *CNS = central nervous system*
 
-- Chronicity threshold (text): abdominal pain is **chronic if persisted 3–6 months past acute onset and resolution of the insult** (e.g. surgery for stricture, resolution of obstruction). Table 1 (IASP) uses longer than 3 months; the Update does not reconcile the two.
-- Chronic pain occurs irrespective of the presence, intensity or duration of peripheral gut stimuli; can be episodic and fluctuating. In animal models, **inflammation-induced hyperalgesia often outlasts the inflammation**.
+- Text threshold: abdominal pain is **chronic if persisted 3–6 months past acute onset and resolution of the insult** (e.g. surgery for stricture, resolution of obstruction); Table 1 (IASP) says longer than 3 months — not reconciled.
+- Chronic pain occurs irrespective of presence, intensity or duration of peripheral gut stimuli; can be episodic, fluctuating. In animal models, **inflammation-induced hyperalgesia often outlasts the inflammation**.
 - Allodynia after inflammation resolves (as in IBS): triggered by certain food components, bile acids, intestinal distension or contractions.
-- Hyperalgesia with **low-grade inflammation or pre-existing tissue injury** (e.g. mild nonobstructing stricture, site of bowel obstruction): self-management, neuromodulation and brain–gut behavior therapies are **similarly indicated**.
+- Hyperalgesia with **low-grade inflammation or pre-existing tissue injury** (e.g. mild nonobstructing stricture, site of bowel obstruction): self-management, neuromodulation and brain–gut behavior therapies **similarly indicated**.
 
 ## Diagnostic Workup
-
-The pain–inflammation correlation assigns the arm; the no-inflammation arm introduces brain–gut dysregulation and considers a neuromodulator such as a low-dose tricyclic antidepressant (TCA).
 
 ```mermaid
 flowchart TD
@@ -78,14 +75,13 @@ flowchart TD
     A -- "High pain-inflammation correlation" --> E["Optimize medical therapy"]
     A -- "Low pain-inflammation correlation" --> E
     E --> F["Consider risk factors for development<br/>of brain-gut dysregulation"]
-    A -- "No inflammation" --> G(["Introduce concept of brain-gut dysregulation<br/>and consider/titrate neuromodulator<br/>(low dose TCA, gabapentin)"])
+    A -- "No inflammation" --> G(["Introduce concept of brain-gut dysregulation<br/>and consider/titrate neuromodulator<br/>(low dose tricyclic antidepressant [TCA],<br/>gabapentin)"])
     F --> H["Re-assess self-report of pain:<br/>was there resolution or diminution of pain?"]
     G --> H
-    H --> I(["Yes"])
-    H --> N["No"]
-    N --> J(["Deploy integrated approach<br/>to chronic pain management"])
+    H -- "Yes" --> I(["Resolution or diminution"])
+    H -- "No" --> J(["Deploy integrated approach<br/>to chronic pain management"])
     class A start
-    class F,H,N test
+    class F,H test
     class E,G,J act
     class I stop
 ```
@@ -94,20 +90,20 @@ flowchart TD
 *[[aga-2024-ibd-pain|AGA 2024 CPU: Pain Management in IBD]]*
 *IBD = inflammatory bowel disease · TCA = tricyclic antidepressant*
 
-- Risk factors for chronic pain ([[#Risk Factors for the Acute→Chronic Transition]]) should be **assessed and managed early**; monitor the potential for progression closely and discuss it with the patient.
+- [[#Risk Factors for the Acute→Chronic Transition]]: **assess and manage early**; monitor closely for progression and discuss it with the patient.
 
 > [!pitfall] The figure and the text disagree on gabapentin
-> Figure 1A lists **gabapentin** alongside a low-dose TCA as the neuromodulator to introduce and titrate in the no-inflammation arm. The body text places gabapentin among mood stabilizers that have **not been studied in IBD**, have case-report support only, and should be used **only with psychiatric consultation**. The Update does not reconcile the two ([[aga-2024-ibd-pain]]).
+> Figure 1A lists **gabapentin** with low-dose TCA in the no-inflammation arm; the text says mood stabilizers incl. gabapentin are **unstudied in IBD** (case reports only) — **only with psychiatric consultation**. Not reconciled ([[aga-2024-ibd-pain]]).
 
 ## Matching Intervention to Pain Complexity
 
-- Provider and patient work out the personal, biological, psychological and social factors that facilitate the pain or impair the ability to down-regulate it; complexity and the need for integrated care or multiple modalities rise together.
+- Provider and patient identify personal, biological, psychological and social factors that facilitate the pain or impair its down-regulation; need for integrated care or multiple modalities rises with complexity.
 - **Pain complexity, lowest → highest:** visceral hypersensitivity → overlapping [[disorders-of-gut-brain-interaction|disorder of gut–brain interaction]], incl. IBS and [[functional-dyspepsia|functional dyspepsia]] → overlapping depression/anxiety → multiple pain sites/comorbidities → severe disability/impact on ability to work → central sensitization/[[centrally-mediated-abdominal-pain-syndrome|centrally mediated abdominal pain syndrome (CAPS)]] → opioid overuse/substance abuse.
-- Interventions escalate alongside, drawn as **nested brackets spanning the scale** — the figure does not assign tiers 1–3 to specific complexity levels; only tier 4 sits level with opioid overuse/substance abuse.
+- Interventions escalate alongside as **overlapping brackets**.
 
 | Intervention tier (lowest → highest) | Content |
 |---|---|
-| 1. [[brain-gut-behavioral-therapy\|Brain–gut behavior therapies]] | Cognitive behavior therapy; acceptance and commitment therapy; hypnosis; mindfulness/relaxation; wellness activities (exercise, sleep hygiene, stress management) |
+| 1. [[brain-gut-behavioral-therapy\|Brain–gut behavior therapies]] | Cognitive behavior therapy (CBT); acceptance and commitment therapy; hypnosis; mindfulness/relaxation; wellness activities (exercise, sleep hygiene, stress management) |
 | 2. Augmentation with neuromodulators | Including serotonin noradrenergic reuptake inhibitor (SNRI) and selective serotonin reuptake inhibitor (SSRI) (if anxiety or depression present), combined with TCA |
 | 3. Intensive pain and psychological management programs | — |
 | 4. Substance abuse referral and psychiatric care | — |
@@ -115,20 +111,20 @@ flowchart TD
 *Intervention tiers beside the pain-complexity scale*
 *Source: redrawn as a table from AGA 2024 IBD pain Figure 1B*
 *[[aga-2024-ibd-pain|AGA 2024 CPU: Pain Management in IBD]]*
-*SNRI = serotonin noradrenergic reuptake inhibitor · SSRI = selective serotonin reuptake inhibitor · TCA = tricyclic antidepressant*
+*CBT = cognitive behavior therapy · SNRI = serotonin noradrenergic reuptake inhibitor · SSRI = selective serotonin reuptake inhibitor · TCA = tricyclic antidepressant*
 
 ## Assessing Pain in IBD
 
-- Initial comprehensive assessment **should include a psychologist experienced in chronic visceral pain conditions** — few gastroenterologists have in-depth knowledge of the psychological aspects; nonpsychologists yield to mental-health professionals on modality choice.
-- **Assess both sensory and affective properties** of the pain — both drive symptom experience, impact, and outcome.
-- Assess pre-existing risk factors (below) **and** the pain-related emotions, thoughts, and behaviors driving the current response to pain.
-- Questionnaires exist (the Update names none); alternatively listen to what the patient says about pain **quality, intensity, or location** ([[#Listening to Pain Descriptors]]).
+- Initial comprehensive assessment **should include a psychologist experienced in chronic visceral pain** (few gastroenterologists know the psychological aspects in depth); nonpsychologists yield to mental-health professionals on modality choice.
+- **Assess both sensory and affective properties** — both drive symptoms, impact, outcome.
+- Assess pre-existing risk factors **and** the pain-related emotions, thoughts, behaviors driving the current response.
+- Questionnaires exist (none named); also listen to how the patient describes **quality, intensity, location** ([[#Listening to Pain Descriptors]]).
 
 ### Peripheral Initiators vs Central Maintainers
 
 - **Peripheral initiators** (obstruction, inflammation) *start* pain; **central maintainers** (fear of pain or re-injury) *maintain and amplify* it — addressing the maintainers is most critical to relief.
 - Central mechanisms: central sensitization (spinal cord, brainstem, cortex); altered descending modulation via serotonergic and noradrenergic brainstem nuclei projecting to the dorsal horn.
-- When acute pain has "converted" to chronic is **often hard to tell in IBD** (relapsing-remitting inflammation; unclear when the peripheral cause has resolved).
+- Timing of acute → chronic conversion is **often hard to tell in IBD** (relapsing-remitting; unclear when the peripheral cause has resolved).
 
 ### Risk Factors for the Acute→Chronic Transition
 
@@ -181,15 +177,15 @@ Often present during acute pain, they **linger after the source resolves** — a
 | Variable | TCAs | SSRIs | SNRIs | Miscellaneous |
 |---|---|---|---|---|
 | Agents/dosing (mg/d) | Amitriptyline 10–100; Imipramine 25–100; Nortriptyline 50–150; Desipramine 50–200 | Fluoxetine 20–80; Citalopram 20–40; Escitalopram 10–20; Sertraline 50–200; Paroxetine 20–50 | Venlafaxine extended-release (XR) 37.5–225; Duloxetine 30–120; Vortioxetine 5–20 | Mirtazapine 15–45; Bupropion sustained-release (SR) or extended-release (XL) 100–450 |
-| Adverse effects (minimized by individualized dosing) | Sedation; arrhythmia (high dose); dry mouth; sexual dysfunction | GI; headache; insomnia; akathisia; sexual dysfunction | Same as SSRIs + hypertension | Mirtazapine: sedation, nausea, weight gain. Bupropion: weight loss, tachycardia, dry mouth, headache |
-| Timing | Adverse effects (AE): days; efficacy 1–3 wk | AE: days; efficacy 2–4 wk | AE: days; efficacy 2–4 wk | AE: days; efficacy 1–2 wk |
+| Adverse effects (AEs), minimized by individualized dosing | Sedation; arrhythmia (high dose); dry mouth; sexual dysfunction | GI; headache; insomnia; akathisia; sexual dysfunction | Same as SSRIs + hypertension | Mirtazapine: sedation, nausea, weight gain. Bupropion: weight loss, tachycardia, dry mouth, headache |
+| Timing | AEs: days; efficacy 1–3 wk | AEs: days; efficacy 2–4 wk | AEs: days; efficacy 2–4 wk | AEs: days; efficacy 1–2 wk |
 | Efficacy | Small controlled trials; analgesic effect independent of mood effect | Large randomized trials for depression/anxiety; little/no efficacy for direct pain reduction | Large randomized trials for depression/anxiety; small controlled studies for chronic pain | Small randomized controlled trials for depression |
 | Indications | Pain; insomnia; anxiety | Anxiety; depression | Pain; anxiety; depression | Mirtazapine: pain, sleep, appetite. Bupropion: pain, depression, fatigue |
 
 *Neuromodulators for chronic abdominal pain in IBD — doses, adverse effects, timing, evidence, indications*
 *Source: recreated from Table 2 (pharmacologic part) of the AGA 2024 IBD pain CPU*
 *[[aga-2024-ibd-pain|AGA 2024 CPU: Pain Management in IBD]]*
-*TCA = tricyclic antidepressant · SSRI = selective serotonin reuptake inhibitor · SNRI = serotonin noradrenergic reuptake inhibitor · XR = extended-release · SR = sustained-release · XL = extended-release · AE = adverse effect · GI = gastrointestinal*
+*TCA = tricyclic antidepressant · SSRI = selective serotonin reuptake inhibitor · SNRI = serotonin noradrenergic reuptake inhibitor · XR = extended-release · SR = sustained-release · XL = extended-release · AEs = adverse effects · GI = gastrointestinal*
 
 ### Neuromodulation — Practical Rules
 
@@ -199,7 +195,7 @@ Often present during acute pain, they **linger after the source resolves** — a
 - **Higher-dose SSRIs or bupropion** (within US Food and Drug Administration [FDA] guidelines): **only with significant psychiatric comorbidity** (anxiety, depression).
 - **Low-dose TCAs + SNRIs** are prescribable/manageable by the gastroenterologist; reserve other neuromodulators for anxiety/depression or intractable patients.
 - **Mood stabilizers** (gabapentin, valproic acid, topiramate) and **atypical antipsychotics** (quetiapine, olanzapine): **not studied in IBD**, case-report support only → use **only with psychiatric consultation**.
-- **Start low, titrate every few weeks** until benefit or intolerability. For most antidepressants **AEs precede therapeutic benefit** — set expectations.
+- **Start low, titrate every few weeks** until benefit or intolerability. For most antidepressants **AEs precede benefit** — set expectations.
 - **Augmentation** = add a different neuromodulator or brain–gut treatment when a single agent fails or causes AEs, then decrease the first agent's dose. **Change one medication at a time**, with careful daily logging.
 
 ### Opioids and Cannabis
@@ -221,28 +217,28 @@ Often present during acute pain, they **linger after the source resolves** — a
 | Relaxation training | Counters heightened autonomic arousal | Breathing techniques, guided imagery; apps: Nerva, Headspace, Calm |
 | Mindfulness-based stress reduction | In-the-moment nonjudgmental observation of pain; encourages movement/yoga; some IBS evidence | — |
 | Virtual reality | Distraction/re-engagement; mostly acute-pain data, promise in chronic | — |
-| Self-management skills training | Teaches skills that affect symptom experience; empowers patients to accept, recognize, control symptoms; may include community-based support | Self-care rituals, routine, sleep hygiene, nutrition, education, coping-skills training; IBS apps: Mahana (prescription), Zemedy (over-the-counter) |
-| Brain–gut behavior therapies / cognitive behavioral therapy (CBT) | Targets cognitive-affective factors that amplify pain, incl. pain catastrophizing | — |
+| Self-management skills training | Empowers patients to accept, recognize, control symptoms; may include community-based support | Self-care rituals, routine, sleep hygiene, nutrition, education, coping-skills training; IBS apps: Mahana (prescription), Zemedy (over-the-counter) |
+| Brain–gut behavior therapies / CBT | Targets cognitive-affective factors that amplify pain, incl. pain catastrophizing | — |
 
 *Nonpharmacologic options for chronic abdominal pain in IBD*
 *Source: recreated from Table 2 (nonpharmacologic part) of the AGA 2024 IBD pain CPU*
 *[[aga-2024-ibd-pain|AGA 2024 CPU: Pain Management in IBD]]*
-*QoL = quality of life · IBS = irritable bowel syndrome · CBT = cognitive behavioral therapy*
+*QoL = quality of life · IBS = irritable bowel syndrome · CBT = cognitive behavior therapy*
 
-- **CBT** — for no/limited response; works best with insight into how thoughts, feelings, behaviors relate to pain.
-- Patients suited to **clinician-administered brain–gut behavior therapies**: those who recognize the cognitive and behavioral contributors to their pain, and/or need their treatment plan personalized.
+- Baseline therapy the gastroenterologist can prescribe/manage: breathing-technique instruction + low-dose TCAs and SNRIs.
+- **No or limited response to baseline therapy → CBT programs**; works best with insight into how thoughts, feelings, behaviors relate to pain.
+- Suited to **clinician-administered brain–gut behavior therapies**: patients who recognize the cognitive and behavioral contributors to their pain, and/or need a personalized plan.
 - **Hypnotherapy** — for more visceral hypersensitivity or somatic symptoms, provided there is no severe post-traumatic stress disorder (PTSD) or other contraindication; delivered by a certified clinical provider.
 - Best self-management candidates: **milder symptoms, high motivation, sense of confidence**; digital CBT and gut-directed hypnosis tools may improve access.
-- Breathing-technique instruction (like low-dose TCAs and SNRIs) is prescribable/manageable by the gastroenterologist.
 
 ## Referral and Team Structure
 
 - First contact for new-onset abdominal pain: primary care or gastroenterologist.
-- **Once organic causes (e.g. flare) are ruled out, the gastroenterologist should *always* consider multidisciplinary, whole-person-centered care early in the treatment plan**; refer **early in the course of patient–physician interactions**.
-- Significant psychiatric comorbidity → psychologist or psychiatrist involvement. Routine depression/anxiety screening in IBD: [[ibd-preventive-care]].
-- **Uptake of nonpharmacologic therapy rises considerably when the IBD provider makes the referral** — schedule a follow-up visit after any outside referral to check on it.
-- The gastroenterology provider must **remain fully involved in the care plan** — ideally via a shared electronic medical record or an established community referral pathway.
-- No integrated program → virtual programs help find psychologists with brain–gut expertise, e.g. the **Rome Foundation Psychogastroenterology Group**.
+- **Organic causes (e.g. flare) ruled out → gastroenterologist should *always* consider multidisciplinary, whole-person-centered care early**; refer **early** in the patient–physician relationship.
+- Significant psychiatric comorbidity → psychologist or psychiatrist. Routine depression/anxiety screening: [[ibd-preventive-care]].
+- **Nonpharmacologic uptake rises considerably when the IBD provider makes the referral** — schedule a follow-up visit to check on it.
+- Gastroenterology provider **remains fully involved** — ideally shared electronic medical record or established community referral pathway.
+- No integrated program → virtual programs help find brain–gut psychologists, e.g. **Rome Foundation Psychogastroenterology Group**.
 
 ## See Also
 

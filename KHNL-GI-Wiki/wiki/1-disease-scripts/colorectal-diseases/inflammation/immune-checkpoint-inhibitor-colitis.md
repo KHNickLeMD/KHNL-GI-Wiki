@@ -3,10 +3,10 @@ title: "Immune Checkpoint Inhibitor Colitis (ICI Enterocolitis)"
 category: disease-script
 tags: [ici, immunotherapy, irae, colitis, enterocolitis, checkpoint-inhibitor, oncology, infliximab, vedolizumab, budesonide]
 created: 2026-09-04
-updated: 2026-11-27
+updated: 2026-12-31
 sources: [aga-2021-ici-colitis-hepatitis, asco-2021-immune-related-adverse-events]
-quality_reviewed: 2026-11-27
-verified: 2026-11-27
+quality_reviewed: 2026-12-31
+verified: 2026-12-31
 ---
 
 Colitis, with or without accompanying enteritis, is the **single most common gastrointestinal (GI) toxicity** of immune checkpoint inhibitors (ICIs) — an immune-related adverse event (irAE) of CTLA-4 and PD-1/PD-L1 blockade. [[aga-2021-ici-colitis-hepatitis]]
@@ -38,7 +38,7 @@ Colitis, with or without accompanying enteritis, is the **single most common gas
 
 ### Establishing the Diagnosis
 
-**Symptoms do not track with disease** — they correlate poorly with endoscopic severity, radiologic findings and treatment response; **Common Terminology Criteria for Adverse Events (CTCAE) grade is not predictive** of who needs second-line immunosuppression. Endoscopic findings *do* predict treatment response. [[aga-2021-ici-colitis-hepatitis]]
+**Symptoms do not track with disease** — they correlate poorly with endoscopic severity, radiologic findings and treatment response; **Common Terminology Criteria for Adverse Events (CTCAE) grade is not predictive** of who needs second-line immunosuppression. [[aga-2021-ici-colitis-hepatitis]]
 
 **Clinical presentation**
 
@@ -46,7 +46,7 @@ Colitis, with or without accompanying enteritis, is the **single most common gas
 - **Tempo is the hallmark** — escalates over **days**, generally after a recent infusion, especially with **ipilimumab** (anti–CTLA-4); more like colonic infection than [[inflammatory-bowel-disease|inflammatory bowel disease (IBD)]] → expedited testing and treatment (**Best Practice Advice (BPA) 5**).
 - **Onset** most often **5–10 weeks** after ICI start; can occur or recur months after stopping. PD-1/PD-L1 inhibitor + chemotherapy → possible early-onset diarrhea (1–2 weeks) — identify the causative agent. Nonsteroidal anti-inflammatory drug use is associated with more ICI enterocolitis ([[asco-2021-immune-related-adverse-events]]).
 
-**Test rather than treat empirically** when new diarrhea interferes with activities of daily living or comes with abdominal pain, incontinence, bleeding, fever, nausea, vomiting, or inadequate intake; mild diarrhea is usually managed empirically.
+**Consider testing rather than empiric treatment** when new diarrhea interferes with activities of daily living or comes with abdominal pain, incontinence, bleeding, fever, nausea, vomiting, or inadequate intake; mild diarrhea is usually managed empirically.
 
 **Exclude infection first (BPA 1)** — in all patients before immunosuppression, although infection causes **<5%** of diarrhea on ICIs.
 
@@ -62,7 +62,7 @@ Colitis, with or without accompanying enteritis, is the **single most common gas
 *CTCAE v5, as reproduced in [[aga-2021-ici-colitis-hepatitis]]; [[asco-2021-immune-related-adverse-events]] uses the diarrhea row (grades 1–4) and adds incontinence at grade 3.*
 
 - **No validated severity index for ICI colitis exists**; AGA presents the two endoscopic tools below without stating a preference.
-- **Colonic ulceration** is the only established endoscopic predictor of treatment response and of needing second-line immunosuppression — identifying it is one of the important roles of endoscopy.
+- **Colonic ulceration** is the only established endoscopic predictor of treatment response and of needing second-line immunosuppression.
 
 ### Classification / Typing
 
@@ -111,15 +111,15 @@ Colitis, with or without accompanying enteritis, is the **single most common gas
 
 - ***C. difficile* testing and stool cultures in all patients**; stool pathogen panels a reasonable alternative. Ova and parasites by risk factors and local prevalence.
 - **ASCO grade 2 workup:** stool culture, *C. difficile*, parasite, cytomegalovirus (CMV) or other viral etiology, ova and parasites if appropriate; complete blood count, comprehensive metabolic panel, thyroid-stimulating hormone ([[asco-2021-immune-related-adverse-events]]).
-- **Stool inflammatory markers — lactoferrin and calprotectin (BPA 2).** Test early in CTCAE **grade ≥2** colitis/diarrhea (>4 bowel movements daily above baseline) and in selected milder cases, to stratify who needs endoscopy. **Lactoferrin sensitivity can be 90%** for histologic inflammation (retrospective; [[aga-2021-ici-colitis-hepatitis]]). ASCO: lactoferrin for who needs more urgent endoscopy, calprotectin to follow activity; GI-tract cancers can raise calprotectin ([[asco-2021-immune-related-adverse-events]]).
+- **Stool inflammatory markers — lactoferrin and calprotectin (BPA 2).** Test early in CTCAE **grade ≥2** colitis/diarrhea (>4 bowel movements daily above baseline) and in selected milder cases, to stratify who needs endoscopy. **Lactoferrin sensitivity can be 90%** for histologic inflammation (retrospective; [[aga-2021-ici-colitis-hepatitis]]). ASCO: consider lactoferrin (who needs more urgent endoscopy) and calprotectin (follow activity); GI-tract cancers can raise calprotectin ([[asco-2021-immune-related-adverse-events]]).
 - **Fecal elastase** ± fecal fat — in non-responders or with steatorrhea.
 
 **Blood tests are rarely informative** — white blood cell count and inflammatory markers may rise, but specificity is low.
 
 - **Tissue transglutaminase immunoglobulin A (IgA) + total IgA** — reasonable in any patient on ICI with new diarrhea.
-- **Before biologic immunosuppression:** **hepatitis B** ([[chronic-hepatitis-b|hepatitis B surface antigen (HBsAg), hepatitis B surface antibody (anti-HBs), hepatitis B core antibody (anti-HBc)]]) and **latent tuberculosis** if not sent before ICI start; human immunodeficiency virus (HIV) and hepatitis C virus (HCV) also suggested.
+- **For possible biologic therapy — consider in any suspected ICI enterocolitis:** **hepatitis B** ([[chronic-hepatitis-b|hepatitis B surface antigen (HBsAg), hepatitis B surface antibody (anti-HBs), hepatitis B core antibody (anti-HBc)]]) and **latent tuberculosis** if not sent before ICI start; human immunodeficiency virus (HIV) and hepatitis C virus (HCV) also suggested.
   - ASCO screening labs: HIV, hepatitis A and B, tuberculosis — repeated annually in patients who need a biologic for >1 year, until treatment is completed ([[asco-2021-immune-related-adverse-events]]).
-- **Review drugs that alter the gut microbiome** (proton pump inhibitors, antibiotics, probiotics) and their indications for prolonged use ([[asco-2021-immune-related-adverse-events]]).
+- **Consider reviewing drugs that alter the gut microbiome** (proton pump inhibitors, antibiotics, probiotics) and their indications for prolonged use ([[asco-2021-immune-related-adverse-events]]).
 
 **Endoscopy (BPA 3)**
 
@@ -145,7 +145,7 @@ AGA triages by endoscopic severity ([[#Classification / Typing]]); ASCO triages 
 flowchart TD
     A(["Suspected immune-mediated diarrhea/colitis:<br/>assess CTCAE grade"]) -- "Grade 1" --> B(["Supportive care<br/>Continue ICI<br/>Consider antidiarrheal agents"])
     A -- "Grade ≥2" --> C["Rule out C. difficile, CMV, other causes<br/>Stool lactoferrin + calprotectin<br/>Imaging for colitis-related symptoms (e.g., fever, abdominal pain)<br/>Consider colonoscopy or flexible sigmoidoscopy with biopsies<br/>Withhold ICI"]
-    B -- "Symptoms worsen" --> C
+    B -- "Symptoms worsen to grade >2" --> C
     C -- "Mild endoscopic inflammation;<br/>negative exam" --> D(["EGD with biopsy"])
     C -- "Mild endoscopic inflammation" --> E(["Mesalamine, or budesonide for microscopic colitis<br/>If failed: oral corticosteroids"])
     C -- "Moderate/severe" --> X(["Moderate/severe pathway<br/>(next chart)"])
@@ -194,9 +194,9 @@ flowchart TD
 | Grade | ICI | Corticosteroids | Escalation and setting |
 |---|---|---|---|
 | **1** | Continue; or hold temporarily, resume if toxicity stays ≤ grade 1 or resolves | None — conservative therapy; temporary [[loperamide]] only if infection ruled out and no colitis-related symptoms; watch for dehydration; dietary changes | Phone/electronic check every 3 days or more often until stable; prolonged grade 1 → may obtain GI consult, consider endoscopy with biopsies |
-| **2** | Hold at least until ≤ grade 1 | Prednisone **1 mg/kg/day** or equivalent (unless diarrhea is transient) until ≤ grade 1, then taper over **4–6 weeks** | Loperamide as for grade 1; consider GI consult; endoscopy highly recommended ([[#Diagnostics]]). Add infliximab or vedolizumab if steroid-refractory (**no decrease by one grade in 72 hours**), steroid-dependent, or high-risk endoscopic features |
+| **2** | Hold at least until ≤ grade 1 | Prednisone **1 mg/kg/day** or equivalent (unless diarrhea is transient) until ≤ grade 1, then taper over **4–6 weeks** | Loperamide as for grade 1; consider GI consult; endoscopy highly recommended ([[#Diagnostics]]). Consider adding infliximab or vedolizumab if steroid-refractory (**no decrease by one grade in 72 hours**), steroid-dependent, or high-risk endoscopic features |
 | **3** | Hold; should consider permanently discontinuing CTLA-4 agents | Prednisone **1–2 mg/kg/day** or equivalent until ≤ grade 1, taper over 4–6 weeks; consider IV methylprednisolone, especially if concurrent upper GI inflammation suspected | Consider **early** infliximab or vedolizumab with steroids for high-risk endoscopic features or persistent symptoms after 3 days; consider inpatient care (hospitalization for dehydration or electrolyte imbalance); consider repeat colonoscopy if immunosuppression-refractory |
-| **4** | **Permanently discontinue** | Methylprednisolone **1–2 mg/kg/day** or equivalent until ≤ grade 1, taper over 4–6 weeks | Inpatient care; consider early infliximab or vedolizumab if inadequate steroid response after 3 days; lower GI endoscopy if refractory or new infection suspected |
+| **4** | **Permanently discontinue** | Methylprednisolone **1–2 mg/kg/day** or equivalent until ≤ grade 1, taper over 4–6 weeks | Inpatient care; consider early infliximab or vedolizumab if inadequate steroid response after 3 days; consider lower GI endoscopy if refractory or new infection suspected |
 
 - **Grade ≥2:** consider permanently discontinuing CTLA-4 agents; PD-1/PD-L1 agents may be restarted after recovery to ≤ grade 1 ([[asco-2021-immune-related-adverse-events]]).
 - **Taper:** shorter tapers may be considered if also on a biologic. ASCO's narrative puts first-line steroid at **1–2 mg/kg** from grade ≥2 (its table: 1 mg/kg/day at grade 2) ([[asco-2021-immune-related-adverse-events]]).
@@ -239,8 +239,8 @@ Both are effective; **no data distinguish them** ([[aga-2021-ici-colitis-hepatit
 
 ### Retreatment with immunotherapy (BPA 8)
 
-> [!pearl] Resume the ICI on a healed mucosa
-> Mucosal healing on repeat endoscopy and/or **fecal calprotectin ≤116 µg/g** is the target for stopping biologics and resuming the ICI; repeat colonoscopy may be considered after grade ≥2 to document complete remission ([[asco-2021-immune-related-adverse-events]]).
+> [!pearl] Aim for mucosal healing before resuming
+> Mucosal healing on repeat endoscopy and/or **fecal calprotectin ≤116 µg/g** can be considered the target for stopping biologics and resuming the ICI; repeat colonoscopy may be considered after grade ≥2 to document complete remission ([[asco-2021-immune-related-adverse-events]]).
 
 - **ASCO — resuming after ≤ grade 1** may be considered once the steroid taper is complete, risks/benefits reviewed if maintained on a biologic, and/or endoscopic + histologic remission achieved ([[asco-2021-immune-related-adverse-events]]):
   - PD-1/PD-L1 inhibitor → lower flare risk; CTLA-4 inhibitor still possible in selected cases (no response yet or inadequate response).
@@ -256,7 +256,7 @@ Both are effective; **no data distinguish them** ([[aga-2021-ici-colitis-hepatit
 *Managing the IBD drugs themselves once a malignancy is present: see [[ibd-in-malignancy]].*
 
 - Multicenter retrospective analysis, >100 patients (half ulcerative colitis, half Crohn's; nearly all quiescent; 50% on no IBD-directed therapy; mostly PD-1/PD-L1): GI irAEs **41%** vs **11%** in a multicenter control cohort; **21%** severe (including perforations); **no deaths** from GI irAEs; tumor responses similar to the general population.
-- **Higher GI irAE risk, but cancer benefit preserved** → ICI can be **cautiously used case by case**, with close oncology–gastroenterology collaboration.
+- **May have higher GI irAE risk, but may still derive cancer benefit** → ICI can be **cautiously used case by case**, with close oncology–gastroenterology collaboration.
 - Autoimmune disease, including IBD, has been **excluded from ICI trials** — no prospective data.
 
 ---

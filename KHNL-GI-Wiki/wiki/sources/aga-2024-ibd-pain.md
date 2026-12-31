@@ -3,8 +3,8 @@ title: "AGA 2024 Clinical Practice Update on Pain Management in Inflammatory Bow
 category: source
 tags: [ibd, crohns, ulcerative-colitis, pain, chronic-pain, neuromodulators, brain-gut-behavior-therapy, opioids, narcotic-bowel-syndrome, psychogastroenterology]
 created: 2026-07-23
-updated: 2026-11-27
-verified: 2026-11-27
+updated: 2026-12-31
+verified: 2026-12-31
 sources: []
 raw: "GI Guidelines/AGA/AGA 2024 CPU IBD Pain Management.pdf"
 ---
@@ -24,7 +24,7 @@ raw: "GI Guidelines/AGA/AGA 2024 CPU IBD Pain Management.pdf"
 
 ## Summary
 
-Pain — mostly abdominal — is reported by **60%–75%** of patients with inflammatory bowel disease (IBD). It is expected during active inflammation, but the clinical problem this Update addresses is persistent pain when inflammation is quiescent: **30% of patients with ulcerative colitis (UC) and 60% of patients with Crohn's disease (CD)** have persistent abdominal pain while endoscopy shows the IBD is "in remission." Persistent/"functional" pain in IBD drives unplanned health care use, disability, and mental-health decline, and it collides with the strong recommendation to avoid narcotics in this population.
+Pain — mostly abdominal — is reported by **60%–75%** of patients with inflammatory bowel disease (IBD). It is expected during active inflammation, but the clinical problem this Update addresses is persistent pain when inflammation is quiescent: **30% of patients with ulcerative colitis (UC) and 60% of patients with Crohn's disease (CD)** have persistent abdominal pain while endoscopy shows the IBD is "in remission." Persistent/"functional" pain in IBD is associated increasingly with higher unplanned health care use, disability, and mental-health decline, and it collides with the strong recommendation to avoid narcotics in this population.
 
 The Update reframes chronic pain in IBD as a **distinct, waxing-and-waning disease state** with central mechanisms (central sensitization, altered descending pain modulation, cognitive-affective amplifiers such as pain catastrophizing), managed proactively like IBD itself. Abdominal pain is **chronic if it has persisted 3–6 months past its acute onset and resolution of the insult** (e.g. surgery for stricture, resolution of obstruction). Peripheral factors that *initiate* pain are distinguished from central factors that *maintain and amplify* it; addressing the maintaining factors is what relieves symptoms.
 
