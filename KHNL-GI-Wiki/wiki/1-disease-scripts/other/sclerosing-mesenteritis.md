@@ -3,9 +3,9 @@ title: "Sclerosing Mesenteritis"
 category: disease-script
 tags: [sclerosing-mesenteritis, mesenteric-panniculitis, misty-mesentery, igg4, tamoxifen, corticosteroids, colchicine, azathioprine]
 created: 2026-06-27
-updated: 2026-11-26
+updated: 2026-12-31
 sources: [aga-2025-sclerosing-mesenteritis]
-verified: 2026-11-26
+verified: 2026-12-31
 quality_reviewed: 2026-11-26
 ---
 
@@ -80,7 +80,7 @@ Idiopathic disorder of the bowel mesentery: **inflammation, fat necrosis and fib
 
 *Workup: see [[#Evaluation Algorithm]].*
 
-**Secondary causes of a "misty mesentery" to exclude first (Figure 2):** extra-mesenteric lymphadenopathy · splenomegaly · [[ascites]] or anasarca · [[portal-hypertension|portal hypertension]] · [[acute-pancreatitis|pancreatitis]], appendicitis, diverticulitis, cholecystitis · extra-mesenteric mass · vasculitis · mesenteric vein thrombosis · small intestinal wall thickening · trauma/hemorrhage · heart or renal failure, [[cirrhosis]] · infection · IgG4-associated disease · immune checkpoint inhibitor therapy → further workup or treatment guided by the suspected cause.
+**Secondary causes of a "misty mesentery" to exclude first (Figure 2):** extra-mesenteric lymphadenopathy · splenomegaly · ascites or anasarca · [[portal-hypertension|portal hypertension]] · [[acute-pancreatitis|pancreatitis]], [[acute-appendicitis|appendicitis]], [[diverticulitis]], [[acute-cholecystitis|cholecystitis]] · extra-mesenteric mass · vasculitis · mesenteric vein thrombosis · small intestinal wall thickening · trauma/hemorrhage · heart or renal failure, [[cirrhosis]] · infection · IgG4-associated disease · immune checkpoint inhibitor therapy → further workup or treatment guided by the suspected cause.
 
 | Condition | Distinguishing features |
 |---|---|
@@ -89,7 +89,7 @@ Idiopathic disorder of the bowel mesentery: **inflammation, fat necrosis and fib
 | **Carcinoid / [[gastroenteropancreatic-neuroendocrine-tumors\|neuroendocrine tumor]]** | Often focal bowel and liver lesions; atypical mesentery-only cases occur |
 | **Mesenteric fibromatosis (desmoid)** | Common in [[familial-adenomatous-polyposis\|familial adenomatous polyposis]]; multifocal, non-inflamed, mass-like or infiltrative, encases vessels and bowel. **[[mri-mrcp\|Magnetic resonance imaging (MRI)]] preferred** |
 | **Encapsulating peritoneal sclerosis** | Mostly peritoneal dialysis (can be idiopathic); bowel encased in thickened peritoneum ("cocoon"), cauliflower appearance; ascites pockets 90%, peritoneal calcification 70% |
-| **Retroperitoneal fibrosis** | Fibrotic mass from distal aorta (L4–L5) to iliacs encasing ureters; hydronephrosis, medial deviation of proximal ureters; lower back/flank pain. Can look identical histologically and can coexist |
+| **Retroperitoneal fibrosis** | Fibrotic mass from distal aorta (L4–L5) to iliacs encasing ureters; hydronephrosis, medial deviation of the proximal two-thirds of the ureters; lower back/flank pain. Can look like SM histologically and can coexist |
 | **Pseudomyxoma peritonei** | Mucinous ascites loculated along peritoneal surfaces; scalloped organ contours |
 | **IgG4-related disease** | Rare; atypical — on CT can look malignant (indistinct margins, apparent invasion, multiple enlarged nodes). Only **half** have elevated serum IgG4. **Biopsy generally required** |
 | Other | [[gastrointestinal-stromal-tumor\|Gastrointestinal stromal tumor]], sarcoma, mesenteric edema (hypoalbuminemia, cirrhosis, congestive heart failure, trauma), infections (mycobacteria, cryptococcus, schistosomiasis, human immunodeficiency virus, cholera) |
@@ -135,7 +135,7 @@ flowchart TD
 
 ### When to Biopsy
 
-**Not needed** if imaging is classic for SM and there is no concern for cancer. **Consider biopsy** with any malignancy-concerning feature:
+**Not needed** if imaging is classic for SM and there is no concern for cancer (meets ≥3 of the 5 Coulier criteria and lacks features of more aggressive disease or malignancy). **Consider biopsy** with any malignancy-concerning feature:
 
 1. Associated lymph nodes **>1 cm**
 2. Lymph nodes with **maximum standardized uptake value (SUVmax) ≥3.0** on ¹⁸FDG-PET/CT
@@ -153,6 +153,7 @@ flowchart TD
 Aim = **symptom relief**; limited evidence that treatment improves imaging or prevents complications. **No controlled trials** — choices rest on open-label studies and case reports; optimal regimen and duration not established. The AGA document is an expert commentary with no graded statements.
 
 - **Asymptomatic → usually no treatment**; follow per [[#Follow-Up Imaging]].
+- **Symptomatic:** abdominal pain on examination should correspond to the SM lesion on imaging → anti-inflammatory therapy tailored to disease severity and clinical response.
 - **General measures:** treat concomitant gastrointestinal (GI) disorders — constipation, [[gerd|gastroesophageal reflux disease (GERD)]], [[irritable-bowel-syndrome|irritable bowel syndrome (IBS)]]. One author routinely uses tricyclic antidepressants for mild SM pain.
 
 ### Drug Therapy
@@ -184,7 +185,7 @@ Aim = **symptom relief**; limited evidence that treatment improves imaging or pr
 
 ## See Also
 
-[[ascites]], [[portal-hypertension]], [[acute-pancreatitis]], [[cirrhosis]], [[gastroenteropancreatic-neuroendocrine-tumors]], [[familial-adenomatous-polyposis]], [[gastrointestinal-stromal-tumor]], [[mri-mrcp]], [[abdominal-bloating-and-distention]], [[chronic-diarrhea]], [[chronic-constipation]], [[nausea-and-vomiting]], [[obesity]], [[gerd]], [[irritable-bowel-syndrome]], [[thiopurines]], [[inflammatory-bowel-disease]], [[methotrexate]], [[anti-tnf-agents]], [[il-23-and-il-12-23-inhibitors]], [[acute-mesenteric-ischemia]]
+[[ascites]], [[portal-hypertension]], [[acute-pancreatitis]], [[acute-appendicitis]], [[diverticulitis]], [[acute-cholecystitis]], [[cirrhosis]], [[gastroenteropancreatic-neuroendocrine-tumors]], [[familial-adenomatous-polyposis]], [[gastrointestinal-stromal-tumor]], [[mri-mrcp]], [[abdominal-bloating-and-distention]], [[chronic-diarrhea]], [[chronic-constipation]], [[nausea-and-vomiting]], [[obesity]], [[gerd]], [[irritable-bowel-syndrome]], [[thiopurines]], [[inflammatory-bowel-disease]], [[methotrexate]], [[anti-tnf-agents]], [[il-23-and-il-12-23-inhibitors]], [[acute-mesenteric-ischemia]]
 
 ---
 

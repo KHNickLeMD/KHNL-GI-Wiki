@@ -6,6 +6,18 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-31] lint | Lint pass ($10 cap) — stalest-page validation
+
+**Ingest:** nothing to ingest. `git pull --rebase` up to date; `git status` clean (no untracked `raw/` files); no source page carries `ingest: partial`. Raw audit (every `raw/` file vs source-page `raw:` lines): unreferenced files are only the known set — 3 NCCN (EULA), IANS 2024 (no text layer), 7 USMSTF twins (incl. `ASGE 2025 Bowel Preparation Quality.pdf` = twin of [[usmstf-2025-bowel-prep]]), gated lectures. Backlog mode stays off.
+
+**Stalest-page validation** (oldest `updated:`; [[gastroenteropancreatic-neuroendocrine-tumors]] skipped again — NCCN-only, EULA):
+
+- [[short-bowel-syndrome]] — sonnet reviewer against AGA 2022 CPU + Gattex label; slimmed ~3,130 → ~2,820 file words (enteral-feeding trial description, teduglutide 30-month extension, GLP-2 rationale, duplicate urine-output goal cut; teduglutide labs/warnings left to [[glp-2-agonists]]; intestinal-failure differentials now only under Differential Diagnosis). Fidelity (force softened to the CPU's wording): IV fluids when stool output exceeds *fluid* intake; limiting acid suppression beyond 12 mo "has been suggested"; octreotide "generally" reserved; bile acid sequestrants "generally" avoided; drug-level monitoring "should be considered". Gate: 1 ABSENT (every 2–3 years — range printed "every 2-3", false alarm), 18 SIGN read off rendered pages by reviewer/verifier. Fresh sonnet full-page verifier (~150 claims): 1 minor fixed (pancreatic enzymes — AGA authors "unaware of any published reports", not "no report exists"). `verified:` re-stamped 2026-12-31.
+  - **Cards (in place, `page_updated:` not bumped):** [b4e707] "generally reserve"; [b4e70c] "generally avoid" + pancreatic-enzyme Back Extra wording; [b4e70b] Back Extra "consider monitoring blood drug levels".
+- [[sclerosing-mesenteritis]] — sonnet reviewer against AGA 2025 CPU (all pages incl. rendered Figure 2): retroperitoneal fibrosis row → "proximal two-thirds of the ureters"; no-biopsy condition now carries its criteria (≥3 of 5 Coulier features, no aggressive/malignant features); symptomatic treatment line added (exam pain should correspond to the imaged lesion; anti-inflammatory therapy tailored to severity/response); appendicitis/diverticulitis/cholecystitis linked. Gate 0 ABSENT/OTHER/NOMATCH, 1 FAR (figure ≥10 mm vs text >1 cm — already explained on page). Fresh sonnet check of changed lines: ≥3 confirmed (p2 "3 or more", Figure 2 "at least 3"); 1 minor fixed (RPF "can look like SM histologically", not "identical"). `verified:` re-stamped 2026-12-31. No copies elsewhere (wiki + cards grepped).
+
+---
+
 ## [2026-12-30] update | Card pass ($6 cap) — dedup, re-card 5 verified pages, card quality review
 
 **Dedup:** 1 candidate pair — hepatitis-d [da100e] vs liver-transplantation [1a3013] judged distinct (HBV–HDV coinfection needs HBIG + analogue vs all HBV recipients get an analogue indefinitely); marked in the ledger.
