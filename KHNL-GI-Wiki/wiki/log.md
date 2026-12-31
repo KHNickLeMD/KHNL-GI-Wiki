@@ -6,6 +6,33 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-31] lint | 06:00 lint pass ($10 cap) — daily fetch, stalest-page validation
+
+**Ingest:** nothing to ingest. `git pull --rebase` up to date; `git status` clean (no untracked `raw/` files); no source page carries `ingest: partial`. Backlog mode stays off.
+
+**Daily fetch:** nothing qualified, nothing downloaded. The only score/guideline rows left in `needed-sources.md` are 🔒 (Eckardt 1992, WHO 5th ed.) or 🌐 (CDC, NIH OI); no label rows; the rest are figure captures from PDFs already in `raw/`.
+
+**Stalest-page validation** ([[gastroenteropancreatic-neuroendocrine-tumors]] skipped again — NCCN-only, EULA):
+
+- [[budd-chiari-syndrome]] — sonnet reviewer against ACG 2020, AASLD 2021, Baveno VIII/VII, Darwish Murad 2004, Garcia-Pagán 2008. Fixed: Rotterdam class II written `>1.1 to <1.5` (paper: II "between 1.1 and 1.5", III "1.5 and higher"); sinusoidal obstruction syndrome acute vs subacute split, oral chemotherapy added; DIPS "may be attempted" (ACG Key Concept 23); HCC risk with long-term IVC obstruction "apparently higher"; the page's own "no case for withholding TIPS on a score" inference → Garcia-Pagán authors' statement. Added: HVPG ≥10 mm Hg in SOS (AASLD), thrombolysis usually with angioplasty/stenting, ACG transplant figures beside AASLD's, salvage TIPS "if possible", covered stents preferred. **US-beats-non-US:** 7 Baveno VIII citations that restated ACG/AASLD removed; the 8.24 differential bullet cut. Gate: 0 ABSENT; 1 OTHER (72% = ACG figure, correctly credited), 1 NOMATCH (cohort description). Fresh sonnet check (~130 claims): **1 management** — bone marrow biopsy indication had borrowed Table 8's "thrombocytosis or concern for polycythemia vera" qualifier; AASLD Table 7 = biopsy whenever JAK2 and CALR are negative (MPN frequently masked by hypersplenism) → fixed; 1 minor (77% survival = overall at median 5-year follow-up) fixed. `verified:` 2026-12-31.
+- [[wilson-disease]] — sonnet reviewer against AASLD 2022 (all pp.) + ACG 2017/2016; slimmed ~4,390 → ~3,750 file words (prevalence, variant counts, neuro symptom frequencies, 209 µg/g proposal, duplicate pregnancy callout cut; mimic rows merged). Force/scope fixed on 13 lines (e.g. spot urine "except possibly in ALF"; not the sole screening test "for asymptomatic people"; late D-penicillamine nephrotoxicity → stop immediately; copper restriction <0.9 mg/day scoped to adults/adolescents; postpartum lower dose "can continue"; ACG 2017 Rec 16 AST/ALT <5× ULN qualifier). Added Table 6 grey-zone rules (hepatic copper below 250 but >75 µg/g; one mutation + VUS → reevaluate in 6–12 mo). Figures 2–3 not redrawn (signs illegible on the rendered figure). Gate 0 ABSENT/OTHER/NOMATCH. Fresh sonnet check (~300 claims): **1 management** — cholestasis line said urinary copper stays below WD levels; source limits that to hepatic copper, basal urinary copper overlaps (PSC hard to distinguish) → fixed. NWI albumin "mg/dl as printed" confirmed on AASLD Table 8. `verified:` 2026-12-31. Still over the 2,500-word body ceiling — remaining text is criteria/doses/targets.
+- [[endoscopic-band-ligation]] — sonnet reviewer against AASLD 2023, AGA 2021, ACG 2023, AASLD 2021, AGA 2024 IDA, Baveno VIII. **Priority fix:** GAVE "EVL recommended over APC" rested only on Baveno VIII 5.43 (non-US) → US AGA 2024 BPA 12 (EBL or thermal, no preferred modality) leads; 5.43 shown as non-US difference. Diverticular meta-analyses separated (99–100% initial hemostasis vs 16-study/780-patient rebleeding); diverticular rebleeding credited to commentary data, not Rec 10. Added `### Before Banding` (AASLD 2021: low-risk procedure, no INR/platelet cutoff, no prophylactic plasma/platelets, correct antithrombotics/AKI/infection, EVL without stopping anticoagulation) and post-EVL ulcer risk factors (CTP C, creatinine). Empty ACG 2021 UGIB citation and Baveno VII source removed. Gate: 1 ABSENT (Baveno 8.11 "weak" — printed, false alarm). Fresh sonnet check (~50 claims): 1 minor (Baveno 8.11 "may be safely performed") fixed. `verified:` 2026-12-31.
+
+**Fix every copy (GAVE EVL-over-APC priority error):**
+
+- [[gastric-antral-vascular-ectasia]] — endoscopic-therapy section and PHG-distinction table now lead with AGA BPA 12; Baveno VIII 5.43 marked non-US difference; "Baveno VIII governs" → US guidance governs.
+- [[argon-plasma-coagulation]] GAVE row ("APC is now second choice") and [[portal-hypertension]] PHG/GAVE bullet rewritten the same way; `aga-2024-ida-management` added to portal-hypertension sources.
+- [[index]] GAVE row updated.
+- Gate on the three pages: only statement-number OTHER flags on the rewritten line (Baveno numbers cited inline) and the known Baveno VII 6.25 NOMATCH; other portal-hypertension flags are on untouched lines. Fresh sonnet check of the changed lines (~40 claims): 0 management, 4 minor fixed — APC row no longer heads AGA's advice with "requiring serial transfusion"; GAVE table "definitive treatment" (not in source) → "consider", Baveno preference keeps its serial-transfusion qualifier; Baveno VII 6.25 stated as printed (may be used for local treatment of PHG bleeding, not "interchangeable for GAVE"); portal-hypertension "→ consider endoscopic therapy". `verified:` re-stamped 2026-12-31 on all three.
+- Cards (in place, `page_updated:` not bumped): GAVE [7a4104] (tested Baveno EVL-over-APC as the answer) **retired**; GAVE Back Extra table cell and 5.43 sentence marked non-US. Budd-Chiari [b30004] Back Extra marrow-biopsy cell corrected.
+- Not changed: [[darwish-murad-2004-rotterdam-bcs-score]] / index ">1.1 to 1.5" (the paper's own wording); [[aasld-2021-vascular-pvt]] Table 8 JAK2 row (correct for Table 8); [[baveno-viii-2026-portal-hypertension]] 5.43 rows (accurate statement of that document).
+
+**Not run:** quality review (separate cron step); slim long pages beyond Wilson; stub expansion — nothing qualified (no stub pages); coverage-gap fill — nothing qualified (the *Fillable now* rows still carry "decide first" flags for Nick). Cards: in-place edits only; `node` not run (05:00 pass rebuilds).
+
+**Hygiene:** 0 unescaped alias pipes; no `.DS_Store`.
+
+---
+
 ## [2026-12-31] update | Card pass ($6 cap) — dedup, re-card 10 verified pages, card quality review
 
 **Dedup:** `anki-dupes.mjs` listed 0 unjudged candidate pairs.

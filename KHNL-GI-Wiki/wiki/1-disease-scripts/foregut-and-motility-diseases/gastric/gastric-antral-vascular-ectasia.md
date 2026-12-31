@@ -3,10 +3,10 @@ title: "Gastric Antral Vascular Ectasia (GAVE)"
 category: disease-script
 tags: [GAVE, gastric, gi-bleeding, iron-deficiency-anemia, cirrhosis, portal-hypertension, band-ligation, argon-plasma-coagulation, baveno]
 created: 2026-10-12
-updated: 2026-12-13
+updated: 2026-12-31
 sources: [baveno-viii-2026-portal-hypertension, aga-2024-ida-management, aasld-2023-portal-hypertension, baveno-vii-2022-portal-hypertension]
 quality_reviewed: 2026-11-15
-verified: 2026-12-10
+verified: 2026-12-31
 ---
 
 ## Contents
@@ -39,7 +39,7 @@ Neither document grades GAVE endoscopically. Severity is operationalized by tran
 
 | Document | Population addressed | What the document leaves open |
 |---|---|---|
-| [[baveno-viii-2026-portal-hypertension\|Baveno VIII]] 5.43 | **Requiring serial transfusion** — chooses EVL over APC for them | When to start endoscopic therapy; how many transfusions, over what interval, count as "serial" |
+| [[baveno-viii-2026-portal-hypertension\|Baveno VIII]] 5.43 (non-US) | **Requiring serial transfusion** — chooses EVL over APC for them | When to start endoscopic therapy; how many transfusions, over what interval, count as "serial" |
 | [[aga-2024-ida-management\|AGA 2024]] best practice advice (BPA) 12 | **Inadequate response to iron replacement** → consider endoscopic therapy | What counts as inadequate in GAVE specifically |
 
 - AGA 2024's stated expectation on **adherent oral iron** is a **hemoglobin (Hgb) rise of 1 g/dL within 2 weeks** and a **rise in ferritin within a month**. Failing those is its trigger to switch oral → **intravenous (IV)** iron.
@@ -59,7 +59,7 @@ Neither document grades GAVE endoscopically. Severity is operationalized by tran
 | Location and appearance | Gastric **antrum** | Diffuse mucosal lesions — **"snakeskin" mosaic pattern** with variable intraepithelial hemorrhage |
 | Relation to portal pressure | Also occurs with chronic kidney disease and systemic sclerosis | [[portal-hypertension\|Portal hypertension]] is necessary but not sufficient; development usually requires clinically significant portal hypertension |
 | First move for chronic blood loss | Iron repletion, then endoscopic therapy if the trigger above is met | **Lower portal pressure — NSBB** |
-| Endoscopic therapy | **The definitive treatment** — [[endoscopic-band-ligation\|endoscopic variceal ligation (EVL)]] preferred over [[argon-plasma-coagulation\|argon plasma coagulation (APC)]] | Limited benefit — it does not lower portal pressure; reserved for focal bleeding lesions or salvage |
+| Endoscopic therapy | Consider [[endoscopic-band-ligation\|endoscopic variceal ligation (EVL)]] or a thermal method such as [[argon-plasma-coagulation\|argon plasma coagulation (APC)]] after inadequate response to iron (AGA BPA 12); Baveno VIII (non-US) prefers EVL when serial transfusion is required | Limited benefit — it does not lower portal pressure; reserved for focal bleeding lesions or salvage |
 | Rescue when transfusion-dependent | Not addressed | **Consider TIPS** if transfusion-dependent despite NSBB (AASLD GS 51) |
 | Iron route | Oral or IV by severity of iron depletion and tolerance | **Oral first** (no malabsorptive defect); IV if ongoing bleeding without response to oral |
 
@@ -87,14 +87,11 @@ Also consider:
 
 ### Endoscopic Therapy
 
-- **Both modalities work:** endoscopic band ligation (EBL) or a thermal method — APC or [[radiofrequency-ablation|radiofrequency ablation (RFA)]] — **decreases blood loss and reduces red-blood-cell transfusion requirements** ([[aga-2024-ida-management]]); BPA 12 offers EBL **or** a thermal method such as APC.
-- **Baveno VIII picks a winner:**
+- **Both modalities work:** endoscopic band ligation (EBL) or a thermal method — APC or [[radiofrequency-ablation|radiofrequency ablation (RFA)]] — **decreases blood loss and reduces red-blood-cell transfusion requirements** ([[aga-2024-ida-management]]).
+- **US guidance — BPA 12:** IDA from GAVE with inadequate response to iron → **consider EBL or thermal methods such as APC**; no preferred modality ([[aga-2024-ida-management]]).
+- **Non-US difference:** [[baveno-viii-2026-portal-hypertension|Baveno VIII]] 5.43 recommends **EVL over APC** in GAVE **requiring serial transfusion** — higher eradication rates, fewer sessions, less recurrent bleeding, hospitalisation and transfusion *(level of evidence [LoE] 1; strong; modified from Baveno VII; 90% agreement)*.
 
-> **5.43** — In patients with GAVE **requiring serial transfusion, EVL is recommended over argon plasma coagulation**, as it is associated with higher eradication rates and fewer treatment sessions, with reductions in recurrent bleeding, hospitalisations, and transfusion requirements.
-
-*(Level of evidence [LoE] 1; strength of recommendation: strong; modified from Baveno VII; 90% faculty agreement.)*
-
-**Why ligation wins — the head-to-head numbers** (observational studies and randomized controlled trials [RCTs] of endoscopic thermal therapy vs EBL, [[aga-2024-ida-management]]):
+**Head-to-head numbers** (observational studies and randomized controlled trials [RCTs] of endoscopic thermal therapy vs EBL, [[aga-2024-ida-management]]):
 
 | Outcome | Result | Favors |
 |---|---|---|
@@ -104,7 +101,7 @@ Also consider:
 | Sessions to obliteration | **2.63 vs 3.83** (means) | EBL |
 | Safety | Favorable for both | — |
 
-- ⚠ **This is a change in direction, not just emphasis.** **Baveno VII 6.25** had listed APC, RFA and band ligation as interchangeable local options for PHG and GAVE alike *(C.2)*. **Baveno VIII 5.43 makes ligation the recommendation and APC the comparator it beats** — same tier, newer publication date, so Baveno VIII governs.
+- **Baveno versions differ:** Baveno VII 6.25 named APC, RFA or band ligation (for PHG and GAVE) as endoscopic therapy that may be used for local treatment of PHG bleeding, with no preference *(C.2)*; Baveno VIII 5.43 prefers ligation in GAVE requiring serial transfusion. Both are non-US — US guidance (BPA 12, EBL or thermal) governs this page.
 - Neither document gives a number of bands, a power or flow setting, or an interval between sessions for GAVE; general device settings sit on [[argon-plasma-coagulation]], [[endoscopic-band-ligation]] and [[endoscopic-hemostasis]].
 
 ### Therapies Without Established Benefit

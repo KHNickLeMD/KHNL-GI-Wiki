@@ -3,10 +3,10 @@ title: "Portal Hypertension"
 category: disease-script
 tags: [portal-hypertension, cirrhosis, CSPH, HVPG, cACLD, varices, NSBB, carvedilol, TIPS, liver-stiffness, decompensation, variceal-bleeding, ascites]
 created: 2026-05-28
-updated: 2026-12-01
+updated: 2026-12-31
 quality_reviewed: 2026-12-01
-verified: 2026-12-01
-sources: [easl-2025-autoimmune-hepatitis, asge-2026-esophageal-gastric-varices, baveno-viii-2026-portal-hypertension, aasld-2023-portal-hypertension, baveno-vii-2022-portal-hypertension, acg-2025-perioperative-cirrhosis, wang-2026-eus-ppg-delphi-consensus, aga-2021-bleeding-gastric-varices, puente-2025-cirroxaban-rivaroxaban-cirrhosis]
+verified: 2026-12-31
+sources: [easl-2025-autoimmune-hepatitis, asge-2026-esophageal-gastric-varices, baveno-viii-2026-portal-hypertension, aasld-2023-portal-hypertension, baveno-vii-2022-portal-hypertension, acg-2025-perioperative-cirrhosis, wang-2026-eus-ppg-delphi-consensus, aga-2021-bleeding-gastric-varices, puente-2025-cirroxaban-rivaroxaban-cirrhosis, aga-2024-ida-management]
 ---
 
 > **US guidance governs** — American Association for the Study of Liver Diseases (AASLD) 2023 and American Society for Gastrointestinal Endoscopy (ASGE) 2026. [[baveno-viii-2026-portal-hypertension|Baveno VIII (2026)]], which supersedes [[baveno-vii-2022-portal-hypertension|Baveno VII (2022)]], fills gaps; where it differs, the Baveno position is named beside the US one (full list: [[nonselective-beta-blockers#Where the Guidelines Differ]]).
@@ -255,7 +255,7 @@ Acute variceal hemorrhage — resuscitation, vasoactive drugs, antibiotics, endo
 *Grading and full treatment: [[portal-hypertensive-gastropathy|portal hypertensive gastropathy (PHG)]] and [[gastric-antral-vascular-ectasia|gastric antral vascular ectasia (GAVE)]].*
 
 - **Greater-than-mild PHG → presume CSPH → consider NSBB** to prevent decompensation (GS 48). Acute severe PHG bleeding: vasoactive therapy 2–5 d (GS 49); NSBB against rebleeding (GS 50); **TIPS if transfusion-dependent despite NSBB** (GS 51; Baveno VIII 5.44) [[aasld-2023-portal-hypertension]].
-- **Distinguish PHG from GAVE** — treatments differ (Baveno VII 7.12); PHG management centres on reducing portal pressure with NSBB (Baveno VIII 5.44); transfusion-dependent **GAVE → band ligation over [[argon-plasma-coagulation|argon plasma coagulation]]** (Baveno VIII 5.43).
+- **Distinguish PHG from GAVE** — treatments differ (Baveno VII 7.12); PHG management centres on reducing portal pressure with NSBB (Baveno VIII 5.44); **GAVE → consider endoscopic therapy: band ligation or thermal methods such as [[argon-plasma-coagulation|argon plasma coagulation]]** after inadequate response to iron ([[aga-2024-ida-management]] BPA 12); Baveno VIII 5.43 (non-US) prefers band ligation when transfusion-dependent — details on [[gastric-antral-vascular-ectasia]].
 
 ### Special Situations
 
@@ -290,3 +290,4 @@ Acute variceal hemorrhage — resuscitation, vasoactive drugs, antibiotics, endo
 7. [[aga-2021-bleeding-gastric-varices|AGA Clinical Practice Update on Management of Bleeding Gastric Varices: Expert Review (2021)]]
 8. [[puente-2025-cirroxaban-rivaroxaban-cirrhosis|Rivaroxaban to prevent complications of portal hypertension in cirrhosis: The CIRROXABAN study (2025)]]
 9. [[easl-2025-autoimmune-hepatitis|EASL Clinical Practice Guidelines on the management of autoimmune hepatitis (2025)]]
+10. [[aga-2024-ida-management|AGA Clinical Practice Update on Management of Iron Deficiency Anemia: Expert Review]]
