@@ -3,9 +3,9 @@ title: "Zenker's Diverticulum"
 category: disease-script
 tags: [zenker-diverticulum, pharyngoesophageal-diverticulum, cricopharyngeus, septotomy, cricopharyngeal-myotomy, z-poem, dysphagia, esge]
 created: 2026-11-19
-updated: 2026-11-27
-quality_reviewed: 2026-11-27
-verified: 2026-11-27
+updated: 2026-12-31
+quality_reviewed: 2026-12-31
+verified: 2026-12-31
 sources: [esge-2020-gi-motility-part-2]
 ---
 
@@ -30,15 +30,13 @@ Pulsion diverticulum through the Killian triangle, between the thyropharyngeus a
 
 - Prevalence 0.01%–0.11% (American population); most often men in their 7th–8th decades ([[esge-2020-gi-motility-part-2]]).
 - Symptoms: dysphagia, regurgitation ([[esge-2020-gi-motility-part-2]]).
-- Diagnosis by barium swallow radiography with video fluoroscopy (R1, see [[#Diagnostics]]) ([[esge-2020-gi-motility-part-2]]).
+- Suspected on symptoms, confirmed by barium swallow with video fluoroscopy (R1, see [[#Diagnostics]]) ([[esge-2020-gi-motility-part-2]]).
 
 ## Differential Diagnosis
 
 *Workup: see [[dysphagia]].*
 
 - ESGE lists no specific differentials; in individual cases (e.g. a small Zenker's), esophageal [[high-resolution-manometry|manometry]] can rule out other causes of similar symptoms (R2 commentary) ([[esge-2020-gi-motility-part-2]]).
-- Fluoroscopy helps decide whether the diverticulum is the real cause of the symptoms (R1 commentary) ([[esge-2020-gi-motility-part-2]]).
-
 ## Diagnostics
 
 | R# | ESGE recommendation | Strength · evidence quality · agreement |
@@ -48,8 +46,8 @@ Pulsion diverticulum through the Killian triangle, between the thyropharyngeus a
 
 *ESGE 2020 diagnostic recommendations for Zenker's diverticulum ([[esge-2020-gi-motility-part-2]])*
 
-- Suspected on symptoms, confirmed by barium swallow with video fluoroscopy; endoscopy can also diagnose it, but fluoroscopy is considered essential ([[esge-2020-gi-motility-part-2]]).
-- Fluoroscopy gives **pouch size** plus "dynamic" information on **regurgitation and aspiration** ([[esge-2020-gi-motility-part-2]]).
+- Endoscopy can also diagnose it, but fluoroscopy is considered essential ([[esge-2020-gi-motility-part-2]]).
+- Fluoroscopy gives **pouch size** plus "dynamic" information on **regurgitation and aspiration** — important to judge whether the diverticulum really causes the symptoms ([[esge-2020-gi-motility-part-2]]).
 
 ## Therapeutics
 
@@ -65,41 +63,25 @@ Pulsion diverticulum through the Killian triangle, between the thyropharyngeus a
 |---|---|---|
 | R3 | **Suggests flexible endoscopic over open surgical treatment as first-line** for symptomatic Zenker's of **any size** | Weak · low · 100% |
 | R4 | **Suggests flexible endoscopy for recurrent** Zenker's | Weak · low · 100% |
-| R6 | Symptomatic Zenker's of **any size** is amenable to flexible endoscopic treatment; usefulness of a diverticuloscope uncertain for Zenker's **<2 cm** | Weak · very low · 100% |
+| R6 | **Suggests** symptomatic Zenker's of **any size** is amenable to flexible endoscopic treatment; usefulness of a diverticuloscope uncertain for Zenker's **<2 cm** | Weak · very low · 100% |
 | R7 | **Recommends** that emerging treatments such as **Zenker's peroral endoscopic myotomy (Z-POEM)** and tunneling be considered **experimental — research setting only** | Strong · low · 100% |
 
 *ESGE 2020 treatment-choice recommendations for Zenker's diverticulum ([[esge-2020-gi-motility-part-2]])*
 
-```mermaid
-flowchart TD
-    A(["Suspected Zenker's diverticulum"]) -- "Evaluation (R1)" --> B["Barium swallow radiography with video fluoroscopy"]
-    B -- "Symptomatic Zenker's, any size (R3, R6)" --> C(["Flexible endoscopic treatment first-line, over open surgery"])
-    B -- "Recurrent Zenker's after any prior treatment (R4)" --> D(["Flexible endoscopic treatment"])
-    B -- "Z-POEM or tunneling considered (R7)" --> E(["Research setting only"])
-    class A start
-    class B test
-    class C,D act
-    class E stop
-```
-*Diagnosis and treatment choice in Zenker's diverticulum*
-*Source: built from ESGE 2020 recommendations R1, R3, R4, R6 and R7 (wiki numbering; the guideline has no flowchart)*
-*[[esge-2020-gi-motility-part-2|ESGE 2020 GI Motility Disorders Part 2]]*
-*Z-POEM = Zenker's peroral endoscopic myotomy*
-
 - Why flexible first: surgery and rigid endoscopy need general anesthesia and are often abandoned for restricted neck mobility in the elderly; surgery has seemingly higher complications with comparable success ([[esge-2020-gi-motility-part-2]]).
 - Rigid endoscopy technical failure 6%–7% (not always possible in the elderly) ([[esge-2020-gi-motility-part-2]]).
-- Size: published series mean 20–50 mm; possible optimal efficacy for 30–50 mm; **no minimum size** for symptomatic diverticula ([[esge-2020-gi-motility-part-2]]).
+- Size: published series mean 20–50 mm; possible optimal efficacy for 30–50 mm ([[esge-2020-gi-motility-part-2]]).
 - Z-POEM evidence: mostly case reports/series, no long-term follow-up, publication bias; 75 patients, 10 centers — technical success 97%, complications 6.7%, clinical success 92% ([[esge-2020-gi-motility-part-2]]); [[poem|peroral endoscopic myotomy (POEM)]] for other indications.
 
 ### Endoscopic Septotomy Technique
 
 | R# | ESGE recommendation | Strength · evidence quality · agreement |
 |---|---|---|
-| R5 | Whether to use a **diverticuloscope** is left to the **endoscopist's discretion** | Weak · low · 100% |
+| R5 | **Suggests** leaving **diverticuloscope** use to the **endoscopist's discretion** | Weak · low · 100% |
 | R8 | **Recommends routine CO₂** in endoscopic treatment of Zenker's | Strong · very low · 100% |
 | R9 | **Does not recommend routine prophylactic antibiotics** before or after endoscopic septotomy | Strong · low · 92.9% |
 | R10 | **Recommends a complete myotomy of the cricopharyngeus muscle** at endoscopic septotomy | Strong · low · 93.8% |
-| R11 | **Clips at the septotomy base** — dictated by endoscopist practice or clinical need (**bleeding or suspected perforation**) | Weak · low · 100% |
+| R11 | **Suggests clips at the septotomy base** be dictated by endoscopist practice or clinical need (**bleeding or suspected perforation**) | Weak · low · 100% |
 
 *ESGE 2020 septotomy technique recommendations ([[esge-2020-gi-motility-part-2]])*
 
@@ -146,9 +128,10 @@ flowchart TD
   - Pretreatment size **≥50 mm**
   - Post-treatment size **≥10 mm**
   - Septotomy length **≤25 mm**
-- Same study, as cited in the myotomy section: failure at 6 months if septotomy <2.5 cm or pretreatment pouch >5 cm; at 48 months if septotomy <2.5 cm or post-procedure size >10 cm. ESGE prints the post-treatment size as ≥10 mm in its recurrence section and >10 cm here; septotomy-length measurement in that study is debated (pouch size assumed equal to septum length) ([[esge-2020-gi-motility-part-2]]).
+- Same study, cited elsewhere in the guideline: failure at 6 months if septotomy <2.5 cm or pretreatment pouch >5 cm; at 48 months if septotomy <2.5 cm or post-procedure size >10 cm (conflicts with the ≥10 mm above). Its septotomy-length measurement is debated (pouch size assumed equal to septum length) ([[esge-2020-gi-motility-part-2]]).
 - **Treating recurrence** ([[esge-2020-gi-motility-part-2]]):
-  - Flexible septotomy, treatment-naïve (n = 34) vs recurrent (n = 25): success 84% vs 82%, recurrence 24% vs 15%, complications 8% vs 8.8% — performs equally well in recurrent disease.
+  - After surgery or stapling can be particularly challenging; no surgery vs flexible comparison in pretreated patients.
+  - Flexible septotomy, treatment-naïve (n = 34) vs recurrent (n = 25): success 84% vs 82%, recurrence 24% vs 15%, complications 8% vs 8.8% — appears to perform equally well (limited data).
   - Needle-knife + diverticuloscope series (n = 134): recurrence 23.1%; 78.3% of the 23 retreated achieved remission after redo myotomy.
   - Rigid stapler (two series, 20 and 18 patients): short-term remission 81%–90%, complications 20%–28%, recurrence 5%.
 

@@ -6,6 +6,21 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2026-12-31] lint | Quality review — release sweep (manual, $10 cap)
+
+**Queue:** `review-queue.py --pages 40` — the first 13 `review+verify` rows and the 3 `verify-only` rows all cite NCCN (EULA, skipped). Worked the first cheap non-NCCN `re-review` rows.
+
+**Pages:**
+
+- [[zenkers-diverticulum]] — sonnet re-review against ESGE 2020 Part 2 (rendered pp.4–6 for signs). Force restored: R5, R6, R11 now "suggests"; recurrent disease "appears to perform equally well (limited data)"; added that recurrence after surgery/stapling is particularly challenging. Mermaid flowchart removed — it only repeated the R1/R3–R7 tables and had dropped "suggests" from R3/R4 and added "after any prior treatment" to R4. 1,408 → 1,284 words. Gate: 2 ABSENT (2 mo, 7 mo) both printed in the text — false alarms. Fresh sonnet check (~75 claims): 0 findings. `quality_reviewed:` + `verified:` 2026-12-31.
+- [[endoscopic-sleeve-gastroplasty]] — sonnet re-review against ASGE–ESGE 2024, Delphi 2025, AGA 2017. Qualifiers restored: antibiotic-duration percentages are among the 63% of experts who prescribe routinely (read as 60% of all experts); pain-medication percentages labelled discharge prescribing; pain mechanism and ≥5-year durability scoped to endoscopic gastric remodeling (EGR), as the source states. Gate 0 ABSENT/OTHER/NOMATCH. Fresh sonnet check (~90 claims): 0 findings. `quality_reviewed:` + `verified:` 2026-12-31.
+- [[gastric-polyps]] — sonnet re-review against AGA 2026 (rendered pp.4–10), ASGE 2015, ACG 2024. Adenoma surveillance reworded to AGA's text (first follow-up HGD 6 mo / LGD 1 y, then annually); ASGE 2015 Recs 2–3 given "suggests" + low-quality evidence; PPI discontinuation scoped to fundic gland polyps (Table 2), not hyperplastic; family history still counts for mild/focal GIM. Trimmed BLI/NBI sensitivities, ESD series counts, duplicate PPI and resection-interval bullets. Gate 0 ABSENT/OTHER/NOMATCH. Fresh sonnet check (~130 claims, Table 1/Figure 2/Table 2 rendered): 0 findings. `quality_reviewed:` + `verified:` 2026-12-31.
+- [[eus-gastroenterostomy]] — sonnet re-review against i-EUS 2026, ASGE 2021, ENDURO protocol. **US-beats-non-US:** AGA 2021 malignant-obstruction CPU Best Practice Advice 10 (EUS-GE an acceptable alternative, experience-dependent; no FDA-approved device) + ASGE 2021 now lead; i-EUS marked non-US, with the ASGE differences noted on large-volume ascites and carcinomatosis (ASGE: relative contraindication). `aga-2021-malignant-alimentary-tract-obstruction` added to sources. Removed "stapler-free" (no source) and "all requiring multidisciplinary discussion" on the 4.2a row (not in the statement); off-subject balloon-dilation line cut. "Deliberately late" → "usually delayed"; RYGB comparison marked indirect meta-analysis; high-bleeding-risk class credited to the European guidance i-EUS cites. Gate: 2 NOMATCH (reworded protocol step; Statement 3.4 paraphrase), both supported. Fresh sonnet check (~95 claims): 1 minor — remote-anastomosis pearl overstated "avoiding" ingrowth → "likely… reducing the risk" (i-EUS p.8) fixed. `quality_reviewed:` + `verified:` 2026-12-31.
+
+**Fix every copy:** [[index]] ESG row "single IV dose in 60%" → "in 60% of experts who prescribe them". Cards (in place, `page_updated:` not bumped): endoscopic-sleeve-gastroplasty [e5c008] front/Back Extra scoped to experts who prescribe routinely; eus-gastroenterostomy Back Extra table cell "Managed deliberately late" → "Management usually delayed". Zenker source page R5/R11 already read "suggests". `node` not run (05:00 pass rebuilds).
+
+---
+
 ## [2026-12-31] lint | 06:00 lint pass ($10 cap) — daily fetch, stalest-page validation
 
 **Ingest:** nothing to ingest. `git pull --rebase` up to date; `git status` clean (no untracked `raw/` files); no source page carries `ingest: partial`. Backlog mode stays off.

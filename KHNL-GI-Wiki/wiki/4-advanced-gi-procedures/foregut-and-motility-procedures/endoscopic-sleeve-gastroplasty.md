@@ -3,9 +3,9 @@ title: "Endoscopic Sleeve Gastroplasty (ESG)"
 category: advanced-procedure
 tags: [obesity, endoscopic-sleeve-gastroplasty, endoscopic-gastric-remodeling, endoscopic-bariatric-therapy, endoscopic-suturing, overstitch, bariatric, weight-management]
 created: 2026-11-16
-updated: 2026-11-26
-quality_reviewed: 2026-11-26
-verified: 2026-11-26
+updated: 2026-12-31
+quality_reviewed: 2026-12-31
+verified: 2026-12-31
 sources: [asge-esge-2024-primary-ebmt, jirapinyo-2025-esg-delphi-standards, aga-2017-endoscopic-bariatric-therapies]
 ---
 
@@ -27,7 +27,7 @@ sources: [asge-esge-2024-primary-ebmt, jirapinyo-2025-esg-delphi-standards, aga-
 
 ## Overview
 
-**Endoscopic sleeve gastroplasty (ESG)** treats [[obesity]] with endoluminal **full-thickness sutures** placed along the greater curvature with an endoscopic suturing device (OverStitch). The stomach becomes a narrow "sleeve" and its volume falls by **~70%** ([[jirapinyo-2025-esg-delphi-standards]]).
+**Endoscopic sleeve gastroplasty (ESG)** treats [[obesity]] with endoluminal **full-thickness sutures** placed along the greater curvature with an endoscopic suturing device (OverStitch). Stomach volume falls by **~70%** ([[jirapinyo-2025-esg-delphi-standards]]).
 
 - **Family:** the American Society for Gastrointestinal Endoscopy–European Society of Gastrointestinal Endoscopy (ASGE–ESGE) 2024 guideline groups ESG with [[endoscopic-bariatric-therapies|primary obesity surgery endoluminal (POSE)]] (Incisionless Operating Platform [IOP]) and Endomina plication as **endoscopic gastric remodeling (EGR)**. The suture is the implant in all three, and all reduce gastric **width and length** and are thought to **delay gastric emptying** ([[asge-esge-2024-primary-ebmt]]).
 - **Regulatory status:** OverStitch has a Conformité Européenne (CE) mark and **US Food and Drug Administration (FDA) De Novo authorization for obesity** ([[asge-esge-2024-primary-ebmt]]), granted in 2022 ([[jirapinyo-2025-esg-delphi-standards]]). IOP and Endomina have a CE mark and FDA 510(k) clearance for tissue approximation only ([[asge-esge-2024-primary-ebmt]]).
@@ -53,7 +53,7 @@ sources: [asge-esge-2024-primary-ebmt, jirapinyo-2025-esg-delphi-standards, aga-
 |---|---|---|
 | 3 randomized controlled trials (RCTs), n = 585, EGR + LM vs LM | **10.5% vs 2.4% at 12 mo** — mean difference **8.0%** (95% confidence interval [CI] 3.4–12.6) | ASGE–ESGE Rec 6 |
 | 21 observational studies, n = 5250 (16 OverStitch) | **17.3% at 12 mo** (95% CI 16.2–18.4) | ASGE–ESGE Rec 6 |
-| Durability | Effective to **≥5 years** | ASGE–ESGE |
+| Durability | EGR effective to **≥5 years** | ASGE–ESGE |
 | Early multicenter ESG series (242 patients, 3 centers) | %TBWL (total body weight loss) **16.8% at 6 mo** (n = 137) · **18.2% at 12 mo** (n = 53) · **19.8% at 18 mo** (n = 30) | [[aga-2017-endoscopic-bariatric-therapies\|AGA 2017]] |
 
 ```mermaid
@@ -69,7 +69,7 @@ xychart-beta
 *TWL = total weight loss · EGR = endoscopic gastric remodeling · ESG = endoscopic sleeve gastroplasty · IOP = Incisionless Operating Platform · POSE = primary obesity surgery endoluminal*
 
 > [!pitfall] Sham control and old technique shrink RCT results
-> The RCT pooled estimate is conservative. The lowest arm (4.95% TWL) was a **sham-controlled POSE** trial; its unblinded lead-in group lost 40% more, and an open-label trial of the same technique reached 13.0%. Older POSE trials also plicated the **fundus**, whereas current ESG stitches the **gastric body** ([[asge-esge-2024-primary-ebmt]]).
+> The lowest RCT arm (4.95% TWL) was a **sham-controlled POSE** trial; its unblinded lead-in group lost 40% more, and an open-label trial of the same technique reached 13.0%. Older POSE trials also plicated the **fundus**, whereas current ESG stitches the **gastric body** ([[asge-esge-2024-primary-ebmt]]).
 
 ## Adverse Events
 
@@ -85,13 +85,13 @@ xychart-beta
 | Element | Recommendation | Common regimens | Outcome with regimen |
 |---|---|---|---|
 | **Antiemetics** (Rec 7) | Suggested periprocedurally | Before: ondansetron (79%), dexamethasone (64%), aprepitant (57%), scopolamine patch (50%). Discharge: ondansetron (64%), scopolamine patch (57%), aprepitant (36%), metoclopramide (29%). MERIT: intravenous (IV) ondansetron + dexamethasone during the procedure, then oral ondansetron, promethazine and lorazepam as needed | Postoperative nausea and vomiting (PONV) **19.5% within 72 h**, 13.3% within 30 days. MERIT: severe nausea 20%, severe vomiting 10%, admission for accommodative symptoms 4% |
-| **Pain medication** (Rec 8) | Suggested periprocedurally; **no regimen specified** | Acetaminophen (57%), opioids (36%), nonsteroidal anti-inflammatory drugs (14%). MERIT: low-dose liquid narcotic as needed | Pain 15.1% within 30 days; severe pain 15% in MERIT |
-| **Antibiotics** (Rec 9) | Suggested: prophylactic, **short-term**, periprocedural | Ciprofloxacin ± metronidazole (50%), amoxicillin-clavulanate or ampicillin-sulbactam (30%), cephalosporin (20%). **60% give a single IV dose only**; 40% add a 3-day oral course. MERIT: one IV dose of ciprofloxacin, ceftriaxone or piperacillin-tazobactam | Infection 0.2% in the survey; 0.67% in MERIT (one abscess, managed endoscopically) |
+| **Pain medication** (Rec 8) | Suggested periprocedurally; **no regimen specified** | Discharge: acetaminophen (57%), opioids (36%), nonsteroidal anti-inflammatory drugs (14%). MERIT: low-dose liquid narcotic as needed | Pain 15.1% within 30 days; severe pain 15% in MERIT |
+| **Antibiotics** (Rec 9) | Suggested: prophylactic, **short-term**, periprocedural | 63% of experts prescribe routinely; of those: ciprofloxacin ± metronidazole (50%), amoxicillin-clavulanate or ampicillin-sulbactam (30%), cephalosporin (20%). **60% give a single IV dose only**; 40% add a 3-day oral course. MERIT: one IV dose of ciprofloxacin, ceftriaxone or piperacillin-tazobactam | Infection 0.2% in the survey; 0.67% in MERIT (one abscess, managed endoscopically) |
 | **[[proton-pump-inhibitors\|Proton pump inhibitor (PPI)]]** (Rec 10) | Suggested **short-term after the procedure**, over no PPI | **No agent or single duration named.** MERIT: PPI 40 mg daily for 12 months. A second RCT: 40 mg daily for 3 months | GI bleeding 0.67% (MERIT) and 0% |
 
 - **Opioids sparingly:** about 10% of opioid-naive bariatric surgical patients become addicted after a periprocedural dose.
 - **One IV antibiotic dose may suffice**, by analogy with bariatric surgery. The benefit of the extra oral course is unstudied.
-- Pain after ESG likely comes from gas, stitches through the serosa, inflammation and transient ischemia.
+- Pain after EGR likely comes from gas, stitches through the serosa, inflammation and transient ischemia.
 
 ## Technique
 
