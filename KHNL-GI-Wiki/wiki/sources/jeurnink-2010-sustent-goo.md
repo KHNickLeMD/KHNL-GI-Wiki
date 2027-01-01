@@ -111,7 +111,7 @@ Higher GJJ cost is mainly from the longer initial hospital stay (initial treatme
 - **Primary source for the new [[gastric-outlet-obstruction]] diagnostic-schema page** — supplies the GOOSS 0–4 score in full, the malignant-GOO palliation decision rule keyed to the 2-month prognosis threshold, and the durability-versus-speed trade-off table.
 - Updates [[pancreatic-cancer]] — 28 of 39 trial patients had pancreatic malignancy; the page previously carried **no** GOO palliation content despite GOO being a common late complication.
 - Contributes to [[endoscopic-oncology]], which mentioned SEMS for malignant gastric outlet obstruction in one line with no decision content.
-- Relevant to [[ercp]] and [[biliary-stricture]] — a transpapillary duodenal stent can foreclose endoscopic biliary access, pushing later drainage percutaneous.
+- Relevant to [[ercp]] and [[biliary-stricture]] — a transpapillary duodenal stent may prevent endoscopic biliary access, pushing later drainage percutaneous.
 
 ---
 

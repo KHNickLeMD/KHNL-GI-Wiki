@@ -6,6 +6,23 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2027-01-01] lint | 06:00 lint pass ($10 cap) — ingest check, daily fetch, stalest-page validation
+
+**Ingest:** nothing to ingest. `git pull --rebase` up to date; `git status` clean (no untracked `raw/` files); no source page carries `ingest: partial`. Raw audit (every non-lecture `raw/` file vs source-page `raw:` lines): the unmatched files are all either ingested under a differently spelled `raw:` path (Barrett's, Crohn's, MSTF, ECCO 2017, Aloysius pages exist) or the known skips (NCCN ×3 EULA, IANS 2024 no text layer). Backlog mode stays off.
+
+**Lectures available (gated — not ingested; name any to ingest):** the transcripts in `raw/GI Lectures+Chalk Talks/`; none ingested.
+
+**Daily fetch:** nothing qualified — every `needed-sources.md` row is 🔒 (4), 🌐 (4), an NCCN file already in `raw/` (EULA), or a figure-capture row. Downloaded nothing.
+
+**Stalest-page validation** ([[gastroenteropancreatic-neuroendocrine-tumors]] skipped again — NCCN-only, EULA). Sonnet reviewer per page (raw text pre-extracted with `.tmp-qprep-7k2.py`), main-thread `fidelity-check.py`, then a fresh sonnet verifier on the changed lines against the raw PDFs; every finding confirmed in the raw text before fixing; `verified:` re-stamped 2027-01-01 (`quality_reviewed:` left as is).
+
+- [[celiac-plexus-block]] — force restored: pancreatic-cancer endoscopic route "may be preferred" (ASGE 2024 masses p.8, was "prefer"); serial block "may be considered in selected patients" (AGA 2022 p.6); analgesics alone "might be preferred"; repeat injection "can be repeated" (ACG 2020 p.15); block indication adds "severe ongoing pain" (ASGE 2024 CP p.5). Added: consider ROSE when a preliminary diagnosis would guide immediate neurolysis (ASGE 2024 Table 1); 6-month pain result rests on 2 RCTs; alcohol caution credited to ACG Key concept 6; "surgical or endoscopic" decompression. Gate 0 ABSENT/OTHER/NOMATCH; 3 SIGN read off rendered pages by the verifier. Verifier (~90 claims): 0 findings.
+- [[pancreatic-cancer]] — no wrong numbers. FPC definition now "at least one pair of first-degree relatives" (ASGE 2022 p.1); SIS 2024 force/grades added (targeted prophylaxis "recommends" 1-A; ≥24 h "suggests" 2-C); duodenal stent "may prevent" ERCP access, CBD stent preferably first (SUSTENT); fiducials "suggested" ⊕⊕⊕◯; ASGE 2016 vs 2024 celiac-neurolysis conflict surfaced; EUS-sampling pancreatitis/bleeding 0.5–2%; failed ERCP → interventional EUS or percutaneous drainage; differential details (SPT, metastasis, lymphoma, NET). Moved out (owners already carry them): surveillance harms (2.8/46.6/19.9%) → [[pancreatic-cancer-screening]]; CPN technique → [[celiac-plexus-block]]; intro epidemiology and screening-yield definition cut. Gate: OTHER "28 of 39" fixed by crediting SUSTENT inline; 1 NOMATCH (composite GOO line) checked by the verifier; 13 SIGN read off rendered pages. Verifier (~100 claims): 1 minor — ASGE 2016 FNB "only if FNA nondiagnostic" → "to be considered if" (p.5), fixed. `acg-2018-pancreatic-cysts` stays in `sources:` though no body claim cites it (cystic neoplasms link to [[pancreatic-cysts]]).
+
+**Fix every copy:** "can foreclose ERCP access" → "may prevent" on [[index]] (gastric-outlet-obstruction row) and [[jeurnink-2010-sustent-goo]] (SUSTENT p.7 "may prevent access to the bile duct by ERCP"). Card `celiac-plexus-block` [cb0006] front "when to pick the endoscopic route" → "when the endoscopic route may be preferred" (in place, `page_updated:` not bumped). Pancreatic-cancer card file: no note rests on the moved/changed facts (ad1004's 16.3% vs 2.2% still on the page). "≥2 first-degree relatives" wording on [[familial-pancreatic-cancer]], [[fammm-syndrome]], [[pancreatic-cancer-screening]] left — equivalent paraphrase.
+
+---
+
 ## [2027-01-01] lint | Quality review — release sweep (manual, $10 cap)
 
 **Queue:** `review-queue.py --pages 60` — the top `review+verify` rows all cite NCCN (EULA, skipped; awaiting Nick's decision). Worked cheap single-source non-NCCN `re-review` rows.

@@ -3,13 +3,13 @@ title: "Pancreatic Ductal Adenocarcinoma (Pancreatic Cancer)"
 category: disease-script
 tags: [pancreatic-cancer, pdac, oncology, screening, genetics, brca, eus, hpb]
 created: 2026-06-04
-updated: 2026-11-26
-verified: 2026-11-26
+updated: 2027-01-01
+verified: 2027-01-01
 quality_reviewed: 2026-11-26
 sources: [jeurnink-2010-sustent-goo, kastelijn-2023-enduro-protocol, asge-2022-pancreatic-cancer-screening, asge-2024-solid-pancreatic-masses, asge-2016-solid-pancreatic-neoplasia, acg-2018-pancreatic-cysts, acg-2015-hereditary-gi-cancer, sis-2024-intra-abdominal-infection]
 ---
 
-Pancreatic ductal adenocarcinoma (PDAC) is the dominant malignancy of the exocrine pancreas and the disease meant by "pancreatic cancer" in most clinical contexts. Biologically aggressive, usually diagnosed late; lifetime incidence ~1.6%, ~10% 5-year survival; ~3% of new US cancers and ~8% of cancer deaths in 2020 ([[asge-2022-pancreatic-cancer-screening]]). Stage at diagnosis dominates prognosis: 93% 10-year survival for stage 0 and 34%–39% 5-year survival for stage I, versus ~80% of patients presenting with advanced/inoperable disease.
+Pancreatic ductal adenocarcinoma (PDAC) is biologically aggressive and usually diagnosed late; lifetime incidence ~1.6%, ~10% 5-year survival; ~3% of new US cancers and ~8% of cancer deaths in 2020 ([[asge-2022-pancreatic-cancer-screening]]). Stage at diagnosis dominates prognosis: 93% 10-year survival for stage 0 and 34%–39% 5-year survival for stage I, versus ~80% of patients presenting with advanced/inoperable disease.
 
 ## Contents
 - [[#Assessment]]
@@ -26,7 +26,6 @@ Pancreatic ductal adenocarcinoma (PDAC) is the dominant malignancy of the exocri
 - [[#Therapeutics]]
   - [[#Surgery and Systemic Therapy]]
   - [[#Endoscopic Palliation]]
-  - [[#Harms of a Surveillance Program]]
 - [[#See Also]]
 - [[#Sources]]
 
@@ -37,7 +36,6 @@ Pancreatic ductal adenocarcinoma (PDAC) is the dominant malignancy of the exocri
 - **Presentation:** obstructive [[jaundice]], abdominal pain, anorexia, weight loss, acute pancreatitis, new-onset or poorly controlled diabetes, or steatorrhea; sometimes found incidentally on imaging ([[asge-2016-solid-pancreatic-neoplasia]]).
   - **Head lesions** → most present with obstructive jaundice; cholestatic liver tests (↑ bilirubin, ↑ alkaline phosphatase).
   - **Body/tail lesions** → normal liver biochemistry (no biliary obstruction); symptoms generally not until advanced disease, so less often resectable.
-- **Screening yield** (high-risk individuals) is measured as detection of high-risk lesions, pancreatic cancer, high-grade dysplasia, or grade III pancreatic intraepithelial neoplasia ([[asge-2022-pancreatic-cancer-screening]]).
 - **Sequence:** cross-sectional imaging (pancreas-protocol multidetector computed tomography [CT]; [[mri-mrcp|magnetic resonance imaging (MRI)]] selectively) first — detects, localizes, judges resectability — then [[endoscopic-ultrasound|endoscopic ultrasound (EUS)]] for staging and tissue when the patient is not going directly to surgery ([[asge-2016-solid-pancreatic-neoplasia]]).
 - **Biopsy is individualized** by need for preoperative chemotherapy, resectability, and feasibility of surgery (American Society for Gastrointestinal Endoscopy [ASGE] 2016, ⊕⊕⊕⊕):
   - CT strongly suggests resectable carcinoma + operative candidate → direct referral for resection (e.g. pancreaticoduodenectomy) is reasonable.
@@ -47,7 +45,7 @@ Pancreatic ductal adenocarcinoma (PDAC) is the dominant malignancy of the exocri
 
 TNM staging of pancreatic adenocarcinoma (American Joint Committee on Cancer [AJCC] 7th ed., as reproduced in [[asge-2016-solid-pancreatic-neoplasia|ASGE 2016]] Table 3):
 
-| | Criterion |
+| Tumor-node-metastasis (TNM) category | Criterion |
 |---|---|
 | **Tx** | Primary tumor cannot be assessed |
 | **T0** | No evidence of primary tumor |
@@ -80,7 +78,7 @@ TNM staging of pancreatic adenocarcinoma (American Joint Committee on Cancer [AJ
 - **BRCA2** — pooled RR 5.1 → lifetime risk to age 80 ~5.2% (~7.4% by standardized incidence ratio).
 - **BRCA1** — pooled RR 1.9 → lifetime risk ~3.5%–3.8%; does not clearly cross the 5% threshold, screening still suggested (start with caution, counsel on harms).
 - **PALB2** pathogenic variant.
-- **[[familial-pancreatic-cancer|Familial pancreatic cancer (FPC)]]** — kindred with ≥2 first-degree relatives with pancreatic cancer, no known hereditary cancer syndrome.
+- **[[familial-pancreatic-cancer|Familial pancreatic cancer (FPC)]]** — kindred with at least one pair of first-degree relatives with pancreatic cancer, no known hereditary cancer syndrome.
 - **[[fammm-syndrome|Familial atypical multiple mole melanoma (FAMMM)]]** and **[[peutz-jeghers-syndrome|Peutz-Jeghers syndrome]]** — very high risk.
 - **ATM** heterozygotes and **[[lynch-syndrome|Lynch syndrome]]** — only **with a first- or second-degree relative with pancreatic cancer**.
 - **[[hereditary-pancreatitis|Autosomal-dominant hereditary pancreatitis]]**.
@@ -92,7 +90,11 @@ Per-syndrome relative risks ([[acg-2015-hereditary-gi-cancer|American College of
 
 ### High-Risk Surveillance
 
-Who, how, how often, and per-condition starting ages: [[pancreatic-cancer-screening|high-risk pancreatic cancer surveillance]] (ASGE 2022). In brief — screening suggested for the conditions above (Rec 1); EUS, MRI, or EUS alternating with MRI (Rec 2); **annual** (Rec 4); start age by condition (Recs 5–6).
+Who, how, how often, and per-condition starting ages: [[pancreatic-cancer-screening|high-risk pancreatic cancer surveillance]] (ASGE 2022). In brief:
+
+- Screening **suggested** for the conditions above (Rec 1); EUS, MRI, or EUS alternating with MRI by patient preference and expertise (Rec 2); **annual** (Rec 4); start age by condition (Recs 5–6).
+- **Counsel on benefits and harms before starting** — low-yield pancreatic surgery is a key harm ([[pancreatic-cancer-screening#Yield and Harms|yield and harms]]).
+- Stage shift: 60% of screen-detected cancers were resectable or borderline-resectable vs ~20% of symptom-detected ones (ASGE 2022).
 
 ## Differential Diagnosis
 
@@ -101,8 +103,12 @@ Who, how, how often, and per-condition starting ages: [[pancreatic-cancer-screen
 Other solid pancreatic neoplasms ([[asge-2016-solid-pancreatic-neoplasia|ASGE 2016]] Table 2):
 
 - **[[gastroenteropancreatic-neuroendocrine-tumors|Neuroendocrine tumor]]** — nonfunctioning tumors can mimic adenocarcinoma, but biliary obstruction is uncommon; on CT, enhances in the arterial phase (adenocarcinoma is typically hypointense after contrast).
-- Acinar cell carcinoma, solid pseudopapillary tumor, metastasis.
+- Acinar cell carcinoma.
+- **Solid pseudopapillary tumor** — mostly young women; preoperative sampling may not be necessary (does not change surgical management).
+- **Metastasis** (renal cell carcinoma most common) — consider with any prior malignancy; consider extra biopsies for immunostains or a core biopsy.
 - **Lymphoma or autoimmune pancreatitis** mimicking cancer — a correct pathologic diagnosis may spare surgery.
+  - Lymphoma suspected (e.g. coexisting abdominal lymphadenopathy) → cytology for flow cytometry or a core biopsy.
+- Suspected neuroendocrine tumor or metastasis → EUS with or without fine-needle aspiration recommended for localization and characterization (ASGE 2016, ⊕⊕⊕◯).
 - Cystic neoplasms — see [[pancreatic-cysts|pancreatic cysts]].
 
 ## Diagnostics
@@ -151,22 +157,22 @@ ASGE 2016: imaging of a suspected solid pancreatic neoplasia should include **EU
 | 3 | **Fork-tip or Franseen** FNB needles over alternative designs | Strong / moderate |
 | 4 | **Against routine rapid on-site evaluation (ROSE)** | Conditional / low |
 
-- **Changed since ASGE 2016**, which found FNB not shown superior to FNA (FNB only if FNA nondiagnostic and histology needed) and credited ROSE with 10%–15% higher yield; ASGE 2024 governs.
+- **Changed since ASGE 2016**, which found FNB not shown superior to FNA (FNB to be considered if FNA is nondiagnostic and histology is needed) and credited ROSE with 10%–15% higher yield; ASGE 2024 governs.
 - **Technique (ASGE 2024 Table 1):** linear echoendoscope; color Doppler to avoid interposed vessels; fanning technique; suction with slow stylet withdrawal and/or a 5–20 mL syringe; keep the needle tip echoendoscopically visible; express tissue with an air flush (reinsert stylet if that fails).
 - **Passes:** FNB → **2–4 passes**, sample directly into a **10% formalin** jar; FNA → **4–7 passes**, into **CytoLyt** (or use ROSE). Macroscopic on-site evaluation can guide pass number.
 - **Switch to 25-gauge** if the 22-gauge needle cannot be advanced into the lesion, or when manipulability will be limited (e.g. excessive endoscope torquing).
+- **EUS-guided sampling risk:** pancreatitis or bleeding 0.5%–2%; tumor seeding reported but appears exceedingly rare ([[asge-2016-solid-pancreatic-neoplasia]]).
 - **When ROSE is still worth considering:** prior nondiagnostic EUS; lesion unclear or obscured by artifact (stent, pancreatitis); a preliminary diagnosis would drive an immediate decision (biliary stent selection, [[celiac-plexus-block|celiac plexus neurolysis (CPN)]], management of [[gastric-outlet-obstruction|gastric outlet obstruction]]).
 
 ### Tumor Markers
 
-- **CA 19-9** — the only US Food and Drug Administration (FDA)-approved biomarker for routine PDAC management; used for **prognosis and disease burden (recurrence/progression)**, *not* early detection or diagnosis — elevated in most patients, but false positives and false negatives ([[asge-2016-solid-pancreatic-neoplasia]]).
+- **Carbohydrate antigen 19-9 (CA 19-9)** — the only US Food and Drug Administration (FDA)-approved biomarker for routine PDAC management; used for **prognosis and disease burden (recurrence/progression)**, *not* early detection or diagnosis — elevated in most patients, but false positives and false negatives ([[asge-2016-solid-pancreatic-neoplasia]]).
 
 ## Therapeutics
 
 ### Surgery and Systemic Therapy
 
 - **Confirmed resectable PDAC → surgery ± neoadjuvant therapy**; unresectable → palliation (ASGE 2016 Figure 1, flowchart above).
-- **Stage at detection drives resectability:** 60% of screen-detected cancers were resectable/borderline-resectable vs ~20% of symptom-detected ([[asge-2022-pancreatic-cancer-screening]]).
 - BRCA-deficient / homologous-recombination-deficient tumors respond to platinum-based chemotherapy and poly(ADP-ribose) polymerase (PARP) inhibitors (ASGE 2022).
 
 ### Endoscopic Palliation
@@ -183,31 +189,29 @@ ASGE 2016: imaging of a suspected solid pancreatic neoplasia should include **EU
 | **Pancreatic head** cancer with liver metastasis, or expected survival **<3 mo** | Consider plastic | Table 1, ungraded |
 | Surgical resection planned **within 3 mo** | Consider plastic | Table 1, ungraded |
 
+- ERCP unsuccessful → interventional EUS or percutaneous transhepatic cholangiography with stent, where expertise exists (ASGE 2016).
 - Technique: native papilla → consider biliary sphincterotomy first; **10-mm** fully or partially covered SEMS; **shortest length that bridges the stricture by ≥10 mm and sits ≥2 cm below the hepatic hilum**; gallbladder intact → proximal end **below the cystic duct take-off** when possible.
 
 > [!pitfall] No routine preoperative ERCP for resectable PDAC
 > Obstructive jaundice from resectable PDAC without [[acute-cholangitis|cholangitis]] → no preoperative ERCP unless a substantial delay in resection of a symptomatic patient is expected (ASGE 2016, ⊕⊕⊕◯). Preoperative drainage raises post-pancreaticoduodenectomy adverse events; drain for cholangitis, severe pruritus, possible delay in resection, or when neoadjuvant chemotherapy and radiation are being considered ([[asge-2016-solid-pancreatic-neoplasia]]).
 
-- **After preoperative drainage, bile culture guides surgical prophylaxis** ([[sis-2024-intra-abdominal-infection|Surgical Infection Society (SIS) 2024]]): hepatopancreatobiliary cancer surgery → prophylaxis **targeted to a positive preoperative bile culture** (Grade 1-A); pancreaticoduodenectomy with positive bile cultures after preoperative biliary drainage → prophylaxis **≥24 hours** to prevent organ-space surgical site infection (Grade 2-C).
+- **After preoperative drainage, bile culture guides surgical prophylaxis** ([[sis-2024-intra-abdominal-infection|Surgical Infection Society (SIS) 2024]]): hepatopancreatobiliary cancer surgery → **recommends** prophylaxis **targeted to a positive preoperative bile culture** (Grade 1-A); pancreaticoduodenectomy with positive bile cultures after preoperative biliary drainage → **suggests** prophylaxis for **≥24 hours** to prevent organ-space surgical site infection (Grade 2-C).
 
-**Gastroduodenal obstruction.** Roughly **15–20% of patients with pancreatic adenocarcinoma develop gastric outlet obstruction** ([[kastelijn-2023-enduro-protocol]]) — the pancreas was the site of the underlying cancer in 28 of 39 patients in the SUSTENT trial. **ASGE 2016 recommends endoscopic stent placement as the preferred palliation** for symptomatic, unresectable PDAC with gastroduodenal obstruction (⊕⊕⊕◯, no survival threshold). The SUSTENT randomized controlled trial (RCT; lower tier) instead keyed the choice to expected survival, because the options fail in opposite directions:
+**Gastroduodenal obstruction.** Roughly **15–20% of patients with pancreatic adenocarcinoma develop gastric outlet obstruction** ([[kastelijn-2023-enduro-protocol]]) — the pancreas was the site of the underlying cancer in 28 of 39 patients in the SUSTENT trial ([[jeurnink-2010-sustent-goo]]). **ASGE 2016 recommends endoscopic stent placement as the preferred palliation** for symptomatic, unresectable PDAC with gastroduodenal obstruction (⊕⊕⊕◯, no survival threshold). The SUSTENT randomized controlled trial (RCT; lower tier) instead keyed the choice to expected survival, because the options fail in opposite directions:
 
 - **Expected survival <2 months** → **enteral (duodenal) stent** — faster relief (median 5 vs 8 days to soft solids), shorter stay, lower initial hospital cost.
 - **Expected survival ≥2 months** → **surgical gastrojejunostomy** — more durable, with fewer recurrent obstructions, reinterventions, and late major complications. Survival and quality of life did not differ between arms ([[jeurnink-2010-sustent-goo]]).
-- **Watch the biliary consequence:** a duodenal stent placed across the ampulla can foreclose later ERCP access to the bile duct — consider the common bile duct (CBD) stent up front.
+- **Watch the biliary consequence:** a duodenal stent placed across the ampulla may prevent later ERCP access to the bile duct — consider a common bile duct (CBD) stent early, preferably before the duodenal stent ([[jeurnink-2010-sustent-goo]]).
 
 The full outcome table, its statistical caveats, the Gastric Outlet Obstruction Scoring System (GOOSS) score, and EUS-guided gastroenterostomy (EUS-GE) technique live on [[gastric-outlet-obstruction]].
 
 **Pain — CPN.** In unresectable pancreatic cancer with abdominal pain, ASGE 2024 suggests CPN as an **adjunct to** medical analgesic therapy (Rec 7, conditional/low):
 
 - **When:** pain refractory to medical therapy, or opioid adverse effects not well tolerated.
-- **How:** by EUS or percutaneously. If EUS — use a **22-gauge or larger FNA needle** (not the needle used for EUS-TA); central or bilateral injection of **10–20 mL of 99% alcohol**; give **1 L intravenous (IV) normal saline** periprocedurally; monitor **~2 hours** post-procedure with vital signs and orthostatic parameters.
+- **How:** by EUS or percutaneously — needle, alcohol dose, fluids, monitoring, and adverse events on [[celiac-plexus-block]].
+- **Changed since ASGE 2016**, which suggested EUS-guided CPN be considered and called CPN the preferred therapy for cancer-related pain; ASGE 2024 positions it as an adjunct and governs.
 
-**Other.** **EUS-guided fiducial placement** when image-guided radiotherapy is planned ([[asge-2016-solid-pancreatic-neoplasia]]).
-
-### Harms of a Surveillance Program
-
-Weigh before enrolling a high-risk individual: across screened cohorts, low-yield pancreatic surgery occurred in **2.8% overall but 46.6% of those operated**, with a **~19.9% perioperative adverse-event rate** among operated patients ([[asge-2022-pancreatic-cancer-screening]]). Counsel on benefits and harms before enrollment.
+**Other.** **EUS-guided fiducial placement** suggested if image-guided radiotherapy is considered (ASGE 2016, ⊕⊕⊕◯).
 
 ## See Also
 

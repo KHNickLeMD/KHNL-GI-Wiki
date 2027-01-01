@@ -3,9 +3,9 @@ title: "Celiac Plexus Block and Neurolysis (EUS-CPB / EUS-CPN)"
 category: advanced-procedure
 tags: [celiac-plexus-block, celiac-plexus-neurolysis, eus, pancreatic-pain, chronic-pancreatitis, pancreatic-cancer, pain-management, therapeutic-eus]
 created: 2026-10-07
-updated: 2026-11-26
+updated: 2027-01-01
 quality_reviewed: 2026-11-26
-verified: 2026-11-26
+verified: 2027-01-01
 sources: [acg-2020-chronic-pancreatitis, asge-2024-chronic-pancreatitis-endoscopy, asge-2024-solid-pancreatic-masses, asge-2016-solid-pancreatic-neoplasia, aga-2022-recurrent-pancreatitis-endoscopy, acg-2025-eus-quality]
 ---
 
@@ -39,7 +39,7 @@ Two different injections with two different goals — the agent, not the route, 
 | **Mechanism** | Interrupts neural signaling in response to intra-abdominal pain ([[aga-2022-recurrent-pancreatitis-endoscopy]]) | **Ablates the neurons** of the celiac ganglia ([[asge-2016-solid-pancreatic-neoplasia]]) |
 | **Usual population** | Chronic abdominal pain from [[chronic-pancreatitis\|chronic pancreatitis (CP)]] | Chronic abdominal pain from [[pancreatic-cancer\|pancreatic cancer]] ([[acg-2025-eus-quality]]) |
 
-- American College of Gastroenterology (ACG) 2020 names bupivacaine and triamcinolone as the usual block agents but gives no dose (injectate volume: see [[#Technique]]).
+- American College of Gastroenterology (ACG) 2020 names bupivacaine and triamcinolone as the usual block agents but gives no dose.
 
 ## Indications
 
@@ -49,10 +49,10 @@ Two different injections with two different goals — the agent, not the route, 
 
 Who the block is for (ASGE 2024 general concepts + panel discussion):
 
-- CP **nonresponsive to medical therapy**, with all other options exhausted.
+- **Severe ongoing pain nonresponsive to medical therapy**, with all other options exhausted.
 - **Nonobstructive (small-duct) CP** — no endoscopic or surgical decompression option available.
 - Patients with **opioid side effects**, or who wish to avoid opioids.
-- A patient with an obstructed main pancreatic duct belongs in the decompression pathway instead — the stepwise pain ladder and the endoscopy-vs-surgery decision live on [[chronic-pancreatitis]].
+- An obstructed main pancreatic duct is a decompression question (surgical or endoscopic) — the stepwise pain ladder and the endoscopy-vs-surgery decision live on [[chronic-pancreatitis]].
 
 > [!pitfall] Set expectations at consent
 > With EUS-guided CPB, **fewer than 60% of patients get pain relief, and it is not sustained (<6 months)** ([[asge-2024-chronic-pancreatitis-endoscopy]]).
@@ -66,9 +66,9 @@ Who the block is for (ASGE 2024 general concepts + panel discussion):
 **[[asge-2024-solid-pancreatic-masses|ASGE 2024 (solid pancreatic masses)]], Recommendation 7 — *conditional recommendation / low quality of evidence*:** in patients with **unresectable** pancreatic cancer and abdominal pain, **CPN as an adjunct to medical analgesic therapy**.
 
 - **Trigger:** abdominal pain **refractory to medical therapy**, or **opioid adverse effects not well tolerated**.
-- **Sequence:** given the modest benefit in pain severity and the potential undesirable effects, **analgesic therapy alone may be preferred first-line**; CPN is an add-on, not a substitute.
+- **Sequence:** given the modest benefit in pain severity and the potential undesirable effects, **analgesic therapy alone might be preferred first-line**; CPN is an add-on, not a substitute.
 - **Resectable or borderline-resectable disease:** effects are not well known — the recommendation does not extend there.
-- **Route:** EUS or percutaneous. The two have never been compared directly, and performed similarly in the supporting meta-analysis. **Prefer the endoscopic route when an [[upper-endoscopy|upper endoscopy]] or EUS is already being done for another purpose, or when percutaneous CPN is not available.**
+- **Route:** EUS or percutaneous. The two have never been compared directly, and performed similarly in the supporting meta-analysis. **The endoscopic route may be preferred when an [[upper-endoscopy|upper endoscopy]] or EUS is already being done for another purpose, or when percutaneous CPN is not available.**
 
 **[[asge-2016-solid-pancreatic-neoplasia|ASGE 2016]] (older, superseded on this topic by ASGE 2024):** *"we suggest"* EUS-guided CPN be considered in patients with pancreatic-cancer-related pain (⊕⊕⊕◯), calling CPN the preferred therapy for cancer-related pain. It adds that **early** EUS-CPN reduced pain and may moderate morphine consumption in newly diagnosed, painful, inoperable pancreatic cancer in a double-blind controlled trial.
 
@@ -83,11 +83,12 @@ Who the block is for (ASGE 2024 general concepts + panel discussion):
 | Fluids | **1 L intravenous (IV) normal saline** periprocedurally |
 | Monitoring | **~2 hours** postprocedure, with vital signs and orthostatic parameters |
 
+- **Same-session planning:** consider rapid on-site cytopathology evaluation (ROSE) during EUS-TA when a preliminary diagnosis would guide an immediate decision such as CPN ([[asge-2024-solid-pancreatic-masses]]).
 - **Access:** transgastric ([[asge-2016-solid-pancreatic-neoplasia]]).
 - **Laterality for CPB in CP:** in a subgroup analysis, **bilateral injections of the plexus gave better pain relief than unilateral** ([[asge-2024-chronic-pancreatitis-endoscopy]]).
 - **Percutaneous comparator:** performed under fluoroscopic or CT guidance ([[asge-2024-chronic-pancreatitis-endoscopy]]).
 - EUS may outperform the percutaneous route in CP because of **better localization and targeting of the plexus** ([[asge-2024-chronic-pancreatitis-endoscopy]]).
-- Needle caliber, alcohol volume, fluids and the monitoring interval above are given for neurolysis only; none of these guidelines specifies a needle size or injectate volume for the block.
+- The needle, alcohol volume, fluid and monitoring specifications above are for neurolysis; for the block, these guidelines give no needle size or injectate volume.
 
 ## Outcomes
 
@@ -108,7 +109,7 @@ Who the block is for (ASGE 2024 general concepts + panel discussion):
 
 **[[acg-2020-chronic-pancreatitis|ACG 2020]] meta-analysis figures:** reported pain relief ranges widely, **25%–96%**; **median response rate 68% for EUS-guided and 61% for percutaneous** procedures. A single treatment can potentially give pain reduction or relief for **3–6 months** and may reduce or eliminate the need for oral analgesia.
 
-*⚠ Guidelines disagree on whether the route matters in CP. ACG 2020 holds that CPB is similarly effective whether performed by an endoscopist, a radiologist, or a surgeon, with the choice made on experience and availability. The newer ASGE 2024 guideline suggests the EUS-guided route over the percutaneous one — that is what this page recommends.*
+*⚠ Guidelines disagree on whether the route matters in CP. ACG 2020 holds that CPB is similarly effective whether performed by an endoscopist, a radiologist, or a surgeon, with the choice made on experience and availability. The newer ASGE 2024 guideline suggests the EUS-guided route over the percutaneous one, and takes precedence.*
 
 *⚠ No study has compared CPB with placebo or sham, which leaves the decision on when to use it not evidence-based and the efficacy of the block itself open ([[asge-2024-chronic-pancreatitis-endoscopy]]).*
 
@@ -119,7 +120,7 @@ Who the block is for (ASGE 2024 general concepts + panel discussion):
 | Outcome | Result with added CPN |
 |---|---|
 | Pain severity at **4 weeks** | Mean difference (MD) **−0.37** points on a 10-point VAS (95% CI −0.65 to −0.09), I² 35% — **improved** |
-| Pain severity at **6 months** | MD **−1.2** points VAS (95% CI −1.47 to −0.93), I² 0% — **improved** |
+| Pain severity at **6 months** (2 RCTs) | MD **−1.2** points VAS (95% CI −1.47 to −0.93), I² 0% — **improved** |
 | **Constipation** | OR **0.23** (95% CI 0.07–0.74), I² 63% — **reduced** |
 | Pain severity at 8 weeks | MD −0.7 (95% CI −1.57 to 0.17), I² 99% — no difference |
 | Survival | MD 0.11 months (95% CI −1.13 to 1.35) — no difference |
@@ -134,9 +135,9 @@ Who the block is for (ASGE 2024 general concepts + panel discussion):
 
 ## Repeat and Serial Injection
 
-- **Repeat on an "as-needed" basis, generally separating procedures by 3 months or more**, if the patient had clinical benefit from the initial celiac intervention ([[acg-2020-chronic-pancreatitis]]).
+- **Can be repeated on an "as-needed" basis, generally separating procedures by 3 months or more**, if the patient had clinical benefit from the initial celiac intervention ([[acg-2020-chronic-pancreatitis]]).
 - Patients who benefited from a single CPB may benefit from a **subsequent injection once relief has subsided** ([[asge-2024-chronic-pancreatitis-endoscopy]]).
-- The role of **serial** CPB is even less well understood; consider only in selected patients with demonstrated benefit ([[aga-2022-recurrent-pancreatitis-endoscopy]]).
+- The role of **serial** CPB is even less well understood; it may be considered in selected patients with demonstrated benefit ([[aga-2022-recurrent-pancreatitis-endoscopy]]).
 
 ## Adverse Events
 
@@ -153,7 +154,7 @@ Who the block is for (ASGE 2024 general concepts + panel discussion):
 - **Pancreatic cancer** — systematic review of 16 studies, 867 patients ([[asge-2024-solid-pancreatic-masses]]): **spinal cord infarction with paralysis 0.2%**, transient diarrhea 9%, pain exacerbation 8%, hypotension 6%. Add the AEs inherent to an invasive procedure — [[endoscopy-sedation|sedation]] events and bleeding from needle puncture.
 - **Reported major AEs of CPN** ([[asge-2016-solid-pancreatic-neoplasia]]): reversible and permanent paralysis, organ puncture, gastric necrosis.
 - Procedural risks of the block itself include bleeding and allergic reaction, plus the risks of and need for sedation ([[acg-2020-chronic-pancreatitis]]).
-- ⚠ Elective celiac plexus procedures should be performed with caution in patients actively consuming alcohol ([[acg-2020-chronic-pancreatitis]]).
+- ⚠ Elective celiac plexus procedures should be performed with caution in patients actively consuming alcohol (ACG 2020, Key concept 6; [[acg-2020-chronic-pancreatitis]]).
 
 ## See Also
 
