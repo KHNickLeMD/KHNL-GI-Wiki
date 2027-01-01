@@ -3,10 +3,10 @@ title: "Anticoagulation Management in GI Bleeding and Periendoscopic Period"
 category: concept
 tags: [anticoagulation, antiplatelets, gi-bleeding, periendoscopic, doac, warfarin, bridging]
 created: 2026-05-15
-updated: 2026-11-26
+updated: 2027-01-01
 sources: [asge-acg-2024-common-endoscopy-quality-indicators, acg-cag-2022-anticoag-gi-bleeding, asge-2016-antithrombotic]
-quality_reviewed: 2026-11-26
-verified: 2026-11-26
+quality_reviewed: 2027-01-01
+verified: 2027-01-01
 ---
 
 ## Contents
@@ -40,21 +40,24 @@ verified: 2026-11-26
 
 - **Acute GI bleeding** = hospitalized or under observation with acute overt bleeding, upper and/or lower: melena, hematochezia or hematemesis ([[upper-gi-bleeding]], [[acute-lower-gi-bleeding]]).
 - **Life-threatening hemorrhage** = major overt bleeding with any of: hypovolemic shock or severe hypotension needing pressors or surgery · hemoglobin drop >5 g/dL · transfusion of ≥5 units packed red blood cells · death ([[acg-cag-2022-anticoag-gi-bleeding]]).
+- **Hold the anticoagulant** to facilitate hemostasis (ASGE 2016 anticoagulant Rec B1).
+- **Endoscopic therapy:** suggest not delaying it in serious GI bleeding with international normalized ratio (INR) <2.5 (anticoagulant Rec B3).
+- **After successful hemostasis of high-risk stigmata:** if anticoagulation is required, suggest unfractionated heparin (UFH; short half-life) (anticoagulant Rec B4) ([[asge-2016-antithrombotic]]).
 
 ### VKA Reversal (Warfarin)
 
 | Intervention | ACG/CAG 2022 stance | When it can still be considered |
 |---|---|---|
-| Fresh frozen plasma (FFP) | Suggest **against** (Statement 1; conditional, very low) | Life-threatening bleed; supratherapeutic international normalized ratio (INR) far above range; massive transfusion undesirable (coagulopathy, dilution) **when prothrombin complex concentrate (PCC) is unavailable** |
+| Fresh frozen plasma (FFP) | Suggest **against** (Statement 1; conditional, very low) | Life-threatening bleed; supratherapeutic INR far above range; massive transfusion undesirable (coagulopathy, dilution) **when prothrombin complex concentrate (PCC) is unavailable** |
 | PCC vs none | **No recommendation** (Statement 2) | Not needed for most warfarin GI bleeds; consider in life-threatening bleed, INR far above range, or massive transfusion undesirable |
 | PCC vs FFP | Suggest **PCC** (Statement 3; conditional, very low) | 3-factor and 4-factor PCC treated as equivalent |
 | Vitamin K | Suggest **against** (Statement 4; conditional, very low) | Supratherapeutic INR when the aim is reversal over 2–4 weeks or stopping the VKA — decide with hematology, cardiology or the anticoagulation prescriber |
 
 *ACG/CAG 2022 Statements 1–4 ([[acg-cag-2022-anticoag-gi-bleeding]])*
 
-- FFP often leaves the INR unnormalized (mean 2.3 in 12 patients); PCC lowers it faster (relative risk [RR] 6.99, 95% confidence interval [CI] 3.61–13.53), effect on rebleeding unknown.
+- FFP: INR normalized in none of 12 patients (mean 2.3); PCC lowers INR faster than FFP, effect on rebleeding unknown.
 - Vitamin K 2–5 mg (oral or intravenous [IV]) reaches INR ≤1.3 only in 24–48 h — no rapid hemostasis.
-- **ASGE 2016 differs:** recommends either 4-factor PCC + vitamin K or FFP for life-threatening warfarin bleeding (Rec B2); ACG/CAG 2022 (against routine FFP and vitamin K) governs. ASGE also suggests endoscopic therapy not be delayed in serious GI bleeding with INR <2.5 (Rec B3) ([[asge-2016-antithrombotic]]).
+- **ASGE 2016 differs:** recommends either 4-factor PCC + vitamin K or FFP for life-threatening warfarin bleeding (anticoagulant Rec B2); ACG/CAG 2022 (against routine FFP and vitamin K) governs ([[asge-2016-antithrombotic]]).
 
 ### DOAC Reversal (Apixaban, Rivaroxaban, Dabigatran, Edoxaban)
 
@@ -66,26 +69,24 @@ verified: 2026-11-26
 
 *ACG/CAG 2022 Statements 5–7 ([[acg-cag-2022-anticoag-gi-bleeding]])*
 
-- **Idarucizumab:** one cohort (159 treated vs 1,124 not) — no significant difference in mortality or venous thromboembolism (VTE); high cost.
-- **Andexanet alfa** (factor Xa decoy; cut apixaban activity 94%, rivaroxaban 92%): single uncontrolled cohort — 85% excellent/good hemostasis at 12 h among the **62 GI-bleeding patients** in the efficacy group; 30-day thrombotic events 9.7% and mortality 13.9% reported only for the **whole cohort (352)**; up to $49,500 at high dose.
-- **PCC for DOACs:** 2 of 28 dabigatran GI bleeds received 4-factor PCC; both died within 30 days (unadjusted).
+- **Idarucizumab:** one cohort showed no significant difference in mortality or venous thromboembolism (VTE); high cost.
+- **Andexanet alfa:** one uncontrolled cohort — 85% excellent/good hemostasis at 12 h (62 GI bleeds); 30-day thrombotic events 9.7% and mortality 13.9% (whole cohort of 352); up to $49,500 at high dose.
 
 ### Antiplatelet Management
 
 - **Platelet transfusion:** suggest **against** in antiplatelet-related GI bleeding (Statement 8; conditional, very low) — patients not thrombocytopenic.
-  - Matched cohort (204 vs 204): higher mortality with transfusion (odds ratio [OR] 5.57, 95% CI 1.52–27.1); nonsignificant rises in further bleeding and thrombosis.
-  - ASA, clopidogrel and prasugrel block platelets irreversibly for the 7–10-day platelet life span; ticagrelor is reversible, 3–5 days.
+  - Matched cohort (204 vs 204): higher mortality with transfusion (odds ratio 5.57, 95% confidence interval [CI] 1.52–27.1), no reduction in further bleeding.
 - **Cardiac ASA for secondary prevention:** suggest **against holding** it (Statement 9; conditional, very low).
 - **If ASA was held:** resume on the day hemostasis is endoscopically confirmed (Statement 10; conditional, very low) — text: within 24 h of successful endoscopic hemostasis.
-  - Why: in a randomized controlled trial (RCT) of 156 high-risk ulcer bleeds, continued ASA vs 8 weeks of placebo gave 8-week mortality 1.3% vs 10.3%, with no significant rise in 30-day rebleeding.
+  - Why: randomized controlled trial (RCT), 156 high-risk ulcer bleeds, continued ASA vs placebo — 8-week mortality from cardiovascular, cerebrovascular or GI complications 1.3% vs 10.3%; 30-day rebleeding 10.3% vs 5.4% (not significant).
   - Statements 9–10 do **not** apply to primary-prevention ASA.
-- **ASGE 2016 (urgent setting):** consult the prescribing specialist before stopping antiplatelet agents (APAs) in significant GI bleeding with a drug-eluting stent (DES) <1 y, bare-metal stent (BMS) <30 days, or acute coronary syndrome (ACS) <90 days (Rec B1). Its Rec B2 (hold APAs after cardiology discussion in life-threatening or serious bleeding) and Table 2 ("can give platelets") differ from ACG/CAG Statements 8–9, which govern ([[asge-2016-antithrombotic]]).
+- **ASGE 2016 (urgent setting):** consult the prescribing specialist before stopping antiplatelet agents (APAs) in significant GI bleeding with a drug-eluting stent (DES) <1 y, bare-metal stent (BMS) <30 days, or acute coronary syndrome (ACS) <90 days (antiplatelet Rec B1). Its antiplatelet Rec B2 (hold APAs after cardiology discussion in life-threatening or serious bleeding) and Table 2 ("can give platelets") differ from ACG/CAG Statements 8–9, which govern ([[asge-2016-antithrombotic]]).
 
 ---
 
 ## Periendoscopic Period
 
-- **Scope:** scheduled, elective procedures. ACG/CAG periendoscopic statements **exclude high-thromboembolic-risk patients — defer their elective procedure**:
+- **Scope:** scheduled, elective procedures. ACG/CAG periendoscopic statements **exclude patients at high thromboembolic risk in whom elective procedures should be deferred** — these include:
 
 | Situation | Defer elective endoscopy within |
 |---|---|
@@ -99,21 +100,21 @@ verified: 2026-11-26
 *ACG/CAG 2022, elective-setting introduction ([[acg-cag-2022-anticoag-gi-bleeding]])*
 
 - Dual antiplatelet therapy (DAPT) can be converted to P2Y12 monotherapy at ≤3 months after a DES placed for ACS (recent data).
-- **ASGE 2016** also defers elective procedures until short-term anticoagulation (e.g., warfarin for VTE) is completed (Rec A1) ([[asge-2016-antithrombotic]]).
+- **ASGE 2016** also defers elective procedures until short-term anticoagulation (e.g., warfarin for VTE) is completed (anticoagulant Rec A1) ([[asge-2016-antithrombotic]]).
 - **High-risk conditions that may need bridging, deferral or specialist consultation (ASGE/ACG 2024):** atrial fibrillation (AF) associated with other cardiac conditions (e.g., heart failure or valvular disease) or a history of thromboembolism · mechanical mitral valve · coronary stent within a year · ACS · nonstented percutaneous coronary intervention after myocardial infarction. A documented antithrombotic plan before the procedure is a priority quality indicator → [[endoscopy-quality-indicators]] ([[asge-acg-2024-common-endoscopy-quality-indicators]]).
 
 ```mermaid
 flowchart TD
-    A(["On an antithrombotic, elective endoscopy planned"]) --> B["High thromboembolic risk, recent ACS or recent coronary stent?"]
+    A(["On an antithrombotic, elective endoscopy planned"]) --> B["Within a deferral window in the table above<br/>(recent VTE, stroke/TIA, ACS or coronary stent)?"]
     B -- "Yes (excluded from Statements 11–18)" --> C(["Defer the elective procedure"])
     B -- "No (Statements 11–15 apply)" --> D["Which drug?"]
     D -- "Warfarin (Statement 11)" --> E["Advanced, high-bleeding-risk procedure?"]
     E -- "No (Statement 11)" --> F(["Continue warfarin"])
-    E -- "Yes (Statement 11 conclusions; Statement 12)" --> G(["Hold 5 days, no bridging heparin"])
+    E -- "Yes (Statement 11 conclusions; Statement 12)" --> G(["Hold 5 days, no bridging heparin<br/>(possible exceptions, e.g. mechanical valve)"])
     D -- "DOAC (Statement 13)" --> H(["Interrupt 1–2 days before, excluding procedure day"])
     D -- "DAPT for secondary prevention (Statement 14A)" --> I(["Hold P2Y12 inhibitor, continue aspirin"])
     D -- "P2Y12 inhibitor alone (Statement 14B)" --> J(["No recommendation"])
-    D -- "Aspirin 81–325 mg/d alone, secondary prevention (Statement 15)" --> K(["Continue aspirin"])
+    D -- "Aspirin 81–325 mg/d alone, secondary prevention (Statement 15)" --> K(["Continue aspirin<br/>(may hold for highest-risk procedures)"])
     class A start
     class B,D,E test
     class F,G,H,I,K act
@@ -140,7 +141,7 @@ flowchart TD
 | [[poem\|Peroral endoscopic myotomy (POEM)]] | APC |
 | [[variceal-upper-gi-bleeding\|Treatment of varices]] (incl. band ligation) | Balloon dilation of luminal stenoses |
 | Therapeutic balloon-assisted enteroscopy | Polypectomy (<1 cm) |
-| **Tumor ablation** | ERCP without biliary or pancreatic sphincterotomy |
+| Tumor ablation | ERCP without biliary or pancreatic sphincterotomy |
 | Cystogastrostomy | Marking (incl. clipping, electrocoagulation, tattooing) |
 | Ampullary resection | Video [[capsule-endoscopy\|capsule endoscopy]] |
 | [[pneumatic-dilation\|Pneumatic]] or bougie [[esophageal-dilation\|dilation]] | |
@@ -157,7 +158,7 @@ flowchart TD
 | **Low** | Bileaflet aortic valve prosthesis without AF and no other stroke risk factors | CHADS2 0 or 1; CHA2DS2-VASc 1–4 | VTE >12 mo ago and no other risk factors |
 
 > [!pitfall] The grid alone under-calls high risk
-> Table 4's footnote adds: prior stroke/TIA **>3 mo** ago with CHADS2 **<5**; prior thromboembolism **during a temporary VKA interruption**; certain surgery (cardiac valve replacement, carotid endarterectomy, major vascular surgery) ([[acg-cag-2022-anticoag-gi-bleeding]]).
+> Table 4's footnote: high risk **may also include** prior stroke/TIA **>3 mo** ago with CHADS2 **<5**; prior thromboembolism **during a temporary VKA interruption**; certain surgery (cardiac valve replacement, carotid endarterectomy, major vascular surgery) ([[acg-cag-2022-anticoag-gi-bleeding]]).
 
 **CHA2DS2-VASc points (ASGE 2016 Table 4; score 0–9):**
 
@@ -177,38 +178,39 @@ flowchart TD
 
 ### Warfarin Periendoscopic Management
 
-- **Statement 11** (conditional, very low): elective/planned procedures → **continue** warfarin rather than temporarily interrupt (1–7 days). No thrombotic- or bleeding-risk qualifier in the statement itself.
+- **Statement 11** (conditional, very low): elective/planned procedures → **continue** warfarin rather than temporarily interrupt (1–7 days).
 - **Operational conclusion:** continue **unless an advanced endoscopic procedure** (high-risk column above) → **5 days of interruption without bridging heparin**.
 - Evidence: pooled continuous-warfarin arms of 5 studies — 0/239 bleeding events (95% CI 0%–12.5%); no studies of advanced procedures ([[acg-cag-2022-anticoag-gi-bleeding]]).
-- ASGE 2016 is consistent (continue for low-risk procedures, Rec A3; stop before high-risk ones in low-thromboembolic-risk patients, Rec A2); INR falls to ≤1.5 in ~93% within 5 days of stopping ([[asge-2016-antithrombotic]]).
+- ASGE 2016 is consistent (continue for low-risk procedures, anticoagulant Rec A3; stop before high-risk ones in low-thromboembolic-risk patients, Rec A2); INR falls to ≤1.5 in ~93% within 5 days of stopping ([[asge-2016-antithrombotic]]).
 
 ### Bridging Therapy — When Indicated vs. Not
 
 - **Bridging** = typically subcutaneous full-dose low-molecular-weight heparin (LMWH) for 3 days before and 3–5 days after the procedure.
 - **Statement 12** (conditional, **low** certainty — the only periendoscopic statement not very low): warfarin held for an elective procedure → suggest **against** bridging. The guideline abstract words it "unless the patient has a mechanical heart valve".
 - **May be appropriate (Conclusions):** mechanical valves · AF with CHADS2 >5 · prior thromboembolism during temporary VKA interruption · certain surgery (cardiac valve replacement, carotid endarterectomy, major vascular surgery). Consult a cardiologist and hematologist in these patients.
-- **Evidence:** BRIDGE RCT (1,813 AF patients, mechanical valves excluded) — no bridging noninferior for arterial thromboembolism (0.4% vs 0.3%), less major bleeding (1.3% vs 3.2%, P = 0.005); a second RCT including 304 mechanical-valve patients agreed ([[acg-cag-2022-anticoag-gi-bleeding]]).
-- **ASGE 2016 differs:** suggests bridging for high-thromboembolic-risk patients undergoing high-risk procedures (Rec A4); individualize in moderate risk (Table 13). Superseded by Statement 12 ([[asge-2016-antithrombotic]]).
+- **Evidence:** BRIDGE RCT (AF patients, mechanical valves excluded) — no bridging noninferior for arterial thromboembolism (0.4% vs 0.3%), less major bleeding (1.3% vs 3.2%) ([[acg-cag-2022-anticoag-gi-bleeding]]).
+- **ASGE 2016 differs:** suggests bridging for high-thromboembolic-risk patients undergoing high-risk procedures (anticoagulant Rec A4); individualize in moderate risk (Table 13). Statement 12 suggests against bridging but keeps it as possibly appropriate for the high-risk subset listed above ([[asge-2016-antithrombotic]]).
 
 ### DOAC Periendoscopic Management
 
 - **Statement 13** (conditional, very low): **interrupt** DOACs rather than continue for elective procedures.
 - **Duration:** 1–2 days before, excluding the procedure day (Conclusions). Renal impairment → longer; interval by creatinine clearance in [[#DOAC Hold Intervals by Creatinine Clearance (ASGE Tables 6–9)]].
-- **PAUSE GI subgroup** (556 procedures, mostly colonoscopy, gastroscopy or sigmoidoscopy ± biopsy or polypectomy): hold was the day before + day of in 91.7%, >2 days before in only 8.1%; 30-day GI bleeding 2.5%, thromboembolism 0.7%; no continue-DOAC comparator ([[acg-cag-2022-anticoag-gi-bleeding]]).
+- **Support:** PAUSE cohort GI subgroup (all classed low bleeding risk; mostly colonoscopy, gastroscopy or sigmoidoscopy ± biopsy or polypectomy), usual hold the day before + procedure day — 30-day GI bleeding 2.5%, thromboembolism 0.7%; no continue-DOAC comparator ([[acg-cag-2022-anticoag-gi-bleeding]]).
+- **Differs for low-risk procedures:** ASGE 2016 suggests continuing DOACs (anticoagulant Rec A3) ([[asge-2016-antithrombotic]]); ASGE/ACG 2024 discussion says diagnostic procedures, including mucosal biopsy, do not require stopping antiplatelets or anticoagulants ([[asge-acg-2024-common-endoscopy-quality-indicators]]). Statement 13 makes no bleeding-risk distinction.
 
 ### Antiplatelet Periendoscopic Management
 
 | Regimen | Stance | Source |
 |---|---|---|
-| DAPT for secondary cardiovascular prevention | **Interrupt P2Y12 inhibitor, continue ASA** — elective only, never for emergency procedures | Statement 14A (conditional, very low) |
+| DAPT for secondary cardiovascular prevention | **Interrupt P2Y12 inhibitor, continue ASA** — applies to elective, not emergency, procedures | Statement 14A (conditional, very low) |
 | P2Y12 inhibitor alone | **No recommendation** | Statement 14B |
 | ASA 81–325 mg/d alone, secondary prevention | Suggest **against** interrupting | Statement 15 (conditional, very low) |
 | ASA for primary prevention | **Stop** before higher-risk procedures — bleeding risk outweighs minimal cardiovascular benefit | Statement 15 conclusions |
 
 *ACG/CAG 2022 ([[acg-cag-2022-anticoag-gi-bleeding]])*
 
-- **Statement 15 exception:** larger, complex polyps and the highest-risk procedures (e.g., ESD, biliary/pancreatic sphincterotomy, ampullectomy, POEM, RFA) → interruption of secondary-prevention ASA can be considered, weighing cardiovascular risk and patient preference.
-- **ASGE 2016:** before high-risk procedures hold thienopyridines ≥5–7 days (ticagrelor 3–5 days) (Recs A3, A5); continue them for low-risk procedures (Rec A2); Table 13 footnote — there is evidence to hold APAs for ESD and EMR in low-thromboembolic-risk patients ([[asge-2016-antithrombotic]]).
+- **Statement 15 exception:** larger, complex polyps and the highest-risk procedures (e.g., wide-field EMR, ESD, biliary/pancreatic sphincterotomy, ampullectomy, POEM, RFA) → interruption of secondary-prevention ASA can be considered, weighing cardiovascular risk and patient preference.
+- **ASGE 2016:** suggest low-dose ASA and NSAIDs may be continued (antiplatelet Rec A1); continue thienopyridines for low-risk procedures (Rec A2); before high-risk procedures hold thienopyridines ≥5–7 days (ticagrelor 3–5 days) or switch to ASA alone (Rec A3), keeping ASA in DAPT (Rec A5). Table 13 footnote on the ASA/NSAID line: there is evidence to hold APAs for ESD and EMR in low-thromboembolic-risk patients ([[asge-2016-antithrombotic]]).
 
 > [!pitfall] Aspirin gets stopped when it should not be
 > Almost all endoscopic procedures can be done on 81–325 mg of daily aspirin; aspirin is frequently stopped inappropriately, and education reduces it. Cold snare resection of small polyps on clopidogrel may not require cessation ([[asge-acg-2024-common-endoscopy-quality-indicators]]).
@@ -217,14 +219,13 @@ flowchart TD
 
 - **No recommendation** on same-day vs 1–7-day resumption for warfarin (Statement 16), DOACs (Statement 17) or P2Y12 inhibitors (Statement 18).
 - **Decide on:** adequate hemostasis at the procedure · delayed-bleeding risk of the procedure · thrombosis risk · patient preference — with a cardiologist and hematologist; for DOACs also their rapid onset (Statements 16–17 conclusions).
-- **Patient values:** patients weigh stroke prevention above GI bleeding unless they have had a GI bleed; of those, 87% rank rebleeding risk first ([[acg-cag-2022-anticoag-gi-bleeding]]).
-- DOAC timing data: one cohort (529) — restart day 0–3 vs after day 3, bleeding 2.3% vs 11.5%, confounded by LMWH bridging in the late group.
-- **ASGE 2016 (older):** restart warfarin the same day if no ongoing bleeding (Rec A5 — ACG/CAG excluded its supporting studies for lacking a valid comparator); after high-risk procedures delay DOAC restart until hemostasis is ensured, and if therapeutic dosing cannot restart within 12–24 h in a high-thromboembolic-risk patient, consider an unfractionated heparin (UFH) bridge (Rec A6) ([[asge-2016-antithrombotic]]).
+- **ASGE 2016 (older):** restart warfarin the same day if no ongoing bleeding (anticoagulant Rec A5 — ACG/CAG excluded its supporting studies for lacking a valid comparator); after high-risk procedures delay DOAC restart until hemostasis is ensured, and if therapeutic dosing cannot restart within 12–24 h in a high-thromboembolic-risk patient, consider a UFH bridge (Rec A6).
+- **Antiplatelets (ASGE 2016):** resume once hemostasis is achieved; consider a thienopyridine loading dose if at risk of thrombosis (Table 12) ([[asge-2016-antithrombotic]]).
 - **ASGE/ACG 2024:** after most nontherapeutic procedures, resume immediately; after high-bleeding-risk interventions, individualize by therapy type and thromboembolic risk ([[asge-acg-2024-common-endoscopy-quality-indicators]]).
 
 ### Drug-Specific Hold Intervals and Reversal (ASGE Reference Table)
 
-ASGE 2016 Table 2 (erratum-corrected). "Elective" is ASGE's approach before a procedure; for warfarin, aspirin and platelet transfusion the ACG/CAG 2022 stances above govern.
+ASGE 2016 Table 2 (erratum-corrected). "Elective" is ASGE's approach before a procedure; for warfarin, aspirin, platelet transfusion and PCC for DOACs the ACG/CAG 2022 stances above govern.
 
 | Agent (class) | Duration of action | Elective | Urgent |
 |---|---|---|---|

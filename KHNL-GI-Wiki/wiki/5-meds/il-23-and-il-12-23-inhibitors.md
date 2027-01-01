@@ -3,9 +3,9 @@ title: "IL-23 and IL-12/23 Inhibitors"
 category: med
 tags: [ustekinumab, risankizumab, mirikizumab, guselkumab, il-23, il-12-23, biologic, ibd, crohns, ulcerative-colitis, interleukin-inhibitor]
 created: 2026-09-06
-updated: 2026-11-27
-quality_reviewed: 2026-11-27
-verified: 2026-11-27
+updated: 2027-01-01
+quality_reviewed: 2027-01-01
+verified: 2027-01-01
 sources: [acg-2025-uc, acg-2025-crohns, aga-2024-uc-pharm, aga-2025-crohns-pharm, aga-2024-ibd-malignancy, acg-2025-ibd-preventive-care, global-consensus-2025-pregnancy-ibd]
 ---
 
@@ -40,7 +40,7 @@ Monoclonal antibodies against the **interleukin-23 (IL-23) pathway**, used as ad
 
 - Guselkumab also binds **CD64** on IL-23–producing cells — a proposed distinct mechanism ([[acg-2025-uc]], [[acg-2025-crohns]]).
 - ACG 2025 UC names guselkumab, mirikizumab and risankizumab together in one recommendation per phase (Recs 26, 40), with no within-class preference; ustekinumab has its own (Recs 25, 39) ([[acg-2025-uc]]).
-- **Biosimilars:** ustekinumab biosimilars are acceptable, equivalent substitutes for the originator; switching should not be delayed ([[acg-2025-uc]] Key Concept 30; [[acg-2025-crohns]] Key Concept 44; [[aga-2024-uc-pharm]], [[aga-2025-crohns-pharm]]).
+- **Ustekinumab biosimilars:** acceptable substitutes for the originator; do not delay switching, and notify patients and clinicians ([[acg-2025-uc]] Key Concept 30). Effective for de novo induction and maintenance in CD ([[acg-2025-crohns]] Key Concept 44); equivalent for therapy selection ([[aga-2024-uc-pharm]], [[aga-2025-crohns-pharm]]).
 
 ---
 
@@ -65,7 +65,7 @@ Monoclonal antibodies against the **interleukin-23 (IL-23) pathway**, used as ad
 |---|---|---|
 | **Ustekinumab** | **~6 mg/kg IV** wk 0 | **90 mg SC q8wk or q12wk** |
 | **Risankizumab** | **600 mg IV** wk 0, 4, 8 (1,200 mg also studied) | **360 mg SC** at wk 12, then **q8wk** (180 mg also studied); use the lowest effective dose |
-| **Mirikizumab** | **900 mg SC** wk 0, 4, 8 | **300 mg SC q4wk** from wk 12 |
+| **Mirikizumab** | **900 mg SC** wk 0, 4, 8 (route as printed by ACG) | **300 mg SC q4wk** from wk 12 |
 | **Guselkumab** (IV → SC; Rec 21) | **200 mg IV** wk 0, 4, 8 | **100 mg SC q8wk** from wk 16 |
 | **Guselkumab** (all-SC; Rec 22) | **400 mg SC q4wk** | **100 mg SC q8wk** or **200 mg SC q4wk** |
 
@@ -137,7 +137,7 @@ Monoclonal antibodies against the **interleukin-23 (IL-23) pathway**, used as ad
 
 ### Infection Risk and Extraintestinal Disease
 
-- Patients with moderate-to-severe UC at **higher risk of infectious complications** may benefit from [[vedolizumab]] or an **anti–IL-23 strategy** over more systemically immunosuppressive options ([[acg-2025-uc]] Key Concept 46).
+- **Some** patients with moderate-to-severe UC at **higher risk of infectious complications** may benefit from [[vedolizumab]] or an **anti–IL-23 strategy** over more systemically immunosuppressive options ([[acg-2025-uc]] Key Concept 46).
 - AGA: vedolizumab and anti-IL therapies may carry a **lower rate of infectious complications than TNF antagonists** → may be preferred with higher risk of immunosuppression-related **infections or malignancies** ([[aga-2024-uc-pharm]], implementation consideration).
 - **Inflammatory skin disease (e.g., psoriasis)**, especially if it develops on anti-TNF → IL-23–based strategies may benefit ([[acg-2025-uc]]).
 
@@ -154,11 +154,11 @@ Monoclonal antibodies against the **interleukin-23 (IL-23) pathway**, used as ad
 | Topic | What the guidelines say | Source |
 |---|---|---|
 | **Loss of response** | Anti–IL-12/23 dose optimization **may be considered** for inadequate or lost response. ~**20%** of ustekinumab-treated patients lose response; optimization regains it in **>50%** | [[acg-2025-crohns]] Key Concept 46 |
-| **Partial response** | Extended induction or dose escalation may help partial responders, especially with severe disease or multiple prior biologic failures | [[aga-2025-crohns-pharm]] |
+| **Partial response** | Extended induction or dose escalation may help, especially with severe disease (CD: most advanced therapies; UC: certain agents, induction up to **16 wk**). CD with multiple prior biologic failures may need longer induction or higher maintenance dosing | [[aga-2025-crohns-pharm]]; [[aga-2024-uc-pharm]] |
 | **Mirikizumab, UC** | An **additional 3 IV induction doses** benefited incomplete responders to initial induction | [[aga-2024-uc-pharm]] |
 | **Drug levels** | **Insufficient evidence** to recommend serum concentrations of ustekinumab, guselkumab, mirikizumab or risankizumab (UC). In CD, ustekinumab troughs track clinical and endoscopic remission and are unaffected by immunomodulators; no target level is given | [[acg-2025-uc]] Key Concept 37; [[acg-2025-crohns]] |
 | **Immunogenicity** | Ustekinumab antidrug antibodies **5.8%** (long-term extension); guselkumab **no reported immunogenicity** | [[acg-2025-crohns]]; [[acg-2025-uc]] |
-| **Adding an immunomodulator** | AGA makes **no recommendation** for or against combining these drugs with thiopurines or methotrexate (knowledge gap). ACG: ustekinumab may be given as monotherapy (weigh combination case by case); in UC, combination with any drug in this class is not formally assessed, and post hoc data show no benefit like infliximab + azathioprine's | [[aga-2025-crohns-pharm]] Rec 12; [[acg-2025-crohns]]; [[acg-2025-uc]] |
+| **Adding an immunomodulator** | AGA makes **no recommendation** for or against combining these drugs with thiopurines or methotrexate (knowledge gap). ACG: ustekinumab may be given as monotherapy (weigh combination case by case); in UC, combination with any drug in this class is not formally assessed, and post hoc data show no benefit like infliximab + azathioprine's | [[aga-2025-crohns-pharm]] Rec 12; [[aga-2024-uc-pharm]] Rec 10; [[acg-2025-crohns]]; [[acg-2025-uc]] |
 
 *Therapeutic drug monitoring across IBD drugs: [[therapeutic-drug-monitoring-ibd]].*
 
@@ -173,7 +173,7 @@ Monoclonal antibodies against the **interleukin-23 (IL-23) pathway**, used as ad
 | **Prior cancer** | Ustekinumab: no apparent incident-cancer signal in patients with IBD | [[aga-2024-ibd-malignancy]] |
 | **Cancer develops on therapy** | **No change** to anti–IL-12/23 or anti–IL-23 therapy for lymphoma, other hematologic malignancy, melanoma, nonmelanoma skin cancer or solid-organ malignancy (limited data) | [[aga-2024-ibd-malignancy]] Table 1 |
 | **Biologic + small molecule** | No data on cancer risk | [[aga-2024-ibd-malignancy]] |
-| **Inactivated vaccines** | Give at the **earliest opportunity, whatever the point in the dosing cycle**. Ustekinumab may not blunt responses (small studies); no data for mirikizumab, risankizumab or guselkumab | [[acg-2025-ibd-preventive-care]] |
+| **Inactivated vaccines** | Give at the **earliest opportunity, whatever the point in the dosing cycle**. Ustekinumab may not blunt influenza vaccine responses (small studies); unknown for mirikizumab, risankizumab and guselkumab | [[acg-2025-ibd-preventive-care]] |
 | **Live vaccines** | **Not recommended** on any TNF or non-TNF biologic; the lower serious-infection risk of IL-12/23 and IL-23 inhibitors does not make live vaccines safe | [[acg-2025-ibd-preventive-care]] Figure 2 |
 
 *Full vaccination and screening schedule: [[ibd-preventive-care]]; drug-by-drug cancer management: [[ibd-in-malignancy]].*
@@ -191,7 +191,7 @@ Monoclonal antibodies against the **interleukin-23 (IL-23) pathway**, used as ad
 | **Breastfeeding** | **Compatible** — statement 28 | **Compatible** — statement 28 |
 
 - **Mirikizumab has an IgG4 backbone** — crosses the placenta less efficiently than IgG1; any clinical advantage is unclear.
-- **Infant ustekinumab clearance:** mean **~4–6 months**, higher with higher delivery level; median time to undetectable **14 weeks (range 9–36)**.
+- **Infant ustekinumab clearance:** mean time to clearance **~4–6 months**, longer with higher infant delivery level; median time to undetectable **14 weeks (range 9–36)**.
 - **Infant vaccines:** no negative effect of in utero biologic exposure on inactivated vaccines has been described (no data for the newer IL-23 inhibitors, not expected to differ from ustekinumab); **live rotavirus may be given** after in utero biologic exposure (Rec 33, Conditional, very low); the **6-month bacille Calmette-Guérin (BCG) hold** is written for in utero **anti-TNF** exposure (Rec 34); live vaccines can be given to infants breastfed by a mother on a biologic (statement 35).
 
 ---
@@ -199,9 +199,7 @@ Monoclonal antibodies against the **interleukin-23 (IL-23) pathway**, used as ad
 ## Guideline Differences and Contradictions
 
 - **Mirikizumab in UC — ACG vs AGA.** [[acg-2025-uc]] grades mirikizumab **Strong / Moderate**, like the other three (Recs 26, 40). [[aga-2024-uc-pharm]] puts it in **Rec 2 (Conditional, moderate)**, below ustekinumab, risankizumab and guselkumab (Rec 1, Strong). ACG 2025 is newer; this page follows its grading.
-- **Ranking within the class.** ACG 2025 UC gives no within-class ranking; AGA tiers the four drugs differently by disease and exposure ([[#Efficacy Tiers]]). In CD after anti-TNF, ACG prefers risankizumab over ustekinumab (Rec 19); AGA places risankizumab higher and ustekinumab intermediate but suggests either over a lower-efficacy drug (Rec 4).
-- **Do not generalize CD head-to-head results to UC** — ACG states no comparative p19-vs-p40 data exist in UC ([[acg-2025-uc]]).
-
+- **Ranking in CD after anti-TNF.** ACG prefers risankizumab over ustekinumab (Rec 19); AGA places risankizumab higher and ustekinumab intermediate but suggests either over a lower-efficacy drug (Rec 4).
 ---
 
 ## See Also

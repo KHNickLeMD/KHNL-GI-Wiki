@@ -6,6 +6,18 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2027-01-01] lint | Quality review — release sweep (manual, $10 cap, second run)
+
+**Queue:** top 13 review+verify rows and the 3 verify-only rows cite NCCN (EULA skip); took the first `re-review` rows.
+
+**Pages:**
+
+- [[immune-checkpoint-inhibitor-hepatitis]] — re-reviewed + re-verified (sonnet review, sonnet check ~150 claims, 1 minor finding fixed). Added AASLD grade 2 (withhold ICI, consider prednisone 0.5–1.0 mg/kg/day), ASCO rechallenge rules (≤grade 1; PD-1/PD-L1 monotherapy after CTLA-4 combination toxicity), AGA Figure 4 second-line trigger (grade 3–4 refractory 3 days); ACG no-re-exposure moved out of a pearl box and labelled a general DILI rule; pitfall's 30% figure rescoped to advanced-cancer liver injury; "universal first step" rescoped to idiosyncratic DILI generally; duplicates cut (2,427 → ~2,390 w). No wiki/card copies of the overstatements found.
+- [[anticoagulation-gi-bleeding]] — re-reviewed + re-verified (sonnet review, sonnet check ~180 claims, 3 findings fixed). Review: warfarin no-bridging now carries the Statement 12 exceptions (e.g. mechanical valve); Statement 14A reworded to "elective, not emergency"; ASGE acute-bleed holding + post-hemostasis UFH added; ASGE urgent PCC-for-DOAC marked superseded by Statement 7; DOAC continue-vs-interrupt conflict (ASGE 2016 Rec A3 / ASGE-ACG 2024 vs Statement 13) surfaced; FFP INR line corrected (normalized in 0 of 12); trial detail trimmed (~3,180 w, length held). Check: deferral diamond and scope line reworded to the guideline's recency windows (management — "high thromboembolic risk" had read as deferring every Table 4 high-stratum patient); ASGE bridging no longer "superseded" outright (Statement 12 keeps the high-risk subset); ASA trial mortality scoped to cardiovascular/cerebrovascular/GI deaths. Card copy fixed: `ac2006` Back Extra deferral wording.
+- [[il-23-and-il-12-23-inhibitors]] — re-reviewed + re-verified (sonnet review, sonnet check ~110 claims, 1 minor finding fixed). Biosimilar claims split to their own sources (no-delay = ACG UC Key Concept 30 only); "some patients" restored on Key Concept 46; AGA UC 16-week extended induction and Rec 10 citation added; vaccine line scoped to influenza; infant ustekinumab line now "time to clearance … longer with higher delivery level". Mirikizumab CD induction "900 mg SC" flagged in the table as "route as printed by ACG" (no label on file to confirm; for Nick — an Omvoh label would settle it). Note for Nick: the Global Consensus 2025 pregnancy-IBD PDF footer reserves rights for text/data mining and AI training.
+
+---
+
 ## [2027-01-01] lint | 06:00 lint pass ($10 cap) — ingest check, daily fetch, stalest-page validation
 
 **Ingest:** nothing to ingest. `git pull --rebase` up to date; `git status` clean (no untracked `raw/` files); no source page carries `ingest: partial`. Raw audit (every non-lecture `raw/` file vs source-page `raw:` lines): the unmatched files are all either ingested under a differently spelled `raw:` path (Barrett's, Crohn's, MSTF, ECCO 2017, Aloysius pages exist) or the known skips (NCCN ×3 EULA, IANS 2024 no text layer). Backlog mode stays off.
