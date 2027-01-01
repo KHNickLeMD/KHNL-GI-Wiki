@@ -3,9 +3,9 @@ title: "Infections in Inflammatory Bowel Disease"
 category: concept
 tags: [ibd, crohns, ulcerative-colitis, opportunistic-infections, infection-screening, immunosuppression, tuberculosis, ltbi, cytomegalovirus, epstein-barr-virus, herpes-zoster, pneumocystis, strongyloides, leishmaniasis, legionella, listeria, nocardia, travel]
 created: 2026-11-29
-updated: 2026-11-29
-sources: [ecco-2026-infections-ibd]
-verified: 2026-11-29
+updated: 2027-01-01
+sources: [ecco-2026-infections-ibd, aga-2020-ibd-covid-19]
+verified: 2027-01-01
 quality_reviewed: 2026-11-29
 ---
 
@@ -51,7 +51,7 @@ quality_reviewed: 2026-11-29
 | [[clostridioides-difficile\|*Clostridioides difficile* infection (CDI)]] in IBD | [[cdiff-antibiotics#IBD\|CDI antibiotics in IBD]] | Mild-to-moderate CDI: oral vancomycin and fidaxomicin rated equally effective first line; fidaxomicin lower recurrence (Statement 22, EL2) |
 | Hepatitis B virus (HBV) screening and reactivation | [[chronic-hepatitis-b#HBV Reactivation on Immunosuppression\|HBV reactivation]] | High-barrier nucleos(t)ide analog for **all** hepatitis B surface antigen (HBsAg)-positive patients before any immunosuppression, **including corticosteroids** (Statement 6, EL4); anti-hepatitis B core (anti-HBc)-positive with undetectable HBV DNA → HBV DNA **every 3–6 months** (Statement 7 text) |
 | Cytomegalovirus (CMV) in acute severe ulcerative colitis (UC) | [[ulcerative-colitis#Acute Severe UC (ASUC) — Hospitalized Patient\|acute severe UC]] | Diagnostic detail below ([[#Cytomegalovirus]]) |
-| Coronavirus disease 2019 (COVID-19) and IBD drugs | [[inflammatory-bowel-disease#IBD Therapy During an Acute Systemic Viral Illness\|IBD therapy during viral illness]] | Biologics (anti-tumor necrosis factor [TNF], anti-interleukin [IL]-12/23, anti-integrin) generally **continued**; severe → taper systemic corticosteroids, stop thiopurines |
+| Coronavirus disease 2019 (COVID-19) and IBD drugs | [[inflammatory-bowel-disease#IBD Therapy During COVID-19\|IBD therapy during COVID-19]] | **AGA 2020 (US):** known SARS-CoV-2 without COVID-19 → hold thiopurines, methotrexate, tofacitinib; delay biologic dosing 2 weeks while monitoring. COVID-19 → hold these **and biologic therapies** during the illness ([[aga-2020-ibd-covid-19]]). **ECCO 2026 (non-US, newer) differs:** biologics (anti-tumor necrosis factor [TNF], anti-interleukin [IL]-12/23, anti-integrin) generally continued; severe → taper systemic corticosteroids, stop thiopurines; temporarily stopping small molecules reasonable in severe infection |
 | Age- and frailty-specific drug choice | [[ibd-in-older-adults]] | — |
 | Tuberculosis (TB) screening before anti-TNF | [[anti-tnf-agents#Tuberculosis\|anti-TNF pre-treatment TB screening]] | Rules for other drug classes, treatment timing, rescreening and regimens below ([[#Tuberculosis]]) |
 
@@ -268,3 +268,4 @@ Latent tuberculosis infection (LTBI) rules by drug class ([[ecco-2026-infections
 ## Sources
 
 1. [[ecco-2026-infections-ibd|ECCO Guidelines on the Prevention, Diagnosis, and Management of Infections in Inflammatory Bowel Disease (2026)]]
+2. [[aga-2020-ibd-covid-19|AGA Clinical Practice Update: Management of IBD During the COVID-19 Pandemic (2020)]]

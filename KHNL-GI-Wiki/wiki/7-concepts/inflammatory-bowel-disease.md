@@ -3,9 +3,9 @@ title: "Inflammatory Bowel Disease (IBD) — Overview"
 category: concept
 tags: [ibd, crohns, ulcerative-colitis, biologic, immunotherapy]
 created: 2026-05-16
-updated: 2026-11-26
+updated: 2027-01-01
 quality_reviewed: 2026-11-26
-verified: 2026-11-26
+verified: 2027-01-01
 sources: [aga-2026-inpatient-ibd, aga-2018-functional-gi-symptoms-ibd, aga-2018-psychogastroenterology, aga-2020-ibd-covid-19, asge-2025-ibd-endoscopy-consensus]
 ---
 
@@ -16,13 +16,12 @@ sources: [aga-2026-inpatient-ibd, aga-2018-functional-gi-symptoms-ibd, aga-2018-
 - [[#Endoscopic Monitoring of Treatment Response]]
 - [[#Inpatient Management of Hospitalized IBD]]
 - [[#Functional GI Symptoms in Quiescent IBD]]
-  - [[#Scale of the Overlap]]
   - [[#Is It Inflammation? (BPA 1–4)]]
-  - [[#Biomarker Limits — the Decision Inputs Behind BPA 1–2]]
+  - [[#Biomarker Limits]]
   - [[#Diagnostic Algorithm]]
   - [[#Acquired Mechanisms to Work Up Before Calling Symptoms Functional]]
   - [[#Managing the Functional Component (BPA 5–14)]]
-- [[#IBD Therapy During an Acute Systemic Viral Illness]]
+- [[#IBD Therapy During COVID-19]]
 
 ## Overview
 
@@ -55,10 +54,10 @@ Inflammatory bowel disease (IBD) comprises two major chronic immune-mediated dis
 
 - **Indication:** ileocolonoscopy in every patient with chronic diarrhea (**>4–6 wk**), persistent bleeding, new or unexplained anemia, weight loss, growth failure in children, or other alarming presentation. **Ileocolonoscopy with biopsy sampling is required for the diagnosis** of both CD and UC.
 - **Index biopsy set — at least 4 sets, one each from:** terminal ileum, right colon, left colon, rectum — **plus biopsies of every endoscopically reachable stricture.**
-- **Timing: biopsy before starting medical therapy.** Treated UC becomes patchy in about **one-third** of patients, which defeats extent assessment and CD-vs-UC separation.
-- **Density: 3 samples per region of interest is the minimum** needed to overcome microscopic heterogeneity and grade inflammation accurately in active colitis.
-- **Where to aim:** strictures, representative nodular and inflamed mucosa, and **the edge of an ulcer**. Endoscopically normal ileum and colon may also be sampled.
-- **Avoid inflammation-inducing drugs,** [[nsaid-enteropathy|nonsteroidal anti-inflammatory drugs (NSAIDs)]] in particular, before a diagnostic ileocolonoscopy. A **≥4-week** hold specifically **failed to reach consensus**, as did avoiding sodium phosphate preparation in favour of polyethylene glycol.
+- **Biopsy before starting medical therapy** — treated UC turns patchy in about **one-third**, confounding extent assessment and CD-vs-UC separation.
+- **Active colitis: at least 3 samples per region of interest** for accurate histologic grading.
+- **Targets:** strictures, representative nodular and inflamed mucosa, **edge of an ulcer**; normal-appearing ileum and colon may also be sampled.
+- **Avoid inflammation-inducing drugs,** [[nsaid-enteropathy|nonsteroidal anti-inflammatory drugs (NSAIDs)]] in particular, before a diagnostic ileocolonoscopy. A **≥4-week** hold before ileocolonoscopy in known IBD specifically **failed to reach consensus**, as did avoiding sodium phosphate preparation in favour of polyethylene glycol.
 - **Document a bowel preparation score** for diagnostic and therapeutic IBD endoscopy ([[bowel-preparation]]).
 - **Around the index exam:** computed tomography (CT) enterography or magnetic resonance enterography to verify diagnosis, assess extent and look for stricture and fistula. [[intestinal-ultrasound|Intestinal ultrasound (IUS)]] "can be considered, where available" — the stronger statement encouraging onsite IUS **failed consensus**.
 
@@ -72,7 +71,7 @@ Inflammatory bowel disease (IBD) comprises two major chronic immune-mediated dis
 
 *Same source ([[asge-2025-ibd-endoscopy-consensus]]).*
 
-- **After starting, escalating or switching therapy:** flexible sigmoidoscopy, colonoscopy or ileocolonoscopy **with** clinical and laboratory biomarkers to document response; interval and modality depend on IBD type, the drug's mechanism of action, and the response.
+- **After starting, escalating or switching therapy:** flexible sigmoidoscopy, colonoscopy or ileocolonoscopy **with** clinical and laboratory biomarkers is **preferred** to document response; interval and modality depend on IBD type, drug mechanism of action, and response.
 - **Score it:** Simple Endoscopic Score for Crohn's Disease (SES-CD) for CD, Mayo for UC, Rutgeerts for postoperative CD ([[ibd-endoscopic-scoring]]).
 - **Endoscopic mucosal healing without histologic healing is sufficient to continue the current therapy** — endoscopic remission without histologic remission is **not** a treatment failure; histologic healing has not been set as a therapeutic target in clinical guidelines ([[treat-to-target-ibd]]).
 
@@ -80,36 +79,35 @@ Inflammatory bowel disease (IBD) comprises two major chronic immune-mediated dis
 
 *Cross-cutting framework from [[aga-2026-inpatient-ibd|American Gastroenterological Association (AGA) 2026 Clinical Practice Update (CPU) on Inpatient Management of IBD]]. Disease-specific pathways: [[ulcerative-colitis]] (Acute Severe UC) and [[crohns-disease]] (Fulminant/Hospitalized CD).*
 
-- **When to admit:** severe disease refractory to outpatient therapy, high suspicion for an IBD-related complication (intestinal obstruction, [[intra-abdominal-abscess|intra-abdominal abscess]]), or significant nutritional risk/failure to thrive. Increasingly patients are admitted for **failing outpatient therapy** rather than fulminant presentation.
-- **Initial workup:** IBD-tailored history/exam; anemia evaluation, C-reactive protein (CRP) and/or fecal calprotectin; assess disease activity with **biomarkers + endoscopy when indicated**; evaluate for IBD-related complications and **concomitant infections** ([[clostridioides-difficile|C. difficile]], cytomegalovirus).
-  - **Preparatory labs for anticipated drugs:** fasting lipid panel before [[calcineurin-inhibitors|cyclosporine]] or a [[jak-inhibitors|Janus kinase inhibitor]]; latent tuberculosis (tuberculin skin test or interferon-gamma release assay — the latter preferred if bacille Calmette-Guérin vaccinated); [[chronic-hepatitis-b|hepatitis B]] testing.
-  - **[[nutrition-in-hospitalized-patients|Malnutrition screen]]** with a validated tool (e.g., Malnutrition Universal Screening Tool), dietitian referral as indicated.
-- **Supportive care:** intravenous (IV) hydration/electrolytes, treat acute anemia, pain control — **avoid opioids if possible; use NSAIDs with caution** (may exacerbate intestinal ulceration). Pain detail: [[ibd-pain-management]].
-- **Venous thromboembolism (VTE) prophylaxis:** all hospitalized IBD patients **without absolute contraindications** should receive **prophylactic [[anticoagulation-gi-bleeding|anticoagulation]]** — subcutaneous low-molecular-weight heparin or fondaparinux. Inpatient IBD carries **2×** the VTE risk of non-IBD inpatients.
-  - **Continuing after discharge:** decide individually for those at especially high risk — recent surgery (within 3 months), active malignancy, lower-limb trauma, immobilization, thrombophilia; data are insufficient to support the practice.
-- **Discharge:** appropriate after resolution/stabilization of the acute indication — does **not** require CRP or imaging normalization; establish a clear outpatient transition plan (named responsible clinician, patient education) to reduce readmission.
+- **Consider prompt admission** (Best Practice Advice [BPA] 1): severe disease refractory to outpatient therapy **with** high suspicion of an IBD-related complication (intestinal obstruction, [[intra-abdominal-abscess|intra-abdominal abscess]]) **or** with significant nutritional risk/failure to thrive.
+  - Also warrants inpatient care: uncontrolled inflammation not responding to outpatient therapy; difficult-to-treat symptoms; suspected obstruction, perforation or abscess; dehydration/electrolyte derangement; short bowel syndrome; uncontrolled pain; severe anemia needing transfusion; severe malnutrition needing enteral or parenteral nutrition.
+- **Initial workup:** IBD-tailored history/exam; anemia evaluation; C-reactive protein (CRP) and/or fecal calprotectin; disease activity by **biomarkers + endoscopy when indicated**.
+  - **Complications and infections:** stool culture + two-step [[clostridioides-difficile|*C. difficile*]] testing if diarrhea; evaluate cytomegalovirus (worsening symptoms, systemic toxicity, steroid non-response).
+  - **Labs before anticipated drugs:** fasting lipid panel before [[calcineurin-inhibitors|cyclosporine]] or a [[jak-inhibitors|Janus kinase inhibitor]]; latent tuberculosis (skin test or interferon-gamma release assay — assay preferred if bacille Calmette-Guérin vaccinated); [[chronic-hepatitis-b|hepatitis B]] (surface antigen, surface antibody, total core antibody); TPMT if considering a thiopurine.
+  - **[[nutrition-in-hospitalized-patients|Malnutrition screen]]** with a validated tool (e.g., Malnutrition Universal Screening Tool), dietitian referral as indicated; check vitamin B12, vitamin D and iron ([[nutrition-in-ibd]]).
+- **Supportive care:** intravenous (IV) fluids/electrolytes, treat acute anemia, pain control — **avoid opioids if possible; NSAIDs with caution** (may worsen ulceration). Detail: [[ibd-pain-management]].
+- **Venous thromboembolism (VTE) prophylaxis:** all hospitalized IBD patients **without absolute contraindications** should receive [[anticoagulation-gi-bleeding|prophylactic anticoagulation]] — subcutaneous low-molecular-weight heparin or fondaparinux (VTE risk **2×** that of patients without IBD).
+  - **After discharge:** decide individually if especially high risk — recent surgery (within 3 months), active malignancy, lower-limb trauma, immobilization, thrombophilia; data insufficient to support the practice.
+- **Discharge:** once the acute indication is resolved or stable; CRP/imaging need not normalize.
+  - IV-to-oral corticosteroid switch needs no inpatient monitoring, except possibly in patients at high risk of oral failure (e.g., readmitted).
+  - Transition plan: named outpatient clinician, patient education (steroid taper, infusion scheduling, when to call), prior authorizations and social barriers addressed early.
 
 ## Functional GI Symptoms in Quiescent IBD
 
-*Symptoms do not track inflammation in either direction. From [[aga-2018-functional-gi-symptoms-ibd|AGA 2018 CPU on Functional Gastrointestinal Symptoms in Patients With IBD]]: 14 numbered Best Practice Advice (BPA) statements, **no** evidence grades.*
+*Symptoms do not track inflammation in either direction. From [[aga-2018-functional-gi-symptoms-ibd|AGA 2018 CPU on Functional Gastrointestinal Symptoms in Patients With IBD]]: 14 BPA statements, **no** evidence grades.*
 
-### Scale of the Overlap
-
-- Pooled [[irritable-bowel-syndrome|irritable bowel syndrome (IBS)]] prevalence across IBD: **39% (95% confidence interval [CI] 30%–48%)** — low-quality data the Update says "should be taken with caution." Disease-specific split on [[crohns-disease]]; endoscopic-remission discordance on [[ulcerative-colitis]].
-- Persistent diarrhea and abdominal pain in **16.3%** of IBD patients despite mucosal healing.
-- **15% of IBD patients account for approximately 50% of health care expenditures**, apparently driven by concomitant chronic pain, depression and poor social support ([[aga-2018-psychogastroenterology]]).
+- Overlapping [[irritable-bowel-syndrome|irritable bowel syndrome (IBS)]]-type symptoms are common (pooled prevalence **39%**, low-quality data).
+- **15% of IBD patients account for about 50% of health care expenditures**, apparently driven by chronic pain, depression and poor social support ([[aga-2018-psychogastroenterology]]).
 
 > [!pitfall] Don't escalate on symptoms alone
-> Escalating anti-inflammatory therapy for functional symptoms adds adverse-event risk with no symptomatic benefit; the Crohn's Disease Activity Index (CDAI) can be as high in IBS as in IBD — "no therapeutic decision should be taken based on clinical consideration alone" ([[aga-2018-functional-gi-symptoms-ibd]]).
+> Escalation for functional symptoms may add adverse-event risk without symptom benefit; the Crohn's Disease Activity Index can be as high in IBS as in IBD — "no therapeutic decision should be taken based on clinical consideration alone" ([[aga-2018-functional-gi-symptoms-ibd]]).
 
 ### Is It Inflammation? (BPA 1–4)
 
-| # | Best practice advice (verbatim) |
-|---|---|
-| **1** | A stepwise approach to rule-out ongoing inflammatory activity should be followed in IBD patients with persistent GI symptoms (measurement of fecal calprotectin, endoscopy with biopsy, cross-sectional imaging). |
-| **2** | In those patients with indeterminate fecal calprotectin levels and mild symptoms, clinicians may consider serial calprotectin monitoring to facilitate anticipatory management. |
-| **3** | Anatomic abnormalities or structural complications should be considered in patients with obstructive symptoms including abdominal distention, pain, nausea and vomiting, obstipation or constipation. |
-| **4** | Alternative pathophysiologic mechanisms should be considered and evaluated (small intestinal bacterial overgrowth, bile acid diarrhea, carbohydrate intolerance, [[chronic-pancreatitis\|chronic pancreatitis]]) based on predominant symptom patterns. |
+- **BPA 1:** persistent GI symptoms → stepwise rule-out of inflammation (fecal calprotectin, endoscopy with biopsy, cross-sectional imaging).
+- **BPA 2:** indeterminate calprotectin + mild symptoms → may consider serial calprotectin monitoring.
+- **BPA 3:** obstructive symptoms (distention, pain, nausea/vomiting, obstipation, constipation) → consider anatomic or structural complications.
+- **BPA 4:** consider and evaluate other mechanisms by predominant symptom — small intestinal bacterial overgrowth, bile acid diarrhea, carbohydrate intolerance, [[chronic-pancreatitis|chronic pancreatitis]].
 
 **Clinical assessment that precedes any test:**
 
@@ -117,21 +115,21 @@ Inflammatory bowel disease (IBD) comprises two major chronic immune-mediated dis
 - **Alarm features, or acute onset in previously well-controlled disease → keep suspicion for inflammation high.**
 - Exam: distension, masses, perianal disease; absent obvious perianal pathology, a **careful digital rectal exam** for mass lesions and a rectal evacuation disorder.
 
-### Biomarker Limits — the Decision Inputs Behind BPA 1–2
+### Biomarker Limits
 
-- **CRP: up to 15% of patients fail to mount a CRP response.** Optimal biomarker cutoffs "remain a source of debate."
-- **Fecal calprotectin (FC)** — interpretive values for persistent symptoms as stated by this Update (not treat-to-target values; those live on [[ulcerative-colitis]] and [[crohns-disease]], whose newer guideline sources take precedence):
+- **CRP: up to 15% of patients fail to mount a response**; optimal biomarker cutoffs remain debated.
+- **Fecal calprotectin (FC)** for persistent symptoms (treat-to-target values: [[ulcerative-colitis]], [[crohns-disease]]; their newer guidelines take precedence):
 
-| FC | What the Update says it means |
+| FC | Interpretation |
 |---|---|
-| **<50 µg/g** | May be reassuring; points toward a non-IBD etiology for persisting symptoms |
-| **50–250 µg/g** | May be challenging to interpret — upper normal limits vary; mild elevation occurs with nonspecific low-grade inflammation |
-| **200–250 µg/g** | Range of thresholds that may predict endoscopic remission in both UC and CD |
+| **<50 µg/g** | May be reassuring; points toward a non-IBD cause |
+| **50–250 µg/g** | May be hard to interpret — upper normal limits vary; mild rise with nonspecific low-grade inflammation |
+| **200–250 µg/g** | Thresholds in this range may predict endoscopic remission (UC and CD) |
 | **<60 µg/g** | Predicted deep remission in UC (sensitivity 86%, specificity 87%; 1 retrospective review) |
 | **≤40.5 µg/g** | Predicted histologic remission (sensitivity 41%, specificity 100%; 1 prospective study) |
 
-- **The operative interval behind BPA 2: serial calprotectin every 3–6 months** in patients with mild symptoms, to catch impending flares early.
-- If a flare is suspected → **endoscopy with biopsies, or dedicated small-bowel imaging in CD.**
+- **Mild symptoms:** serial FC every **3–6 months** may be appropriate to catch impending flares (BPA 2).
+- **Suspected flare:** consider endoscopy with biopsies, or dedicated small-bowel imaging in CD.
 
 ### Diagnostic Algorithm
 
@@ -179,31 +177,30 @@ flowchart TD
 
 ### Managing the Functional Component (BPA 5–14)
 
-Therapy is borrowed from IBS — the Update notes "a paucity of randomized controlled trials or even prospective studies" in IBD. FODMAP = fermentable oligosaccharides, disaccharides, monosaccharides, and polyols.
+Therapy is borrowed from IBS — "a paucity of randomized controlled trials or even prospective studies" in IBD. FODMAP = fermentable oligosaccharides, disaccharides, monosaccharides, and polyols.
 
-| # | Best practice advice (verbatim) | Where the detail lives |
+| BPA | Advice | Detail |
 |---|---|---|
-| **5** | A low FODMAP diet may be offered for management of functional GI symptoms in IBD with careful attention to nutritional adequacy. | [[low-fodmap-diet]] |
-| **6** | Psychological therapies (cognitive behavioural therapy, hypnotherapy, mindfulness therapy) should be considered in IBD patients with functional symptoms. | [[ibd-pain-management]], [[brain-gut-behavioral-therapy]] |
-| **7** | Osmotic and stimulant laxative should be offered to IBD patients with chronic constipation. | [[chronic-constipation]] |
-| **8** | Hypomotility agents or bile-acid sequestrants may be used for [[chronic-diarrhea\|chronic diarrhea]] in quiescent IBD. | [[bile-acid-diarrhea]], [[loperamide]] |
-| **9** | Antispasmodics, neuropathic-directed agents, and anti-depressants should be used for functional pain in IBD while use of opiates should be avoided. | [[ibd-pain-management]] |
-| **10** | Probiotics may be considered for treatment of functional symptoms in IBD. | [[probiotics]] |
-| **11** | Pelvic floor therapy should be offered to IBD patients with evidence of an underlying defecatory disorder. | [[defecation-disorders]] |
-| **12** | Until further evidence is available, fecal microbiota transplant should not be offered for treatment of functional GI symptoms in IBD. | [[fmt]] |
-| **13** | Physical exercise should be encourage[d] in IBD patients with functional GI symptoms. | — |
-| **14** | Until further evidence is available, complementary and alternative therapies should not be routinely offered for functional symptoms in IBD. | — |
+| **5** | Low FODMAP diet may be offered, with careful attention to nutritional adequacy (dietitian-delivered) | [[low-fodmap-diet]] |
+| **6** | Consider psychological therapies (cognitive behavioral therapy, hypnotherapy, mindfulness) | [[brain-gut-behavioral-therapy]] |
+| **7** | Chronic constipation: offer osmotic and stimulant laxatives | [[chronic-constipation]] |
+| **8** | Quiescent IBD with [[chronic-diarrhea\|chronic diarrhea]]: hypomotility agents or bile-acid sequestrants may be used | [[bile-acid-diarrhea]], [[loperamide]] |
+| **9** | Functional pain: antispasmodics, neuropathic-directed agents and antidepressants should be used; **avoid opiates** | [[ibd-pain-management]] |
+| **10** | Probiotics may be considered | [[probiotics]] |
+| **11** | Evidence of an underlying defecatory disorder: offer pelvic floor therapy | [[defecation-disorders]] |
+| **12** | Fecal microbiota transplant should **not** be offered (until further evidence) | [[fmt]] |
+| **13** | Encourage physical exercise — moderate exercise is safe in quiescent or mildly active IBD; effect on functional symptoms untested | — |
+| **14** | Complementary/alternative therapies should **not** be routinely offered (until further evidence) | — |
 
-- **BPA 5 qualifier:** dietary instruction should be delivered by a dietitian, given common undernutrition in IBD.
-- **BPA 13:** moderate exercise is safe in quiescent or mildly active IBD; whether it helps the *functional* symptoms specifically is untested.
+- **Finding the BPA 11 patient:** testing for pelvic floor disorders (anorectal manometry, balloon expulsion test) may be included for chronic constipation, fecal incontinence, overflow diarrhea or other defecatory disorders.
 
-## IBD Therapy During an Acute Systemic Viral Illness
+## IBD Therapy During COVID-19
 
-*From [[aga-2020-ibd-covid-19|AGA 2020 CPU on Management of IBD During the COVID-19 Pandemic]], written for coronavirus disease 2019 (COVID-19) and severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2). **Ungraded expert commentary** — no numbered Best Practice Advice, no evidence grades.*
+*From [[aga-2020-ibd-covid-19|AGA 2020 CPU on Management of IBD During the COVID-19 Pandemic]] (COVID-19 = coronavirus disease 2019; SARS-CoV-2 = severe acute respiratory syndrome coronavirus 2). **Ungraded expert commentary** from early in the pandemic.*
 
-**Baseline position:** patients with IBD do **not** appear to be at increased risk of infection. Do not pre-emptively stop therapy — relapse may require steroids or hospitalization, outcomes "much worse than the known risks of existing IBD therapies."
+**Not infected:** continue therapy — IBD does **not** appear to raise SARS-CoV-2 infection risk, and relapse (steroids, hospitalization) is much worse than known drug risks.
 
-| Agent class | Not infected | Infected, no symptoms | Confirmed illness |
+| Agent class | Not infected | Infected, no symptoms | Confirmed COVID-19 |
 |---|---|---|---|
 | [[mesalamine-5-asa\|Aminosalicylates]], topical rectal therapy, diet, antibiotics | Continue | Not addressed | **Continue — considered safe** |
 | Oral budesonide | Continue | Switch to it from prednisone where feasible | Likely safe; may continue if needed for control |
@@ -212,11 +209,13 @@ Therapy is borrowed from IBS — the Update notes "a paucity of randomized contr
 | [[anti-tnf-agents\|Anti–tumor necrosis factor (TNF) agents]], [[il-23-and-il-12-23-inhibitors\|ustekinumab]] | Continue | **Delay dosing 2 weeks** while monitoring | **Hold** |
 | [[vedolizumab]] | Continue | Delay dosing 2 weeks | Hold if the IBD is stable (an international consensus group was uncertain it is necessary) |
 
-- **Restart** after 2 weeks if no illness develops; after confirmed illness, restart on complete symptom resolution or, if available, negative follow-up viral testing or serologic evidence of convalescence.
-- **Infusion centres stay open** if they prescreen for exposure and symptoms, check temperatures at the door, space chairs **at least 6 feet apart**, use and supply masks and gloves, and deep-clean after each patient. **Do not electively switch to an injectable** (infliximab → adalimumab switching was associated with relapse). **Home infusion is not recommended** (a travelling nurse can become a vector).
-- **New digestive symptoms during the viral illness:** first exclude [[clostridioides-difficile|C. difficile]] and other enteric pathogens; then confirm active inflammation **nonendoscopically** — CRP, fecal calprotectin, or cross-sectional imaging — read with caution, since the viral illness itself can make them abnormal.
-- **Hospitalized for IBD with milder or incidentally found viral illness:** treat the acute IBD by standard inpatient algorithms; limit intravenous steroids to **3 days**, then decide between a [[calcineurin-inhibitors|calcineurin inhibitor]] and infliximab. Cytomegalovirus can be assessed by **serum polymerase chain reaction** to avoid [[colonoscopy]]. Surgical consultation as per standard practice. **Severe viral illness:** IBD therapy "likely will take a back seat"; choose viral-illness therapy with the IBD in mind, if feasible.
-- **Endoscopy:** urgent and emergent only — where it will "urgently change management" (in IBD: biopsies to diagnose new severe disease, excluding cytomegalovirus when noninvasive tests are equivocal, or inspection that would direct surgery). Use **N95, N99, or powered air-purifying respirators rather than surgical masks, plus double-gloving**, for both [[upper-endoscopy|upper]] and lower endoscopy **regardless of the patient's infection status**.
+- **Restart:** asymptomatic infection → after 2 weeks if no illness; confirmed illness → on complete symptom resolution or, if available, negative follow-up viral test or convalescent serology.
+- **Active IBD during confirmed COVID-19:** mild → use the safer agents above (aminosalicylates to budesonide); moderate–severe → holding therapy may not be safe, so weigh escalation against COVID-19 severity. Outpatient with mild COVID-19: any usual IBD treatment is supported.
+- **Infusion centers stay open** with screening (exposure, symptoms, temperature), chairs **≥6 feet** apart, masks/gloves, deep cleaning. Electively switching to injectables (infliximab → adalimumab was associated with relapse) or home infusion is **not recommended**.
+- **New digestive symptoms with COVID-19:** first exclude [[clostridioides-difficile|*C. difficile*]] and other enteric pathogens; then confirm inflammation **nonendoscopically** (CRP, FC, cross-sectional imaging), which the infection itself can make abnormal.
+- **Admitted for IBD with mild or incidental COVID-19:** standard inpatient algorithms; limit IV steroids to **3 days**, then decide on a [[calcineurin-inhibitors|calcineurin inhibitor]] or infliximab; cytomegalovirus testing may be done by **serum polymerase chain reaction** to avoid [[colonoscopy]] (pandemic measure — the newer AGA 2026 CPU instead excludes cytomegalovirus by **mucosal biopsy with histology** when there is systemic toxicity, steroid non-response or acute severe UC ([[aga-2026-inpatient-ibd]])); surgical consultation as usual.
+- **Severe COVID-19:** IBD therapy "likely will take a back seat"; choose COVID-19 therapy with the IBD in mind, if feasible.
+- **Endoscopy:** urgent/emergent only, where it will "urgently change management" (biopsy for new severe IBD, cytomegalovirus if noninvasive tests equivocal, inspection to direct surgery in severe disease or suspected cancer). N95, N99 or powered air-purifying respirator + **double gloves** for [[upper-endoscopy|upper]] and lower endoscopy **regardless of infection status**.
 
 ## See Also
 
