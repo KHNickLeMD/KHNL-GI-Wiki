@@ -3,10 +3,10 @@ title: "Gallbladder Polyps"
 category: disease-script
 tags: [gallbladder-polyp, gallbladder-cancer, ultrasound, ceus, surveillance, cholecystectomy, sru, asge, psc]
 created: 2026-11-18
-updated: 2026-11-28
-quality_reviewed: 2026-11-28
-verified: 2026-11-28
-sources: [sru-2022-gallbladder-polyps, asge-2013-biliary-neoplasia]
+updated: 2027-01-01
+quality_reviewed: 2027-01-01
+verified: 2027-01-01
+sources: [sru-2022-gallbladder-polyps, asge-2013-biliary-neoplasia, aasld-2022-psc]
 ---
 
 Common incidental finding on ultrasound (US): ~3%–6% of the general population ([[sru-2022-gallbladder-polyps]]); ~4%–7% of healthy subjects ([[asge-2013-biliary-neoplasia]]). Most are benign cholesterol polyps (cholesterol pseudopolyps) or inflammatory polyps ([[sru-2022-gallbladder-polyps]]). Management of incidental polyps follows the Society of Radiologists in Ultrasound (SRU) 2022 consensus; the older American Society for Gastrointestinal Endoscopy (ASGE) 2013 thresholds are shown beside it. SRU numbers none of its statements; the S1–S20 labels below refer to the statement table on [[sru-2022-gallbladder-polyps]].
@@ -79,7 +79,7 @@ SRU definitions ([[sru-2022-gallbladder-polyps]], Definitions table):
   - ICPN: mass-forming noninvasive epithelial neoplasm **≥10 mm** in the mucosa projecting into the lumen; low- or high-grade dysplasia.
   - Pyloric gland adenoma: may be associated with [[familial-adenomatous-polyposis]] or [[peutz-jeghers-syndrome|Peutz-Jeghers syndrome]].
   - ASGE: gallbladder adenoma = most common neoplastic polyp; can progress to adenocarcinoma ([[asge-2013-biliary-neoplasia]]).
-- Only **6%** of [[gallbladder-cancer|gallbladder cancers]] arise from a polypoid precursor; mean size neoplastic **18–21 mm** vs nonneoplastic **4–7.5 mm** ([[sru-2022-gallbladder-polyps]]).
+- Only **6%** of [[gallbladder-cancer|gallbladder cancers]] may arise from a polypoid precursor; mean size neoplastic **18–21 mm** vs nonneoplastic **4–7.5 mm** ([[sru-2022-gallbladder-polyps]]).
 
 ## Differential Diagnosis
 
@@ -94,7 +94,7 @@ Mimics excluded by the SRU polyp definition (see table above) ([[sru-2022-gallbl
 
 ### Applicability of the SRU Algorithm
 
-Apply the crosschecks and exclusions of SRU Figure 1 before using the risk categories (S1) ([[sru-2022-gallbladder-polyps]]). Options include contrast-enhanced US (CEUS) or magnetic resonance (MR); patients with [[primary-sclerosing-cholangitis|primary sclerosing cholangitis (PSC)]] are excluded.
+Apply the crosschecks and exclusions of SRU Figure 1 before using the risk categories (S1) ([[sru-2022-gallbladder-polyps]]). Further characterization may use contrast-enhanced US (CEUS) or magnetic resonance (MR); patients with [[primary-sclerosing-cholangitis|primary sclerosing cholangitis (PSC)]] are excluded.
 
 ```mermaid
 flowchart TD
@@ -115,13 +115,11 @@ flowchart TD
 *[[sru-2022-gallbladder-polyps|SRU 2022 Gallbladder Polyp Consensus]]*
 *US = ultrasound · CEUS = contrast-enhanced ultrasound · MR = magnetic resonance · PSC = primary sclerosing cholangitis · SRU = Society of Radiologists in Ultrasound*
 
-- Frank liver invasion and suspected malignant invasion → **SRU algorithm should not be used**; oncologic referral (Figure 8 caption) ([[sru-2022-gallbladder-polyps]]).
-
 ### Ultrasound
 
 - Transabdominal US (TUS) detects polyps with sensitivity 90%, specificity 94%, but is **inaccurate for typing** them ([[asge-2013-biliary-neoplasia]]).
 - Higher-sensitivity Doppler (power Doppler, B-Flow, microvascular Doppler) may help separate a polyp from tumefactive sludge (Figure 1 footnote) ([[sru-2022-gallbladder-polyps]]).
-- Lesion **>10 mm** where tumefactive sludge vs mass, polyp or adenomyomatosis is hard to distinguish → **short-interval follow-up US within 1–2 months**, optimized technique and patient preparation (S16) ([[sru-2022-gallbladder-polyps]]).
+- Lesion **>10 mm** where tumefactive sludge vs mass, polyp or adenomyomatosis is hard to distinguish → **short-interval follow-up US within 1–2 months**, optimized technique and patient preparation, may help (S16) ([[sru-2022-gallbladder-polyps]]).
 
 ### CEUS, CT and MRI
 
@@ -154,10 +152,10 @@ SRU Figure 2 ([[sru-2022-gallbladder-polyps]]).
 *SRU risk category × polyp size → management*
 *Source: redrawn from Figure 2 of the SRU 2022 gallbladder polyp consensus (as printed: extremely low ≤9 mm / 10–14 mm / ≥15 mm; low ≤6 / 7–9 / 10–14 / ≥15 mm; indeterminate ≤6 / ≥7 mm)*
 *[[sru-2022-gallbladder-polyps|SRU 2022 Gallbladder Polyp Consensus]]*
-*US = ultrasound*
+*US = ultrasound · SRU = Society of Radiologists in Ultrasound*
 
 - Risk categories: see [[#Severity Assessment]].
-- **≥15 mm → surgical consultation** (S8). **10–14 mm** → surgical consultation may be decided by **patient factors or evidence of growth** at follow-up imaging (S8; footnote c: consult acceptable alternative for 10–14-mm extremely low risk) ([[sru-2022-gallbladder-polyps]]).
+- **10–14 mm:** surgical consultation may be decided by **patient factors or evidence of growth** at follow-up imaging (S8) ([[sru-2022-gallbladder-polyps]]).
 
 ### Follow-up Rules
 
@@ -177,7 +175,7 @@ On every follow-up cell of Figure 2 (footnote b; S9, S10) ([[sru-2022-gallbladde
 ### Surgery
 
 - Patient selection for surgery is **multifactorial**, requires **shared decision-making**, and accounts for patient health status as well as the imaging risk profile (S19) ([[sru-2022-gallbladder-polyps]]).
-- Cholecystectomy morbidity **2%–8%**; bile duct injury **3–6 per 1000**; weigh surgical risk carefully in [[cirrhosis]] (e.g., polyps found on [[hcc-surveillance|hepatocellular carcinoma surveillance]] US) ([[sru-2022-gallbladder-polyps]]).
+- Cholecystectomy (all indications): morbidity **2%–8%**, including bile duct injury **3–6 per 1000**; mortality **2–7 per 1000**; weigh surgical risk carefully in [[cirrhosis]] (e.g., polyps found on [[hcc-surveillance|hepatocellular carcinoma surveillance]] US) ([[sru-2022-gallbladder-polyps]]).
 
 ### ASGE 2013 Recommendations (older)
 
@@ -188,23 +186,19 @@ On every follow-up cell of Figure 2 (footnote b; S9, S10) ([[sru-2022-gallbladde
 | Symptomatic gallbladder polyp | Recommend cholecystectomy (Moderate) |
 | Asymptomatic polyp **>10 mm** | Suggest cholecystectomy (Low) |
 | Asymptomatic polyp **6–10 mm, no other risk factors** for gallbladder cancer (see [[#Severity Assessment]]) | Suggest surveillance — TUS every 12 months (Low) |
-| Any polyp, **any size**, in PSC | Recommend cholecystectomy (Moderate) |
+| Any polyp, **any size**, in PSC | Recommend cholecystectomy (Moderate); older — see [[#Polyps in PSC]] |
 
 - ASGE 2013 makes no recommendation for asymptomatic polyps <6 mm ([[asge-2013-biliary-neoplasia]]).
 
 - ⚠ **Contradiction for incidental, non-PSC polyps** — SRU 2022 is newer and leads this page:
-  - Surgery: ASGE **>10 mm → cholecystectomy**; SRU **surgical consult at ≥15 mm** (extremely low/low risk), **10–14 mm → US surveillance** or consult, **≥7 mm** only for indeterminate risk ([[sru-2022-gallbladder-polyps]]).
-  - 6–10 mm: ASGE **TUS every 12 months**; SRU **no follow-up** up to 9 mm if extremely low risk, US **once at 12 months** for 7–9 mm low risk, surveillance **stops by 3 years** ([[sru-2022-gallbladder-polyps]]).
+  - Surgery: ASGE **>10 mm → cholecystectomy**; SRU **surgical consult at ≥15 mm** (extremely low/low risk), **10–14 mm → US surveillance** or consult, consult at **≥7 mm** only for indeterminate risk ([[sru-2022-gallbladder-polyps]]).
+  - 6–10 mm: ASGE **TUS every 12 months**; SRU **no follow-up** up to 9 mm if extremely low risk, US **at 12 months** for 7–9 mm low risk, surveillance **stops by 3 years** ([[sru-2022-gallbladder-polyps]]).
   - Symptomatic polyps are outside SRU's scope (incidental polyps) — ASGE stands.
 
 ### Polyps in PSC
 
 - **SRU guidelines should not be applied to patients with PSC**; refer to specialty guidelines for management and surgical thresholds (S4) ([[sru-2022-gallbladder-polyps]]).
-- ASGE 2013: any polyp in PSC → cholecystectomy (above) ([[asge-2013-biliary-neoplasia]]).
-- PSC polyp management: see [[primary-sclerosing-cholangitis#Cancer Surveillance|PSC — cancer surveillance]].
-
-> [!pitfall] Do not apply SRU size rules in PSC
-> SRU excludes PSC — its thresholds and growth rule do not apply; use the PSC specialty guidelines ([[sru-2022-gallbladder-polyps]]).
+- ⚠ ASGE 2013's remove-at-any-size rule is older; newer US PSC guidance is size-based ([[aasld-2022-psc]]). Use its thresholds: [[primary-sclerosing-cholangitis#Cancer Surveillance|PSC — cancer surveillance]].
 
 ---
 
@@ -218,3 +212,4 @@ On every follow-up cell of Figure 2 (footnote b; S9, S10) ([[sru-2022-gallbladde
 
 1. [[sru-2022-gallbladder-polyps|Management of Incidentally Detected Gallbladder Polyps: Society of Radiologists in Ultrasound Consensus Conference Recommendations (2022)]]
 2. [[asge-2013-biliary-neoplasia|ASGE Guideline: The Role of Endoscopy in the Evaluation and Treatment of Patients With Biliary Neoplasia (2013)]]
+3. [[aasld-2022-psc|AASLD 2022 Practice Guidance on Primary Sclerosing Cholangitis and Cholangiocarcinoma]]

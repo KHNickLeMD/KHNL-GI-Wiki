@@ -95,10 +95,10 @@ verified: 2026-11-23
 **Rules and pitfalls after radiation** (pp 7, 10–11):
 - **LR-TR Equivocal is not used** for radiation-treated HCC; questionable viable disease → LR-TR Nonprogressing → 3-month follow-up imaging (p 11).
 - Radiation-induced **perilesional parenchymal enhancement is expected** and does not by itself qualify for Nonprogressing (p 11); do not confuse it with new or increasing tumoral enhancement. External beam radiation: changes surround the target per planning volumes; TARE: wedge-shaped vascular distribution. Compare pre- and posttreatment images (p 10).
-- **Long gap between pretreatment imaging and treatment** → first posttreatment study may show apparent growth and be miscalled Viable; if available, use intraprocedural TARE imaging or SBRT simulation imaging as the size baseline, since size is now a criterion (p 11).
+- **Long gap between pretreatment imaging and treatment** → first posttreatment study may show apparent growth and be miscalled Viable; intraprocedural TARE imaging or SBRT simulation imaging, if available, could be more accurate for size comparison, since size is now a criterion (p 11).
 - **Ablative-dose Y-90 segmentectomy** often causes immediate cell death → no residual enhancement → Nonviable is straightforward (p 10).
 - **Persistent enhancement after radiation (particularly external beam radiation therapy) is expected:** watch-and-wait is warranted despite possible pathologically viable cells (p 7).
-- **Nonradiation vs radiation — the re-treatment rule:** after nonradiation LRT, posttreatment enhancement calls for **immediate re-treatment**; radiation-treated HCC with persistent enhancement → imaging surveillance, with **re-treatment only after multidisciplinary conference discussion** (p 7).
+- **Nonradiation vs radiation — the re-treatment rule:** after nonradiation LRT, posttreatment enhancement calls for **immediate re-treatment**; radiation-treated HCC with persistent enhancement → imaging surveillance, with **re-treatment considered only after multidisciplinary conference discussion** (p 7).
 - Persistent APHE after radiation usually seen at least 3–6 months after treatment, then slowly starts resolving; timing data extremely limited (p 6). Complete necrosis without enhancement can also occur after TARE, particularly segmental or ablative-dose treatment (p 6).
 
 ### Supporting Evidence (as cited by the review)

@@ -3,9 +3,9 @@ title: "Fatty Pancreas"
 category: disease-script
 tags: [fatty-pancreas, pancreatic-steatosis, intrapancreatic-fat-deposition, mri-pdff, metabolic-syndrome, masld, pancreatic-cancer-risk, eus]
 created: 2026-11-28
-updated: 2026-11-28
-verified: 2026-11-28
-quality_reviewed: 2026-11-28
+updated: 2027-01-01
+verified: 2027-01-01
+quality_reviewed: 2027-01-01
 sources: [intl-consensus-2026-fatty-pancreas]
 ---
 
@@ -27,7 +27,7 @@ Fat accumulation in the pancreas from various causes, pathophysiology unknown, d
 ### Establishing the Diagnosis
 
 - **Name: "fatty pancreas"** for all forms of pancreatic fat (Statement 1) — subsumes pancreatic steatosis, intrapancreatic fat deposition, lipomatosis and other synonyms; **"non-alcoholic fatty pancreas disease" rejected** (pancreas ≠ liver; a name built on a negation)
-- **Histological hallmark:** mature adipocytes **intralobular and/or extralobular**; extensive fat usually goes with loss of acinar parenchyma (5.1); distribution may be **patchy** (5.2). Inflammation and fibrosis are not usually conspicuous — no steatohepatitis-like sequence
+- **Histological hallmark:** mature adipocytes **intralobular and/or extralobular**; extensive fat usually goes with loss of acinar parenchyma (5.1); distribution may be **patchy** (5.2). Inflammation and fibrosis are not usually conspicuous — steatohepatitis-like sequence not generally observed
 - **More common with** increasing age, body mass index (BMI), waist circumference, metabolic syndrome and diabetes (4, LoE 2); **no convincing role for alcohol or smoking** (3, LoE 3)
 
 **Associations** (association, not proven causation):
@@ -49,7 +49,7 @@ Fat accumulation in the pancreas from various causes, pathophysiology unknown, d
 *[[intl-consensus-2026-fatty-pancreas|International Consensus 2026 on Fatty Pancreas]]*
 *LoE = Oxford level of evidence · MASLD = metabolic dysfunction-associated steatotic liver disease · IPMN = intraductal papillary mucinous neoplasm*
 
-- **Children:** more common with obesity, type 2 diabetes, MASLD, cystic fibrosis, Shwachman–Diamond and Pearson syndromes (13.1); a potential marker of metabolic syndrome, tracks abdominal adiposity (13.2)
+- **Children:** more common with obesity, type 2 diabetes, MASLD, cystic fibrosis, Shwachman–Diamond and Pearson syndromes (13.1); a potential marker of metabolic syndrome, tracks abdominal adiposity (13.2); both LoE 3
 
 ### Severity Assessment
 
@@ -70,7 +70,7 @@ Fat accumulation in the pancreas from various causes, pathophysiology unknown, d
 
 | Metabolic | Anthropometric / anatomic | Common exocrine pancreatic diseases\* | Rare genetic disorders |
 |---|---|---|---|
-| Metabolic syndrome · MASLD · adiposity | Aging · sex hormones · extremely low birthweight · pancreatic duct obstruction | Chronic pancreatitis · pancreatic adenocarcinoma · other pancreatic neoplasms | Cystic fibrosis · Shwachman–Diamond · Johanson–Blizzard · Pearson · maturity-onset diabetes of the young type 8 · β-thalassemia · Diamond–Blackfan anemia · [[hereditary-hemochromatosis\|hereditary hemochromatosis]] · [[hereditary-pancreatitis\|hereditary chronic pancreatitis]] |
+| Metabolic syndrome (all components) · MASLD · adiposity | Aging · sex hormones · extremely low birthweight · pancreatic duct obstruction | Chronic pancreatitis · pancreatic adenocarcinoma · other pancreatic neoplasms | Cystic fibrosis · Shwachman–Diamond · Johanson–Blizzard · Pearson · maturity-onset diabetes of the young type 8 · β-thalassemia · Diamond–Blackfan anemia · [[hereditary-hemochromatosis\|hereditary hemochromatosis]] · [[hereditary-pancreatitis\|hereditary chronic pancreatitis]] |
 
 \*Fat most likely from acinar atrophy after pancreatic duct obstruction.
 
@@ -83,10 +83,12 @@ Fat accumulation in the pancreas from various causes, pathophysiology unknown, d
 
 | Domain | Category | EUS definition |
 |---|---|---|
-| Extent | Segmental — head | Head only; body and tail spared |
+| Extent | No fatty pancreas | No evidence of fatty pancreas |
+| | Segmental — head | Head only; body and tail spared |
 | | Segmental — body and tail | Body and tail; head spared |
 | | Diffuse | Entire pancreas |
-| Severity | Mild/moderate | Hyperechoic, mild posterior acoustic attenuation; partial obscuration of landmarks (left kidney or spleen for body/tail; mesenteric vessels or distal duodenal wall for head); main pancreatic duct (MPD) mildly or moderately obscured |
+| Severity | No fatty pancreas | No hyperechogenicity or loss of surrounding structure definition |
+| | Mild/moderate | Hyperechoic, mild posterior acoustic attenuation; partial obscuration of landmarks (left kidney or spleen for body/tail; mesenteric vessels or distal duodenal wall for head); main pancreatic duct (MPD) mildly or moderately obscured |
 | | Severe | Markedly hyperechoic, complete loss of adjacent structure definition; MPD severely obscured, suggesting extensive fat infiltration and shadowing |
 
 *Proposed EUS classification of fatty pancreas extent and severity*
@@ -94,15 +96,15 @@ Fat accumulation in the pancreas from various causes, pathophysiology unknown, d
 *[[intl-consensus-2026-fatty-pancreas|International Consensus 2026 on Fatty Pancreas]]*
 *EUS = endoscopic ultrasound · MPD = main pancreatic duct*
 
+- To reduce subjectivity in studies, the consensus comment recommends a region-of-interest echogenicity ratio against a reference organ (spleen or kidney) (7.2 comment)
+
 ---
 
 ## Differential Diagnosis
 
-*Workup of an incidental pancreatic finding: see [[pancreatic-cysts]].*
-
-- **Focal fatty replacement** upstream of a duct-obstructing calculus or tumor
-- **Focal fat sparing** — the embryological ventral region normally has less fat; on EUS it looks hypoechoic and **can mimic a nodule or tumor**
-- **Lipomatous pseudohypertrophy** — gland *expansion*, unlike infiltration or atrophy
+- **Focal fatty replacement** — may follow intraductal calculi or tumors that obstruct the pancreatic duct
+- **Focal fat sparing** — spared areas look hypoechoic on EUS and **can mimic a nodule or tumor**; less fat in the embryological ventral region is physiological
+- **Lipomatous pseudohypertrophy** — gland *expansion*, unlike infiltration or atrophy (pathologists consider it an extreme form of fatty pancreas)
 - **Distal pancreatic agenesis** — the empty distal bed is filled by stomach or bowel beside the splenic vein
 - **Fat-containing lesions** (lipoma, pancreatoblastoma) — look for a solid component
 
@@ -112,17 +114,17 @@ Fat accumulation in the pancreas from various causes, pathophysiology unknown, d
 
 | Modality | Finding | Criterion | Limits |
 |---|---|---|---|
-| Transabdominal ultrasound | Increased echogenicity | No validated quantitative criteria; could **suggest** the diagnosis (6.1, LoE 3) | Operator-dependent; fibrosis, inflammation and calcification also raise echogenicity; reference organ may itself be steatotic |
-| Computed tomography (CT) | Decreased attenuation | **Pancreas-to-spleen density ratio <0.7** on non-enhanced CT proposed; helps **mainly in advanced cases** (6.2, LoE 5) | Insensitive for mild fat ("invisible fat"); scanner and contrast variability |
-| [[mri-mrcp\|MRI]] | Dixon MRI-PDFF | **Most reliable quantification** (6.3, LoE 3); grades above. Average three regions of interest (head, body, tail), avoiding ducts and vessels | Cost, availability |
-| [[endoscopic-ultrasound\|EUS]] | Parenchyma hyperechoic vs spleen | **Can be used** to diagnose (7.1, LoE 4); no validated EUS grading (7.2) | Hyperechogenicity–histology link not established; the comment says EUS cannot currently be recommended **for investigating fatty pancreas** (cost, invasiveness) |
+| Transabdominal ultrasound | Increased echogenicity | No validated quantitative criteria; could **suggest** the diagnosis, limited for severity (6.1, LoE 3) | Operator-dependent; fibrosis, inflammation and calcification also raise echogenicity; reference organ may itself be steatotic |
+| Computed tomography (CT) | Decreased attenuation | **Pancreas-to-spleen density ratio <0.7** on non-enhanced CT proposed (spleen free of disease); helps **mainly in advanced cases** (6.2, LoE 5) | Insensitive for mild fat ("invisible fat"); scanner and contrast variability |
+| [[mri-mrcp\|MRI]] | Dixon MRI-PDFF | **Most reliable quantification** (6.3, LoE 3); grades above. Average three regions of interest (head, body, tail), as large as possible, avoiding ducts and vessels | Cost, availability |
+| [[endoscopic-ultrasound\|EUS]] | Parenchyma hyperechoic vs spleen or adjacent organs | **Can be used** to diagnose (7.1, LoE 4); no validated EUS grading (7.2) | Hyperechogenicity–histology link not established; the comment says EUS cannot currently be recommended **for investigating fatty pancreas** (cost, invasiveness) |
 
 *Imaging criteria for fatty pancreas*
 *Source: built from International Consensus 2026 Statements 6.1–7.2 and their comments*
 *[[intl-consensus-2026-fatty-pancreas|International Consensus 2026 on Fatty Pancreas]]*
 *CT = computed tomography · MRI = magnetic resonance imaging · MRI-PDFF = magnetic resonance imaging proton density fat fraction · EUS = endoscopic ultrasound*
 
-- **MRI for uncertain findings** or suspected **focal fatty pancreas in an uncharacteristic area** on ultrasound or CT (6.4, LoE 5)
+- **MRI could be used** for uncertain findings and suspected **focal fatty pancreas in an uncharacteristic area** on ultrasound and CT (6.4, LoE 5)
 - **EUS-guided tissue acquisition cannot be recommended** for fatty pancreas (7.1)
 - Artificial intelligence on MRI or EUS and EUS shear-wave elastography: promising, **not validated** (6.5, 7.3)
 
@@ -130,18 +132,21 @@ Fat accumulation in the pancreas from various causes, pathophysiology unknown, d
 
 ## Therapeutics
 
-- **No specific treatment — treat the underlying etiology** (16.1, LoE 1). In metabolic syndrome, lifestyle change, [[bariatric-surgery|bariatric surgery]] and glucose-lowering drugs reduce pancreatic fat and volume
+- **No specific treatment recommendation — treatment relies on the underlying etiology** (16.1, LoE 1). In metabolic syndrome, targeted lifestyle change, [[bariatric-surgery|bariatric surgery]] and glucose-lowering drugs reduce pancreatic fat and volume
+  - Diet and physical training: at least 6 weeks for a significant reduction (16 comment)
+  - Drug trials small, with debatable results (16 comment)
+  - No data for fatty pancreas from hereditary disease or pancreatic tumors; the panel assumes the rationale for these medical and surgical approaches does not apply (16 comment)
 - **No specific follow-up** — tailor monitoring to the underlying pancreatic disease and metabolic risk factors (16.2, LoE 4)
-- **Before pancreatic resection:** glycemic control and weight reduction may lower the complication risk (12.1 comment)
+- **Before pancreatic resection:** screen for obesity and fatty pancreas ("essential"); glycemic control and weight reduction may lower the complication risk (12.1 comment)
 
-> [!pitfall] Fatty pancreas alone is not a screening indication
-> Its association with [[pancreatic-cancer]] has not been established as an indication for cancer screening, and evidence does not support tailoring IPMN follow-up to it ([[intl-consensus-2026-fatty-pancreas]], Chapters 10 and 16).
+> [!pitfall] Not an established indication for cancer screening
+> The cancer association has not been determined to be an indication for [[pancreatic-cancer-screening|screening]], and evidence is insufficient to tailor IPMN follow-up to fatty pancreas ([[intl-consensus-2026-fatty-pancreas]], Chapters 10 and 16).
 
 ---
 
 ## See Also
 
-[[pancreatic-cancer]], [[pancreatic-cysts]], [[intraductal-papillary-mucinous-neoplasm]], [[acute-pancreatitis]], [[chronic-pancreatitis]], [[exocrine-pancreatic-insufficiency]], [[nafld-masld]], [[obesity]], [[bariatric-surgery]], [[endoscopic-ultrasound]], [[mri-mrcp]]
+[[pancreatic-cancer]], [[pancreatic-cancer-screening]], [[pancreatic-cysts]], [[intraductal-papillary-mucinous-neoplasm]], [[acute-pancreatitis]], [[chronic-pancreatitis]], [[exocrine-pancreatic-insufficiency]], [[nafld-masld]], [[obesity]], [[bariatric-surgery]], [[endoscopic-ultrasound]], [[mri-mrcp]]
 
 ---
 
