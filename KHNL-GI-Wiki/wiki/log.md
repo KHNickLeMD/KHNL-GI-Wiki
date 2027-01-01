@@ -6,6 +6,24 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2027-01-01] lint | Lint pass ($10 cap) — ingest check, stalest-page validation
+
+**Ingest:** nothing to ingest. `git pull --rebase` up to date; `git status` clean (no untracked `raw/` files); no source page carries `ingest: partial`. Raw audit (every `raw/` file vs source-page `raw:` lines): unreferenced files are only the known set (6 USMSTF/AGA twins + ASGE 2025 bowel-prep twin, NCCN ×3 EULA skip, IANS 2024 no text layer, gated lectures). Backlog mode stays off.
+
+**Lectures available (gated — not ingested; name any to ingest):** 60 transcripts in `raw/GI Lectures+Chalk Talks/`, none ingested this pass.
+
+**Daily fetch:** not run (manual pass, not the 06:00 cron).
+
+**Stalest-page validation** ([[gastroenteropancreatic-neuroendocrine-tumors]] skipped again — NCCN-only, EULA). Sonnet reviewer per page, then a fresh sonnet verifier on the changed lines against the raw PDFs; main thread confirmed every finding in the raw text before fixing; `verified:` re-stamped 2027-01-01 (`quality_reviewed:` left as is).
+
+- [[primary-biliary-cholangitis]] — against AASLD–AGA 2026, AASLD 2018/2021, EASL–AASLD 2026, Gerussi Delphi 2026. Fixed: "other agents no benefit alone or with UDCA" now split (single agents vs added to UDCA: colchicine, methotrexate, silymarin only); colesevelam failed one placebo trial in resin-failures; biopsy-adds-little rule scoped to AMA-positive; variceal-study platelet cutoffs "<200,000 and 140,000" (source wording); LSM ≥20% change attributed to section 1.2 (Statement 1.2.2 = independence from biochemistry). Added: suspected-PBC definition, LSM 7–10 kPa case-by-case monitoring + SWE/MRE alternatives, shared second-line decision, itch-data ranking (seladelpar/bezafibrate; elafibranor missed itch endpoint), linerixibat enrolment itch ≥4/10, recurrent PBC = histology, Mayo row ≥4.1 / >4.1 EGD / >7.8 LT referral. Removed: Baveno VIII screening line + source (non-US restating US guidance), OCA start dose (withdrawn EU 2024 / US 2025 per EASL–AASLD 2026 p.2; heading now "Obeticholic Acid (Withdrawn)"), background. Verifier (~60 claims): 1 wrongful removal restored (uncooked seafood / unpasteurized milk, AASLD 2018 p.12), 1 scope fix (Delphi 6–12-month reassessment is after first-line UDCA, to separate PBC from PBC–AIH), plus an out-of-diff parenthetical removed ("Rec 4 text says ≤62" — that passage is about ALP-normalization benefit, not response timing). Still ~3,700 file words: further slimming needs PBC–AIH / symptom content moved to owner pages.
+- [[ampullary-adenoma]] — against AGA 2026 CPU, ASGE 2015, ESGE 2021, ACG 2026 polyposis; ~2,950 → ~2,500 words (accuracy data, trial narrative, CIs cut). **US-beats-non-US:** T1 now shows AGA "relative contraindication" beside ESGE pancreaticoduodenectomy; ESGE size band (3 cm / >4 cm / 3–4 cm case by case) replaced by AGA narrative (4–4.5 cm or up to half the duodenal circumference; >4 or 5 cm relative contraindication); ESGE "no intraductal extension → papillectomy" row dropped (restated AGA BPA 4/6). Added ACG: duodenal/ampullary cancer = absolute indication for pancreaticoduodenectomy (p.23); ASGE grades for Recs 2, 3, 5. Verifier (~95 claims, 0 wrong numbers/grades): restored ASGE "neither pure-cut nor blended current can be advocated" ahead of ESGE endocut (US position had been dropped); embolization back to "consider"; lactated Ringer's "can be considered when stenting is not possible" (not "only").
+- Gate: `fidelity-check.py` on both pages — 0 NOMATCH/OTHER; 1 ABSENT (ESGE "strong, low" grades credited near an ASGE citation — confirmed correct by the verifier); SIGN lines on changed claims read off rendered pages by the verifier.
+
+**Fix every copy:** grep of `wiki/` + `/cards` for the fixed wording. Cards edited in place (`page_updated:` not bumped): ampullary-adenoma [ab4007] Back Extra hydration wording; [ab4015] Back Extra now credits ESGE and adds AGA's T1-relative stance; the size-band Back Extra line (BPA 4 note) now carries the AGA narrative instead of the ESGE band; primary-biliary-cholangitis Guidance Statement 15 Back Extra "and 140,000/mm³". [[index]] rows: PBC (OCA dose dropped, 10 sources), ampullary-adenoma (5 sources). `esge-2021-ampullary-tumors` source-page rows left — accurate statements of that document.
+
+---
+
 ## [2026-12-31] lint | Quality review — release sweep (manual, $10 cap)
 
 **Queue:** `review-queue.py --pages 40` — the first 13 `review+verify` rows and the 3 `verify-only` rows all cite NCCN (EULA, skipped). Worked the first cheap non-NCCN `re-review` rows.
