@@ -3,13 +3,13 @@ title: "Resmetirom (Rezdiffra)"
 category: med
 tags: [resmetirom, rezdiffra, thr-beta, masld, mash, nash, fibrosis, pharmacotherapy, hpb, liver]
 created: 2026-05-31
-updated: 2026-11-26
+updated: 2027-01-01
 sources: [aasld-2024-resmetirom, aasld-2023-nafld, aasld-2025-semaglutide-mash, younossi-2026-global-masld-consensus]
 quality_reviewed: 2026-11-12
-verified: 2026-11-26
+verified: 2027-01-01
 ---
 
-**Resmetirom (Rezdiffra)** is an oral, liver-directed **thyroid hormone receptor-β (THR-β) agonist** — approved by the US Food and Drug Administration (FDA) for **metabolic dysfunction-associated steatohepatitis (MASH)** (accelerated approval, March 2024) with **moderate-to-advanced fibrosis (stages F2–F3)**. Approval rested on the phase 3 **MAESTRO-NASH** trial plus MAESTRO-NAFLD-1 safety data. See [[nafld-masld|metabolic dysfunction-associated steatotic liver disease (MASLD)]] for disease context; the American Association for the Study of Liver Diseases (AASLD) guidance below is the source for everything on this page unless stated otherwise ([[aasld-2024-resmetirom]]).
+**Resmetirom (Rezdiffra)** is an oral, liver-directed **thyroid hormone receptor-β (THR-β) agonist** — approved by the US Food and Drug Administration (FDA) for **metabolic dysfunction-associated steatohepatitis (MASH)** (accelerated approval, March 2024) with **moderate-to-advanced fibrosis (stages F2–F3)**. Approval rested on the phase 3 **MAESTRO-NASH** trial plus MAESTRO-NAFLD-1 safety data. See [[nafld-masld|metabolic dysfunction-associated steatotic liver disease (MASLD)]] for disease context; the American Association for the Study of Liver Diseases (AASLD) 2024 resmetirom guidance update is the source for everything on this page unless stated otherwise ([[aasld-2024-resmetirom]]).
 
 ## Contents
 - [[#Indication & candidacy]]
@@ -38,7 +38,7 @@ Adults with MASH and F2–F3 fibrosis. [[liver-biopsy|Liver biopsy]] is **not** 
 |---|---|
 | **Recommended** | Imaging NILDA: [[liver-stiffness-measurement\|vibration-controlled transient elastography (VCTE)]] liver stiffness measurement (LSM) **8–15 kPa**, or magnetic resonance elastography (MRE) LSM **3.1–4.4 kPa** · **or** liver histology showing MASH with F2–F3 |
 | **May be used** — individualized, by a specialist experienced in liver fibrosis | LSM values outside the recommended ranges · other NILDA consistent with F2–F3; imaging preferred (e.g. shear wave elastography, applying local F2–F3 standards) over Enhanced Liver Fibrosis (ELF) score **9.2–10.4** |
-| **Not recommended** | [[cirrhosis\|Cirrhosis]], including VCTE LSM **>20 kPa** or MRE **>5 kPa** · concomitant active liver disease · alcohol **>20 g/d** (women) / **>30 g/d** (men) · active thyroid disease |
+| **Not recommended** | See [[#Not recommended in]] |
 
 - The ELF band is the MAESTRO-NASH interquartile range; the AASLD NILDA guideline offers no ELF recommendation for this purpose.
 - **Historical biopsy** qualifies if reasonably recent (e.g. within 3 years) and shows **no concomitant, histologically active autoimmune liver disease**. NILDA used for candidacy should be current — e.g. within 6–12 months.
@@ -60,7 +60,7 @@ Adults with MASH and F2–F3 fibrosis. [[liver-biopsy|Liver biopsy]] is **not** 
 
 ## Not recommended in
 
-- Compensated or decompensated **cirrhosis** — including VCTE LSM >20 kPa or MRE >5 kPa.
+- Compensated or decompensated **[[cirrhosis]]** — including VCTE LSM >20 kPa or MRE >5 kPa.
 - Concomitant **uncontrolled active liver disease** ([[autoimmune-hepatitis|autoimmune hepatitis]], [[primary-biliary-cholangitis|primary biliary cholangitis (PBC)]]).
 - Alcohol **>20 g/d** (women) / **>30 g/d** (men).
 - **Untreated hyperthyroidism or hypothyroidism** — do not start until thyroid function is optimized. Thyroid assessment with at least a thyroid-stimulating hormone (TSH) level is required at baseline or up to 6 months prior.
@@ -82,6 +82,7 @@ Adults with MASH and F2–F3 fibrosis. [[liver-biopsy|Liver biopsy]] is **not** 
 ### Drug interactions
 
 - Substrate of CYP2C8 and of organic anion transporting polypeptide (OATP) 1B1/1B3; itself a **weak CYP2C8 inhibitor**.
+- The AASLD 2024 practice recommendation specifies **moderate** CYP2C8 inhibitors (dose above); its narrative says "a CYP2C8 inhibitor" without a strength qualifier. Strong inhibitors are not addressed separately; no rule is given for OATP1B1/1B3 inhibitors.
 - Statins may be used concurrently, but because resmetirom is an OATP1B1/1B3 substrate it may influence statin metabolism — maximum daily doses apply:
 
 | Statin | Maximum dose with resmetirom |
@@ -102,7 +103,7 @@ Adults with MASH and F2–F3 fibrosis. [[liver-biopsy|Liver biopsy]] is **not** 
 | Hepatic function panel | All | All | All | All |
 | Thyroid function | All (at least TSH) | — | Selected | Selected |
 | Lipid profile | Selected | — | Selected | Selected |
-| Liver stiffness (imaging NILDA) | All | — | — | Optional — repeat if imaging NILDA was used at baseline |
+| Liver stiffness (imaging NILDA) | All | — | — | Repeat if used at baseline (see below) |
 | Magnetic resonance imaging–proton density fat fraction (MRI-PDFF) | Optional | — | — | Optional — repeat if baseline data available |
 
 *All* = recommended for all treated patients · *Selected* = recommended for the subset for whom testing is appropriate · *Optional* = based on availability.
@@ -110,7 +111,7 @@ Adults with MASH and F2–F3 fibrosis. [[liver-biopsy|Liver biopsy]] is **not** 
 - **Hepatic function panel** = total protein, albumin, alkaline phosphatase (ALP), total and direct bilirubin, alanine aminotransferase (ALT), aspartate aminotransferase (AST).
 - Beyond 12 months there are insufficient data for a recommendation; continued hepatic function panels **every 6 months** are suggested.
 - **Thyroid:** no systematic monitoring if baseline function is normal. With known thyroid disease or on thyroid hormone replacement, check TSH and free thyroxine (T4) at **3–6 month intervals**, at the treating clinician's discretion.
-- Image-based liver stiffness is strongly preferred at baseline where available; **repeat the same modality at 12 months**.
+- Image-based liver stiffness is strongly preferred at baseline where available; **repeat the same modality at 12 months** — recommended when liver stiffness (VCTE or MRE) determined candidacy, although the guidance's schedule table shades the 12-month repeat optional.
 - Global NASH/MASH Council consensus schedule (Figure 2) adds liver enzymes at **4 weeks** (then 3, 6 and 12 months) and consider a **6-month VCTE** to gauge response — not to determine efficacy ([[younossi-2026-global-masld-consensus]]).
 
 ### Stopping for hepatotoxicity
@@ -136,10 +137,10 @@ Adults with MASH and F2–F3 fibrosis. [[liver-biopsy|Liver biopsy]] is **not** 
 ```mermaid
 flowchart TD
     A(["Resmetirom at 12 months — repeat the baseline NILDA test"]) --> B["Response assessment"]
-    B -- "NILDA fibrosis worsening<br/>or consistent ALT rise" --> C(["Stop resmetirom"])
+    B -- "LSM rise: VCTE ≥25% or MRE ≥20%,<br/>other NILDA fibrosis worsening,<br/>or consistent ALT rise" --> C(["Consider stopping resmetirom"])
     B -- "LSM improvement: VCTE ≥25%<br/>or MRE ≥20%, or ALT normalized<br/>or significantly improved" --> D(["Continue resmetirom"])
-    B -- "LSM improvement under 25% (VCTE)<br/>or under 20% (MRE), no significant ALT<br/>improvement, or MRI-PDFF reduction under 30%" --> E["Benefit uncertain"]
-    E --> F(["Re-optimize lifestyle; consider other therapy,<br/>with or without stopping resmetirom"])
+    B -- "Neither of the above (e.g. minor<br/>LSM fall, no significant ALT improvement,<br/>MRI-PDFF reduction under 30%)" --> E["Benefit uncertain"]
+    E --> F(["Shared decision: may re-optimize lifestyle<br/>and consider other therapy,<br/>with or without continuing resmetirom"])
     class A start
     class B,E test
     class D,F act
@@ -147,10 +148,11 @@ flowchart TD
 ```
 
 *Assessment for treatment outcome at 12 months of resmetirom*
-*Source: redrawn from Figure 2 of the AASLD October 2024 resmetirom guidance update*
+*Source: redrawn from Figure 2 of the AASLD October 2024 resmetirom guidance update; worsening thresholds and force of stopping from its practice recommendations*
 *[[aasld-2024-resmetirom|Resmetirom Therapy for MASLD: October 2024 Updates to AASLD Practice Guidance]]*
 *ALT = alanine aminotransferase · LSM = liver stiffness measurement · MRE = magnetic resonance elastography · MRI-PDFF = magnetic resonance imaging–proton density fat fraction · NILDA = noninvasive liver disease assessment · VCTE = vibration-controlled transient elastography*
 
+- **Benefit uncertain — weigh:** baseline fibrosis status and the value of slowing or stabilizing it, comorbidity profile associated with progressive liver disease, concomitant therapy, adherence and response to lifestyle measures, liver biochemistry and NILDA changes, adverse effects.
 - **The LSM thresholds are not resmetirom-specific** — they come from assay measurement characteristics (the Radiological Society of North America Quantitative Imaging Biomarkers Alliance puts a true MRE fibrosis reduction at 19%). A 25% VCTE fall **overestimates** histologic response: 49% of treated participants achieved it versus 24–30% with a histologic response, and some histologic responders had no VCTE improvement at all.
 - **ALT:** no resmetirom-specific cut-off exists. In prior studies, MASH resolution without worsening fibrosis was associated with an ALT fall of **≥17 U/L**, or ALT **≤40 U/L plus a ≥30% fall** from baseline. Applies only to patients with an elevated baseline ALT.
 - **MRI-PDFF:** reduction **<30%** at 52 weeks → histologic response rate no different from placebo (~10%). A ≥30% reduction predicts better histology but with a positive predictive value under 50%, so it cannot stand alone; MRI-PDFF should not be required to start or continue therapy. **Controlled attenuation parameter (CAP) change does not predict response and should not be used to judge futility.**
