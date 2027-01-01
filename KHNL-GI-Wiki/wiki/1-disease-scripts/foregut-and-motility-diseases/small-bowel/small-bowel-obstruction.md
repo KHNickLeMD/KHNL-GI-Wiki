@@ -3,13 +3,13 @@ title: "Small Bowel Obstruction"
 category: disease-script
 tags: [small-bowel-obstruction, adhesions, adhesiolysis, emergency-surgery, water-soluble-contrast, laparoscopy]
 created: 2026-11-15
-updated: 2026-11-29
+updated: 2027-01-01
 sources: [wses-2017-adhesive-sbo]
-quality_reviewed: 2026-11-29
-verified: 2026-11-29
+quality_reviewed: 2027-01-01
+verified: 2027-01-01
 ---
 
-A surgical emergency in which obstruction of the small intestine hinders passage of intestinal contents — abdominal pain, vomiting, distention, constipation. **Adhesions are the single most common cause (60% of cases)**, typically the footprints of previous abdominal surgery ([[wses-2017-adhesive-sbo|World Society of Emergency Surgery (WSES) 2017]]). Adhesive small bowel obstruction (ASBO) is a leading cause of morbidity, deaths and healthcare expenditure in emergency surgery (Level A). Mean stay 8 days, in-hospital mortality 3% per episode; **20–30% need an operation**. Failure to diagnose or delayed diagnosis accounts for **70% of malpractice claims**.
+A surgical emergency in which obstruction of the small intestine hinders passage of intestinal contents — abdominal pain, vomiting, distention, constipation. **Adhesions are the single most common cause (60% of cases)**, typically the footprints of previous abdominal surgery ([[wses-2017-adhesive-sbo|World Society of Emergency Surgery (WSES) 2017]]). Adhesive small bowel obstruction (ASBO) is a leading cause of morbidity, deaths and healthcare expenditure in emergency surgery (Level A). Mean stay 8 days, in-hospital mortality 3% per episode; **20–30% need an operation**. Failure to diagnose or delayed diagnosis accounts for **70% of ASBO malpractice claims**.
 
 *Scope: acute obstruction. Management of chronic adhesion-related abdominal pain is outside the guideline.*
 
@@ -43,7 +43,7 @@ A surgical emergency in which obstruction of the small intestine hinders passage
 - **Adhesive etiology is definitively confirmed only at operation.** Non-invasive confirmation = prior episodes of adhesive obstruction, **or** exclusion of other causes by imaging (usually computed tomography (CT)).
 
 > [!pitfall] Three ways the diagnosis gets missed
-> **Watery diarrhea** in incomplete obstruction is mistaken for gastroenteritis; **stools are still present** in a high obstruction seen early after symptom onset; **pain is often less prominent in the elderly**, so not all classic features appear ([[wses-2017-adhesive-sbo|WSES 2017]]).
+> **Watery diarrhea** in incomplete obstruction is mistaken for gastroenteritis; **stools may still be present** in a relatively high obstruction admitted early; **pain is often less prominent in the elderly**, so not all classic features appear ([[wses-2017-adhesive-sbo|WSES 2017]]).
 
 ### Severity Assessment
 
@@ -53,7 +53,7 @@ The decision the assessment has to answer is **emergency surgery now vs a trial 
 |---|---|---|
 | Peritonitis, strangulation, bowel ischemia | Clinical ± CT | **Contraindicate** non-operative management → emergent exploration (Level IIC) |
 | Closed loop, bowel ischemia, free fluid | CT | Suggest the need for surgery **without delay** |
-| C-reactive protein (CRP) >75, white blood cell count >10,000/mm³ | Labs | May indicate peritonitis; sensitivity and specificity relatively low |
+| C-reactive protein (CRP) >75 mg/L, white blood cell count >10,000/mm³ | Labs | May indicate peritonitis; sensitivity and specificity relatively low |
 | Large-volume pneumoperitoneum | Erect chest X-ray | Bowel perforation |
 
 - **Physical examination alone has only 48% sensitivity for strangulation**, even in experienced hands — hence the reliance on CT.
@@ -78,7 +78,7 @@ Two published models predict the need for surgery — the guideline says such sc
 | American Fertility Society (AFS) | Extent + severity at right ovary, right tube, left ovary, left tube; sides summed, final score = the **lower** of the two sides | Designed for the small pelvis. A score of 0 does **not** mean no adhesions. Low inter-observer reproducibility; a modified AFS is used in newer studies |
 | Peritoneal adhesion index (PAI) | Tenacity on a 1–3 scale at 10 predefined sites — integrates tenacity and extent in one score | WSES working group score; **the only one validated as prognostic** for convalescence after ASBO surgery and for injury risk during adhesiolysis |
 
-*The ten scored sites are shown in Figure 1 of [[wses-2017-adhesive-sbo]], which reproduces the index from its original publication.*
+*The ten scored sites are shown in Figure 1 of [[wses-2017-adhesive-sbo]].*
 
 *Bowel injury during adhesiolysis is classified as **seromuscular injury** (serosa + smooth muscle; lumen and contents not visible), **enterotomy** (full thickness; mucosa or lumen visible, or leakage), or **delayed diagnosed perforation** (unrecognised at closure; patient deteriorates post-operatively).*
 
@@ -96,7 +96,7 @@ Non-adhesive causes of bowel obstruction named by WSES 2017:
 
 ### Laboratory Tests
 
-- **Minimum panel: blood count, lactate, electrolytes, CRP, blood urea nitrogen (BUN)/creatinine**, together with assessment of nutritional status. The graded statement (Level IID, expert opinion) names blood count, lactate, electrolytes and BUN/creatinine; CRP is added in the guideline's text.
+- **Minimum panel: blood count, lactate, electrolytes, CRP, blood urea nitrogen (BUN)/creatinine**, together with assessment of nutritional status. The graded statement (Level IID, expert opinion) names all of these except CRP.
 - Electrolytes are often deranged — **low potassium is frequent and needs correction.**
 - BUN/creatinine: patients are frequently dehydrated, which can cause acute kidney injury.
 
@@ -117,7 +117,7 @@ Non-adhesive causes of bowel obstruction named by WSES 2017:
 - No need for immediate surgery → **follow-up plain abdominal X-ray at 24 h** after contrast administration (the guideline's algorithm asks "contrast in colon after **24–36 hours**?").
 - **Contrast has reached the colon → indicates resolution of the obstruction.**
 - **Contrast has not reached the colon at 24 h → highly indicative of failure of non-operative management.**
-- The test accurately predicts the need for surgery and reduces hospital stay; some authors attribute an active therapeutic role to the contrast itself.
+- The test accurately predicts the need for surgery and reduces hospital stay; some authors suggest it also reduces the need for surgery (a therapeutic effect of the contrast).
 
 ### Diagnostic and Treatment Algorithm
 
@@ -165,7 +165,7 @@ flowchart TD
 |---|---|
 | Persistent obstruction | >72 hours |
 | Drainage volume | >500 ml on the 3rd day |
-| Peritonitis or ischemia | Exacerbation of pain · CRP >75 mg/l · white blood cell count 10,000/mm³ · free intraperitoneal fluid >500 ml |
+| Peritonitis or ischemia | Exacerbation of pain · CRP >75 mg/l · white blood cell count 10,000/mm³ (no comparison sign given) · free intraperitoneal fluid >500 ml |
 
 ### Operative Treatment
 
@@ -181,7 +181,7 @@ flowchart TD
 
 - **Laparoscopic surgery reduces adhesion formation and might reduce subsequent ASBO (Level IB)** — reoperation for ASBO 1.4% (95% confidence interval (CI) 1.0–1.8) after laparoscopic vs 3.8% (95% CI 3.1–4.4) after open surgery in cohort studies. After colorectal operations, odds ratio (OR) 0.62 (95% CI 0.54–0.72) favouring laparoscopy, but no significant difference across the three randomized trials (OR 0.50, 95% CI 0.20–1.2). **Laparoscopy is not a complete solution.**
 - Technique factors that aggravate adhesion formation: foreign body reaction (starch-powdered gloves, abdominal wall meshes); monopolar electrocautery causes more peritoneal injury than bipolar or ultrasonic devices. Animal data suggest systemic and intraperitoneal antibiotics — metronidazole in particular — reduce adhesion formation in septic conditions.
-- **Primary prevention: hyaluronate carboxymethylcellulose (Seprafilm) reduces adhesion formation and reoperations for ASBO (Level IA)** — relative risk 0.49 (95% CI 0.28–0.88) across three trials in 1132 colorectal surgery patients; cost-effective in open colorectal surgery. Solid barrier, best suited to open surgery.
+- **Primary prevention: hyaluronate carboxymethylcellulose (Seprafilm) reduces adhesion formation and reoperations for ASBO (Level IA)** — relative risk 0.49 (95% CI 0.28–0.88) across three trials in 1132 colorectal surgery patients; seems cost-effective in open colorectal surgery. Solid barrier, best suited to open surgery.
 - **Secondary prevention: adhesion barriers reduce recurrence after operative treatment of ASBO (Level IIB).** The trial evidence is **liquid 4% icodextrin (Adept)** applied at laparotomy for ASBO: recurrence **2.19% (2/91) vs 11.11% (10/90)** at mean follow-up 41.4 months. Icodextrin is cheap, safe, and applicable laparoscopically, though possibly less potent against adhesion *reformation* than hyaluronate carboxymethylcellulose, which is in turn less practical laparoscopically.
 - **Oxidized regenerated cellulose (Interceed)** reduces adhesion formation (relative risk 0.51, 95% CI 0.31–0.86) but has only been studied in gynaecological procedures with no data on subsequent ASBO — **the working group does not recommend it to prevent ASBO in general surgery.**
 - **Polyethylene glycol gels (Sprayshield/Spraygel)** reduce adhesion scores in general and gynaecological trials; studies are few and small and long-term adhesion-related outcomes are not described.
@@ -191,8 +191,8 @@ flowchart TD
 | Group | What changes |
 |---|---|
 | Young / pediatric | Lifelong risk — most obstructions occur within 2 years of surgery but new cases keep appearing for many years. ASBO in **12.6%** of a pediatric surgical cohort at median 14.7 years' follow-up. **Higher lifetime risk — might benefit most from adhesion prevention (Level IIC);** no barrier trials in children, but a cohort showed ASBO in 2.0% with vs 4.5% without hyaluronate carboxymethylcellulose at 24 months |
-| Elderly | Quality-of-life considerations dominate; high frailty index predicts prolonged recovery and possible failure to return to baseline function. **Diabetic patients operated >24 h after presentation had 7.5% acute kidney injury and 4.8% myocardial infarction** — significantly more than diabetics operated within 24 h and than non-diabetics with delayed operation, so diabetes might call for earlier intervention (Level C). No research guides stopping or withholding oral medications during nil per os |
-| Pregnancy | Very rare, significant risk of fetal loss. Imaging: ultrasound ± MRI (see [[#Imaging]]). In a review of 46 bowel obstructions in pregnancy: fetal loss 17%, maternal death 2%; of 23 ASBO cases, 17 got a non-operative trial and it **failed in 16 (94%)** |
+| Elderly | Quality-of-life considerations dominate; high frailty index predicts prolonged recovery and possible failure to return to baseline function. **Diabetic patients whose operation was delayed >24 h had 7.5% acute kidney injury and 4.8% myocardial infarction** — significantly more than diabetics operated within 24 h and than non-diabetics with delayed operation, so diabetes might call for earlier intervention (Level C). Very little research on stopping or withholding oral medications during nil per os |
+| Pregnancy | Very rare, significant risk of fetal loss. Imaging: ultrasound ± MRI (see [[#Imaging]]). In a review of 46 bowel obstructions in pregnancy (case series and reports): fetal loss 17%, maternal death 2%; of 23 ASBO cases, 17 got a non-operative trial and it **failed in 16 (94%)** |
 
 ## See Also
 
