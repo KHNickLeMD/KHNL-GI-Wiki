@@ -6,6 +6,23 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2027-01-02] lint | Lint pass ($10 cap) — ingest check, stalest-page validation
+
+**Ingest:** nothing to ingest. `git pull --rebase` up to date; `git status` clean (no untracked `raw/` files to commit); no source page carries `ingest: partial`. Raw audit (every non-lecture `raw/` file vs source-page `raw:` lines): unmatched files are only the known set — 6 USMSTF/AGA twins + ASGE 2025 bowel-prep twin (ingested under other paths), NCCN ×3 (EULA skip), IANS 2024 (no text layer), the two Aloysius DDW PNGs (covered by the existing source page). Backlog mode stays off.
+
+**Lectures available (gated — not ingested; name any to ingest):** the transcripts in `raw/GI Lectures+Chalk Talks/`; none ingested.
+
+**Daily fetch:** not run (manual pass, not the 06:00 cron).
+
+**Stalest-page validation** ([[gastroenteropancreatic-neuroendocrine-tumors]] skipped again — NCCN-only, EULA). Sonnet reviewer per page (raw text pre-extracted with `.tmp-qprep-7k2.py`; Baveno VIII extracted by hand — the helper misses block-list `raw:` entries), main-thread `fidelity-check.py`, then a fresh sonnet verifier on the changed lines; every finding confirmed in the raw text before fixing; `verified:` re-stamped 2027-01-02 (`quality_reviewed:` left as is).
+
+- [[lactulose]] — no wrong numbers/grades. **Management:** stopping secondary HE prophylaxis now carries ACG 2026's condition (full recompensation *with cure or suppression of the underlying etiology*, described as rare; p.17). Added: NG-tube care after recent band ligation and holding oral lactulose in ileus (AASLD 2024 ACLF p.10); FDA-approved CIC dose as cited by AGA/ACG 2023 (10–20 g [15–30 mL] daily, up to 40 g [60 mL]; p.12); rifaximin add-on option for Bristol ≥5 on lactulose (ACG 2026 p.16); Key concept 12's 48–72 h nonresponse window beside Figure 9's 48 h; "follow ACG 2026" where ACG 2025/2026 BCAA statements differ; AGA 2018 BPA 10 scope (patients who can take oral medications). "PEG carries the strong recommendation in this setting" → "a strong recommendation for CIC" (the after-OTC-failure setting is lactulose's). Gate: 0 ABSENT/OTHER; 2 NOMATCH + 8 SIGN on the changed/adjacent lines read by the verifier. Verifier (~35 claims): 0 findings.
+- [[cholangioscopy]] — **Management:** distal strictures were "an EUS sampling indication instead"; ASGE 2023 Rec 3 suggests EUS **in addition to** ERCP (conditional, very low; pp.3–5). ACG ≥2 sampling modalities no longer framed as following from cholangioscopy's superiority; ~14 min and ~$2637 credited to separate studies; "considered high risk" for antibiotics credited to ASGE 2026 (not ACG/ASGE 2026). Added: visual impression 64–95% sensitive but not an accepted basis for oncologic decisions (ACG 2023); Mirizzi syndrome (ASGE 2019 Rec 8 — alternative to surgery, gallbladder still resected, experts limit to type II); 75% clearance when EHL/LL required (ACG/ASGE 2026 p.9); RCTs showing no cholangitis difference; no data for routine pancreatoscopy prophylaxis; rectal NSAIDs in unselected ERCP; pancreatoscopy lithotripsy adverse events 12–14%, PEP 8.7%; European S23 (LL or EHL by availability). **US beats non-US:** reviewer-added European S3/S4 (antibiotics, rectal NSAIDs), S21 (lithotripsy after failed extraction) and S32 (PSC dominant stricture) removed — they restated ASGE/ACG-ASGE 2026, ASGE 2019 Rec 4 and AGA 2019 BPA 4. Gate: 0 ABSENT/OTHER/NOMATCH; 4 FAR (values in other files, confirmed), 6 SIGN checked. Verifier (~60 claims): 3 minor — BSG "Rec 15" dropped (BSG numbers nothing; the 15 is the wiki's row number), S22 wording back to "S22 itself gives no size cutoff" (Discussion gives >10 mm as a difficult-stone example); its third finding (Mirizzi "unnumbered") was a false alarm — ASGE 2019 Table 17 prints it as recommendation 8, kept.
+
+**Fix every copy:** card `lactulose` [ac7d20] Back Extra "PEG carries a strong recommendation for CIC"; card `cholangioscopy` [ca1002] Back Extra "ASGE suggests EUS in addition to ERCP" (both in place, `page_updated:` not bumped). Greps of `wiki/` for the other fixed wordings (EUS "instead", "which is why ≥2 sampling", BSG Rec 15): no other copies. [[hepatic-encephalopathy]] recompensation lines checked — accurate, unchanged.
+
+---
+
 ## [2027-01-01] lint | Quality review — release sweep (manual, $10 cap, second run)
 
 **Queue:** top 13 review+verify rows and the 3 verify-only rows cite NCCN (EULA skip); took the first `re-review` rows.

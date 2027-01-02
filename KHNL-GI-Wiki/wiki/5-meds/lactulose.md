@@ -3,9 +3,9 @@ title: "Lactulose"
 category: med
 tags: [lactulose, nonabsorbable-disaccharide, osmotic-laxative, hepatic-encephalopathy, cirrhosis, ammonia, constipation, acute-on-chronic-liver-failure, rifaximin, breath-testing]
 created: 2026-09-23
-updated: 2026-11-26
+updated: 2027-01-02
 quality_reviewed: 2026-11-26
-verified: 2026-11-26
+verified: 2027-01-02
 sources: [acg-2026-hepatic-encephalopathy, aasld-easl-2014-hepatic-encephalopathy, aasld-2024-aclf, baveno-viii-2026-portal-hypertension, aga-acg-2023-constipation, acg-2025-liver-nutrition, aasld-2011-alf, acg-2023-alf, aga-2018-surgical-risk-perioperative-cirrhosis, aga-2024-pregnancy-gi-liver, acg-2020-sibo]
 ---
 
@@ -75,6 +75,7 @@ Nonabsorbable disaccharide, used for [[hepatic-encephalopathy|hepatic encephalop
 
 *Doses: [[acg-2026-hepatic-encephalopathy]]. [[aasld-easl-2014-hepatic-encephalopathy]] gives a different induction schedule — **25 mL of syrup every 1–2 h** until at least two soft or loose BMs per day, then titrate to 2–3 BMs per day. Same maintenance endpoint; use the ACG 2026 induction dose.*
 
+- NG tube after recent variceal band ligation → place with due care; with ileus, oral lactulose may need to be held ([[aasld-2024-aclf]])
 - Tap-water enemas: rapid access, wide availability — but acidifying agents (lactose, lactitol) were **superior to tap-water enemas** for acute HE ([[acg-2026-hepatic-encephalopathy]]); the 2014 guideline calls the only trial showing this underpowered.
 
 ### Outpatient secondary prophylaxis
@@ -85,8 +86,9 @@ Nonabsorbable disaccharide, used for [[hepatic-encephalopathy|hepatic encephalop
 ### Chronic idiopathic constipation
 
 - **Initial dose 15 g daily**; titrate to symptom response and side effects; **no clear maximum dose** ([[aga-acg-2023-constipation]] Table 4)
+- US Food and Drug Administration (FDA)-approved dose, as cited in the guideline: **10–20 g (15–30 mL) daily**, may increase to **40 g (60 mL) daily** if needed
 - Bloating and flatulence may be limiting with preexisting symptoms or at higher doses
-- Positioned **after** failure of or intolerance to OTC agents; PEG carries the strong recommendation in this setting — see [[chronic-idiopathic-constipation]]
+- Positioned **after** failure of or intolerance to OTC agents; PEG carries a strong recommendation for CIC — see [[chronic-idiopathic-constipation]]
 - Estimated monthly cost <$50
 
 ---
@@ -96,7 +98,7 @@ Nonabsorbable disaccharide, used for [[hepatic-encephalopathy|hepatic encephalop
 *All from [[acg-2026-hepatic-encephalopathy]] unless marked.*
 
 - **Inpatient:** ensure **2–3 BMs/day, stool consistency Bristol 3–4**; explicitly **avoid diarrhea and hypernatremia** (inpatient flowchart, Figure 8).
-- **Outpatient, >3 loose BMs (Bristol ≥5) on lactulose** → cut lactulose back, or consider [[rifaximin]] monotherapy ± low-dose lactulose (Figure 10).
+- **Outpatient, >3 loose BMs (Bristol ≥5) on lactulose** → cut lactulose back; if already on it, adding [[rifaximin]] may be needed; or consider rifaximin monotherapy ± low-dose lactulose (text and Figure 10).
 - **Bristol ≥5 *before* lactulose is started** → consider an alternative, nonlaxative therapy de novo, to protect adherence.
 - **Intensive care unit (ICU), intubated/sedated:** titrate on BMs, because mental status cannot be assessed. With a fecal management system (rectal tube), **hold lactulose and other laxatives if >300 mL stool/day**. Monitor for hypernatremia; take active steps to prevent aspiration.
 - **Serum ammonia should not be used to guide initiation or titration** (Key concept 14); in one series of 551 patients diagnosed with HE, 40% had normal ammonia levels and lactulose response did not differ between normal and elevated values.
@@ -108,7 +110,7 @@ Nonabsorbable disaccharide, used for [[hepatic-encephalopathy|hepatic encephalop
 ## Nonresponse
 
 - Improvement in mental status with first-line treatment is expected within **24–48 hours** ([[acg-2026-hepatic-encephalopathy]]).
-- **Persistent delirium at 48 h despite goal BMs and addressed precipitants** = nonresponse → re-evaluate for other causes: exclude alternate neurologic diagnoses → search for undiagnosed precipitants (occult infection, bleeding, unreported sedatives) → cross-sectional imaging for spontaneous portosystemic shunts (ACG 2026 Figure 9). Lack of effect likewise prompts a search for unrecognized precipitants and competing causes of brain impairment in the 2014 guideline. Full pathway on [[hepatic-encephalopathy]].
+- **Persistent delirium at 48 h despite goal BMs and addressed precipitants** = nonresponse → re-evaluate for other causes: exclude alternate neurologic diagnoses → search for undiagnosed precipitants (occult infection, bleeding, unreported sedatives) → cross-sectional imaging for spontaneous portosystemic shunts (ACG 2026 Figure 9; Key concept 12 words the window as **48–72 h** of adequate therapy and precipitant reversal). Lack of effect likewise prompts a search for unrecognized precipitants and competing causes of brain impairment in the 2014 guideline. Full pathway on [[hepatic-encephalopathy]].
 - **Breakthrough HE in a patient prescribed lactulose is commonly nonadherence or dehydration** ([[acg-2026-hepatic-encephalopathy]]).
 
 > [!pitfall] More lactulose does not fix nonresponse
@@ -147,14 +149,14 @@ Nonabsorbable disaccharide, used for [[hepatic-encephalopathy|hepatic encephalop
 
 - **High-volume polyethylene glycol (e.g., 4 L)** as an alternative to lactulose for OHE (ACG 2026 Rec 8, *conditional, low certainty*). In an RCT, PEG 3350–electrolyte solution produced **more rapid HE resolution** than standard lactulose therapy. Give orally or by NG tube — specifically consider it in patients with abdominal discomfort, gas distension, or ileus from lactulose.
 - **Lactitol** is preferred to lactulose in some centres on the basis of small meta-analyses; simple laxatives alone lack the prebiotic properties of the disaccharides ([[aasld-easl-2014-hepatic-encephalopathy]]).
-- **Branched-chain amino acids (BCAAs)** alongside standard care: ACG 2025 recommends BCAAs (when available) in addition to standard-of-care treatment in cirrhosis with HE (Rec 8, *strong, moderate quality*; [[acg-2025-liver-nutrition]]); the newer ACG 2026 recommends BCAA supplementation in HE **if protein needs cannot be met by food alone** (Rec 18, *strong, moderate certainty*). See [[nutrition-in-liver-disease]].
+- **Branched-chain amino acids (BCAAs)** alongside standard care: ACG 2025 recommends BCAAs (when available) in addition to standard-of-care treatment in cirrhosis with HE (Rec 8, *strong, moderate quality*; [[acg-2025-liver-nutrition]]); the newer ACG 2026 recommends BCAA supplementation in HE **if protein needs cannot be met by food alone** (Rec 18, *strong, moderate certainty*). Follow ACG 2026. See [[nutrition-in-liver-disease]].
 - Other second-line agents for HE (zinc, L-ornithine L-aspartate (LOLA), l-carnitine, neomycin, metronidazole) are tabulated on [[hepatic-encephalopathy]].
 
 ---
 
 ## Stopping Lactulose
 
-- HE therapy may be **de-escalated and potentially discontinued in a stepwise fashion** in patients who clinically recompensate (ACG 2026 Key concept 16). ACG 2026 describes recompensation outside HE as resolution of ascites off diuretics and no variceal bleeding for 12 months, plus improved liver function (albumin, international normalized ratio, total bilirubin); if such a patient has no HE signs or symptoms on therapy, HE medications may be stopped sequentially with close monitoring for recurrence.
+- HE therapy may be **de-escalated and potentially discontinued in a stepwise fashion** in patients who clinically recompensate (ACG 2026 Key concept 16). Some patients who fully recompensate **with cure or suppression of the underlying etiology** may no longer need secondary prophylaxis (described as rare). ACG 2026 describes recompensation outside HE as resolution of ascites off diuretics and no variceal bleeding for 12 months, plus improved liver function (albumin, international normalized ratio, total bilirubin); if such a patient has no HE signs or symptoms on therapy, HE medications may be stopped sequentially with close monitoring for recurrence.
 - Prophylactic therapy may be discontinued where precipitating factors have been well controlled (infections, variceal bleeding) **or** liver function or nutritional status has improved (2014 Rec 28, GRADE III, C, 2).
 - A **positive MHE/CHE test before stopping** HE drug therapy identifies patients at risk of recurrent HE ([[aasld-easl-2014-hepatic-encephalopathy]]).
 - [[baveno-viii-2026-portal-hypertension|Baveno VIII]] adds: absence of HE *while on* lactulose/rifaximin/LOLA is **not** evidence of recompensation — no HE *off* these drugs is one recompensation criterion (7.4b); withdrawal should be considered once aetiologic cure/control is achieved, HE has resolved, and synthetic function has improved to Child-Turcotte-Pugh A laboratory criteria (7.7, LoE 5, SoR strong). See [[cirrhosis]].
@@ -166,7 +168,7 @@ Nonabsorbable disaccharide, used for [[hepatic-encephalopathy|hepatic encephalop
 | Situation | Guidance |
 |---|---|
 | **[[acute-liver-failure\|Acute liver failure (ALF)]]** | **No conclusive evidence for or against** lactulose or rifaximin for encephalopathy in ALF (ACG 2023 key concept). Oral lactulose is used in patients alert enough to maintain a safe airway (grade 1–2 encephalopathy); mind the timing of transplant, because bowel gaseous distention can be problematic intraoperatively. **Grade 3–4 → intubate and discontinue lactulose** ([[acg-2023-alf]]). Older AASLD 2011 Rec 26 (level III): in early encephalopathy, oral or rectal lactulose for a bowel purge, but **not to the point of diarrhea** ([[aasld-2011-alf]]) |
-| **Perioperative [[cirrhosis]]** | Avoiding constipation is a priority to minimize postoperative HE flares; daily PEG may be used for regularity. Absent comparative trials, **rifaximin may be preferable in patients with HE who undergo primary bowel surgery**, because it generally causes **less bowel distension than lactulose** ([[aga-2018-surgical-risk-perioperative-cirrhosis]] Best Practice Advice [BPA] 10) |
+| **Perioperative [[cirrhosis]]** | Avoiding constipation is a priority to minimize postoperative HE flares; daily PEG may be used for regularity. Absent comparative trials, **rifaximin may be preferable in patients with HE who undergo primary bowel surgery**, because it generally causes **less bowel distension than lactulose** ([[aga-2018-surgical-risk-perioperative-cirrhosis]]; Best Practice Advice [BPA] 10 states the distension point for patients who can take oral medications) |
 | **Pregnancy** | Lactulose is among the listed treatment options for constipation in pregnancy (BPA 5); osmotic laxatives (PEG, lactulose) can be given safely, though excessive fiber and osmotic laxatives like lactulose can cause maternal bloating ([[aga-2024-pregnancy-gi-liver]]); [[aga-acg-2023-constipation]] calls it the only osmotic agent studied in pregnancy. See [[liver-disease-in-pregnancy]] |
 | **Post-TIPS** | Routine prophylaxis not recommended (see Indications); lactulose or lactitol prevention was unsuccessful vs placebo in smaller studies. Established post-TIPS HE is treated like non-TIPS HE, including lactulose and rifaximin ([[acg-2026-hepatic-encephalopathy]]) — see [[tips]] |
 
