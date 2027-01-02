@@ -6,6 +6,32 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2027-01-02] update | Card pass ($6 cap) — dedup, stale re-cards, card quality review
+
+**Dedup:** `anki-dupes.mjs` → 0 unjudged candidate pairs; rebuild clean apart from the standing "cards stale" backlog.
+
+**New cards:** no unfinished card file. Only eligible verified pages without a card file are the standing skips (bristol-stool-form-scale, peginterferon-alfa-2a, li-rads-treatment-response, telemedicine-in-gastroenterology) → nothing new written. 7 stale card files on today's re-verified pages were diffed against their page changes and corrected, `page_updated:` → 2027-01-02:
+
+- `electrosurgery` — hedges carried into 6 notes (soft-coag "can", knife shaft "low power, e.g. 10 W", dual pad "consider", adjacent injury "higher risk", pedal "reduce the risk", cut current on fibrosis); dropped "most settings differ mainly in duty cycle and crest factor" (no longer on page).
+- `colonoscopy-surveillance` — villous rationale → "no percentage threshold"; FIT "under study" line dropped.
+- `lactulose` — rifaximin add-on option, Key concept 12's 48–72 h window, BPA 10 oral-medication scope, FDA-approved constipation dose (Back Extra).
+- `cholangioscopy` — visual assessment not an accepted oncologic standard (ACG 2023) added to the morphology note; Mirizzi and prophylaxis facts already owned by choledocholithiasis / antibiotic-prophylaxis-endoscopy.
+- `ibd-in-pregnancy` — FC <150 µg/g unit; BCG death example replaces the removed "every adverse event" line; fertility/ART hedges; imaging answer now IUS or MRI without gadolinium (Consensus 7); IV iron conditional on oral iron failing; aspirin flare wording.
+- `small-intestinal-bacterial-overgrowth` — IBD empiric-therapy note rewritten to the page's hedge (removed trial arm counts); 46%–90% response; recurrence/retreatment evidence wording; retest Back Extra trimmed.
+- `therapeutic-drug-monitoring-ibd` — high-titer branch "consider switching"; 8% scoped to high antibodies; low-titer "potentially overcome"; higher-target subset wording.
+
+**Card quality review** (`review-queue.py --cards`, `cards_reviewed:` → 2027-01-02):
+
+- The 7 RE-CHECK files above — correlated in full; notes unchanged in number; electrosurgery gains a Back Extra Table 3 (4 rows) on [9f65da].
+- `polymerase-proofreading-associated-polyposis` — 5 → 4 (post-colectomy interval [ba0005] merged into [ba0001] as c3, with Figure 6 surveillance table in Back Extra); [ba0003] no longer clozes a risk percentage.
+- `endoscopy-quality-indicators` — 4 → 3 ([a81003] 14-day cutoff merged into [a81002]); cloze hints added.
+- `campylobacter-infection` (3), `intestinal-methanogen-overgrowth` (3), `hereditary-hemorrhagic-telangiectasia` (24), `fecal-incontinence` (21) — correlated, no change needed.
+- Skipped: `gastroenteropancreatic-neuroendocrine-tumors` (NCCN-sourced, unverified — standing skip); `small-bowel-motility`, `iron-overload-and-iron-metabolism` (0 notes).
+
+**Fix every copy:** greps for the corrected wordings across `/cards` found no other copies.
+
+---
+
 ## [2027-01-02] lint | Quality review (release sweep, $10 cap)
 
 **Queue:** `review-queue.py --pages 45` — all 16 `review+verify` / `verify-only` rows cite an NCCN source page (EULA bars LLM use; standing skip, awaiting Nick). Took the cheapest non-NCCN `re-review` rows (1–3 sources), all source pages already verified. Sonnet reviewer per page (raw text pre-extracted with `.tmp-qprep-7k2.py`), main-thread `fidelity-check.py`, then a fresh sonnet verifier on the final page; findings confirmed in the raw text before fixing.
