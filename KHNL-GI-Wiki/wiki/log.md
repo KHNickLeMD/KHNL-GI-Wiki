@@ -6,6 +6,19 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2027-01-02] lint | Quality review (release sweep, manual $10 run) — re-reviews
+
+**Queue:** top rows still NCCN-sourced (skipped, EULA); took the cheapest non-NCCN `re-review` rows (2 sources each).
+
+**Pages reviewed + verified:**
+
+- [[bmmrd-syndrome]] — fidelity fixes: the "child has NF1-associated malignancy or a parent has NF1" exception to the NF1-sign clue was missing; 4-MMR-gene analysis restored to "consider"; adults have no specific recommendations (USMSTF); hedges restored (POLE/POLD1 "possibly", left-sided CRC "appears more prevalent", MMR protein "usually absent", temozolomide "may"); C4CMMRD single-cancer pitfall clarified. Check: 0 findings (~150 claims). No copies elsewhere.
+- [[ambulatory-reflux-monitoring]] — ACG 2020 position on LA grade A/B (insufficient, test off therapy) added beside Lyon 2.0's "B conclusive" in table, conflict bullet and flowchart (both branches labelled); ACG Recs 13, 14, 16 added; Lyon on-therapy criteria table (Figure 3) and the pH-impedance "GERD excluded" criteria added; FLIP claim corrected (ACG: distensibility has not discriminated GERD); "inconclusive" redefined per Lyon. Check: 2 minor (flowchart omitted Lyon's grade B branch; SAP/SI definitions not in either source → dropped). Cards: 2 `{at:}` re-pointed from removed `endoscopic-evidence-summary` heading (c0d00c, c0d00f). Note for triage: newer US guidance (AGA 2022, ACG GERD on [[gerd]]) treats LA B as conclusive, so ACG 2020's stance is shown as a conflict, not the governing rule.
+- [[gastric-premalignant-conditions]] — nonvisible HGD surveillance now shows both ACG intervals (narrative 3–6 mo, Figure 6 3 mo); Figure 5 second low-risk branch condition stated; EUS not for routine evaluation, shared decision-making, screening start 45–60, hereditary referral, hyperplastic polyp >10 mm resection added (ACG 2025). Check: 1 minor (Korean-American NCGA rate is for age ≥50 → fixed).
+- [[treat-to-target-ibd]] — ECCO Recs 9/13/14 force words restored ("suggests", "and re-evaluation"); CD endoscopic response vs healing timing added; Delphi ranking table and screening counts cut (kept on source page); ~2,800 → ~2,520 body words. Check: 1 minor (lead said "change treatment" — STRIDE-II says "consider changing" → fixed).
+
+---
+
 ## [2027-01-02] lint | 06:00 lint pass ($10 cap) — ingest check, daily fetch, stalest-page validation
 
 **Ingest:** nothing to ingest. `git pull --rebase` up to date; `git status` clean (no untracked `raw/` files to commit); no source page carries `ingest: partial`. Raw audit (every non-lecture `raw/` file vs source-page `raw:` lines): unmatched files are only the known set — 6 USMSTF/AGA twins + ASGE 2025 bowel-prep twin (ingested under other paths), NCCN ×3 (EULA skip), IANS 2024 (no text layer). Backlog mode stays off.

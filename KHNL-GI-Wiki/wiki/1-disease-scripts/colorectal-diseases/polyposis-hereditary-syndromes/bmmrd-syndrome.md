@@ -3,10 +3,10 @@ title: "Biallelic Mismatch Repair Deficiency (BMMRD) Syndrome"
 category: disease-script
 tags: [bmmrd, cmmrd, mismatch-repair, hereditary-crc, colorectal-cancer, brain-tumor, lymphoma, pediatric-cancer, genetic-testing, mmr, cafe-au-lait, pms2, msh6, mlh1, msh2]
 created: 2026-05-24
-updated: 2026-11-29
+updated: 2027-01-02
 sources: [usmstf-2017-bmmrd, wimmer-2014-c4cmmrd-criteria]
-quality_reviewed: 2026-11-29
-verified: 2026-11-29
+quality_reviewed: 2027-01-02
+verified: 2027-01-02
 ---
 
 ## Contents
@@ -48,7 +48,7 @@ verified: 2026-11-29
 - Any child or adult with a hypermutated tumor
 - Also in the text: **early-onset uterine cancer → examine for café-au-lait macules** [[usmstf-2017-bmmrd]]
 
-The European consortium *Care for CMMRD* (C4CMMRD) scores the same kinds of clues and sets a testing threshold.
+The European consortium *Care for CMMRD* (C4CMMRD) adds a scored testing threshold.
 
 #### C4CMMRD Score — Indication for Testing: ≥3 Points
 
@@ -75,14 +75,15 @@ The European consortium *Care for CMMRD* (C4CMMRD) scores the same kinds of clue
 | **One pilomatricoma** | **1** |
 | **Agenesis of the corpus callosum** or **non-therapy-induced cavernoma** | **1** |
 | **Consanguineous parents** | **1** |
-| **Deficient / reduced IgG2/4 and/or IgA** | **1** |
+| **Deficient / reduced immunoglobulin G2/4 (IgG2/4) and/or immunoglobulin A (IgA)** | **1** |
 
 \* **LS spectrum, as this table defines it** (governs all three starred items): colorectal, endometrial, small bowel, ureter, renal pelvis, biliary tract, stomach, bladder carcinoma.
 
 > [!pitfall] No tumour, no score
-> The malignancy block is **mandatory** — additional features alone never reach 3. **"Any malignancy <18 y" scores only 1**, so a child with a single cancer needs **one 2-point or any two 1-point additional features** — or more points from a second malignancy (points add within the block) ([[wimmer-2014-c4cmmrd-criteria]]).
+> The malignancy block is **mandatory** — additional features alone never reach 3. **"Any malignancy <18 y" scores only 1**, so a child whose single cancer fits only that row needs **one 2-point or any two 1-point additional features** — or more points from a second malignancy (points add within the block) ([[wimmer-2014-c4cmmrd-criteria]]).
 
 - **Skin item = number and size** (≥2 areas, >1 cm), not classic NF1 appearance — several patients have fewer than the 6 café-au-lait macules NF1 requires, or atypical hyper-/hypopigmentation [[wimmer-2014-c4cmmrd-criteria]]
+- **NF1 signs are not a CMMRD clue** if the child has a clearly NF1-associated malignancy **or a parent has NF1** [[wimmer-2014-c4cmmrd-criteria]]
 - **Relative's LS-type tumour shown to be microsatellite stable** → likely sporadic; **don't count it** [[wimmer-2014-c4cmmrd-criteria]]
 - **Brain malformations score 1 point, but don't order cranial magnetic resonance imaging (MRI) just to look for them** — only if needed for other clinical reasons [[wimmer-2014-c4cmmrd-criteria]]
 - **Nearly all of 146 reported patients score ≥3.** Exceptions: 4 patients whose first malignancy was CRC at >25 y (intermediate LS/CMMRD phenotype) — the clue there is IHC loss in normal as well as tumour mucosa. Age at first malignancy 0.4–39 y [[wimmer-2014-c4cmmrd-criteria]]
@@ -108,11 +109,11 @@ The European consortium *Care for CMMRD* (C4CMMRD) scores the same kinds of clue
 † Low- and high-grade adenomas with probable rapid progression · ‡ patients undergo subtotal colectomy with ileorectal anastomosis, which lowers CRC risk · § <5 reported cases each: neuroblastoma, Wilms tumor, rhabdomyosarcoma, osteosarcoma, breast cancer, melanoma, ovarian neuroectodermal tumor, pilomatricoma, [[hepatocellular-adenoma|hepatic adenoma]].
 
 - The USMSTF text calls brain-tumor penetrance "unknown", although Table 1 gives 70% for high-grade tumors.
-- **Fastest adenoma-to-cancer progression of any inherited CRC syndrome** — early somatic *POLE*/*POLD1* (polymerase proofreading) mutations on top of the MMR defect → **ultra-hypermutated** tumors [[usmstf-2017-bmmrd]]
-- More than half of BMMRD CRCs are pediatric-onset; **left-sided** CRC predominates (vs right-sided in LS), perhaps from the frequent PMS2 genotype
+- **Fastest adenoma-to-cancer progression of any inherited CRC syndrome** — possibly because early somatic *POLE*/*POLD1* (polymerase proofreading) mutations on top of the MMR defect give **ultra-hypermutated** tumors [[usmstf-2017-bmmrd]]
+- More than half of BMMRD CRCs are pediatric-onset; **left-sided** CRC appears more prevalent (vs right-sided in LS), perhaps from the frequent PMS2 genotype
 - Small-bowel adenomas appear later than colonic ones (second decade); cancers seen in duodenum, jejunum and ileum
 - **Synchronous and metachronous GI cancers are frequent** [[usmstf-2017-bmmrd]]:
-  - **20%** present with **multiple synchronous CRCs** (2–10 malignancies)
+  - In one review, **20%** had **multiple synchronous CRCs** (2–10 malignancies)
   - ~**one third** of 17 patients with small-bowel cancer had **multiple synchronous small-bowel tumors**; small-bowel cancer prevalence **10–16%**
   - **Half** of 24 International BMMRD Consortium patients developed **metachronous GI cancers**
 
@@ -123,7 +124,7 @@ By causative gene ([[wimmer-2014-c4cmmrd-criteria]], 146 reported patients):
 - **PMS2 — 58%** of patients (60% of families): the most common genotype. Low heterozygous penetrance → parents often undiagnosed LS carriers
 - **MSH6 and MLH1/MSH2 — the remaining ~40%, roughly equally split.** The reverse of LS, where most carriers have MLH1 or MSH2 mutations
 - **MSH6:** MSH6-LS cancers arise later than MLH1/MSH2-LS, so the child usually develops neoplasia before either parent [[usmstf-2017-bmmrd]]
-- Why PMS2/MSH6 predominate is open: reduced penetrance of heterozygous PMS2 may partly explain it ([[wimmer-2014-c4cmmrd-criteria]]); USMSTF asks whether biallelic MLH1/MSH2 is more often embryonic lethal, or low-penetrance PMS2/MSH6 mutations more prevalent than appreciated (Table 4)
+- Why biallelic PMS2/MSH6 are over-represented (relative to LS) is open: reduced penetrance of heterozygous PMS2 may partly explain it ([[wimmer-2014-c4cmmrd-criteria]]); USMSTF asks whether biallelic MLH1/MSH2 is more often embryonic lethal, or low-penetrance PMS2/MSH6 mutations more prevalent than appreciated (Table 4)
 
 ---
 
@@ -132,7 +133,7 @@ By causative gene ([[wimmer-2014-c4cmmrd-criteria]], 146 reported patients):
 *Workup: see [[colorectal-polyposis]].*
 
 - **[[lynch-syndrome]]** — monoallelic, autosomal dominant; cancer usually not before the fourth decade; MMR protein lost in tumor but **preserved in normal tissue** ([[usmstf-2017-bmmrd]], [[wimmer-2014-c4cmmrd-criteria]])
-- **[[familial-adenomatous-polyposis]]** — BMMRD colonic **oligopolyposis at 5–10 y** can be mistaken for FAP; **presumed FAP with café-au-lait macules and no *APC* mutation → re-evaluate for BMMRD** [[usmstf-2017-bmmrd]]
+- **[[familial-adenomatous-polyposis]]** — BMMRD colonic **oligopolyposis at 5–10 y** can be mistaken for FAP; **colon cancer + café-au-lait macules, presumed FAP but no *APC* mutation → re-evaluate for BMMRD** [[usmstf-2017-bmmrd]]
 - **[[mutyh-associated-polyposis]]** — also a recessive DNA-repair polyposis, usually at a different age; multiple pilomatricomas may also occur in MAP [[wimmer-2014-c4cmmrd-criteria]]
 - **[[polymerase-proofreading-associated-polyposis|Polymerase proofreading-associated polyposis]]** — in multiple adenomas <25 y without *APC*/*MUTYH* mutations, excluding *POLE*/*POLD1* hotspot mutations may also be considered [[wimmer-2014-c4cmmrd-criteria]]
 - **NF1** — BMMRD produces NF1-like stigmata (presumed somatic *NF1* mutations) [[usmstf-2017-bmmrd]]. **Clearly NF1-associated malignancy** (juvenile myelomonocytic leukaemia, malignant peripheral nerve sheath tumour) with NF1 signs → **test for *NF1* first** [[wimmer-2014-c4cmmrd-criteria]]
@@ -151,7 +152,7 @@ flowchart TD
     B -- "Yes (incl. NF1-associated malignancy with NF1 signs,<br/>or Chompret criteria)" --> C(["Test for that syndrome first"])
     B -- "No" --> D["IHC of 4 MMR proteins (preferred)<br/>and/or microsatellite instability (MSI)"]
     D -- "Protein loss in tumour<br/>and normal tissue" --> E["Targeted germline analysis<br/>of the indicated gene"]
-    D -- "No tumour tissue or<br/>IHC inconclusive" --> F["Analysis of all 4 MMR genes"]
+    D -- "No tumour tissue or<br/>IHC inconclusive" --> F["Consider analysis of<br/>all 4 MMR genes"]
     E -- "Biallelic mutations" --> G(["CMMRD confirmed"])
     F -- "Biallelic mutations" --> G
     class A start
@@ -168,7 +169,7 @@ flowchart TD
 
 ### Key Diagnostic Challenge: MMR IHC Interpretation
 
-- **BMMRD: MMR protein absent in normal (non-neoplastic) tissue as well as tumor.** LS: loss in tumor only. Pathologists expecting normal expression may misread it ([[usmstf-2017-bmmrd]], [[wimmer-2014-c4cmmrd-criteria]])
+- **BMMRD: MMR protein usually absent in normal (non-neoplastic) tissue as well as tumor.** LS: loss in tumor only. Pathologists expecting normal expression may misread it ([[usmstf-2017-bmmrd]], [[wimmer-2014-c4cmmrd-criteria]])
 - **Negative staining in tumor and surrounding normal cells is not a staining failure** — use an on-slide control from a different individual [[wimmer-2014-c4cmmrd-criteria]]
 - **Loss pattern points to the gene:** biallelic truncating PMS2 or MSH6 → isolated loss of that protein; MLH1 or MSH2 → combined MLH1/PMS2 or MSH2/MSH6 loss [[wimmer-2014-c4cmmrd-criteria]]
 - **Pitfall:** a missense mutation may leave IHC expression normal [[wimmer-2014-c4cmmrd-criteria]]
@@ -178,7 +179,7 @@ flowchart TD
 
 ### Germline Testing
 
-- **Targeted analysis preferred**, guided by IHC; **all four MMR genes** when tumor tissue is unavailable or IHC is inconclusive [[wimmer-2014-c4cmmrd-criteria]]
+- **Targeted analysis preferred**, guided by IHC; **consider all four MMR genes** when tumor tissue is unavailable or IHC is inconclusive [[wimmer-2014-c4cmmrd-criteria]]
 - **Both mutations must be shown** — confirming they sit on separate alleles can be difficult; homozygous and compound-heterozygous patients both occur [[usmstf-2017-bmmrd]]
 - **PMS2:** 20 nonfunctional pseudogenes with wild-type sequence can obscure true mutations, depending on sequencing strategy [[usmstf-2017-bmmrd]]; hybrid alleles with pseudogene *PMS2CL* need special care [[wimmer-2014-c4cmmrd-criteria]]
 - Variants of unknown significance occur; functional assays (lymphocyte tolerance to methylating agents, mutation signatures) **may ultimately become diagnostic** [[usmstf-2017-bmmrd]]
@@ -208,15 +209,8 @@ flowchart TD
 - **Urine cytology** is of no value for screening high-risk individuals
 - **[[hepatocellular-adenoma|Hepatic adenoma]]:** recognise it so it is not treated as metastatic disease — abdominal MRI distinguishes them; adenomatosis with nodules up to 5 cm occurs, natural history unknown
 
-**Where the two consortia differ** — USMSTF adopts the earlier start age each time:
-
-| Item | International BMMRD Consortium | European Consortium Care for CMMRD | USMSTF 2017 |
-|---|---|---|---|
-| Colonoscopy start | Age **6** | Age **8** | **Age 6**, annually |
-| Upper endoscopy + VCE start | Age **8** | Age **10** | **Age 8**, annually |
-| Urinalysis start | Age **10** | Age **20** | **Age 10**, annually |
-
-- Brain MRI and endometrial surveillance are **concordant** across both consortia
+- **Consortia differ on start age** — USMSTF adopts the International BMMRD Consortium's earlier ages; C4CMMRD starts colonoscopy at 8, upper endoscopy + VCE at 10, urinalysis at 20. Brain MRI and endometrial surveillance are **concordant**
+- **Adults:** no specific recommendations for adults with BMMRD; unclear which tumors keep rising with age [[usmstf-2017-bmmrd]]
 
 ### Surgical Management of Colorectal Neoplasia
 
@@ -230,13 +224,14 @@ flowchart TD
 
 ### Chemoprevention
 
-- **Aspirin:** USMSTF 2017 cites the LS data — **600 mg/day** in adults; those who took it **≥2 years** had a **>60% reduction in CRC incidence** (median age 45; no excess toxicity vs placebo). **Benefit in BMMRD is unknown** (different biology); the guideline proposes a controlled prevention trial rather than recommending aspirin [[usmstf-2017-bmmrd]]
-- Role, optimal dose and starting age of aspirin in BMMRD are open questions (USMSTF Table 4). LS aspirin evidence: [[lynch-syndrome]]
+- **Aspirin: benefit in BMMRD unknown** (different biology) — no recommendation; USMSTF proposes a controlled prevention trial [[usmstf-2017-bmmrd]]
+- LS data it cites: **600 mg/day** in adults for **≥2 years** → **>60% lower CRC incidence**; see [[lynch-syndrome]]
+- Optimal dose and starting age in BMMRD are open questions (USMSTF Table 4)
 
 ### Cancer Therapy Considerations
 
 - **Checkpoint inhibitors:** pembrolizumab (anti–programmed death-1 (PD-1) antibody) improved outcome in **78% of patients with MSI CRC** and gave **no benefit in CRC without MSI** — a preliminary observation; not yet applied systematically to BMMRD, though BMMRD patients are potential candidates [[usmstf-2017-bmmrd]]
-- **Temozolomide:** MMR-deficient cells are profoundly resistant to O6-methylating agents such as temozolomide → possible therapy failure and more second primary tumors [[wimmer-2014-c4cmmrd-criteria]]
+- **Temozolomide:** MMR-deficient cells are profoundly resistant to O6-methylating agents such as temozolomide → risk of therapy failure may be increased, and such drugs may raise second-primary risk [[wimmer-2014-c4cmmrd-criteria]]
 - Frameshift-peptide vaccination has been explored in LS adults, not in BMMRD [[usmstf-2017-bmmrd]]
 
 ### Genetic Counseling

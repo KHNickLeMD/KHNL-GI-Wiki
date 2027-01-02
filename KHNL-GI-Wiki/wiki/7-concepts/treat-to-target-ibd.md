@@ -3,13 +3,13 @@ title: "Treat-to-Target in IBD (STRIDE-II)"
 category: concept
 tags: [ibd, crohns, ulcerative-colitis, treat-to-target, stride, endoscopic-healing, calprotectin, crp, pediatric-ibd]
 created: 2026-09-09
-updated: 2026-11-30
-quality_reviewed: 2026-11-28
-verified: 2026-11-30
+updated: 2027-01-02
+quality_reviewed: 2027-01-02
+verified: 2027-01-02
 sources: [ioibd-2021-stride-ii, ecco-esgar-2025-ibd-diagnostics-monitoring-part-1]
 ---
 
-Treat-to-target framework for [[crohns-disease|Crohn's disease (CD)]] and [[ulcerative-colitis|ulcerative colitis (UC)]] from the International Organization for the Study of Inflammatory Bowel Disease (IOIBD) Selecting Therapeutic Targets in Inflammatory Bowel Disease (STRIDE)-II consensus: treat to defined objective targets, re-assess at a defined time, and change treatment when the target is not reached. Written for **clinical practice, not the trial setting**; adapt to the individual patient and local resources.
+Treat-to-target framework for [[crohns-disease|Crohn's disease (CD)]] and [[ulcerative-colitis|ulcerative colitis (UC)]] from the International Organization for the Study of Inflammatory Bowel Disease (IOIBD) Selecting Therapeutic Targets in Inflammatory Bowel Disease (STRIDE)-II consensus: treat to defined objective targets, re-assess at a defined time, and consider changing treatment when the target is not reached. Written for **clinical practice, not the trial setting**; adapt to the individual patient and local resources.
 
 ---
 
@@ -51,8 +51,8 @@ flowchart TD
 *[[ioibd-2021-stride-ii|IOIBD 2021 STRIDE-II]]*
 *IBD = inflammatory bowel disease · CRP = C-reactive protein · QoL = quality of life · CD = Crohn's disease · UC = ulcerative colitis*
 
-- **Timeline brackets differ between figure and statements.** The balloted statements call clinical response **immediate**, clinical remission **intermediate (medium-term)**, CRP/calprotectin normalization **intermediate**, and normal growth in children **long-term**; the figure puts symptomatic remission + CRP in the **short-term** bracket and normal growth in the **intermediate** bracket. The target table below follows the balloted wording.
-- The algorithm is a general scheme: elevated serum or fecal biomarkers may at times suffice to revise treatment; at other times endoscopy is needed to document extent and severity before a major treatment change.
+- **Figure and voted statements differ on timing:** the figure puts symptomatic remission + CRP in **short-term** and normal growth in **intermediate**; the statements call remission **intermediate** and growth **long-term**. The target table below follows the statements.
+- General scheme only: elevated serum or fecal biomarkers may at times suffice to revise treatment; at other times endoscopy is needed to document extent and severity before a major treatment change.
 
 ---
 
@@ -72,7 +72,7 @@ flowchart TD
 
 - **Time to each target varies by drug and mechanism of action** — see [[#Time to Target by Drug]].
 - Two candidate targets were **balloted and rejected**: absence of health-related **fatigue** (47% agreement) and absence of health-related **anxiety and depression** (37%). Fifteen recommendations were drafted; 13 were endorsed.
-- Well-being domains (fatigue, depression, anxiety, sexual dysfunction, body image) must still be factored into regular assessment even though they were not made formal targets.
+- Still assess fatigue, depression, anxiety, sexual dysfunction and body image regularly, although none is a formal target.
 
 ### Fecal Calprotectin — Which Cutoff
 
@@ -83,16 +83,32 @@ flowchart TD
 > [!pitfall] 100–250 μg/g is a gray zone in CD
 > In CD, given FC's low reliability, values of 100–250 μg/g are a gray zone, and even values **<600 μg/g** can still be associated with minimal inflammation ([[ioibd-2021-stride-ii]]).
 
-- **CD:** FC generally outperforms CRP — pooled **sensitivity 82%, specificity 72%, area under the curve (AUC) 0.84** for reflecting endoscopic activity. Elevated FC → **53%–83% probability of relapse over the next 2–3 months**. FC measured **12 weeks** after starting treatment predicts long-term clinical outcomes. The systematic review and Delphi process supported **150 μg/g to identify endoscopic healing** in CD.
-- **UC, post-induction FC:** **≤168 μg/g** → sustained clinical response at 1 year (sensitivity 83%, specificity 74%); **≤121 μg/g** → endoscopic healing (sensitivity 79%, specificity 57%). Two FC measurements **1 month apart** may best predict flares before symptoms.
-- **CRP** has the opposite profile — higher specificity, low sensitivity; normal CRP after starting treatment = a minimal obligatory short- to medium-term target, insufficient for the longer term. In CD: low CRP is associated with reduced relapse risk (**AUC 0.70–0.72**); **CRP normalization at 8–14 weeks** predicts remission at 1 year and [[anti-tnf-agents|anti–tumor necrosis factor (TNF)]] success at 2 years; **CRP >5 mg/dL at week 22** predicts secondary loss of response to anti-TNF.
-- **Combining targets beats any single one** ("the more the merrier"): CRP + FC together outperformed FC alone for predicting endoscopic healing after 48 weeks of adalimumab (CALM post hoc); adding CRP to FC raised specificity for mucosal inflammation from **87% to 100%**; combined lack of ulcerations *and* clinical remission (deep remission) was associated with fewer treatment adjustments, hospitalizations, and surgeries than endoscopic healing alone (EXTEND post hoc).
+- **CD:**
+  - FC generally outperforms CRP for endoscopic activity: pooled **sensitivity 82%, specificity 72%, area under the curve (AUC) 0.84**.
+  - Elevated FC → **53%–83% probability of relapse over the next 2–3 months**.
+  - FC **12 weeks** after starting treatment predicts long-term clinical outcomes.
+  - Systematic review and Delphi process supported **150 μg/g to identify endoscopic healing**.
+- **UC, post-induction FC:**
+  - **≤168 μg/g** → sustained clinical response at 1 year (sensitivity 83%, specificity 74%).
+  - **≤121 μg/g** → endoscopic healing (sensitivity 79%, specificity 57%).
+  - Two measurements **1 month apart** may best predict flares before symptoms.
+- **CRP:** higher specificity, low sensitivity.
+  - Normal CRP after starting treatment = minimal obligatory short- to medium-term target, insufficient longer term.
+  - In CD, low CRP → lower relapse risk (**AUC 0.70–0.72**); **normalization at 8–14 weeks** predicts remission at 1 year and [[anti-tnf-agents|anti–tumor necrosis factor (TNF)]] success at 2 years.
+  - In CD, **CRP >5 mg/dL at week 22** predicts secondary loss of response to anti-TNF.
+- **Combining targets beats any single one:**
+  - CRP + FC outperformed FC alone for predicting endoscopic healing after 48 weeks of adalimumab (CALM post hoc).
+  - Adding CRP to FC raised specificity for mucosal inflammation from **87% to 100%**.
+  - No ulcerations *plus* clinical remission (deep remission) → fewer treatment adjustments, hospitalizations and surgeries than endoscopic healing alone (EXTEND post hoc).
 
 ### Endoscopic Healing — How to Assess
 
 - **Sigmoidoscopy or [[colonoscopy]].** When not feasible, alternatives **in CD** are **[[capsule-endoscopy|capsule endoscopy]]** or **[[device-assisted-enteroscopy|balloon enteroscopy]]**. *(agreement 8.3 / 86, Rec 8)*
 - Score definitions and the full index tables live on [[ibd-endoscopic-scoring]].
-- The supportive text carries a second, slightly different set of definitions that "prevailed" in the systematic review and Delphi group: **endoscopic response = >50% decrease in SES-CD or Crohn's Disease Endoscopic Index of Severity (CDEIS)**; **endoscopic remission = SES-CD ≤2 points, or CDEIS <3 and lack of ulcerations** (including aphthous ulcers). The balloted **SES-CD <3 points** is the target stated above.
+- CD: endoscopic healing suits the longer term; in the short term, endoscopic response may suffice.
+- CD definitions that prevailed in the systematic review and Delphi group (the voted target remains **SES-CD <3 points** or no ulcerations):
+  - **Endoscopic response:** >50% decrease in SES-CD or Crohn's Disease Endoscopic Index of Severity (CDEIS).
+  - **Endoscopic remission:** SES-CD ≤2 points, or CDEIS <3 and lack of ulcerations (including aphthous ulcers).
 - In UC, endoscopic healing "is commonly defined as **MES ≤1**, but complete endoscopic healing (**MES 0**) is associated with superior disease outcomes."
 
 ---
@@ -115,7 +131,7 @@ The **ultimate** target may be complete deep healing (clinical remission + compl
 
 ## Monitoring Schedule
 
-STRIDE-II sets the targets but no monitoring calendar. The European [[ecco-esgar-2025-ibd-diagnostics-monitoring-part-1|European Crohn's and Colitis Organisation (ECCO)–ESGAR–ESP–IBUS 2025 guideline, Part 1]] gives one, built on clinical, biomarker, endoscopic and intestinal ultrasound (IUS) or MRE assessment. It is non-US guidance and fills a gap only. Evidence level (EL) and agreement % are as printed.
+STRIDE-II sets the targets but no monitoring calendar. A European (non-US) [[ecco-esgar-2025-ibd-diagnostics-monitoring-part-1|guideline, Part 1 (2025)]], from the European Crohn's and Colitis Organisation (ECCO), European Society of Gastrointestinal and Abdominal Radiology (ESGAR), European Society of Pathology (ESP) and International Bowel Ultrasonography Group (IBUS), gives one. It combines patient-reported outcomes (PRO), biomarkers, endoscopy and intestinal ultrasound (IUS) or MRE. EL = evidence level; % = agreement.
 
 ```mermaid
 flowchart TD
@@ -138,7 +154,7 @@ flowchart TD
 |---|---|---|
 | Tools | Clinic (PRO) **and** biomarkers (FC) **and/or** IUS | Clinic (PRO) **and** biomarkers (CRP and/or FC) **and** cross-sectional imaging (IUS or MRE) |
 | Endoscopy | Only if findings are discordant, when considering treatment withdrawal, and for dysplasia surveillance | Same as UC |
-| Recommendation | Rec 9 (EL3, 94%): monitor for relapse based on risk stratification. The box gives no interval; the 6–12 months comes from Figure 3 | Rec 14 (EL3, 86%): proactive monitoring every 6–12 months |
+| Recommendation | Rec 9 (EL3, 94%): suggests monitoring for relapse based on risk stratification; no interval in the statement (6–12 months is from Figure 3) | Rec 14 (EL3, 86%): suggests proactive monitoring every 6–12 months |
 
 *Monitoring of IBD in clinical remission*
 *Source: redrawn from Figure 3 of the ECCO-ESGAR-ESP-IBUS 2025 Part 1 guideline (Recs 9, 14)*
@@ -148,15 +164,16 @@ flowchart TD
 - **Deeper healing (ECCO Rec 13, 92%):**
   - Transmural remission in CD, independent of endoscopic remission, is associated with better long-term outcomes (EL3).
   - UC with histological activity despite endoscopic remission has a higher relapse risk (EL4).
-  - Treatment adjustment to reach these goals "might be considered" (EL5).
+  - Treatment adjustment and re-evaluation to achieve these goals "might be considered" (EL5).
 
 ---
 
 ## Time to Target by Drug
 
-Mean number of **weeks** required to achieve each goal after starting treatment, from the Delphi-like process and the systematic review — i.e. how many weeks to allow between starting a treatment and assessing each target.
+Mean **weeks** from treatment start to each goal (Delphi-like process + systematic review), i.e. how long to allow before assessing each target.
 
-*This table was **not voted on** — it "portrays cumulative evidence and expert opinion rather than practice recommendations," and the paper's own note reads: "Given the paucity of high-quality scientific data, the data in this table should be considered merely as a rough estimate of experts' opinion."*
+- **Not voted on:** cumulative evidence and expert opinion, not practice recommendations.
+- Given the paucity of high-quality data, treat the numbers "merely as a rough estimate of experts' opinion."
 
 **Crohn's disease** (n = 39)
 
@@ -189,33 +206,21 @@ Mean number of **weeks** required to achieve each goal after starting treatment,
 
 ## What Changed from STRIDE-I
 
-- **Confirmed** the STRIDE-I long-term targets of **clinical remission and endoscopic healing**.
-- **Added** clinical response and remission, plus **normalization of CRP**, as immediate and short-term targets.
-- **Added** reduction of fecal calprotectin to an acceptable range as a **formal intermediate target**.
-- **Added** restoration of **quality of life** and **absence of disability** to endoscopic healing as long-term targets.
-- **Added pediatric targets** — different measuring scales (PCDAI, wPCDAI, PUCAI) and **restoration of normal growth** as a formal target.
-- **Introduced time-to-target estimates** — time to expected response, remission, and endoscopic healing with each treatment.
-- **Newly recognized** transmural healing in CD and histological healing in UC as important **adjunctive measures** — not endorsed as formal targets.
+- **Kept:** clinical remission and endoscopic healing as long-term targets.
+- **Added:** clinical response and remission, plus **CRP normalization**, as immediate and short-term targets.
+- **Added:** calprotectin reduction to an acceptable range as a **formal intermediate target**.
+- **Added:** restored **quality of life** and **absence of disability** as long-term targets.
+- **Added:** pediatric targets (PCDAI, wPCDAI, PUCAI) and **normal growth**.
+- **Added:** estimated time to target by treatment.
+- **Newly recognized:** transmural healing (CD) and histological healing (UC) as **adjunctive measures**, not formal targets.
 
 ---
 
 ## How the Statements Were Rated
 
-- Systematic review picking up where STRIDE-I ended (end of 2013) and running to **July 2019**: **11,278 abstracts** screened (6,223 CD, 5,055 UC) → **1,005 full texts** (413 CD, 592 UC) → **435 manuscripts included** (297 CD, 138 UC), run in parallel with a Delphi-like process among the 89 IOIBD members.
-- Concept elicitation survey: **39 of 89 (44%)** members. Final voting: **70 of 89 invited (79%)**.
-- **Endorsement threshold:** ≥75% of participants scoring the statement **7 to 10** on a 10-point scale (1 = do not agree at all, 10 = agree completely). Statements failing after 2 rounds were excluded.
-- The published "strength of recommendation" figure is the **mean agreement score of all responders on that 1–10 scale**. No Grading of Recommendations Assessment, Development and Evaluation (GRADE) certainty-of-evidence rating or strength label is assigned anywhere in the document.
-- Delphi ranking of short-term goals by importance (1 = most important, 5 = least; mean scores, STRIDE-II Table 1):
-
-| Goal | CD (n = 39) | UC (n = 36) |
-|---|---|---|
-| Clinical remission | 1.8 | 2.3 |
-| Clinical response | 2.2 | 2.4 |
-| Endoscopic response | 2.1 | 2.4 |
-| Normalization of CRP/ESR | 2.2 | 2.7 |
-| Normalization of calprotectin | 2.6 | 2.7 |
-| Histological healing | 3.4 | 2.7 |
-| Transmural healing | 3.1 | 4.2 |
+- Basis: systematic review (end of 2013 to **July 2019**; 435 manuscripts included) plus a Delphi-like process; **70 of 89** invited IOIBD members voted.
+- **Endorsement:** ≥75% of voters scoring **7–10** (1 = do not agree at all, 10 = agree completely); statements failing after 2 rounds were excluded.
+- Published "strength of recommendation" = **mean agreement score** on that scale. No Grading of Recommendations Assessment, Development and Evaluation (GRADE) certainty or strength label is assigned.
 
 ---
 
@@ -223,10 +228,10 @@ Mean number of **weeks** required to achieve each goal after starting treatment,
 
 | Domain | Gap |
 |---|---|
-| **Patient-reported outcomes** | PRO2 for CD and UC were assembled from existing measures as a temporary means of meeting regulatory requirements in trials — not the product of stringent psychometric development and evaluation |
-| **Health-related quality of life** | Current instruments were built as research tools and are too cumbersome for routine clinical practice; a shorter validated tool is needed |
-| **Histology and transmural healing** | It is unclear whether these are significant enough to justify the increased treatment needed to reach them — the reason neither was selected as a formal target |
-| **Endoscopic healing** | **The thresholds defining endoscopic remission and response remain un-validated** |
+| **Patient-reported outcomes** | PRO2 was assembled from existing measures to meet regulatory trial requirements; not psychometrically developed |
+| **Health-related quality of life** | Instruments are research tools, too cumbersome for routine practice |
+| **Histology and transmural healing** | Unclear whether the benefit justifies the extra treatment needed to reach them |
+| **Endoscopic healing** | **Thresholds for endoscopic remission and response remain un-validated** |
 
 ---
 
