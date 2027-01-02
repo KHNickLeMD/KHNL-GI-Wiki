@@ -3,16 +3,16 @@ title: "Electrosurgery in Therapeutic Endoscopy"
 category: concept
 tags: [electrosurgery, electrocautery, esu, current-density, monopolar, bipolar, soft-coagulation, endocut, dispersive-pad, third-space-endoscopy]
 created: 2026-09-03
-updated: 2026-11-28
-quality_reviewed: 2026-11-28
-verified: 2026-11-28
+updated: 2027-01-02
+quality_reviewed: 2027-01-02
+verified: 2027-01-02
 sources: [aga-2026-electrosurgery]
 ---
 
-Conversion of high-frequency alternating current from an **electrosurgical unit (ESU)** into thermal energy at target tissue. Home for electrosurgical principles, settings and safety used in [[polypectomy]], [[endoscopic-mucosal-resection|endoscopic mucosal resection (EMR)]], [[endoscopic-submucosal-dissection|endoscopic submucosal dissection (ESD)]], [[ercp|sphincterotomy]] and [[argon-plasma-coagulation|argon plasma coagulation (APC)]]. Per [[aga-2026-electrosurgery]]: 13 Best Practice Advice (BPA) statements, **no formal evidence grades** (no systematic reviews performed).
+Conversion of high-frequency alternating current from an **electrosurgical unit (ESU)** into thermal energy at target tissue. Home for electrosurgical principles, settings and safety used in [[polypectomy]], [[endoscopic-mucosal-resection|endoscopic mucosal resection (EMR)]], [[endoscopic-submucosal-dissection|endoscopic submucosal dissection (ESD)]], [[ercp|sphincterotomy]] and [[argon-plasma-coagulation|argon plasma coagulation (APC)]]. Per the American Gastroenterological Association (AGA) clinical practice update (CPU) [[aga-2026-electrosurgery]]: 13 Best Practice Advice (BPA) statements, **no formal evidence grades** (no systematic reviews).
 
 > [!pearl] The dial is only one input
-> Tissue effect follows **current density**; device, technique and tissue all change it — so **changing ESU settings alone may not achieve the desired tissue effect** (BPA 3, [[aga-2026-electrosurgery]]); so does a gas vs fluid environment (BPA 8).
+> Tissue effect follows **current density**, which device, technique and tissue also change — **changing ESU settings alone may not achieve the desired effect** (BPA 3, [[aga-2026-electrosurgery]]).
 
 ## Contents
 - [[#Principles]]
@@ -55,7 +55,7 @@ Conversion of high-frequency alternating current from an **electrosurgical unit 
 | **Voltage (V)** | Force that pushes current through the circuit | volts (V) |
 | **Power (P)** | Energy transferred in a circuit per unit time; **P = V × I** or **V²/R** | watts (W) |
 | **Ohm's law** | Current is directly proportional to voltage and inversely proportional to resistance: **I = V/R** | — |
-| **Current density (D)** | **D = intensity (amperes) / area (cm²)** — *inversely proportional to contact surface area* | A/cm² |
+| **Current density (D)** | **D = intensity (amperes) / area (cm²)** | A/cm² |
 
 ### Tissue Effect — Cut vs Coagulation
 
@@ -67,14 +67,14 @@ Determined by the **rapidity, amplitude, and depth** of heating:
 | **<100°C** | Proteins denature → tissue desiccation | **Coagulation** |
 
 - **Cutting wants high current density**; coagulation wants **lower** current density.
-- ESU pedals: **yellow left pedal = cut; blue right pedal = coagulation.**
+- ESU pedals: **yellow left = cut; blue right = coagulation.**
 - "Blended" currents modulate duty cycle and crest factor to give intermediate degrees of each.
 
 ### Waveforms — Duty Cycle and Crest Factor
 
 - **Duty cycle** = time energy is actively delivered in each waveform. **Higher duty cycle → more cutting, less coagulation.**
 - **Crest factor (CF)** = peak voltage relative to average voltage. **Higher voltage spikes force current through high impedance → deeper tissue effect.**
-- Manufacturers name settings differently, but the governing concepts are the same — most settings differ in duty cycle and CF; know your own ESU and its settings (BPA 2).
+- Manufacturers name settings differently, but the concepts are the same; know your own ESU and its settings (BPA 2).
 
 | Waveform | CF | Duty cycle | Peak voltage (Vp) | Tissue effect |
 |---|---|---|---|---|
@@ -86,7 +86,7 @@ Determined by the **rapidity, amplitude, and depth** of heating:
 *Cut-vs-coagulation effect by waveform*
 *Source: redrawn from Figure 1 of the AGA 2026 CPU*
 *[[aga-2026-electrosurgery|AGA 2026 CPU: Electrosurgery in Therapeutic Endoscopy]]*
-*CF = crest factor · Vp = peak voltage · CPU = clinical practice update*
+*CF = crest factor · Vp = peak voltage · AGA = American Gastroenterological Association · CPU = clinical practice update*
 
 ### Monopolar vs Bipolar
 
@@ -102,14 +102,14 @@ Determined by the **rapidity, amplitude, and depth** of heating:
 
 - **Small contact → high density → better cutting**, less heating of surrounding tissue (thin **monofilament** vs thick **braided** snare).
 - **Large contact → low density → slower heating.** Useful in [[endoscopic-hemostasis|hemostasis]]: coagulation forceps / larger-diameter probes **coapt the vessel**, cut blood flow and prevent the **heat-sink effect**.
-- But heat ∝ power dissipated, so **large contact also injures adjacent tissue more**. Even for coagulation, small contact (selectively grasp the vessel, **tent it away**) limits collateral injury.
+- But heat ∝ power dissipated, so **large contact carries higher risk of adjacent injury**. Even for coagulation, small contact (selectively grasp the vessel, **tent it away**) may reduce collateral injury.
 
 ### Tissue Resistance Is Not Constant
 
 - **By gastrointestinal (GI) segment:** lower in the **esophagus**, higher in the **colon**.
 - **By wall layer, least → highest resistance:** **submucosa < mucosa < muscularis propria**.
-- **During the procedure:** resistance *rises* as tissue desiccates (e.g. progressively during snare polypectomy).
-- By Ohm's law, as resistance rises **current falls unless voltage rises** — the problem microprocessor-controlled generators exist to solve.
+- **During the procedure:** resistance changes, often *rising* (e.g., desiccation during snare polypectomy).
+- Rising resistance → **current falls unless voltage rises** (Ohm's law).
 
 ---
 
@@ -122,12 +122,11 @@ Determined by the **rapidity, amplitude, and depth** of heating:
 | Behavior | Selected **power output stays constant** regardless of changing tissue properties | **Output adjusts to tissue impedance**, holding **voltage constant** |
 | Consequence | Voltage fluctuates → **variable tissue effect, higher collateral thermal injury risk** | More consistent and precise tissue effect |
 
-- Device, technique and tissue may matter as much as or more than generator settings → **individualize and adjust settings in real time**.
-- Limits how far trial evidence generalizes — see [[#Polypectomy]].
+- Device, technique, patient and tissue may matter as much as or more than generator settings → **individualize and adjust in real time**.
 
 ### Settings by Indication and Manufacturer
 
-[[aga-2026-electrosurgery]] Table 2 — **reference values only**; they vary with the device (coagulation grasper size, knife/snare wire diameter), technique, and patient/tissue → **contact the manufacturer for case-by-case guidance**.
+[[aga-2026-electrosurgery]] Table 2 — **reference values only**; vary with device (coagulation grasper size, knife/snare wire diameter), technique, patient and tissue → **contact the manufacturer case by case**.
 
 | Indication | Olympus ESG 300 | ConMed Beamer CE200 | ERBE VIO 300D / VIO3 |
 |---|---|---|---|
@@ -139,13 +138,13 @@ Determined by the **rapidity, amplitude, and depth** of heating:
 
 ### Factors That Change Tissue Effect at a Fixed Setting
 
-The reason BPA 3 exists — every row below moves current density without touching the dial ([[aga-2026-electrosurgery]] Table 3):
+Variables behind BPA 3 ([[aga-2026-electrosurgery]] Table 3):
 
 | Variable | Direction of effect |
 |---|---|
 | **Duration of activation** | Use the **shortest activation time** that achieves the desired effect |
 | **Pressure/tension of electrode on tissue** | **More pressure → lower current density** → less cutting, more coagulation |
-| **Speed of electrode movement** | **Slower** (e.g. slow snare closure) → **more coagulation, less cutting** |
+| **Speed of electrode movement** | **Slower** (e.g., slow snare closure) → **more coagulation, less cutting** |
 | **Electrode material/structure** | **Monofilament → more cutting**; **braided → more coagulation** |
 | **Electrode surface area** | **Thin → more cutting**; thicker → more coagulation |
 | **Coagulum/eschar on the electrode** | Raises resistance → **lower current density, less precision**; can spark and even flame the eschar |
@@ -157,7 +156,7 @@ The reason BPA 3 exists — every row below moves current density without touchi
 
 ## Patient and Team Safety
 
-ESU malfunction is uncommon; **most ESU-associated adverse events are operator- or device-related.**
+ESU complications are uncommon; **most are operator- or device-related.**
 
 ### Pre-Procedure Timeout and Room Setup
 
@@ -165,9 +164,9 @@ BPA 4 — whole team (endoscopist, room nurse, technician, anesthesia); Figure 2
 
 - **Pre-procedure timeout to review electrosurgery safety** (strongly advised).
 - **ESU positioned** so the display showing power settings is **clearly visible and within reach**.
-- **Activation pedals/foot equipment aligned the same way every time** → avoids stepping on the wrong pedal.
+- **Activation pedals/foot equipment aligned the same way every time** → reduces the risk of stepping on the wrong pedal.
 - **ESU on "standby"**; devices insulated and **disconnected from the active cord** when not in use or between applications → prevents unintentional activation.
-- **Closed-loop communication** before ESU activation and during troubleshooting: acknowledge each step by verbal confirmation, clarify when needed, verify the task was interpreted correctly before executing.
+- **Closed-loop communication** before ESU activation and during troubleshooting: acknowledge each step verbally, clarify when needed, verify correct interpretation before executing.
 
 ### Dispersive Electrode (Return Pad)
 
@@ -177,7 +176,7 @@ Required for any **monopolar** device to complete the circuit.
 - Over **muscular areas with good blood supply**: **thigh, flank, upper arm**.
 - **Avoid** poor-dispersion sites: **scars, bony protuberances, excessive hair, tattoos, implants**, moisture/sweat; **shave body hair** at the chosen site for uniform contact.
 - **Pad size** set primarily by **patient size and weight** (Figure 2: age and weight).
-- **Dual-pad system** for **larger patients** or **high-power settings** — maximizes dispersal surface area.
+- Consider a **dual-pad system** for **larger patients** or **high-power settings** (more dispersal area).
 
 ### Implantable Cardiac Devices
 
@@ -186,8 +185,9 @@ Pacemakers and cardioverter-defibrillators may react to ESU signals with **pacin
 - **Mandatory preoperative assessment:** device **manufacturer**, **model**, **location**, and whether the patient is **device-dependent**; consult cardiology and/or the manufacturer when indicated.
 - **Dispersive pad placed so current does not flow through or near the device or leads.**
 - **Preferentially use multipolar electrocautery when feasible** (Figure 2: consider a bipolar device in patients with implantable defibrillators).
-- **Continuously monitor cardiac devices** during the procedure; **resuscitation equipment readily available**.
-- No GI society consensus exists; these general recommendations cite the Heart Rhythm Society (HRS)/American Society of Anesthesiologists (ASA) perioperative consensus.
+- **Continuously monitor cardiac devices**; **resuscitation equipment readily available**.
+- Figure 2 protocols also cover **other implantable devices** (e.g., neurostimulators).
+- No GI society consensus exists; general recommendations cite the Heart Rhythm Society (HRS)/American Society of Anesthesiologists (ASA) perioperative consensus.
 
 ---
 
@@ -196,9 +196,9 @@ Pacemakers and cardioverter-defibrillators may react to ESU signals with **pacin
 The environment changes tissue effect (BPA 8):
 
 - Electrode immersed in **conductive fluid** → contact impedance falls → **energy dissipates** → peak voltage drops → **predominantly coagulation effect** (cutting needs relatively high voltage to spark underwater).
-- **Designated settings — usually higher power output — needed underwater** for the intended cut and/or coagulation; consult the ESU manufacturer for specific settings.
+- **Designated settings (usually higher power) are typically needed** underwater for the intended cut/coagulation; consult the ESU manufacturer.
 - **Saline preferred over water** for immersion EMR/ESD → mitigates **water intoxication syndrome** (rare, serious **dilutional hyponatremia**; prolonged procedures or large resections).
-- How these environments affect electrosurgical performance needs further study.
+- Effects of these environments need further study.
 
 ---
 
@@ -209,7 +209,7 @@ The environment changes tissue effect (BPA 8):
 *Technique selection by lesion size and morphology lives on [[polypectomy]]; only the current choice is here.*
 
 - **Either a cut- or a coagulation-predominant current can be considered** for colorectal polyp resection — **no clear difference in serious adverse events, complete resection rate, or recurrence** (BPA 5).
-- Randomized controlled trial (RCT) cited for BPA 5 — blended cut (EndoCut Q effect 2, duration 1, interval 4; ERBE) vs coagulation (forced coagulation effect 2, 25 W; ERBE); no significant difference in complete resection or recurrence:
+- Randomized controlled trial (RCT) behind BPA 5, in EMR — blended cut (EndoCut Q effect 2, duration 1, interval 4; ERBE) vs forced coagulation (effect 2, 25 W; ERBE); no significant difference in complete resection or recurrence:
 
 | Outcome | Cut (blended) | Coagulation | P |
 |---|---|---|---|
@@ -218,7 +218,6 @@ The environment changes tissue effect (BPA 8):
 | Delayed bleeding | 5.0% | 5.7% | .84 |
 
 - **Generalizability limit:** trial used a **microprocessor-controlled** ESU that adjusts for tissue resistance → results **may not apply to older ESUs**.
-- Two earlier retrospective studies had linked cut current to immediate bleeding and coagulation current to delayed bleeding; the RCT found no difference in severe adverse events or delayed bleeding.
 - **Large pedunculated polyps → hot instead of cold snare should be strongly considered** (BPA 6): stalk vessels bleed on transection; current may facilitate resection without compromising margins or histopathology.
   - **Coagulation-predominant waveform may be preferable** to seal stalk vessels before transection.
   - **Snare across the mid-stalk, not close to the base** → avoids excessive thermal injury to the colonic wall.
@@ -236,15 +235,15 @@ The environment changes tissue effect (BPA 8):
 **Soft coagulation** = continuous, **low-voltage (<200 Vp)** sinusoidal waveform, **no sparks** → coagulates large vessels with reduced risk of inadvertent cutting. Direct contact → effect localized and relatively superficial *at first*.
 
 > [!pitfall] Low voltage can still perforate (BPA 9)
-> Coagulum and rising impedance during desiccation make the ESU **maintain or increase power over time** — prolonged application or grasping too much tissue → **deep thermal injury and delayed perforation** ([[aga-2026-electrosurgery]]).
+> Coagulum and rising impedance during desiccation can prompt the ESU to **maintain or increase power over time** — prolonged application or grasping too much tissue can cause **deep thermal injury**, risking **delayed perforation** ([[aga-2026-electrosurgery]]).
 
 - Treat **only the target vessel or bleeding point**, with **coaptation** → higher current density, better hemostasis, less collateral injury.
-- After grasping with forceps, **gentle traction away from the underlying layers** → less deep thermal transmission and delayed-perforation risk.
+- After grasping with forceps, **gentle traction away from the underlying layers** may reduce deep thermal transmission and delayed-perforation risk.
 - Ablating with soft coagulation (e.g., STSC): **snare tip on the mucosal surface only**, avoid the **muscularis propria**, stop once the mucosal surface is ablated.
 
 ### Hot Forceps Avulsion for Non-Lifting Fibrosis
 
-BPA 10: hot forceps avulsion with a **cutting current** = effective adjunct for focal visible neoplasia with **non-lifting submucosal fibrosis** (prior biopsy, incomplete resection, tattoo) that resists snare resection. Indication and steps also on [[endoscopic-mucosal-resection]].
+BPA 10: hot forceps avulsion with a **cutting current** can be an effective adjunct for focal visible neoplasia with **non-lifting submucosal fibrosis** (prior biopsy, incomplete resection, tattoo). Indication and steps also on [[endoscopic-mucosal-resection]].
 
 - **Predominant cutting current** (e.g., **EndoCut I, effect 3, duration 1, interval 3; ERBE**) to mechanically pull the tissue off.
 - Fibrosis = **poor conductivity, high impedance** → grasp a **small surface area** to keep current density high.
@@ -270,15 +269,15 @@ BPA 13 — optimize tissue effect, minimize off-target damage; mainly monopolar.
 
 | Situation | What to use | Why |
 |---|---|---|
-| **Fibrotic tissue** (low water content, high resistance) | **Cut current** | Avoids the excessive adjacent thermal injury that high-peak-voltage coagulation current causes |
+| **Fibrotic tissue** (low water content, high resistance) | **Cut current** | Reduces the risk of excessive adjacent thermal injury from high-peak-voltage coagulation current |
 | **Submucosal dissection** generally | **Either cutting or coagulation** current | Choice depends on endoscopist preference, GI location, and tissue characteristics |
-| **Preemptive hemostasis, small-caliber vessels** | **Shaft of the ESD knife at low power — 10 W forced coagulation** | Lower current density → seals rather than cuts through the vessel |
-| **Vessels wider than the widest part of the knife**, especially **arteries** | **Coagulation forceps** | Preferred (reason not stated) |
+| **Preemptive hemostasis, small-caliber vessels** | **Shaft of the ESD knife at low power (e.g., 10 W forced coagulation)**, often adequate | Lower current density → less risk of cutting through the vessel |
+| **Vessels wider than the widest part of the knife**, especially **arteries** | **Coagulation forceps** (preferred) | — |
 | **Underwater dissection** | **Higher cutting settings**; **higher-power coagulation** for preemptive hemostasis | Current disperses underwater → lower current density than in air or CO₂ |
 
 > [!howto] Preemptive sealing of a small vessel
 > 1. **"Skeletonize"** the vessel — isolate it from surrounding tissue for better knife contact.
-> 2. **Gentle pressure with the widest part of the knife (shaft)** at the low-power setting above → seals the vessel, reduces flow, avoids the heat-sink effect ([[aga-2026-electrosurgery]]).
+> 2. **Gentle pressure with the widest part of the knife (shaft)** → seals the vessel, reduces flow, avoids the heat-sink effect ([[aga-2026-electrosurgery]]).
 
 ---
 

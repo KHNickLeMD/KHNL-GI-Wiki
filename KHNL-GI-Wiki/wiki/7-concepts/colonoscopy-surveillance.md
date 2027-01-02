@@ -3,9 +3,9 @@ title: "Colonoscopy Surveillance Intervals"
 category: concept
 tags: [colonoscopy, surveillance, adenoma, serrated-polyp, crc-screening, polypectomy]
 created: 2026-06-01
-updated: 2026-11-28
-quality_reviewed: 2026-11-28
-verified: 2026-11-28
+updated: 2027-01-02
+quality_reviewed: 2027-01-02
+verified: 2027-01-02
 sources: [usmstf-2020-followup-colonoscopy, aga-2026-surveillance-older-adults, aga-2021-ibd-colorectal-dysplasia]
 ---
 
@@ -24,14 +24,18 @@ sources: [usmstf-2020-followup-colonoscopy, aga-2026-surveillance-older-adults, 
 
 ## Overview
 
-Post-[[colonoscopy]] surveillance intervals after [[polypectomy]] are set by the number, size, and histology of polyps found, per US Multi-Society Task Force (USMSTF) 2020 ([[usmstf-2020-followup-colonoscopy]]). Key 2020 change from 2012: 1-2 small tubular adenomas extended to **7-10 years**. In a cohort of 1,251,318 average-risk adults, a normal screening colonoscopy carried a **46% relative reduction in incident [[colorectal-cancer|colorectal cancer (CRC)]]** (hazard ratio [HR] 0.54; 95% confidence interval [CI] 0.31–0.94) and an **88% relative reduction in fatal CRC** (HR 0.12; 95% CI 0.02–0.82) through the 10-year follow-up window; reduced risk persisted to 12 years. For the screening decision that precedes the first polypectomy (start/stop ages, modality choice, family-history stratification), see [[colorectal-cancer-screening]].
+Post-[[colonoscopy]] surveillance intervals after [[polypectomy]] are set by the number, size, and histology of polyps found, per US Multi-Society Task Force (USMSTF) 2020 ([[usmstf-2020-followup-colonoscopy]]).
+
+- Changes from 2012: 1–2 tubular adenomas <10 mm **5–10 → 7–10 y**; 3–4 tubular adenomas <10 mm **3 → 3–5 y**; >10 adenomas **<3 → 1 y**
+- Normal screening colonoscopy: **46% lower incident** and **88% lower fatal** [[colorectal-cancer|colorectal cancer (CRC)]] risk through 10 y (cohort of average-risk adults)
+- Screening decision before the first polypectomy (start/stop ages, modality, family history): [[colorectal-cancer-screening]]
 
 ## Who These Intervals Do NOT Apply To
 
 The tables below are for **average-risk** adults only — defined as absence of all of the following. In these groups, favor the shortest interval indicated by either the underlying condition or the polyp findings:
 
 - Hereditary CRC syndrome (e.g. [[lynch-syndrome]], [[familial-adenomatous-polyposis|familial adenomatous polyposis (FAP)]]) or any hereditary cancer syndrome
-- [[inflammatory-bowel-disease|Inflammatory bowel disease (IBD)]] — IBD dysplasia surveillance is a separate strategy (who/when and the **1–5 y risk-stratified interval table** on [[ulcerative-colitis]] and [[crohns-disease]]; chromoendoscopy technique on [[colonoscopy]]). Post-polypectomy intervals in this page's grid do **not** apply. Note the carve-out: **isolated ileal Crohn's disease without colonic inflammation gets CRC screening with colonoscopy as for the average-risk population**, not IBD surveillance ([[aga-2021-ibd-colorectal-dysplasia]] Figure 2 note).
+- [[inflammatory-bowel-disease|Inflammatory bowel disease (IBD)]] — IBD dysplasia surveillance is a separate strategy (who/when and the **1–5 y risk-stratified interval table** on [[ulcerative-colitis]], linked from [[crohns-disease]]; chromoendoscopy technique on [[colonoscopy]]). Post-polypectomy intervals in this page's grid do **not** apply, except where polyp findings would give a shorter interval. Note the carve-out: **isolated ileal Crohn's disease without colonic inflammation gets CRC screening with colonoscopy as for the average-risk population**, not IBD surveillance ([[aga-2021-ibd-colorectal-dysplasia]] Figure 2 note).
 - [[serrated-polyposis-syndrome|Serrated polyposis syndrome]]
 - [[polypectomy|Malignant polyp]]
 - Personal history of CRC
@@ -48,7 +52,12 @@ All intervals **assume a high-quality exam**, defined by all four:
 | Adequate adenoma detection rate (ADR) | ≥30% in men and ≥20% in women |
 | Complete polyp excision | Attention to complete resection |
 
-*USMSTF 2020 Table 3.* Other societies' ADR benchmarks and how they differ: [[colonoscopy-quality-indicators]].
+*USMSTF 2020 Table 3.*
+
+- Polyp ≥10 mm: photograph it next to an open snare or open biopsy forceps to verify size
+- Apply intervals with caution when exam quality is in doubt
+
+Other societies' ADR benchmarks and how they differ: [[colonoscopy-quality-indicators]].
 
 ## Adenoma Surveillance
 
@@ -66,9 +75,10 @@ All intervals **assume a high-quality exam**, defined by all four:
 | >10 adenomas on one exam | 1 y + consider genetic testing | Weak | Very low |
 | **Piecemeal resection of adenoma ≥20 mm** | **6 mo** (full sequence: [[#Piecemeal Resection ≥20 mm]]) | Strong | Moderate |
 
-- Villous histology is **not** quantified by proportion — USMSTF deliberately sets no percentage threshold, because it is rarely and variably reported.
-- **>10 adenomas on one exam, or >10 cumulative lifetime adenomas** → consider genetic testing, weighing absolute/cumulative adenoma number, patient age, and other factors such as family history of CRC ([[colorectal-polyposis]]).
+- Villous histology: USMSTF sets no percentage threshold.
+- **>10 adenomas on one exam, or >10 cumulative lifetime adenomas** → consider genetic testing, weighing absolute/cumulative adenoma number, patient age, family history of CRC, and polyposis-associated features (desmoid tumor, hepatoblastoma, cribriform-morular papillary thyroid cancer, multifocal/bilateral congenital hypertrophy of the retinal pigment epithelium) ([[colorectal-polyposis]]).
 - Patients told before 2020 to return sooner than 7-10 y after 1-2 tubular adenomas may keep the original interval, or be re-evaluated and updated to 7-10 y weighing baseline exam quality, polyp history, and preference.
+- **Evidence insufficient to change the interval for:** proximal adenoma location (Weak, very low); published prediction models (Weak, very low); lifestyle or chemoprevention factors
 
 ## Serrated Polyp Surveillance
 
@@ -92,22 +102,29 @@ All intervals **assume a high-quality exam**, defined by all four:
 - **3 y** if there is concern about local consistency in distinguishing SSP from HP, about bowel prep, or about complete excision.
 - **5 y** if all three are reassuring (reliable SSP-vs-HP distinction locally, adequate prep, confident complete excision).
 
+**Other serrated situations:**
+
+- Local pathologist may not reliably separate SSP from HP → some clinicians follow the SSP intervals for isolated proximal HPs <10 mm
+- SSPs plus conventional adenomas: USMSTF gives no combined-finding interval
+
 **Counts that cross into [[serrated-polyposis-syndrome|serrated polyposis syndrome]]** — and so out of these tables — are >20 cumulative HPs throughout the colon with ≥5 proximal to the rectum, or 5 serrated polyps proximal to the rectum >5 mm with ≥2 being ≥10 mm.
 
 ## Piecemeal Resection ≥20 mm
 
-*USMSTF 2020 Tables 4 and 5 and text. Applies to adenoma **or** SSP; Strong recommendation, Moderate quality of evidence.*
+*USMSTF 2020 Tables 4 and 5 and text. Applies to adenoma **or** SSP; the 6-month exam is a Strong recommendation, Moderate quality of evidence.*
 
 > [!pearl] Three exams, not one catch-up scope
 > After piecemeal resection of a ≥20 mm adenoma or SSP: first surveillance at ~6 months, second 1 year after the first, third 3 years after the second ([[usmstf-2020-followup-colonoscopy]]).
 
-- At baseline, emphasize complete excision; for polyps ≥20 mm, consider strategies for verifying complete excision ([[usmstf-2020-followup-colonoscopy]]). Resection technique: [[endoscopic-mucosal-resection|endoscopic mucosal resection (EMR)]].
-- Threshold written two ways: **>20 mm** in the recommendation text, **≥20 mm** in Tables 4 and 5 — USMSTF does not reconcile them.
-- Why: recurrent neoplasia **20% after piecemeal vs 3% after en bloc** resection (meta-analysis, 33 studies); 10–20 mm polyps removed piecemeal by EMR carried an **18%** risk, similar to the 19% at 20–30 mm and >30 mm.
+- Polyps ≥20 mm: consider strategies to verify complete excision. Resection technique: [[endoscopic-mucosal-resection|endoscopic mucosal resection (EMR)]].
+- Threshold: **>20 mm** in the recommendation text, **≥20 mm** in Tables 4 and 5.
+- Why: with EMR, recurrent neoplasia **20% after piecemeal vs 3% after en bloc** resection (meta-analysis, 33 studies); 10–20 mm polyps removed piecemeal by EMR carried an **18%** risk, similar to the 19% at 20–30 mm and >30 mm.
 
 ## Serial (Second) Surveillance
 
-*USMSTF 2020 Table 7 — complete grid. Weak recommendation, low quality of evidence. "Normal" here = no adenoma, SSP, or CRC.*
+*USMSTF 2020 Table 7 — complete grid for adenomas. Weak recommendation, low quality of evidence. "Normal" here = no adenoma, SSP, or CRC.*
+
+USMSTF 2020 gives no second-surveillance intervals for SSPs or large HPs.
 
 | Baseline finding | First surveillance at | Finding at first surveillance | Next scope |
 |---|---|---|---|
@@ -131,12 +148,13 @@ All intervals **assume a high-quality exam**, defined by all four:
 
 ## Stopping Surveillance in Older Adults
 
-**Individualize past age 75 on benefits, polyp history, comorbidities and risks — not on age alone** ([[aga-2026-surveillance-older-adults]] Best Practice Advice [BPA] 7; BPA 6 is the same rule for screening). No formal evidence grades. A frail 70-year-old may have a shorter life expectancy than a robust 85-year-old; **a 10-year life expectancy is needed to derive a survival benefit from cancer screening**. Life-expectancy tools: Lee–Schonberg 4- to 14-year mortality index (ePrognosis).
+American Gastroenterological Association (AGA) advice: **individualize past age 75 on benefits, polyp history, comorbidities and risks — not on age alone** ([[aga-2026-surveillance-older-adults]] Best Practice Advice [BPA] 7; BPA 6 is the same rule for screening). No formal evidence grades. **A 10-year life expectancy is needed to derive a survival benefit from cancer screening**. Life-expectancy tools: Lee–Schonberg 4- to 14-year mortality index (ePrognosis).
 
 **Polyp history in patients >75:**
 
-- **Low-risk adenomas** (1–2 small [<1 cm] adenomas without villous features or high-grade dysplasia): 5-y CRC risk **~0.5%** — similar to no adenomas, **lower than the general population** → may be managed much as a patient without polyps
-- **Advanced adenoma on the most recent colonoscopy:** 5-y CRC risk **0.8%**
+- **Low-risk adenomas** (1–2 small [<1 cm] adenomas without villous features or high-grade dysplasia): 5-y CRC risk **~0.5%** — similar to no adenomas, **lower than the general population** → may be managed like a patient without polyps; consider carefully before further surveillance (low benefit)
+- **Advanced adenoma on the most recent colonoscopy:** 5-y CRC risk **0.8%** (Table 2 below gives 0.4–0.5% for advanced adenomas)
+- Non-CRC mortality (~22% at 5 y, ~48% at 10 y) far exceeds CRC incidence and death → older adults **can deprioritize surveillance colonoscopy** relative to other health concerns
 
 **Cancer risk vs competing mortality in older adults (AGA 2026 Table 2):**
 
@@ -146,12 +164,12 @@ All intervals **assume a high-quality exam**, defined by all four:
 | Nonadvanced adenomas | 0.3%–0.6% | 0.2% | 22.4% | 1.2% | 0.5% | 48.4% | 97–112× higher |
 | Advanced adenomas | 0.4%–0.5% | — | — | 1.3% | — | — | — |
 
-*— = not given in the table.*
+*— = not given in the table. Table 2 also lists 10-y competing mortality of 34.2% (nonfrail) vs 82.0% (severely frail) in the adenoma rows.*
 
-- **Harms of screening colonoscopy (~26 per 1000) likely outweigh the benefit of finding CRC (2–3 per 1000).** Colonoscopy adverse events are almost **22-fold higher above age 65** than in younger adults and rise **for every 5 years past 75**; **non-gastrointestinal (GI) harms** (arrhythmia, aspiration pneumonia, myocardial infarction, ischemic stroke) **exceed GI harms** (bleeding, perforation)
+- **Harms of screening colonoscopy (~26 per 1000) likely outweigh the benefit of finding CRC (2–3 per 1000)** — hence careful selection of patients with longer life expectancy for screening after age 75. Colonoscopy adverse events are almost **22-fold higher above age 65** than in younger adults and rise **with each 5 years past 75**, more comorbidities, antithrombotics, and shorter life expectancy; **non-gastrointestinal (GI) harms** (arrhythmia, aspiration pneumonia, myocardial infarction, ischemic stroke) **exceed GI harms** (bleeding, perforation)
 - **Document the decision-making in the electronic health record for anyone >75** (BPA 8), and elicit **whether the patient could or would pursue treatment if CRC were found** — in one review of patients >75, **10 of 15 found to have CRC did not pursue treatment**
-- Stopping surveillance is **harder in practice than stopping screening** — standing recall systems, primary-care deference to the prior colonoscopy recommendation, and reports written without knowledge of future health. The update suggests **transitioning away from open-access colonoscopy above age 75**
-- **Stool tests ([[fecal-immunochemical-test|fecal immunochemical test (FIT)]]) are not currently recommended for polyp surveillance in the US**; effectiveness in older adults with an adenoma history is under study
+- Stopping surveillance is harder than stopping screening (recall systems, deference to the prior recommendation) → the update suggests **moving away from open-access colonoscopy above age 75**
+- **Stool tests ([[fecal-immunochemical-test|fecal immunochemical test (FIT)]]) are not currently recommended for polyp surveillance in the US**
 
 ```mermaid
 flowchart TD
@@ -172,7 +190,7 @@ flowchart TD
     class D,F stop
 ```
 *Screening or surveillance colonoscopy in older adults*
-*Source: redrawn from AGA 2026 Figure 1B (life expectancy aided by a calculator such as the combined Lee–Schonberg 4- to 14-year mortality index on ePrognosis)*
+*Source: redrawn from AGA 2026 Figure 1B*
 *[[aga-2026-surveillance-older-adults|AGA 2026 Surveillance in Older Adults]]*
 *CRC = colorectal cancer · PCP = primary care provider*
 
@@ -188,11 +206,6 @@ Stopping **screening** (as opposed to polyp surveillance): [[colorectal-cancer-s
 - **Advanced adenoma:** ≥10 mm **OR** tubulovillous/villous **OR** high-grade dysplasia.
 - **Advanced neoplasia:** advanced adenoma **OR** CRC.
 - **High-risk adenoma:** advanced neoplasia **OR** ≥3 adenomas.
-- Advanced adenoma confers 2.2× CRC risk vs the general population (standardized incidence ratio [SIR] 2.23; 95% CI 1.67–2.92); nonadvanced adenoma at baseline carried *reduced* risk (SIR 0.68; 95% CI 0.44–0.99). After advanced adenoma, 10-y cumulative CRC probability was 2.05% with vs 6.22% without subsequent surveillance colonoscopy; with ≥1 follow-up colonoscopy, risk fell to general-population level (SIR 1.10; 95% CI 0.62–1.82).
-
-> [!pitfall] Name the criteria, not the category
-> USMSTF proposes specifying the actual criteria (e.g. "1–2 adenomas <10 mm") instead of "low-risk adenoma" / "high-risk adenoma", because evidence on the risk of each criterion keeps evolving ([[usmstf-2020-followup-colonoscopy]] Table 3 footnote).
-
 ## See Also
 
 [[colonoscopy]], [[colorectal-cancer]], [[colorectal-cancer-screening]], [[colonoscopy-quality-indicators]], [[polypectomy]], [[endoscopic-mucosal-resection]], [[colorectal-polyposis]], [[fecal-immunochemical-test]], [[gastric-polyps]], [[serrated-polyposis-syndrome]], [[lynch-syndrome]], [[familial-adenomatous-polyposis]], [[inflammatory-bowel-disease]], [[ulcerative-colitis]], [[crohns-disease]]
