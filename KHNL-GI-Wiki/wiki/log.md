@@ -6,6 +6,26 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2027-01-02] update | Card pass — dedup, re-card 7 stale verified pages, card quality review
+
+**Dedup:** 1 candidate pair (esophageal-stricture [e5a001] vs esophageal-dilation [ed5005]) — distinct (test choice vs empiric dilation); marked in ledger.
+
+**Re-carded (page_updated → 2027-01-02):**
+- gastric-premalignant-conditions: +2 notes (ACG nonvisible-dysplasia surveillance after second look; EUS not supported)
+- colorectal-polyposis: +2 notes (relative outcomes after single-site testing; MGPT when no familial result)
+- irritable-bowel-syndrome: Giardia note rewritten to the newer ACG 2020 at-risk-only stance (AGA 2019 as conflict); +1 TCA ECG contraindication note; tegaserod eligibility note retired (no longer marketed, Rome V); imipramine, calprotectin 50 µg/g conflict, CRC-screening and US antispasmodic Back Extras
+- ambulatory-reflux-monitoring: [c0d001] rewritten — ACG 2020 (US) calls LA grade B insufficient, Lyon 2.0 conclusive; [c0d00f] Back Extra aligned; 2 Back Extras trimmed to what the page still states
+- extraesophageal-reflux: +1 note (ACG 2021 role of EGD); ACG Rec 6 endoscopic-procedure scope added to [e82006]
+- bmmrd-syndrome: "usually absent" IHC wording, NF1-parent exception, FAP re-evaluation wording
+- treat-to-target-ibd: no change needed
+- Not cardable (standing skips): li-rads-treatment-response, peginterferon-alfa-2a, bristol-stool-form-scale, telemedicine
+
+**Card quality review (cards_reviewed → 2027-01-02):** the 7 files above (notes re-correlated against the re-verified pages); igg4-related-cholangitis 5 → 5 (NCCN note [19c403] left for Nick's NCCN decision); cirrhosis 30 → 30 (palliative note already matched); perianal-fistulizing-crohns-disease 18 → 16 ([cf0008], [cf0009] merged into [cf0013]; Crohns tag added); hcc-surveillance 19 → 19; eosinophilic-esophagitis 18 → 18. Skipped: GEP-NET (NCCN-sourced).
+
+**Open:** reflux-hypersensitivity [e30005] Back Extra lists LA grade B–D as GERD per Rome V; conflicts with ACG 2020 — not changed this pass.
+
+---
+
 ## [2027-01-02] lint | Quality review (release sweep, manual $10 run) — re-reviews
 
 **Queue:** top rows still NCCN-sourced (skipped, EULA); took the cheapest non-NCCN `re-review` rows (2 sources each).
