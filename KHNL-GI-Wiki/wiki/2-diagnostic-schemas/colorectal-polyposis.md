@@ -3,9 +3,9 @@ title: "Colorectal Polyposis"
 category: diagnostic-schema
 tags: [polyposis, colorectal, hereditary-cancer, germline-testing, adenoma, hamartoma, serrated, apc, mutyh]
 created: 2026-08-27
-updated: 2026-11-27
+updated: 2027-01-02
 quality_reviewed: 2026-11-27
-verified: 2026-11-27
+verified: 2027-01-02
 sources: [usmstf-2026-serrated-polyposis-syndrome, acg-2026-adenomatous-polyposis, acg-2015-hereditary-gi-cancer, aga-2022-hamartomatous-polyposis, asge-2020-fap, usmstf-2020-followup-colonoscopy, usmstf-2017-bmmrd]
 ---
 
@@ -33,7 +33,7 @@ The patient found to have **multiple colorectal polyps** — how to sort that ph
 - ~**10% of colorectal cancer (CRC)** is hereditary; a germline pathogenic variant (GPV) for an adenomatous polyposis syndrome is found in **1–2%** of patients with CRC [[acg-2026-adenomatous-polyposis]]
 - **Suspect a hereditary adenomatous syndrome at ≥10 cumulative lifetime adenomas**, especially with early age at onset, personal or family history of CRC, a relative with a known syndrome, early-onset CRC, or a syndrome-specific extraintestinal feature [[acg-2026-adenomatous-polyposis]]
 - Phenotype = cumulative polyp **number**, **histology** and **distribution** from [[colonoscopy]]. **Histology is the first fork**; number then selects the syndrome. Counts are **cumulative across all exams**
-- **A negative germline test does not exclude the diagnosis** — with a striking phenotype, all close relatives are still screened as if the syndrome were present [[acg-2015-hereditary-gi-cancer]]. Up to **30%** of clinically diagnosed [[familial-adenomatous-polyposis|familial adenomatous polyposis (FAP)]] has no identifiable *APC* variant [[asge-2020-fap]]
+- **A negative germline test does not exclude adenomatous polyposis** — with a striking phenotype, all close relatives are still screened as if the syndrome were present [[acg-2015-hereditary-gi-cancer]]. Up to **30%** of clinically diagnosed [[familial-adenomatous-polyposis|familial adenomatous polyposis (FAP)]] has no identifiable *APC* variant [[asge-2020-fap]]
 - **De novo GPVs** (FAP: up to 25%) — no family history does not exclude a syndrome [[acg-2026-adenomatous-polyposis]]
 
 **Family history is part of the phenotype** — personal and **at least 3-generation** family history [[acg-2026-adenomatous-polyposis]]:
@@ -54,9 +54,9 @@ The patient found to have **multiple colorectal polyps** — how to sort that ph
 | [[familial-adenomatous-polyposis\|FAP]] | Usually **>100** adenomas; defined by **≥100 synchronous** adenomas ([[acg-2015-hereditary-gi-cancer]]) | *APC* (5q21) | Autosomal dominant; near-complete penetrance for colonic polyposis |
 | Attenuated FAP (AFAP) | Usually **10–100** adenomas; **proximal** predominance; averaged 25 in one study ([[acg-2015-hereditary-gi-cancer]]) | *APC* far 5′ or 3′ end, certain exon-9 sites; whole/partial gene deletions | Autosomal dominant |
 | [[mutyh-associated-polyposis\|MUTYH-associated polyposis (MAP)]] | Usually **10–100** adenomas; hyperplastic polyps and sessile serrated lesions may be present; can mimic FAP or AFAP ([[acg-2015-hereditary-gi-cancer]]) | **Biallelic** *MUTYH* | Autosomal **recessive** |
-| [[polymerase-proofreading-associated-polyposis\|Polymerase proofreading–associated polyposis (PPAP)]] | **30–100** adenomas; duodenal adenomas; early-onset colorectal and endometrial cancer ([[acg-2015-hereditary-gi-cancer]]) | *POLE*, *POLD1* | Autosomal dominant |
+| [[polymerase-proofreading-associated-polyposis\|Polymerase proofreading–associated polyposis (PPAP)]] | **30–100** adenomas; duodenal adenomas. Early-onset colorectal and endometrial cancer ([[acg-2015-hereditary-gi-cancer]]) | *POLE*, *POLD1* | Autosomal dominant |
 | [[bmmrd-syndrome\|Biallelic mismatch repair deficiency (BMMRD)]] | Colonic adenomatous polyposis **in a child or young adult** not explained by FAP or MAP ([[usmstf-2017-bmmrd]]) | **Biallelic** mismatch repair (MMR) gene — *PMS2* most common, *MSH6* over-represented | Autosomal recessive |
-| ***NTHL1* tumor syndrome** | **<100** adenomas; hyperplastic polyps / sessile serrated lesions may be present. Breast, endometrial, urothelial cancers | *NTHL1* | Autosomal recessive |
+| ***NTHL1* tumor syndrome** | **<100** adenomas; hyperplastic polyps / sessile serrated lesions may be present. CRC, breast, endometrial, urothelial cancers | *NTHL1* | Autosomal recessive |
 | ***AXIN2*-associated polyposis** | **<10 to >100** adenomas; CRC | *AXIN2* | Autosomal dominant |
 | ***MLH3*-associated polyposis** | **30 to >100** adenomas; CRC, breast, brain | *MLH3* | Autosomal recessive |
 | ***MSH3*-associated polyposis** | **20 to >100** adenomas; duodenal polyposis in a few. CRC, gastric, astrocytoma | *MSH3* | Autosomal recessive |
@@ -69,7 +69,8 @@ The patient found to have **multiple colorectal polyps** — how to sort that ph
 > Absence of **>6 adult non-wisdom teeth**, plus hair and cartilage hypoplasia, is the extracolonic signature of ***AXIN2*-associated polyposis** ([[acg-2026-adenomatous-polyposis]] Table 5).
 
 - ***APC* mosaicism** explains up to **63%** of unexplained FAP with >20 adenomas; 65% of mosaic patients have an attenuated (20–100 adenoma) phenotype — detail on [[familial-adenomatous-polyposis]] ([[acg-2026-adenomatous-polyposis]])
-- **Monoallelic *MUTYH*** carriers (1–2% of the population): management on [[mutyh-associated-polyposis]] [[acg-2015-hereditary-gi-cancer]]
+- **Monoallelic *MUTYH*** carriers (1–2% of the general population): one variant is not convincingly associated with adenomatous polyposis or CRC risk that warrants increased screening; screen by personal and family history of polyps or CRC [[acg-2026-adenomatous-polyposis]]. Earlier option: [[mutyh-associated-polyposis]]
+- **Therapy-associated polyposis** (mimic): survivors of childhood and young-adult cancer exposed to chemotherapy (especially alkylating agents) and/or radiotherapy; germline MGPT if adenomatous-polyposis testing criteria are met, e.g. ≥10–20 cumulative adenomas [[acg-2026-adenomatous-polyposis]]
 
 ### Hamartomatous phenotype
 
@@ -90,7 +91,7 @@ The patient found to have **multiple colorectal polyps** — how to sort that ph
 
 ### Not a polyposis
 
-- [[lynch-syndrome]] — formerly "hereditary nonpolyposis colorectal cancer"; found through **MMR-deficient tumours** (Key Tests), not polyp count [[acg-2015-hereditary-gi-cancer]]
+- [[lynch-syndrome]] — formerly "hereditary nonpolyposis colorectal cancer"; found through **MMR-deficient tumors** (Key Tests), not polyp count [[acg-2015-hereditary-gi-cancer]]
 - Sporadic multiple adenomas / hyperplastic polyps below any syndrome threshold → [[colonoscopy-surveillance]]
 
 ---
@@ -127,12 +128,13 @@ flowchart TD
 | **Adenomas — 10–19 cumulative lifetime** | **Suggest MGPT**, same purpose *(Conditional; low certainty)*. Shared decision-making; favored if **<60 years old** and/or personal or FDR history of CRC; may reasonably be **deferred in older patients without such history** | [[acg-2026-adenomatous-polyposis]] **Rec 2** |
 | **Extracolonic features of FAP** | Any one of **desmoid tumors · cribriform morular thyroid carcinoma · bilateral and/or multifocal congenital hypertrophy of the retinal pigment epithelium (CHRPE) · hepatoblastoma** → **germline *APC* testing**, no adenoma count needed *(Strong; low certainty)* | [[acg-2026-adenomatous-polyposis]] **Rec 3** |
 | **Early-onset CRC (<50 yr)** | MGPT in **all**, minimum *APC, MUTYH, MLH1, MSH2, MSH6, PMS2, EPCAM, BMPR1A, SMAD4, PTEN, STK11, TP53* (GPV in 16% of 450 tested) | [[acg-2026-adenomatous-polyposis]] text, Figure 1 |
-| **Known familial GPV, unaffected at-risk relative** | **Single-site testing** for the familial variant — MGPT instead if that gene does not explain the whole familial phenotype | [[acg-2026-adenomatous-polyposis]] KC 2, Figure 1 |
+| **Known familial GPV, unaffected at-risk relative** | **Single-site testing** for the familial variant — MGPT instead if that gene does not explain the whole familial phenotype. Variant not detected → average-risk screening; declines testing → manage as if positive (suggested) | [[acg-2026-adenomatous-polyposis]] KC 2, Figure 1, text |
+| **Family history of adenomatous polyposis, no familial result** (affected relative untested, unavailable or declines) | **MGPT** (17-gene minimum) in the at-risk relative; a negative result is **not** a true negative | [[acg-2026-adenomatous-polyposis]] Figure 1, text |
 | **Hamartomatous — any** | **≥2 lifetime hamartomatous polyps**; **OR** family history of hamartomatous polyps; **OR** a hamartomatous-syndrome cancer in a **first- or second-degree relative** → genetic evaluation, **multigene panel** *(Strong, low quality)* | [[aga-2022-hamartomatous-polyposis]] |
 | Peutz–Jeghers | Any one: **≥2** histologically confirmed Peutz–Jeghers polyps; **any number** + family history of Peutz–Jeghers syndrome in an FDR; characteristic **mucocutaneous pigmentation** + family history of Peutz–Jeghers syndrome; **any number** + characteristic pigmentation *(Strong, low quality)* | [[aga-2022-hamartomatous-polyposis]] |
 | Juvenile polyposis | Any one: **≥5** juvenile polyps of colon or rectum; **≥2** juvenile polyps elsewhere in the GI tract; **any number** + **≥1 FDR** with juvenile polyposis syndrome *(Strong, low quality)* | [[aga-2022-hamartomatous-polyposis]] |
 | PTEN hamartoma tumor syndrome | **Multiple GI hamartomas or ganglioneuromas** *(Strong, low quality)*; full clinical criteria on [[cowden-syndrome]] | [[aga-2022-hamartomatous-polyposis]] |
-| **Serrated (SPS)** | Germline testing **only when** concurrent non-serrated polyps are an established indication (e.g., lifetime **>10 conventional adenomas**, **>2 hamartomatous polyps**) **or** family history suggests a hereditary GI cancer syndrome *(Strong, Oxford Level 3)*. *Changed:* [[acg-2015-hereditary-gi-cancer]] allowed *MUTYH* testing in SPS with any concurrent adenomas and/or family history of adenomas | [[usmstf-2026-serrated-polyposis-syndrome]] **Rec 2** |
+| **Serrated (SPS)** | Germline testing **only when** concurrent non-serrated polyps are an established indication (e.g., lifetime **>10 conventional adenomas**, **>2 hamartomatous polyps**) **or** family history suggests a hereditary GI cancer syndrome *(Strong, Oxford Level 3)*. [[acg-2026-adenomatous-polyposis\|ACG 2026]] text words the adenoma trigger in SPS as meeting adenomatous-polyposis criteria, e.g. **≥10–20** cumulative adenomas (vs **>10** here). *Changed:* [[acg-2015-hereditary-gi-cancer]] allowed *MUTYH* testing in SPS with any concurrent adenomas and/or family history of adenomas | [[usmstf-2026-serrated-polyposis-syndrome]] **Rec 2** |
 | Lynch | Tumor **MMR deficiency** without *BRAF* mutation or *MLH1* hypermethylation; **OR** known family mutation; **OR** **≥5% risk** on a risk-prediction model → genetic evaluation | [[acg-2015-hereditary-gi-cancer]] |
 | BMMRD | Any red flag below; family history often **negative** — carrier parents (usually *PMS2*) have low penetrance and later-onset cancers | [[usmstf-2017-bmmrd]] |
 
@@ -157,7 +159,7 @@ xychart-beta
 - Across the largest MGPT studies, GPV yield is **5.3–11.3% at 10–19** adenomas, **12.3% at 20–99** (one study) and **20.5% at 20–49** / **60% at 50–99** (another) [[acg-2026-adenomatous-polyposis]]
 
 > [!pitfall] A negative panel is a diagnosis, not a discharge
-> **≥10 cumulative adenomas + negative MGPT = [[colonic-polyposis-of-unknown-etiology|CPUE]]** (KC 6), with its own colonoscopy, upper endoscopy and thyroid surveillance. First confirm the panel covered the **minimum gene set** below (KC 3); at **≥20 adenomas** consider ***APC* mosaicism** referral (KC 4) ([[acg-2026-adenomatous-polyposis]]).
+> **≥10 cumulative adenomas + negative MGPT = [[colonic-polyposis-of-unknown-etiology|CPUE]]** (KC 6): upper endoscopy at diagnosis (KC 30); at **≥20 adenomas**, colonoscopy every 1–3 yr, offer baseline thyroid ultrasound (KC 29, 31) and consider ***APC* mosaicism** referral (KC 4). First confirm the panel covered the **minimum gene set** below (KC 3) ([[acg-2026-adenomatous-polyposis]]).
 
 ---
 
@@ -167,14 +169,14 @@ xychart-beta
 |---|---|---|
 | **[[colonoscopy]] + [[polypectomy]]** | Cumulative count, size, distribution; tissue for histology | Record polyp number, size and distribution at every exam [[acg-2015-hereditary-gi-cancer]]; in adenomatous polyposis, report colon and rectal counts separately (KC 9) [[acg-2026-adenomatous-polyposis]]; describe number, size and location of serrated polyps at least until SPS is diagnosed (Rec 3) [[usmstf-2026-serrated-polyposis-syndrome]] |
 | **Tumor MMR immunohistochemistry (IHC) (MLH1/MSH2/MSH6/PMS2) and/or microsatellite instability (MSI)** | Is the CRC mismatch-repair deficient? | **All newly diagnosed CRCs**. **MLH1 loss → *BRAF* testing or *MLH1* promoter hypermethylation** before germline testing [[acg-2015-hereditary-gi-cancer]] |
-| **Germline testing** | Confirms the syndrome; tests relatives | Within **pre- and post-test genetic counseling** [[acg-2015-hereditary-gi-cancer]], by a genetic counselor or provider with genetic-testing expertise [[acg-2026-adenomatous-polyposis]]. In a relative of a known carrier, a negative single-site test **rules the syndrome out** [[acg-2015-hereditary-gi-cancer]] |
+| **Germline testing** | Confirms the syndrome; tests relatives | Within **pre- and post-test genetic counseling** [[acg-2015-hereditary-gi-cancer]], by a genetic counselor or provider with genetic-testing expertise [[acg-2026-adenomatous-polyposis]]. In a relative of a known carrier, a negative test for the familial variant **rules the syndrome out** [[acg-2015-hereditary-gi-cancer]]. Variant of uncertain significance: do not test relatives for it [[acg-2026-adenomatous-polyposis]] |
 | **[[upper-endoscopy\|Upper endoscopy]]** | Gastric/duodenal polyposis, ampullary adenomas | Baseline at CPUE diagnosis (KC 30) [[acg-2026-adenomatous-polyposis]]; FAP/AFAP/MAP timing and Spigelman staging on [[familial-adenomatous-polyposis]] |
 | **IHC/MSI in children** | BMMRD | Reasonable for **all small- and large-bowel cancers in children**. MMR protein usually absent in **normal tissue as well as tumor** — can confuse interpretation [[usmstf-2017-bmmrd]] |
 
 ### Which genes go on the panel
 
 > [!pearl] The minimum panel for adenomatous polyposis is 17 genes
-> ***APC, AXIN2, BMPR1A, EPCAM, GREM1, MLH1, MSH2, MSH3, MSH6, MUTYH, NTHL1, POLD1, POLE, PMS2, PTEN, SMAD4, STK11*** ([[acg-2026-adenomatous-polyposis]] KC 1) — spans all three histologies because they **coexist** and blur the phenotype. Previous negative testing that **omitted any of these genes** or **preceded a change in personal or family cancer history** warrants further evaluation (KC 3); the text also flags testing done **before 2013**.
+> ***APC, AXIN2, BMPR1A, EPCAM, GREM1, MLH1, MSH2, MSH3, MSH6, MUTYH, NTHL1, POLD1, POLE, PMS2, PTEN, SMAD4, STK11*** ([[acg-2026-adenomatous-polyposis]] KC 1) — spans all three histologies because they **coexist** and blur the phenotype. Previous negative testing that **omitted any of these genes** or **preceded a change in personal or family cancer history** warrants further evaluation (KC 3); the text also flags testing done **before 2013**. *MBD4* and *MLH3* are **not** on the minimum list.
 
 | Phenotype | Genes | Source |
 |---|---|---|
@@ -192,7 +194,7 @@ xychart-beta
 
 - **Early age at onset** of polyps or cancer; unusual **numbers or histologies** of cancers or premalignant conditions [[acg-2015-hereditary-gi-cancer]]
 - **FAP-type extracolonic manifestations** (thresholds table, Rec 3) — also duodenal/ampullary adenomas, epidermal cysts, osteomas [[acg-2015-hereditary-gi-cancer]]
-- **Mucocutaneous pigmentation crossing the vermilion border** → [[peutz-jeghers-syndrome]]
+- **Mucocutaneous pigmentation crossing the vermilion border** → [[peutz-jeghers-syndrome]] [[acg-2015-hereditary-gi-cancer]]
 - **Macrocephaly, trichilemmomas, oral papillomatosis** with GI hamartomas → [[cowden-syndrome]] [[acg-2015-hereditary-gi-cancer]]
 - ***SMAD4* carrier** → evaluate for [[hereditary-hemorrhagic-telangiectasia|hereditary hemorrhagic telangiectasia]] at diagnosis, including screening for cerebral and pulmonary arteriovenous malformations *(Weak, low quality)* [[aga-2022-hamartomatous-polyposis]]
 

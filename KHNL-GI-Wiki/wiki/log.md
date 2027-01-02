@@ -6,6 +6,29 @@ Parse last 5 entries: `grep "^## \[" wiki/log.md | tail -5`
 
 ---
 
+## [2027-01-02] lint | 06:00 lint pass ($10 cap) — ingest check, daily fetch, stalest-page validation
+
+**Ingest:** nothing to ingest. `git pull --rebase` up to date; `git status` clean (no untracked `raw/` files to commit); no source page carries `ingest: partial`. Raw audit (every non-lecture `raw/` file vs source-page `raw:` lines): unmatched files are only the known set — 6 USMSTF/AGA twins + ASGE 2025 bowel-prep twin (ingested under other paths), NCCN ×3 (EULA skip), IANS 2024 (no text layer). Backlog mode stays off.
+
+**Lectures available (gated — not ingested; name any to ingest):** the transcripts in `raw/GI Lectures+Chalk Talks/`; none ingested.
+
+**Daily fetch:** nothing qualified — every `needed-sources.md` row is 🔒, 🌐, an NCCN file already in `raw/` (EULA), or a figure-capture row. Downloaded nothing.
+
+**Stalest-page validation:** sonnet reviewer per page (raw text pre-extracted with `.tmp-qprep-m4x.py`), main-thread `fidelity-check.py`, then a fresh sonnet verifier on the changed lines against the raw PDFs; `verified:` re-stamped 2027-01-02 (`quality_reviewed:` left as is).
+
+- [[colorectal-polyposis]] — **Management:** colonic polyposis of unknown etiology callout implied surveillance from 10 adenomas → ACG 2026 Key Concepts 29–31 (upper endoscopy at diagnosis; colonoscopy every 1–3 y, baseline thyroid ultrasound and *APC* mosaicism referral at ≥20). Monoallelic *MUTYH* now ACG 2026's stance (not convincingly linked to polyposis or CRC risk warranting more screening; history guides screening). Added: familial variant not detected → average-risk screening, relative declining testing → manage as positive; family history without a familial result → 17-gene panel (negative ≠ true negative; Figure 1); no testing of relatives for a VUS (Figure 2); therapy-associated polyposis in the differential; *MBD4*/*MLH3* off the minimum panel (Key Concept 1); ACG 2026 ≥10–20 vs USMSTF 2026 >10 adenoma threshold for SPS germline testing surfaced. PPAP 30–100 count and duodenal adenomas re-credited to ACG 2026 Table 5; NTHL1 cancer list adds CRC. Gate: 0 ABSENT/OTHER/NOMATCH; 3 FAR, 38 SIGN (≥1,000 / >1,000 / <100 / >10 / ≥10–20 read rendered by the verifier — ACG 2026 itself prints both ≥1,000 (p.19 text) and >1,000 (Table 8); page follows the table). Verifier (~35 claims): 0 findings.
+- [[irritable-bowel-syndrome]] — **Management:** *Giardia* row credited AGA 2019 "Recommend, Strong/High" in IBS → ACG Rec 3 (against routine enteric-pathogen testing in all IBS, Conditional/Low; test with high pretest probability and exposure risk), AGA 2019 Strong/High in chronic watery diarrhea shown as differing. Added: AGA 2019 calprotectin 50 µg/g (Rec 1) beside the Rome V bands; empiric bile acid binder where assays are limited (Rec 6); bile acid diarrhea triggers (Rome V Figure 4); alpha-gal "lives or has lived" and IgE alone not diagnostic (≥1 month avoidance); ACG antispasmodic "against" limited to US agents; TCA contraindication (bundle branch block, QT prolongation), imipramine dose, low-dose amitriptyline 10–30 mg (Rome V), secondary amines in IBS-C; SSRIs for coexisting anxiety/depression (Rome V); psychotherapy selection (ACG); tegaserod no longer commercially available; lubiprostone FDA-approved for IBS-C in women; PEG 13.8–41.4 g/day and no pain benefit; eluxadoline 75 mg criteria + alcohol contraindication; alosetron severe IBS-D definition and 4-week stop rule; AGA 2022 diet Best Practice Advice 1–3, 8, 9. Minor: quality-of-life impacts scoped to GI disorders generally; "many" → "some" fear progression; duplicate grade removed. Gate: 4 ABSENT/3 OTHER/2 NOMATCH resolved — "at least a month" is in AGA 2023 alpha-gal; Rome V calprotectin bands were already on the page (moved within it, verifier read Figure 4 rendered); tegaserod/ PEG grades are ACG/AGA cells the script credited to the inline Rome V link. Verifier (~75 claims; Rome V Figure 4, ACG Tables 2 and 7 rendered): 0 findings. Body near the 2,500-word ceiling — slim candidate.
+
+**Fix every copy:** greps of `wiki/` for the fixed wordings (*Giardia* Strong/High in IBS, "75 mg for some patients", CPUE from 10, monoallelic *MUTYH* as FDR-equivalent, PPAP credited to ACG 2015): other *Giardia* lines ([[chronic-diarrhea]], [[giardiasis]], AGA 2019 source page) state AGA 2019 accurately in its own population — no change; [[mutyh-associated-polyposis]] already carries ACG 2026's monoallelic stance. Cards: `irritable-bowel-syndrome` [7b5026] tests AGA 2019's *Giardia* recommendation with ACG's caveat in Back Extra — accurate, unchanged; `colorectal-polyposis` card notes unaffected. No card edits.
+
+**Not run / nothing qualified:** stub expansion — no stub pages; coverage-gap fill — not run (budget; *Fillable now* rows still flagged "decide first" for Nick); slim — not run (budget; IBS, polypectomy, cirrhosis are candidates); quality review — separate step. No figures added. Next stalest: [[upper-endoscopy]], [[endoscope-reprocessing]] (2026-11-27).
+
+**Hygiene:** 0 unescaped alias pipes; no `.DS_Store`; no stub pages; scratch files removed.
+
+**Cost:** ~$7 (2 sonnet reviews + 2 sonnet checks + main-thread confirmations).
+
+---
+
 ## [2027-01-02] update | Card pass ($6 cap) — dedup, stale re-cards, card quality review
 
 **Dedup:** `anki-dupes.mjs` → 0 unjudged candidate pairs; rebuild clean apart from the standing "cards stale" backlog.
