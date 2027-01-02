@@ -149,7 +149,7 @@ Treatment is centered on antibiotics — [[rifaximin]] being the best studied no
 | Neomycin | 500 mg b.i.d. | 33–55% |
 | Norfloxacin | 400 mg q.d. | 30–100% |
 | Tetracycline | 250 mg four times daily (q.i.d.) | 87.5% |
-| TMP-SMX | 160/800 mg b.i.d. | 95% |
+| TMP-SMX | 160/800 mg b.i.d. | 95% (text p.9: with metronidazole, open trial of 20 children) |
 
 - Rifaximin meta-analysis (32 trials, n=1,331): overall success rate 70.8% (CI 61.4–78.2%), adverse reactions 4.6%
 - IMO treatment: neomycin alone (500 mg b.i.d.), rifaximin alone (400 mg t.i.d.), or both, for 10 days → combination most effective (methane reduced to undetectable <3 ppm in 87% with both, vs 33% neomycin alone, 28% rifaximin alone). Both neomycin studies defined methane positivity as ≥3 ppm, not the ≥10 ppm recommended by the North American Consensus
